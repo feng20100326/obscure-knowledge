@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """每日迭代引擎：体检 → 自动补充 → 重建 → 验证 → 提交部署 → 汇报
 每晚 21:00 由定时任务触发；每次迭代都让站更好一点。
 """
@@ -44,9 +44,9 @@ def health():
             h['问题'].append(f'路由{p}不可达：{type(e).__name__}')
     # 2) 条目数一致性（API vs sitemap）
     try:
-        _api_raw = OPENER.open(u.Request(SITE + '/api/knowledge.json', headers={'User-Agent': 'M'}, timeout=15)).read().decode()
+        _api_raw = OPENER.open(u.Request(SITE + '/api/knowledge.json', headers={'User-Agent': 'M'}), timeout=15).read().decode()
         api = json.loads(_api_raw)
-        _sm_raw = OPENER.open(u.Request(SITE + '/sitemap.xml', headers={'User-Agent': 'M'}, timeout=15)).read().decode()
+        _sm_raw = OPENER.open(u.Request(SITE + '/sitemap.xml', headers={'User-Agent': 'M'}), timeout=15).read().decode()
         sm = _sm_raw
         n_api = len(api.get('entries', []))
         n_sm = sm.count('<url>')
