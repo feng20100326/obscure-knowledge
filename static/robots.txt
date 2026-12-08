@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
-Sitemap: https://feng20100326.github.io/obscure-knowledgesitemap.xml
+Sitemap: https://feng20100326.github.io/obscure-knowledge/sitemap.xml
