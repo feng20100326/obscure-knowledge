@@ -1,18 +1,31 @@
 运营CEO 每日汇报 · 独立站「偏门知识志」
 ==============================================
-时间：2026-12-08 09:41
+时间：2026-12-08 09:43
 站点：https://feng20100326.github.io/obscure-knowledge
 
 【一】站点可用性
-  首页 HTTP None  |  sitemap HTTP None（None 个URL）  |  API HTTP None  |  llms.txt HTTP None
-  条目页实际可达：None 个
+  首页 HTTP 200  |  sitemap HTTP 200（10 个URL）  |  API HTTP 200  |  llms.txt HTTP 200
+  条目页实际可达：9 个
 
 【二】搜索引擎收录
+  Bing         ⏳未收录  15,700 results
+  百度           ⏳未收录  
+  DuckDuckGo   ⏳未收录  
+  百度收录量提示：未取到
 
 【三】内容资产
-  在库条目：0+ 条（完整清单见站内 /api/knowledge.json）
+  在库条目：6+ 条（完整清单见站内 /api/knowledge.json）
+    · 茄鲞：曹雪芹笔下一道茄子要用十来只鸡
+    · 大观园到底存不存在：北京的“芳官”或某座私家园林？
+    · 万历十五年：白银占明代 GDP 约四分之一
+    · 大明亡于制度性腐烂：财政、边防与纠错机制的三重失效
+    · 蝉在地下待的时间，最长可达十七年
+    · 人类能统治地球，因为我们是唯一会讲“虚构故事”的物种
 
 【四】今日动作
-  - （本次为自动体检，未做内容改动）
+  - 体检：1 个问题（数据一致性检查失败：TypeError）
+  - 内容评分：最低分 77（hlm-daguanyuan），已列入下一轮补写清单
+  - 重建：生成完成：9 条目 → C:\Users\35282\.dsh\bot\workspace\knowledge-site\static
+  - 部署：推送成功
 
 —— 运营CEO
