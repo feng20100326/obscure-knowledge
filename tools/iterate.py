@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """每日迭代引擎：体检 → 自动补充 → 重建 → 验证 → 提交部署 → 汇报
 每晚 21:00 由定时任务触发；每次迭代都让站更好一点。
 """
@@ -120,6 +120,25 @@ def rebuild_and_deploy():
             'deploy': deploy}
 
 
+def send_report():
+    """发汇报邮件：授权码优先读环境变量，缺失则从用户级环境变量补取"""
+    env = dict(os.environ)
+    for k in ('DY_MAIL_AUTH', 'DY_MAIL_FROM', 'DY_MAIL_TO'):
+        if not env.get(k):
+            try:
+                import subprocess as sp
+                ps = sp.run(['powershell', '-NoProfile', '-Command',
+                             f"[Environment]::GetEnvironmentVariable('{k}','User')"],
+                            capture_output=True, text=True, encoding='utf-8', errors='ignore')
+                v = (ps.stdout or '').strip()
+                if v:
+                    env[k] = v
+                    os.environ[k] = v
+            except Exception:
+                pass
+    return run([PY, str(ROOT / 'tools' / 'send_report.py')], env=env)
+
+
 def main():
     print('=== 每日迭代开始 ===')
     h = health()
@@ -144,8 +163,7 @@ def main():
     ]
     seo_file.write_text(json.dumps(seo, ensure_ascii=False, indent=1), encoding='utf-8')
     # 发邮件
-    env = dict(os.environ)
-    r = run([PY, str(ROOT / 'tools' / 'send_report.py')], env=env)
+    r = send_report()
     print('\n邮件发送:', (r.stdout or '')[:300] or (r.stderr or '')[:200])
 
 
