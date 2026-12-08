@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """v3 生成器：新增每条内容的 .md 纯文本版本（AEO 最优形态：AI 抓 .md 直接得原文）
 + README 内容索引（GitHub 页面对百度收录友好）
 """
@@ -102,6 +102,7 @@ def entry_html(e):
 <meta name="description" content="{E(e['short_answer'][:150])}">
 <meta name="keywords" content="{E(','.join(e['tags'][:8]))}">
 <link rel="canonical" href="{site_url('entries/' + e['id'] + '.html')}">
+<meta name="dateUpdate" content="{E(SITE['updated'])}">
 <meta property="og:type" content="article"><meta property="og:title" content="{E(e['title'])}">
 <meta property="og:description" content="{E(e['short_answer'][:150])}">
 <meta property="og:url" content="{site_url('entries/' + e['id'] + '.html')}">
@@ -178,8 +179,9 @@ cat_links = ''.join(f'<li><a href="by-cat/{quote(safe_name(c) + ".html", safe=""
 (STATIC / 'index.html').write_text(f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(SITE['name'])} · {E(SITE['tagline'])}（{len(ENTRIES)} 条）</title>
+<title>{E(SITE['name'])}｜可溯源冷门知识库（{len(ENTRIES)}条）</title>
 <meta name="description" content="{E(SITE['description'][:150])}">
+<meta name="dateUpdate" content="{E(SITE['updated'])}">
 <link rel="canonical" href="{site_url()}">
 <script type="application/ld+json">{json.dumps({
   "@context": "https://schema.org", "@type": "CollectionPage", "name": SITE['name'],
