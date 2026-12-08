@@ -1,0 +1,118 @@
+# -*- coding: utf-8 -*-
+"""收录与流量数据采集：多搜索引擎收录检测 + 站点自检
+输出：_seo_data.json（不入库，供邮件汇报）
+"""
+import urllib.request as u
+import urllib.parse as up
+import json
+import re
+import ssl
+from pathlib import Path
+from datetime import datetime
+
+ROOT = Path(r'C:\Users\35282\.dsh\bot\workspace\knowledge-site')
+SITE = 'https://feng20100326.github.io/obscure-knowledge'
+UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'}
+CTX = ssl.create_default_context()
+CTX.check_hostname = False
+CTX.verify_mode = ssl.CERT_NONE
+
+def get(url, timeout=15):
+    try:
+        req = u.Request(url, headers=UA)
+        r = u.urlopen(req, timeout=timeout, context=CTX)
+        return r.read().decode('utf-8', 'ignore'), r.status
+    except Exception as e:
+        return f'__ERR__{type(e).__name__}: {str(e)[:80]}', 0
+
+def site_status():
+    """站点可用性 + sitemap 完整性"""
+    html, code = get(SITE + '/')
+    up_ok = code == 200
+    sm, smcode = get(SITE + '/sitemap.xml')
+    urls = sm.count('<url>')
+    api, apicode = get(SITE + '/api/knowledge.json')
+    llms, llcode = get(SITE + '/llms.txt')
+    entry_ok = 0
+    if up_ok:
+        for m in re.findall(r'href="(entries/[^"]+)"', html):
+            _, c = get(SITE + '/' + m, timeout=10)
+            if c == 200:
+                entry_ok += 1
+    return {
+        '首页': code, 'sitemap': smcode, 'api': apicode, 'llms.txt': llcode,
+        'sitemap_urls': urls, '条目页可达': entry_ok,
+    }
+
+def indexed_by(query, engine_name):
+    """在搜索引擎查 site: 查询，返回是否收录 + 结果数"""
+    res = {'引擎': engine_name, '收录': False, '条数': 0, '样例': []}
+    if engine_name == 'Bing':
+        url = 'https://www.bing.com/search?q=' + up.quote(f'site:feng20100326.github.io {query}')
+        html, code = get(url)
+        if code != 200:
+            res['错误'] = html[:80]
+            return res
+        m = re.search(r'<span class="sb_count">([^<]+)</span>', html)
+        if m:
+            res['条数'] = m.group(1)
+        hits = re.findall(r'href="https://feng20100326\.github\.io/obscure-knowledge[^"]*"', html)
+        res['条数数'] = len(set(hits))
+        res['收录'] = len(set(hits)) > 0
+        res['样例'] = sorted(set(hits))[:5]
+    elif engine_name == '百度':
+        url = 'https://www.baidu.com/s?wd=' + up.quote(f'site:feng20100326.github.io {query}')
+        html, code = get(url)
+        if code != 200:
+            res['错误'] = html[:80]
+            return res
+        hits = re.findall(r'feng20100326\.github\.io', html)
+        res['收录'] = len(hits) > 0
+        res['命中数'] = len(hits)
+    elif engine_name == 'DuckDuckGo':
+        url = 'https://html.duckduckgo.com/html/?q=' + up.quote(f'site:feng20100326.github.io {query}')
+        html, code = get(url)
+        if code != 200:
+            res['错误'] = html[:80]
+            return res
+        hits = re.findall(r'feng20100326\.github\.io/obscure-knowledge[^"&]*', html)
+        res['收录'] = len(hits) > 0
+        res['条数数'] = len(set(hits))
+        res['样例'] = sorted(set(hits))[:5]
+    return res
+
+def baidu_index_count():
+    """百度收录量查询（site 指令的总数）"""
+    url = 'https://www.baidu.com/s?wd=' + up.quote('site:feng20100326.github.io')
+    html, code = get(url)
+    if code != 200:
+        return {'错误': html[:80]}
+    m = re.search(r'百度为您找到相关结果约?([\d,]+)', html)
+    m2 = re.search(r'相关结果约[\d,]+', html)
+    return {'收录量提示': m.group(1) if m else (m2.group(0) if m2 else '未取到')}
+
+def main():
+    data = {
+        '时间': datetime.now().strftime('%Y-%m-%d %H:%M'),
+        '站点': SITE,
+        '可用性': site_status(),
+        '搜索引擎': [],
+    }
+    for eng in ('Bing', '百度', 'DuckDuckGo'):
+        data['搜索引擎'].append(indexed_by('', eng))
+    data['百度收录量'] = baidu_index_count()
+
+    # 关键条目级收录检查
+    key = []
+    entries = json.loads((ROOT / 'content' / 'knowledge.json').read_text(encoding='utf-8'))['entries']
+    for e in entries[:6]:
+        key.append({'条目': e['title'][:40], 'id': e['id']})
+    data['条目清单'] = key
+
+    out = ROOT / '_seo_data.json'
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
+    print(json.dumps(data, ensure_ascii=False, indent=1)[:2500])
+    return data
+
+if __name__ == '__main__':
+    main()

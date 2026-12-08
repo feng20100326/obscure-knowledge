@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.log
+*.part
+.DS_Store
+
+# 本地环境与数据
+.venv/
+venv/
+.env
+secrets.json
+*.local.json
+
+# 采集缓存（不进仓库，保持仓库干净）
+cache/
+*.cache
+_seo_data.json
