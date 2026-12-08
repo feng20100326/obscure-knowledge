@@ -1,0 +1,82 @@
+# -*- coding: utf-8 -*-
+"""IndexNow 推送：部署后立即通知搜索引擎抓取新/更新的 URL
+IndexNow 是开放协议，Bing/百度/搜狗/360/Yandex 均已支持，key 以明文文件托管在站点根目录（公开、非敏感）。
+用法：python indexnow.py [site_urls...]，不带参数则推送 sitemap 中全部 URL
+"""
+import json
+import os
+import ssl
+import urllib.request as u
+from pathlib import Path
+from datetime import datetime
+
+ROOT = Path(r'C:\Users\35282\.dsh\bot\workspace\knowledge-site')
+STATIC = ROOT / 'static'
+SITE = 'https://feng20100326.github.io/obscure-knowledge'
+CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
+OPENER = u.build_opener(u.HTTPSHandler(context=CTX))
+
+ENDPOINTS = [
+    'https://api.indexnow.org/indexnow',
+    'https://www.bing.com/indexnow',
+    'https://api.bing.com/indexnow',
+    'https://cn.bing.com/indexnow',
+]
+
+
+def get_key():
+    """key 存于站点根目录的 {key}.txt（首次生成）"""
+    for f in STATIC.glob('*.txt'):
+        if f.name != 'llms.txt' and f.name != 'robots.txt':
+            k = f.read_text(encoding='utf-8').strip()
+            if len(k) >= 8:
+                return k, f
+    k = os.urandom(16).hex()
+    f = STATIC / f'{k}.txt'
+    f.write_text(k, encoding='utf-8')
+    return k, f
+
+
+def sitemap_urls():
+    sm = (STATIC / 'sitemap.xml').read_text(encoding='utf-8')
+    import re
+    return re.findall(r'<loc>(.*?)</loc>', sm)
+
+
+def push(urls, key):
+    body = json.dumps({
+        'host': 'feng20100326.github.io',
+        'key': key,
+        'keyLocation': f'{SITE}/{key}.txt',
+        'urlList': urls,
+    }).encode('utf-8')
+    results = []
+    for ep in ENDPOINTS:
+        try:
+            req = u.Request(ep, data=body, method='POST',
+                            headers={'Content-Type': 'application/json; charset=utf-8',
+                                     'User-Agent': 'IndexNowBot/1.0'})
+            r = OPENER.open(req, timeout=20)
+            results.append((ep, r.status, 'ok'))
+        except u.HTTPError as e:
+            results.append((ep, e.code, (e.read().decode('utf-8', 'ignore') or '')[:80]))
+        except Exception as e:
+            results.append((ep, 0, f'{type(e).__name__}'))
+    return results
+
+
+def main():
+    key, kf = get_key()
+    urls = sitemap_urls()
+    print(f'IndexNow key={key} (文件 {kf.name})')
+    print(f'待推送 {len(urls)} 个 URL')
+    res = push(urls, key)
+    for ep, code, msg in res:
+        print(f'  {ep:42s} -> {code} {msg}')
+    ok = sum(1 for _, c, _ in res if c in (200, 202))
+    print(f'成功 {ok}/{len(res)} 端点')
+    return ok
+
+
+if __name__ == '__main__':
+    main()
