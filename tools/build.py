@@ -135,20 +135,27 @@ for e in ENTRIES:
     (STATIC / 'entries' / f"{e['id']}.html").write_text(entry_html(e), encoding='utf-8')
 
 # ---- 分类聚合 ----
+# 注意：GitHub Pages 会解码 URL 路径，因此「文件名用原中文、链接用 %XX 编码」，
+#      若文件名也编码则服务器永远匹配不到（曾导致全部分类页 404）。
+def safe_name(cat):
+    return re.sub(r'[\\/:*?"<>|]', '_', cat).strip()[:60]
+
+
 cats = {}
 for e in ENTRIES:
     key = e.get('cat') or (e['tags'][0] if e['tags'] else '其他')
     cats.setdefault(key, []).append(e)
 for cat, es in cats.items():
-    slug = quote(cat, safe='')
+    fname = safe_name(cat) + '.html'
+    urlslug = quote(fname, safe='')
     items = ''.join(f"""<a class="card" href="../entries/{E(e['id'])}.html"><h3>{E(e['title'])}</h3>
 <p>{E(e['short_answer'][:110])}</p></a>""" for e in es)
-    (STATIC / 'by-cat' / f"{slug}.html").write_text(f"""<!doctype html>
+    (STATIC / 'by-cat' / fname).write_text(f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(cat)}相关冷门知识（{len(es)}条） | {E(SITE['name'])}</title>
 <meta name="description" content="{E(cat)}相关的{len(es)}条可溯源冷门知识，含结论、出处与置信度标注。">
-<link rel="canonical" href="{site_url('by-cat/' + slug + '.html')}">
+<link rel="canonical" href="{site_url('by-cat/' + urlslug)}">
 <link rel="stylesheet" href="../assets/style.css">
 </head><body>
 <header class="site"><div class="wrap"><h1 class="site">{E(cat)}</h1>
@@ -163,7 +170,7 @@ top = sorted(ENTRIES, key=lambda x: -len(x.get('body', [])))[:60]
 cards = ''.join(f"""<a class="card" href="entries/{E(e['id'])}.html"><h3>{E(e['title'])}</h3>
 <p>{E(e['short_answer'][:100])}</p>
 <p style="margin-top:8px"><span class="conf {conf_class(e['confidence'])}">{E(e['confidence'])}</span></p></a>""" for e in top)
-cat_links = ''.join(f'<li><a href="by-cat/{quote(c, safe="")}.html">{E(c)}（{len(es)}）</a></li>' for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])))
+cat_links = ''.join(f'<li><a href="by-cat/{quote(safe_name(c) + ".html", safe="")}">{E(c)}（{len(es)}）</a></li>' for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])))
 (STATIC / 'index.html').write_text(f"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -241,7 +248,7 @@ for i in range(0, len(all_api), CHUNK):
     "entries": all_api[:200]}, ensure_ascii=False, indent=1), encoding='utf-8')
 
 # ---- sitemap 分片 ----
-urls = [site_url()] + [site_url('by-cat/' + quote(c, safe='') + '.html') for c in cats] + \
+urls = [site_url()] + [site_url('by-cat/' + quote(safe_name(c) + '.html', safe='')) for c in cats] + \
        [site_url('entries/' + e['id'] + '.html') for e in ENTRIES]
 PER = 2000
 shards = [urls[i:i + PER] for i in range(0, len(urls), PER)]

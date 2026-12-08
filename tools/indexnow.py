@@ -38,9 +38,27 @@ def get_key():
 
 
 def sitemap_urls():
-    sm = (STATIC / 'sitemap.xml').read_text(encoding='utf-8')
+    """读 sitemap：可能是 sitemapindex（分片），需展开所有分片"""
     import re
-    return re.findall(r'<loc>(.*?)</loc>', sm)
+    urls = []
+    idx = (STATIC / 'sitemap.xml')
+    if idx.exists():
+        txt = idx.read_text(encoding='utf-8')
+        shards = re.findall(r'<sitemap>\s*<loc>(.*?)</loc>', txt, re.S)
+        if shards:
+            for sh in shards:
+                name = sh.rstrip('/').split('/')[-1]
+                f = STATIC / name
+                if f.exists():
+                    urls += re.findall(r'<loc>(.*?)</loc>', f.read_text(encoding='utf-8'))
+        else:
+            urls = re.findall(r'<loc>(.*?)</loc>', txt)
+    if not urls:
+        # 兜底：直接扫描条目与分类页
+        urls = [SITE + '/']
+        urls += [SITE + '/entries/' + f.name for f in (STATIC / 'entries').glob('*.html')]
+        urls += [SITE + '/by-cat/' + f.name for f in (STATIC / 'by-cat').glob('*.html')]
+    return list(dict.fromkeys(urls))
 
 
 def push(urls, key):
