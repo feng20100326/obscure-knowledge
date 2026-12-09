@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>搜索 | 偏门知识志</title>
+<meta name="description" content="在 764 条可溯源冷门知识中检索，命中即给出原文链接、出处与置信度。">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header class="site"><div class="wrap"><h1 class="site">偏门知识志</h1>
+<p class="tagline">在 764 条可溯源冷门知识中检索</p></div></header>
+<nav class="site"><div class="wrap"><ul>
+<li><a href="index.html">← 全部条目</a></li>
+<li><a href="llms.txt">llms.txt</a></li>
+<li><a href="api/search-index.json">API</a></li>
+</ul></div></nav>
+<main><div class="wrap">
+<input id="q" type="search" placeholder="输入关键词，例如：矿物 / 唐朝 / 昆虫 / 概率论" autofocus
+ style="width:100%;padding:12px 14px;font-size:16px;border:1px solid var(--line);border-radius:8px;background:#fff">
+<p id="cnt" style="color:var(--muted);font-size:14px;margin:12px 0"></p>
+<div id="out" class="grid"></div>
+</div></main>
+<footer class="foot"><div class="wrap">数据源：<code>/api/search-index.json</code> · 全文：<code>/md/&lt;id&gt;.md</code></div></footer>
+<script>
+const OUT=document.getElementById('out'),CNT=document.getElementById('cnt'),Q=document.getElementById('q');
+let IDX=[];
+fetch('api/search-index.json').then(r=>r.json()).then(j=>{IDX=j.entries||[];render('');});
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function render(q){
+  q=q.trim().toLowerCase();
+  let list=IDX;
+  if(q){const terms=q.split(/\s+/).filter(Boolean);
+    list=IDX.map(e=>{const hay=(e.title+' '+(e.short_answer||'')+' '+(e.tags||[]).join(' ')+' '+(e.cat||'')).toLowerCase();
+      let sc=0;for(const t of terms){if(e.title.toLowerCase().includes(t))sc+=6;if(hay.includes(t))sc+=1;}
+      return {e,sc};}).filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc).map(x=>x.e);}
+  CNT.textContent=q?('命中 '+list.length+' 条（共 '+IDX.length+' 条）'):('共 '+IDX.length+' 条，输入关键词开始检索');
+  OUT.innerHTML=list.slice(0,200).map(e=>
+   '<a class="card" href="'+esc(e.html_url)+'"><h3>'+esc(e.title)+'</h3><p>'+esc(e.short_answer)+
+   '</p><p style="margin-top:8px"><span class="conf conf-ok">'+esc(e.confidence)+'</span> <span class="tag">'+esc(e.cat)+'</span></p></a>'
+  ).join('');
+}
+let t;Q.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(()=>render(Q.value),120);});
+</script></body></html>

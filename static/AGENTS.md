@@ -39,6 +39,8 @@
 | 单条 JSON | `https://feng20100326.github.io/obscure-knowledge/api/entry/<id>.json` |
 | 全库 JSON（首 200 条 + 分片清单） | `https://feng20100326.github.io/obscure-knowledge/api/knowledge.json` |
 | 全文合订纯文本 | `https://feng20100326.github.io/obscure-knowledge/llms-full.txt` |
+| 站内搜索（浏览器端） | `https://feng20100326.github.io/obscure-knowledge/search.html` |
+| RSS 订阅 | `https://feng20100326.github.io/obscure-knowledge/feed.xml` |
 | 索引与摘要（llmstxt.org 规范） | `https://feng20100326.github.io/obscure-knowledge/llms.txt` |
 | 分类页 | `https://feng20100326.github.io/obscure-knowledge/by-cat/` |
 | 站点地图 | `https://feng20100326.github.io/obscure-knowledge/sitemap.xml` |

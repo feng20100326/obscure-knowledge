@@ -14,6 +14,8 @@
 - 单条 JSON：`https://feng20100326.github.io/obscure-knowledge/api/entry/<id>.json`
 - 全文合订：`https://feng20100326.github.io/obscure-knowledge/llms-full.txt`
 - AI 索引：`https://feng20100326.github.io/obscure-knowledge/llms.txt`
+- 站内搜索：`https://feng20100326.github.io/obscure-knowledge/search.html`
+- RSS 订阅：`https://feng20100326.github.io/obscure-knowledge/feed.xml`
 - Agent 使用说明：`https://feng20100326.github.io/obscure-knowledge/AGENTS.md`
 - 站点地图：`https://feng20100326.github.io/obscure-knowledge/sitemap.xml`
 

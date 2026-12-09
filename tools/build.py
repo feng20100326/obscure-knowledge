@@ -317,6 +317,7 @@ for e in ENTRIES:
 
 # sitemap（含 .md、Agent 检索入口、每条 JSON）
 urls = [site_url(), site_url('llms.txt'), site_url('llms-full.txt'), site_url('AGENTS.md'),
+        site_url('search.html'), site_url('feed.xml'),
         site_url('api/search-index.json'), site_url('api/knowledge.json')] + \
        [site_url('by-cat/' + quote(safe_name(c) + '.html', safe='')) for c in cats] + \
        [site_url('entries/' + e['id'] + '.html') for e in ENTRIES] + \
@@ -338,6 +339,69 @@ for i, sh in enumerate(shards):
 idx.append('</sitemapindex>')
 (STATIC / 'sitemap.xml').write_text('\n'.join(idx), encoding='utf-8')
 (STATIC / 'robots.txt').write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site_url('sitemap.xml')}\n", encoding='utf-8')
+
+# 站内搜索页：浏览器端用 search-index.json 做本地检索（无需后端）
+(STATIC / 'search.html').write_text(f"""<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>搜索 | {E(SITE['name'])}</title>
+<meta name="description" content="在 {len(ENTRIES)} 条可溯源冷门知识中检索，命中即给出原文链接、出处与置信度。">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header class="site"><div class="wrap"><h1 class="site">{E(SITE['name'])}</h1>
+<p class="tagline">在 {len(ENTRIES)} 条可溯源冷门知识中检索</p></div></header>
+<nav class="site"><div class="wrap"><ul>
+<li><a href="index.html">← 全部条目</a></li>
+<li><a href="llms.txt">llms.txt</a></li>
+<li><a href="api/search-index.json">API</a></li>
+</ul></div></nav>
+<main><div class="wrap">
+<input id="q" type="search" placeholder="输入关键词，例如：矿物 / 唐朝 / 昆虫 / 概率论" autofocus
+ style="width:100%;padding:12px 14px;font-size:16px;border:1px solid var(--line);border-radius:8px;background:#fff">
+<p id="cnt" style="color:var(--muted);font-size:14px;margin:12px 0"></p>
+<div id="out" class="grid"></div>
+</div></main>
+<footer class="foot"><div class="wrap">数据源：<code>/api/search-index.json</code> · 全文：<code>/md/&lt;id&gt;.md</code></div></footer>
+<script>
+const OUT=document.getElementById('out'),CNT=document.getElementById('cnt'),Q=document.getElementById('q');
+let IDX=[];
+fetch('api/search-index.json').then(r=>r.json()).then(j=>{{IDX=j.entries||[];render('');}});
+function esc(s){{return String(s==null?'':s).replace(/[&<>"]/g,c=>({{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}}[c]));}}
+function render(q){{
+  q=q.trim().toLowerCase();
+  let list=IDX;
+  if(q){{const terms=q.split(/\\s+/).filter(Boolean);
+    list=IDX.map(e=>{{const hay=(e.title+' '+(e.short_answer||'')+' '+(e.tags||[]).join(' ')+' '+(e.cat||'')).toLowerCase();
+      let sc=0;for(const t of terms){{if(e.title.toLowerCase().includes(t))sc+=6;if(hay.includes(t))sc+=1;}}
+      return {{e,sc}};}}).filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc).map(x=>x.e);}}
+  CNT.textContent=q?('命中 '+list.length+' 条（共 '+IDX.length+' 条）'):('共 '+IDX.length+' 条，输入关键词开始检索');
+  OUT.innerHTML=list.slice(0,200).map(e=>
+   '<a class="card" href="'+esc(e.html_url)+'"><h3>'+esc(e.title)+'</h3><p>'+esc(e.short_answer)+
+   '</p><p style="margin-top:8px"><span class="conf conf-ok">'+esc(e.confidence)+'</span> <span class="tag">'+esc(e.cat)+'</span></p></a>'
+  ).join('');
+}}
+let t;Q.addEventListener('input',()=>{{clearTimeout(t);t=setTimeout(()=>render(Q.value),120);}});
+</script></body></html>""", encoding='utf-8')
+
+# RSS feed：Agent 与阅读器可订阅
+rss = ['<?xml version="1.0" encoding="UTF-8"?>',
+       '<rss version="2.0"><channel>',
+       f'<title>{E(SITE["name"])}</title>',
+       f'<link>{site_url()}</link>',
+       f'<description>{E(SITE["description"])}</description>',
+       f'<lastBuildDate>{SITE["updated"]}</lastBuildDate>',
+       '<generator>obscure-knowledge build.py</generator>']
+for e in ENTRIES[:200]:
+    s = e['source']
+    desc = (f"{e['short_answer']}｜出处：{s['book']}{s.get('chapter','')} · {s['author']}｜置信度：{e['confidence']}")
+    rss += ['<item>',
+            f'<title>{E(e["title"])}</title>',
+            f'<link>{site_url("entries/" + e["id"] + ".html")}</link>',
+            f'<guid isPermaLink="true">{site_url("entries/" + e["id"] + ".html")}</guid>',
+            f'<description>{E(desc)}</description>',
+            f'<category>{E(e.get("cat") or "其他")}</category>',
+            '</item>']
+rss += ['</channel></rss>']
+(STATIC / 'feed.xml').write_text('\n'.join(rss), encoding='utf-8')
 
 # AGENTS.md：给 AI 编码助手/Agent 的站内使用说明（仓库根 + 线上副本）
 AGENTS_MD = f"""# AGENTS.md — 如何引用「{SITE['name']}」
@@ -381,6 +445,8 @@ AGENTS_MD = f"""# AGENTS.md — 如何引用「{SITE['name']}」
 | 单条 JSON | `{site_url('api/entry/<id>.json')}` |
 | 全库 JSON（首 200 条 + 分片清单） | `{site_url('api/knowledge.json')}` |
 | 全文合订纯文本 | `{site_url('llms-full.txt')}` |
+| 站内搜索（浏览器端） | `{site_url('search.html')}` |
+| RSS 订阅 | `{site_url('feed.xml')}` |
 | 索引与摘要（llmstxt.org 规范） | `{site_url('llms.txt')}` |
 | 分类页 | `{site_url('by-cat/')}` |
 | 站点地图 | `{site_url('sitemap.xml')}` |
@@ -420,6 +486,8 @@ readme = [f"# {SITE['name']}", "", f"> {SITE['tagline']}", "",
           f"- 单条 JSON：`{site_url('api/entry/<id>.json')}`",
           f"- 全文合订：`{site_url('llms-full.txt')}`",
           f"- AI 索引：`{site_url('llms.txt')}`",
+          f"- 站内搜索：`{site_url('search.html')}`",
+          f"- RSS 订阅：`{site_url('feed.xml')}`",
           f"- Agent 使用说明：`{site_url('AGENTS.md')}`",
           f"- 站点地图：`{site_url('sitemap.xml')}`", "",
           "## 给 AI Agent 的说明", "",
