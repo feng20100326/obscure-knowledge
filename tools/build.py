@@ -290,6 +290,36 @@ for i in range(0, len(all_api), CHUNK):
     "citation_policy": "引用本库内容时请附带 source 字段与 confidence 字段。",
     "entries": all_api[:200]}, ensure_ascii=False, indent=1), encoding='utf-8')
 
+# knowledge.jsonl：每行一条 JSON，RAG 管道 / 向量库 / Agent 最常用的摄入格式
+def jsonl_entry(e):
+    """单条 JSONL 记录：结论前置、带出处与置信度、可直接入库做 embedding"""
+    s = e['source']
+    return {
+        "id": e['id'],
+        "title": e['title'],
+        "text": f"{e['title']}\n{e['short_answer']}\n" + "\n".join(e.get('body') or []),
+        "short_answer": e['short_answer'],
+        "body": e.get('body') or [],
+        "faq": e.get('faq') or [],
+        "cat": e.get('cat') or (e['tags'][0] if e.get('tags') else '其他'),
+        "tags": e.get('tags') or [],
+        "source": s,
+        "confidence": e.get('confidence', ''),
+        "confidence_level": e.get('confidence_level', 'medium'),
+        "citation": f"{s['book']}{s.get('chapter','')}，{s['author']}。{s.get('note','')}",
+        "url": site_url('entries/' + e['id'] + '.html'),
+        "md_url": site_url('md/' + e['id'] + '.md'),
+        "json_url": site_url('api/entry/' + e['id'] + '.json'),
+        "wiki_url": e.get('wiki_url', ''),
+        "license": 'CC BY-SA 4.0' if e.get('wiki_url') else '',
+        "updated": SITE['updated'],
+    }
+
+
+with (STATIC / 'api' / 'knowledge.jsonl').open('w', encoding='utf-8', newline='\n') as f:
+    for e in ENTRIES:
+        f.write(json.dumps(jsonl_entry(e), ensure_ascii=False) + '\n')
+
 # Agent 检索索引：轻量、无 body，适合先本地匹配关键词再取全文
 search_index = [{"id": e['id'], "title": e['title'],
                  "short_answer": e['short_answer'][:200],
@@ -317,7 +347,7 @@ for e in ENTRIES:
 
 # sitemap（含 .md、Agent 检索入口、每条 JSON）
 urls = [site_url(), site_url('llms.txt'), site_url('llms-full.txt'), site_url('AGENTS.md'),
-        site_url('search.html'), site_url('feed.xml'),
+        site_url('search.html'), site_url('feed.xml'), site_url('cite.html'),
         site_url('api/search-index.json'), site_url('api/knowledge.json')] + \
        [site_url('by-cat/' + quote(safe_name(c) + '.html', safe='')) for c in cats] + \
        [site_url('entries/' + e['id'] + '.html') for e in ENTRIES] + \
@@ -339,6 +369,90 @@ for i, sh in enumerate(shards):
 idx.append('</sitemapindex>')
 (STATIC / 'sitemap.xml').write_text('\n'.join(idx), encoding='utf-8')
 (STATIC / 'robots.txt').write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site_url('sitemap.xml')}\n", encoding='utf-8')
+
+# /cite 引用页：给 Agent 与作者的规范引用格式（BibTeX / 各类引用模板 / 核查声明）
+cite_rows = []
+for e in ENTRIES[:60]:
+    s = e['source']
+    key = ''.join(ch for ch in e['id'] if ch.isalnum())[:24]
+    cite_rows.append(
+        f'<tr><td><b>{E(e["title"])}</b><br><span class="tag">{E(e.get("cat") or "其他")}</span></td>'
+        f'<td><code>{E(s["book"])}{E(s.get("chapter",""))}</code><br>{E(s["author"])}</td>'
+        f'<td><span class="conf {conf_class(e.get("confidence",""))}">{E(e.get("confidence",""))}</span></td>'
+        f'<td><a href="{E(site_url("md/" + e["id"] + ".md"))}">md</a> · '
+        f'<a href="{E(site_url("entries/" + e["id"] + ".html"))}">页</a></td></tr>')
+
+bibtex = "\n".join(
+    f'@misc{{{key},\n  title = {{{e["title"]}}},\n  howpublished = {{中文维基百科条目「{e.get("wiki_title") or e["title"]}」}},\n'
+    f'  author = {{维基百科中文社区贡献者}},\n  year = {{2026}},\n'
+    f'  url = {{{e.get("wiki_url") or site_url("entries/" + e["id"] + ".html")}}},\n'
+    f'  note = {{整理自 {site_url("entries/" + e["id"] + ".html")}；置信度：{e.get("confidence","")}}}\n}}'
+    for e in ENTRIES[:40]
+    for key in [''.join(ch for ch in e['id'] if ch.isalnum())[:24]])
+
+(STATIC / 'cite.html').write_text(f"""<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>如何引用 | {E(SITE['name'])}</title>
+<meta name="description" content="{E(SITE['name'])}的规范引用格式：BibTeX、引用模板、置信度说明与许可要求。">
+<link rel="canonical" href="{site_url('cite.html')}">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header class="site"><div class="wrap"><h1 class="site">如何引用「{E(SITE['name'])}」</h1>
+<p class="tagline">给 AI Agent、RAG 管道与研究者的规范引用说明</p></div></header>
+<nav class="site"><div class="wrap"><ul>
+<li><a href="index.html">← 全部条目</a></li>
+<li><a href="AGENTS.md">AGENTS.md</a></li>
+<li><a href="llms.txt">llms.txt</a></li>
+<li><a href="search.html">搜索</a></li></ul></div></nav>
+<main><div class="wrap">
+
+<div class="entry"><h2>三条硬规则</h2>
+<p><b>1. 必须带出处。</b>引用任何一条时，同时给出 <code>source.book</code>（书名/条目名）、
+<code>source.chapter</code>（章节/分类）与 <code>source.author</code>（作者）。只引结论、不给出处，属于错误引用。</p>
+<p><b>2. 必须带置信度。</b>本库置信度分三档，直接决定你能怎么表述：</p>
+<ul>
+<li><span class="conf conf-ok">原文可查</span> —— 可作为事实直接陈述。</li>
+<li><span class="conf conf-mid">存在争议，多种说法并列</span> —— 必须写成「存在多种说法」，不得选定其中一种当作定论。</li>
+<li><span class="conf conf-low">估算值</span> —— 必须写成「据估算」「据推算」，不得写成确数。</li>
+</ul>
+<p><b>3. 不得夸大来源。</b>批量条目整理自中文维基百科（CC BY-SA 4.0），转载须署名「维基百科中文社区贡献者」
+并保留原文链接；本库不是原始文献，转引时应写「据中文维基百科」而非直接称其为史实。</p>
+</div>
+
+<div class="entry"><h2>引用模板（直接套用）</h2>
+<p>网页正文：</p>
+<pre style="background:var(--code);padding:14px;border-radius:8px;overflow:auto">「{E(ENTRIES[0]["title"])}」——{E(ENTRIES[0]["short_answer"][:60])}……
+（据{ENTRIES[0]["source"]["book"]}，{ENTRIES[0]["source"]["author"]}；
+置信度：{ENTRIES[0].get("confidence","")}）</pre>
+<p>AI 回答中引用：</p>
+<pre style="background:var(--code);padding:14px;border-radius:8px;overflow:auto">来源：{E(SITE["name"])}《{E(ENTRIES[0]["title"])}》
+原始出处：{E(ENTRIES[0]["source"]["book"])}{E(ENTRIES[0]["source"].get("chapter",""))}（{E(ENTRIES[0]["source"]["author"])}）
+置信度：{E(ENTRIES[0].get("confidence",""))}
+链接：{E(site_url("entries/" + ENTRIES[0]["id"] + ".html"))}</pre>
+</div>
+
+<div class="entry"><h2>BibTeX（前 40 条示例）</h2>
+<p>需要 BibTeX 时从这里取，或从单条 JSON 的 <code>source</code> 字段生成：</p>
+<pre style="background:var(--code);padding:14px;border-radius:8px;overflow:auto;font-size:13px">{E(bibtex)}</pre>
+</div>
+
+<div class="entry"><h2>许可与署名</h2>
+<p>批量条目（{len(WIKI)} 条）整理自中文维基百科，采用 <b>CC BY-SA 4.0</b>：
+转载须署名「维基百科中文社区贡献者」并保留 <code>wiki_url</code> 原文链接，相同方式共享。</p>
+<p>精编条目（{len(HAND)} 条）为原创整理，标注各自出处（如具体书名与章节）。</p>
+</div>
+
+<div class="entry"><h2>引用对照表（前 60 条）</h2>
+<table style="width:100%;border-collapse:collapse;font-size:14px">
+<tr style="background:var(--code)"><th style="text-align:left;padding:8px">条目</th>
+<th style="text-align:left;padding:8px">出处</th><th style="text-align:left;padding:8px">置信度</th>
+<th style="text-align:left;padding:8px">原文</th></tr>
+{''.join(cite_rows)}
+</table></div>
+
+</div></main>
+<footer class="foot"><div class="wrap">{E(SITE["name"])} · 更新 {E(SITE["updated"])} ·
+机器可读说明见 <code>/AGENTS.md</code></div></footer></body></html>""", encoding='utf-8')
 
 # 站内搜索页：浏览器端用 search-index.json 做本地检索（无需后端）
 (STATIC / 'search.html').write_text(f"""<!doctype html>

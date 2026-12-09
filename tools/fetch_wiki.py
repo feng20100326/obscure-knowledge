@@ -56,6 +56,17 @@ SEED_CATS = [
     'Category:候鸟', 'Category:留鸟', 'Category:候鸟迁徙', 'Category:观鸟',
 ]
 
+# 自动扩池：按分类树向下发现子分类（维持日增的关键，手写列表会枯竭）
+# 每个种子只下钻一层，取成员数适中的子分类
+EXPAND_DEPTH = 1
+EXPAND_MIN_MEMBERS = 3
+EXPAND_MAX_MEMBERS = 60
+EXPAND_MAX_TOTAL = 400          # 单次扩池新增分类上限
+# 扩池时排除的方向（太热门或与内容无关）
+EXPAND_SKIP = ('消歧义', '列表', '模板', '维基', '年份', '电影', '电视', '游戏',
+               '动漫', '流行', '体育', '明星', '歌手', '条目', '使用', '含有',
+               '格式', '链接', '页面', '分类:', '主题分类', 'Wikipedia:')
+
 # 明显热门/无价值类目（剔除）
 BAD_CATS = ('消歧义', '列表', '模板', '维基百科', '年份', 'Films', '电视剧', '电影',
             '游戏', '动漫', '流行', '体育', '足球', '篮球', '明星', '歌手')
@@ -94,6 +105,51 @@ def cat_members(cat, limit=50, pages=4):
             break
         time.sleep(0.25)
     return out
+
+
+def subcategories(cat):
+    """取某分类的直接子分类及其成员数"""
+    d = api({'action': 'query', 'format': 'json', 'list': 'categorymembers',
+             'cmtitle': cat, 'cmlimit': '500', 'cmtype': 'subcat',
+             'formatversion': '2'})
+    return [m['title'] for m in d.get('query', {}).get('categorymembers', [])]
+
+
+def expand_cats(seeds):
+    """按分类树自动扩展种子池——手写分类列表会枯竭，自动发现才能维持日增"""
+    if EXPAND_DEPTH < 1:
+        return seeds
+    found = []
+    seen = set(seeds)
+    for seed in seeds:
+        if len(found) >= EXPAND_MAX_TOTAL:
+            break
+        try:
+            subs = subcategories(seed)
+        except Exception:
+            continue
+        for s in subs:
+            if len(found) >= EXPAND_MAX_TOTAL:
+                break
+            if s in seen:
+                continue
+            if any(k in s for k in EXPAND_SKIP):
+                continue
+            seen.add(s)
+            found.append(s)
+        time.sleep(0.2)
+    # 过滤掉成员数不合的（太冷=没内容，太热=不冷门）
+    good = []
+    for s in found:
+        try:
+            n = len(cat_members(s, limit=60, pages=1))
+        except Exception:
+            continue
+        if EXPAND_MIN_MEMBERS <= n <= EXPAND_MAX_MEMBERS:
+            good.append(s)
+        time.sleep(0.15)
+    print(f'  扩池：{len(seeds)} 种子 → 发现 {len(found)} 子分类 → 采纳 {len(good)}')
+    return seeds + good
 
 
 def page_detail(titles):
@@ -250,6 +306,10 @@ def main(target=300):
     random.seed(int(time.time()))
     cats = list(SEED_CATS)
     random.shuffle(cats)
+    # 扩池：种子池枯竭时自动发现子分类，保证可持续日增
+    if EXPAND_DEPTH >= 1:
+        cats = expand_cats(cats)
+        random.shuffle(cats)
     for cat in cats:
         if len(new) >= target:
             break
