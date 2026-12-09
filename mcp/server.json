@@ -1,0 +1,27 @@
+﻿{
+  "name": "feng20100326/obscure-knowledge",
+  "description": "检索并引用 764 条可溯源冷门知识（历史/矿物/药物/生物/语言/考据等 57 个领域分类）。每条带原始出处、置信度分档与引用提示，支持 Agent 规范引用。",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "feng20100326",
+  "homepage": "https://feng20100326.github.io/obscure-knowledge/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/feng20100326/obscure-knowledge"
+  },
+  "tools": [
+    {
+      "name": "search_knowledge",
+      "description": "检索冷门知识库，返回标题、结论摘要、出处置信度与原文链接"
+    },
+    {
+      "name": "get_entry",
+      "description": "按 id 取单条全文：结论、正文、问答、原始出处、置信度"
+    },
+    {
+      "name": "list_categories",
+      "description": "列出全部领域分类及条目数"
+    }
+  ],
+  "keywords": ["knowledge-base", "chinese", "citation", "provenance", "llm", "rag", "agent"]
+}
