@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ac16b68276",
+  "title": "外觀數列",
+  "short_answer": "外觀數列（Look-and-say sequence），又被稱為莫里斯數列（Morris number sequence）、螞蟻數列，其第n項描述了第n-1項的數字分布。它以1開始：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「外觀數列」",
+   "chapter": "整数数列",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%96%E8%A7%80%E6%95%B8%E5%88%97"
+  },
+  "tags": [
+   "整数数列",
+   "數字相關的數列"
+  ],
+  "body": [
+   "外觀數列（Look-and-say sequence），又被稱為莫里斯數列（Morris number sequence）、螞蟻數列，其第n項描述了第n-1項的數字分布。它以1開始：",
+   "一、1：讀作「1個1」，即11",
+   "二、11：讀作「2個1」，即21",
+   "三、21：讀作「1個2、1個1」，即1211",
+   "四、1211：讀作「1個1、1個2、2個1」，即111221",
+   "五、111221：讀作「3個1、2個2、1個1」，即312211"
+  ],
+  "faq": [
+   {
+    "q": "外觀數列是什么？",
+    "a": "外觀數列（Look-and-say sequence），又被稱為莫里斯數列（Morris number sequence）、螞蟻數列，其第n項描述了第n-1項的數字分布。它以1開始：（本条依据中文维基百科「外觀數列」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "外觀數列有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：一、1：讀作「1個1」，即11 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%96%E8%A7%80%E6%95%B8%E5%88%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac16b68276.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ac16b68276.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A4%96%E8%A7%80%E6%95%B8%E5%88%97"
+ }
+}

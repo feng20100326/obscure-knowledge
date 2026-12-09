@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a5de7dbbe5",
+  "title": "偏頭痛",
+  "short_answer": "偏头痛（英語：migraine）是一种反复发生并伴有多种神经系统表现的神经系统疾病。偏头痛的症状不限于偏于一侧的头痛，其表现为单侧或双侧搏动性头痛，并常伴有恶心、呕吐、畏声、畏光，且活动后加重，安静休息时较可缓解，一般持续4～72h。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「偏頭痛」",
+   "chapter": "症狀",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%81%8F%E9%A0%AD%E7%97%9B"
+  },
+  "tags": [
+   "優良條目",
+   "症狀",
+   "神經系統疾病"
+  ],
+  "body": [
+   "偏头痛（英語：migraine）是一种反复发生并伴有多种神经系统表现的神经系统疾病。偏头痛的症状不限于偏于一侧的头痛，其表现为单侧或双侧搏动性头痛，并常伴有恶心、呕吐、畏声、畏光，且活动后加重，安静休息时较可缓解，一般持续4～72h。",
+   "术语 migraine 源于古希腊语ἡμικρανία（hēmikranía），义为“头部一侧的疼痛”，词根 ἡμι- （hemi-），义为“一半”，κρανίον（kranion），义为“颅骨”。"
+  ],
+  "faq": [
+   {
+    "q": "偏頭痛是什么？",
+    "a": "偏头痛（英語：migraine）是一种反复发生并伴有多种神经系统表现的神经系统疾病。偏头痛的症状不限于偏于一侧的头痛，其表现为单侧或双侧搏动性头痛，并常伴有恶心、呕吐、畏声、畏光，且活动后加重，安静休息时较可缓解，一般持续4～72h。（本条依据中文维基百科「偏頭痛」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "偏頭痛有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：术语 migraine 源于古希腊语ἡμικρανία（hēmikranía），义为“头部一侧的疼痛”，词根 ἡμι- （hemi-），义为“一半”，κρανίον（kranion），义为“颅骨”。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%81%8F%E9%A0%AD%E7%97%9B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5de7dbbe5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a5de7dbbe5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%81%8F%E9%A0%AD%E7%97%9B"
+ }
+}

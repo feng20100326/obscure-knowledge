@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a6b0142b3c",
+  "title": "分生组织",
+  "short_answer": "分生组织（meristem）指植物中具有细胞分裂与细胞分化能力的组织；分生组织细胞（meristematic cell）本身未分化、体积小且排列紧密，有着相对较大的细胞核，没有或者薄细胞壁，胞内被原生质充分填充。分生组织常见于植物的根尖生长点、茎顶生长点、茎内形成层。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「分生组织」",
+   "chapter": "植物解剖學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%88%86%E7%94%9F%E7%BB%84%E7%BB%87"
+  },
+  "tags": [
+   "植物生理學",
+   "植物解剖學"
+  ],
+  "body": [
+   "分生组织（meristem）指植物中具有细胞分裂与细胞分化能力的组织；分生组织细胞（meristematic cell）本身未分化、体积小且排列紧密，有着相对较大的细胞核，没有或者薄细胞壁，胞内被原生质充分填充。分生组织常见于植物的根尖生长点、茎顶生长点、茎内形成层。",
+   "分生组织是植物中有特色的一個组织。植物在理论上有着潜在的永生能力，原因是其分生组织具有全潛能性。在这个意义上，分生细胞经常与动物中的干细胞进行比较，其具有类似的行为和功能。",
+   "分生组织按“来源”分类，可划分为原分生组织（urmeristem），初生分生组织（primary meristem）和次生分生组织（secondary meristem）；按“位置”划分则有顶端分生组织（apical meristem），居间分生组织（intercalary meristem），侧生分生组织（lateral meristem）和拟分生组织（meristemoid）。"
+  ],
+  "faq": [
+   {
+    "q": "分生组织是什么？",
+    "a": "分生组织（meristem）指植物中具有细胞分裂与细胞分化能力的组织；分生组织细胞（meristematic cell）本身未分化、体积小且排列紧密，有着相对较大的细胞核，没有或者薄细胞壁，胞内被原生质充分填充。分生组织常见于植物的根尖生长点、茎顶生长点、茎内形成层。（本条依据中文维基百科「分生组织」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "分生组织有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：分生组织是植物中有特色的一個组织。植物在理论上有着潜在的永生能力，原因是其分生组织具有全潛能性。在这个意义上，分生细胞经常与动物中的干细胞进行比较，其具有类似的行为和功能。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%88%86%E7%94%9F%E7%BB%84%E7%BB%87"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6b0142b3c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a6b0142b3c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%88%86%E7%94%9F%E7%BB%84%E7%BB%87"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7a6c6aba40",
+  "title": "二次型",
+  "short_answer": "在数学中，二次型（Quadratic form）是关于一些变量的二次齐次多项式。例如",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「二次型」",
+   "chapter": "数论中的平方",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%AC%A1%E5%9E%8B"
+  },
+  "tags": [
+   "二次型",
+   "实代数几何",
+   "数论中的平方",
+   "線性代數"
+  ],
+  "body": [
+   "在数学中，二次型（Quadratic form）是关于一些变量的二次齐次多项式。例如",
+   "4x2+2xy−3y2",
+   "是关于变量x和y的二次型。其系数通常属于一个确定的域，K，例如实数或者复数。人们通常称之为：“在K上的二次型。”在 K=ℝ时，且仅当所有的变量都为零时该二次型才为零时，则称该二次型为确定双线性形式，否則称之为迷向二次型。",
+   "二次型在许多数学分支，包括在数论、线性代数、群论（正交群）、微分几何(黎曼测度)、微分拓扑(intersection forms of four-manifolds)和李代数(基灵型)中，占有核心地位。",
+   "请勿将二次型与二次方程混淆。二次型是更广义的齐次多项式的特例。"
+  ],
+  "faq": [
+   {
+    "q": "二次型是什么？",
+    "a": "在数学中，二次型（Quadratic form）是关于一些变量的二次齐次多项式。例如（本条依据中文维基百科「二次型」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "二次型有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：4x2+2xy−3y2 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%AC%A1%E5%9E%8B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a6c6aba40.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7a6c6aba40.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%AC%A1%E5%9E%8B"
+ }
+}

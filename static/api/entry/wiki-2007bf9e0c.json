@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2007bf9e0c",
+  "title": "牡丹组",
+  "short_answer": "芍药属牡丹组（学名：Paeonia sect. Moutan）虎耳草目芍药科芍药属的一组，本组为芍药属的木本类群，为中国特有。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「牡丹组」",
+   "chapter": "園藝植物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%89%A1%E4%B8%B9%E7%BB%84"
+  },
+  "tags": [
+   "園藝植物",
+   "芍药属"
+  ],
+  "body": [
+   "芍药属牡丹组（学名：Paeonia sect. Moutan）虎耳草目芍药科芍药属的一组，本组为芍药属的木本类群，为中国特有。",
+   "芍药属牡丹组目前一般分为肉质花盘亚组（Delavayana）和革质花盘亚组（Vaginatae）：",
+   "本组中除卵叶牡丹和紫斑牡丹属于中国国家一级保护野生植物，其余所有种均属于国家二级保护野生植物。一般常见的观赏植物牡丹（Paeonia × suffruticosa）属于栽培种，不列入国家重点保护野生植物名录。"
+  ],
+  "faq": [
+   {
+    "q": "牡丹组是什么？",
+    "a": "芍药属牡丹组（学名：Paeonia sect. Moutan）虎耳草目芍药科芍药属的一组，本组为芍药属的木本类群，为中国特有。（本条依据中文维基百科「牡丹组」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "牡丹组有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：芍药属牡丹组目前一般分为肉质花盘亚组（Delavayana）和革质花盘亚组（Vaginatae）： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%89%A1%E4%B8%B9%E7%BB%84"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2007bf9e0c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2007bf9e0c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%89%A1%E4%B8%B9%E7%BB%84"
+ }
+}

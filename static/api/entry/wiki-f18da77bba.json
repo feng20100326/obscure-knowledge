@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f18da77bba",
+  "title": "内乘",
+  "short_answer": "在数学中，内乘（英語：interior product，或译内插積、內縮積）是光滑流形上的微分形式外代数上一个次数为 −1 导子，定义为微分形式与一个向量场的缩并。从而如果 X 是流形 M 上一个向量场，那么",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「内乘」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%86%85%E4%B9%98"
+  },
+  "tags": [
+   "全部小作品",
+   "多重线性代数",
+   "微分形式",
+   "數學小作品"
+  ],
+  "body": [
+   "在数学中，内乘（英語：interior product，或译内插積、內縮積）是光滑流形上的微分形式外代数上一个次数为 −1 导子，定义为微分形式与一个向量场的缩并。从而如果 X 是流形 M 上一个向量场，那么",
+   "ιX:Ωp(M)→Ωp−1(M)",
+   "是将一个 p-形式 ω 映为 (p−1)-形式 iXω，由性质",
+   "(ιXω)(X1,…,Xp−1)=ω(X,X1,…,Xp−1)",
+   "所定义，对任何向量场 X1,..., Xp−1。本质上来说，内乘可以定义在向量空间与外代数上，即只与流形的一点有关。",
+   "内乘也称为内乘法（interior 或 inner multiplication），或内导数（inner derivative 或 derivation）。"
+  ],
+  "faq": [
+   {
+    "q": "内乘是什么？",
+    "a": "在数学中，内乘（英語：interior product，或译内插積、內縮積）是光滑流形上的微分形式外代数上一个次数为 −1 导子，定义为微分形式与一个向量场的缩并。从而如果 X 是流形 M 上一个向量场，那么（本条依据中文维基百科「内乘」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "内乘有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：ιX:Ωp(M)→Ωp−1(M) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%86%85%E4%B9%98"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f18da77bba.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f18da77bba.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%86%85%E4%B9%98"
+ }
+}

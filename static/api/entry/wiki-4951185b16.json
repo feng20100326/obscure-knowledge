@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4951185b16",
+  "title": "可羅薩里過剩數",
+  "short_answer": "可羅薩里過剩數（Colossally superabundant number，有時會簡稱CA）是指一正整數n，存在一正數ε，使得對於所有正整數m，下式恆成立：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「可羅薩里過剩數」",
+   "chapter": "整数数列",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%AF%E7%BE%85%E8%96%A9%E9%87%8C%E9%81%8E%E5%89%A9%E6%95%B8"
+  },
+  "tags": [
+   "整数数列",
+   "除數函數"
+  ],
+  "body": [
+   "可羅薩里過剩數（Colossally superabundant number，有時會簡稱CA）是指一正整數n，存在一正數ε，使得對於所有正整數m，下式恆成立：",
+   "σ(m)m1+ε<σ(n)n1+ε",
+   "其中σ為除數函數，是所有正因數（包括本身）的和。",
+   "頭幾個超過剩數為：",
+   "2, 6, 12, 60, 120, 360, 2520, 5040... （OEIS數列A004490）",
+   "所有的可羅薩里過剩數都是超過剩數，但有些整數是超過剩數，而不是可羅薩里過剩數。"
+  ],
+  "faq": [
+   {
+    "q": "可羅薩里過剩數是什么？",
+    "a": "可羅薩里過剩數（Colossally superabundant number，有時會簡稱CA）是指一正整數n，存在一正數ε，使得對於所有正整數m，下式恆成立：（本条依据中文维基百科「可羅薩里過剩數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "可羅薩里過剩數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：σ(m)m1+ε<σ(n)n1+ε 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%AF%E7%BE%85%E8%96%A9%E9%87%8C%E9%81%8E%E5%89%A9%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4951185b16.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4951185b16.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%AF%E7%BE%85%E8%96%A9%E9%87%8C%E9%81%8E%E5%89%A9%E6%95%B8"
+ }
+}

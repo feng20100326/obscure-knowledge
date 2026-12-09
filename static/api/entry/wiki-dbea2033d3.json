@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-dbea2033d3",
+  "title": "狄利克雷逼近定理",
+  "short_answer": "狄利克雷逼近定理（英語：Dirichlet's approximation theorem）是数论中关于丢番图逼近的一个定理。该定理可表述为：对于任意实数α和N （1≤N），都存在整数p和q，满足1≤q≤N以及",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「狄利克雷逼近定理」",
+   "chapter": "数论定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%8B%84%E5%88%A9%E5%85%8B%E9%9B%B7%E9%80%BC%E8%BF%91%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "丢番图逼近",
+   "数论定理"
+  ],
+  "body": [
+   "狄利克雷逼近定理（英語：Dirichlet's approximation theorem）是数论中关于丢番图逼近的一个定理。该定理可表述为：对于任意实数α和N （1≤N），都存在整数p和q，满足1≤q≤N以及",
+   "|qα−p|≤1[N]+1<1N.",
+   "其中[N]表示N的整数部分。这是丢番图逼近的一个重要结果，表明任意实数都存在一系列良好的有理近似：事实上，该定理的一个直接结果是对于给定的无理数α，存在无穷多个整数p和q满足不等式",
+   "|α−pq|<1q2.",
+   "狄利克雷逼近定理可由鸽笼原理证明。"
+  ],
+  "faq": [
+   {
+    "q": "狄利克雷逼近定理是什么？",
+    "a": "狄利克雷逼近定理（英語：Dirichlet's approximation theorem）是数论中关于丢番图逼近的一个定理。该定理可表述为：对于任意实数α和N （1≤N），都存在整数p和q，满足1≤q≤N以及（本条依据中文维基百科「狄利克雷逼近定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "狄利克雷逼近定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：|qα−p|≤1[N]+1<1N. 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%8B%84%E5%88%A9%E5%85%8B%E9%9B%B7%E9%80%BC%E8%BF%91%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbea2033d3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-dbea2033d3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%8B%84%E5%88%A9%E5%85%8B%E9%9B%B7%E9%80%BC%E8%BF%91%E5%AE%9A%E7%90%86"
+ }
+}

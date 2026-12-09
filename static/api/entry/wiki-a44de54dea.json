@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a44de54dea",
+  "title": "EKG數列",
+  "short_answer": "EKG數列是這樣定義的：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「EKG數列」",
+   "chapter": "整数数列",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/EKG%E6%95%B8%E5%88%97"
+  },
+  "tags": [
+   "整数数列"
+  ],
+  "body": [
+   "EKG數列是這樣定義的：",
+   "a1=1,a2=2, 對於n≥3，an是跟an−1不互質的正整數之中最小而又未曾出現在數列中的一個。例如3跟2互質，所以不可能是a3，之後的4跟2不互質，所以它便是a3。",
+   "它首幾項是1, 2, 4, 6, 3, 9, 12, 8, 10, 5, 15, 18, 14, 7, 21 ...（OEIS:A064413）",
+   "每個正整數都會在這個數列出現；每個質數都會由小到大順序出現。",
+   "因為這個數列的圖從細部看就像心電圖一般，所以便以心電圖的縮寫EKG命名。",
+   "關於它的猜想有："
+  ],
+  "faq": [
+   {
+    "q": "EKG數列是什么？",
+    "a": "EKG數列是這樣定義的：（本条依据中文维基百科「EKG數列」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "EKG數列有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：a1=1,a2=2, 對於n≥3，an是跟an−1不互質的正整數之中最小而又未曾出現在數列中的一個。例如3跟2互質，所以不可能是a3，之後的4跟2不互質，所以它便是a3。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/EKG%E6%95%B8%E5%88%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a44de54dea.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a44de54dea.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/EKG%E6%95%B8%E5%88%97"
+ }
+}

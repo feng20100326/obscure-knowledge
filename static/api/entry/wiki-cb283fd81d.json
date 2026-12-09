@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cb283fd81d",
+  "title": "膨大弯颈霉",
+  "short_answer": "膨大彎頸霉（Tolypocladium inflatum），是一種無性子囊菌，最初分離自挪威的土壤，在一定的條件下能產生免疫抑制劑环孢素。其性世代是寄生在金龜子身上，在金龜子死後形成子囊果，在無性世代是生長在土壤的白色真菌。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「膨大弯颈霉」",
+   "chapter": "寄生真菌",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%86%A8%E5%A4%A7%E5%BC%AF%E9%A2%88%E9%9C%89"
+  },
+  "tags": [
+   "1916年描述的真菌",
+   "寄生真菌",
+   "欧洲真菌",
+   "线虫草科"
+  ],
+  "body": [
+   "膨大彎頸霉（Tolypocladium inflatum），是一種無性子囊菌，最初分離自挪威的土壤，在一定的條件下能產生免疫抑制劑环孢素。其性世代是寄生在金龜子身上，在金龜子死後形成子囊果，在無性世代是生長在土壤的白色真菌。",
+   "由於顯微形態的相似性，最初研究人員認為其是會產生環孢素的木霉菌屬真菌，因此將它命名為多孔木霉（Trichoderma polysporum）。後來甘姆斯等人認為它是一個新屬，以它的外形取名為膨大彎頸霉（Tolypocladium inflatum）。1971年，奧利地真菌學家瓦爾特·加姆斯發現一種真菌並取名為鉤狀木霉菌（Pachybasium niveum）。1983年，約翰·比賽特在研究時發現鉤狀木霉菌（Pachybasium niveum）其實就是膨大彎頸霉。依據《國際植物命名法規》，較早出現的命名有優先權，因此將這兩個名字合併改為雪白彎頸霉（Tolypocladium niveum）。然而這種真菌在醫藥工業有很大的經濟價值，醫藥公司早就大量使用膨大彎頸霉生產的環孢素A，膨大彎頸霉的稱呼早就被廣泛使用，成為最常用的名字。",
+   "1996年，凱蒂·霍琪和她的同事確認膨大彎頸霉其實是有性世代的，性世代形態與無性世代不同，性世代形態取名為短柄鹿虫草（Elaphocordyceps subsessilis）。由於2011年《國際植物命名法規》新增了「一種真菌，一個名字」的規定，不同形態不能使用不同名字，故此短柄鹿虫草之後也成為膨大彎頸霉的別名。"
+  ],
+  "faq": [
+   {
+    "q": "膨大弯颈霉是什么？",
+    "a": "膨大彎頸霉（Tolypocladium inflatum），是一種無性子囊菌，最初分離自挪威的土壤，在一定的條件下能產生免疫抑制劑环孢素。其性世代是寄生在金龜子身上，在金龜子死後形成子囊果，在無性世代是生長在土壤的白色真菌。（本条依据中文维基百科「膨大弯颈霉」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "膨大弯颈霉有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：由於顯微形態的相似性，最初研究人員認為其是會產生環孢素的木霉菌屬真菌，因此將它命名為多孔木霉（Trichoderma polysporum）。後來甘姆斯等人認為它是一個新屬，以它的外形取名為膨大彎頸霉（Tolypocladium inflatum）。1971年，奧利地真菌學家瓦爾特·加姆斯發現一種真菌並取名為鉤狀木霉菌（Pachybasium niveum） 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%86%A8%E5%A4%A7%E5%BC%AF%E9%A2%88%E9%9C%89"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb283fd81d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cb283fd81d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%86%A8%E5%A4%A7%E5%BC%AF%E9%A2%88%E9%9C%89"
+ }
+}

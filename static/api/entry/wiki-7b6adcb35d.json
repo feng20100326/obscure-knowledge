@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7b6adcb35d",
+  "title": "巨大血小板綜合症",
+  "short_answer": "巨大血小板症候群（英語：giant platelet syndrome），又称为伯纳德－苏里尔症候群（Bernard–Soulier syndrome），是一种罕见的血小板异常性疾病，为常染色体隐性遗传。发病率仅百万分之一，大多源于近亲结婚。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「巨大血小板綜合症」",
+   "chapter": "人名疾病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B7%A8%E5%A4%A7%E8%A1%80%E5%B0%8F%E6%9D%BF%E7%B6%9C%E5%90%88%E7%97%87"
+  },
+  "tags": [
+   "人名疾病",
+   "凝血病",
+   "常染色体隐性遗传疾病",
+   "症候群"
+  ],
+  "body": [
+   "巨大血小板症候群（英語：giant platelet syndrome），又称为伯纳德－苏里尔症候群（Bernard–Soulier syndrome），是一种罕见的血小板异常性疾病，为常染色体隐性遗传。发病率仅百万分之一，大多源于近亲结婚。",
+   "患者的血小板膜糖蛋白Ib（GpIb）缺乏使其黏附功能降低，血小板计数轻度或中度减少，伴随有巨大血小板，出血时间延长。出生后数天便可发病，症状包括皮肤紫癜、淤斑、鼻出血，严重的则有内脏出血、关节出血等。不同患者或同一患者在不同时期的出血严重程度有很大差异，可随年龄增长而减轻。",
+   "该病除对症治疗及输血小板外，没有特殊疗法。"
+  ],
+  "faq": [
+   {
+    "q": "巨大血小板綜合症是什么？",
+    "a": "巨大血小板症候群（英語：giant platelet syndrome），又称为伯纳德－苏里尔症候群（Bernard–Soulier syndrome），是一种罕见的血小板异常性疾病，为常染色体隐性遗传。发病率仅百万分之一，大多源于近亲结婚。（本条依据中文维基百科「巨大血小板綜合症」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "巨大血小板綜合症有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：患者的血小板膜糖蛋白Ib（GpIb）缺乏使其黏附功能降低，血小板计数轻度或中度减少，伴随有巨大血小板，出血时间延长。出生后数天便可发病，症状包括皮肤紫癜、淤斑、鼻出血，严重的则有内脏出血、关节出血等。不同患者或同一患者在不同时期的出血严重程度有很大差异，可随年龄增长而减轻。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B7%A8%E5%A4%A7%E8%A1%80%E5%B0%8F%E6%9D%BF%E7%B6%9C%E5%90%88%E7%97%87"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b6adcb35d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7b6adcb35d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B7%A8%E5%A4%A7%E8%A1%80%E5%B0%8F%E6%9D%BF%E7%B6%9C%E5%90%88%E7%97%87"
+ }
+}

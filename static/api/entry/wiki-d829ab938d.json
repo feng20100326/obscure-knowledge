@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d829ab938d",
+  "title": "连分数",
+  "short_answer": "在數學中，連分數或繁分數即如下表達：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「连分数」",
+   "chapter": "連分數",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%BF%9E%E5%88%86%E6%95%B0"
+  },
+  "tags": [
+   "分數",
+   "数论",
+   "計算機算術",
+   "連分數"
+  ],
+  "body": [
+   "在數學中，連分數或繁分數即如下表達：",
+   "x=a0+1a1+1a2+1a3+1⋱",
+   "這裡的a0是某個整數，而所有其他的數an都是正整數，可依樣定義出更長的表達式。如果部分分子（partial numerator）和部分分母（partial denominator）允許假定任意的值，在某些上下文中可以包含函數，則最終的表達式是廣義連分數。在需要把上述標準形式與廣義連分數相區別的時候，可稱它為簡單或正規連分數，或稱為是規範形式的。"
+  ],
+  "faq": [
+   {
+    "q": "连分数是什么？",
+    "a": "在數學中，連分數或繁分數即如下表達：（本条依据中文维基百科「连分数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "连分数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：x=a0+1a1+1a2+1a3+1⋱ 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%BF%9E%E5%88%86%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d829ab938d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d829ab938d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%BF%9E%E5%88%86%E6%95%B0"
+ }
+}

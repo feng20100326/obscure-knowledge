@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b5b4e76fc5",
+  "title": "雄黃/青黛",
+  "short_answer": "雄黃/青黛（Realgar/Indigo naturalis，RIF）又名复方黄黛，用于治疗急性早幼粒细胞白血病的口服药物。效果与三氧化二砷相似。常与全反式维甲酸（all-trans-retinoic acid，ATRA）併用。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「雄黃/青黛」",
+   "chapter": "矿物药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9B%84%E9%BB%83/%E9%9D%92%E9%BB%9B"
+  },
+  "tags": [
+   "Drugs with non-standard legal status",
+   "世界卫生组织基本药物",
+   "中华人民共和国国家基本药物",
+   "中草藥",
+   "共轭烯酮",
+   "内酰胺",
+   "矿物药"
+  ],
+  "body": [
+   "雄黃/青黛（Realgar/Indigo naturalis，RIF）又名复方黄黛，用于治疗急性早幼粒细胞白血病的口服药物。效果与三氧化二砷相似。常与全反式维甲酸（all-trans-retinoic acid，ATRA）併用。",
+   "副作用可能包括腹痛和皮疹。它由雄黄（四硫化四砷）、青黛、丹参根和孩兒蔘根组成。作用機轉為分解癌蛋白视黄酸受体α。",
+   "雄黃/青黛于 20 世纪 80 年代开发，并于 2009 年在中国取得医疗使用取可。名列世界卫生组织基本药物标准清单。产于中国，起初是一种中成药。藥價比注射三氧化二砷便宜，2017年中国国内价格约为每年六万元。至 2019 年底，此药尚未取得美国和欧洲的醫療使用許可。"
+  ],
+  "faq": [
+   {
+    "q": "雄黃/青黛是什么？",
+    "a": "雄黃/青黛（Realgar/Indigo naturalis，RIF）又名复方黄黛，用于治疗急性早幼粒细胞白血病的口服药物。效果与三氧化二砷相似。常与全反式维甲酸（all-trans-retinoic acid，ATRA）併用。（本条依据中文维基百科「雄黃/青黛」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "雄黃/青黛有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：副作用可能包括腹痛和皮疹。它由雄黄（四硫化四砷）、青黛、丹参根和孩兒蔘根组成。作用機轉為分解癌蛋白视黄酸受体α。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9B%84%E9%BB%83/%E9%9D%92%E9%BB%9B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5b4e76fc5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b5b4e76fc5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%9B%84%E9%BB%83/%E9%9D%92%E9%BB%9B"
+ }
+}

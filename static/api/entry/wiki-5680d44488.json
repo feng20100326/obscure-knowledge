@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5680d44488",
+  "title": "切比雪夫函數",
+  "short_answer": "在數學上，切比雪夫函數（Chebyshev Function）可指一個標量化函數（切比雪夫加權標量化函數），或兩個彼此相關的函數的其中之一。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「切比雪夫函數」",
+   "chapter": "算術函數",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%88%87%E6%AF%94%E9%9B%AA%E5%A4%AB%E5%87%BD%E6%95%B8"
+  },
+  "tags": [
+   "算術函數"
+  ],
+  "body": [
+   "在數學上，切比雪夫函數（Chebyshev Function）可指一個標量化函數（切比雪夫加權標量化函數），或兩個彼此相關的函數的其中之一。",
+   "切比雪夫第一函數（First Chebyshev Function）在文獻中一般記做ϑ(x)或θ(x)，其形式如下：",
+   "ϑ(x)=∑p≤xlog⁡p",
+   "其中log是自然對數，而切比雪夫第一函數就是所有小於等於x的質數p的自然對數的總和。",
+   "切比雪夫第二函數（Second Chebyshev Function）在文獻中一般記做ψ(x)，其定義類似，為所有小於等於x的質數p的冪的自然對數的總和，而其形式如下：",
+   "ψ(x)=∑k∈ℕ∑pk≤xlog⁡p=∑n≤xΛ(n)=∑p≤x⌊logpx⌋log⁡p,"
+  ],
+  "faq": [
+   {
+    "q": "切比雪夫函數是什么？",
+    "a": "在數學上，切比雪夫函數（Chebyshev Function）可指一個標量化函數（切比雪夫加權標量化函數），或兩個彼此相關的函數的其中之一。（本条依据中文维基百科「切比雪夫函數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "切比雪夫函數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：切比雪夫第一函數（First Chebyshev Function）在文獻中一般記做ϑ(x)或θ(x)，其形式如下： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%88%87%E6%AF%94%E9%9B%AA%E5%A4%AB%E5%87%BD%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5680d44488.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5680d44488.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%88%87%E6%AF%94%E9%9B%AA%E5%A4%AB%E5%87%BD%E6%95%B8"
+ }
+}

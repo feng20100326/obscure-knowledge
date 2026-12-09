@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-abe0e5239b",
+  "title": "贝亚蒂定理",
+  "short_answer": "在数论中，贝亚蒂定理（英語：Beatty's theorem），又稱瑞利定理（英語：Rayleigh's theorem）指：若 p,q∈ℝ+,p,q∉ℚ 使得 1p+1q=1，它們所生成的贝亚蒂數列（英語：Beatty sequence）P={⌊np⌋:n∈ℤ+},Q={⌊nq⌋:n∈ℤ+}，构成正整数集的一个劃分：P∩Q=∅︀，P∪Q=ℤ+。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「贝亚蒂定理」",
+   "chapter": "数论定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B4%9D%E4%BA%9A%E8%92%82%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "丢番图逼近",
+   "数论定理",
+   "整数数列",
+   "词语组合"
+  ],
+  "body": [
+   "在数论中，贝亚蒂定理（英語：Beatty's theorem），又稱瑞利定理（英語：Rayleigh's theorem）指：若 p,q∈ℝ+,p,q∉ℚ 使得 1p+1q=1，它們所生成的贝亚蒂數列（英語：Beatty sequence）P={⌊np⌋:n∈ℤ+},Q={⌊nq⌋:n∈ℤ+}，构成正整数集的一个劃分：P∩Q=∅︀，P∪Q=ℤ+。",
+   "即是說：若兩個正無理數的倒數之和是1，則任何正整數都可剛好以一種形式表示為不大於其中一個無理數的正整數倍的最大整數。",
+   "此定理由Sam Beatty在1926年發現。"
+  ],
+  "faq": [
+   {
+    "q": "贝亚蒂定理是什么？",
+    "a": "在数论中，贝亚蒂定理（英語：Beatty's theorem），又稱瑞利定理（英語：Rayleigh's theorem）指：若 p,q∈ℝ+,p,q∉ℚ 使得 1p+1q=1，它們所生成的贝亚蒂數列（英語：Beatty sequence）P={⌊np⌋:n∈ℤ+},Q={⌊nq⌋:n∈ℤ+}，构成正整数集的一个劃分：P∩Q=∅︀，P∪Q=ℤ+。（本条依据中文维基百科「贝亚蒂定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "贝亚蒂定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：即是說：若兩個正無理數的倒數之和是1，則任何正整數都可剛好以一種形式表示為不大於其中一個無理數的正整數倍的最大整數。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B4%9D%E4%BA%9A%E8%92%82%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-abe0e5239b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-abe0e5239b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B4%9D%E4%BA%9A%E8%92%82%E5%AE%9A%E7%90%86"
+ }
+}

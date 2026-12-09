@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-71b1ec68d3",
+  "title": "广义逆阵",
+  "short_answer": "广义逆（Generalized inverse），是线性代数中针对矩阵的一种运算。一个矩阵A的广义逆叫做A的广义逆阵，是指具有部份逆矩阵的特性，但是不一定具有逆矩阵的所有特性的另一矩阵。假設一矩陣A∈ℝn×m及另一矩陣Ag∈ℝm×n，若Ag滿足AAgA=A，則Ag即為A的广义逆阵。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「广义逆阵」",
+   "chapter": "数学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B9%BF%E4%B9%89%E9%80%86%E9%98%B5"
+  },
+  "tags": [
+   "数学术语",
+   "矩陣"
+  ],
+  "body": [
+   "广义逆（Generalized inverse），是线性代数中针对矩阵的一种运算。一个矩阵A的广义逆叫做A的广义逆阵，是指具有部份逆矩阵的特性，但是不一定具有逆矩阵的所有特性的另一矩阵。假設一矩陣A∈ℝn×m及另一矩陣Ag∈ℝm×n，若Ag滿足AAgA=A，則Ag即為A的广义逆阵。",
+   "广义逆也稱為偽逆（pseudoinverse），有些时候，偽逆特指摩尔－彭若斯广义逆。",
+   "建構广义逆阵的目的是針對可逆矩陣以外的矩陣（例如非方陣的矩陣）可以找到一矩陣有一些類似逆矩阵的特性。任意的矩陣都存在广义逆阵，若一矩陣存在逆矩阵，逆矩阵即為其唯一的广义逆阵。有些广义逆阵可以定義在和結合律乘法有關的數學結構（例如半群）中。"
+  ],
+  "faq": [
+   {
+    "q": "广义逆阵是什么？",
+    "a": "广义逆（Generalized inverse），是线性代数中针对矩阵的一种运算。一个矩阵A的广义逆叫做A的广义逆阵，是指具有部份逆矩阵的特性，但是不一定具有逆矩阵的所有特性的另一矩阵。假設一矩陣A∈ℝn×m及另一矩陣Ag∈ℝm×n，若Ag滿足AAgA=A，則Ag即為A的广义逆阵。（本条依据中文维基百科「广义逆阵」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "广义逆阵有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：广义逆也稱為偽逆（pseudoinverse），有些时候，偽逆特指摩尔－彭若斯广义逆。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B9%BF%E4%B9%89%E9%80%86%E9%98%B5"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-71b1ec68d3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-71b1ec68d3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E4%B9%89%E9%80%86%E9%98%B5"
+ }
+}

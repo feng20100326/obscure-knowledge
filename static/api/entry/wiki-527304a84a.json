@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-527304a84a",
+  "title": "漆樹",
+  "short_answer": "漆樹（學名：Toxicodendron vernicifluum，原為Rhus verniciflua）是漆樹屬（原屬鹽膚木屬）下的一種落叶乔木，原產於中國和印度次大陸，以生產生漆著名。為了提取其樹幹中的生漆，日本和韓國也將其引種到了自己國家。在日本，這種植物本身就叫做“漆”（ウルシ）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「漆樹」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%BC%86%E6%A8%B9"
+  },
+  "tags": [
+   "中药",
+   "漆属",
+   "落叶乔木"
+  ],
+  "body": [
+   "漆樹（學名：Toxicodendron vernicifluum，原為Rhus verniciflua）是漆樹屬（原屬鹽膚木屬）下的一種落叶乔木，原產於中國和印度次大陸，以生產生漆著名。為了提取其樹幹中的生漆，日本和韓國也將其引種到了自己國家。在日本，這種植物本身就叫做“漆”（ウルシ）。",
+   "割開樹幹流出的生漆（即其树脂）可以用來製造家具、樂器（如古琴）等。生漆中含有高濃度的漆酚，有毒，直接接觸會引起皮肤起泡及过敏性皮炎，陶弘景就曾評價生漆為“毒烈”，中醫入藥可用來驅除體內寄生蟲。"
+  ],
+  "faq": [
+   {
+    "q": "漆樹是什么？",
+    "a": "漆樹（學名：Toxicodendron vernicifluum，原為Rhus verniciflua）是漆樹屬（原屬鹽膚木屬）下的一種落叶乔木，原產於中國和印度次大陸，以生產生漆著名。為了提取其樹幹中的生漆，日本和韓國也將其引種到了自己國家。在日本，這種植物本身就叫做“漆”（ウルシ）。（本条依据中文维基百科「漆樹」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "漆樹有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：割開樹幹流出的生漆（即其树脂）可以用來製造家具、樂器（如古琴）等。生漆中含有高濃度的漆酚，有毒，直接接觸會引起皮肤起泡及过敏性皮炎，陶弘景就曾評價生漆為“毒烈”，中醫入藥可用來驅除體內寄生蟲。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%BC%86%E6%A8%B9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-527304a84a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-527304a84a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%BC%86%E6%A8%B9"
+ }
+}

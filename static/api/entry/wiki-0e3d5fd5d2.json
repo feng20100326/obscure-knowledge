@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0e3d5fd5d2",
+  "title": "HATU",
+  "short_answer": "HATU（全称 2-(7-偶氮苯并三氮唑)-N,N,N',N'-四甲基脲六氟磷酸酯（英语：O-(7-Azabenzotriazol-1-yl)-N,N,N',N'-tetramethyluronium hexafluorophosphate），是一种多肽偶联的缩合试剂，可将羧酸转化为活性酯。它通常在二甲基甲酰胺或其它极性非质子溶剂中与二异丙基乙胺、三乙胺一起使用以构筑酰胺键。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「HATU」",
+   "chapter": "肽偶联试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/HATU"
+  },
+  "tags": [
+   "六氟磷酸盐",
+   "肽偶联试剂",
+   "胍盐"
+  ],
+  "body": [
+   "HATU（全称 2-(7-偶氮苯并三氮唑)-N,N,N',N'-四甲基脲六氟磷酸酯（英语：O-(7-Azabenzotriazol-1-yl)-N,N,N',N'-tetramethyluronium hexafluorophosphate），是一种多肽偶联的缩合试剂，可将羧酸转化为活性酯。它通常在二甲基甲酰胺或其它极性非质子溶剂中与二异丙基乙胺、三乙胺一起使用以构筑酰胺键。",
+   "HATU 的 CAS 号为 148893-10-1，EINECS 号为 604-662-7，分子式为 C₁₀H₁₅F₆N₆OP，分子量为 380.24 g/mol。其在常温下为白色至类白色结晶性粉末，熔点约为 183–186 °C（分解）。HATU 可溶于乙腈，不溶于水。储存时需冷藏（0–10 °C） 并在惰性气体保护下避光防潮，因其对湿气和热敏感。",
+   "HATU 的核心优势源于其结构中含有的 1-羟基-7-氮杂苯并三唑（HOAt） 组分。在碱性条件下，羧酸底物首先与 HATU 反应，生成高活性的 O-酰基（四甲基）异脲中间体。该中间体随后与 HOAt 反应，转化为活泼酯（OAt-active ester）。HOAt 中吡啶环上的氮原子作为吸电子基团，使生成的活泼酯更易受到胺的亲核进攻，从而加速缩合反应并有效抑制消旋。",
+   "HATU 是第三代缩合试剂的代表，在固相和液相多肽合成中均有广泛应用。相较于 HBTU 等基于 HOBt 的试剂，HATU 形成的 OAt-活泼酯反应活性更高，尤其适用于大位阻氨基酸之间的“困难缩合”。研究对比表明，HATU 在反应速度、粗产品纯度和消旋抑制方面均优于 HBTU。HATU 也被用于胍类化合物的合成以及多种医药中间体的制备",
+   "HATU的反应机理如下："
+  ],
+  "faq": [
+   {
+    "q": "HATU是什么？",
+    "a": "HATU（全称 2-(7-偶氮苯并三氮唑)-N,N,N',N'-四甲基脲六氟磷酸酯（英语：O-(7-Azabenzotriazol-1-yl)-N,N,N',N'-tetramethyluronium hexafluorophosphate），是一种多肽偶联的缩合试剂，可将羧酸转化为活性酯。它通常在二甲基甲酰胺或其它极性非质子溶剂中与二异丙基乙胺、三乙胺一起使用以构筑酰胺键。（本条依据中文维基百科「HATU」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "HATU有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：HATU 的 CAS 号为 148893-10-1，EINECS 号为 604-662-7，分子式为 C₁₀H₁₅F₆N₆OP，分子量为 380.24 g/mol。其在常温下为白色至类白色结晶性粉末，熔点约为 183–186 °C（分解）。HATU 可溶于乙腈，不溶于水。储存时需冷藏（0–10 °C） 并在惰性气体保护下避光防潮，因其对湿气和热敏感。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/HATU"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e3d5fd5d2.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0e3d5fd5d2.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/HATU"
+ }
+}

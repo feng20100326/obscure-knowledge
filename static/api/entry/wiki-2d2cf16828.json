@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2d2cf16828",
+  "title": "不尋常數",
+  "short_answer": "不尋常數（英語：unusual number）是指一整數n的最大質因數大於n。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「不尋常數」",
+   "chapter": "整数数列",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%8D%E5%B0%8B%E5%B8%B8%E6%95%B8"
+  },
+  "tags": [
+   "整数数列"
+  ],
+  "body": [
+   "不尋常數（英語：unusual number）是指一整數n的最大質因數大於n。",
+   "Daniel H Greene和高德纳在《Mathematics for the Analysis of Algorithms》一書中的問題中有類似的定義，但其定義是最大質因數大於等於平方根，而書中沒有說明這類的數字不尋常的原因。",
+   "所有質數均為不尋常數。針對質數p，其小於p2的倍數，也就是p,…,(p−1)p，都會是不尋常數。",
+   "k-光滑數是指其最大質因數小於或等於k，因此若整數n不是n光滑數，此整數就是不尋常數。"
+  ],
+  "faq": [
+   {
+    "q": "不尋常數是什么？",
+    "a": "不尋常數（英語：unusual number）是指一整數n的最大質因數大於n。（本条依据中文维基百科「不尋常數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "不尋常數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：Daniel H Greene和高德纳在《Mathematics for the Analysis of Algorithms》一書中的問題中有類似的定義，但其定義是最大質因數大於等於平方根，而書中沒有說明這類的數字不尋常的原因。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%8D%E5%B0%8B%E5%B8%B8%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d2cf16828.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2d2cf16828.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%8D%E5%B0%8B%E5%B8%B8%E6%95%B8"
+ }
+}

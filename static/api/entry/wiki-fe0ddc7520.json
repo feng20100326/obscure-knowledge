@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-fe0ddc7520",
+  "title": "平方和定理",
+  "short_answer": "在數論中，平方和定理（sum of two squares theorem）將任意整數 n > 1 的質因數分解與其是否能寫成兩個平方數之和聯繫起來，即存在整數 a, b 使得 n = a2 + b2。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「平方和定理」",
+   "chapter": "数论中的平方",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%96%B9%E5%92%8C%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "加性数论",
+   "数论中的平方",
+   "数论定理"
+  ],
+  "body": [
+   "在數論中，平方和定理（sum of two squares theorem）將任意整數 n > 1 的質因數分解與其是否能寫成兩個平方數之和聯繫起來，即存在整數 a, b 使得 n = a2 + b2。",
+   "一個大於一的整數可以寫成兩平方數之和，若且唯若它的質因數分解中不包含任何形如 pk 的因子，其中質數 p≡3(mod4) 且 k 為奇數。",
+   "在將一個數寫成平方和時，允許其中一個平方為零，或兩者相等，因此所有平方數以及平方數的兩倍都包含在可表示的數中。此定理推廣了費馬平方和定理，原本只描述質數何時能寫成平方和，而平方和定理也涵蓋了合數的情況。",
+   "一個數可能有多種平方和表示，例如，25 = 32 + 42 = 02 + 52。"
+  ],
+  "faq": [
+   {
+    "q": "平方和定理是什么？",
+    "a": "在數論中，平方和定理（sum of two squares theorem）將任意整數 n > 1 的質因數分解與其是否能寫成兩個平方數之和聯繫起來，即存在整數 a, b 使得 n = a2 + b2。（本条依据中文维基百科「平方和定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "平方和定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：一個大於一的整數可以寫成兩平方數之和，若且唯若它的質因數分解中不包含任何形如 pk 的因子，其中質數 p≡3(mod4) 且 k 為奇數。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%96%B9%E5%92%8C%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe0ddc7520.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-fe0ddc7520.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B9%B3%E6%96%B9%E5%92%8C%E5%AE%9A%E7%90%86"
+ }
+}

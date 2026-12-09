@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d38b8913cd",
+  "title": "重尾分布",
+  "short_answer": "在概率论中，重尾分布（英語：Heavy-tailed distribution）是一種概率分布的模型，它的尾部比指數分布還要厚。在許多狀況中，通常右邊尾部的分布會比較受到重視，但左邊尾部比較厚，或是兩邊尾部都很厚的狀況，也會被認為是一種重尾分布。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「重尾分布」",
+   "chapter": "概率论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%87%8D%E5%B0%BE%E5%88%86%E5%B8%83"
+  },
+  "tags": [
+   "概率论",
+   "连续分布"
+  ],
+  "body": [
+   "在概率论中，重尾分布（英語：Heavy-tailed distribution）是一種概率分布的模型，它的尾部比指數分布還要厚。在許多狀況中，通常右邊尾部的分布會比較受到重視，但左邊尾部比較厚，或是兩邊尾部都很厚的狀況，也會被認為是一種重尾分布。",
+   "重尾分布之中，又有兩個子類型，分別稱為長尾分布（long-tailed distributions）以及次指數分布（subexponential distributions）。"
+  ],
+  "faq": [
+   {
+    "q": "重尾分布是什么？",
+    "a": "在概率论中，重尾分布（英語：Heavy-tailed distribution）是一種概率分布的模型，它的尾部比指數分布還要厚。在許多狀況中，通常右邊尾部的分布會比較受到重視，但左邊尾部比較厚，或是兩邊尾部都很厚的狀況，也會被認為是一種重尾分布。（本条依据中文维基百科「重尾分布」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "重尾分布有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：重尾分布之中，又有兩個子類型，分別稱為長尾分布（long-tailed distributions）以及次指數分布（subexponential distributions）。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%87%8D%E5%B0%BE%E5%88%86%E5%B8%83"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d38b8913cd.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d38b8913cd.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%87%8D%E5%B0%BE%E5%88%86%E5%B8%83"
+ }
+}

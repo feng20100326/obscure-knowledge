@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cc39580454",
+  "title": "Gcn4",
+  "short_answer": "Gcn4是釀酒酵母（S. cerevisiae）中的一种转录因子，是酵母基因组中的“主调节因子”（\"master regulator\"），调节接近十分之一的酵母基因组。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Gcn4」",
+   "chapter": "真菌基因",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Gcn4"
+  },
+  "tags": [
+   "全部小作品",
+   "真菌基因",
+   "蛋白质小作品",
+   "转录因子"
+  ],
+  "body": [
+   "Gcn4是釀酒酵母（S. cerevisiae）中的一种转录因子，是酵母基因组中的“主调节因子”（\"master regulator\"），调节接近十分之一的酵母基因组。",
+   "在Razaghi等人的一项研究中，氨基酸饥饿实验激活了转录因子Gcn4，导致几乎所有参与氨基酸生物合成的基因都被诱导转录，包括组氨醇脱氢酶基因 HIS4和Γ-干扰素基因 hIFNγ 。",
+   "Gcn4是一种高度保守蛋白，其在哺乳动物中的同源物是转录激活因子-4（ATF4）。"
+  ],
+  "faq": [
+   {
+    "q": "Gcn4是什么？",
+    "a": "Gcn4是釀酒酵母（S. cerevisiae）中的一种转录因子，是酵母基因组中的“主调节因子”（\"master regulator\"），调节接近十分之一的酵母基因组。（本条依据中文维基百科「Gcn4」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Gcn4有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：在Razaghi等人的一项研究中，氨基酸饥饿实验激活了转录因子Gcn4，导致几乎所有参与氨基酸生物合成的基因都被诱导转录，包括组氨醇脱氢酶基因 HIS4和Γ-干扰素基因 hIFNγ 。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Gcn4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc39580454.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cc39580454.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Gcn4"
+ }
+}

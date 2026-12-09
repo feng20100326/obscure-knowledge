@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-03e240763a",
+  "title": "米迪定理",
+  "short_answer": "米迪定理說明如果将ap化为b进制小数（其中p为质数，a是小于p的正整数），且小数的循环节长度是偶数，则有以下性质：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「米迪定理」",
+   "chapter": "数论定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B1%B3%E8%BF%AA%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "分數",
+   "数论定理",
+   "數制"
+  ],
+  "body": [
+   "米迪定理說明如果将ap化为b进制小数（其中p为质数，a是小于p的正整数），且小数的循环节长度是偶数，则有以下性质：",
+   "若將這個分數用循環小數寫成0.a1a2a3...anan+1...a2n‾，则",
+   "ai+ai+n=b−1",
+   "a1…an+an+1…a2n=bn−1.",
+   "這個定理還可再推廣为广义米迪定理：若把长度2n的循环节划分为长度为k的2nk个组，即0.a1a2⋯akak+1⋯a2k⋯a2n−k+1a2n−k+2⋯a2n‾，则a1a2...ak+ak+1ak+2...a2k+...+a2n−k+1al−k+2...a2n是bk−1的倍數。"
+  ],
+  "faq": [
+   {
+    "q": "米迪定理是什么？",
+    "a": "米迪定理說明如果将ap化为b进制小数（其中p为质数，a是小于p的正整数），且小数的循环节长度是偶数，则有以下性质：（本条依据中文维基百科「米迪定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "米迪定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：若將這個分數用循環小數寫成0.a1a2a3...anan+1...a2n‾，则 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B1%B3%E8%BF%AA%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-03e240763a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-03e240763a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E8%BF%AA%E5%AE%9A%E7%90%86"
+ }
+}

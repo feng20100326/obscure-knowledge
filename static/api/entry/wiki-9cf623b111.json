@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9cf623b111",
+  "title": "TNM分期系统",
+  "short_answer": "恶性肿瘤 TNM 分期系统 (英语：TNM, TNM Classification of Malignant Tumors) 是全球公认的在解剖范围上对恶性肿瘤（癌症）进行分期的标准，是一种癌症分期的方式。它已在许多实体瘤癌症中获得广泛的国际认可，但不适用于白血病或中枢神经系统肿瘤。大多数常见肿瘤都有自己的 TNM 分期标准。 TNM 分期系统有时也被称为AJCC/UICC 分期系统或UICC/AJCC 分期系统。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「TNM分期系统」",
+   "chapter": "癌症",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/TNM%E5%88%86%E6%9C%9F%E7%B3%BB%E7%BB%9F"
+  },
+  "tags": [
+   "癌症"
+  ],
+  "body": [
+   "恶性肿瘤 TNM 分期系统 (英语：TNM, TNM Classification of Malignant Tumors) 是全球公认的在解剖范围上对恶性肿瘤（癌症）进行分期的标准，是一种癌症分期的方式。它已在许多实体瘤癌症中获得广泛的国际认可，但不适用于白血病或中枢神经系统肿瘤。大多数常见肿瘤都有自己的 TNM 分期标准。 TNM 分期系统有时也被称为AJCC/UICC 分期系统或UICC/AJCC 分期系统。",
+   "TNM 由国际癌症控制联盟(UICC) 开发和维护，美国癌症联合委员会(AJCC) 和国际妇产科联合会(FIGO) 也使用它。 1987年，UICC和AJCC分期系统统一为单一的TNM分期系统。 TNM 是一种表示法系统，使用字母数字代码描述源自实体瘤的癌症的阶段：",
+   "T 描述原始（原发性）肿瘤的大小以及它是否已经侵入附近组织",
+   "N 描述所涉及的附近区域的淋巴结",
+   "M 描述远处转移情况（癌细胞从病灶扩散到身体另一部位）",
+   "适用于所有实体瘤的 TNM 分期系统由Pierre Denoix在 1943 年至 1952 年间设计，利用原发肿瘤的大小和范围、淋巴转移以及远端转移的状态来对癌症的进展进行分类。"
+  ],
+  "faq": [
+   {
+    "q": "TNM分期系统是什么？",
+    "a": "恶性肿瘤 TNM 分期系统 (英语：TNM, TNM Classification of Malignant Tumors) 是全球公认的在解剖范围上对恶性肿瘤（癌症）进行分期的标准，是一种癌症分期的方式。它已在许多实体瘤癌症中获得广泛的国际认可，但不适用于白血病或中枢神经系统肿瘤。大多数常见肿瘤都有自己的 TNM 分期标准。 TNM 分期系统有时也被称为AJCC/UICC 分期系统或UICC/AJCC 分期系统。（本条依据中文维基百科「TNM分期系统」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "TNM分期系统有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：TNM 由国际癌症控制联盟(UICC) 开发和维护，美国癌症联合委员会(AJCC) 和国际妇产科联合会(FIGO) 也使用它。 1987年，UICC和AJCC分期系统统一为单一的TNM分期系统。 TNM 是一种表示法系统，使用字母数字代码描述源自实体瘤的癌症的阶段： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/TNM%E5%88%86%E6%9C%9F%E7%B3%BB%E7%BB%9F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cf623b111.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9cf623b111.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/TNM%E5%88%86%E6%9C%9F%E7%B3%BB%E7%BB%9F"
+ }
+}

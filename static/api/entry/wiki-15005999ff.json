@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-15005999ff",
+  "title": "NP困难",
+  "short_answer": "NP困难（NP-hardness, non-deterministic polynomial-time hardness）问题是计算复杂性理论中最重要的复杂性类之一。如果所有NP问题都可以多项式时间归约到某个问题，则称该问题为NP困难。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「NP困难」",
+   "chapter": "数学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/NP%E5%9B%B0%E9%9A%BE"
+  },
+  "tags": [
+   "数学术语",
+   "複雜度類"
+  ],
+  "body": [
+   "NP困难（NP-hardness, non-deterministic polynomial-time hardness）问题是计算复杂性理论中最重要的复杂性类之一。如果所有NP问题都可以多项式时间归约到某个问题，则称该问题为NP困难。",
+   "因为NP困难问题未必可以在多项式时间内验证一个解的正确性（即不一定是NP问题），因此即使NP完全问题有多项式时间的解（P=NP），NP困难问题依然可能没有多项式时间的解。因此NP困难问题“至少与NP完全问题一样难”。"
+  ],
+  "faq": [
+   {
+    "q": "NP困难是什么？",
+    "a": "NP困难（NP-hardness, non-deterministic polynomial-time hardness）问题是计算复杂性理论中最重要的复杂性类之一。如果所有NP问题都可以多项式时间归约到某个问题，则称该问题为NP困难。（本条依据中文维基百科「NP困难」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "NP困难有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：因为NP困难问题未必可以在多项式时间内验证一个解的正确性（即不一定是NP问题），因此即使NP完全问题有多项式时间的解（P=NP），NP困难问题依然可能没有多项式时间的解。因此NP困难问题“至少与NP完全问题一样难”。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/NP%E5%9B%B0%E9%9A%BE"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-15005999ff.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-15005999ff.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/NP%E5%9B%B0%E9%9A%BE"
+ }
+}

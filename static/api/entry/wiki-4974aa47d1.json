@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4974aa47d1",
+  "title": "Sugawara構造",
+  "short_answer": "菅原構造（英語：Sugawara construction）是共形場論中的一个構造，用流來表示出應力-能量張量：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Sugawara構造」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Sugawara%E6%A7%8B%E9%80%A0"
+  },
+  "tags": [
+   "全部小作品",
+   "共形場論",
+   "其他需要專家關注的頁面",
+   "數學小作品",
+   "李代數",
+   "表示论"
+  ],
+  "body": [
+   "菅原構造（英語：Sugawara construction）是共形場論中的一个構造，用流來表示出應力-能量張量：",
+   "Tzz(z)∼∑ajza(z)jza(z)",
+   "菅原構造是Wess-Zumino-Witten理論的基本。",
+   "用表示論的说法，若被仿射李代數𝔤̂、一般（即是非critical level）的最高權(highest weight )表示 V ，这样菅原構造構造會在 V 这里定義出維拉宿代數的表示結構。"
+  ],
+  "faq": [
+   {
+    "q": "Sugawara構造是什么？",
+    "a": "菅原構造（英語：Sugawara construction）是共形場論中的一个構造，用流來表示出應力-能量張量：（本条依据中文维基百科「Sugawara構造」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Sugawara構造有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：Tzz(z)∼∑ajza(z)jza(z) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Sugawara%E6%A7%8B%E9%80%A0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4974aa47d1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4974aa47d1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Sugawara%E6%A7%8B%E9%80%A0"
+ }
+}

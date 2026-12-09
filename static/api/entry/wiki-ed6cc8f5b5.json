@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ed6cc8f5b5",
+  "title": "五邊形數定理",
+  "short_answer": "五邊形數定理是一個由歐拉發現的數學定理，描述歐拉函數ϕ(q)展開式的特性",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「五邊形數定理」",
+   "chapter": "数论定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%94%E9%82%8A%E5%BD%A2%E6%95%B8%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "全部小作品",
+   "数论定理",
+   "数论小作品",
+   "整数划分"
+  ],
+  "body": [
+   "五邊形數定理是一個由歐拉發現的數學定理，描述歐拉函數ϕ(q)展開式的特性",
+   "。歐拉函數的展開式如下：",
+   "∏n=1∞(1−xn)=∑k=−∞∞(−1)kxk(3k−1)2=∑k=0∞(−1)kxk(3k±1)2",
+   "亦即",
+   "(1−x)(1−x2)(1−x3)⋯=1−x−x2+x5+x7−x12−x15+x22+x26+⋯.",
+   "歐拉函數展開後，有些次方項被消去，只留下次方項為1, 2, 5, 7, 12, ...的項次，留下來的次方恰為廣義五邊形數。"
+  ],
+  "faq": [
+   {
+    "q": "五邊形數定理是什么？",
+    "a": "五邊形數定理是一個由歐拉發現的數學定理，描述歐拉函數ϕ(q)展開式的特性（本条依据中文维基百科「五邊形數定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "五邊形數定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：。歐拉函數的展開式如下： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%94%E9%82%8A%E5%BD%A2%E6%95%B8%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed6cc8f5b5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ed6cc8f5b5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E9%82%8A%E5%BD%A2%E6%95%B8%E5%AE%9A%E7%90%86"
+ }
+}

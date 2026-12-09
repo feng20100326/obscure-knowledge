@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a500c4ef88",
+  "title": "格倫布數列",
+  "short_answer": "在數學，格倫布數列，是一個不遞減整數數列，其定義為：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「格倫布數列」",
+   "chapter": "整数数列",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A0%BC%E5%80%AB%E5%B8%83%E6%95%B8%E5%88%97"
+  },
+  "tags": [
+   "全部小作品",
+   "整数数列",
+   "數學小作品"
+  ],
+  "body": [
+   "在數學，格倫布數列，是一個不遞減整數數列，其定義為：",
+   "a1=1；",
+   "an 是 n 在數列中出現的次數。",
+   "此數列有一個特性：",
+   "對於每個 n>1，an是唯一滿足上面第二條件的整數。",
+   "此數列以數學家所羅門·格倫布（1932年-）命名。"
+  ],
+  "faq": [
+   {
+    "q": "格倫布數列是什么？",
+    "a": "在數學，格倫布數列，是一個不遞減整數數列，其定義為：（本条依据中文维基百科「格倫布數列」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "格倫布數列有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：a1=1； 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A0%BC%E5%80%AB%E5%B8%83%E6%95%B8%E5%88%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a500c4ef88.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a500c4ef88.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E5%80%AB%E5%B8%83%E6%95%B8%E5%88%97"
+ }
+}

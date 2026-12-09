@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5263cd8c1a",
+  "title": "質數間隙",
+  "short_answer": "質數間隙是指兩個相鄰質數間的差值。第n個質數間隙，標記為gn 或g(pn)，指第n個質數和第n+1個質數間的差值，即",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「質數間隙」",
+   "chapter": "算術函數",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B3%AA%E6%95%B8%E9%96%93%E9%9A%99"
+  },
+  "tags": [
+   "算術函數",
+   "素數"
+  ],
+  "body": [
+   "質數間隙是指兩個相鄰質數間的差值。第n個質數間隙，標記為gn 或g(pn)，指第n個質數和第n+1個質數間的差值，即",
+   "gn=pn+1−pn.",
+   "可知，g1 = 1、g2 = g3 = 2，以及g4 = 4。由質數間隙組成的數列(gn) 已被廣泛地研究，但仍有許多問題及猜想尚未獲得解答。",
+   "前30個質數間隙為：",
+   "1, 2, 2, 4, 2, 4, 2, 4, 6, 2, 6, 4, 2, 4, 6, 6, 2, 6, 4, 2, 6, 4, 6, 8, 4, 2, 4, 2, 4, 14  A001223.",
+   "由gn 的定義，可得gn 及第n+1個質數的關係式如下："
+  ],
+  "faq": [
+   {
+    "q": "質數間隙是什么？",
+    "a": "質數間隙是指兩個相鄰質數間的差值。第n個質數間隙，標記為gn 或g(pn)，指第n個質數和第n+1個質數間的差值，即（本条依据中文维基百科「質數間隙」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "質數間隙有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：gn=pn+1−pn. 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B3%AA%E6%95%B8%E9%96%93%E9%9A%99"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5263cd8c1a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5263cd8c1a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B3%AA%E6%95%B8%E9%96%93%E9%9A%99"
+ }
+}

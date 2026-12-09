@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-58ab206427",
+  "title": "嚴格非迴文數",
+  "short_answer": "嚴格非迴文數（strictly non-palindromic number）是指一整數n在2 ≤ b ≤ n − 2範圍內的b進制记数系统中都不是迴文數。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「嚴格非迴文數」",
+   "chapter": "整数数列",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9A%B4%E6%A0%BC%E9%9D%9E%E8%BF%B4%E6%96%87%E6%95%B8"
+  },
+  "tags": [
+   "整数数列"
+  ],
+  "body": [
+   "嚴格非迴文數（strictly non-palindromic number）是指一整數n在2 ≤ b ≤ n − 2範圍內的b進制记数系统中都不是迴文數。",
+   "以6為例，在2進制下為110，3進制下為20，4進制下為12，都不是迴文數，因此6是嚴格非迴文數。",
+   "頭幾個嚴格非迴文數為（OEIS數列A016038）：",
+   "1, 2, 3, 4, 6, 11, 19, 47, 53, 79, 103, 137, 139, 149, 163, 167, 179, 223, 263, 269, 283, 293, …",
+   "在定義中進制b的上限為 n - 2 ，而非更大的 n - 1, n, 甚至更大，有以下的原因：",
+   "任何 n ≥ 2 在 (n - 1)進制下皆為11，是迴文數；"
+  ],
+  "faq": [
+   {
+    "q": "嚴格非迴文數是什么？",
+    "a": "嚴格非迴文數（strictly non-palindromic number）是指一整數n在2 ≤ b ≤ n − 2範圍內的b進制记数系统中都不是迴文數。（本条依据中文维基百科「嚴格非迴文數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "嚴格非迴文數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：以6為例，在2進制下為110，3進制下為20，4進制下為12，都不是迴文數，因此6是嚴格非迴文數。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9A%B4%E6%A0%BC%E9%9D%9E%E8%BF%B4%E6%96%87%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-58ab206427.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-58ab206427.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9A%B4%E6%A0%BC%E9%9D%9E%E8%BF%B4%E6%96%87%E6%95%B8"
+ }
+}

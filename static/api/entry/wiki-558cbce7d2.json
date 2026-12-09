@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-558cbce7d2",
+  "title": "原絲體",
+  "short_answer": "原絲體 (protonema) 是一個如線一般的細胞串，是苔蘚植物 (Bryophytes) 生命週期的第一個階段，也就是單倍體（配子體） (gametophyte) 階段，是由細胞形成的線狀鏈。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「原絲體」",
+   "chapter": "植物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8E%9F%E7%B5%B2%E9%AB%94"
+  },
+  "tags": [
+   "全部小作品",
+   "植物小作品",
+   "苔蘚植物"
+  ],
+  "body": [
+   "原絲體 (protonema) 是一個如線一般的細胞串，是苔蘚植物 (Bryophytes) 生命週期的第一個階段，也就是單倍體（配子體） (gametophyte) 階段，是由細胞形成的線狀鏈。",
+   "當一個苔類 (Liverworts) 或蘚類 (Mosses) 開始從孢子生長出來之後，會成長成類似藻類的「原絲體」，在細胞分裂素的作用下出芽生長，然後發展成葉狀的配子體。原絲體是所有苔類和一些蘚類的特徵，但並不出現在角蘚身上。此外，原絲體亦是發芽的蕨類孢子進行光合作用部份。蘚苔類的配子體多半比被子植物發達。",
+   "苔蘚的原絲體由兩種類型的細胞组成：萌芽時形成的綠絲菌體 (chloronemata)，和綠絲菌體分化而来的生絲體（caulonemata）。生絲體萌芽後，會隨分化成為配子體。"
+  ],
+  "faq": [
+   {
+    "q": "原絲體是什么？",
+    "a": "原絲體 (protonema) 是一個如線一般的細胞串，是苔蘚植物 (Bryophytes) 生命週期的第一個階段，也就是單倍體（配子體） (gametophyte) 階段，是由細胞形成的線狀鏈。（本条依据中文维基百科「原絲體」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "原絲體有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：當一個苔類 (Liverworts) 或蘚類 (Mosses) 開始從孢子生長出來之後，會成長成類似藻類的「原絲體」，在細胞分裂素的作用下出芽生長，然後發展成葉狀的配子體。原絲體是所有苔類和一些蘚類的特徵，但並不出現在角蘚身上。此外，原絲體亦是發芽的蕨類孢子進行光合作用部份。蘚苔類的配子體多半比被子植物發達。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8E%9F%E7%B5%B2%E9%AB%94"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-558cbce7d2.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-558cbce7d2.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8E%9F%E7%B5%B2%E9%AB%94"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-48863b900e",
+  "title": "发展方程",
+  "short_answer": "发展方程（英語：Evolution equation）是應用數學的一種偏微分方程，主要分為以下三類：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「发展方程」",
+   "chapter": "数学概念",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%91%E5%B1%95%E6%96%B9%E7%A8%8B"
+  },
+  "tags": [
+   "全部小作品",
+   "数学概念",
+   "數學小作品"
+  ],
+  "body": [
+   "发展方程（英語：Evolution equation）是應用數學的一種偏微分方程，主要分為以下三類：",
+   "线性发展方程",
+   "分数阶发展方程",
+   "非线性发展方程",
+   "而從方程的結果來分類，發展方程亦可分為分散（dispersive）及非分散（non-dispersive）兩個類型。",
+   "「發展方程」這個名稱只是一種通稱，廣泛用於各個範疇，因此在外間除了中國大陸以外，很少單獨使用其通稱，而是在各自範疇使用有關方程式的應用名稱。"
+  ],
+  "faq": [
+   {
+    "q": "发展方程是什么？",
+    "a": "发展方程（英語：Evolution equation）是應用數學的一種偏微分方程，主要分為以下三類：（本条依据中文维基百科「发展方程」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "发展方程有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：线性发展方程 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%91%E5%B1%95%E6%96%B9%E7%A8%8B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-48863b900e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-48863b900e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%91%E5%B1%95%E6%96%B9%E7%A8%8B"
+ }
+}

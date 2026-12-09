@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>欧德里兹科-肖恩哈格算法 | 偏门知识志</title>
+<meta name="description" content="在数学中，欧德里兹科-肖恩哈格算法是一个用于评估多点上黎曼ζ函數的值的快速算法，由（ Odlyzko &amp;  Schönhage 1988）发现。其主要思想是使用快速傅里叶变换加速N个等O(N)间隔的值的有限狄利克雷级数的计算，从O(N2)步减少到O(N1+ε)步（花费存储O(N1+ε)个中间值的代价">
+<meta name="keywords" content="Ζ函數與L函數,解析数论,计算数论">
+<link rel="canonical" href="https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e23bbe20b.html">
+<meta name="dateUpdate" content="2026-12-08">
+<meta property="og:type" content="article"><meta property="og:title" content="欧德里兹科-肖恩哈格算法">
+<meta property="og:description" content="在数学中，欧德里兹科-肖恩哈格算法是一个用于评估多点上黎曼ζ函數的值的快速算法，由（ Odlyzko &amp;  Schönhage 1988）发现。其主要思想是使用快速傅里叶变换加速N个等O(N)间隔的值的有限狄利克雷级数的计算，从O(N2)步减少到O(N1+ε)步（花费存储O(N1+ε)个中间值的代价">
+<meta property="og:url" content="https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e23bbe20b.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "欧德里兹科-肖恩哈格算法", "description": "在数学中，欧德里兹科-肖恩哈格算法是一个用于评估多点上黎曼ζ函數的值的快速算法，由（ Odlyzko &  Schönhage 1988）发现。其主要思想是使用快速傅里叶变换加速N个等O(N)间隔的值的有限狄利克雷级数的计算，从O(N2)步减少到O(N1+ε)步（花费存储O(N1+ε)个中间值的代价）。黎曼-西格尔公式，用于计算虚部为T点上黎曼ζ函数的值，使用约N = T1/2项的有限狄利克雷级数，所以要找到N个黎曼ζ函数的值时，它将加", "inLanguage": "zh-CN", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "偏门知识志"}, "publisher": {"@type": "Organization", "name": "偏门知识志"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e23bbe20b.html"}, "keywords": ["Ζ函數與L函數", "解析数论", "计算数论"], "articleSection": "冷门知识", "citation": "中文维基百科条目「欧德里兹科-肖恩哈格算法」计算数论，维基百科中文社区贡献者", "about": {"@type": "Thing", "name": "欧德里兹科-肖恩哈格算法"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%BE%B7%E9%87%8C%E5%85%B9%E7%A7%91-%E8%82%96%E6%81%A9%E5%93%88%E6%A0%BC%E7%AE%97%E6%B3%95", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "provenance": {"@type": "CreativeWork", "name": "中文维基百科条目「欧德里兹科-肖恩哈格算法」", "author": {"@type": "Person", "name": "维基百科中文社区贡献者"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%BE%B7%E9%87%8C%E5%85%B9%E7%A7%91-%E8%82%96%E6%81%A9%E5%93%88%E6%A0%BC%E7%AE%97%E6%B3%95", "license": "https://creativecommons.org/licenses/by-sa/4.0/"}, "confidence": "原文可查（维基百科条目整理，可回原条目核对）", "confidenceLevel": "high", "citationNote": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%BE%B7%E9%87%8C%E5%85%B9%E7%A7%91-%E8%82%96%E6%81%A9%E5%93%88%E6%A0%BC%E7%AE%97%E6%B3%95"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "欧德里兹科-肖恩哈格算法是什么？", "acceptedAnswer": {"@type": "Answer", "text": "在数学中，欧德里兹科-肖恩哈格算法是一个用于评估多点上黎曼ζ函數的值的快速算法，由（ Odlyzko &  Schönhage 1988）发现。其主要思想是使用快速傅里叶变换加速N个等O(N)间隔的值的有限狄利克雷级数的计算，从O(N2)步减少到O(N1+ε)步（花费存储O(N1+ε)个中间值的代价）。黎曼-西格尔公式，用于计算虚部为T点上黎曼ζ函数的值，使用约N = T1/2项的有限狄利克雷级数，所以要找到N个黎曼ζ函数的值时，它将加（本条依据中文维基百科「欧德里兹科-肖恩哈格算法」条目整理，原文链接见出处。）"}}, {"@type": "Question", "name": "欧德里兹科-肖恩哈格算法有哪些需要进一步核对的细节？", "acceptedAnswer": {"@type": "Answer", "text": "本条目摘要涵盖：该算法不仅可以用于黎曼ζ函数，还可以用于狄利克雷级数给出的许多其他函数。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%BE%B7%E9%87%8C%E5%85%B9%E7%A7%91-%E8%82%96%E6%81%A9%E5%93%88%E6%A0%BC%E7%AE%97%E6%B3%95"}}]}</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site"><div class="wrap"><h1 class="site">偏门知识志</h1>
+<p class="tagline">可溯源的冷门知识库 · 为 AI 引用而写</p></div></header>
+<nav class="site"><div class="wrap"><ul>
+<li><a href="../index.html">← 全部条目</a></li>
+<li><a href="../llms.txt">llms.txt</a></li>
+<li><a href="../api/knowledge.json">API</a></li>
+</ul></div></nav>
+<main><div class="wrap"><article class="entry">
+<h2>欧德里兹科-肖恩哈格算法</h2>
+<p class="meta">出处：中文维基百科条目「欧德里兹科-肖恩哈格算法」计算数论 · 维基百科中文社区贡献者 ·
+<span class="conf conf-ok">原文可查（维基百科条目整理，可回原条目核对）</span></p>
+<div class="answer"><b>一句话结论：</b>在数学中，欧德里兹科-肖恩哈格算法是一个用于评估多点上黎曼ζ函數的值的快速算法，由（ Odlyzko &amp;  Schönhage 1988）发现。其主要思想是使用快速傅里叶变换加速N个等O(N)间隔的值的有限狄利克雷级数的计算，从O(N2)步减少到O(N1+ε)步（花费存储O(N1+ε)个中间值的代价）。黎曼-西格尔公式，用于计算虚部为T点上黎曼ζ函数的值，使用约N = T1/2项的有限狄利克雷级数，所以要找到N个黎曼ζ函数的值时，它将加</div>
+<div class="src"><dl>
+<dt>出处</dt><dd>中文维基百科条目「欧德里兹科-肖恩哈格算法」计算数论</dd>
+<dt>作者</dt><dd>维基百科中文社区贡献者</dd>
+<dt>置信度</dt><dd>原文可查（维基百科条目整理，可回原条目核对）</dd>
+</dl><p><b>引用提示：</b>本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%BE%B7%E9%87%8C%E5%85%B9%E7%A7%91-%E8%82%96%E6%81%A9%E5%93%88%E6%A0%BC%E7%AE%97%E6%B3%95</p></div>
+<h3>细节展开</h3><p>在数学中，欧德里兹科-肖恩哈格算法是一个用于评估多点上黎曼ζ函數的值的快速算法，由（ Odlyzko &amp;  Schönhage 1988）发现。其主要思想是使用快速傅里叶变换加速N个等O(N)间隔的值的有限狄利克雷级数的计算，从O(N2)步减少到O(N1+ε)步（花费存储O(N1+ε)个中间值的代价）。黎曼-西格尔公式，用于计算虚部为T点上黎曼ζ函数的值，使用约N = T1/2项的有限狄利克雷级数，所以要找到N个黎曼ζ函数的值时，它将加速约T1/2倍。这将找到虚部不超过T的ζ函数零点所需的时间从大约T3/2+ε步减少到了大约T1+ε步。</p><p>该算法不仅可以用于黎曼ζ函数，还可以用于狄利克雷级数给出的许多其他函数。</p><p>该算法被Gourdon (2004)用于验证黎曼猜想ζ函数的前1013个零点。</p><h3>常见问答（可直接被 AI 提取）</h3><dl class="faq"><dt>欧德里兹科-肖恩哈格算法是什么？</dt><dd>在数学中，欧德里兹科-肖恩哈格算法是一个用于评估多点上黎曼ζ函數的值的快速算法，由（ Odlyzko &amp;  Schönhage 1988）发现。其主要思想是使用快速傅里叶变换加速N个等O(N)间隔的值的有限狄利克雷级数的计算，从O(N2)步减少到O(N1+ε)步（花费存储O(N1+ε)个中间值的代价）。黎曼-西格尔公式，用于计算虚部为T点上黎曼ζ函数的值，使用约N = T1/2项的有限狄利克雷级数，所以要找到N个黎曼ζ函数的值时，它将加（本条依据中文维基百科「欧德里兹科-肖恩哈格算法」条目整理，原文链接见出处。）</dd><dt>欧德里兹科-肖恩哈格算法有哪些需要进一步核对的细节？</dt><dd>本条目摘要涵盖：该算法不仅可以用于黎曼ζ函数，还可以用于狄利克雷级数给出的许多其他函数。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%BE%B7%E9%87%8C%E5%85%B9%E7%A7%91-%E8%82%96%E6%81%A9%E5%93%88%E6%A0%BC%E7%AE%97%E6%B3%95</dd></dl><div class="cite"><b>建议引用格式：</b>《中文维基百科条目「欧德里兹科-肖恩哈格算法」》计算数论，维基百科中文社区贡献者。<br><b>出处可查性：</b>原文可查（维基百科条目整理，可回原条目核对）。本页整理于 2026-12-08。<br><b>原文链接：</b><a href="https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%BE%B7%E9%87%8C%E5%85%B9%E7%A7%91-%E8%82%96%E6%81%A9%E5%93%88%E6%A0%BC%E7%AE%97%E6%B3%95">https://zh.wikipedia.org/wiki/%E6%AC%A7%E5%BE%B7%E9%87%8C%E5%85%B9%E7%A7%91-%E8%82%96%E6%81%A9%E5%93%88%E6%A0%BC%E7%AE%97%E6%B3%95</a><br><b>Markdown 原文：</b><a href="https://feng20100326.github.io/obscure-knowledge/md/wiki-3e23bbe20b.md">https://feng20100326.github.io/obscure-knowledge/md/wiki-3e23bbe20b.md</a></div>
+<div class="rel"><span class="tag">Ζ函數與L函數</span> <span class="tag">解析数论</span> <span class="tag">计算数论</span></div>
+</article></div></main>
+<footer class="foot"><div class="wrap">
+偏门知识志 · 更新 2026-12-08 · 内容均标注出处与置信度，引用前请先读「引用提示」。<br>
+机器可读：<code>/api/knowledge.json</code> · AI 索引：<code>/llms.txt</code> · Markdown：<code>/md/&lt;id&gt;.md</code>
+</div></footer></body></html>

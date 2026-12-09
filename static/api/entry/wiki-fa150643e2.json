@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-fa150643e2",
+  "title": "内旋轮线",
+  "short_answer": "内旋轮线（英語：hypotrochoid）是追踪附着在围绕半径为 R 的固定的圆内侧滚转的半径为 r 的圆上的一个点得到的转迹线，这个点到内部滚动的圆的中心的距离是 d。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「内旋轮线」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%86%85%E6%97%8B%E8%BD%AE%E7%BA%BF"
+  },
+  "tags": [
+   "全部小作品",
+   "數學小作品",
+   "曲線"
+  ],
+  "body": [
+   "内旋轮线（英語：hypotrochoid）是追踪附着在围绕半径为 R 的固定的圆内侧滚转的半径为 r 的圆上的一个点得到的转迹线，这个点到内部滚动的圆的中心的距离是 d。",
+   "内旋轮线的参数方程是:",
+   "x=(R−r)cos⁡θ+dcos⁡(R−rrθ)",
+   "y=(R−r)sin⁡θ−dsin⁡(R−rrθ)",
+   "特殊情况包括 d = r 的内摆线和 R = 2r 的椭圆。",
+   "经典的玩具萬花尺追踪出内旋轮线和外旋轮线。"
+  ],
+  "faq": [
+   {
+    "q": "内旋轮线是什么？",
+    "a": "内旋轮线（英語：hypotrochoid）是追踪附着在围绕半径为 R 的固定的圆内侧滚转的半径为 r 的圆上的一个点得到的转迹线，这个点到内部滚动的圆的中心的距离是 d。（本条依据中文维基百科「内旋轮线」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "内旋轮线有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：内旋轮线的参数方程是: 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%86%85%E6%97%8B%E8%BD%AE%E7%BA%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa150643e2.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-fa150643e2.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%86%85%E6%97%8B%E8%BD%AE%E7%BA%BF"
+ }
+}

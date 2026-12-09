@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ead0b03082",
+  "title": "驻点",
+  "short_answer": "驻点（英語：stationary point）或稳定点在數學，特別在微積分中是指函數在一點处的一階導數為零，该点即函数的驻点。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「驻点」",
+   "chapter": "数学概念",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%A9%BB%E7%82%B9"
+  },
+  "tags": [
+   "微分学",
+   "数学概念"
+  ],
+  "body": [
+   "驻点（英語：stationary point）或稳定点在數學，特別在微積分中是指函數在一點处的一階導數為零，该点即函数的驻点。",
+   "也就是說若 p 為駐點則",
+   "dydx|p=0",
+   "在這一點，函數的輸出值停止增加或減少。",
+   "对于一维函数的图像，驻点的切线平行于x轴即水平切线。对于二维函数的图像，驻点的切平面平行于xy平面。",
+   "值得注意的是，一个函数的驻点不一定是这个函数的极值点；反过来，在某設定區域內，一个函数的极值点也不一定是这个函数的驻点，例如函数f(x)=x3。对于可微函数，极值点一定是驻点。"
+  ],
+  "faq": [
+   {
+    "q": "驻点是什么？",
+    "a": "驻点（英語：stationary point）或稳定点在數學，特別在微積分中是指函數在一點处的一階導數為零，该点即函数的驻点。（本条依据中文维基百科「驻点」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "驻点有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：也就是說若 p 為駐點則 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%A9%BB%E7%82%B9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ead0b03082.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ead0b03082.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%A9%BB%E7%82%B9"
+ }
+}

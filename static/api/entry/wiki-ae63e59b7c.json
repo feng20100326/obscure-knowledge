@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ae63e59b7c",
+  "title": "石榴石",
+  "short_answer": "石榴石（英語：Garnet）為島狀矽酸鹽礦物中的一個礦物族，早在青銅時代已經使用為寶石及研磨料。常見的石榴石為紅色，目前發現的系種類顏色廣闊，足以涵蓋全顏色光譜，晶型則常見菱形正十二面體及鳶形二十四面體。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「石榴石」",
+   "chapter": "矽酸鹽礦物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%A6%B4%E7%9F%B3"
+  },
+  "tags": [
+   "宝石",
+   "岛硅酸盐矿物",
+   "石榴石族",
+   "矽酸鹽礦物",
+   "礦物學",
+   "立方晶系矿物"
+  ],
+  "body": [
+   "石榴石（英語：Garnet）為島狀矽酸鹽礦物中的一個礦物族，早在青銅時代已經使用為寶石及研磨料。常見的石榴石為紅色，目前發現的系種類顏色廣闊，足以涵蓋全顏色光譜，晶型則常見菱形正十二面體及鳶形二十四面體。",
+   "該礦物族的成員皆有相似的物理性質和結晶形態，但每一種的化學成分都不一樣，其中包含了，分別為鎂鋁榴石（Pyrope）、鐵鋁榴石（Almandine）、錳鋁榴石（Spessartine/Spessartite）、鈣鐵榴石（Andradite）、鈣鋁榴石（Grossular）［變種有沙弗來石（tsavorite）及肉桂石（hessonite）］及鈣鉻榴石（Uvarovite）。",
+   "石榴石礦物群中有兩個固溶體系列：",
+   "鎂鋁榴石（紅榴石）-鐵鋁榴石-錳鋁榴石",
+   "鈣鉻榴石-鈣鋁榴石-鈣鐵榴石"
+  ],
+  "faq": [
+   {
+    "q": "石榴石是什么？",
+    "a": "石榴石（英語：Garnet）為島狀矽酸鹽礦物中的一個礦物族，早在青銅時代已經使用為寶石及研磨料。常見的石榴石為紅色，目前發現的系種類顏色廣闊，足以涵蓋全顏色光譜，晶型則常見菱形正十二面體及鳶形二十四面體。（本条依据中文维基百科「石榴石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "石榴石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：該礦物族的成員皆有相似的物理性質和結晶形態，但每一種的化學成分都不一樣，其中包含了，分別為鎂鋁榴石（Pyrope）、鐵鋁榴石（Almandine）、錳鋁榴石（Spessartine/Spessartite）、鈣鐵榴石（Andradite）、鈣鋁榴石（Grossular）［變種有沙弗來石（tsavorite）及肉桂石（hessonite）］及鈣鉻榴石（Uvar 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%A6%B4%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae63e59b7c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ae63e59b7c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%A6%B4%E7%9F%B3"
+ }
+}

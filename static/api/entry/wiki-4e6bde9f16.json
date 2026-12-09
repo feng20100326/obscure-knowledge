@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4e6bde9f16",
+  "title": "士的數",
+  "short_answer": "第n個士的數（cabtaxi number），表示為Cabtaxi(n)，定義為能以n種方法寫成兩個或正或負或零的立方數之和的正整數中最小者。它的名字來自的士數的顛倒。對任何的n，這樣的數均存在，因為的士數對所有的n都存在。現時只有10個士的數是已知的 A047696：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「士的數」",
+   "chapter": "整数数列",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A3%AB%E7%9A%84%E6%95%B8"
+  },
+  "tags": [
+   "整数数列"
+  ],
+  "body": [
+   "第n個士的數（cabtaxi number），表示為Cabtaxi(n)，定義為能以n種方法寫成兩個或正或負或零的立方數之和的正整數中最小者。它的名字來自的士數的顛倒。對任何的n，這樣的數均存在，因為的士數對所有的n都存在。現時只有10個士的數是已知的 A047696：",
+   "Cabtaxi(1)=1=13±03",
+   "Cabtaxi(2)=91=33+43=63−53",
+   "Cabtaxi(3)=728=63+83=93−13=123−103",
+   "Cabtaxi(4)=2741256=1083+1143=1403−143=1683−1263=2073−1833",
+   "Cabtaxi(5)=6017193=1663+1133=1803+573=1853−683=2093−1463=2463−2073"
+  ],
+  "faq": [
+   {
+    "q": "士的數是什么？",
+    "a": "第n個士的數（cabtaxi number），表示為Cabtaxi(n)，定義為能以n種方法寫成兩個或正或負或零的立方數之和的正整數中最小者。它的名字來自的士數的顛倒。對任何的n，這樣的數均存在，因為的士數對所有的n都存在。現時只有10個士的數是已知的 A047696：（本条依据中文维基百科「士的數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "士的數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：Cabtaxi(1)=1=13±03 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A3%AB%E7%9A%84%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e6bde9f16.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4e6bde9f16.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A3%AB%E7%9A%84%E6%95%B8"
+ }
+}

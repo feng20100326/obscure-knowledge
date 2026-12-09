@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5c1e99d66c",
+  "title": "化感作用",
+  "short_answer": "化感作用（英語：allelopathy）又称他感作用、异种化感、异种克生、相剋作用、毒他作用，是指一种生物产生一种或多种生物化学成分向环境释出，以影响其他相邻生物生长、生存与繁殖的生物学现象。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「化感作用」",
+   "chapter": "植物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8C%96%E6%84%9F%E4%BD%9C%E7%94%A8"
+  },
+  "tags": [
+   "全部小作品",
+   "化学生态学",
+   "植物學",
+   "植物小作品"
+  ],
+  "body": [
+   "化感作用（英語：allelopathy）又称他感作用、异种化感、异种克生、相剋作用、毒他作用，是指一种生物产生一种或多种生物化学成分向环境释出，以影响其他相邻生物生长、生存与繁殖的生物学现象。",
+   "化感物质（allelochemical）是植物或微生物所释放对其他生物生长发育产生影响的信息化学物质。例如寄主植物释放能引起寄生物行为或生理反应的化学物质。",
+   "术语 allelopathy 的词根 allelo- 和 -pathy 源自古希腊语 ἀλληλ-（allēl-，other）“其他、另一”之义，和 πάθος（páthos，suffering）“受难、痛苦”之义。"
+  ],
+  "faq": [
+   {
+    "q": "化感作用是什么？",
+    "a": "化感作用（英語：allelopathy）又称他感作用、异种化感、异种克生、相剋作用、毒他作用，是指一种生物产生一种或多种生物化学成分向环境释出，以影响其他相邻生物生长、生存与繁殖的生物学现象。（本条依据中文维基百科「化感作用」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "化感作用有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：化感物质（allelochemical）是植物或微生物所释放对其他生物生长发育产生影响的信息化学物质。例如寄主植物释放能引起寄生物行为或生理反应的化学物质。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8C%96%E6%84%9F%E4%BD%9C%E7%94%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c1e99d66c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5c1e99d66c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8C%96%E6%84%9F%E4%BD%9C%E7%94%A8"
+ }
+}

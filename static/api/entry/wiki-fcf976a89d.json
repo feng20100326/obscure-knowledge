@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-fcf976a89d",
+  "title": "单位偶",
+  "short_answer": "在数学中，单位偶（unit doublet）是狄拉克δ函数的导数。其可用于对信号进行微分运算。假设u1是单位偶，则",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「单位偶」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%95%E4%BD%8D%E5%81%B6"
+  },
+  "tags": [
+   "全部小作品",
+   "函数",
+   "數學小作品"
+  ],
+  "body": [
+   "在数学中，单位偶（unit doublet）是狄拉克δ函数的导数。其可用于对信号进行微分运算。假设u1是单位偶，则",
+   "(x∗u1)(t)=dx(t)dt",
+   "其中 * 表示卷积符号。",
+   "单位偶在零以外的点的值都为零。其在任意包含零点的区间的积分都为零。而在任意包含零点的区间对其绝对值进行积分的话，得到的结果为无穷大。此函数可看作是两个矩形的极限情形，其中一个矩形位于第二象限，另一个位于第四象限。每个矩形的宽度为k、长度为 1/k2，而k则趋向于零。"
+  ],
+  "faq": [
+   {
+    "q": "单位偶是什么？",
+    "a": "在数学中，单位偶（unit doublet）是狄拉克δ函数的导数。其可用于对信号进行微分运算。假设u1是单位偶，则（本条依据中文维基百科「单位偶」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "单位偶有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：(x∗u1)(t)=dx(t)dt 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%95%E4%BD%8D%E5%81%B6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcf976a89d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-fcf976a89d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%95%E4%BD%8D%E5%81%B6"
+ }
+}

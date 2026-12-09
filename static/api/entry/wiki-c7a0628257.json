@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c7a0628257",
+  "title": "峰值因數",
+  "short_answer": "峰值因數又稱波峰因數（crest factor，簡寫 CF，又稱peak-to-average ratio，簡稱PAR）是和波形有關的無因次量，為波形的振幅再除以波形RMS （time-averaged）所得到的值。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「峰值因數」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B3%B0%E5%80%BC%E5%9B%A0%E6%95%B8"
+  },
+  "tags": [
+   "全部小作品",
+   "字数已超过3000字节的小作品",
+   "放大器",
+   "數學小作品"
+  ],
+  "body": [
+   "峰值因數又稱波峰因數（crest factor，簡寫 CF，又稱peak-to-average ratio，簡稱PAR）是和波形有關的無因次量，為波形的振幅再除以波形RMS （time-averaged）所得到的值。",
+   "C=|x|peakxrms",
+   "峰均功率比（peak-to-average power ratio，簡稱PAPR）是另一個相關的無因次量，定義為振幅平方（表示峰值功率）除以RMS平方（表示平均功率）的比值：",
+   "𝑃𝐴𝑃𝑅=|x|peak2xrms2=C2",
+   "峰值因数常以比值（例如2:1）的形式表示，而PAPR则常以分贝为单位表示。不过，在扬声器的测试中峰值因数常以分贝为单位，此时其值与PAPR相同。",
+   "因一波形的振幅恆大於等於RMS值，因此峰值因數及峰均功率比的最小可能數值均為1，即峰均功率比 1:1 或 0dB。"
+  ],
+  "faq": [
+   {
+    "q": "峰值因數是什么？",
+    "a": "峰值因數又稱波峰因數（crest factor，簡寫 CF，又稱peak-to-average ratio，簡稱PAR）是和波形有關的無因次量，為波形的振幅再除以波形RMS （time-averaged）所得到的值。（本条依据中文维基百科「峰值因數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "峰值因數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：C=|x|peakxrms 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B3%B0%E5%80%BC%E5%9B%A0%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7a0628257.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c7a0628257.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B3%B0%E5%80%BC%E5%9B%A0%E6%95%B8"
+ }
+}

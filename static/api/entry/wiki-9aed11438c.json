@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9aed11438c",
+  "title": "Hoehn-Yahr分級表",
+  "short_answer": "Hoehn-Yahr分級表是醫學上用來紀錄帕金森症病情的分級表。此表於1967年發表於美國Neurology刊物上，作者為Melvin Yahr和Margaret Hoehn。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Hoehn-Yahr分級表」",
+   "chapter": "老化相关疾病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Hoehn-Yahr%E5%88%86%E7%B4%9A%E8%A1%A8"
+  },
+  "tags": [
+   "帕金森病",
+   "细胞支架缺陷",
+   "老化相关疾病",
+   "老年医学"
+  ],
+  "body": [
+   "Hoehn-Yahr分級表是醫學上用來紀錄帕金森症病情的分級表。此表於1967年發表於美國Neurology刊物上，作者為Melvin Yahr和Margaret Hoehn。",
+   "原表只有1期到5期。近年來，醫學家加入0期，1.5期和2.5期。此表的用途在於評估病患的障礙級別。",
+   "0期：無症狀。",
+   "1期：單邊／側身體受影響，但沒有影響平衡。",
+   "1.5期：身體單側受影響，并影響平衡。",
+   "2期：身體雙邊／側受影響，但沒有影響平衡。"
+  ],
+  "faq": [
+   {
+    "q": "Hoehn-Yahr分級表是什么？",
+    "a": "Hoehn-Yahr分級表是醫學上用來紀錄帕金森症病情的分級表。此表於1967年發表於美國Neurology刊物上，作者為Melvin Yahr和Margaret Hoehn。（本条依据中文维基百科「Hoehn-Yahr分級表」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Hoehn-Yahr分級表有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：原表只有1期到5期。近年來，醫學家加入0期，1.5期和2.5期。此表的用途在於評估病患的障礙級別。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Hoehn-Yahr%E5%88%86%E7%B4%9A%E8%A1%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9aed11438c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9aed11438c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Hoehn-Yahr%E5%88%86%E7%B4%9A%E8%A1%A8"
+ }
+}
