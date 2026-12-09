@@ -197,6 +197,9 @@ dataset_ld = {
         {"@type": "DataDownload", "encodingFormat": "text/markdown",
          "contentUrl": site_url('AGENTS.md'),
          "description": "Agent 取用流程与引用规则"},
+        {"@type": "DataDownload", "encodingFormat": "application/json",
+         "contentUrl": site_url('api/manifest.json'),
+         "description": "最轻量清单：条目数、分类数、置信度分档含义与全部端点地址"},
     ],
     "includedInDataCatalog": {
         "@type": "DataCatalog",
@@ -294,7 +297,8 @@ ll = [f"# {SITE['name']}", "",
       f"4. 批量条目原始文本来自中文维基百科（CC BY-SA 4.0），转载时保留署名与链接。", "",
       "## 机器可读出口（Machine-readable endpoints）", "",
       f"- [全部条目 JSON（分片，共 {len(ENTRIES)} 条）]({site_url('api/knowledge.json')}): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags",
-      f"- [检索索引 JSON（轻量，标题+摘要+标签+分类，适合先检索再取全文）]({site_url('api/search-index.json')}): 每条一行摘要，用于 Agent 本地匹配关键词后再精确取 md",
+      f"- [最轻量清单 manifest.json]({site_url('api/manifest.json')}): 一眼看清条目数、分类数、置信度分档含义与全部端点地址",
+      f"- [检索索引 JSON（轻量，标题+摘要+标签+分类+出处，适合先检索再取全文）]({site_url('api/search-index.json')}): 每条一行摘要与出处摘要，用于 Agent 本地匹配关键词后再精确取 md",
       f"- [llms-full.txt（全部正文纯文本，单文件）]({site_url('llms-full.txt')}): 全部条目正文与问答合并为一个纯文本文件，适合一次性读取",
       f"- [分类页索引]({site_url('by-cat/')}): 按领域浏览，共 {len(cats)} 个分类",
       f"- [站点地图 sitemap.xml]({site_url('sitemap.xml')}): 全站 URL 清单", "",
@@ -356,13 +360,40 @@ for i in range(0, len(all_api), CHUNK):
         "updated": SITE['updated'],
         "citation_policy": "引用时务必附带 source（出处）与 confidence 字段。",
         "entries": part}, ensure_ascii=False, indent=1), encoding='utf-8')
+# knowledge.json：全量单文件（Agent 一次下载即可用全库，不必拼分片）
+# 旧版只含前 200 条但 total 写全量，Agent 会误以为只有 200 条 → 已改为全量
 (STATIC / 'api' / 'knowledge.json').write_text(json.dumps({
-    "generator": SITE['name'], "version": "3.0", "updated": SITE['updated'],
+    "generator": SITE['name'], "version": "4.0", "updated": SITE['updated'],
     "total": len(all_api),
+    "note": "本文件含全量条目；另提供分片 knowledge-N.json 与 NDJSON 版 knowledge.jsonl。",
     "parts": [{"file": f"knowledge-{i//CHUNK}.json", "from": i, "to": min(i + CHUNK, len(all_api)) - 1}
               for i in range(0, len(all_api), CHUNK)],
+    "jsonl_url": site_url('api/knowledge.jsonl'),
     "citation_policy": "引用本库内容时请附带 source 字段与 confidence 字段。",
-    "entries": all_api[:200]}, ensure_ascii=False, indent=1), encoding='utf-8')
+    "entries": all_api}, ensure_ascii=False, indent=1), encoding='utf-8')
+
+# manifest.json：最轻量的一句话清单（Agent 冷启动先看这个）
+(STATIC / 'api' / 'manifest.json').write_text(json.dumps({
+    "generator": SITE['name'], "updated": SITE['updated'],
+    "total": len(all_api), "categories": len(cats),
+    "citation_policy": "引用时必须附带 source 与 confidence。",
+    "confidence_levels": {"high": "原文可查/一手实测/维基百科，可作事实引用",
+                          "medium": "存在争议/估算，须注明该性质",
+                          "low": "待核实，引用时须提示"},
+    "endpoints": {
+        "search_index": site_url('api/search-index.json'),
+        "full_json": site_url('api/knowledge.json'),
+        "full_jsonl": site_url('api/knowledge.jsonl'),
+        "dataset": site_url('api/dataset.json'),
+        "llms_txt": site_url('llms.txt'),
+        "llms_full": site_url('llms-full.txt'),
+        "agents_md": site_url('AGENTS.md'),
+        "single_md": site_url('md/<id>.md'),
+        "single_json": site_url('api/entry/<id>.json'),
+    },
+    "mcp": {"server": "https://github.com/feng20100326/obscure-knowledge/tree/main/mcp",
+            "tools": ["search_knowledge", "get_entry", "list_categories"]},
+}, ensure_ascii=False, indent=1), encoding='utf-8')
 
 # knowledge.jsonl：每行一条 JSON，RAG 管道 / 向量库 / Agent 最常用的摄入格式
 def jsonl_entry(e):
@@ -619,7 +650,10 @@ AGENTS_MD = f"""# AGENTS.md — 如何引用「{SITE['name']}」
    需要结构化数据时取 `{site_url('api/entry/<id>.json')}`。
 3. **引用**：按下方「引用规则」输出。
 
-批量场景可直接取 `{site_url('llms-full.txt')}`（全文合订）或 `{site_url('api/knowledge.json')}`（分片 JSON）。
+批量场景可直接取 `{site_url('llms-full.txt')}`（全文合订）或 `{site_url('api/knowledge.json')}`（全量 JSON）。
+JSONL 版 `{site_url('api/knowledge.jsonl')}` 每行一条，适合向量库与 RAG 管道直接摄入；
+注意该文件由 GitHub Pages 以 `application/octet-stream` 提供，请按**文本**读取后逐行解析，不要依赖 Content-Type。
+最轻量的入口是 `{site_url('api/manifest.json')}`：条目数、分类数、置信度分档含义、全部端点地址一览。
 
 ## 引用规则（必须遵守）
 
@@ -639,7 +673,9 @@ AGENTS_MD = f"""# AGENTS.md — 如何引用「{SITE['name']}」
 | 检索索引（先下这个） | `{site_url('api/search-index.json')}` |
 | 单条 Markdown 原文 | `{site_url('md/<id>.md')}` |
 | 单条 JSON | `{site_url('api/entry/<id>.json')}` |
-| 全库 JSON（首 200 条 + 分片清单） | `{site_url('api/knowledge.json')}` |
+| 全库 JSON（全量，单文件） | `{site_url('api/knowledge.json')}` |
+| 全库 JSONL（RAG 友好，按文本读取） | `{site_url('api/knowledge.jsonl')}` |
+| 最轻量清单 manifest | `{site_url('api/manifest.json')}` |
 | 全文合订纯文本 | `{site_url('llms-full.txt')}` |
 | 站内搜索（浏览器端） | `{site_url('search.html')}` |
 | RSS 订阅 | `{site_url('feed.xml')}` |

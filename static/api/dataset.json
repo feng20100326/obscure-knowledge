@@ -86,6 +86,12 @@
    "encodingFormat": "text/markdown",
    "contentUrl": "https://feng20100326.github.io/obscure-knowledge/AGENTS.md",
    "description": "Agent 取用流程与引用规则"
+  },
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/json",
+   "contentUrl": "https://feng20100326.github.io/obscure-knowledge/api/manifest.json",
+   "description": "最轻量清单：条目数、分类数、置信度分档含义与全部端点地址"
   }
  ],
  "includedInDataCatalog": {

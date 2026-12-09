@@ -34,18 +34,20 @@ async function loadFull() {
   const res = await fetch(`${SITE}/api/knowledge.json`, { headers: { 'User-Agent': UA } })
   if (!res.ok) throw new Error(`knowledge.json HTTP ${res.status}`)
   const j = await res.json()
+  // v4 起 knowledge.json 即全量；旧版只带前 200 条，需从分片补齐
   FULL = j.entries ?? []
-  // 首页只带前 200 条，剩余从分片补齐
-  const parts = j.parts ?? []
-  for (const p of parts) {
-    try {
-      const r = await fetch(`${SITE}/api/${p.file}`, { headers: { 'User-Agent': UA } })
-      if (!r.ok) continue
-      const pj = await r.json()
-      for (const e of pj.entries ?? []) {
-        if (!FULL.some((x) => x.id === e.id)) FULL.push(e)
-      }
-    } catch { /* 分片失败不影响主流程 */ }
+  if (j.total && FULL.length < j.total) {
+    const parts = j.parts ?? []
+    for (const p of parts) {
+      try {
+        const r = await fetch(`${SITE}/api/${p.file}`, { headers: { 'User-Agent': UA } })
+        if (!r.ok) continue
+        const pj = await r.json()
+        for (const e of pj.entries ?? []) {
+          if (!FULL.some((x) => x.id === e.id)) FULL.push(e)
+        }
+      } catch { /* 分片失败不影响主流程 */ }
+    }
   }
   return FULL
 }

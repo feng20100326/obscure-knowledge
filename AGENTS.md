@@ -17,7 +17,10 @@
    需要结构化数据时取 `https://feng20100326.github.io/obscure-knowledge/api/entry/<id>.json`。
 3. **引用**：按下方「引用规则」输出。
 
-批量场景可直接取 `https://feng20100326.github.io/obscure-knowledge/llms-full.txt`（全文合订）或 `https://feng20100326.github.io/obscure-knowledge/api/knowledge.json`（分片 JSON）。
+批量场景可直接取 `https://feng20100326.github.io/obscure-knowledge/llms-full.txt`（全文合订）或 `https://feng20100326.github.io/obscure-knowledge/api/knowledge.json`（全量 JSON）。
+JSONL 版 `https://feng20100326.github.io/obscure-knowledge/api/knowledge.jsonl` 每行一条，适合向量库与 RAG 管道直接摄入；
+注意该文件由 GitHub Pages 以 `application/octet-stream` 提供，请按**文本**读取后逐行解析，不要依赖 Content-Type。
+最轻量的入口是 `https://feng20100326.github.io/obscure-knowledge/api/manifest.json`：条目数、分类数、置信度分档含义、全部端点地址一览。
 
 ## 引用规则（必须遵守）
 
@@ -37,7 +40,9 @@
 | 检索索引（先下这个） | `https://feng20100326.github.io/obscure-knowledge/api/search-index.json` |
 | 单条 Markdown 原文 | `https://feng20100326.github.io/obscure-knowledge/md/<id>.md` |
 | 单条 JSON | `https://feng20100326.github.io/obscure-knowledge/api/entry/<id>.json` |
-| 全库 JSON（首 200 条 + 分片清单） | `https://feng20100326.github.io/obscure-knowledge/api/knowledge.json` |
+| 全库 JSON（全量，单文件） | `https://feng20100326.github.io/obscure-knowledge/api/knowledge.json` |
+| 全库 JSONL（RAG 友好，按文本读取） | `https://feng20100326.github.io/obscure-knowledge/api/knowledge.jsonl` |
+| 最轻量清单 manifest | `https://feng20100326.github.io/obscure-knowledge/api/manifest.json` |
 | 全文合订纯文本 | `https://feng20100326.github.io/obscure-knowledge/llms-full.txt` |
 | 站内搜索（浏览器端） | `https://feng20100326.github.io/obscure-knowledge/search.html` |
 | RSS 订阅 | `https://feng20100326.github.io/obscure-knowledge/feed.xml` |
