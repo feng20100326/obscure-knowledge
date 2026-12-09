@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「定志丸」中医
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中医, 中药, 全部小作品, 方劑, 药学小作品
+- 标签：中医, 中药, 方劑
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d3acb8a53.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%AE%9A%E5%BF%97%E4%B8%B8
 - 更新：2026-12-08

@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「尿療法」中药
 - 作者：维基百科中文社区贡献者
 - 置信度：存在争议，多种说法并列
-- 标签：中医, 中药, 中醫療法, 偽科學, 尿, 替代療法
+- 标签：中医, 中药, 中醫療法, 尿, 替代療法
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d1a56a7a1.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%B0%BF%E7%99%82%E6%B3%95
 - 更新：2026-12-08

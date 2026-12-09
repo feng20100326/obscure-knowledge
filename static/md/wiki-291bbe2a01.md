@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「Smarandache–Wellin素數」素數
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 整数数列, 數字相關的數列, 數小作品, 素數
+- 标签：整数数列, 數字相關的數列, 素數
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-291bbe2a01.html
 - 原文链接：https://zh.wikipedia.org/wiki/Smarandache%E2%80%93Wellin%E7%B4%A0%E6%95%B8
 - 更新：2026-12-08

@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「光澤劑」食品小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 食品小作品, 食品添加剂
+- 标签：食品添加剂
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4ed5530f4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%85%89%E6%BE%A4%E5%8A%91
 - 更新：2026-12-08

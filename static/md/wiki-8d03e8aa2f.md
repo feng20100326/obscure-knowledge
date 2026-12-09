@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「地聲」地质小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 地质小作品, 地震学
+- 标签：地震学
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d03e8aa2f.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9C%B0%E8%81%B2
 - 更新：2026-12-08

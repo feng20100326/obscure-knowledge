@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「伯利坎普-梅西算法」數學小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 密码算法, 數學小作品, 错误检测与校正
+- 标签：密码算法, 错误检测与校正
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-09a5cd6ab7.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BC%AF%E5%88%A9%E5%9D%8E%E6%99%AE-%E6%A2%85%E8%A5%BF%E7%AE%97%E6%B3%95
 - 更新：2026-12-08

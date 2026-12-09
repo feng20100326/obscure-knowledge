@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「五邊形數定理」数论定理
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 数论定理, 数论小作品, 整数划分
+- 标签：数论定理, 整数划分
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed6cc8f5b5.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%94%E9%82%8A%E5%BD%A2%E6%95%B8%E5%AE%9A%E7%90%86
 - 更新：2026-12-08

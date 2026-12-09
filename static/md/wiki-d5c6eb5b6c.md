@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「冬蔭」食品小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 泰國人類非物質文化遺產代表作, 泰國飲食, 肉汤, 食品小作品
+- 标签：泰國飲食, 肉汤
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5c6eb5b6c.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%86%AC%E8%94%AD
 - 更新：2026-12-08

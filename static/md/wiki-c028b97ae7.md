@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「坐標曲面」數學小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 坐标系, 數學小作品, 曲面
+- 标签：坐标系, 曲面
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-c028b97ae7.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9D%90%E6%A8%99%E6%9B%B2%E9%9D%A2
 - 更新：2026-12-08

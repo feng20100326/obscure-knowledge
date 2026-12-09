@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「丘爾奇赫拉」食品小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 喬治亞飲食, 食品小作品
+- 标签：喬治亞飲食
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc4908c19d.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%98%E7%88%BE%E5%A5%87%E8%B5%AB%E6%8B%89
 - 更新：2026-12-08

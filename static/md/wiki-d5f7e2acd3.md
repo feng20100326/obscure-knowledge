@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「布伯诺夫单位」地质小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 地貌学, 地质小作品, 速度單位, 非国际单位制单位
+- 标签：地貌学, 速度單位, 非国际单位制单位
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5f7e2acd3.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%B8%83%E4%BC%AF%E8%AF%BA%E5%A4%AB%E5%8D%95%E4%BD%8D
 - 更新：2026-12-08

@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「六次方程」數學小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 多項式, 數學小作品, 方程
+- 标签：多項式, 方程
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbb9abb595.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E6%AC%A1%E6%96%B9%E7%A8%8B
 - 更新：2026-12-08

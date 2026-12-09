@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「Z检验」數學小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 數學小作品, 正态分布, 统计检验
+- 标签：正态分布, 统计检验
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-aab6b98f31.html
 - 原文链接：https://zh.wikipedia.org/wiki/Z%E6%A3%80%E9%AA%8C
 - 更新：2026-12-08

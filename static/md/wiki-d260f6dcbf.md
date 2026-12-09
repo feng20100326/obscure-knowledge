@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「斯托納姆數」数论
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 實數, 数论, 数论小作品
+- 标签：實數, 数论
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d260f6dcbf.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%96%AF%E6%89%98%E7%B4%8D%E5%A7%86%E6%95%B8
 - 更新：2026-12-08

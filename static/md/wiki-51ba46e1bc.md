@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「朱顶红」球根花卉
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 天门冬目小作品, 巴西植物, 朱頂紅屬, 球根花卉
+- 标签：巴西植物, 朱頂紅屬, 球根花卉
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-51ba46e1bc.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%9C%B1%E9%A1%B6%E7%BA%A2
 - 更新：2026-12-08

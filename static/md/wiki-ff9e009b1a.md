@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「數值進位」數學小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 数, 數學小作品
+- 标签：数
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff9e009b1a.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%95%B8%E5%80%BC%E9%80%B2%E4%BD%8D
 - 更新：2026-12-08

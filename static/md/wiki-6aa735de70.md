@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「揮發成份」岩石小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 岩石学, 岩石小作品, 火山学, 行星地质学
+- 标签：岩石学, 火山学, 行星地质学
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa735de70.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%8F%AE%E7%99%BC%E6%88%90%E4%BB%BD
 - 更新：2026-12-08

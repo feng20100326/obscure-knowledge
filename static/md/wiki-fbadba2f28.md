@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「抛射兵器」冷兵器
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 冷兵器, 拋射兵器, 武器小作品
+- 标签：冷兵器, 拋射兵器
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-fbadba2f28.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%8A%9B%E5%B0%84%E5%85%B5%E5%99%A8
 - 更新：2026-12-08

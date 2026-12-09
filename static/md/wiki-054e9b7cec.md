@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「卵巢浆液性囊腺瘤」疾病小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 卵巢肿瘤, 疾病小作品
+- 标签：卵巢肿瘤
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-054e9b7cec.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8D%B5%E5%B7%A2%E6%B5%86%E6%B6%B2%E6%80%A7%E5%9B%8A%E8%85%BA%E7%98%A4
 - 更新：2026-12-08

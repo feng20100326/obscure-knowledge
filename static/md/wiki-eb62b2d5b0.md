@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「中朝构造域」地质小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中国地质, 全部小作品, 地质小作品
+- 标签：中国地质
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb62b2d5b0.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E6%9C%9D%E6%9E%84%E9%80%A0%E5%9F%9F
 - 更新：2026-12-08

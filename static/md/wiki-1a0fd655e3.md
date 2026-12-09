@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「烟煤」變質岩
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 煤炭, 礦物小作品, 變質岩
+- 标签：煤炭, 變質岩
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a0fd655e3.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%83%9F%E7%85%A4
 - 更新：2026-12-08

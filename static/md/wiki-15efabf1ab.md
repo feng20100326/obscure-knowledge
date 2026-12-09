@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「建筑理论」建筑
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 建筑, 建筑学, 建築小作品
+- 标签：建筑, 建筑学
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-15efabf1ab.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%BB%BA%E7%AD%91%E7%90%86%E8%AE%BA
 - 更新：2026-12-08

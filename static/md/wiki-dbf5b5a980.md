@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「希波克拉底面容」疾病小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 疾病小作品, 症狀和體徵
+- 标签：症狀和體徵
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbf5b5a980.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%B8%8C%E6%B3%A2%E5%85%8B%E6%8B%89%E5%BA%95%E9%9D%A2%E5%AE%B9
 - 更新：2026-12-08

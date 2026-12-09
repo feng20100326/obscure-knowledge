@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「八珍湯」中药
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中医学小作品, 中药, 全部小作品, 太原市申報的國家級非物質文化遺產, 方劑
+- 标签：中药, 方劑
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f938dbfc70.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%85%AB%E7%8F%8D%E6%B9%AF
 - 更新：2026-12-08

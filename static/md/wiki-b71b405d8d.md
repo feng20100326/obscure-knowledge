@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「六淫」中医学小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中医学小作品, 中醫病理, 全部小作品
+- 标签：中醫病理
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b71b405d8d.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E6%B7%AB
 - 更新：2026-12-08

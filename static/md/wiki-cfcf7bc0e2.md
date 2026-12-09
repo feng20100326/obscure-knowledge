@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「多不飽和脂肪酸」食品小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 脂肪酸, 脂類, 营养学, 食品小作品
+- 标签：脂肪酸, 脂類, 营养学
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfcf7bc0e2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%B8%8D%E9%A3%BD%E5%92%8C%E8%84%82%E8%82%AA%E9%85%B8
 - 更新：2026-12-08

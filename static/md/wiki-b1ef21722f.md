@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「孟德新書」三国演义
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：三国小作品, 三国演义, 全部小作品
+- 标签：三国演义
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1ef21722f.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%BE%B7%E6%96%B0%E6%9B%B8
 - 更新：2026-12-08

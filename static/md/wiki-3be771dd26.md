@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「信息集 (博弈论)」數學小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 博弈论, 數學小作品
+- 标签：博弈论
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3be771dd26.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BF%A1%E6%81%AF%E9%9B%86_(%E5%8D%9A%E5%BC%88%E8%AE%BA)
 - 更新：2026-12-08

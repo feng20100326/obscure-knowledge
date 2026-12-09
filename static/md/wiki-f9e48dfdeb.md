@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「和算」數學小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 和算, 數學小作品, 日本小作品
+- 标签：和算
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9e48dfdeb.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%92%8C%E7%AE%97
 - 更新：2026-12-08

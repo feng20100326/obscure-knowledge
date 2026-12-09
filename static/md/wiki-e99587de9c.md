@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「形成层」植物解剖學
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 植物學小作品, 植物解剖學
+- 标签：植物解剖學
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-e99587de9c.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%BD%A2%E6%88%90%E5%B1%82
 - 更新：2026-12-08

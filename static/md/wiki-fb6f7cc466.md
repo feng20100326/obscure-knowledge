@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「C3类二氧化碳固定」植物小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：代谢途径, 光合作用, 全部小作品, 植物小作品, 碳
+- 标签：代谢途径, 光合作用, 碳
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb6f7cc466.html
 - 原文链接：https://zh.wikipedia.org/wiki/C3%E7%B1%BB%E4%BA%8C%E6%B0%A7%E5%8C%96%E7%A2%B3%E5%9B%BA%E5%AE%9A
 - 更新：2026-12-08

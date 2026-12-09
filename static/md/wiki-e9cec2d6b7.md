@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「蜜蠟石」有机矿物
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：发光矿物, 含铝矿物, 四方晶系矿物, 有机矿物
+- 标签：发光矿物, 含铝矿物, 四方晶系矿物
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9cec2d6b7.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%9C%9C%E8%A0%9F%E7%9F%B3
 - 更新：2026-12-08

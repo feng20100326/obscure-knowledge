@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「微体化石」化石
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 化石, 古生物學, 古生物小作品, 字数已超过3000字节的小作品
+- 标签：化石, 古生物學
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-af2fb03d9f.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%BE%AE%E4%BD%93%E5%8C%96%E7%9F%B3
 - 更新：2026-12-08

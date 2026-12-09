@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「拗拉槽」地质小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 地质小作品, 拗拉槽
+- 标签：拗拉槽
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbd40b5a17.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%8B%97%E6%8B%89%E6%A7%BD
 - 更新：2026-12-08

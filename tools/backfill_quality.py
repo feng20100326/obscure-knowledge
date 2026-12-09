@@ -25,12 +25,14 @@ for e in entries:
     conf, lvl = classify_confidence(text, e.get('wiki_title') or e.get('title', ''))
     e['confidence'] = conf
     e['confidence_level'] = lvl
-    # 2) 标签清洗：去掉维基维护模板类标签
+    # 2) 标签清洗：去掉维基维护模板/项目性分类类标签
     raw_tags = list(e.get('tags') or [])
     cleaned = clean_cats([t for t in raw_tags if t not in ('维基百科',)])
     cat = e.get('cat')
     if cat:
         cleaned = clean_cats(cleaned + [cat])
+    # 分类本身也可能是项目性分类（如「全部小作品」），一并清掉
+    cleaned = clean_cats(cleaned)
     e['tags'] = list(dict.fromkeys(cleaned))
     # 3) 标题去冗余后缀「（分类）」
     t = e.get('title', '')

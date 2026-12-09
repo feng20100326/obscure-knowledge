@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「劉維爾函數」数论小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 数论小作品, 积性函数
+- 标签：积性函数
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-79e6f720bb.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8A%89%E7%B6%AD%E7%88%BE%E5%87%BD%E6%95%B8
 - 更新：2026-12-08

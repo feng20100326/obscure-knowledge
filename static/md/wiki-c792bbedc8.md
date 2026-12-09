@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「自守数」P進數
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：P進數, 全部小作品, 数论小作品, 整数数列, 數字相關的數列
+- 标签：P進數, 整数数列, 數字相關的數列
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-c792bbedc8.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%87%AA%E5%AE%88%E6%95%B0
 - 更新：2026-12-08

@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「外旋轮线」數學小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 數學小作品, 曲線
+- 标签：曲線
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1c7ecdbce.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%96%E6%97%8B%E8%BD%AE%E7%BA%BF
 - 更新：2026-12-08

@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「偉大的模仿者」症狀
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：医学术语, 疾病小作品, 症狀
+- 标签：医学术语, 症狀
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a6abcd53b.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%81%89%E5%A4%A7%E7%9A%84%E6%A8%A1%E4%BB%BF%E8%80%85
 - 更新：2026-12-08

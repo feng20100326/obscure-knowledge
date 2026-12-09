@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「三眼铳」中國古代武器
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中國古代武器, 全部小作品, 武器小作品, 火器
+- 标签：中國古代武器, 火器
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc4065fcf7.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E7%9C%BC%E9%93%B3
 - 更新：2026-12-08

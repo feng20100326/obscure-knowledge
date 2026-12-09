@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「數根」数论
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：代数, 全部小作品, 数论, 数论小作品
+- 标签：代数, 数论
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-e95aad21f4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%95%B8%E6%A0%B9
 - 更新：2026-12-08

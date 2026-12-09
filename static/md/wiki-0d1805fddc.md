@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「休眠火山」地质小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：休火山, 全部小作品, 地质小作品, 按状态分类的火山
+- 标签：休火山, 按状态分类的火山
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d1805fddc.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BC%91%E7%9C%A0%E7%81%AB%E5%B1%B1
 - 更新：2026-12-08

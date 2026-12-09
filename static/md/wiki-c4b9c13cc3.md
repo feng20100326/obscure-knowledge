@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「概率测度」概率论
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 数学分析小作品, 概率论
+- 标签：概率论
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4b9c13cc3.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%A6%82%E7%8E%87%E6%B5%8B%E5%BA%A6
 - 更新：2026-12-08

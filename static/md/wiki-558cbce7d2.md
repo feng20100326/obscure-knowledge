@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「原絲體」植物小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 植物小作品, 苔蘚植物
+- 标签：苔蘚植物
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-558cbce7d2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8E%9F%E7%B5%B2%E9%AB%94
 - 更新：2026-12-08

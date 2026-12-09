@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「中元古代」地质小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 地質代, 地质小作品
+- 标签：地質代
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4aa23436.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%85%83%E5%8F%A4%E4%BB%A3
 - 更新：2026-12-08

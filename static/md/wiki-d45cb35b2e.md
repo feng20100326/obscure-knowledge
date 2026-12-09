@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「等冪和問題」数论小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 数学问题, 数论, 数论小作品
+- 标签：数学问题, 数论
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d45cb35b2e.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%AD%89%E5%86%AA%E5%92%8C%E5%95%8F%E9%A1%8C
 - 更新：2026-12-08

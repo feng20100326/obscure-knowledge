@@ -14,10 +14,8 @@
    "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Smarandache%E2%80%93Wellin%E6%95%B0"
   },
   "tags": [
-   "全部小作品",
    "整数数列",
-   "數字相關的數列",
-   "數小作品"
+   "數字相關的數列"
   ],
   "body": [
    "在數學中，Smarandache–Wellin数，是將前n個質數照順序寫在一起組成的新數，簡單的說就是將前n個質數照順序疊起來的数就是Smarandache–Wellin数。例如:第3個Smarandache–Wellin数，將前三個質數2、3、5寫在一起，等於235。例如：第6個Smarandache–Wellin数，將前六個質數2、3、5、7、11、13寫在一起，等於23571113。Smarandache–Wellin数名稱來自弗羅蘭廷·斯馬蘭達克和保羅·R·威林。",

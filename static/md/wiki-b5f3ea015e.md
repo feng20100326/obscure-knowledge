@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「墨魚丸」食品小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 潮汕食品, 肉丸, 食品小作品, 香港食品
+- 标签：潮汕食品, 肉丸, 香港食品
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5f3ea015e.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A2%A8%E9%AD%9A%E4%B8%B8
 - 更新：2026-12-08

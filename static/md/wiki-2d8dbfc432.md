@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「围柱式建筑」建筑
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 古希臘建築, 古罗马建筑, 建筑
+- 标签：古希臘建築, 古罗马建筑, 建筑
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d8dbfc432.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9B%B4%E6%9F%B1%E5%BC%8F%E5%BB%BA%E7%AD%91
 - 更新：2026-12-08

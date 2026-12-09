@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「指準化石」化石
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 化石, 地质学, 地质小作品
+- 标签：化石, 地质学
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-00e2bfb6b4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%8C%87%E6%BA%96%E5%8C%96%E7%9F%B3
 - 更新：2026-12-08

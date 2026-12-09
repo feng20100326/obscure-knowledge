@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「单位向量」數學小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：1, 全部小作品, 向量, 數學小作品
+- 标签：1, 向量
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ac173a7e2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8D%95%E4%BD%8D%E5%90%91%E9%87%8F
 - 更新：2026-12-08

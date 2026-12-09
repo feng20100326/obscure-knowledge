@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「链型植物」植物
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 字数已超过3000字节的小作品, 植物, 植物小作品
+- 标签：植物
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-19ef0ace52.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E9%93%BE%E5%9E%8B%E6%A4%8D%E7%89%A9
 - 更新：2026-12-08

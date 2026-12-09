@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「格倫布數列」整数数列
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 整数数列, 數學小作品
+- 标签：整数数列
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a500c4ef88.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%A0%BC%E5%80%AB%E5%B8%83%E6%95%B8%E5%88%97
 - 更新：2026-12-08

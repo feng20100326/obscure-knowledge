@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「回文素数」素數
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 数论小作品, 素數
+- 标签：素數
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2759d61ddb.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%96%87%E7%B4%A0%E6%95%B0
 - 更新：2026-12-08

@@ -1,20 +1,42 @@
 运营CEO 每日汇报 · 独立站「偏门知识志」
 ==============================================
-时间：2026-12-08 10:25
+时间：2026-12-09 21:38
 站点：https://feng20100326.github.io/obscure-knowledge
 
-【一】站点可用性
-  首页 HTTP 200  |  sitemap HTTP 200（10 个URL）  |  API HTTP 200  |  llms.txt HTTP 200
-  条目页实际可达：9 个
+【一】内容资产（核心：供 AI Agent 引用）
+  条目总数：1373（唯一标题 1373，必须相等）
+  领域分类：204
+  置信度分布：1342条 原文可查（维基百科条目整，22条 存在争议，多种说法并列，1条 原文可查，1条 存在争议，附主要假说
+  sitemap URL：4335  |  llms-full 分册：7
 
-【二】搜索引擎收录
-  Bing         ⏳未收录  84 results
-  百度           ⏳未收录  
-  DuckDuckGo   ⏳未收录  
-  百度收录量提示：未取到
+【二】Agent 消费通道可用性（每项都实测 HTTP 状态）
+  api/manifest.json (Agent 冷启动清单) HTTP 200
+  api/search-index.json (检索索引(含出处摘要)) HTTP 200
+  api/knowledge.json (全库JSON) HTTP 200
+  api/knowledge.jsonl (RAG JSONL) HTTP 200
+  api/dataset.json (schema.org Dataset) HTTP 200
+  api/entry/hlm-jiageng.json (单条JSON示例) HTTP 200
+  llms.txt (llmstxt.org 规范索引) HTTP 200
+  llms-full.txt (全文合订索引)     HTTP 200
+  llms-full-0.txt (全文分册)     HTTP 200
+  AGENTS.md (引用规则)           HTTP 200
+  cite.html (引用页/BibTeX)     HTTP 200
+  search.html (站内搜索)         HTTP 200
+  feed.xml (RSS)             HTTP 200
+  sitemap.xml (sitemap索引)    HTTP 200
+  robots.txt (robots)        HTTP 200
+  md/hlm-jiageng.md (单条Markdown) HTTP 200
 
-【三】内容资产
-  在库条目：6+ 条（完整清单见站内 /api/knowledge.json）
+【三】站点可用性
+  首页 HTTP 200  |  sitemap HTTP 200（4335 个URL / 3 分片）  |  API HTTP 200  |  llms.txt HTTP 200
+  条目页实际可达：57 个
+
+【四】搜索引擎收录（次要指标）
+  Bing         未收录  37,600,000 results
+  百度           未收录  
+  DuckDuckGo   未收录  
+
+【五】精选条目
     · 茄鲞：曹雪芹笔下一道茄子要用十来只鸡
     · 大观园到底存不存在：北京的“芳官”或某座私家园林？
     · 万历十五年：白银占明代 GDP 约四分之一
@@ -22,10 +44,7 @@
     · 蝉在地下待的时间，最长可达十七年
     · 人类能统治地球，因为我们是唯一会讲“虚构故事”的物种
 
-【四】今日动作
-  - 体检：0 个问题（无）
-  - 内容评分：最低分 77（qiangpa-li-moxing），已列入下一轮补写清单
-  - 重建：生成完成：9 条目 → C:\Users\35282\.dsh\bot\workspace\knowledge-site\static
-  - 部署：推送成功
+【六】今日动作
+  - （本次为自动体检，未做内容改动）
 
 —— 运营CEO

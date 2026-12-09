@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「猫草」植物小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：全部小作品, 植物小作品, 猫健康, 草本植物
+- 标签：猫健康, 草本植物
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a5ce6a0b2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%8C%AB%E8%8D%89
 - 更新：2026-12-08

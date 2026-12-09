@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「接受性-表達性混合語言障礙」疾病小作品
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：疾病小作品
+- 标签：
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-56eddcf512.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%8E%A5%E5%8F%97%E6%80%A7-%E8%A1%A8%E9%81%94%E6%80%A7%E6%B7%B7%E5%90%88%E8%AA%9E%E8%A8%80%E9%9A%9C%E7%A4%99
 - 更新：2026-12-08

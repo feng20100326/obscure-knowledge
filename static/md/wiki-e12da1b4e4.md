@@ -5,7 +5,7 @@
 - 出处：中文维基百科条目「五禽戏」中医
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中医, 中国武术, 亳州市申報的國家級非物質文化遺產
+- 标签：中医, 中国武术
 - 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-e12da1b4e4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%94%E7%A6%BD%E6%88%8F
 - 更新：2026-12-08
