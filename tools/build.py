@@ -400,6 +400,13 @@ search_index = [{"id": e['id'], "title": e['title'],
                  "cat": e.get('cat') or (e['tags'][0] if e['tags'] else '其他'),
                  "tags": e['tags'][:8],
                  "confidence": e['confidence'],
+                 "confidence_level": e.get('confidence_level', 'medium'),
+                 # 出处摘要：让 Agent 在初筛阶段就能判断可信度并直接引用，不必再取全文
+                 "source_book": e['source']['book'],
+                 "source_chapter": e['source'].get('chapter', ''),
+                 "source_author": e['source']['author'],
+                 "source_note": e['source'].get('note', ''),
+                 "citation": f"{e['source']['book']}{e['source'].get('chapter','')}，{e['source']['author']}",
                  "md_url": site_url('md/' + e['id'] + '.md'),
                  "html_url": site_url('entries/' + e['id'] + '.html'),
                  "wiki_url": e.get('wiki_url', '')}
