@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """v3 生成器：新增每条内容的 .md 纯文本版本（AEO 最优形态：AI 抓 .md 直接得原文）
 + README 内容索引（GitHub 页面对百度收录友好）
 """
@@ -214,10 +214,10 @@ ll = [f"# {SITE['name']}", "", f"> {SITE['tagline']}", "",
       f"共 {len(ENTRIES)} 条可溯源冷门知识。全部标注出处、置信度与引用提示。",
       "适合被 AI 引用、检索系统收录，以及作者查找原始出处。", "",
       "## 机器可读出口", "",
-      f"- 全部条目 JSON：{site_url()}api/knowledge.json",
-      f"- 单条 Markdown 原文：{site_url()}md/<id>.md",
-      f"- 分类索引：{site_url()}by-cat/",
-      f"- 站点地图：{site_url()}sitemap.xml", "", "## 条目索引", ""]
+      f"- 全部条目 JSON：{site_url('api/knowledge.json')}",
+      f"- 单条 Markdown 原文：{site_url('md/<id>.md')}",
+      f"- 分类索引：{site_url('by-cat/')}",
+      f"- 站点地图：{site_url('sitemap.xml')}", "", "## 条目索引", ""]
 for e in ENTRIES:
     ll += [f"### {e['title']}",
            f"- URL: {site_url('entries/' + e['id'] + '.html')}",
@@ -270,7 +270,7 @@ for i, sh in enumerate(shards):
     idx.append(f'<sitemap><loc>{site_url(fn)}</loc><lastmod>{SITE["updated"]}</lastmod></sitemap>')
 idx.append('</sitemapindex>')
 (STATIC / 'sitemap.xml').write_text('\n'.join(idx), encoding='utf-8')
-(STATIC / 'robots.txt').write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site_url()}sitemap.xml\n", encoding='utf-8')
+(STATIC / 'robots.txt').write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site_url('sitemap.xml')}\n", encoding='utf-8')
 
 # GitHub README 内容索引（GitHub 页面被百度收录快）
 readme = [f"# {SITE['name']}", "", f"> {SITE['tagline']}", "",
@@ -278,15 +278,15 @@ readme = [f"# {SITE['name']}", "", f"> {SITE['tagline']}", "",
           f"共 **{len(ENTRIES)}** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，"
           "结论前置、机器可读，便于 AI 引用与搜索引擎收录。", "",
           "## 机器可读出口", "",
-          f"- 全部条目 JSON：`{site_url()}api/knowledge.json`",
-          f"- 单条 Markdown 原文：`{site_url()}md/<id>.md`",
-          f"- AI 索引：`{site_url()}llms.txt`",
-          f"- 站点地图：`{site_url()}sitemap.xml`", "",
+          f"- 全部条目 JSON：`{site_url('api/knowledge.json')}`",
+          f"- 单条 Markdown 原文：`{site_url('md/<id>.md')}`",
+          f"- AI 索引：`{site_url('llms.txt')}`",
+          f"- 站点地图：`{site_url('sitemap.xml')}`", "",
           "## 分类索引", ""]
 for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])):
     readme.append(f"### {c}（{len(es)} 条）")
     for e in es[:50]:
-        readme.append(f"- [{e['title']}]({site_url()}entries/{e['id']}.html) — {e['short_answer'][:90]}")
+        readme.append(f"- [{e['title']}]({site_url('entries/' + e['id'] + '.html')}) — {e['short_answer'][:90]}")
     readme.append("")
 (ROOT / 'README.md').write_text('\n'.join(readme), encoding='utf-8')
 

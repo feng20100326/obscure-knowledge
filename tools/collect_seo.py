@@ -25,23 +25,45 @@ def get(url, timeout=15):
     except Exception as e:
         return f'__ERR__{type(e).__name__}: {str(e)[:80]}', 0
 
+def sitemap_url_count():
+    """统计站点提交的 URL 总数：sitemap.xml 若为 sitemapindex 需展开所有分片"""
+    sm, smcode = get(SITE + '/sitemap.xml')
+    if smcode != 200:
+        return 0, 0
+    shards = re.findall(r'<sitemap>\s*<loc>(.*?)</loc>', sm, re.S)
+    total = 0
+    if shards:
+        for sh in shards:
+            name = sh.rstrip('/').split('/')[-1]
+            sub, subcode = get(SITE + '/' + name)
+            if subcode == 200:
+                total += sub.count('<url>')
+    else:
+        total = sm.count('<url>')
+    return total, len(shards)
+
+
 def site_status():
     """站点可用性 + sitemap 完整性"""
     html, code = get(SITE + '/')
     up_ok = code == 200
     sm, smcode = get(SITE + '/sitemap.xml')
-    urls = sm.count('<url>')
+    urls, shards = sitemap_url_count()
     api, apicode = get(SITE + '/api/knowledge.json')
     llms, llcode = get(SITE + '/llms.txt')
     entry_ok = 0
+    entry_total = 0
     if up_ok:
-        for m in re.findall(r'href="(entries/[^"]+)"', html):
+        seen = set(re.findall(r'href="(entries/[^"]+)"', html))
+        entry_total = len(seen)
+        for m in seen:
             _, c = get(SITE + '/' + m, timeout=10)
             if c == 200:
                 entry_ok += 1
     return {
         '首页': code, 'sitemap': smcode, 'api': apicode, 'llms.txt': llcode,
-        'sitemap_urls': urls, '条目页可达': entry_ok,
+        'sitemap_urls': urls, 'sitemap分片数': shards, '条目页可达': entry_ok,
+        '首页可见条目链接': entry_total,
     }
 
 def indexed_by(query, engine_name):
@@ -56,10 +78,21 @@ def indexed_by(query, engine_name):
         m = re.search(r'<span class="sb_count">([^<]+)</span>', html)
         if m:
             res['条数'] = m.group(1)
-        hits = re.findall(r'href="https://feng20100326\.github\.io/obscure-knowledge[^"]*"', html)
-        res['条数数'] = len(set(hits))
-        res['收录'] = len(set(hits)) > 0
-        res['样例'] = sorted(set(hits))[:5]
+        # 结果区标题链接：直链 + Bing ck/a 跳转包装（base64 内含目标 URL）
+        hits = set(re.findall(r'href="https://feng20100326\.github\.io/obscure-knowledge[^"]*"', html))
+        for enc in re.findall(r'href="https://www\.bing\.com/ck/a\?[^"]*&amp;u=a1([A-Za-z0-9_\-%]+)[^"]*"', html):
+            try:
+                import base64
+                raw = enc.replace('-', '+').replace('_', '/')
+                raw += '=' * (-len(raw) % 4)
+                dec = base64.b64decode(raw).decode('utf-8', 'ignore')
+                if 'obscure-knowledge' in dec:
+                    hits.add(dec)
+            except Exception:
+                pass
+        res['条数数'] = len(hits)
+        res['收录'] = len(hits) > 0
+        res['样例'] = sorted(hits)[:5]
     elif engine_name == '百度':
         url = 'https://www.baidu.com/s?wd=' + up.quote(f'site:feng20100326.github.io {query}')
         html, code = get(url)
