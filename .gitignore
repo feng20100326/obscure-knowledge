@@ -20,3 +20,6 @@ _seo_data.json
 # 验证码调试产物
 _captcha_cells/
 
+tools/_expanded_cats.json
+tools/_id_map.json
+
