@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-21ab78c1d4",
+  "title": "膽囊切除術後症候群",
+  "short_answer": "膽囊切除術後症候群（Postcholecystectomy syndrome）是描述在膽囊切除術之後出現的一系列腹部症狀。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「膽囊切除術後症候群」",
+   "chapter": "症候群",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%86%BD%E5%9B%8A%E5%88%87%E9%99%A4%E8%A1%93%E5%BE%8C%E7%97%87%E5%80%99%E7%BE%A4"
+  },
+  "tags": [
+   "孤立的子导航框",
+   "症候群"
+  ],
+  "body": [
+   "膽囊切除術後症候群（Postcholecystectomy syndrome）是描述在膽囊切除術之後出現的一系列腹部症狀。",
+   "大約5-40%的膽囊切除術患者會出現此類術後症候群，此類症狀可能暫時出現，可能持續一陣子，也有一些人伴隨終身。有約10%的術後患者出現慢性症狀。",
+   "術後症候群的腹痛症狀可能來自於歐蒂氏括約肌功能不全或術後沾黏。一項近期研究顯示術後症候群可能肇因於膽道微結石。約50%的病例是源自於膽道系統，例如殘餘結石、膽道損傷、膽道運動不良，以及膽道囊腫。非膽道源性術後症候群則可能肇因於腸胃道功能性失調，例如消化不良。",
+   "慢性膽囊切除術後症候群屬於一種膽酸性腹瀉，此類患者可以使用膽酸結合劑進行治療，如可林斯提拉明酯（cholestyramine）、考來替泊（colestipol），或colesevelam等藥物都能夠治療且安全。"
+  ],
+  "faq": [
+   {
+    "q": "膽囊切除術後症候群是什么？",
+    "a": "膽囊切除術後症候群（Postcholecystectomy syndrome）是描述在膽囊切除術之後出現的一系列腹部症狀。（本条依据中文维基百科「膽囊切除術後症候群」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "膽囊切除術後症候群有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：大約5-40%的膽囊切除術患者會出現此類術後症候群，此類症狀可能暫時出現，可能持續一陣子，也有一些人伴隨終身。有約10%的術後患者出現慢性症狀。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%86%BD%E5%9B%8A%E5%88%87%E9%99%A4%E8%A1%93%E5%BE%8C%E7%97%87%E5%80%99%E7%BE%A4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-21ab78c1d4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-21ab78c1d4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%86%BD%E5%9B%8A%E5%88%87%E9%99%A4%E8%A1%93%E5%BE%8C%E7%97%87%E5%80%99%E7%BE%A4"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a15dd49f23",
+  "title": "红锌矿",
+  "short_answer": "红锌矿（英語：Zincite）是氧化鋅的礦物形式。它的晶體形式在自然界中非常稀有，除新澤西州Franklin Furnace和Sterling Hill礦區以外，該地區也以其許多熒光礦物而聞名。它具有六方晶系結構和取決於雜質存在的顏色。在Franklin Furnace中發現的红鋅礦呈紅色，主要是由於鐵和錳摻雜，並與硅锌矿和锌铁尖晶石共生。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「红锌矿」",
+   "chapter": "氧化物礦物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%BA%A2%E9%94%8C%E7%9F%BF"
+  },
+  "tags": [
+   "六方晶系矿物",
+   "含锌矿物",
+   "氧化物礦物"
+  ],
+  "body": [
+   "红锌矿（英語：Zincite）是氧化鋅的礦物形式。它的晶體形式在自然界中非常稀有，除新澤西州Franklin Furnace和Sterling Hill礦區以外，該地區也以其許多熒光礦物而聞名。它具有六方晶系結構和取決於雜質存在的顏色。在Franklin Furnace中發現的红鋅礦呈紅色，主要是由於鐵和錳摻雜，並與硅锌矿和锌铁尖晶石共生。",
+   "红锌矿晶體可以人工生長，合成的红锌矿晶體可作為鋅冶煉的副產品獲得。合成晶體可以是無色的，也可以是從深紅色、橙色或黃色到淺綠色的顏色範圍。",
+   "天然和合成的红锌矿晶體在真空管出現之前的早期矿石收音机開發中作為半導體矿石检波器的早期使用具有重要意義。作為早期的無線電探測器，它與另一種礦物方鉛礦結合使用，這種設備被稱為猫须检波器。"
+  ],
+  "faq": [
+   {
+    "q": "红锌矿是什么？",
+    "a": "红锌矿（英語：Zincite）是氧化鋅的礦物形式。它的晶體形式在自然界中非常稀有，除新澤西州Franklin Furnace和Sterling Hill礦區以外，該地區也以其許多熒光礦物而聞名。它具有六方晶系結構和取決於雜質存在的顏色。在Franklin Furnace中發現的红鋅礦呈紅色，主要是由於鐵和錳摻雜，並與硅锌矿和锌铁尖晶石共生。（本条依据中文维基百科「红锌矿」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "红锌矿有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：红锌矿晶體可以人工生長，合成的红锌矿晶體可作為鋅冶煉的副產品獲得。合成晶體可以是無色的，也可以是從深紅色、橙色或黃色到淺綠色的顏色範圍。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%BA%A2%E9%94%8C%E7%9F%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a15dd49f23.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a15dd49f23.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E9%94%8C%E7%9F%BF"
+ }
+}

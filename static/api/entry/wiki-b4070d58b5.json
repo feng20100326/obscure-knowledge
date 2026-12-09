@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b4070d58b5",
+  "title": "铁方镁石",
+  "short_answer": "铁方镁石（英語：Ferropericlase）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「铁方镁石」",
+   "chapter": "氧化物礦物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%93%81%E6%96%B9%E9%95%81%E7%9F%B3"
+  },
+  "tags": [
+   "岩石学",
+   "氧化物礦物"
+  ],
+  "body": [
+   "铁方镁石（英語：Ferropericlase）",
+   "或菱鎂礦（magnesiowüstite, 是一種鎂和鐵的氧化物，化學式為 (Mg,Fe)O。 它與硅酸鹽鈣鈦礦（silicate perovskite） ((Mg,Fe)SiO3) 被認爲為地幔的主要成分之一。硅酸鹽鈣鈦礦是具有鈣鈦礦結構的矽酸鎂鐵。一些天然鑽石中的包裹體含鐵方鎂石。含異常高鐵質的鑽石可能來自最下的地幔",
+   "。 在地核附近的地幔有一些離散的超低地震波速區，這些被認為是鐵方鎂石積聚処，因為在高壓高溫下，地震波在穿鐵方鎂石時會明顯減慢",
+   "。 2018 年 5 月，方鎂石被證明在下地幔的高壓下，具有異向性。根據這異向性，地震學家和地質學家能由不同方向的地震波和波速度變化量，來判斷這些超低速帶是否確實是方鎂石。"
+  ],
+  "faq": [
+   {
+    "q": "铁方镁石是什么？",
+    "a": "铁方镁石（英語：Ferropericlase）（本条依据中文维基百科「铁方镁石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "铁方镁石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：或菱鎂礦（magnesiowüstite, 是一種鎂和鐵的氧化物，化學式為 (Mg,Fe)O。 它與硅酸鹽鈣鈦礦（silicate perovskite） ((Mg,Fe)SiO3) 被認爲為地幔的主要成分之一。硅酸鹽鈣鈦礦是具有鈣鈦礦結構的矽酸鎂鐵。一些天然鑽石中的包裹體含鐵方鎂石。含異常高鐵質的鑽石可能來自最下的地幔 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%93%81%E6%96%B9%E9%95%81%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4070d58b5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b4070d58b5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%93%81%E6%96%B9%E9%95%81%E7%9F%B3"
+ }
+}

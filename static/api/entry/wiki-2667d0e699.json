@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2667d0e699",
+  "title": "急性呼吸窘迫症候群",
+  "short_answer": "急性呼吸窘迫综合征（英語：Acute respiratory distress syndrome，ARDS），又称湿肺（wet lung）是由多种肺内因素（肺炎、误吸等）或肺外因素（脓毒症、急性胰腺炎、外伤等）所诱发的一种危及生命的非心源性肺水肿，伴有严重低氧血症、肺顺应性降低、动静脉分流增多和生理死腔增加。以肺容积减少、肺顺应性降低、严重的通气／血流比例失调为病理生理特征，临床上表现为进行性低氧血症和呼吸窘迫，肺部影像学上表现为非均一",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「急性呼吸窘迫症候群」",
+   "chapter": "症候群",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%80%A5%E6%80%A7%E5%91%BC%E5%90%B8%E7%AA%98%E8%BF%AB%E7%97%87%E5%80%99%E7%BE%A4"
+  },
+  "tags": [
+   "呼吸系统疾病",
+   "孤立的子导航框",
+   "症候群"
+  ],
+  "body": [
+   "急性呼吸窘迫综合征（英語：Acute respiratory distress syndrome，ARDS），又称湿肺（wet lung）是由多种肺内因素（肺炎、误吸等）或肺外因素（脓毒症、急性胰腺炎、外伤等）所诱发的一种危及生命的非心源性肺水肿，伴有严重低氧血症、肺顺应性降低、动静脉分流增多和生理死腔增加。以肺容积减少、肺顺应性降低、严重的通气／血流比例失调为病理生理特征，临床上表现为进行性低氧血症和呼吸窘迫，肺部影像学上表现为非均一性的渗出性病变。ARDS是急性呼吸衰竭最常见的类型。",
+   "旧称急性肺损伤（Acute lung injury，ALI）现归属于轻症ARDS的范畴。"
+  ],
+  "faq": [
+   {
+    "q": "急性呼吸窘迫症候群是什么？",
+    "a": "急性呼吸窘迫综合征（英語：Acute respiratory distress syndrome，ARDS），又称湿肺（wet lung）是由多种肺内因素（肺炎、误吸等）或肺外因素（脓毒症、急性胰腺炎、外伤等）所诱发的一种危及生命的非心源性肺水肿，伴有严重低氧血症、肺顺应性降低、动静脉分流增多和生理死腔增加。以肺容积减少、肺顺应性降低、严重的通气／血流比例失调为病理生理特征，临床上表现为进行性低氧血症和呼吸窘迫，肺部影像学上表现为非均一（本条依据中文维基百科「急性呼吸窘迫症候群」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "急性呼吸窘迫症候群有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：旧称急性肺损伤（Acute lung injury，ALI）现归属于轻症ARDS的范畴。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%80%A5%E6%80%A7%E5%91%BC%E5%90%B8%E7%AA%98%E8%BF%AB%E7%97%87%E5%80%99%E7%BE%A4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2667d0e699.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2667d0e699.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%80%A5%E6%80%A7%E5%91%BC%E5%90%B8%E7%AA%98%E8%BF%AB%E7%97%87%E5%80%99%E7%BE%A4"
+ }
+}

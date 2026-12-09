@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9ba3e1e41b",
+  "title": "台灣原生百合",
+  "short_answer": "臺灣原生百合是對臺灣原生種的百合屬植物之統稱，包括以下3個物種（區分成4個變種）：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「台灣原生百合」",
+   "chapter": "球根花卉",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%8E%9F%E7%94%9F%E7%99%BE%E5%90%88"
+  },
+  "tags": [
+   "台灣植物",
+   "球根花卉",
+   "百合屬"
+  ],
+  "body": [
+   "臺灣原生百合是對臺灣原生種的百合屬植物之統稱，包括以下3個物種（區分成4個變種）：",
+   "條葉百合 (Lilium callosum Sieb. et Zucc., Fl. Jap. 1: 86, t. 41. 1939. ——L. tatanense Hay., Icon. Pl. Form. 4: 98. 1914)",
+   "產臺灣、廣東、浙江、安徽、江蘇、河南和東北。生山坡或草叢中，海拔182-640米。朝鮮和日本也有分佈。",
+   "野小百合 (Lilium callosum var.flaviflorum Makino)：",
+   "葉無柄，線形，長 5 ～ 12 公分，寬 3 ～ 6 毫米。花柄長 2.5 ～ 4 公分；花被片長 3 ～ 5 公分，紅色或黃紅色，具少許斑點。蒴果狹長橢圓形，長 2.5 ～ 3 公分。",
+   "臺灣北部低海拔山區。"
+  ],
+  "faq": [
+   {
+    "q": "台灣原生百合是什么？",
+    "a": "臺灣原生百合是對臺灣原生種的百合屬植物之統稱，包括以下3個物種（區分成4個變種）：（本条依据中文维基百科「台灣原生百合」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "台灣原生百合有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：條葉百合 (Lilium callosum Sieb. et Zucc., Fl. Jap. 1: 86, t. 41. 1939. ——L. tatanense Hay., Icon. Pl. Form. 4: 98. 1914) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%8E%9F%E7%94%9F%E7%99%BE%E5%90%88"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ba3e1e41b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9ba3e1e41b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%8E%9F%E7%94%9F%E7%99%BE%E5%90%88"
+ }
+}

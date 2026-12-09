@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-03551d5247",
+  "title": "急性冠状动脉综合征",
+  "short_answer": "急性冠状动脉综合征（acute coronary syndrome，ACS）又称急性冠脉综合征，是一组由急性心肌缺血引起的临床综合征，包括不稳定型心绞痛、急性心肌梗死、心源性猝死。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「急性冠状动脉综合征」",
+   "chapter": "醫療急症",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%80%A5%E6%80%A7%E5%86%A0%E7%8A%B6%E5%8A%A8%E8%84%89%E7%BB%BC%E5%90%88%E5%BE%81"
+  },
+  "tags": [
+   "缺血性心脏病",
+   "醫療急症"
+  ],
+  "body": [
+   "急性冠状动脉综合征（acute coronary syndrome，ACS）又称急性冠脉综合征，是一组由急性心肌缺血引起的临床综合征，包括不稳定型心绞痛、急性心肌梗死、心源性猝死。",
+   "ACS成因是冠状动脉内粥样斑块破裂、表面破损或出现裂纹，继而出血和血栓形成，引起冠状动脉不完全或完全梗阻，以致心肌供血严重不足的临床综合征。其临床表现为不稳定型心绞痛、急性心肌梗死或心源性猝死。最常见的症状是胸部有挤压般的疼痛，常放射至左臂或下颌角点（gonion），并伴有恶心和出汗。",
+   "ACS分型在中国的占比为：急性心肌梗死约占65％（ST段抬高型心肌梗死（ST elevation myocardial infarction, STEMI）约50％，非ST段抬高型心肌梗死（non ST elevation myocardial infarction, NSTEMI）约15％-20%）以及不稳定型心绞痛（unstable angina）约占25%-35％。",
+   "相对于急性冠脉综合征的，称为慢性冠脉综合征，两者皆属于冠状动脉疾病。"
+  ],
+  "faq": [
+   {
+    "q": "急性冠状动脉综合征是什么？",
+    "a": "急性冠状动脉综合征（acute coronary syndrome，ACS）又称急性冠脉综合征，是一组由急性心肌缺血引起的临床综合征，包括不稳定型心绞痛、急性心肌梗死、心源性猝死。（本条依据中文维基百科「急性冠状动脉综合征」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "急性冠状动脉综合征有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：ACS成因是冠状动脉内粥样斑块破裂、表面破损或出现裂纹，继而出血和血栓形成，引起冠状动脉不完全或完全梗阻，以致心肌供血严重不足的临床综合征。其临床表现为不稳定型心绞痛、急性心肌梗死或心源性猝死。最常见的症状是胸部有挤压般的疼痛，常放射至左臂或下颌角点（gonion），并伴有恶心和出汗。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%80%A5%E6%80%A7%E5%86%A0%E7%8A%B6%E5%8A%A8%E8%84%89%E7%BB%BC%E5%90%88%E5%BE%81"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-03551d5247.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-03551d5247.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%80%A5%E6%80%A7%E5%86%A0%E7%8A%B6%E5%8A%A8%E8%84%89%E7%BB%BC%E5%90%88%E5%BE%81"
+ }
+}

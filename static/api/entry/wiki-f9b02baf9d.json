@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f9b02baf9d",
+  "title": "46,XX男性症候群",
+  "short_answer": "XX男性症候群（英語：XX male syndrome），也稱為德拉夏佩爾症候群（De la Chapelle syndrome），是一種罕見的間性狀況，指具有46,XX染色體核型的個體發育出男性表型。XX男性症候群的同義詞包括46,XX性分化疾患（46,XX DSD）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「46,XX男性症候群」",
+   "chapter": "症候群",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/46,XX%E7%94%B7%E6%80%A7%E7%97%87%E5%80%99%E7%BE%A4"
+  },
+  "tags": [
+   "先天性疾病",
+   "染色体异常",
+   "症候群",
+   "睾丸疾病",
+   "间性"
+  ],
+  "body": [
+   "XX男性症候群（英語：XX male syndrome），也稱為德拉夏佩爾症候群（De la Chapelle syndrome），是一種罕見的間性狀況，指具有46,XX染色體核型的個體發育出男性表型。XX男性症候群的同義詞包括46,XX性分化疾患（46,XX DSD）。",
+   "在90%的病例中，該症候群是由Y染色體上的SRY基因引起的，該基因負責觸發男性生殖系統的發育。在父親的减数分裂過程中，X和Y染色體的偽體染色體區域進行基因重組時，SRY基因異常地被包含在內。當帶有SRY基因的X染色體在受精過程中與來自母親的正常X染色體結合時，結果便形成XX男性。SRY陰性的XX男性是較少見的情況，這可能由於常染色体或X染色體基因的突變所引起。XX男性的男性化程度具有可變性。"
+  ],
+  "faq": [
+   {
+    "q": "46,XX男性症候群是什么？",
+    "a": "XX男性症候群（英語：XX male syndrome），也稱為德拉夏佩爾症候群（De la Chapelle syndrome），是一種罕見的間性狀況，指具有46,XX染色體核型的個體發育出男性表型。XX男性症候群的同義詞包括46,XX性分化疾患（46,XX DSD）。（本条依据中文维基百科「46,XX男性症候群」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "46,XX男性症候群有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：在90%的病例中，該症候群是由Y染色體上的SRY基因引起的，該基因負責觸發男性生殖系統的發育。在父親的减数分裂過程中，X和Y染色體的偽體染色體區域進行基因重組時，SRY基因異常地被包含在內。當帶有SRY基因的X染色體在受精過程中與來自母親的正常X染色體結合時，結果便形成XX男性。SRY陰性的XX男性是較少見的情況，這可能由於常染色体或X染色體基因的突變所引起 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/46,XX%E7%94%B7%E6%80%A7%E7%97%87%E5%80%99%E7%BE%A4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9b02baf9d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f9b02baf9d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/46,XX%E7%94%B7%E6%80%A7%E7%97%87%E5%80%99%E7%BE%A4"
+ }
+}

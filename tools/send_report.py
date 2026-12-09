@@ -28,28 +28,38 @@ def build_body(data):
     lines.append(f"时间：{data.get('时间', datetime.now().strftime('%Y-%m-%d %H:%M'))}")
     lines.append(f"站点：{SITE}")
     lines.append('')
-    lines.append('【一】站点可用性')
+    lines.append('【一】内容资产（核心：供 AI Agent 引用）')
+    ca = data.get('内容资产', {})
+    if ca:
+        lines.append(f"  条目总数：{ca.get('total')}（唯一标题 {ca.get('唯一标题')}，必须相等）")
+        lines.append(f"  领域分类：{ca.get('分类数')}")
+        lines.append(f"  置信度分布：{ca.get('置信度分布', '')}")
+        lines.append(f"  sitemap URL：{ca.get('sitemap_urls')}  |  llms-full 分册：{ca.get('llms_full_分册')}")
+    else:
+        lines.append('  （本次未采集）')
+    lines.append('')
+    lines.append('【二】Agent 消费通道可用性（每项都实测 HTTP 状态）')
+    for name, st in (data.get('Agent通道') or {}).items():
+        lines.append(f"  {name:<26} HTTP {st}")
+    lines.append('')
+    lines.append('【三】站点可用性')
     lines.append(f"  首页 HTTP {av.get('首页')}  |  sitemap HTTP {av.get('sitemap')}"
-                 f"（{av.get('sitemap_urls')} 个URL）  |  API HTTP {av.get('api')}"
+                 f"（{av.get('sitemap_urls')} 个URL / {av.get('sitemap分片数', 1)} 分片）  |  API HTTP {av.get('api')}"
                  f"  |  llms.txt HTTP {av.get('llms.txt')}")
     lines.append(f"  条目页实际可达：{av.get('条目页可达')} 个")
     lines.append('')
-    lines.append('【二】搜索引擎收录')
+    lines.append('【四】搜索引擎收录（次要指标）')
     for e in data.get('搜索引擎', []):
-        mark = '✅已收录' if e.get('收录') else '⏳未收录'
+        mark = '已收录' if e.get('收录') else '未收录'
         extra = e.get('条数数') or e.get('命中数') or e.get('条数') or ''
         lines.append(f"  {e.get('引擎'):<12} {mark}  {extra}")
-    bd = data.get('百度收录量', {})
-    if bd.get('收录量提示'):
-        lines.append(f"  百度收录量提示：{bd['收录量提示']}")
     lines.append('')
-    lines.append('【三】内容资产')
+    lines.append('【五】精选条目')
     ents = data.get('条目清单', [])
-    lines.append(f"  在库条目：{len(ents)}+ 条（完整清单见站内 /api/knowledge.json）")
     for e in ents:
         lines.append(f"    · {e.get('条目')}")
     lines.append('')
-    lines.append('【四】今日动作')
+    lines.append('【六】今日动作')
     for a in data.get('今日动作', ['（本次为自动体检，未做内容改动）']):
         lines.append(f"  - {a}")
     lines.append('')

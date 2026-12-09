@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-74b8ad1f43",
+  "title": "氢化羰基三(三苯基膦)合铑(I)",
+  "short_answer": "氢化羰基三(三苯基膦)合铑(I)是一种配位化合物，化学系为RhH(CO)[P(C6H5)3]3，它是可溶于苯的黄色固体，在工业上用于氢甲酰化反应。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「氢化羰基三(三苯基膦)合铑(I)」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B0%A2%E5%8C%96%E7%BE%B0%E5%9F%BA%E4%B8%89(%E4%B8%89%E8%8B%AF%E5%9F%BA%E8%86%A6)%E5%90%88%E9%93%91(I)"
+  },
+  "tags": [
+   "一价铑化合物",
+   "三苯基膦配合物",
+   "催化剂",
+   "均相催化",
+   "羰基配合物",
+   "配位氢化物",
+   "有机化学试剂"
+  ],
+  "body": [
+   "氢化羰基三(三苯基膦)合铑(I)是一种配位化合物，化学系为RhH(CO)[P(C6H5)3]3，它是可溶于苯的黄色固体，在工业上用于氢甲酰化反应。",
+   "它可由RhCl(CO)[P(C6H5)3]2的还原制得：",
+   "[RhCl(CO)(PPh3)2]  +  NaBH4  +  PPh3   →   [RhH(CO)(PPh3)3]  +  NaCl  +  BH3",
+   "它可由三氯化铑、三苯基膦和甲醛在碱性的醇溶液中反应得到。"
+  ],
+  "faq": [
+   {
+    "q": "氢化羰基三(三苯基膦)合铑(I)是什么？",
+    "a": "氢化羰基三(三苯基膦)合铑(I)是一种配位化合物，化学系为RhH(CO)[P(C6H5)3]3，它是可溶于苯的黄色固体，在工业上用于氢甲酰化反应。（本条依据中文维基百科「氢化羰基三(三苯基膦)合铑(I)」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "氢化羰基三(三苯基膦)合铑(I)有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：它可由RhCl(CO)[P(C6H5)3]2的还原制得： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B0%A2%E5%8C%96%E7%BE%B0%E5%9F%BA%E4%B8%89(%E4%B8%89%E8%8B%AF%E5%9F%BA%E8%86%A6)%E5%90%88%E9%93%91(I)"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-74b8ad1f43.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-74b8ad1f43.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%B0%A2%E5%8C%96%E7%BE%B0%E5%9F%BA%E4%B8%89(%E4%B8%89%E8%8B%AF%E5%9F%BA%E8%86%A6)%E5%90%88%E9%93%91(I)"
+ }
+}

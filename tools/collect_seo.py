@@ -124,11 +124,70 @@ def baidu_index_count():
     m2 = re.search(r'相关结果约[\d,]+', html)
     return {'收录量提示': m.group(1) if m else (m2.group(0) if m2 else '未取到')}
 
+AGENT_ENDPOINTS = [
+    ('api/manifest.json', 'Agent 冷启动清单'),
+    ('api/search-index.json', '检索索引(含出处摘要)'),
+    ('api/knowledge.json', '全库JSON'),
+    ('api/knowledge.jsonl', 'RAG JSONL'),
+    ('api/dataset.json', 'schema.org Dataset'),
+    ('api/entry/hlm-jiageng.json', '单条JSON示例'),
+    ('llms.txt', 'llmstxt.org 规范索引'),
+    ('llms-full.txt', '全文合订索引'),
+    ('llms-full-0.txt', '全文分册'),
+    ('AGENTS.md', '引用规则'),
+    ('cite.html', '引用页/BibTeX'),
+    ('search.html', '站内搜索'),
+    ('feed.xml', 'RSS'),
+    ('sitemap.xml', 'sitemap索引'),
+    ('robots.txt', 'robots'),
+    ('md/hlm-jiageng.md', '单条Markdown'),
+]
+
+
+def agent_channels():
+    """实测每个 Agent 消费端点的 HTTP 状态——这是本库的核心可用性指标"""
+    out = {}
+    for path, desc in AGENT_ENDPOINTS:
+        _, code = get(SITE + '/' + path, timeout=20)
+        out[f'{path} ({desc})'] = code
+    return out
+
+
+def content_assets():
+    """内容资产统计：条目数、唯一标题数（必须相等）、分类数、置信度分布"""
+    import json as _json
+    try:
+        idx = _json.loads(get(SITE + '/api/search-index.json', timeout=40)[1])
+        ents = idx.get('entries', [])
+        titles = {e.get('title') for e in ents}
+        cats = {e.get('cat') for e in ents}
+        dist = {}
+        for e in ents:
+            k = (e.get('confidence') or '')[:12]
+            dist[k] = dist.get(k, 0) + 1
+        dist_s = '，'.join(f'{v}条 {k}' for k, v in
+                           sorted(dist.items(), key=lambda kv: -kv[1])[:4])
+        shards = len(list((ROOT / 'static').glob('llms-full-*.txt')))
+        return {
+            'total': idx.get('total'),
+            '唯一标题': len(titles),
+            '分类数': len(cats),
+            '置信度分布': dist_s,
+            'sitemap_urls': sum(len(re.findall(r'<url>', f.read_text(encoding='utf-8', errors='ignore')))
+                                for f in (ROOT / 'static').glob('sitemap-*.xml')),
+            'llms_full_分册': shards,
+        }
+    except Exception as e:
+        return {'error': f'{type(e).__name__}: {str(e)[:80]}'}
+
+
 def main():
     data = {
         '时间': datetime.now().strftime('%Y-%m-%d %H:%M'),
         '站点': SITE,
         '可用性': site_status(),
+        '内容资产': content_assets(),
+        'Agent通道': agent_channels(),
         '搜索引擎': [],
     }
     for eng in ('Bing', '百度', 'DuckDuckGo'):
@@ -144,7 +203,7 @@ def main():
 
     out = ROOT / '_seo_data.json'
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
-    print(json.dumps(data, ensure_ascii=False, indent=1)[:2500])
+    print(json.dumps(data, ensure_ascii=False, indent=1)[:3000])
     return data
 
 if __name__ == '__main__':

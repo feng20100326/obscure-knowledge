@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-825f9afd91",
+  "title": "X连锁淋巴细胞增生性疾病",
+  "short_answer": "X连锁淋巴细胞增生性疾病（X-linked lymphoproliferative disease），又名邓肯病（Duncan's disease）或珀蒂洛综合征（Purtilo syndrome），是一种淋巴增生性障碍。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「X连锁淋巴细胞增生性疾病」",
+   "chapter": "症候群",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/X%E8%BF%9E%E9%94%81%E6%B7%8B%E5%B7%B4%E7%BB%86%E8%83%9E%E5%A2%9E%E7%94%9F%E6%80%A7%E7%96%BE%E7%97%85"
+  },
+  "tags": [
+   "症候群",
+   "罕見疾病"
+  ],
+  "body": [
+   "X连锁淋巴细胞增生性疾病（X-linked lymphoproliferative disease），又名邓肯病（Duncan's disease）或珀蒂洛综合征（Purtilo syndrome），是一种淋巴增生性障碍。",
+   "患有X连锁淋巴细胞增生性疾病的男孩无法对人類疱疹病毒第四型病毒（EBV）产生免疫反应，故常死于骨髓衰竭、不可逆肝炎和恶性淋巴瘤。然而，EBV与X连锁淋巴细胞增生性疾病之间的关系尚未明确。患者体内产生的CD27记忆B细胞数量不足。",
+   "由于邓肯一家18名男性有6名死于淋巴细胞增生性疾病，包括暴发性傳染性單核白血球增多症和淋巴瘤，故此病又称邓肯病。珀蒂洛综合征一名则得名于华盛顿州美国陆军病理学中心病理学家兼免疫学家戴维·西奥多·珀蒂洛（David Theodore Purtilo）博士（1939–1992），于1970年代初发现此病。珀蒂洛是明尼蘇達州杜魯斯人，在一名患者中发现此病后，便率先展开研究。1980年代后期，珀蒂洛居住于內布拉斯加州奥马哈，于1992年9月28日在佛罗里达去世。"
+  ],
+  "faq": [
+   {
+    "q": "X连锁淋巴细胞增生性疾病是什么？",
+    "a": "X连锁淋巴细胞增生性疾病（X-linked lymphoproliferative disease），又名邓肯病（Duncan's disease）或珀蒂洛综合征（Purtilo syndrome），是一种淋巴增生性障碍。（本条依据中文维基百科「X连锁淋巴细胞增生性疾病」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "X连锁淋巴细胞增生性疾病有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：患有X连锁淋巴细胞增生性疾病的男孩无法对人類疱疹病毒第四型病毒（EBV）产生免疫反应，故常死于骨髓衰竭、不可逆肝炎和恶性淋巴瘤。然而，EBV与X连锁淋巴细胞增生性疾病之间的关系尚未明确。患者体内产生的CD27记忆B细胞数量不足。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/X%E8%BF%9E%E9%94%81%E6%B7%8B%E5%B7%B4%E7%BB%86%E8%83%9E%E5%A2%9E%E7%94%9F%E6%80%A7%E7%96%BE%E7%97%85"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-825f9afd91.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-825f9afd91.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/X%E8%BF%9E%E9%94%81%E6%B7%8B%E5%B7%B4%E7%BB%86%E8%83%9E%E5%A2%9E%E7%94%9F%E6%80%A7%E7%96%BE%E7%97%85"
+ }
+}

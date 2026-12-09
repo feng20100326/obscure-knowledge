@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-63c79de180",
+  "title": "法线",
+  "short_answer": "三维平面的法线，或稱法向量（英語：Normal）是垂直于该平面的三维向量。曲面在某点P处的法线为垂直于该点切平面（tangent plane）的向量。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「法线」",
+   "chapter": "几何学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B3%95%E7%BA%BF"
+  },
+  "tags": [
+   "三维计算机图形学",
+   "几何学",
+   "向量分析"
+  ],
+  "body": [
+   "三维平面的法线，或稱法向量（英語：Normal）是垂直于该平面的三维向量。曲面在某点P处的法线为垂直于该点切平面（tangent plane）的向量。",
+   "法線是与多边形（polygon）的曲面垂直的理論線，一個平面（plane）存在無限個法向量（normal vector）。在電腦圖學（computer graphics）的領域裡，法線決定著曲面與光源（light source）的浓淡处理（Flat Shading），对于每个点光源位置，其亮度取决于曲面法线的方"
+  ],
+  "faq": [
+   {
+    "q": "法线是什么？",
+    "a": "三维平面的法线，或稱法向量（英語：Normal）是垂直于该平面的三维向量。曲面在某点P处的法线为垂直于该点切平面（tangent plane）的向量。（本条依据中文维基百科「法线」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "法线有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：法線是与多边形（polygon）的曲面垂直的理論線，一個平面（plane）存在無限個法向量（normal vector）。在電腦圖學（computer graphics）的領域裡，法線決定著曲面與光源（light source）的浓淡处理（Flat Shading），对于每个点光源位置，其亮度取决于曲面法线的方 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B3%95%E7%BA%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-63c79de180.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-63c79de180.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%B3%95%E7%BA%BF"
+ }
+}

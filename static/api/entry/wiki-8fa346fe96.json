@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8fa346fe96",
+  "title": "菲鲁兹巴赫特猜想",
+  "short_answer": "在數論中，菲鲁兹巴赫特猜想（Firoozbakht's conjecture 或 Firoozbakht conjecture）是數學上關於質數分布的一個猜想。該猜想以伊朗數學家法丽德·菲鲁兹巴赫特的名字命名，她於1982年提出此猜想。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「菲鲁兹巴赫特猜想」",
+   "chapter": "数论未解决问题",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8F%B2%E9%B2%81%E5%85%B9%E5%B7%B4%E8%B5%AB%E7%89%B9%E7%8C%9C%E6%83%B3"
+  },
+  "tags": [
+   "数论未解决问题",
+   "素数猜想"
+  ],
+  "body": [
+   "在數論中，菲鲁兹巴赫特猜想（Firoozbakht's conjecture 或 Firoozbakht conjecture）是數學上關於質數分布的一個猜想。該猜想以伊朗數學家法丽德·菲鲁兹巴赫特的名字命名，她於1982年提出此猜想。",
+   "該猜想聲稱，pn1/n是一個嚴格遞減函數（其中pn是第n個質數），也就是說",
+   "pn+1n+1<pnn for all n≥1.",
+   "或等價地",
+   "pn+1<pn1+1n for all n≥1,",
+   "相關內容可見A182134及A246782。"
+  ],
+  "faq": [
+   {
+    "q": "菲鲁兹巴赫特猜想是什么？",
+    "a": "在數論中，菲鲁兹巴赫特猜想（Firoozbakht's conjecture 或 Firoozbakht conjecture）是數學上關於質數分布的一個猜想。該猜想以伊朗數學家法丽德·菲鲁兹巴赫特的名字命名，她於1982年提出此猜想。（本条依据中文维基百科「菲鲁兹巴赫特猜想」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "菲鲁兹巴赫特猜想有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：該猜想聲稱，pn1/n是一個嚴格遞減函數（其中pn是第n個質數），也就是說 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8F%B2%E9%B2%81%E5%85%B9%E5%B7%B4%E8%B5%AB%E7%89%B9%E7%8C%9C%E6%83%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fa346fe96.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8fa346fe96.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8F%B2%E9%B2%81%E5%85%B9%E5%B7%B4%E8%B5%AB%E7%89%B9%E7%8C%9C%E6%83%B3"
+ }
+}

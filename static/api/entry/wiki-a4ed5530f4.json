@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a4ed5530f4",
+  "title": "光澤劑",
+  "short_answer": "光澤劑（英語：glazing agent）又稱拋光劑（英語：polishing agent），是一種使食品外觀維持光澤或製作保護塗層的食品添加物，其主要成分多為蠟。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「光澤劑」",
+   "chapter": "食品小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%89%E6%BE%A4%E5%8A%91"
+  },
+  "tags": [
+   "全部小作品",
+   "食品小作品",
+   "食品添加剂"
+  ],
+  "body": [
+   "光澤劑（英語：glazing agent）又稱拋光劑（英語：polishing agent），是一種使食品外觀維持光澤或製作保護塗層的食品添加物，其主要成分多為蠟。",
+   "以下列舉一些常見的光澤劑，後方附註有歐盟對其認可之食品添加物的E編碼：",
+   "硬脂酸（E570）",
+   "蜂蠟（E907）",
+   "小燭樹蠟（E902）",
+   "巴西棕櫚蠟（E903）"
+  ],
+  "faq": [
+   {
+    "q": "光澤劑是什么？",
+    "a": "光澤劑（英語：glazing agent）又稱拋光劑（英語：polishing agent），是一種使食品外觀維持光澤或製作保護塗層的食品添加物，其主要成分多為蠟。（本条依据中文维基百科「光澤劑」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "光澤劑有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：以下列舉一些常見的光澤劑，後方附註有歐盟對其認可之食品添加物的E編碼： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%89%E6%BE%A4%E5%8A%91"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4ed5530f4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a4ed5530f4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%89%E6%BE%A4%E5%8A%91"
+ }
+}

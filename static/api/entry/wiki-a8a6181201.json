@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a8a6181201",
+  "title": "拉馬努金-索德納常數",
+  "short_answer": "拉馬努金-索德納常數（英語：Ramanujan–Soldner constant）也稱為索德納常數，定義為对数积分函數的唯一正根，得名自拉马努金及約翰·馮·索德納。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「拉馬努金-索德納常數」",
+   "chapter": "数论小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%8B%89%E9%A6%AC%E5%8A%AA%E9%87%91-%E7%B4%A2%E5%BE%B7%E7%B4%8D%E5%B8%B8%E6%95%B8"
+  },
+  "tags": [
+   "全部小作品",
+   "数论小作品",
+   "數學常數",
+   "斯里尼瓦瑟·拉马努金"
+  ],
+  "body": [
+   "拉馬努金-索德納常數（英語：Ramanujan–Soldner constant）也稱為索德納常數，定義為对数积分函數的唯一正根，得名自拉马努金及約翰·馮·索德納。",
+   "拉馬努金-索德納常數的數值近似值μ ≈ 1.451369234883381050283968485892027449493… （OEIS數列A070769）。",
+   "对数积分的定義為",
+   "li(x)=∫0xdtln⁡t,",
+   "可得",
+   "li(x)=li(x)−li(μ)"
+  ],
+  "faq": [
+   {
+    "q": "拉馬努金-索德納常數是什么？",
+    "a": "拉馬努金-索德納常數（英語：Ramanujan–Soldner constant）也稱為索德納常數，定義為对数积分函數的唯一正根，得名自拉马努金及約翰·馮·索德納。（本条依据中文维基百科「拉馬努金-索德納常數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "拉馬努金-索德納常數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：拉馬努金-索德納常數的數值近似值μ ≈ 1.451369234883381050283968485892027449493… （OEIS數列A070769）。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%8B%89%E9%A6%AC%E5%8A%AA%E9%87%91-%E7%B4%A2%E5%BE%B7%E7%B4%8D%E5%B8%B8%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8a6181201.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a8a6181201.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E9%A6%AC%E5%8A%AA%E9%87%91-%E7%B4%A2%E5%BE%B7%E7%B4%8D%E5%B8%B8%E6%95%B8"
+ }
+}
