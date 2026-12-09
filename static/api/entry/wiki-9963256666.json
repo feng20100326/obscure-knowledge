@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-9963256666",
-  "title": "地质工程（地质学）",
+  "title": "地质工程",
   "short_answer": "工程地质学（英語：Geological engineering）是研究人类的工程活动与地质环境的相互作用，以便认识评价，改造和保护地质环境的学问。是地质学的一个分支。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「地质工程」",
    "chapter": "地质学",
@@ -14,9 +14,6 @@
    "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9C%B0%E8%B4%A8%E5%B7%A5%E7%A8%8B"
   },
   "tags": [
-   "含有英語的條目",
-   "地质学",
-   "维基百科",
    "地质学"
   ],
   "body": [

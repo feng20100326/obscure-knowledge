@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-5981186575",
-  "title": "布衣将相（西汉）",
+  "title": "布衣将相",
   "short_answer": "布衣将相，史家对西汉初年将相出身的概括。西汉政权建立后形成的由布衣出身的人致身将相。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「布衣将相」",
    "chapter": "西汉",
@@ -14,8 +14,6 @@
    "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B8%83%E8%A1%A3%E5%B0%86%E7%9B%B8"
   },
   "tags": [
-   "西汉",
-   "维基百科",
    "西汉"
   ],
   "body": [

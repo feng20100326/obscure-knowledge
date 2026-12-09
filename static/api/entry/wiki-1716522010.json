@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-1716522010",
-  "title": "生物药剂学（生物学）",
+  "title": "生物药剂学",
   "short_answer": "生物藥劑學是研究给藥後藥物的吸收（Absorption）分佈（Distribution）代謝（Metabolism）排泄（Elimination）　的整個體內過程，包含各種製劑因素和生物因素對這一過程與藥效的影響。此外，生物药剂学通过药物对生物细胞产生的反应过程来达到施药者想要达到的目的。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「生物药剂学」",
    "chapter": "生物学",
@@ -15,9 +15,7 @@
   },
   "tags": [
    "生物学",
-   "藥學",
-   "维基百科",
-   "生物学"
+   "藥學"
   ],
   "body": [
    "生物藥劑學是研究给藥後藥物的吸收（Absorption）分佈（Distribution）代謝（Metabolism）排泄（Elimination）　的整個體內過程，包含各種製劑因素和生物因素對這一過程與藥效的影響。此外，生物药剂学通过药物对生物细胞产生的反应过程来达到施药者想要达到的目的。",

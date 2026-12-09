@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-2001004447",
-  "title": "超高溫消毒法（饮料）",
+  "title": "超高溫消毒法",
   "short_answer": "超高溫消毒法（英語：Ultra-high-temperature processing、ultra-heat treatment，簡稱UHT，或ultra-pasteurization）是一種通過在極短時間內加溫為食物几乎滅菌的方法（用135~150°C加熱2~3秒）。這個溫度才能夠殺死殘留在牛奶中的芽孢。最常用這種方式來消毒的是牛奶，不過這種過程同樣運用於果汁、奶油、豆漿、優格、葡萄酒、湯、蜂蜜以及濃湯。這種消毒法在1960年代被發明",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「超高溫消毒法」",
    "chapter": "饮料",
@@ -14,11 +14,7 @@
    "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B6%85%E9%AB%98%E6%BA%AB%E6%B6%88%E6%AF%92%E6%B3%95"
   },
   "tags": [
-   "包含GND标识符的维基百科条目",
-   "含有英語的條目",
    "食品保存",
-   "饮料",
-   "维基百科",
    "饮料"
   ],
   "body": [

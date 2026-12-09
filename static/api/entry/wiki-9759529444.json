@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-9759529444",
-  "title": "巴尼斯G函数（数论）",
+  "title": "巴尼斯G函数",
   "short_answer": "巴尼斯G函数是超级阶乘函数在复数上的扩展。它与Γ函数、K函数以及格莱舍常数（Glaisher constant）有关。以数学家欧尼斯特·巴尼斯（Ernest William Barnes）的名字命名。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「巴尼斯G函数」",
    "chapter": "数论",
@@ -15,8 +15,6 @@
   },
   "tags": [
    "伽玛及相关函数",
-   "数论",
-   "维基百科",
    "数论"
   ],
   "body": [

@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-7922737890",
-  "title": "機率公設（概率论）",
+  "title": "機率公設",
   "short_answer": "機率公理（英語：Probability axioms）是概率論的公理，任何事件發生的概率的定義均滿足概率公理。因其提出者为安德烈·柯尔莫果洛夫，也被稱为柯尔莫果洛夫公理（Kolmogorov axioms）。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「機率公設」",
    "chapter": "概率论",
@@ -15,9 +15,6 @@
   },
   "tags": [
    "公理",
-   "含有英語的條目",
-   "概率论",
-   "维基百科",
    "概率论"
   ],
   "body": [

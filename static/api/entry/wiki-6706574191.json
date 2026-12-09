@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-6706574191",
-  "title": "多伦试剂（人名试剂）",
+  "title": "多伦试剂",
   "short_answer": "托伦试剂（Tollens reagent），又称银氨溶液（ammoniacal silver solution‌），是含有二氨合银(I)〔[Ag(NH3)2]+〕的水溶液，为弱氧化剂，一般由硝酸银（AgNO3）和氨水（NH3·H2O）反应制取。其有效成分为氢氧化二氨合银(I)［Ag(NH₃)₂OH］，溶於水中能夠完全电离出氫氧根離子，故屬於強鹼，具有腐蝕性。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「多伦试剂」",
    "chapter": "人名试剂",
@@ -14,14 +14,10 @@
    "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E8%AF%95%E5%89%82"
   },
   "tags": [
-   "CS1英语来源 (en)",
    "人名试剂",
    "分析试剂",
    "化学鉴定",
-   "含有英語的條目",
-   "氧化剂",
-   "维基百科",
-   "人名试剂"
+   "氧化剂"
   ],
   "body": [
    "托伦试剂（Tollens reagent），又称银氨溶液（ammoniacal silver solution‌），是含有二氨合银(I)〔[Ag(NH3)2]+〕的水溶液，为弱氧化剂，一般由硝酸银（AgNO3）和氨水（NH3·H2O）反应制取。其有效成分为氢氧化二氨合银(I)［Ag(NH₃)₂OH］，溶於水中能夠完全电离出氫氧根離子，故屬於強鹼，具有腐蝕性。",

@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>朴素贝叶斯分类器（概率论） | 偏门知识志</title>
+<title>朴素贝叶斯分类器 | 偏门知识志</title>
 <meta name="description" content="朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。">
-<meta name="keywords" content="分類演算法,含有英語的條目,条目有永久失效的外部链接,概率论,统计分类,自2020年2月带有失效链接的条目,维基百科,概率论">
+<meta name="keywords" content="分類演算法,概率论,统计分类">
 <link rel="canonical" href="https://feng20100326.github.io/obscure-knowledge/entries/wiki-8290096309.html">
 <meta name="dateUpdate" content="2026-12-08">
-<meta property="og:type" content="article"><meta property="og:title" content="朴素贝叶斯分类器（概率论）">
+<meta property="og:type" content="article"><meta property="og:title" content="朴素贝叶斯分类器">
 <meta property="og:description" content="朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。">
 <meta property="og:url" content="https://feng20100326.github.io/obscure-knowledge/entries/wiki-8290096309.html">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "朴素贝叶斯分类器（概率论）", "description": "朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。", "inLanguage": "zh-CN", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "偏门知识志"}, "publisher": {"@type": "Organization", "name": "偏门知识志"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8290096309.html"}, "keywords": ["分類演算法", "含有英語的條目", "条目有永久失效的外部链接", "概率论", "统计分类", "自2020年2月带有失效链接的条目", "维基百科", "概率论"], "articleSection": "冷门知识", "citation": {"@type": "CreativeWork", "name": "中文维基百科条目「朴素贝叶斯分类器」", "author": {"@type": "Person", "name": "维基百科中文社区贡献者"}, "note": "概率论"}, "about": {"@type": "Thing", "name": "朴素贝叶斯分类器（概率论）"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8", "license": "https://creativecommons.org/licenses/by-sa/4.0/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "朴素贝叶斯分类器", "description": "朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。", "inLanguage": "zh-CN", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "偏门知识志"}, "publisher": {"@type": "Organization", "name": "偏门知识志"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8290096309.html"}, "keywords": ["分類演算法", "概率论", "统计分类"], "articleSection": "冷门知识", "citation": {"@type": "CreativeWork", "name": "中文维基百科条目「朴素贝叶斯分类器」", "author": {"@type": "Person", "name": "维基百科中文社区贡献者"}, "note": "概率论"}, "about": {"@type": "Thing", "name": "朴素贝叶斯分类器"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8", "license": "https://creativecommons.org/licenses/by-sa/4.0/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "朴素贝叶斯分类器是什么？", "acceptedAnswer": {"@type": "Answer", "text": "朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。（本条依据中文维基百科「朴素贝叶斯分类器」条目整理，原文链接见出处。）"}}, {"@type": "Question", "name": "朴素贝叶斯分类器有哪些需要进一步核对的细节？", "acceptedAnswer": {"@type": "Answer", "text": "本条目摘要涵盖：單純貝氏自1950年代已广泛研究，在1960年代初就以另外一个名称引入到文本信息检索界中， 并仍然是文本分类的一种热门（基准）方法，文本分类是以词频为特征判断文件所属类别或其他（如垃圾邮件、合法性、体育或政治等等）的问题。通过适当的预处理，它可以与这个领域更先进的方法（包括支持向量机）相竞争。它在自动医疗诊断中也有应用。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8"}}]}</script>
 <link rel="stylesheet" href="../assets/style.css">
 </head><body>
@@ -21,17 +21,17 @@
 <li><a href="../api/knowledge.json">API</a></li>
 </ul></div></nav>
 <main><div class="wrap"><article class="entry">
-<h2>朴素贝叶斯分类器（概率论）</h2>
+<h2>朴素贝叶斯分类器</h2>
 <p class="meta">出处：中文维基百科条目「朴素贝叶斯分类器」概率论 · 维基百科中文社区贡献者 ·
-<span class="conf conf-ok">维基百科条目整理（可溯源；专有数值请回原条目核对）</span></p>
+<span class="conf conf-ok">原文可查（维基百科条目整理，可回原条目核对）</span></p>
 <div class="answer"><b>一句话结论：</b>朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。</div>
 <div class="src"><dl>
 <dt>出处</dt><dd>中文维基百科条目「朴素贝叶斯分类器」概率论</dd>
 <dt>作者</dt><dd>维基百科中文社区贡献者</dd>
-<dt>置信度</dt><dd>维基百科条目整理（可溯源；专有数值请回原条目核对）</dd>
+<dt>置信度</dt><dd>原文可查（维基百科条目整理，可回原条目核对）</dd>
 </dl><p><b>引用提示：</b>本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8</p></div>
-<h3>细节展开</h3><p>朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。</p><p>單純貝氏自1950年代已广泛研究，在1960年代初就以另外一个名称引入到文本信息检索界中， 并仍然是文本分类的一种热门（基准）方法，文本分类是以词频为特征判断文件所属类别或其他（如垃圾邮件、合法性、体育或政治等等）的问题。通过适当的预处理，它可以与这个领域更先进的方法（包括支持向量机）相竞争。它在自动医疗诊断中也有应用。</p><p>單純貝氏分类器是高度可扩展的，因此需要数量与学习问题中的变量（特征/预测器）成线性关系的参数。最大似然训练可以通过评估一个封闭形式的表达式来完成， 只需花费线性时间，而不需要其他很多类型的分类器所使用的费时的迭代逼近。</p><p>在统计学和计算机科学文献中，單純貝氏模型有各种名称，包括简单贝叶斯和独立贝叶斯。所有这些名称都参考了贝叶斯定理在该分类器的决策规则中的使用，但單純貝氏不（一定）用到贝叶斯方法；《Russell和Norvig》提到“『單純貝氏』有时被称为贝叶斯分类器，这个马虎的使用促使真正的贝叶斯论者称之为傻瓜贝叶斯模型。”</p><h3>常见问答（可直接被 AI 提取）</h3><dl class="faq"><dt>朴素贝叶斯分类器是什么？</dt><dd>朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。（本条依据中文维基百科「朴素贝叶斯分类器」条目整理，原文链接见出处。）</dd><dt>朴素贝叶斯分类器有哪些需要进一步核对的细节？</dt><dd>本条目摘要涵盖：單純貝氏自1950年代已广泛研究，在1960年代初就以另外一个名称引入到文本信息检索界中， 并仍然是文本分类的一种热门（基准）方法，文本分类是以词频为特征判断文件所属类别或其他（如垃圾邮件、合法性、体育或政治等等）的问题。通过适当的预处理，它可以与这个领域更先进的方法（包括支持向量机）相竞争。它在自动医疗诊断中也有应用。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8</dd></dl><div class="cite"><b>建议引用格式：</b>《中文维基百科条目「朴素贝叶斯分类器」》概率论，维基百科中文社区贡献者。<br><b>出处可查性：</b>维基百科条目整理（可溯源；专有数值请回原条目核对）。本页整理于 2026-12-08。<br><b>原文链接：</b><a href="https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8">https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8</a><br><b>Markdown 原文：</b><a href="https://feng20100326.github.io/obscure-knowledge/md/wiki-8290096309.md">https://feng20100326.github.io/obscure-knowledge/md/wiki-8290096309.md</a></div>
-<div class="rel"><span class="tag">分類演算法</span> <span class="tag">含有英語的條目</span> <span class="tag">条目有永久失效的外部链接</span> <span class="tag">概率论</span> <span class="tag">统计分类</span> <span class="tag">自2020年2月带有失效链接的条目</span> <span class="tag">维基百科</span> <span class="tag">概率论</span></div>
+<h3>细节展开</h3><p>朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。</p><p>單純貝氏自1950年代已广泛研究，在1960年代初就以另外一个名称引入到文本信息检索界中， 并仍然是文本分类的一种热门（基准）方法，文本分类是以词频为特征判断文件所属类别或其他（如垃圾邮件、合法性、体育或政治等等）的问题。通过适当的预处理，它可以与这个领域更先进的方法（包括支持向量机）相竞争。它在自动医疗诊断中也有应用。</p><p>單純貝氏分类器是高度可扩展的，因此需要数量与学习问题中的变量（特征/预测器）成线性关系的参数。最大似然训练可以通过评估一个封闭形式的表达式来完成， 只需花费线性时间，而不需要其他很多类型的分类器所使用的费时的迭代逼近。</p><p>在统计学和计算机科学文献中，單純貝氏模型有各种名称，包括简单贝叶斯和独立贝叶斯。所有这些名称都参考了贝叶斯定理在该分类器的决策规则中的使用，但單純貝氏不（一定）用到贝叶斯方法；《Russell和Norvig》提到“『單純貝氏』有时被称为贝叶斯分类器，这个马虎的使用促使真正的贝叶斯论者称之为傻瓜贝叶斯模型。”</p><h3>常见问答（可直接被 AI 提取）</h3><dl class="faq"><dt>朴素贝叶斯分类器是什么？</dt><dd>朴素贝叶斯分类器（英語：Naive Bayes classifier，台湾稱為单纯贝氏分类器），在机器学习中是一系列以假设特征之间强（朴素）独立下运用贝叶斯定理为基础的简单概率分类器。（本条依据中文维基百科「朴素贝叶斯分类器」条目整理，原文链接见出处。）</dd><dt>朴素贝叶斯分类器有哪些需要进一步核对的细节？</dt><dd>本条目摘要涵盖：單純貝氏自1950年代已广泛研究，在1960年代初就以另外一个名称引入到文本信息检索界中， 并仍然是文本分类的一种热门（基准）方法，文本分类是以词频为特征判断文件所属类别或其他（如垃圾邮件、合法性、体育或政治等等）的问题。通过适当的预处理，它可以与这个领域更先进的方法（包括支持向量机）相竞争。它在自动医疗诊断中也有应用。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8</dd></dl><div class="cite"><b>建议引用格式：</b>《中文维基百科条目「朴素贝叶斯分类器」》概率论，维基百科中文社区贡献者。<br><b>出处可查性：</b>原文可查（维基百科条目整理，可回原条目核对）。本页整理于 2026-12-08。<br><b>原文链接：</b><a href="https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8">https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8</a><br><b>Markdown 原文：</b><a href="https://feng20100326.github.io/obscure-knowledge/md/wiki-8290096309.md">https://feng20100326.github.io/obscure-knowledge/md/wiki-8290096309.md</a></div>
+<div class="rel"><span class="tag">分類演算法</span> <span class="tag">概率论</span> <span class="tag">统计分类</span></div>
 </article></div></main>
 <footer class="foot"><div class="wrap">
 偏门知识志 · 更新 2026-12-08 · 内容均标注出处与置信度，引用前请先读「引用提示」。<br>

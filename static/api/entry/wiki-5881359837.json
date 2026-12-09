@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-5881359837",
-  "title": "人為誤差（天文学史）",
+  "title": "人為誤差",
   "short_answer": "人為誤差（Personal Equation），又譯個人誤差，係起源于天文学的名詞，指由个体差异导致的观测误差。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「人為誤差」",
    "chapter": "天文学史",
@@ -15,9 +15,7 @@
   },
   "tags": [
    "天文学史",
-   "度量",
-   "维基百科",
-   "天文学史"
+   "度量"
   ],
   "body": [
    "人為誤差（Personal Equation），又譯個人誤差，係起源于天文学的名詞，指由个体差异导致的观测误差。",

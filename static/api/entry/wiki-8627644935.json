@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-8627644935",
-  "title": "鸿都门学（东汉）",
+  "title": "鸿都门学",
   "short_answer": "鸿都门学是東漢汉灵帝时設立的學校，以研討和教授词赋、小說、書法和書畫等內容為主。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「鸿都门学」",
    "chapter": "东汉",
@@ -14,8 +14,6 @@
    "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%B8%BF%E9%83%BD%E9%97%A8%E5%AD%A6"
   },
   "tags": [
-   "东汉",
-   "维基百科",
    "东汉"
   ],
   "body": [

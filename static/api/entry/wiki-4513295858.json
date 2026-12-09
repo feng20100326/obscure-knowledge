@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-4513295858",
-  "title": "世界鸟类（观鸟）",
+  "title": "世界鸟类",
   "short_answer": "世界鸟类（Birds of the World，BoW）是一个在线鸟类学数据库，其内容整合改编自《世界鸟类手册》（Handbook of the Birds of the World）以及其他当代权威参考资料，包括《北美鸟类》（Birds of North America）、《新热带在线鸟类》（Neotropical Birds Online）和《世界鸟科》（Bird Families of the World）等。该数据库由康奈尔鸟类",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「世界鸟类」",
    "chapter": "观鸟",
@@ -15,12 +15,8 @@
   },
   "tags": [
    "2020年面世",
-   "CS1英语来源 (en)",
-   "含有英語的條目",
-   "含有連結內容需訂閱查看的頁面",
    "康乃爾大學",
    "生物多样性数据库",
-   "维基百科",
    "观鸟"
   ],
   "body": [

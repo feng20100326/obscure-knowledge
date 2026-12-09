@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-9546405141",
-  "title": "Zincke醛（人名试剂）",
+  "title": "Zincke醛",
   "short_answer": "Zincke醛（Zincke aldehydes）即5-氨基-2,4-戊二烯醛类，属于供体-受体双烯类（donor-acceptor dienes），是吡啶盐与两分子仲胺发生作用然后水解得到的产物。此反应与Zincke反应类似，不过仲胺的使用令吡啶发生开环，而且端位的亚胺离子基团被水解为醛，最终得到非环取代氨基烯醛。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「Zincke醛」",
    "chapter": "人名试剂",
@@ -15,10 +15,7 @@
   },
   "tags": [
    "人名试剂",
-   "含有缺少标题的引用的页面",
-   "醛",
-   "维基百科",
-   "人名试剂"
+   "醛"
   ],
   "body": [
    "Zincke醛（Zincke aldehydes）即5-氨基-2,4-戊二烯醛类，属于供体-受体双烯类（donor-acceptor dienes），是吡啶盐与两分子仲胺发生作用然后水解得到的产物。此反应与Zincke反应类似，不过仲胺的使用令吡啶发生开环，而且端位的亚胺离子基团被水解为醛，最终得到非环取代氨基烯醛。",

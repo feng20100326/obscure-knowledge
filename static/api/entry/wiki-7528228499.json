@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-7528228499",
-  "title": "概率数论（概率论）",
+  "title": "概率数论",
   "short_answer": "概率数论（英語：Probabilistic number theory）是数论的一个分支，它显式地利用概率论的方法和概念来回答关于整数和算术函数（Integer-valued functions）的问题。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「概率数论」",
    "chapter": "概率论",
@@ -14,14 +14,9 @@
    "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A6%82%E7%8E%87%E6%95%B0%E8%AE%BA"
   },
   "tags": [
-   "含有ISBN错误的引用的页面",
-   "含有未知参数的引用的页面",
-   "含有英語的條目",
    "数论",
    "概率论",
-   "解析数论",
-   "维基百科",
-   "概率论"
+   "解析数论"
   ],
   "body": [
    "概率数论（英語：Probabilistic number theory）是数论的一个分支，它显式地利用概率论的方法和概念来回答关于整数和算术函数（Integer-valued functions）的问题。",

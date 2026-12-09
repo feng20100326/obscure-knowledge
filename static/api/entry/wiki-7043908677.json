@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-7043908677",
-  "title": "硇砂（矿物）",
+  "title": "硇砂",
   "short_answer": "硇（náo）砂（sal ammoniac，salmiac，salammoniac）俗作硵砂或卤砂，是一种罕见的天然矿物，主要成分是氯化铵（NH4Cl）、Fe3+等，古代采自火山喷发的氯化铵气体凝华而成的矿石。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「硇砂」",
    "chapter": "矿物",
@@ -14,12 +14,6 @@
    "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A1%87%E7%A0%82"
   },
   "tags": [
-   "使用了两种注音方式的页面",
-   "含有注音符號的條目",
-   "含有漢語拼音的條目",
-   "含有連結內容需訂閱查看的頁面",
-   "矿物",
-   "维基百科",
    "矿物"
   ],
   "body": [

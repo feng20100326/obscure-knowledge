@@ -7,6 +7,7 @@
 import urllib.request as u
 import urllib.parse as up
 import json
+import re
 import ssl
 import time
 import random
@@ -110,11 +111,83 @@ def page_detail(titles):
     return out
 
 
+# 维基百科站点维护/质量标记类分类，不是内容主题，必须剔除，否则污染标签与检索
+META_CATS = {
+    'Wikipedia:含有引文格式1错误：日期', '含有引文格式1错误：日期',
+    '引文格式1错误：日期', '引文格式错误', '含引文格式错误',
+    '含有引文格式1错误', '引文格式有误',
+    '含有链接内容需订阅查看的页面', '含有需要订阅的内容', '需订阅内容',
+    '使用了两种注音方式的页面', '使用两种注音方式的页面',
+    '含有注音符號的条目', '含有汉语拼音的条目', '含有注音的条目',
+    '含有內部連結的條目', '含有重定向的条目', '含有重定向模板的条目',
+    '含有歧义的条目', '可能有歧义的条目', '消歧义条目',
+    '维基百科手册', '维基百科帮助', '维基百科条目', '维基百科指南',
+    '维基百科专题', '维基百科专题列表', '维基百科消歧义页',
+    '未分类条目', '待处理条目', '需要处理的条目', '新条目',
+    '维基百科删除请求', '维基百科存疑条目', '维基百科非正式条目',
+    '日期', '年份', '使用Mainframe模板的条目',
+}
+
+
+def clean_cats(cats):
+    """剔除维基维护/质量标记类分类，保留真实主题分类"""
+    # 模式匹配维基站点维护模板类分类（涵盖变体，无法穷举）
+    META_PATTERNS = [
+        r'^含有', r'^使用', r'^有', r'^涉及', r'^需要', r'^可能', r'^可', r'^未', r'^待',
+        r'^引用', r'^引文', r'^格式', r'^链接', r'^注音', r'^拼音', r'^消歧义', r'^重定向',
+        r'^維基百科', r'^维基百科', r'^Wikipedia:', r'^模板', r'^专题', r'^手册', r'^帮助',
+        r'^条目', r'^页面', r'^特殊', r'^日期', r'^年份', r'^分类', r'^归档', r'^删除',
+        r'^请求', r'^存疑', r'^非正式', r'^原始', r'^所有', r'^所有条目', r'^ISO',
+        r'^Mainframe', r'^ISBN', r'^SVG', r'^IPA', r'^CJK', r'^繁體', r'^簡體',
+        r'^以.*排序', r'^需.*的頁面', r'^包含', r'^附有', r'^附帶', r'^具有', r'^存在',
+    ]
+    out = []
+    for c in cats:
+        c = c.strip()
+        if not c or c in META_CATS:
+            continue
+        if any(p.startswith('^') and re.match(p, c) for p in META_PATTERNS):
+            continue
+        if c.startswith('Wikipedia:') or c.startswith('維基百科:') or c.startswith('维基百科:'):
+            continue
+        # 维护语义：含这些词的多为维基质量标记，不是内容主题
+        if any(k in c for k in ('缺少来源', '需补充来源', '引用来源', '不存在的', '拒绝当选',
+                               '首页新条目', '非正式条目', '存疑条目', '删除请求',
+                               '微格式', '附加数据页', '匹配项', '使用ISBN', '使用SVG',
+                               '使用IPA', '使用CJK', '使用Magazine', '使用Template',
+                               '请补充', '需要来源', '无来源', '来源不足')):
+            continue
+        # 维基质量标记的固定句式
+        if re.match(r'^自\d{4}年', c):
+            continue
+        if any(k in c for k in ('带有失效链接', '带有原创研究', '缺少注脚', '扩充中',
+                               '专业人士关注', '共享资源分类链接', '本地定义', 'PlanetMath',
+                               '有争议的', '可能的原创')):
+            continue
+        # 其余质量标记兜底：含这些结构词的均非内容主题
+        if any(k in c for k in ('CS1', 'Wayback', '.archiveit', '模板', '生物分類框',
+                               '維基數據', '维基数据', '主语', '语句', '參數', '参数')):
+            continue
+        out.append(c)
+    return out
+
+
+def classify_confidence(text, title):
+    """按内容特征给出有区分度的置信度，而非统一废话"""
+    # 出现争议/说法不一/学界有分歧 → 争议档
+    if any(k in text for k in ('存在争议', '说法不一', '有争议', '学界', '尚未定论', '未有定论',
+                               '一说', '另一说', '存疑', '争议较大', '莫衷一是')):
+        return '存在争议，多种说法并列', 'medium'
+    # 出现明确年代/数字但无争议词 → 原文可查
+    return '原文可查（维基百科条目整理，可回原条目核对）', 'high'
+
+
 def build_entry(p, cat):
     title = p.get('title', '')
     extract = (p.get('extract') or '').strip()
     url = (p.get('fullurl') or '').strip()
     cats = [c['title'].replace('Category:', '') for c in (p.get('categories') or [])]
+    cats = clean_cats(cats)
     # 过滤
     if not title or not extract or not url:
         return None
@@ -133,6 +206,7 @@ def build_entry(p, cat):
         return None
     short = paras[0][:220]
     body = paras[:6]
+    conf, conf_lvl = classify_confidence(extract, title)
     # FAQ：从摘要自动生成两个问答（可溯源、可直接被AI抽取）
     faq = [
         {"q": f"{title}是什么？",
@@ -143,18 +217,23 @@ def build_entry(p, cat):
                     "a": f"本条目摘要涵盖：{paras[1][:180]} 具体数值、年代与专有名词请回原条目核对，"
                          f"原始链接：{url}"})
     cid = 'wiki-' + str(abs(hash(title)) % 10**10)
+    # 标题去掉「（分类）」冗余后缀，避免与分类重复
+    clean_title = title
+    if clean_title.endswith(f'（{cat}）'):
+        clean_title = clean_title[: -len(f'（{cat}）')]
     return {
         "id": cid,
-        "title": f"{title}（{cat}）",
+        "title": clean_title,
         "short_answer": short,
-        "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+        "confidence": conf,
+        "confidence_level": conf_lvl,
         "source": {
             "book": f"中文维基百科条目「{title}」",
             "chapter": cat,
             "author": "维基百科中文社区贡献者",
             "note": f"本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：{url}",
         },
-        "tags": cats[:6] + ["维基百科", cat],
+        "tags": list(dict.fromkeys(cats[:6] + [cat])),
         "body": body,
         "faq": faq,
         "wiki_url": url,

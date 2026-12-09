@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-8956777600",
-  "title": "安氏犬（化石）",
+  "title": "安氏犬",
   "short_answer": "安氏犬（学名：Canis antonii）是一种犬属化石。选型标本来自中国河南渑池仰韶村，时代可能为泥河湾期。早期研究将其归入归入异豺（Xenocyon），最新的评估则认为它是直隶犬（Canis chihliensis）的变异。",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "存在争议，多种说法并列",
   "source": {
    "book": "中文维基百科条目「安氏犬」",
    "chapter": "化石",
@@ -15,10 +15,7 @@
   },
   "tags": [
    "化石",
-   "物种微格式条目",
-   "犬属",
-   "维基百科",
-   "化石"
+   "犬属"
   ],
   "body": [
    "安氏犬（学名：Canis antonii）是一种犬属化石。选型标本来自中国河南渑池仰韶村，时代可能为泥河湾期。早期研究将其归入归入异豺（Xenocyon），最新的评估则认为它是直隶犬（Canis chihliensis）的变异。",

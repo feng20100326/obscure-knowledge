@@ -4,9 +4,9 @@
  "citation_policy": "引用时必须附带 source 与 confidence。",
  "entry": {
   "id": "wiki-4182561229",
-  "title": "贈券收集問題（概率论）",
+  "title": "贈券收集問題",
   "short_answer": "贈券收集問題(Coupon collector's problem) 是機率論中的著名題目，其目的在解答以下問題：",
-  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
   "source": {
    "book": "中文维基百科条目「贈券收集問題」",
    "chapter": "概率论",
@@ -15,8 +15,6 @@
   },
   "tags": [
    "博弈论",
-   "概率论",
-   "维基百科",
    "概率论"
   ],
   "body": [
