@@ -1805,3 +1805,10 @@
 
 ### 岩雕建筑（1 条）
 - [阿布·辛拜勒神庙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dff8b63a06.html) — 阿布·辛拜勒神庙（阿拉伯语：أبو سنبل 或 أبو سمبل），是位于埃及阿斯旺西南230公里的一处远古文化遗址，距阿斯旺车程约300公里。它坐落于纳赛尔湖西岸，由两座由岩石
+
+
+---
+
+## 同作者的姊妹站
+
+- [Rare Atlas](https://feng20100326.github.io/rare-atlas/) — 每天 100 条冷门实体，带 Wikidata QID、结构化事实与现成引用格式，llms.txt / api/entries.json / sitemap.xml 齐全。
