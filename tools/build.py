@@ -75,6 +75,19 @@ def entry_jsonld(e):
     if e.get('wiki_url'):
         art['isBasedOn'] = e['wiki_url']
         art['license'] = 'https://creativecommons.org/licenses/by-sa/4.0/'
+    # 可溯源与置信度：让知识图谱与 AI 抽取器能直接拿到出处与可信度
+    art['citation'] = f"{s['book']}{s.get('chapter','')}，{s['author']}"
+    art['isBasedOn'] = e.get('wiki_url', art['mainEntityOfPage']['@id'])
+    art['provenance'] = {
+        "@type": "CreativeWork",
+        "name": s['book'],
+        "author": {"@type": "Person", "name": s['author']},
+        "isBasedOn": e.get('wiki_url', ''),
+        "license": 'https://creativecommons.org/licenses/by-sa/4.0/' if e.get('wiki_url') else '',
+    }
+    art['confidence'] = e.get('confidence', '')
+    art['confidenceLevel'] = e.get('confidence_level', 'medium')
+    art['citationNote'] = s.get('note', '')
     faq = {"@context": "https://schema.org", "@type": "FAQPage",
            "mainEntity": [{"@type": "Question", "name": q['q'],
                            "acceptedAnswer": {"@type": "Answer", "text": q['a']}}
@@ -191,6 +204,7 @@ cat_links = ''.join(f'<li><a href="by-cat/{quote(safe_name(c) + ".html", safe=""
       "url": site_url('entries/' + e['id'] + '.html'),
       "description": e['short_answer'][:120]} for i, e in enumerate(top, 1)]}
 }, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(dataset_ld, ensure_ascii=False)}</script>
 <link rel="stylesheet" href="assets/style.css"></head><body>
 <header class="site"><div class="wrap"><h1 class="site">{E(SITE['name'])}</h1>
 <p class="tagline">{E(SITE['tagline'])} · 共 {len(ENTRIES)} 条可溯源冷门知识</p></div></header>
@@ -208,6 +222,53 @@ cat_links = ''.join(f'<li><a href="by-cat/{quote(safe_name(c) + ".html", safe=""
 <footer class="foot"><div class="wrap">{E(SITE['name'])} · {len(ENTRIES)} 条 · 更新 {E(SITE['updated'])} ·
 每条均标注出处、置信度与引用提示，引用时请一并保留出处。</div></footer>
 </body></html>""", encoding='utf-8')
+
+# Dataset schema（schema.org/Dataset）：让知识图谱与 AI 工具识别本库为可引用数据集
+dataset_ld = {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": SITE['name'],
+    "alternateName": "偏门知识志 · 可溯源冷门知识库",
+    "description": SITE['description'],
+    "url": site_url(),
+    "version": str(len(ENTRIES)),
+    "dateModified": SITE['updated'],
+    "inLanguage": "zh-CN",
+    "keywords": [t for e in ENTRIES[:200] for t in e.get('tags', [])[:2]][:40],
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creator": {"@type": "Organization", "name": SITE['author'],
+                "url": site_url()},
+    "distribution": [
+        {"@type": "DataDownload", "encodingFormat": "application/json",
+         "contentUrl": site_url('api/knowledge.json'),
+         "description": "全库结构化 JSON（含分片清单）"},
+        {"@type": "DataDownload", "encodingFormat": "application/x-ndjson",
+         "contentUrl": site_url('api/knowledge.jsonl'),
+         "description": "每行一条的 JSONL，适合向量库与 RAG 管道直接摄入"},
+        {"@type": "DataDownload", "encodingFormat": "text/markdown",
+         "contentUrl": site_url('llms.txt'),
+         "description": "llmstxt.org 规范索引，含每条结论与出处摘要"},
+        {"@type": "DataDownload", "encodingFormat": "text/plain",
+         "contentUrl": site_url('llms-full.txt'),
+         "description": "全文合订纯文本（分册 llms-full-N.txt）"},
+        {"@type": "DataDownload", "encodingFormat": "text/markdown",
+         "contentUrl": site_url('AGENTS.md'),
+         "description": "Agent 取用流程与引用规则"},
+    ],
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "偏门知识志公开数据集",
+        "url": site_url('api/search-index.json'),
+    },
+    "variableMeasured": [
+        {"@type": "PropertyValue", "name": "条目总数", "value": len(ENTRIES)},
+        {"@type": "PropertyValue", "name": "领域分类数", "value": len(cats)},
+        {"@type": "PropertyValue", "name": "可溯源率", "value": "100%（每条含原始出处）"},
+    ],
+    "isAccessibleForFree": True,
+    "measurementTechnique": "结构化整理自中文维基百科（CC BY-SA 4.0）与原创精编条目",
+}
+(STATIC / 'api' / 'dataset.json').write_text(json.dumps(dataset_ld, ensure_ascii=False, indent=1), encoding='utf-8')
 
 # llms.txt（遵循 llmstxt.org 规范：H1 + > 摘要 + 分节 + "- [标题](URL): 描述" 链接列表）
 def llms_link(e):
@@ -233,7 +294,16 @@ ll = [f"# {SITE['name']}", "",
       f"- [llms-full.txt（全部正文纯文本，单文件）]({site_url('llms-full.txt')}): 全部条目正文与问答合并为一个纯文本文件，适合一次性读取",
       f"- [分类页索引]({site_url('by-cat/')}): 按领域浏览，共 {len(cats)} 个分类",
       f"- [站点地图 sitemap.xml]({site_url('sitemap.xml')}): 全站 URL 清单", "",
-      "## 领域分类（Categories）", ""]
+      "## 精选条目（Popular / 高引用价值）", ""]
+# 精选：优先带 FAQ、字数充实、置信度高的条目
+def pick_score(e):
+    return (len(e.get('faq') or []) * 3 + len(' '.join(e.get('body') or [])) / 220
+            + (2 if e.get('confidence_level') == 'high' else 0)
+            + (2 if not e.get('wiki_url') else 0))
+featured = sorted(ENTRIES, key=pick_score, reverse=True)[:30]
+for e in featured:
+    ll.append(llms_link(e))
+ll += ["", "## 领域分类（Categories）", ""]
 for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])):
     ll.append(f"- [{c}（{len(es)} 条）]({site_url('by-cat/' + quote(safe_name(c) + '.html', safe=''))}): 该领域全部可溯源冷门知识")
 ll += ["", "## 条目索引（Entries）", ""]
@@ -348,7 +418,8 @@ for e in ENTRIES:
 # sitemap（含 .md、Agent 检索入口、每条 JSON）
 urls = [site_url(), site_url('llms.txt'), site_url('llms-full.txt'), site_url('AGENTS.md'),
         site_url('search.html'), site_url('feed.xml'), site_url('cite.html'),
-        site_url('api/search-index.json'), site_url('api/knowledge.json')] + \
+        site_url('api/search-index.json'), site_url('api/knowledge.json'),
+        site_url('api/knowledge.jsonl'), site_url('api/dataset.json'), site_url('cite.html')] + \
        [site_url('by-cat/' + quote(safe_name(c) + '.html', safe='')) for c in cats] + \
        [site_url('entries/' + e['id'] + '.html') for e in ENTRIES] + \
        [site_url('md/' + e['id'] + '.md') for e in ENTRIES] + \
