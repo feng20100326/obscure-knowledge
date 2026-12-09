@@ -16,3 +16,7 @@ secrets.json
 cache/
 *.cache
 _seo_data.json
+
+# 验证码调试产物
+_captcha_cells/
+

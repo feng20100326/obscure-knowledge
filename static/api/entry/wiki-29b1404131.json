@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-29b1404131",
+  "title": "硇砂",
+  "short_answer": "硇（náo）砂（sal ammoniac，salmiac，salammoniac）俗作硵砂或卤砂，是一种罕见的天然矿物，主要成分是氯化铵（NH4Cl）、Fe3+等，古代采自火山喷发的氯化铵气体凝华而成的矿石。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「硇砂」",
+   "chapter": "矿物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A1%87%E7%A0%82"
+  },
+  "tags": [
+   "矿物"
+  ],
+  "body": [
+   "硇（náo）砂（sal ammoniac，salmiac，salammoniac）俗作硵砂或卤砂，是一种罕见的天然矿物，主要成分是氯化铵（NH4Cl）、Fe3+等，古代采自火山喷发的氯化铵气体凝华而成的矿石。",
+   "硇砂晶体结构属等轴晶系，晶体呈粒状、不规则块状或纤维状集合体，可形成无色、白色或黄棕色等轴六面体点阵，难发生解理，易发生贝壳状破裂。",
+   "硇砂质地柔软，莫氏硬度为1.5至2，比重较低，为1.5，可溶于水。",
+   "硇砂也是化合物氯化铵的古老名称。硇砂作为中药，现称白硇砂，用以区别“紫硇砂”，一般用于治疗癥瘕积聚，噎膈反胃，喉痹肿痛等。"
+  ],
+  "faq": [
+   {
+    "q": "硇砂是什么？",
+    "a": "硇（náo）砂（sal ammoniac，salmiac，salammoniac）俗作硵砂或卤砂，是一种罕见的天然矿物，主要成分是氯化铵（NH4Cl）、Fe3+等，古代采自火山喷发的氯化铵气体凝华而成的矿石。（本条依据中文维基百科「硇砂」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "硇砂有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：硇砂晶体结构属等轴晶系，晶体呈粒状、不规则块状或纤维状集合体，可形成无色、白色或黄棕色等轴六面体点阵，难发生解理，易发生贝壳状破裂。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A1%87%E7%A0%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-29b1404131.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-29b1404131.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A1%87%E7%A0%82"
+ }
+}

@@ -116,9 +116,20 @@ def subcategories(cat):
 
 
 def expand_cats(seeds):
-    """按分类树自动扩展种子池——手写分类列表会枯竭，自动发现才能维持日增"""
+    """按分类树自动扩展种子池——手写分类列表会枯竭，自动发现才能维持日增。
+    结果缓存到 tools/_expanded_cats.json，24 小时内复用，避免每晚重复遍历。"""
     if EXPAND_DEPTH < 1:
         return seeds
+    cache = ROOT / 'tools' / '_expanded_cats.json'
+    if cache.exists():
+        try:
+            c = json.loads(cache.read_text(encoding='utf-8'))
+            if time.time() - c.get('ts', 0) < 86400 and c.get('seeds') == len(seeds):
+                extra = c.get('cats', [])
+                print(f'  扩池（缓存）: 复用 {len(extra)} 个已采纳子分类', flush=True)
+                return seeds + extra
+        except Exception:
+            pass
     found = []
     seen = set(seeds)
     for seed in seeds:
@@ -138,17 +149,25 @@ def expand_cats(seeds):
             seen.add(s)
             found.append(s)
         time.sleep(0.2)
-    # 过滤掉成员数不合的（太冷=没内容，太热=不冷门）
+    # 过滤掉成员数不合的（太冷=没内容，太热=不冷门）——并发请求，避免上百次串行等待
     good = []
-    for s in found:
-        try:
-            n = len(cat_members(s, limit=60, pages=1))
-        except Exception:
-            continue
-        if EXPAND_MIN_MEMBERS <= n <= EXPAND_MAX_MEMBERS:
-            good.append(s)
-        time.sleep(0.15)
-    print(f'  扩池：{len(seeds)} 种子 → 发现 {len(found)} 子分类 → 采纳 {len(good)}')
+    if found:
+        from concurrent.futures import ThreadPoolExecutor
+        def count_members(s):
+            try:
+                return s, len(cat_members(s, limit=60, pages=1))
+            except Exception:
+                return s, -1
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            for s, n in ex.map(count_members, found):
+                if EXPAND_MIN_MEMBERS <= n <= EXPAND_MAX_MEMBERS:
+                    good.append(s)
+    print(f'  扩池：{len(seeds)} 种子 → 发现 {len(found)} 子分类 → 采纳 {len(good)}', flush=True)
+    try:
+        cache.write_text(json.dumps({'ts': time.time(), 'seeds': len(seeds), 'cats': good},
+                                    ensure_ascii=False), encoding='utf-8')
+    except Exception:
+        pass
     return seeds + good
 
 
@@ -238,6 +257,13 @@ def classify_confidence(text, title):
     return '原文可查（维基百科条目整理，可回原条目核对）', 'high'
 
 
+def stable_id(title):
+    """稳定 id：Python 内置 hash() 受 PYTHONHASHSEED 影响每进程随机，
+    会导致同一条目每次生成不同 id、去重彻底失效。用 md5 前10位保证跨进程一致。"""
+    import hashlib
+    return hashlib.md5(title.strip().encode('utf-8')).hexdigest()[:10]
+
+
 def build_entry(p, cat):
     title = p.get('title', '')
     extract = (p.get('extract') or '').strip()
@@ -272,7 +298,7 @@ def build_entry(p, cat):
         faq.append({"q": f"{title}有哪些需要进一步核对的细节？",
                     "a": f"本条目摘要涵盖：{paras[1][:180]} 具体数值、年代与专有名词请回原条目核对，"
                          f"原始链接：{url}"})
-    cid = 'wiki-' + str(abs(hash(title)) % 10**10)
+    cid = 'wiki-' + stable_id(title)
     # 标题去掉「（分类）」冗余后缀，避免与分类重复
     clean_title = title
     if clean_title.endswith(f'（{cat}）'):
@@ -299,8 +325,14 @@ def build_entry(p, cat):
 
 
 def main(target=300):
-    seen = set(json.loads(STATE.read_text(encoding='utf-8'))) if STATE.exists() else set()
-    print(f'已收录 {len(seen)} 条，本次目标新增 {target} 条')
+    # seen_titles：已收录条目的原始标题（去重主键）；seen_ids：稳定 id 集合
+    raw = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else []
+    seen_titles = set(raw)
+    seen_ids = set()
+    # 兼容旧状态文件（存的是 id）
+    seen_ids |= {x for x in raw if x.startswith('wiki-')}
+    seen_titles -= seen_ids
+    print(f'已收录 {len(seen_titles)} 条，本次目标新增 {target} 条')
     new = []
     tried = 0
     random.seed(int(time.time()))
@@ -313,7 +345,8 @@ def main(target=300):
     for cat in cats:
         if len(new) >= target:
             break
-        members = cat_members(cat, 50)
+        # 翻页拉全量成员（每类可到数百条），否则只取前 50 个会反复撞已收录内容
+        members = cat_members(cat, 50, pages=5)
         if not members:
             continue
         # 打散以避免全是同批
@@ -321,23 +354,35 @@ def main(target=300):
         for i in range(0, len(members), 40):
             if len(new) >= target:
                 break
-            batch = [t for t in members[i:i + 40] if t not in seen]
+            batch = [t for t in members[i:i + 40] if t not in seen_titles]
             tried += len(batch)
             for p in page_detail(batch):
                 e = build_entry(p, cat.replace('Category:', ''))
-                if e and e['id'] not in seen:
-                    seen.add(e['id'])
+                if e and e['id'] not in seen_ids:
+                    seen_ids.add(e['id'])
+                    seen_titles.add((e.get('wiki_title') or e['title']).strip())
                     new.append(e)
-            time.sleep(0.4)
-        print(f'  {cat}: 累计 {len(new)}')
+            time.sleep(0.25)
+        print(f'  {cat}: 累计 {len(new)}', flush=True)
     # 写文件
     old = []
     if OUT.exists():
         old = json.loads(OUT.read_text(encoding='utf-8'))
-    allv = old + new
+    # 写前再按标题去重一次（防止历史脏数据混入）
+    merged = []
+    by_title = {}
+    for e in old + new:
+        k = (e.get('wiki_title') or e.get('title') or e.get('id')).strip()
+        if k not in by_title:
+            by_title[k] = e
+            merged.append(e)
+        elif len(' '.join(e.get('body') or [])) > len(' '.join(by_title[k].get('body') or [])):
+            merged[merged.index(by_title[k])] = e
+            by_title[k] = e
+    allv = merged
     OUT.write_text(json.dumps(allv, ensure_ascii=False, indent=1), encoding='utf-8')
-    STATE.write_text(json.dumps(sorted(seen), ensure_ascii=False), encoding='utf-8')
-    print(f'\n完成：新增 {len(new)} 条（尝试 {tried} 个候选），wiki 条目库累计 {len(allv)} 条')
+    STATE.write_text(json.dumps(sorted(seen_titles), ensure_ascii=False), encoding='utf-8')
+    print(f'\n完成：新增 {len(new)} 条（尝试 {tried} 个候选），去重后 wiki 条目库累计 {len(allv)} 条')
     print(f'耗时 {time.time() - 0:.0f}s')
 
 

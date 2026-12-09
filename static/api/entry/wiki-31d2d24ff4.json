@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-31d2d24ff4",
+  "title": "半周期比",
+  "short_answer": "半周期比τ是橢圓函數裡的比值，可以用以下方式表示",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「半周期比」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%91%A8%E6%9C%9F%E6%AF%94"
+  },
+  "tags": [
+   "数论",
+   "橢圓函數"
+  ],
+  "body": [
+   "半周期比τ是橢圓函數裡的比值，可以用以下方式表示",
+   "τ=ω2ω1",
+   "其中ω12和ω22是橢圓函數的半周期。",
+   "橢圓函數是在複數格點上定義的，因此會有半周期是複數。半周期比會是複數，且其虛部不為零。會選擇ω12和ω22，使得",
+   "ℑ(τ)>0",
+   "也就是半周期比的虛部為正，會在上半平面上。"
+  ],
+  "faq": [
+   {
+    "q": "半周期比是什么？",
+    "a": "半周期比τ是橢圓函數裡的比值，可以用以下方式表示（本条依据中文维基百科「半周期比」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "半周期比有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：τ=ω2ω1 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%91%A8%E6%9C%9F%E6%AF%94"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-31d2d24ff4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-31d2d24ff4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%91%A8%E6%9C%9F%E6%AF%94"
+ }
+}

@@ -1,6 +1,6 @@
 # 偏门知识志 — 全文合订本 第 1 册
 
-> 条目 1-200 / 共 764 条。更新 2026-12-08。
+> 条目 1-200 / 共 270 条。更新 2026-12-08。
 
 每条以 `---` 分隔，含结论、正文、问答、出处与置信度。
 
@@ -354,7 +354,7 @@ A：可靠性有限，须注意三点：样本仅 15 条且来自单一账号；
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中国名数3, 中国基督教史, 中国宗教, 唐朝
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3662046491.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d37f5ece86.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%99%AF%E6%95%99
 - 更新：2026-12-08
 
@@ -387,7 +387,7 @@ A：本条目摘要涵盖：景教傳入唐朝後受到中國文化影響，如�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：唐朝, 唐朝筆記小說
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7475353483.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a057c187db.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%94%90%E6%96%B0%E8%AF%AD
 - 更新：2026-12-08
 
@@ -421,7 +421,7 @@ A：本条目摘要涵盖：《大唐新語》約元和初年成書，体裁仿�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中國古代民族與國家, 唐朝, 西藏历史政权
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1333678461.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-51649b3a58.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%98%87%E6%AF%97
 - 更新：2026-12-08
 
@@ -456,7 +456,7 @@ A：本条目摘要涵盖：蘇毗是羌人的一支，早期居住在今日喀�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中医, 中国武术, 亳州市申報的國家級非物質文化遺產
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7253840531.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-e12da1b4e4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%94%E7%A6%BD%E6%88%8F
 - 更新：2026-12-08
 
@@ -490,7 +490,7 @@ A：本条目摘要涵盖：五禽戏原名為五禽之戲（見後漢書與三�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中医, 中国化学史, 炼金术, 道术
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6746932512.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9b6bd7f22e.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%96%E4%B8%B9%E6%9C%AF
 - 更新：2026-12-08
 
@@ -526,7 +526,7 @@ A：本条目摘要涵盖：外丹术包括了黄白术，也就是炼金术。�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中医
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-388384139.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa0c8a528.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BB%E4%BF%9D%E5%81%A5
 - 更新：2026-12-08
 
@@ -563,7 +563,7 @@ A：本条目摘要涵盖：中医保健所追求的境界就是平衡。寒者�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中医, 中药, 方劑, 經方
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7010233377.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5f7433d27.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%B6%93%E6%96%B9
 - 更新：2026-12-08
 
@@ -596,7 +596,7 @@ A：本条目摘要涵盖：在明清之前，經方一詞主要是指「經驗�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：乐器, 聲音儲存, 音樂史, 音樂科技, 音訊軟體
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1220146339.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b813deef37.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E9%9F%B3%E4%B9%90%E5%B7%A5%E8%89%BA
 - 更新：2026-12-08
 
@@ -630,7 +630,7 @@ A：本条目摘要涵盖：就像其他领域那样，新颖的技术与科技�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：乐器, 全部小作品
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2455459694.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f82bb09d2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%92%A5%E5%A5%8F
 - 更新：2026-12-08
 
@@ -665,7 +665,7 @@ A：本条目摘要涵盖：在弓弦樂器上，是指用手指撥弦，而不�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 动物, 动物行为学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9941657186.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-798bb154ce.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%A4%BE%E4%BC%9A%E6%80%A7%E5%8A%A8%E7%89%A9
 - 更新：2026-12-08
 
@@ -699,7 +699,7 @@ A：本条目摘要涵盖：家貓雖然是獨立的獵人，但也算社會性�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：1985年描述的分類群, 动物, 无脊椎动物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8494979793.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-52137f328e.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%84%A1%E8%85%94%E5%8B%95%E7%89%A9
 - 更新：2026-12-08
 
@@ -732,7 +732,7 @@ A：本条目摘要涵盖：無腔動物柔軟的身體缺乏一些兩側對稱�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：三葉動物門, 前寒武紀化石, 动物, 埃迪卡拉生物群
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5571980268.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc268c338d.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E8%91%89%E5%8B%95%E7%89%A9%E9%96%80
 - 更新：2026-12-08
 
@@ -765,7 +765,7 @@ A：本条目摘要涵盖：三葉動物的身體為盤狀或盾狀，呈特殊�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中国医学史, 毒藥, 药物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7244760796.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-df0104de16.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%89%BD%E6%A9%9F%E8%97%A5
 - 更新：2026-12-08
 
@@ -799,7 +799,7 @@ A：本条目摘要涵盖：宋朝王銍在《默記》所記載：「服之前�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：三十六计, 三国演义
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3426548975.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-cca6893163.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E9%80%A3%E7%92%B0%E8%A8%88
 - 更新：2026-12-08
 
@@ -834,7 +834,7 @@ A：本条目摘要涵盖：著名的連環計為《三國演義》出現的王�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：1651年逝世, 三国演义, 清朝大学士, 清朝翻译家, 生年不详, 被處決的清朝人
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1501391862.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-163a8d2de5.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%A5%81%E5%85%85%E6%A0%BC
 - 更新：2026-12-08
 
@@ -867,7 +867,7 @@ A：本条目摘要涵盖：世居瓦爾喀，吉思哈同族，從吉思哈等�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：先秦, 河南古地名, 登封市
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-450999623.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-beb738652e.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%B4%9F%E9%BB%8D
 - 更新：2026-12-08
 
@@ -900,7 +900,7 @@ A：本条目摘要涵盖：春秋为周邑。《左传》:定公六年（前504
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：东亚人名, 中国古代制度, 先秦, 周朝, 商朝文化, 夏朝
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5208172569.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6236a83651.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%97%A5%E5%90%8D
 - 更新：2026-12-08
 
@@ -935,7 +935,7 @@ A：本条目摘要涵盖：上古时期相传天上有十个太阳轮流出现�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：包裝, 饮料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5920685310.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5561dffb8.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%B1%8B%E9%A1%B6%E5%8C%85
 - 更新：2026-12-08
 
@@ -968,7 +968,7 @@ A：本条目摘要涵盖：屋顶包包装于1933年在美国面世，迄今为
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：俄罗斯食品, 饮料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6950495576.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-bfae5c0a24.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%83%AD%E8%9C%9C%E9%A5%AE
 - 更新：2026-12-08
 
@@ -1002,7 +1002,7 @@ A：本条目摘要涵盖：法斯默尔认为，热蜜饮这个词来自动词�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：標點符號, 语言学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8396060923.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-81c219b4cb.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8F%A5%E8%AE%80
 - 更新：2026-12-08
 
@@ -1036,7 +1036,7 @@ A：本条目摘要涵盖：古代中文在書寫上原本是沒有標點符號�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3893102561.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-65cfad91e2.html
 - 原文链接：https://zh.wikipedia.org/wiki/AD-%E6%B7%B7%E5%90%88%E7%89%A9
 - 更新：2026-12-08
 
@@ -1073,7 +1073,7 @@ A：本条目摘要涵盖：该混合物中有： 具体数值、年代与专有
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：三甲基硅氧基化合物, 二烯烃
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1748539345.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-e74c8ce863.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%B0%BC%E8%AC%9D%E5%A4%AB%E6%96%AF%E5%9F%BA%E9%9B%99%E7%83%AF
 - 更新：2026-12-08
 
@@ -1108,7 +1108,7 @@ A：本条目摘要涵盖：最早，丹尼谢夫斯基双烯是通过三甲基�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：已棄用的分類單元, 植物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-201478272.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0fb2bb2cf.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%94%9F%E8%8A%B1%E6%A4%8D%E7%89%A9
 - 更新：2026-12-08
 
@@ -1144,7 +1144,7 @@ A：本条目摘要涵盖：本群組包括所有被子植物：除了薔薇類�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：孤立的子导航框, 真菌
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1427357530.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a87c0f6e0.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%8B%9F%E5%8D%95%E6%AF%9B%E8%8F%8C%E9%97%A8
 - 更新：2026-12-08
 
@@ -1178,7 +1178,7 @@ A：本条目摘要涵盖：拟单毛菌门的真菌具動孢子，營養方式�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：水浒传, 虛構動物角色, 马匹
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7510225217.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d512124ad.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%B8%A2%E9%9B%AA%E7%83%8F%E9%A8%85
 - 更新：2026-12-08
 
@@ -1213,7 +1213,7 @@ A：本条目摘要涵盖：《水滸傳》第五十四回中，汝寧郡都統�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：1975年中国政治事件, 文革时期政治运动, 水浒传
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3485173512.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-de7c2132ab.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%AF%84%E3%80%8A%E6%B0%B4%E6%B5%92%E3%80%8B%E8%BF%90%E5%8A%A8
 - 更新：2026-12-08
 
@@ -1250,7 +1250,7 @@ A：本条目摘要涵盖：1975年8月13日，北京大学中文系教师芦荻
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：天文学, 天文學的時間, 天球坐标系统, 太陽系動力學, 春分點
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5245944184.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-453d064d5a.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%98%A5%E5%88%86%E7%82%B9
 - 更新：2026-12-08
 
@@ -1283,7 +1283,7 @@ A：本条目摘要涵盖：每年，太陽沿著黃道穿越天球赤道，在�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：天文学, 太阳系天文现象
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6344095384.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-84921e9739.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%9C%80%E5%B0%8F%E8%A7%92%E8%B7%9D
 - 更新：2026-12-08
 
@@ -1319,7 +1319,7 @@ A：本条目摘要涵盖：最小角距與合有關，但定義在細節上有�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：地球, 大地测量学, 天文学, 日
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-343401330.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-59972dc341.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%97%A5%E9%95%B7%E6%B3%A2%E5%8B%95
 - 更新：2026-12-08
 
@@ -1354,7 +1354,7 @@ A：本条目摘要涵盖：在沒有外部扭矩的情況下，地球作為一�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：天文学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8310256474.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-fefe5f8a60.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%BE%B3%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%A4%A9%E6%96%87%E5%AD%B8
 - 更新：2026-12-08
 
@@ -1387,7 +1387,7 @@ A：本条目摘要涵盖：澳洲原住民天文學許多星座是根據其形�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：分子雲, 天文学, 天文现象, 恆星形成區
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4140816263.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-14b99881e0.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%B5%9D%E5%BA%A7%E5%88%86%E5%AD%90%E9%9B%B2%E8%A4%87%E5%90%88%E9%AB%94
 - 更新：2026-12-08
 
@@ -1421,7 +1421,7 @@ A：本条目摘要涵盖：該複合體中最引人注目的結構是天體目�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：方言, 線上資料庫
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2044731413.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ce910991e.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B9%A1%E9%9F%B3%E8%8B%91
 - 更新：2026-12-08
 
@@ -1454,7 +1454,7 @@ A：本条目摘要涵盖：該平台收錄故事从小孩谈论明星，到祖�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：2000年代土耳其, 2000年代經濟, 亚洲货币, 土耳其經濟史, 土耳其货币, 货币史
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-741282139.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5b5f1affe.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9C%9F%E8%80%B3%E5%85%B6%E9%87%8C%E6%8B%89%E5%B8%81%E5%88%B6%E6%94%B9%E9%9D%A9
 - 更新：2026-12-08
 
@@ -1488,7 +1488,7 @@ A：本条目摘要涵盖：發行紙幣面額有：100 YTL、50 YTL、20 YTL、
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：11月8日, 2016年11月, 2016年印度, 印度事件, 印度經濟史, 印度金融, 货币史
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-171774208.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5091db366.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6500%E5%92%8C1000%E7%9B%A7%E6%AF%94%E7%B4%99%E5%B9%A3%E5%BB%A2%E6%AD%A2%E4%BA%8B%E4%BB%B6
 - 更新：2026-12-08
 
@@ -1522,7 +1522,7 @@ A：本条目摘要涵盖：2016年11月8日20点15分（印度标准时间）�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：三价铬化合物, 人名试剂
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6842580071.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-de41d2cf9f.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E9%9B%B7%E6%B0%8F%E9%B9%BD
 - 更新：2026-12-08
 
@@ -1557,7 +1557,7 @@ A：本条目摘要涵盖：雷氏盐可通过重铬酸铵140-150°C 与熔融�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：人名试剂, 分析试剂, 化学鉴定, 氧化剂, 糖化学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3434682701.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-49fe8f86cd.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%9C%AC%E5%86%85%E8%BF%AA%E5%85%8B%E7%89%B9%E8%AF%95%E5%89%82
 - 更新：2026-12-08
 
@@ -1594,7 +1594,7 @@ A：本条目摘要涵盖：本氏试剂主要用来检测还原性糖，包括�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：人名试剂, 分析试剂, 化学鉴定, 氧化剂
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9133219397.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf2160599b.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E8%AF%95%E5%89%82
 - 更新：2026-12-08
 
@@ -1627,7 +1627,7 @@ A：本条目摘要涵盖：19世紀德國化學家伯恩哈德·多侖發現銀
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：人名试剂, 氢化催化剂, 钯
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-253288309.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e635eb249.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E6%8B%89%E5%82%AC%E5%8C%96%E5%89%82
 - 更新：2026-12-08
 
@@ -1663,7 +1663,7 @@ A：本条目摘要涵盖：通常使用的有两种：Pd-CaCO3-PbO/PbAc2、Pd-B
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：人名试剂, 醛
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5213406132.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-caa8866d4c.html
 - 原文链接：https://zh.wikipedia.org/wiki/Zincke%E9%86%9B
 - 更新：2026-12-08
 
@@ -1700,7 +1700,7 @@ A：本条目摘要涵盖：使用二硝基苯基以活化吡啶环的技术最�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：二价钌化合物, 人名试剂, 催化剂
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6536024387.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d5b92b00e.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%A9%B9%E6%B0%8F%E5%82%AC%E5%8C%96%E5%89%82
 - 更新：2026-12-08
 
@@ -1733,7 +1733,7 @@ A：本条目摘要涵盖：这类催化剂为金属钌配合物，其结构特�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：岩石, 岩石学, 礦物學
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5039132595.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c875595e2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%99%B6%E6%B4%9E
 - 更新：2026-12-08
 
@@ -1767,7 +1767,7 @@ A：本条目摘要涵盖：地质学家目前为止对晶洞形成还没有广�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：岩石, 朝鮮半島的亭, 江原道地理 (朝鮮民主主義人民共和國), 通川郡 (朝鮮)
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3503852931.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1edc3645d4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8F%A2%E7%9F%B3%E4%BA%AD
 - 更新：2026-12-08
 
@@ -1801,7 +1801,7 @@ A：本条目摘要涵盖：叢石在韓語的意思，是指矗立在海邊的�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：岩石, 斜里町, 知床半島
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1376015051.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-75990ebf63.html
 - 原文链接：https://zh.wikipedia.org/wiki/Oronko%E5%B2%A9
 - 更新：2026-12-08
 
@@ -1835,7 +1835,7 @@ A：本条目摘要涵盖：岩石目前並沒有中文名稱，Oronko的名稱�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：大地構造學, 岩石
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7772424201.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bb2aeef16.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%96%B7%E5%B1%A4%E6%B3%A5
 - 更新：2026-12-08
 
@@ -1868,7 +1868,7 @@ A：本条目摘要涵盖：斷層泥可能是岩體中的薄弱平面。如果�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：岩石, 維多利亞州旅遊景點
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6407521873.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-0edcbf1aa3.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8D%81%E4%BA%8C%E9%96%80%E5%BE%92%E7%9F%B3
 - 更新：2026-12-08
 
@@ -1901,7 +1901,7 @@ A：本条目摘要涵盖：在2000年代初，当地政府在大洋路边建造
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：岩石, 岩石学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7376022673.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ca10e88ef.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%96%91%E6%99%B6
 - 更新：2026-12-08
 
@@ -1934,7 +1934,7 @@ A：本条目摘要涵盖：斑晶更多地出现在较轻（含二氧化硅更�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：微生物, 生物学, 细胞生物学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-837313954.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8dd4570356.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8D%95%E7%BB%86%E8%83%9E%E7%94%9F%E7%89%A9
 - 更新：2026-12-08
 
@@ -1968,7 +1968,7 @@ A：本条目摘要涵盖：生物可以分为两大类：原核生物和真核�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：生物学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3796860368.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9f57eec72.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%A9%BA%E9%97%B4%E7%94%9F%E7%89%A9%E5%AD%A6
 - 更新：2026-12-08
 
@@ -2005,7 +2005,7 @@ A：本条目摘要涵盖：亚细胞定位： 研究DNA、RNA和蛋白质的亚
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：建筑, 房屋, 部分地区的观点
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4187207630.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-0706d1e07e.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%8F%B0%E5%B1%8B
 - 更新：2026-12-08
 
@@ -2041,7 +2041,7 @@ A：本条目摘要涵盖：安全問題亦是天台屋的一大問題。在2006
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：克拉通, 深成岩, 矿物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2395436973.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-28478e1ac9.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%A9%84%E6%AC%96%E5%B2%A9
 - 更新：2026-12-08
 
@@ -2078,7 +2078,7 @@ A：本条目摘要涵盖：根據其含有的輝石種類的區別，橄欖岩�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：化石, 石材, 矿物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3654577663.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c6de23a59.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B5%B7%E6%A3%A0%E5%A4%A7%E7%90%86%E7%9F%B3
 - 更新：2026-12-08
 
@@ -2112,7 +2112,7 @@ A：本条目摘要涵盖：白海棠大理石形成于早石炭世时期，由�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：抗酸药, 材料, 氢氧化物, 矿物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-569140848.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a96e1c2f2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%B1%A4%E7%8B%80%E9%9B%99%E6%B0%AB%E6%B0%A7%E5%8C%96%E5%90%88%E7%89%A9
 - 更新：2026-12-08
 
@@ -2148,7 +2148,7 @@ A：本条目摘要涵盖：層狀雙氫氧化合物通常可以用下列化學�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：矿物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7043908677.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-29b1404131.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%A1%87%E7%A0%82
 - 更新：2026-12-08
 
@@ -2183,7 +2183,7 @@ A：本条目摘要涵盖：硇砂晶体结构属等轴晶系，晶体呈粒状�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：六方晶系矿物, 宝石, 矿物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5818390435.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-996f593b7f.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%A1%91%E7%9F%B3
 - 更新：2026-12-08
 
@@ -2216,7 +2216,7 @@ A：本条目摘要涵盖：碳化硅属于超硬材料，硬度仅次于钻石�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中國國家地質公園, 吐鲁番地理, 国家3A级旅游景区, 西游记
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4805163984.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-df5bc6b0ef.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%81%AB%E7%84%B0%E5%B1%B1
 - 更新：2026-12-08
 
@@ -2249,7 +2249,7 @@ A：本条目摘要涵盖：中国国家地质公园新疆吐鲁番火焰山国�
 - 作者：维基百科中文社区贡献者
 - 置信度：存在争议，多种说法并列
 - 标签：14世纪出生, 15世纪逝世, 元朝剧作家, 元朝蒙古人, 明朝剧作家, 明朝蒙古人, 西游记
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2780336416.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-41c1253a93.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%9D%A8%E6%99%AF%E8%B4%A4
 - 更新：2026-12-08
 
@@ -2283,7 +2283,7 @@ A：本条目摘要涵盖：杨景贤居住在杭州钱塘（今浙江杭州）�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：五代十国, 四川歷史
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7573583024.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8753920282.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%89%8D%E5%90%8E%E8%9C%80
 - 更新：2026-12-08
 
@@ -2316,7 +2316,7 @@ A：本条目摘要涵盖：891年，前蜀高祖王建受封为唐西川节度�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：三芳基甲烷染料, 季铵盐, 染料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7552753872.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f60739191a.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%85%8C%E7%B6%A0
 - 更新：2026-12-08
 
@@ -2349,7 +2349,7 @@ A：本条目摘要涵盖：与ReO4−、HgCl42−、BiI4−、AuCl4−和GaCl4�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：染料, 荧光染料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8541420504.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-afd0947255.html
 - 原文链接：https://zh.wikipedia.org/wiki/DyLight_Fluor
 - 更新：2026-12-08
 
@@ -2386,7 +2386,7 @@ A：本条目摘要涵盖：DyLight系列染料通过化学合成方法在香豆
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 古生物, 古生物小作品
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7320230016.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e160e4d50.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8F%B2%E5%89%8D%E7%94%9F%E7%89%A9
 - 更新：2026-12-08
 
@@ -2420,7 +2420,7 @@ A：本条目摘要涵盖：史前生物的型態包括了海洋中類似細菌�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：2011年描述的動物, 中國化石, 古生物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-634748090.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-485d5c0cb4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BE%8F%E7%BD%97%E5%85%BD
 - 更新：2026-12-08
 
@@ -2455,7 +2455,7 @@ A：本条目摘要涵盖：其种加词“sinensis”意为“中华的”。 �
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：古生物, 猛獁象屬, 絕滅物種
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7749328048.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-0665638d1f.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BE%8F%E5%84%92%E7%8C%9B%E7%8D%81
 - 更新：2026-12-08
 
@@ -2490,7 +2490,7 @@ A：本条目摘要涵盖：1856年以來，侏儒猛犸的殘骸陸續在海峡
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：古生物, 希臘已滅絕動物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-757301159.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-51fd637755.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%85%8B%E9%87%8C%E7%89%B9%E5%B3%B6%E7%9F%AE%E7%8C%9B%E7%8D%81
 - 更新：2026-12-08
 
@@ -2523,7 +2523,7 @@ A：本条目摘要涵盖：根據2006年的DNA研究，計劃將本劃歸古菱
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：1958年描述的分類群, 前寒武紀化石, 古生物, 埃迪卡拉生物群
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4521207780.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1403ce5fa.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%9F%A5%E6%81%A9%E7%9B%A4%E8%9F%B2
 - 更新：2026-12-08
 
@@ -2558,7 +2558,7 @@ A：本条目摘要涵盖：儘管其外型跟海鳃目物種很相像，但牠�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 化石, 古生物學, 古生物小作品
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8687491356.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ba560be95.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%9E%E5%8C%96%E7%9F%B3
 - 更新：2026-12-08
 
@@ -2593,7 +2593,7 @@ A：本条目摘要涵盖：來自中生代的亞化石十分罕見，通常都�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：共生, 化石, 微生物学, 进化过程, 顯生宙
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8531711108.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cdc4cb780.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%BE%AE%E7%94%9F%E7%89%A9%E5%B8%AD
 - 更新：2026-12-08
 
@@ -2629,7 +2629,7 @@ A：本条目摘要涵盖：尽管最多只有几厘米厚，但微生物席内�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：化石, 古生物學, 古生物群, 台南市歷史, 台灣化石, 台灣古生物學
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9311996598.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-56e66b6016.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%B7%A6%E9%8E%AE%E5%8B%95%E7%89%A9%E7%BE%A4
 - 更新：2026-12-08
 
@@ -2662,7 +2662,7 @@ A：本条目摘要涵盖：年代約為早更新世中期到中更新世早期�
 - 作者：维基百科中文社区贡献者
 - 置信度：存在争议，多种说法并列
 - 标签：化石, 犬属
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1762309581.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-40cb9629a4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%AE%89%E6%B0%8F%E7%8A%AC
 - 更新：2026-12-08
 
@@ -2687,40 +2687,6 @@ A：本条目摘要涵盖：归入安氏犬的化石，除选型标本外，还�
 
 ---
 
-# 白海棠大理石
-
-**一句话结论**：白海棠大理石是中华人民共和国云南省出产的一种大理石，因其具有灰色月牙形花纹，形似海棠花，因而有此名称，该名称最早来自陆良县母鸡山所出产的石材。中华人民共和国国家标准《天然石材统一编号》（GB/T 17670-2008）的编号为M5325，英文名为「Yunnan White Begonia」。
-
-- 出处：中文维基百科条目「白海棠大理石」化石
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：化石, 石材, 矿物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4655993952.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B5%B7%E6%A3%A0%E5%A4%A7%E7%90%86%E7%9F%B3
-- 更新：2026-12-08
-
-## 细节
-
-白海棠大理石是中华人民共和国云南省出产的一种大理石，因其具有灰色月牙形花纹，形似海棠花，因而有此名称，该名称最早来自陆良县母鸡山所出产的石材。中华人民共和国国家标准《天然石材统一编号》（GB/T 17670-2008）的编号为M5325，英文名为「Yunnan White Begonia」。
-白海棠大理石形成于早石炭世时期，由当地海洋生物（该地区在当时为浅海环境）的硬体及其碎屑沉积而成，这些生物主要包括腕足类、海百合及有孔虫。石材中的海棠花纹实际上就是这些海洋生物的沉积物。
-白海棠大理石矿藏点较多，但是分布较为分散，一些早期发现的矿藏点已经枯竭。部分矿藏地位于石林风景名胜区及汕昆高速公路范围内，根据法律规定不能开采。
-
-## 常见问答
-
-**Q：白海棠大理石是什么？**
-
-A：白海棠大理石是中华人民共和国云南省出产的一种大理石，因其具有灰色月牙形花纹，形似海棠花，因而有此名称，该名称最早来自陆良县母鸡山所出产的石材。中华人民共和国国家标准《天然石材统一编号》（GB/T 17670-2008）的编号为M5325，英文名为「Yunnan White Begonia」。（本条依据中文维基百科「白海棠大理石」条目整理，原文链接见出处。）
-
-**Q：白海棠大理石有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：白海棠大理石形成于早石炭世时期，由当地海洋生物（该地区在当时为浅海环境）的硬体及其碎屑沉积而成，这些生物主要包括腕足类、海百合及有孔虫。石材中的海棠花纹实际上就是这些海洋生物的沉积物。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B5%B7%E6%A3%A0%E5%A4%A7%E7%90%86%E7%9F%B3
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B5%B7%E6%A3%A0%E5%A4%A7%E7%90%86%E7%9F%B3
-
-
----
-
 # Fossilworks
 
 **一句话结论**：Fossilworks（化石工廠）是一个古生物学線上資料庫，由美国古生物學家、悉尼麦考瑞大学高級教職員约翰·阿尔罗伊（英文：John Alroy）创建并维护，作為連結古生物学数据库（PBDB）的姊妹项目而存在，服务器架設於麦考瑞大学內。網站的前身为1998年8月至2000年8月期间运作的“古生代海洋古植物資料庫計劃”，該計劃由加州大学圣巴巴拉分校的国家生态分析与综合中心（NCEAS）资助。
@@ -2729,7 +2695,7 @@ A：本条目摘要涵盖：白海棠大理石形成于早石炭世时期，由�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：1998年建立的网站, 化石, 生物學網站, 生物學資料庫
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-495017401.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7cd702ab8c.html
 - 原文链接：https://zh.wikipedia.org/wiki/Fossilworks
 - 更新：2026-12-08
 
@@ -2763,7 +2729,7 @@ A：本条目摘要涵盖：Fossilworks 詳盡地收錄了各類動植物化石�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中国武术, 中國古代武器, 全部小作品, 冷兵器, 古代兵器
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9225742793.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-00c2fd4dc3.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%B5%81%E6%98%9F%E9%8C%98
 - 更新：2026-12-08
 
@@ -2797,7 +2763,7 @@ A：本条目摘要涵盖：本身的构思为「利用挥舞武器的离心力�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：冷兵器
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7306615629.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f73ed1e9c6.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%8C%87%E7%AF%80%E5%A5%97%E7%92%B0
 - 更新：2026-12-08
 
@@ -2830,7 +2796,7 @@ A：本条目摘要涵盖：使用時套上四指後緊握後出拳。由於指�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中國古代武器, 全部小作品, 冷兵器, 忍具, 武器小作品
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5412071587.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4af95953d2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%88%86%E9%8A%85%E9%8E%96
 - 更新：2026-12-08
 
@@ -2863,7 +2829,7 @@ A：本条目摘要涵盖：在日本的傳統武術流派中，分銅鎖有各�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 冷兵器, 武器小作品, 短兵器
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3740229456.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-076f720475.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%9F%AD%E6%9F%84%E6%AD%A6%E5%99%A8
 - 更新：2026-12-08
 
@@ -2897,7 +2863,7 @@ A：本条目摘要涵盖：另外，短兵器有兩種定義，短兵器第一�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 冷兵器, 拋射兵器, 武器小作品
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3355621697.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-fbadba2f28.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%8A%9B%E5%B0%84%E5%85%B5%E5%99%A8
 - 更新：2026-12-08
 
@@ -2931,7 +2897,7 @@ A：本条目摘要涵盖：抛射武器种类繁多，按飞行动力的来源�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：430年建立的國家或政權, 南北朝, 四川历史政权, 羌
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8057483160.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5430ae449.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E9%84%A7%E8%87%B3
 - 更新：2026-12-08
 
@@ -2966,7 +2932,7 @@ A：本条目摘要涵盖：根據《周書》記載鄧至「有像舒治者，�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：南北朝, 谶语
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9436805539.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-84ada994e8.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%89%9B%E7%BB%A7%E9%A9%AC%E5%90%8E
 - 更新：2026-12-08
 
@@ -3001,7 +2967,7 @@ A：本条目摘要涵盖：据东晋孙盛所著《晋阳秋》、沈约所著�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 其他需要專家關注的頁面, 唐朝契丹人, 契丹历史, 歷史小作品, 辽朝
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1864852536.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3754eab6f4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%BF%AD%E5%89%8C%E9%83%A8
 - 更新：2026-12-08
 
@@ -3034,7 +3000,7 @@ A：本条目摘要涵盖：契丹故地的优质牧场多被诸斡鲁朵占有�
 - 作者：维基百科中文社区贡献者
 - 置信度：存在争议，多种说法并列
 - 标签：1120年代中国政治, 1123年, 内蒙古历史政权, 河北历史政权, 辽朝
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2237879045.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd44630ad6.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A5%9A_(%E8%90%A7%E5%B9%B2)
 - 更新：2026-12-08
 
@@ -3067,7 +3033,7 @@ A：本条目摘要涵盖：1122年，金国攻陷辽国上京，天祚帝逃跑
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：天文学史, 曆法
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3738144429.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-57346ca2ac.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8E%86%E6%B3%95%E6%94%B9%E9%9D%A9
 - 更新：2026-12-08
 
@@ -3104,7 +3070,7 @@ A：本条目摘要涵盖：大多數日曆有可能改變或改革的幾個規�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：2006年科學, 天文学史, 太阳系, 矮行星
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6201403760.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f45b0bfdc.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9C%8B%E9%9A%9B%E5%A4%A9%E6%96%87%E5%AD%B8%E8%81%AF%E5%90%88%E6%9C%83%E7%9A%84%E8%A1%8C%E6%98%9F%E5%AE%9A%E7%BE%A9
 - 更新：2026-12-08
 
@@ -3141,7 +3107,7 @@ A：本条目摘要涵盖：轨道環繞著太陽运动； 具体数值、年代
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：天文学史, 度量
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-481776840.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-78236df119.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%BA%E7%82%BA%E8%AA%A4%E5%B7%AE
 - 更新：2026-12-08
 
@@ -3175,7 +3141,7 @@ A：本条目摘要涵盖：1976年，天文学者金内布鲁克（Kinnebrook D
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：古希腊天文学, 天文学史
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7472852608.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5f45db39a.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9D%87%E8%BC%AA%E5%92%8C%E6%9C%AC%E8%BC%AA
 - 更新：2026-12-08
 
@@ -3209,7 +3175,7 @@ A：本条目摘要涵盖：本轮概念最初是由佩爾加的阿波羅尼奧�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中国古代历法, 北宋文化, 天文学史, 宋朝科技
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1705331655.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b08c7ecffc.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B9%BE%E5%85%83%E6%9B%86
 - 更新：2026-12-08
 
@@ -3242,7 +3208,7 @@ A：本条目摘要涵盖：太平兴国年间，宋太宗以《應天曆》小�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：印度天文學, 天文学史
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9049909060.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-82f8ae3ed8.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6%E5%A4%A9%E6%96%87%E5%AD%B8
 - 更新：2026-12-08
 
@@ -3278,7 +3244,7 @@ A：本条目摘要涵盖：從西元前4世紀開始，印度天文學受到希
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：天文学史, 宇宙論, 辩论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8435946524.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-71dcc4dcfd.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%B2%99%E6%99%AE%E5%88%A9-%E6%9F%AF%E8%92%82%E6%96%AF%E4%B9%8B%E4%BA%89
 - 更新：2026-12-08
 
@@ -3312,7 +3278,7 @@ A：本条目摘要涵盖：兩位科學家首先在白天發表了有關"宇宙
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：天文学史, 太阳系
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7522318012.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-593cb13fbb.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%AA%E9%99%BD%E6%98%9F%E9%9B%B2
 - 更新：2026-12-08
 
@@ -3345,7 +3311,7 @@ A：本条目摘要涵盖：當初僅適用於我們自己太陽系的形成理�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中国古代历法, 全部小作品, 天文学史, 天文小作品, 金朝文化
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1081663313.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-131c2c4217.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%98%8E%E6%9B%86_(%E6%A5%8A%E7%B4%9A)
 - 更新：2026-12-08
 
@@ -3379,7 +3345,7 @@ A：本条目摘要涵盖：天会五年（1127年），司天杨级造《大明
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中国天文史, 中国科技史, 天文学史, 彗星, 觀測天文學
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9014977421.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9425c17645.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%BD%97%E6%98%9F%E8%A7%82%E6%B5%8B%E8%AE%B0%E5%BD%95
 - 更新：2026-12-08
 
@@ -3404,177 +3370,6 @@ A：本条目摘要涵盖：早期，彗星是由于其在占星术中的重要�
 
 ---
 
-# 春分点
-
-**一句话结论**：春分點或稱白羊宮第一點、白羊宮之心，是三月（北半球的春季，南半球的秋季）分點的位置，用作天球坐標系統中的參考點。在使用這種坐標系的圖表中，它通常用符號「♈︎」表示。它以星座的白羊座命名，是天球上的赤道穿過黃道的兩個點之一，另一個是天秤宮的第一點，與它正好相距180°。這些位置最初是在古代命名的，由於分點歲差，導致三月春分時的太陽位置現在位於雙魚座；當它在秋分點時，它位於室女座（截至J2000）
-
-- 出处：中文维基百科条目「春分点」天文学
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：天文学, 天文學的時間, 天球坐标系统, 太陽系動力學, 春分點
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1570411222.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E6%98%A5%E5%88%86%E7%82%B9
-- 更新：2026-12-08
-
-## 细节
-
-春分點或稱白羊宮第一點、白羊宮之心，是三月（北半球的春季，南半球的秋季）分點的位置，用作天球坐標系統中的參考點。在使用這種坐標系的圖表中，它通常用符號「♈︎」表示。它以星座的白羊座命名，是天球上的赤道穿過黃道的兩個點之一，另一個是天秤宮的第一點，與它正好相距180°。這些位置最初是在古代命名的，由於分點歲差，導致三月春分時的太陽位置現在位於雙魚座；當它在秋分點時，它位於室女座（截至J2000）
-每年，太陽沿著黃道穿越天球赤道，在春分點（白羊宮第一點）的位置從南向北移動，在秋分點（天秤宮第一點）由北向南移動。春分點被認為是天球座標的原點，赤經的「本初子午線」從那裡開始計算。
-
-## 常见问答
-
-**Q：春分点是什么？**
-
-A：春分點或稱白羊宮第一點、白羊宮之心，是三月（北半球的春季，南半球的秋季）分點的位置，用作天球坐標系統中的參考點。在使用這種坐標系的圖表中，它通常用符號「♈︎」表示。它以星座的白羊座命名，是天球上的赤道穿過黃道的兩個點之一，另一個是天秤宮的第一點，與它正好相距180°。這些位置最初是在古代命名的，由於分點歲差，導致三月春分時的太陽位置現在位於雙魚座；當它在秋分點時，它位於室女座（截至J2000）（本条依据中文维基百科「春分点」条目整理，原文链接见出处。）
-
-**Q：春分点有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：每年，太陽沿著黃道穿越天球赤道，在春分點（白羊宮第一點）的位置從南向北移動，在秋分點（天秤宮第一點）由北向南移動。春分點被認為是天球座標的原點，赤經的「本初子午線」從那裡開始計算。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%98%A5%E5%88%86%E7%82%B9
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%98%A5%E5%88%86%E7%82%B9
-
-
----
-
-# 最小角距
-
-**一句话结论**：最小角距，也稱為犯，是在給定週期內從第三個天體（通常是地球）看見一個天體和另一個天體之間的最小視距離。從地球上看，最小角距出現在天空中兩顆行星的典型視運動中，或者在月球繞地球運行時，月球對恆星或行星的視運動。最小角距是一種僅由透視引起的明顯現象；所涉及的兩個物體在物理空間中並不會靠近。
-
-- 出处：中文维基百科条目「最小角距」天文学
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：天文学, 太阳系天文现象
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4504079460.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E6%9C%80%E5%B0%8F%E8%A7%92%E8%B7%9D
-- 更新：2026-12-08
-
-## 细节
-
-最小角距，也稱為犯，是在給定週期內從第三個天體（通常是地球）看見一個天體和另一個天體之間的最小視距離。從地球上看，最小角距出現在天空中兩顆行星的典型視運動中，或者在月球繞地球運行時，月球對恆星或行星的視運動。最小角距是一種僅由透視引起的明顯現象；所涉及的兩個物體在物理空間中並不會靠近。
-最小角距與合有關，但定義在細節上有所不同。當兩個天體之間的視間隔最小時，就會發生犯，而當兩個物體具有相同的赤經或黃經時，就會出現合。一般來說，最小角距的精確時間與合的精確時間不同。
-表現出逆行的天體（如行星）偶爾會顯示出一個與合的事件無關的最小角距事件。在這些情况下，這兩個天體似乎相互靠近，但在達到赤經的短暫重合之前就轉身離開了。
-當天體看起來離得如此之近，以至於其中一個實際上從另一個前面經過時，該事件被歸類為凌、掩星或食，而不是最小角距。
-當涉及明亮的行星和月球時，最小角距是普通觀測者的肉眼可見事件。當涉及到黯淡天體時，它們有助於找到這些天體。非常近的最小角距事件提供了一個機會，可以在望遠鏡的同一視野中看到兩個天體在一起，這對業餘天文學家和對天文有好奇心的人而言，是望遠鏡中很引人注目的天象，例如2020年12月13日的木星-土星最小角距。
-
-## 常见问答
-
-**Q：最小角距是什么？**
-
-A：最小角距，也稱為犯，是在給定週期內從第三個天體（通常是地球）看見一個天體和另一個天體之間的最小視距離。從地球上看，最小角距出現在天空中兩顆行星的典型視運動中，或者在月球繞地球運行時，月球對恆星或行星的視運動。最小角距是一種僅由透視引起的明顯現象；所涉及的兩個物體在物理空間中並不會靠近。（本条依据中文维基百科「最小角距」条目整理，原文链接见出处。）
-
-**Q：最小角距有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：最小角距與合有關，但定義在細節上有所不同。當兩個天體之間的視間隔最小時，就會發生犯，而當兩個物體具有相同的赤經或黃經時，就會出現合。一般來說，最小角距的精確時間與合的精確時間不同。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9C%80%E5%B0%8F%E8%A7%92%E8%B7%9D
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9C%80%E5%B0%8F%E8%A7%92%E8%B7%9D
-
-
----
-
-# 日長波動
-
-**一句话结论**：日長波動（英語：Day length fluctuations，或日照长度波动）是一天的長度（length of the day，缩写：LOD）變化，肇因於潮汐效應，在長期的地球歷史中是漸增的，但也會在較短的時間範圍內波動。通過原子鐘和衛星雷射測距對時間的精確量測表明，LOD會發生許多不同的變化。這些細微的變化週期從幾周到幾年不等。國際地球自轉服務監測這些變化：它們歸因於地球大氣的動態與其和地球本身之間的相互作用。
-
-- 出处：中文维基百科条目「日長波動」天文学
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：地球, 大地测量学, 天文学, 日
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-11914695.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E6%97%A5%E9%95%B7%E6%B3%A2%E5%8B%95
-- 更新：2026-12-08
-
-## 细节
-
-日長波動（英語：Day length fluctuations，或日照长度波动）是一天的長度（length of the day，缩写：LOD）變化，肇因於潮汐效應，在長期的地球歷史中是漸增的，但也會在較短的時間範圍內波動。通過原子鐘和衛星雷射測距對時間的精確量測表明，LOD會發生許多不同的變化。這些細微的變化週期從幾周到幾年不等。國際地球自轉服務監測這些變化：它們歸因於地球大氣的動態與其和地球本身之間的相互作用。
-在沒有外部扭矩的情況下，地球作為一個整體系統的總角動量必須是恆定的。內部扭矩是由於地核、地函、地殼、海洋、大氣和冰凍圈的相對運動和質量重新分佈造成的。為了保持總角動量恆定，一個區域的角動量變化必須由其它區域的角動量變化來平衡。
-地殼運動（如大陸漂移）或極蓋融化是緩慢的長期事件。據估計，地核和地函之間的特徵耦合時間約為十年，而地球自轉速率的所謂「十年波動」被認為是由地核內部的波動轉移到地函上引起的。即使在幾年到幾周的時間尺度上，日長（LOD）也會有很大變化（圖），在消除外部扭矩的影響後，觀察到的LOD波動是內部扭矩作用的直接結果。這些短期波動很可能是由固體地球和大氣之間的相互作用產生的。
-其它行星的日長也會波動，尤其是金星行星，它的大氣層非常活躍和强大，使其日長波動可達20分鐘。
-
-## 常见问答
-
-**Q：日長波動是什么？**
-
-A：日長波動（英語：Day length fluctuations，或日照长度波动）是一天的長度（length of the day，缩写：LOD）變化，肇因於潮汐效應，在長期的地球歷史中是漸增的，但也會在較短的時間範圍內波動。通過原子鐘和衛星雷射測距對時間的精確量測表明，LOD會發生許多不同的變化。這些細微的變化週期從幾周到幾年不等。國際地球自轉服務監測這些變化：它們歸因於地球大氣的動態與其和地球本身之間的相互作用。（本条依据中文维基百科「日長波動」条目整理，原文链接见出处。）
-
-**Q：日長波動有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：在沒有外部扭矩的情況下，地球作為一個整體系統的總角動量必須是恆定的。內部扭矩是由於地核、地函、地殼、海洋、大氣和冰凍圈的相對運動和質量重新分佈造成的。為了保持總角動量恆定，一個區域的角動量變化必須由其它區域的角動量變化來平衡。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%97%A5%E9%95%B7%E6%B3%A2%E5%8B%95
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%97%A5%E9%95%B7%E6%B3%A2%E5%8B%95
-
-
----
-
-# 澳洲原住民天文學
-
-**一句话结论**：澳洲原住民天文學（Australian Aboriginal astronomy）透過口頭、儀式和多種藝術形式傳承下來，因此流傳下來的天文體系體現了人們對天體運動的深刻理解，使得澳洲原住民能夠將其作為編制曆法和澳大利亞大陸及水域航行的實用手段。澳洲有多種多樣的天文傳統，每種傳統都有其獨特的宇宙學表達方式。然而，這些群體之間似乎存在著共同的主題和系統。由於澳洲原住民天文學歷史悠久，原住民曾多次被譽為「世界上第一批天文學家」。
-
-- 出处：中文维基百科条目「澳洲原住民天文學」天文学
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：天文学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6256225843.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E6%BE%B3%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%A4%A9%E6%96%87%E5%AD%B8
-- 更新：2026-12-08
-
-## 细节
-
-澳洲原住民天文學（Australian Aboriginal astronomy）透過口頭、儀式和多種藝術形式傳承下來，因此流傳下來的天文體系體現了人們對天體運動的深刻理解，使得澳洲原住民能夠將其作為編制曆法和澳大利亞大陸及水域航行的實用手段。澳洲有多種多樣的天文傳統，每種傳統都有其獨特的宇宙學表達方式。然而，這些群體之間似乎存在著共同的主題和系統。由於澳洲原住民天文學歷史悠久，原住民曾多次被譽為「世界上第一批天文學家」。
-澳洲原住民天文學許多星座是根據其形狀命名的，就像傳統的西方天文學一樣，例如昴宿星團、獵戶座和銀河系，而其他星座，例如天空中的鴯鶓，描述的是暗帶而不是恆星。當代澳洲原住民藝術經常引用天文主題及其相關傳說，例如七姐妹。
-
-## 常见问答
-
-**Q：澳洲原住民天文學是什么？**
-
-A：澳洲原住民天文學（Australian Aboriginal astronomy）透過口頭、儀式和多種藝術形式傳承下來，因此流傳下來的天文體系體現了人們對天體運動的深刻理解，使得澳洲原住民能夠將其作為編制曆法和澳大利亞大陸及水域航行的實用手段。澳洲有多種多樣的天文傳統，每種傳統都有其獨特的宇宙學表達方式。然而，這些群體之間似乎存在著共同的主題和系統。由於澳洲原住民天文學歷史悠久，原住民曾多次被譽為「世界上第一批天文學家」。（本条依据中文维基百科「澳洲原住民天文學」条目整理，原文链接见出处。）
-
-**Q：澳洲原住民天文學有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：澳洲原住民天文學許多星座是根據其形狀命名的，就像傳統的西方天文學一樣，例如昴宿星團、獵戶座和銀河系，而其他星座，例如天空中的鴯鶓，描述的是暗帶而不是恆星。當代澳洲原住民藝術經常引用天文主題及其相關傳說，例如七姐妹。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%BE%B3%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%A4%A9%E6%96%87%E5%AD%B8
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%BE%B3%E6%B4%B2%E5%8E%9F%E4%BD%8F%E6%B0%91%E5%A4%A9%E6%96%87%E5%AD%B8
-
-
----
-
-# 天鵝座分子雲複合體
-
-**一句话结论**：天鵝座分子雲複合體（簡稱為天鵝座複合體）是位於銀河系中心區域的一個巨大分子雲，坐落在北天星座天鵝座，距離地球約5,000光年；它是銀河系中恆星形成速度最快的恆星形成區域之一，也是已知最大的分子雲複合體，內有幾個電離氫區、巨大且明亮的星協、疏散星團，以及銀河系中一些最亮的恆星。
-
-- 出处：中文维基百科条目「天鵝座分子雲複合體」天文学
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：分子雲, 天文学, 天文现象, 恆星形成區
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7826100856.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%B5%9D%E5%BA%A7%E5%88%86%E5%AD%90%E9%9B%B2%E8%A4%87%E5%90%88%E9%AB%94
-- 更新：2026-12-08
-
-## 细节
-
-天鵝座分子雲複合體（簡稱為天鵝座複合體）是位於銀河系中心區域的一個巨大分子雲，坐落在北天星座天鵝座，距離地球約5,000光年；它是銀河系中恆星形成速度最快的恆星形成區域之一，也是已知最大的分子雲複合體，內有幾個電離氫區、巨大且明亮的星協、疏散星團，以及銀河系中一些最亮的恆星。
-該複合體中最引人注目的結構是天體目錄中縮寫為Sh2-109的天體；它是一個跨越數百光年，由多個電離氫區（H II區域）組成的巨大集合體。在天空的這個區域，人類發現了來自OB星協的各種輻射。Sh2-109也是天鵝座X中最亮、最突出的部分；該區域的氣體和塵埃總質量在10,000到100,000太陽質量之間。
-該複合體位於獵戶臂，這是太陽系所在的位置和英仙臂的邊界。該複合體仍處於其演化的早期階段，可由複合體內部一些極年輕且集中的疏散星團及明亮而巨大的恆星證明。在該區域最遠的地方，天鵝座X-1與一個OB星協相連，這個X射線源的產生原因很可能是是黑洞從它的藍超巨星伴星那裡吸取物質。
-
-## 常见问答
-
-**Q：天鵝座分子雲複合體是什么？**
-
-A：天鵝座分子雲複合體（簡稱為天鵝座複合體）是位於銀河系中心區域的一個巨大分子雲，坐落在北天星座天鵝座，距離地球約5,000光年；它是銀河系中恆星形成速度最快的恆星形成區域之一，也是已知最大的分子雲複合體，內有幾個電離氫區、巨大且明亮的星協、疏散星團，以及銀河系中一些最亮的恆星。（本条依据中文维基百科「天鵝座分子雲複合體」条目整理，原文链接见出处。）
-
-**Q：天鵝座分子雲複合體有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：該複合體中最引人注目的結構是天體目錄中縮寫為Sh2-109的天體；它是一個跨越數百光年，由多個電離氫區（H II區域）組成的巨大集合體。在天空的這個區域，人類發現了來自OB星協的各種輻射。Sh2-109也是天鵝座X中最亮、最突出的部分；該區域的氣體和塵埃總質量在10,000到100,000太陽質量之間。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%B5%9D%E5%BA%A7%E5%88%86%E5%AD%90%E9%9B%B2%E8%A4%87%E5%90%88%E9%AB%94
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%B5%9D%E5%BA%A7%E5%88%86%E5%AD%90%E9%9B%B2%E8%A4%87%E5%90%88%E9%AB%94
-
-
----
-
 # 越南語方言
 
 **一句话结论**：越南語方言，大致分做3類。三者間的差異主要在音韻和詞彙上，文法上的差異非常小。
@@ -3583,7 +3378,7 @@ A：本条目摘要涵盖：該複合體中最引人注目的結構是天體目�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：方言, 正在翻譯的條目, 越南語方言, 越南語音系學
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6331964978.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-83bab65436.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%B6%8A%E5%8D%97%E8%AA%9E%E6%96%B9%E8%A8%80
 - 更新：2026-12-08
 
@@ -3609,75 +3404,6 @@ A：本条目摘要涵盖：越南法律規定越南語為國語，但沒有規�
 
 ---
 
-# 乡音苑
-
-**一句话结论**：乡音苑（Phonemica）是一个線上方言錄音資料庫，收錄中國各地方言短句和口述故事，由用戶發音投稿，以Creative Commons版權釋出。創辦人司圓直（Steve Hansen）是美國人，2013年創辦時任北京大學講師。初時推廣主打「採訪爺爺奶奶」「你父母怎么认识」以吸引想聽方言故事的人加入，7月獲新京報等幾十家媒體報導，用戶暴增。其後以線下沙龍聚會推廣，覓得鄭張尚芳等學者助勢。
-
-- 出处：中文维基百科条目「乡音苑」方言
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：方言, 線上資料庫
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6214638254.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E4%B9%A1%E9%9F%B3%E8%8B%91
-- 更新：2026-12-08
-
-## 细节
-
-乡音苑（Phonemica）是一个線上方言錄音資料庫，收錄中國各地方言短句和口述故事，由用戶發音投稿，以Creative Commons版權釋出。創辦人司圓直（Steve Hansen）是美國人，2013年創辦時任北京大學講師。初時推廣主打「採訪爺爺奶奶」「你父母怎么认识」以吸引想聽方言故事的人加入，7月獲新京報等幾十家媒體報導，用戶暴增。其後以線下沙龍聚會推廣，覓得鄭張尚芳等學者助勢。
-該平台收錄故事从小孩谈论明星，到祖辈回忆文革都有。不少用戶在乡音苑检测自己能否聽懂爸媽家鄉的方言，「屡被打败，但乐在其中」。創辦此網站的緣起，是司圓直在北京觀察到「身边的朋友，不少人用一种奇怪的语言跟父母打电话，好像每个人都有一段秘密生活」。
-
-## 常见问答
-
-**Q：乡音苑是什么？**
-
-A：乡音苑（Phonemica）是一个線上方言錄音資料庫，收錄中國各地方言短句和口述故事，由用戶發音投稿，以Creative Commons版權釋出。創辦人司圓直（Steve Hansen）是美國人，2013年創辦時任北京大學講師。初時推廣主打「採訪爺爺奶奶」「你父母怎么认识」以吸引想聽方言故事的人加入，7月獲新京報等幾十家媒體報導，用戶暴增。其後以線下沙龍聚會推廣，覓得鄭張尚芳等學者助勢。（本条依据中文维基百科「乡音苑」条目整理，原文链接见出处。）
-
-**Q：乡音苑有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：該平台收錄故事从小孩谈论明星，到祖辈回忆文革都有。不少用戶在乡音苑检测自己能否聽懂爸媽家鄉的方言，「屡被打败，但乐在其中」。創辦此網站的緣起，是司圓直在北京觀察到「身边的朋友，不少人用一种奇怪的语言跟父母打电话，好像每个人都有一段秘密生活」。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B9%A1%E9%9F%B3%E8%8B%91
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B9%A1%E9%9F%B3%E8%8B%91
-
-
----
-
-# 天台屋
-
-**一句话结论**：天台屋是建於大廈的天台之上的建築物，常見於大韓民國、香港、台灣的舊式低樓層集合住宅，見證了昔日住屋供應緊張的狀況。在香港，大多數的天台屋都是非法興建，而且都在政府清拆的行列裡。不過，到現在仍然有不少草根階層的市民仍在天台屋居住。這些住客有部份是業主，以較市價為低的價錢購入單位，亦有部份人士只是租客。天台屋不論是售價或租金都較其他樓層為低，一方面有可能因為它們是非法，但另一方面，夏日的炎熱和冬天的寒冷亦使其他可以負擔較佳質素樓宇的人作其他
-
-- 出处：中文维基百科条目「天台屋」建筑
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：建筑, 房屋, 部分地区的观点
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6828528180.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%8F%B0%E5%B1%8B
-- 更新：2026-12-08
-
-## 细节
-
-天台屋是建於大廈的天台之上的建築物，常見於大韓民國、香港、台灣的舊式低樓層集合住宅，見證了昔日住屋供應緊張的狀況。在香港，大多數的天台屋都是非法興建，而且都在政府清拆的行列裡。不過，到現在仍然有不少草根階層的市民仍在天台屋居住。這些住客有部份是業主，以較市價為低的價錢購入單位，亦有部份人士只是租客。天台屋不論是售價或租金都較其他樓層為低，一方面有可能因為它們是非法，但另一方面，夏日的炎熱和冬天的寒冷亦使其他可以負擔較佳質素樓宇的人作其他選擇。
-安全問題亦是天台屋的一大問題。在2006年平安夜晚上八時，在土瓜灣就一所天台屋由於天氣乾燥及滅火設備不足而使火災迅速惡化。
-此類搭建物的業主很多時都會封掉大廈樓梯通往天台的入口，將其變成僭建天台屋的門口，如遇火災的話居民可能會逃生無門。部分天台屋多已建成數十年，樓宇折舊，物業管理不良，常有漏水、蟲鼠甚至有住戶在走火通道（即大廈樓梯）焚燒香燭冥鏹（俗稱燒衣紙）等問題，走火通道放滿三不管的雜物。
-2011年中，新界丁屋以致眾多香港立法局議員及香港特區高官的僭建天台玻璃屋問題備受關注，不過，假如真要拿那些「僭建物」與存在已久的、甚為擁擠、衛生環境惡劣的「鐵皮天台屋」比較的話，玻璃屋的居住環境和安全程度應該算是高出很多了。
-由於香港經濟貧富懸殊，直到現在，仍然有不少貧困人士居住在天台屋裡，而這帮人與其他居住於籠屋或街上的貧民合共100,000人（香港社區組織協會數字）。
-
-## 常见问答
-
-**Q：天台屋是什么？**
-
-A：天台屋是建於大廈的天台之上的建築物，常見於大韓民國、香港、台灣的舊式低樓層集合住宅，見證了昔日住屋供應緊張的狀況。在香港，大多數的天台屋都是非法興建，而且都在政府清拆的行列裡。不過，到現在仍然有不少草根階層的市民仍在天台屋居住。這些住客有部份是業主，以較市價為低的價錢購入單位，亦有部份人士只是租客。天台屋不論是售價或租金都較其他樓層為低，一方面有可能因為它們是非法，但另一方面，夏日的炎熱和冬天的寒冷亦使其他可以負擔較佳質素樓宇的人作其他（本条依据中文维基百科「天台屋」条目整理，原文链接见出处。）
-
-**Q：天台屋有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：安全問題亦是天台屋的一大問題。在2006年平安夜晚上八時，在土瓜灣就一所天台屋由於天氣乾燥及滅火設備不足而使火災迅速惡化。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%8F%B0%E5%B1%8B
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E5%8F%B0%E5%B1%8B
-
-
----
-
 # 天際線
 
 **一句话结论**：天際線（又稱城市輪廓、全景或天空線）是由城市中的高樓大廈與天空，或是自然地景所構成的整體結構，其中，由於許多摩天大廈所構成的局部景觀。天際線因而被作為城市整體結構的人為天際，扮演著每座城市予人的獨特印象。在城市中，天際線展開一個廣闊的天際景觀（多數為全景），因此大城市都被叫作「城市風光影畫片」。在許多大都市，摩天大廈在其天際線上都扮演著一個重要角色。
@@ -3686,7 +3412,7 @@ A：本条目摘要涵盖：安全問題亦是天台屋的一大問題。在2006
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：城市, 建筑, 摩天大樓
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7061979732.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9012ef366b.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E9%9A%9B%E7%B7%9A
 - 更新：2026-12-08
 
@@ -3720,7 +3446,7 @@ A：本条目摘要涵盖：「天際線」這個詞語首次出現於1896年，
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：建筑, 建筑技术
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3260369426.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-136f855d61.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%BB%BA%E7%AF%89%E6%8A%80%E8%A1%93
 - 更新：2026-12-08
 
@@ -3757,7 +3483,7 @@ A：本条目摘要涵盖：建筑室内外物理环境营造、评估、运维�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 古希臘建築, 古罗马建筑, 建筑
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1741600753.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d8dbfc432.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9B%B4%E6%9F%B1%E5%BC%8F%E5%BB%BA%E7%AD%91
 - 更新：2026-12-08
 
@@ -3782,39 +3508,6 @@ A：本条目摘要涵盖：围柱式建筑代表一种建筑类型，该类型�
 
 ---
 
-# 景教
-
-**一句话结论**：景教，又称虔贞教，即唐代正式传入中国的基督教聶斯脫里派，亦即現今的東方亞述教會。景教起源於今日敘利亞，由出生於安條克的敘利亞教士君士坦丁堡牧首聶斯脫里於公元428年至431年之間創立，在波斯建立教會。景教被視為最早進入中國的基督教派，成為漢學研究一個活躍的領域。唐朝時曾一度在長安興盛，直到唐武宗會昌滅佛殃及景教，景教自此渐渐绝迹。
-
-- 出处：中文维基百科条目「景教」唐朝
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中国名数3, 中国基督教史, 中国宗教, 唐朝
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3381839573.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E6%99%AF%E6%95%99
-- 更新：2026-12-08
-
-## 细节
-
-景教，又称虔贞教，即唐代正式传入中国的基督教聶斯脫里派，亦即現今的東方亞述教會。景教起源於今日敘利亞，由出生於安條克的敘利亞教士君士坦丁堡牧首聶斯脫里於公元428年至431年之間創立，在波斯建立教會。景教被視為最早進入中國的基督教派，成為漢學研究一個活躍的領域。唐朝時曾一度在長安興盛，直到唐武宗會昌滅佛殃及景教，景教自此渐渐绝迹。
-景教傳入唐朝後受到中國文化影響，如在十字架下方加上蓮花（聶斯托留十字架），稱聖父為「天尊」， 聖子為「移鼠」、「景尊」或「彌施訶」（「彌賽亞」之異譯）， 聖靈為「涼風」， 聖母為「末艷」，耶路撒冷為「烏梨師斂」，啟示錄為「啓真經」等。
-
-## 常见问答
-
-**Q：景教是什么？**
-
-A：景教，又称虔贞教，即唐代正式传入中国的基督教聶斯脫里派，亦即現今的東方亞述教會。景教起源於今日敘利亞，由出生於安條克的敘利亞教士君士坦丁堡牧首聶斯脫里於公元428年至431年之間創立，在波斯建立教會。景教被視為最早進入中國的基督教派，成為漢學研究一個活躍的領域。唐朝時曾一度在長安興盛，直到唐武宗會昌滅佛殃及景教，景教自此渐渐绝迹。（本条依据中文维基百科「景教」条目整理，原文链接见出处。）
-
-**Q：景教有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：景教傳入唐朝後受到中國文化影響，如在十字架下方加上蓮花（聶斯托留十字架），稱聖父為「天尊」， 聖子為「移鼠」、「景尊」或「彌施訶」（「彌賽亞」之異譯）， 聖靈為「涼風」， 聖母為「末艷」，耶路撒冷為「烏梨師斂」，啟示錄為「啓真經」等。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%99%AF%E6%95%99
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%99%AF%E6%95%99
-
-
----
-
 # 曲家
 
 **一句话结论**：曲家（越南語：Họ Khúc／𣱆曲；905年—930年）是10世纪初在今越南北部建立政权的家族。
@@ -3823,7 +3516,7 @@ A：本条目摘要涵盖：景教傳入唐朝後受到中國文化影響，如�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：后梁, 唐朝, 越南朝代
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6991569660.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-c01def79f4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%9B%B2%E5%AE%B6
 - 更新：2026-12-08
 
@@ -3848,40 +3541,6 @@ A：本条目摘要涵盖：618年唐朝建立后，承袭前代在交趾建立�
 
 ---
 
-# 大唐新语
-
-**一句话结论**：《大唐新语》，又名《大唐世说新语》，笔记小说，唐代劉肅编撰，共13卷。
-
-- 出处：中文维基百科条目「大唐新语」唐朝
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：唐朝, 唐朝筆記小說
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2417153953.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%94%90%E6%96%B0%E8%AF%AD
-- 更新：2026-12-08
-
-## 细节
-
-《大唐新语》，又名《大唐世说新语》，笔记小说，唐代劉肅编撰，共13卷。
-《大唐新語》約元和初年成書，体裁仿效《世说新语》，分匡贊﹑規諫﹑極諫﹑剛正﹑公直﹑清廉﹑持法﹑政能﹑忠烈﹑節義﹑孝行﹑友悌﹑舉賢﹑識量﹑容恕﹑知微﹑聰敏﹑文章﹑著述﹑從善﹑諛佞﹑釐革﹑隱逸﹑褒錫﹑懲戒﹑勸勵﹑酷忍﹑諧謔﹑記異﹑郊禪等三十門，前有自序，後有總論一篇。此書记载唐初至大历末年士大夫的政治生活、著作活动等，可補兩《唐書》之不足。
-明代馮夢禎、俞安期等因與李垕《續世說》偽本合刻，遂改名為《唐世說新語》。1984年中華書局出版許德楠﹑李鼎霞點校本。
-
-## 常见问答
-
-**Q：大唐新语是什么？**
-
-A：《大唐新语》，又名《大唐世说新语》，笔记小说，唐代劉肅编撰，共13卷。（本条依据中文维基百科「大唐新语」条目整理，原文链接见出处。）
-
-**Q：大唐新语有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：《大唐新語》約元和初年成書，体裁仿效《世说新语》，分匡贊﹑規諫﹑極諫﹑剛正﹑公直﹑清廉﹑持法﹑政能﹑忠烈﹑節義﹑孝行﹑友悌﹑舉賢﹑識量﹑容恕﹑知微﹑聰敏﹑文章﹑著述﹑從善﹑諛佞﹑釐革﹑隱逸﹑褒錫﹑懲戒﹑勸勵﹑酷忍﹑諧謔﹑記異﹑郊禪等三十門，前有自序，後有總論一篇。此書记载唐初至大历末年士大夫的政治生活、著作活动等，可補兩《唐書》之不足。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%94%90%E6%96%B0%E8%AF%AD
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%94%90%E6%96%B0%E8%AF%AD
-
-
----
-
 # 漢唐
 
 **一句话结论**：漢唐，是对中国古代的汉朝和唐朝的合称。这两个朝代往往被人们认为是古代中国最强大的两个帝国时期，文治武功及國際聲望都較強盛，故常合两者在一起；尽管两朝代之间隔了好几个世纪，包括369年的魏晋南北朝和37年的隋朝。漢朝和唐朝歷史明顯相似，如前有長期分裂和短暫而殘暴的朝代，中間受外戚篡奪，後期亡於地方军阀。汉朝和唐朝期间均出现过多次盛世或治世，故这些盛世常被统称为漢唐盛世。
@@ -3890,7 +3549,7 @@ A：本条目摘要涵盖：《大唐新語》約元和初年成書，体裁仿�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中国朝代并称, 唐朝, 汉朝
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8803303195.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5629c95a0b.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%BC%A2%E5%94%90
 - 更新：2026-12-08
 
@@ -3915,109 +3574,6 @@ A：本条目摘要涵盖：除汉唐外，涉及汉朝与唐朝的其它历史�
 
 ---
 
-# 蘇毗
-
-**一句话结论**：蘇毗，藏文史料称孫波（藏語：སུམ་པ，威利转写：Sum-pa），是青藏高原早期历史上的古国和民族。
-
-- 出处：中文维基百科条目「蘇毗」唐朝
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中國古代民族與國家, 唐朝, 西藏历史政权
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2514887904.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E8%98%87%E6%AF%97
-- 更新：2026-12-08
-
-## 细节
-
-蘇毗，藏文史料称孫波（藏語：སུམ་པ，威利转写：Sum-pa），是青藏高原早期历史上的古国和民族。
-蘇毗是羌人的一支，早期居住在今日喀则地区，建立有母系氏族政权东女国，后来扩张到昌都地区、青海玉树。7世纪，吐蕃赞普松赞干布派大贡论娘·芒布杰尚囊攻打苏毗，将其攻灭。
-755年，吐蕃政务九大臣中的朗·梅色和末·结桑东则布二人与苏毗国王没庐赞勾结，弑赤德祖赞（尺带珠丹）。随后苏毗叛乱。恩兰·达扎路恭与琛·尚·杰斯秀亭将二人诛杀，并发兵攻打苏毗，杀死没庐赞。没庐赞之子悉诺逻率部众内附唐朝，被唐朝封为怀义王。留在原驻地的苏毗部众在9世纪后逐渐藏族化。
-《隋書》卷八十三·西域列传、《北史》卷九十七·西域列传，有关于女国的记载；《旧唐書》卷一百九十七·南蛮 西南蛮列传、《新唐書》卷二百二十一上·西域列传，有关于女国的记载。
-
-## 常见问答
-
-**Q：蘇毗是什么？**
-
-A：蘇毗，藏文史料称孫波（藏語：སུམ་པ，威利转写：Sum-pa），是青藏高原早期历史上的古国和民族。（本条依据中文维基百科「蘇毗」条目整理，原文链接见出处。）
-
-**Q：蘇毗有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：蘇毗是羌人的一支，早期居住在今日喀则地区，建立有母系氏族政权东女国，后来扩张到昌都地区、青海玉树。7世纪，吐蕃赞普松赞干布派大贡论娘·芒布杰尚囊攻打苏毗，将其攻灭。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%98%87%E6%AF%97
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%98%87%E6%AF%97
-
-
----
-
-# 土耳其里拉币制改革
-
-**一句话结论**：新土耳其里拉（土耳其語：Yeni Türk Lirası，简称为YTL）是土耳其与北賽普勒斯的法定货币，ISO 4217代號為TRY。因原先的土耳其里拉面值太大，造成使用不便、货币贬值等因素，遂进行货币改革。2005年元旦起新土耳其里拉取代旧有土耳其里拉，但旧货币仍流通至2005年底。
-
-- 出处：中文维基百科条目「土耳其里拉币制改革」货币史
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：2000年代土耳其, 2000年代經濟, 亚洲货币, 土耳其經濟史, 土耳其货币, 货币史
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8144154013.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%9C%9F%E8%80%B3%E5%85%B6%E9%87%8C%E6%8B%89%E5%B8%81%E5%88%B6%E6%94%B9%E9%9D%A9
-- 更新：2026-12-08
-
-## 细节
-
-新土耳其里拉（土耳其語：Yeni Türk Lirası，简称为YTL）是土耳其与北賽普勒斯的法定货币，ISO 4217代號為TRY。因原先的土耳其里拉面值太大，造成使用不便、货币贬值等因素，遂进行货币改革。2005年元旦起新土耳其里拉取代旧有土耳其里拉，但旧货币仍流通至2005年底。
-發行紙幣面額有：100 YTL、50 YTL、20 YTL、10 YTL、5 YTL、1 YTL；硬幣有：1 YTL、50 YKr、25 YKr、10 YKr、5 YKr、1 YKr。正面皆為土耳其國父凯末尔肖像。
-自2009年1月1日起，「新」（Yeni) 從第二代土耳其里拉的名字去除，其官方名稱再度成為「土耳其里拉」（Türk Lirası），紙幣、硬幣皆被重新印製。
-
-## 常见问答
-
-**Q：土耳其里拉币制改革是什么？**
-
-A：新土耳其里拉（土耳其語：Yeni Türk Lirası，简称为YTL）是土耳其与北賽普勒斯的法定货币，ISO 4217代號為TRY。因原先的土耳其里拉面值太大，造成使用不便、货币贬值等因素，遂进行货币改革。2005年元旦起新土耳其里拉取代旧有土耳其里拉，但旧货币仍流通至2005年底。（本条依据中文维基百科「土耳其里拉币制改革」条目整理，原文链接见出处。）
-
-**Q：土耳其里拉币制改革有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：發行紙幣面額有：100 YTL、50 YTL、20 YTL、10 YTL、5 YTL、1 YTL；硬幣有：1 YTL、50 YKr、25 YKr、10 YKr、5 YKr、1 YKr。正面皆為土耳其國父凯末尔肖像。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9C%9F%E8%80%B3%E5%85%B6%E9%87%8C%E6%8B%89%E5%B8%81%E5%88%B6%E6%94%B9%E9%9D%A9
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9C%9F%E8%80%B3%E5%85%B6%E9%87%8C%E6%8B%89%E5%B8%81%E5%88%B6%E6%94%B9%E9%9D%A9
-
-
----
-
-# 印度500和1000盧比紙幣廢止事件
-
-**一句话结论**：印度500和1000盧比紙幣廢止事件，即2016年印度廢鈔令，是指2016年11月8日，印度政府宣布自2016年11月9日起废止500、1000印度卢比紙幣的事件。
-
-- 出处：中文维基百科条目「印度500和1000盧比紙幣廢止事件」货币史
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：11月8日, 2016年11月, 2016年印度, 印度事件, 印度經濟史, 印度金融, 货币史
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4415856504.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6500%E5%92%8C1000%E7%9B%A7%E6%AF%94%E7%B4%99%E5%B9%A3%E5%BB%A2%E6%AD%A2%E4%BA%8B%E4%BB%B6
-- 更新：2026-12-08
-
-## 细节
-
-印度500和1000盧比紙幣廢止事件，即2016年印度廢鈔令，是指2016年11月8日，印度政府宣布自2016年11月9日起废止500、1000印度卢比紙幣的事件。
-2016年11月8日20点15分（印度标准时间），印度总理纳伦德拉·莫迪在一场特别电视演讲中发布公告：2016年11月9日起，圣雄甘地系列中的500卢比和1000卢比紙幣于当日午夜起失效，并宣布发行新圣雄甘地系列500卢比和2000卢比的紙幣，民众可到银行以旧钞兑换新钞。
-圣雄甘地系列的其余面值纸币仍可以继续使用，不受事件影响。印度政府的官方立場是，該政策主要目的是打擊國內恐怖主義資助及洗黑钱活動，亦有助舒緩貪污腐敗、販毒、走私、私藏鈔票等社會問題。
-
-## 常见问答
-
-**Q：印度500和1000盧比紙幣廢止事件是什么？**
-
-A：印度500和1000盧比紙幣廢止事件，即2016年印度廢鈔令，是指2016年11月8日，印度政府宣布自2016年11月9日起废止500、1000印度卢比紙幣的事件。（本条依据中文维基百科「印度500和1000盧比紙幣廢止事件」条目整理，原文链接见出处。）
-
-**Q：印度500和1000盧比紙幣廢止事件有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：2016年11月8日20点15分（印度标准时间），印度总理纳伦德拉·莫迪在一场特别电视演讲中发布公告：2016年11月9日起，圣雄甘地系列中的500卢比和1000卢比紙幣于当日午夜起失效，并宣布发行新圣雄甘地系列500卢比和2000卢比的紙幣，民众可到银行以旧钞兑换新钞。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6500%E5%92%8C1000%E7%9B%A7%E6%AF%94%E7%B4%99%E5%B9%A3%E5%BB%A2%E6%AD%A2%E4%BA%8B%E4%BB%B6
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%B0%E5%BA%A6500%E5%92%8C1000%E7%9B%A7%E6%AF%94%E7%B4%99%E5%B9%A3%E5%BB%A2%E6%AD%A2%E4%BA%8B%E4%BB%B6
-
-
----
-
 # 价格体系
 
 **一句话结论**：在经济学中，价格体系是一种经济体系中的一个组成部分。它使用以货币来衡量的价格来评估和分配商品，服务，以及生产要素。除了经济上相对孤立的社区外，所有现代社会都使用价格体系来分配资源。然而，价格体系并未被用于所有资源分配相关的决策。
@@ -4026,7 +3582,7 @@ A：本条目摘要涵盖：2016年11月8日20点15分（印度标准时间）�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：市場社會主義, 經濟體系, 貨幣經濟學, 货币史, 资本主义
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6167219570.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad06d7a966.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BB%B7%E6%A0%BC%E4%BD%93%E7%B3%BB
 - 更新：2026-12-08
 
@@ -4059,7 +3615,7 @@ A：本条目摘要涵盖：一个价格体系可以是一种受控价格体系�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中药, 大麻, 涼茶, 香料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8448745257.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a33149e117.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%81%AB%E9%BA%BB%E4%BB%81
 - 更新：2026-12-08
 
@@ -4095,7 +3651,7 @@ A：本条目摘要涵盖：火麻仁富含多種營養成份，可製成大麻�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中草藥, 罂粟属, 藥用植物, 阿片生物碱, 香料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6265461775.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad86564784.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%BD%8C%E7%B2%9F%E7%A8%88
 - 更新：2026-12-08
 
@@ -4128,7 +3684,7 @@ A：本条目摘要涵盖：在1930年代之前，罌粟的秸稈部份在多數
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：地中海飲食, 香料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4561377823.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-853bcef931.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%8C%97%E9%9D%9E%E7%BB%BC%E5%90%88%E9%A6%99%E6%96%99
 - 更新：2026-12-08
 
@@ -4155,74 +3711,6 @@ A：本条目摘要涵盖：北非综合香料并没有固定配方，每家店�
 
 ---
 
-# 連環計
-
-**一句话结论**：連環計，又稱計中計，是三十六計之一，基本上是一計累敵，一計攻敵，數計並用，以使敵自累從而失敗，就像是指將數個計略，類似環與環一個接一個的相連起來施行一樣。假如連環計中其中一計不成功，對於整套策略的影響很是深遠，甚至會是以失敗為告終。
-
-- 出处：中文维基百科条目「連環計」三国演义
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：三十六计, 三国演义
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4317712056.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E9%80%A3%E7%92%B0%E8%A8%88
-- 更新：2026-12-08
-
-## 细节
-
-連環計，又稱計中計，是三十六計之一，基本上是一計累敵，一計攻敵，數計並用，以使敵自累從而失敗，就像是指將數個計略，類似環與環一個接一個的相連起來施行一樣。假如連環計中其中一計不成功，對於整套策略的影響很是深遠，甚至會是以失敗為告終。
-著名的連環計為《三國演義》出現的王允殺董卓之計和赤壁之戰中用的火燒連環船之計，以下分別介紹此兩計：
-①在王允殺董卓之計首先用了美人計，以貂蟬作餌引起了董卓和呂布對貂蟬的愛慕之心，然後貂蟬又用離間計挑撥二人內訌，最後除掉董卓。
-②在赤壁之戰中用的火燒連環船之計則由多人聯合而成的一條計策，首先由龐統假意向曹操獻計，將船用環連接在一起，以組合成適合不懂水性北方人的連環船陣，然後就由周瑜和黃蓋演一場苦肉計，最後就得到火燒連環船的結果。
-
-## 常见问答
-
-**Q：連環計是什么？**
-
-A：連環計，又稱計中計，是三十六計之一，基本上是一計累敵，一計攻敵，數計並用，以使敵自累從而失敗，就像是指將數個計略，類似環與環一個接一個的相連起來施行一樣。假如連環計中其中一計不成功，對於整套策略的影響很是深遠，甚至會是以失敗為告終。（本条依据中文维基百科「連環計」条目整理，原文链接见出处。）
-
-**Q：連環計有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：著名的連環計為《三國演義》出現的王允殺董卓之計和赤壁之戰中用的火燒連環船之計，以下分別介紹此兩計： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%80%A3%E7%92%B0%E8%A8%88
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%80%A3%E7%92%B0%E8%A8%88
-
-
----
-
-# 祁充格
-
-**一句话结论**：祁充格（？—1651年），清初大臣，烏蘇氏，滿洲鑲白旗人。起初隶属满洲正白旗，后改隶镶白旗。
-
-- 出处：中文维基百科条目「祁充格」三国演义
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：1651年逝世, 三国演义, 清朝大学士, 清朝翻译家, 生年不详, 被處決的清朝人
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8051047912.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E7%A5%81%E5%85%85%E6%A0%BC
-- 更新：2026-12-08
-
-## 细节
-
-祁充格（？—1651年），清初大臣，烏蘇氏，滿洲鑲白旗人。起初隶属满洲正白旗，后改隶镶白旗。
-世居瓦爾喀，吉思哈同族，從吉思哈等歸顺后金。習文史，努爾哈赤時號稱“四貝勒”，令掌書記。天聰五年（1631年），初設六部，授禮部啟心郎。天聪八年，授佐领。清崇德元年（1636年），跟随睿亲王多尔衮征讨明朝锦州。順治二年（1645年），授弘文院大學士，与大学士冯铨、洪承畴等充《明史》總裁官。十一月，任正使，册封朝鲜国王世子（朝鮮孝宗）。顺治四年，加授一佐领。顺治六年，充任纂修《太宗实录》总裁官，任会试主考官。曾参与《三国演义》翻译成满文的工作，1650年刊印。順治八年（1651年）闰二月，因党附多爾袞及擅自修改《太祖实录》等罪，與剛林同時處死。子陕西巡抚白清额（白成额）、内阁学士卓灵阿，皆鳌拜同党。
-
-## 常见问答
-
-**Q：祁充格是什么？**
-
-A：祁充格（？—1651年），清初大臣，烏蘇氏，滿洲鑲白旗人。起初隶属满洲正白旗，后改隶镶白旗。（本条依据中文维基百科「祁充格」条目整理，原文链接见出处。）
-
-**Q：祁充格有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：世居瓦爾喀，吉思哈同族，從吉思哈等歸顺后金。習文史，努爾哈赤時號稱“四貝勒”，令掌書記。天聰五年（1631年），初設六部，授禮部啟心郎。天聪八年，授佐领。清崇德元年（1636年），跟随睿亲王多尔衮征讨明朝锦州。順治二年（1645年），授弘文院大學士，与大学士冯铨、洪承畴等充《明史》總裁官。十一月，任正使，册封朝鲜国王世子（朝鮮孝宗）。顺治四年，加授一佐领。顺 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A5%81%E5%85%85%E6%A0%BC
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A5%81%E5%85%85%E6%A0%BC
-
-
----
-
 # 孟德新書
 
 **一句话结论**：《孟德新書》，羅貫中在《三國演義》中称是曹操所編著的兵法書籍，仿照《孫子兵法》13篇而寫作，皆為用兵之要法，共14篇。張松看完此書後，說是戰國時無名氏所作。曹操知道後說：「莫非古人與我暗合否？」令扯碎其書燒之。
@@ -4231,7 +3719,7 @@ A：本条目摘要涵盖：世居瓦爾喀，吉思哈同族，從吉思哈等�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：三国小作品, 三国演义, 全部小作品
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-974612408.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1ef21722f.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%AD%9F%E5%BE%B7%E6%96%B0%E6%9B%B8
 - 更新：2026-12-08
 
@@ -4264,7 +3752,7 @@ A：本条目摘要涵盖：事实上，该书并非杜撰，而是真实存在�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：正丁基化合物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1276092865.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-df3e2a6f4d.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%AD%A3%E4%B8%81%E5%9F%BA%E9%94%82
 - 更新：2026-12-08
 
@@ -4298,7 +3786,7 @@ A：本条目摘要涵盖：正丁基鋰通常以烷烴溶液（如戊烷、己�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：197年, 197年建立的國家或政權, 199年終結的國家或政權, 东汉, 中国历史政权
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8885501007.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4037115db.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BB%B2%E5%AE%B6_(%E4%B8%9C%E6%B1%89)
 - 更新：2026-12-08
 
@@ -4332,7 +3820,7 @@ A：本条目摘要涵盖：袁术的逾越之举接连遭到孙策、吕布、�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：东汉, 冶金工业, 動力工具, 汉朝科技
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6148035708.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e01d89ec2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%8E%92
 - 更新：2026-12-08
 
@@ -4365,7 +3853,7 @@ A：本条目摘要涵盖：在金属冶炼中，为了使燃料充分燃烧，�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：东汉
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6166158224.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9dde7a46c9.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E9%B8%BF%E9%83%BD%E9%97%A8%E5%AD%A6
 - 更新：2026-12-08
 
@@ -4398,7 +3886,7 @@ A：本条目摘要涵盖：由於在黨錮之禍時，洛陽的太学生站在�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：东汉
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2009317048.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f80efdf80.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%9C%E8%A7%82
 - 更新：2026-12-08
 
@@ -4433,7 +3921,7 @@ A：本条目摘要涵盖：永元十三年(101年)春天，汉和帝前往东�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：物理有机化学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8938814618.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-c923ff4259.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%B2%E6%A0%B8%E4%BD%93
 - 更新：2026-12-08
 
@@ -4458,43 +3946,6 @@ A：本条目摘要涵盖：亲核性与碱性类似，但有所不同。很多�
 
 ---
 
-# AD-混合物
-
-**一句话结论**：AD-混合物（英語：AD-mix）在有机化学中指一种市售的混合试剂，主要用途是作为不对称催化剂，如烯烃的Sharpless不对称双羟基化反应。字母AD代表不对称二羟基化（asymmetric dihydroxylation），根据配体的不同可分为"AD-mix α" 和 "AD-mix β" ，其组成由卡尔·巴里·沙普利斯发表。
-
-- 出处：中文维基百科条目「AD-混合物」有机化学试剂
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6438876394.html
-- 原文链接：https://zh.wikipedia.org/wiki/AD-%E6%B7%B7%E5%90%88%E7%89%A9
-- 更新：2026-12-08
-
-## 细节
-
-AD-混合物（英語：AD-mix）在有机化学中指一种市售的混合试剂，主要用途是作为不对称催化剂，如烯烃的Sharpless不对称双羟基化反应。字母AD代表不对称二羟基化（asymmetric dihydroxylation），根据配体的不同可分为"AD-mix α" 和 "AD-mix β" ，其组成由卡尔·巴里·沙普利斯发表。
-该混合物中有：
-锇酸钾 K2OsO2(OH)4作四氧化锇源。
-铁氰化钾 K3Fe(CN)6作为催化循环中的再氧化剂。
-碳酸钾
-手性配体：
-
-## 常见问答
-
-**Q：AD-混合物是什么？**
-
-A：AD-混合物（英語：AD-mix）在有机化学中指一种市售的混合试剂，主要用途是作为不对称催化剂，如烯烃的Sharpless不对称双羟基化反应。字母AD代表不对称二羟基化（asymmetric dihydroxylation），根据配体的不同可分为"AD-mix α" 和 "AD-mix β" ，其组成由卡尔·巴里·沙普利斯发表。（本条依据中文维基百科「AD-混合物」条目整理，原文链接见出处。）
-
-**Q：AD-混合物有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：该混合物中有： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/AD-%E6%B7%B7%E5%90%88%E7%89%A9
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/AD-%E6%B7%B7%E5%90%88%E7%89%A9
-
-
----
-
 # 9-硼二环［3.3.1］壬烷
 
 **一句话结论**：9-硼二环[3.3.1]壬烷（9-BBN）是一个双环有机硼化合物，由1,5-环辛二烯与乙硼烷-二甲基硫醚加合物（甲硼烷）在二甲氧基乙烷中作用制得：
@@ -4503,7 +3954,7 @@ A：本条目摘要涵盖：该混合物中有： 具体数值、年代与专有
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：桥环化合物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4182354940.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa2ef238e8.html
 - 原文链接：https://zh.wikipedia.org/wiki/9-%E7%A1%BC%E4%BA%8C%E7%8E%AF%EF%BC%BB3.3.1%EF%BC%BD%E5%A3%AC%E7%83%B7
 - 更新：2026-12-08
 
@@ -4529,41 +3980,6 @@ A：本条目摘要涵盖：它一般以固态或溶于THF的形式出售，固�
 
 ---
 
-# 丹尼謝夫斯基雙烯
-
-**一句话结论**：丹尼谢夫斯基双烯（英語：Danishefsky-Diene）是一种有机硅化合物。其系统名称是反-1-甲氧基-3-(三甲基硅氧基)-1,3-丁二烯。通常它以化学家塞缪尔·丹尼谢夫斯基的名字命名。由于丹尼谢夫斯基双烯的富电子性质，它非常容易和马来酸酐等亲双烯体发生D-A反应。丹尼谢夫斯基双烯中得甲氧基也是一个非常好的区域选择性基团。
-
-- 出处：中文维基百科条目「丹尼謝夫斯基雙烯」有机化学试剂
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：三甲基硅氧基化合物, 二烯烃
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8659909848.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%B0%BC%E8%AC%9D%E5%A4%AB%E6%96%AF%E5%9F%BA%E9%9B%99%E7%83%AF
-- 更新：2026-12-08
-
-## 细节
-
-丹尼谢夫斯基双烯（英語：Danishefsky-Diene）是一种有机硅化合物。其系统名称是反-1-甲氧基-3-(三甲基硅氧基)-1,3-丁二烯。通常它以化学家塞缪尔·丹尼谢夫斯基的名字命名。由于丹尼谢夫斯基双烯的富电子性质，它非常容易和马来酸酐等亲双烯体发生D-A反应。丹尼谢夫斯基双烯中得甲氧基也是一个非常好的区域选择性基团。
-最早，丹尼谢夫斯基双烯是通过三甲基氯硅烷和4-甲氧基-3-丁烯-2-酮在氯化锌存在下反应来制备得到的:
-丹尼谢夫斯基双烯有两大特点：甲氧基和硅氧基使得它具有非常高的区域选择性:
-在环加成反应完成之后，脱去硅氧基，即可产生烯醇，烯醇很容易就能异构化得到酮。同时，甲氧基也可以被消去得到一个新的双键。
-
-## 常见问答
-
-**Q：丹尼謝夫斯基雙烯是什么？**
-
-A：丹尼谢夫斯基双烯（英語：Danishefsky-Diene）是一种有机硅化合物。其系统名称是反-1-甲氧基-3-(三甲基硅氧基)-1,3-丁二烯。通常它以化学家塞缪尔·丹尼谢夫斯基的名字命名。由于丹尼谢夫斯基双烯的富电子性质，它非常容易和马来酸酐等亲双烯体发生D-A反应。丹尼谢夫斯基双烯中得甲氧基也是一个非常好的区域选择性基团。（本条依据中文维基百科「丹尼謝夫斯基雙烯」条目整理，原文链接见出处。）
-
-**Q：丹尼謝夫斯基雙烯有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：最早，丹尼谢夫斯基双烯是通过三甲基氯硅烷和4-甲氧基-3-丁烯-2-酮在氯化锌存在下反应来制备得到的: 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%B0%BC%E8%AC%9D%E5%A4%AB%E6%96%AF%E5%9F%BA%E9%9B%99%E7%83%AF
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%B9%E5%B0%BC%E8%AC%9D%E5%A4%AB%E6%96%AF%E5%9F%BA%E9%9B%99%E7%83%AF
-
-
----
-
 # 排容原理
 
 **一句话结论**：排容原理（inclusion-exclusion principle）又称容斥原理、取捨原理，在組合數學裏，其說明若A1,⋯,An 為有限集，則
@@ -4572,7 +3988,7 @@ A：本条目摘要涵盖：最早，丹尼谢夫斯基双烯是通过三甲基�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：数学原理, 概率论, 组合计数
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3561490994.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-61c684ab1e.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%8E%92%E5%AE%B9%E5%8E%9F%E7%90%86
 - 更新：2026-12-08
 
@@ -4606,7 +4022,7 @@ A：本条目摘要涵盖：|⋃i=1nAi|=∑i=1n|Ai|−∑1≤i<j≤n|Ai∩Aj|+�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：概率不等式, 概率论, 统计学定律
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8503243504.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-226e889361.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%88%87%E6%AF%94%E9%9B%AA%E5%A4%AB%E4%B8%8D%E7%AD%89%E5%BC%8F
 - 更新：2026-12-08
 
@@ -4640,7 +4056,7 @@ A：本条目摘要涵盖：切比雪夫不等式可表示为以下形式：对�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 数学分析小作品, 概率论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5826568829.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4b9c13cc3.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%A6%82%E7%8E%87%E6%B5%8B%E5%BA%A6
 - 更新：2026-12-08
 
@@ -4673,7 +4089,7 @@ A：本条目摘要涵盖：从直觉上来看，概率测度的可加性意味�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：概率论, 遍歷理論
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6536355478.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e6d7f0a90.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BF%9D%E6%B5%8B%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F
 - 更新：2026-12-08
 
@@ -4710,7 +4126,7 @@ A：本条目摘要涵盖：(X,ℬ,μ,T) 具体数值、年代与专有名词请
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 幂定律, 指数, 概率论, 統計學小作品
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-691475455.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f637f1235c.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%86%AA%E5%AE%9A%E5%BE%8B
 - 更新：2026-12-08
 
@@ -4746,7 +4162,7 @@ A：本条目摘要涵盖：冪定律是一種多項式關係。遵守這關係�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：数学术语, 概率论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3704695903.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3ea4ed15b.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%87%A0%E4%B9%8E%E5%BF%85%E7%84%B6
 - 更新：2026-12-08
 
@@ -4781,7 +4197,7 @@ A：本条目摘要涵盖：很多时候，在有限样本空间的概率试验�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：二分法, 概率论, 邏輯
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6454882032.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3bcabfaa9.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%92%E6%96%A5
 - 更新：2026-12-08
 
@@ -4817,7 +4233,7 @@ A：本条目摘要涵盖：比如一个最简单的情况下，投掷一枚硬�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：分類演算法, 概率论, 统计分类
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9127873790.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6bc3d12f52.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%9C%B4%E7%B4%A0%E8%B4%9D%E5%8F%B6%E6%96%AF%E5%88%86%E7%B1%BB%E5%99%A8
 - 更新：2026-12-08
 
@@ -4852,7 +4268,7 @@ A：本条目摘要涵盖：單純貝氏自1950年代已广泛研究，在1960�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：哲學論證, 基督教哲學, 基督教辨惑学, 概率论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-554061386.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-62ac7b4243.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%B8%95%E6%96%AF%E5%8D%A1%E7%9A%84%E8%B3%AD%E6%B3%A8
 - 更新：2026-12-08
 
@@ -4887,7 +4303,7 @@ A：本条目摘要涵盖：論證認為，理性的個人應該相信上帝存�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：数论, 概率论, 解析数论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7528228499.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a005baaea0.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%A6%82%E7%8E%87%E6%95%B0%E8%AE%BA
 - 更新：2026-12-08
 
@@ -4921,7 +4337,7 @@ A：本条目摘要涵盖：该理论的一个基本思想是，在某种严格�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：博弈论, 概率论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4182561229.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d18e1935b2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%B4%88%E5%88%B8%E6%94%B6%E9%9B%86%E5%95%8F%E9%A1%8C
 - 更新：2026-12-08
 
@@ -4955,7 +4371,7 @@ A：本条目摘要涵盖：假設有n種贈券，每種贈券獲取機率相同
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：信息几何, 信息學熵, 信息论, 其他需要專家關注的頁面, 應用數學, 概率论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9504495907.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9baed9c7c0.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%AF%B9%E7%86%B5
 - 更新：2026-12-08
 
@@ -4988,7 +4404,7 @@ A：本条目摘要涵盖：KL散度是两个機率分布P和Q差别的非对称
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：其他需要專家關注的頁面, 概率不等式, 概率论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9114251375.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1518da5faf.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E9%A6%AC%E7%88%BE%E5%8F%AF%E5%A4%AB%E4%B8%8D%E7%AD%89%E5%BC%8F
 - 更新：2026-12-08
 
@@ -5022,7 +4438,7 @@ A：本条目摘要涵盖：马尔可夫不等式把概率关联到数学期望�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：概率论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-177773369.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d8c4e70c4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%B5%8C%E5%BE%92%E7%A0%B4%E4%BA%A7%E7%90%86%E8%AE%BA
 - 更新：2026-12-08
 
@@ -5058,7 +4474,7 @@ A：本条目摘要涵盖：最初的意思是，一个赌徒如果每次赢了�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：概率论
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7176623606.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-055165c2da.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%92%E8%A3%9C%E4%BA%8B%E4%BB%B6
 - 更新：2026-12-08
 
@@ -5094,7 +4510,7 @@ A：本条目摘要涵盖：另一種描述不遺漏的方法是，事件的集�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中国名数108, 文學角色列表, 水浒一百单八将, 水浒传
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7115554064.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e9a0a8424.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%80%E7%99%BE%E5%8D%95%E5%85%AB%E5%B0%86
 - 更新：2026-12-08
 
@@ -5120,78 +4536,6 @@ A：本条目摘要涵盖：《水滸傳》記載，梁山泊一百零八條好�
 
 ---
 
-# 踢雪烏騅
-
-**一句话结论**：踢雪烏騅，出現於中國古典小說《水滸傳》中的名馬，是梁山大將「雙鞭」呼延灼的坐騎。書中描述：「那馬，渾身墨錠似黑，四蹄雪練價白，因此名為『踢雪烏騅』。那馬，日行千里，奉聖旨賜與呼延灼騎坐。」
-
-- 出处：中文维基百科条目「踢雪烏騅」水浒传
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：水浒传, 虛構動物角色, 马匹
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7995561357.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E8%B8%A2%E9%9B%AA%E7%83%8F%E9%A8%85
-- 更新：2026-12-08
-
-## 细节
-
-踢雪烏騅，出現於中國古典小說《水滸傳》中的名馬，是梁山大將「雙鞭」呼延灼的坐騎。書中描述：「那馬，渾身墨錠似黑，四蹄雪練價白，因此名為『踢雪烏騅』。那馬，日行千里，奉聖旨賜與呼延灼騎坐。」
-《水滸傳》第五十四回中，汝寧郡都統制呼延灼奉命進京面聖，接受征伐梁山泊的任務。宋徽宗看到呼延灼，覺得他一表非凡，堪可委用，於是將「踢雪烏騅」賜予呼延灼為坐騎。後來呼延灼征剿梁山失利，仗「踢雪烏騅」之力脫出重圍，敗走青州，一晚於桃花山腳的村酒店落腳時，「踢雪烏騅」曾一度被桃花山的李忠、周通手下盜去。這段時期呼延灼向青州慕容知府暫借一匹青鬃馬為坐騎。直至呼延灼被宋江、吳用等計誘擒拿，並歸降梁山之後，這匹「踢雪烏騅」才再次歸還呼延灼。
-陳忱《水滸後傳》中多次以此馬與另一名馬「照夜玉獅子」並列，此馬亦曾被書中呼延灼之子呼延鈺所騎乘。
-「踢雪烏騅」與「雙鞭」都是呼延灼的身份象徵。
-
-## 常见问答
-
-**Q：踢雪烏騅是什么？**
-
-A：踢雪烏騅，出現於中國古典小說《水滸傳》中的名馬，是梁山大將「雙鞭」呼延灼的坐騎。書中描述：「那馬，渾身墨錠似黑，四蹄雪練價白，因此名為『踢雪烏騅』。那馬，日行千里，奉聖旨賜與呼延灼騎坐。」（本条依据中文维基百科「踢雪烏騅」条目整理，原文链接见出处。）
-
-**Q：踢雪烏騅有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：《水滸傳》第五十四回中，汝寧郡都統制呼延灼奉命進京面聖，接受征伐梁山泊的任務。宋徽宗看到呼延灼，覺得他一表非凡，堪可委用，於是將「踢雪烏騅」賜予呼延灼為坐騎。後來呼延灼征剿梁山失利，仗「踢雪烏騅」之力脫出重圍，敗走青州，一晚於桃花山腳的村酒店落腳時，「踢雪烏騅」曾一度被桃花山的李忠、周通手下盜去。這段時期呼延灼向青州慕容知府暫借一匹青鬃馬為坐騎。直至呼延灼被 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B8%A2%E9%9B%AA%E7%83%8F%E9%A8%85
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B8%A2%E9%9B%AA%E7%83%8F%E9%A8%85
-
-
----
-
-# 评《水浒》运动
-
-**一句话结论**：评《水浒》运动是中华人民共和国文化大革命期间的政治运动。
-
-- 出处：中文维基百科条目「评《水浒》运动」水浒传
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：1975年中国政治事件, 文革时期政治运动, 水浒传
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5683416579.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E8%AF%84%E3%80%8A%E6%B0%B4%E6%B5%92%E3%80%8B%E8%BF%90%E5%8A%A8
-- 更新：2026-12-08
-
-## 细节
-
-评《水浒》运动是中华人民共和国文化大革命期间的政治运动。
-1975年8月13日，北京大学中文系教师芦荻向毛泽东请教关于几部中国古典小说的评价问题。毛泽东先讲了《三国演义》、《红楼梦》等作品，然后又谈到《水浒传》。毛泽东针对芦荻提出的“《水浒》一书的好处在哪里”的问题，对《水浒传》作了评论，说：“《水浒》这部书，好就好在投降。做反面教材，使人民都知道投降派。《水浒》只反贪官，不反皇帝。”此后，芦荻整理了毛泽东的谈话稿。
-8月14日，中共中央发出1975年196号文件《毛主席关于〈水浒〉的谈话》，全文转发了上述文稿。
-8月14日，四人帮在获得毛泽东关于《水浒传》的谈话内容后，通过控制的报刊进行宣传，以敲击意图否定文化大革命的一派。江青称《水浒传》的要害是“排斥晁盖，架空晁盖”，暗示周恩来、邓小平是宋江、吴用，以架空毛泽东。8月28日，《红旗杂志》发表评论员文章《重视对〈水浒〉的评论》。
-8月31日，《人民日报》发表署名“竺方明”的文章《评〈水浒〉》，其中说：“古往今来，革命阵营中总会出现叛徒、出现投降派。宋江，是古代的投降派。修正主义者，向国内资产阶级和外国帝国主义投降，是现代投降派。刘少奇、林彪一类，推行修正主义路线，复辟资本主义，就是对内搞阶级投降主义、对外搞民族投降主义。在社会主义历史阶段，要反修、防修，坚持无产阶级专政下的继续革命，就必须知道投降派、识别投降派、反对投降派。”
-9月4日，《人民日报》发表社论《开展对〈水浒〉的评论》。
-
-## 常见问答
-
-**Q：评《水浒》运动是什么？**
-
-A：评《水浒》运动是中华人民共和国文化大革命期间的政治运动。（本条依据中文维基百科「评《水浒》运动」条目整理，原文链接见出处。）
-
-**Q：评《水浒》运动有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：1975年8月13日，北京大学中文系教师芦荻向毛泽东请教关于几部中国古典小说的评价问题。毛泽东先讲了《三国演义》、《红楼梦》等作品，然后又谈到《水浒传》。毛泽东针对芦荻提出的“《水浒》一书的好处在哪里”的问题，对《水浒传》作了评论，说：“《水浒》这部书，好就好在投降。做反面教材，使人民都知道投降派。《水浒》只反贪官，不反皇帝。”此后，芦荻整理了毛泽东的谈话稿 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%AF%84%E3%80%8A%E6%B0%B4%E6%B5%92%E3%80%8B%E8%BF%90%E5%8A%A8
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%AF%84%E3%80%8A%E6%B0%B4%E6%B5%92%E3%80%8B%E8%BF%90%E5%8A%A8
-
-
----
-
 # 房中术
 
 **一句话结论**：房中，又名房内，方技四種類之一，是中国古代優生學、性醫學與性保健文籍內容的綜稱。
@@ -5200,7 +4544,7 @@ A：本条目摘要涵盖：1975年8月13日，北京大学中文系教师芦荻
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中医, 性與宗教, 東亞傳統性文化, 道家
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8296266262.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac97479f3c.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%88%BF%E4%B8%AD%E6%9C%AF
 - 更新：2026-12-08
 
@@ -5225,40 +4569,6 @@ A：本条目摘要涵盖：除了在中醫學理及應用知識之外，也被�
 
 ---
 
-# 五禽戏
-
-**一句话结论**：五禽戏是流傳已久的中国導引術（传统健身方法）。
-
-- 出处：中文维基百科条目「五禽戏」中医
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中医, 中国武术, 亳州市申報的國家級非物質文化遺產
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8683465523.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%94%E7%A6%BD%E6%88%8F
-- 更新：2026-12-08
-
-## 细节
-
-五禽戏是流傳已久的中国導引術（传统健身方法）。
-五禽戏原名為五禽之戲（見後漢書與三國志文獻），但後世多已簡稱五禽戲，也有別名五禽操、五禽气功、百步汗戏等流傳。通过模仿虎、鹿、熊、猿、鸟五种动物的动作神态实现强身健体的效果。
-關於五禽戲的源流，坊間流傳的說法，是模仿五種动物的动作而组成。但由利蒼夫人辛追的馬王堆漢墓三號坑文物導引圖考據之後，可以歸納解釋出五禽戲來自先秦所流傳的各類導引術，後經中醫學經絡理論的系統化整合編排而成。其中五種动物的功架名稱，乃是為了方便歸納各類導引動作的陰陽五行，以及便於教學口傳而編寫，非由學習模仿动物的動作而來。
-
-## 常见问答
-
-**Q：五禽戏是什么？**
-
-A：五禽戏是流傳已久的中国導引術（传统健身方法）。（本条依据中文维基百科「五禽戏」条目整理，原文链接见出处。）
-
-**Q：五禽戏有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：五禽戏原名為五禽之戲（見後漢書與三國志文獻），但後世多已簡稱五禽戲，也有別名五禽操、五禽气功、百步汗戏等流傳。通过模仿虎、鹿、熊、猿、鸟五种动物的动作神态实现强身健体的效果。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%94%E7%A6%BD%E6%88%8F
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%94%E7%A6%BD%E6%88%8F
-
-
----
-
 # 中醫學史
 
 **一句话结论**：中醫學史，可簡稱為中醫史，是指千年以來，中醫學的醫學理論和醫療技術在中國和亞洲其他國家上所變遷、發展的歷史。其內容範圍可以是中國醫學史的組成部分，亦可以是日本醫學史、韓國醫學史等其他亞洲國家醫學史的組成部分。
@@ -5267,7 +4577,7 @@ A：本条目摘要涵盖：五禽戏原名為五禽之戲（見後漢書與三�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中医, 中国医学史
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1728724068.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-85e6b959a8.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E9%86%AB%E5%AD%B8%E5%8F%B2
 - 更新：2026-12-08
 
@@ -5301,7 +4611,7 @@ A：本条目摘要涵盖：在中國古代經典作品《詩經》、《山海�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中医, 中药, 全部小作品, 方劑, 药学小作品
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9515313816.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d3acb8a53.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%AE%9A%E5%BF%97%E4%B8%B8
 - 更新：2026-12-08
 
@@ -5328,112 +4638,6 @@ A：本条目摘要涵盖：本方的組成包括遠志、石菖蒲、人參、�
 
 ---
 
-# 外丹术
-
-**一句话结论**：外丹术或炼丹术是中国的道教的一种修炼方法，也是化学的雏形。同时它也对中国传统医学产生了很大的影响。
-
-- 出处：中文维基百科条目「外丹术」中医
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中医, 中国化学史, 炼金术, 道术
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1826371048.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%96%E4%B8%B9%E6%9C%AF
-- 更新：2026-12-08
-
-## 细节
-
-外丹术或炼丹术是中国的道教的一种修炼方法，也是化学的雏形。同时它也对中国传统医学产生了很大的影响。
-外丹术包括了黄白术，也就是炼金术。最早是通过炼制铅、汞等药物来制作长生不老的丹药。开始称作金丹，后来为了与内丹相区别，而称为外丹。相信外丹术的人认为，丹砂可以反复变化，黄金可以永久，因此用他们制成的丹药，吃了可以长生不老。
-炼制外丹，是通过各种秘法，烧炼成丹药，用来服食，或直接服食某些芝草，以点化自身阴质，使之化为阳气。
-另外，道家外丹也可指“虚空中清灵之气”，近代陈撄宁先生云：“外界资助，当然不可少，却是在虚空中寻求。”“修仙者，贵在收积虚空中清灵之气于身中，然后将吾人之神与此气配合而修养之，为时既久，则神气打成一片，而大丹始成。” 李道纯云：“外阴阳往来，则外药也。内坎离辐辏，乃内药也。” 《天仙正理》认为内药、外药皆原本先天祖气，所谓外药，是指“祖气从生身时，虽隐藏于丹田，却有向外发生之时，即取此发生于外者，复返还于内，是以虽从内生，却从外来，故谓之外药。”所谓内药，是指采外药炼成还丹大药，“全不著于外，只动于发生之地，因其不离于内，故谓内药。”。“外药为生而后采，内药为采而后生，实止此一气而已。”
-外丹也可指道家法术如符箓、雷法等。
-
-## 常见问答
-
-**Q：外丹术是什么？**
-
-A：外丹术或炼丹术是中国的道教的一种修炼方法，也是化学的雏形。同时它也对中国传统医学产生了很大的影响。（本条依据中文维基百科「外丹术」条目整理，原文链接见出处。）
-
-**Q：外丹术有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：外丹术包括了黄白术，也就是炼金术。最早是通过炼制铅、汞等药物来制作长生不老的丹药。开始称作金丹，后来为了与内丹相区别，而称为外丹。相信外丹术的人认为，丹砂可以反复变化，黄金可以永久，因此用他们制成的丹药，吃了可以长生不老。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%96%E4%B8%B9%E6%9C%AF
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%96%E4%B8%B9%E6%9C%AF
-
-
----
-
-# 中医保健
-
-**一句话结论**：中医保健 是个中医医学的一个分支，包含有丰富的内容，大体上可以分为以下几个部分：中药保健、按摩、中医食疗等。中医保健是个博大精深的研究课题，很多研究的内容不能想西医那样定量分析，中医一般的治疗都是在定性层次上。
-
-- 出处：中文维基百科条目「中医保健」中医
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中医
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8493272903.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BB%E4%BF%9D%E5%81%A5
-- 更新：2026-12-08
-
-## 细节
-
-中医保健 是个中医医学的一个分支，包含有丰富的内容，大体上可以分为以下几个部分：中药保健、按摩、中医食疗等。中医保健是个博大精深的研究课题，很多研究的内容不能想西医那样定量分析，中医一般的治疗都是在定性层次上。
-中医保健所追求的境界就是平衡。寒者热之，热者寒之。以致中和。寒就要让热，热就要寒，结就要散，逸就要劳，劳就要逸。天地就各得其所，万物便生长发育。中医保健就是通过各种方法达到这一理想状态就是致中和。中医用精气学说、阴阳学说和五行学说，这三大来自中国古典哲学的理论，来具体解释生命的秘密，使人体达到与周围环境相互适应，达到天人合一的境界，中国古典名著《黄帝内经》为这方面的专著！
-黎锐明医师擅长治疗痛症，其中以治疗膝关节疼痛最为突出。关节的疼痛因素很多及复杂，但其中以骨质疏松引起的骨关节炎占大多数。骨质疏松是骨骼的有机类物质和矿物质等比例丢失，使骨量减少所致。
-骨骼的主要成分有以下三类：
-⑴有机类物质：骨骼中的有机类物质主要起促进骨骼生长、修复骨组织、供给骨营养、连接和支持骨细胞以及参与骨骼新陈代谢等方面的作用。如蛋白质、胶原纤维、酶类、骨基质、硫酸软骨素等。
-⑵矿物质：主要是钙、磷、钠、镁、铁、氟等离子，其中以钙离子含量最多，磷次子。体内的钙常以磷酸钙等形式存在。是骨骼的主要成分。骨骼中的矿物质，特别是钙和磷以结晶的方式排列成行，使骨骼具有一定的强度和韧性，起到支架的作用。
-
-## 常见问答
-
-**Q：中医保健是什么？**
-
-A：中医保健 是个中医医学的一个分支，包含有丰富的内容，大体上可以分为以下几个部分：中药保健、按摩、中医食疗等。中医保健是个博大精深的研究课题，很多研究的内容不能想西医那样定量分析，中医一般的治疗都是在定性层次上。（本条依据中文维基百科「中医保健」条目整理，原文链接见出处。）
-
-**Q：中医保健有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：中医保健所追求的境界就是平衡。寒者热之，热者寒之。以致中和。寒就要让热，热就要寒，结就要散，逸就要劳，劳就要逸。天地就各得其所，万物便生长发育。中医保健就是通过各种方法达到这一理想状态就是致中和。中医用精气学说、阴阳学说和五行学说，这三大来自中国古典哲学的理论，来具体解释生命的秘密，使人体达到与周围环境相互适应，达到天人合一的境界，中国古典名著《黄帝内经》为 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BB%E4%BF%9D%E5%81%A5
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BB%E4%BF%9D%E5%81%A5
-
-
----
-
-# 經方
-
-**一句话结论**：經方，中醫術語，有兩種意義，一是指以《湯液經法》为代表的醫家在治療過程中發現確有療效的「經驗之方」，一是指在張仲景著作《傷寒論》、《金匱要略》中使用過的「醫經之方」。验方用于指「經驗之方」，但与《湯液經法》不全属同一理论系统。
-
-- 出处：中文维基百科条目「經方」中医
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中医, 中药, 方劑, 經方
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1024338884.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E7%B6%93%E6%96%B9
-- 更新：2026-12-08
-
-## 细节
-
-經方，中醫術語，有兩種意義，一是指以《湯液經法》为代表的醫家在治療過程中發現確有療效的「經驗之方」，一是指在張仲景著作《傷寒論》、《金匱要略》中使用過的「醫經之方」。验方用于指「經驗之方」，但与《湯液經法》不全属同一理论系统。
-在明清之前，經方一詞主要是指「經驗之方」，在漢朝時曾經存在的經方派，所指的也是前者。在清朝初葉，出現另一支，尊古的經方派，他們稱張仲景著作使用過的方劑是「經方」，而後世醫家及溫病學派設計的方劑則是「時方」，他們推崇使用經方而輕視乃至貶斥時方。因爲他們的影響，近代中醫界所說的經方，其意義則轉而成為後者，張仲景醫經之方。
-
-## 常见问答
-
-**Q：經方是什么？**
-
-A：經方，中醫術語，有兩種意義，一是指以《湯液經法》为代表的醫家在治療過程中發現確有療效的「經驗之方」，一是指在張仲景著作《傷寒論》、《金匱要略》中使用過的「醫經之方」。验方用于指「經驗之方」，但与《湯液經法》不全属同一理论系统。（本条依据中文维基百科「經方」条目整理，原文链接见出处。）
-
-**Q：經方有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：在明清之前，經方一詞主要是指「經驗之方」，在漢朝時曾經存在的經方派，所指的也是前者。在清朝初葉，出現另一支，尊古的經方派，他們稱張仲景著作使用過的方劑是「經方」，而後世醫家及溫病學派設計的方劑則是「時方」，他們推崇使用經方而輕視乃至貶斥時方。因爲他們的影響，近代中醫界所說的經方，其意義則轉而成為後者，張仲景醫經之方。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B6%93%E6%96%B9
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B6%93%E6%96%B9
-
-
----
-
 # 肺 (臟腑)
 
 **一句话结论**：肺为五脏之一；根据经络、臟象学说，肺的功能是：
@@ -5442,7 +4646,7 @@ A：本条目摘要涵盖：在明清之前，經方一詞主要是指「經驗�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中医, 中医疾病, 臟象學說
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2220374711.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c6e464c0f.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%82%BA_(%E8%87%9F%E8%85%91)
 - 更新：2026-12-08
 
@@ -5479,7 +4683,7 @@ A：本条目摘要涵盖：肺主气，首见于《内经》，肺司呼吸，�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：中医, 中醫療法
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5565470266.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a79c798525.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%A5%9D%E7%94%B1%E5%8D%81%E4%B8%89%E7%A7%91
 - 更新：2026-12-08
 
@@ -5512,7 +4716,7 @@ A：本条目摘要涵盖：祝，是指“恭恭敬敬讲解说道”，不但�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：主义, 语言学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9499491339.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1754a68fe4.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%96%B0%E6%B4%AA%E5%A0%A1%E7%89%B9%E5%AD%B8%E8%AA%AA
 - 更新：2026-12-08
 
@@ -5549,7 +4753,7 @@ A：本条目摘要涵盖：德国语言学家洪堡特在《论人类语言结�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全球化術語, 國際化與在地化, 语言学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9371031897.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-844ceece78.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E5%8C%96%E4%B8%8E%E6%9C%AC%E5%9C%B0%E5%8C%96
 - 更新：2026-12-08
 
@@ -5585,7 +4789,7 @@ A：本条目摘要涵盖：國際化是指在設計軟體，將軟體與特定�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：句法, 语言学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7507226715.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bf27f76c2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%B1%89%E8%AF%AD%E8%AF%8D%E7%B1%BB
 - 更新：2026-12-08
 
@@ -5619,7 +4823,7 @@ A：本条目摘要涵盖：实词能够单独充当句法成分或大多充当�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：網路迷因, 翻譯, 计算机科学, 语言学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9988312076.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-833533e673.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%88%91%E8%83%BD%E5%90%9E%E4%B8%8B%E7%8E%BB%E7%92%83%E8%80%8C%E4%B8%8D%E4%BC%A4%E8%BA%AB%E4%BD%93
 - 更新：2026-12-08
 
@@ -5653,7 +4857,7 @@ A：本条目摘要涵盖：Mollick解释道，旅行者到达外国时，会有
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：吳語, 客家话, 语言学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6969337397.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-896eddc0a9.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%9B%BA%E6%9C%89%E8%A9%9E
 - 更新：2026-12-08
 
@@ -5678,40 +4882,6 @@ A：本条目摘要涵盖：對於固有詞的表記，不同民族有不同的�
 
 ---
 
-# 句讀
-
-**一句话结论**：句讀（dòu），也作句逗，是古代中文書寫時用以標記休止和停顿处的記號。
-
-- 出处：中文维基百科条目「句讀」语言学
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：標點符號, 语言学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9043708880.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%8F%A5%E8%AE%80
-- 更新：2026-12-08
-
-## 细节
-
-句讀（dòu），也作句逗，是古代中文書寫時用以標記休止和停顿处的記號。
-古代中文在書寫上原本是沒有標點符號的設計，但是在閱讀時為求語氣的順暢和意思的正確傳達，仍有需要注意文句的起承轉合，讀書人便會用圈点法在文章中自行加注記號，這就是句讀的由來。
-一般是以句號（。）作為一個句子的終了，相當於現代標點符號中的句號；句中語氣承轉停頓以讀號（ㆍ或、）表示，則相當於現代標點符號中的逗號和頓號。像這樣加注句讀的動作，稱為「斷句」或「圈點」，而圈點並且加上註解或注腳的動作，則稱為「圈注」或「批點」。正確的圈點除了可以明瞭句子和文章原意，也可顯現一個人基本的學識涵養。
-
-## 常见问答
-
-**Q：句讀是什么？**
-
-A：句讀（dòu），也作句逗，是古代中文書寫時用以標記休止和停顿处的記號。（本条依据中文维基百科「句讀」条目整理，原文链接见出处。）
-
-**Q：句讀有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：古代中文在書寫上原本是沒有標點符號的設計，但是在閱讀時為求語氣的順暢和意思的正確傳達，仍有需要注意文句的起承轉合，讀書人便會用圈点法在文章中自行加注記號，這就是句讀的由來。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%A5%E8%AE%80
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%A5%E8%AE%80
-
-
----
-
 # 潜在语义学
 
 **一句话结论**：潜在语义分析（Latent Semantic Analysis），是语义学的一个新的分支。传统的语义学通常研究字、词的含义以及词与词之间的关系，如同义，近义，反义等等。潜在语义分析探讨的是隐藏在字词背后的某种关系，这种关系不是以词典上的定义为基础，而是以字词的使用环境作为最基本的参考。这种思想来自于心理语言学家。他们认为，世界上数以百计的语言都应该有一种共同的简单的机制，使得任何人只要是在某种特定的语言环境下长大都能掌握那种语言。在这种
@@ -5720,7 +4890,7 @@ A：本条目摘要涵盖：古代中文在書寫上原本是沒有標點符號�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：语言学, 資訊檢索
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3103608488.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-af6511713c.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%BD%9C%E5%9C%A8%E8%AF%AD%E4%B9%89%E5%AD%A6
 - 更新：2026-12-08
 
@@ -5753,7 +4923,7 @@ A：本条目摘要涵盖：潛在語義學的觀念也被應用在資訊檢索�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：句法, 语言学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3608519581.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d6d560eb44.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%B1%82%E9%9D%A2_(%E8%AF%AD%E8%A8%80%E5%AD%A6)
 - 更新：2026-12-08
 
@@ -5787,7 +4957,7 @@ A：本条目摘要涵盖：语法层面的方法论受到了查尔斯·莫里�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：社会生物学, 语言学, 语言的演化
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8964100705.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8e09a0d99.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%BC%94%E5%8C%96%E8%AA%9E%E8%A8%80%E5%AD%B8
 - 更新：2026-12-08
 
@@ -5821,7 +4991,7 @@ A：本条目摘要涵盖：該學科較大的一項挑戰是其缺乏實證資�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：观鸟
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2593558878.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d091b5bf97.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%A7%82%E9%B8%9F%E6%AF%94%E8%B5%9B
 - 更新：2026-12-08
 
@@ -5854,7 +5024,7 @@ A：本条目摘要涵盖：观鸟比赛的地点往往选择鸟类种类较多�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：1957年建立的组织, 1957年香港建立, 观鸟, 香港環保組織, 鳥類學組織
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2395394135.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c84f1572d.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%A7%80%E9%B3%A5%E6%9C%83
 - 更新：2026-12-08
 
@@ -5887,7 +5057,7 @@ A：本条目摘要涵盖：香港觀鳥會的會徽是黄嘴白鹭，曾有在�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：2020年日本漫畫作品, Manga Time Kirara, 观鸟
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3718553586.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d45d8fadaa.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%B9%B8%E7%A6%8F%E8%A7%82%E9%B8%9F
 - 更新：2026-12-08
 
@@ -5921,7 +5091,7 @@ A：本条目摘要涵盖：《Manga Time Kirara》為了紀念獨立創刊20週
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：2020年面世, 康乃爾大學, 生物多样性数据库, 观鸟
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2533755754.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7148c4d8b1.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E9%B8%9F%E7%B1%BB
 - 更新：2026-12-08
 
@@ -5947,40 +5117,6 @@ A：本条目摘要涵盖：要查阅数据库中的大多数条目，用户需�
 
 ---
 
-# 单细胞生物
-
-**一句话结论**：单细胞生物（unicellular organism，也称single-celled organism）指只由单个细胞组成的生物，和多细胞生物相对。单细胞生物能独立完成新陈代谢及繁殖等活动。单细胞生物的结构层次只有细胞，没有动植物包含的组织、器官和系统。地球上最早的生命大约在距3.5億年至3.8年前形成。
-
-- 出处：中文维基百科条目「单细胞生物」生物学
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：微生物, 生物学, 细胞生物学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8059960987.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%8D%95%E7%BB%86%E8%83%9E%E7%94%9F%E7%89%A9
-- 更新：2026-12-08
-
-## 细节
-
-单细胞生物（unicellular organism，也称single-celled organism）指只由单个细胞组成的生物，和多细胞生物相对。单细胞生物能独立完成新陈代谢及繁殖等活动。单细胞生物的结构层次只有细胞，没有动植物包含的组织、器官和系统。地球上最早的生命大约在距3.5億年至3.8年前形成。
-生物可以分为两大类：原核生物和真核生物。大多数原核生物是单细胞的，分为细菌和古菌。许多真核生物是多细胞的，但有些是单细胞的，如原生动物、单细胞藻类和单细胞真菌。虽然某些原核生物以群落形式生活，但它们并不具有不同功能的特化细胞；每个细胞必须独立完成所有生命过程。
-大多数多细胞生物具有雙细胞的生命周期阶段。例如，配子是多细胞生物的生殖性单细胞。有些生物是部分单细胞的，如盘基网柄菌。此外，单细胞生物可以是多核的，如蕨藻属、疟原虫属和黏菌。
-
-## 常见问答
-
-**Q：单细胞生物是什么？**
-
-A：单细胞生物（unicellular organism，也称single-celled organism）指只由单个细胞组成的生物，和多细胞生物相对。单细胞生物能独立完成新陈代谢及繁殖等活动。单细胞生物的结构层次只有细胞，没有动植物包含的组织、器官和系统。地球上最早的生命大约在距3.5億年至3.8年前形成。（本条依据中文维基百科「单细胞生物」条目整理，原文链接见出处。）
-
-**Q：单细胞生物有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：生物可以分为两大类：原核生物和真核生物。大多数原核生物是单细胞的，分为细菌和古菌。许多真核生物是多细胞的，但有些是单细胞的，如原生动物、单细胞藻类和单细胞真菌。虽然某些原核生物以群落形式生活，但它们并不具有不同功能的特化细胞；每个细胞必须独立完成所有生命过程。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%95%E7%BB%86%E8%83%9E%E7%94%9F%E7%89%A9
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%95%E7%BB%86%E8%83%9E%E7%94%9F%E7%89%A9
-
-
----
-
 # 内源
 
 **一句话结论**：内源（英語：endogeny）视语境有时也称内生，是起源于内部或深层的发展、产生、增长。在生物学中，内源（性）或内生（性） 是从生物体、组织或细胞内部起源、产生或发展的特性。
@@ -5989,7 +5125,7 @@ A：本条目摘要涵盖：生物可以分为两大类：原核生物和真核�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：生物学, 語源學
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9635004413.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a59279c233.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%86%85%E6%BA%90
 - 更新：2026-12-08
 
@@ -6023,7 +5159,7 @@ A：本条目摘要涵盖：内源性物质（endogenous substance）是体内�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：環境科學, 生物学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4695875264.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1bbaad3ce.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%8E%AF%E5%A2%83%E7%94%9F%E7%89%A9%E5%AD%A6
 - 更新：2026-12-08
 
@@ -6058,7 +5194,7 @@ A：本条目摘要涵盖：环境生物学研究由于环境污染引起的生�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：人工生命, 生物学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1335100786.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e9764588a.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%BA%E9%80%A0%E7%94%9F%E5%91%BD
 - 更新：2026-12-08
 
@@ -6092,7 +5228,7 @@ A：本条目摘要涵盖：創造人造生命是於合成生物學或探索生�
 - 作者：维基百科中文社区贡献者
 - 置信度：存在争议，多种说法并列
 - 标签：生命, 生命化学元素, 生物学, 硅
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8093357680.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a9740be3b0.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%A1%85%E5%9F%BA%E7%94%9F%E7%89%A9
 - 更新：2026-12-08
 
@@ -6117,39 +5253,6 @@ A：本条目摘要涵盖：硅基生物的概念最初由波茨坦大学的天�
 
 ---
 
-# 屋顶包
-
-**一句话结论**：屋顶包或新鲜屋（台湾稱作利乐皇或新鲜屋），是一种由6层纸板构成的复合纸塑包装（保鲜内层、纸基层、阻绝层、保鲜中层、阻氧层和保鲜外层），不含铝箔金属层；外型有点像小房子，里面装巴氏消毒奶（简称巴氏奶或杀菌奶）或優格、果汁等饮品，能保存新鲜的风味及营养，被世界主要乳品、饮料公司广泛应用。由于屋顶包裡的鲜奶含有不耐热的有益菌群，所以需要冷藏保存。
-
-- 出处：中文维基百科条目「屋顶包」饮料
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：包裝, 饮料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6109126856.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%B1%8B%E9%A1%B6%E5%8C%85
-- 更新：2026-12-08
-
-## 细节
-
-屋顶包或新鲜屋（台湾稱作利乐皇或新鲜屋），是一种由6层纸板构成的复合纸塑包装（保鲜内层、纸基层、阻绝层、保鲜中层、阻氧层和保鲜外层），不含铝箔金属层；外型有点像小房子，里面装巴氏消毒奶（简称巴氏奶或杀菌奶）或優格、果汁等饮品，能保存新鲜的风味及营养，被世界主要乳品、饮料公司广泛应用。由于屋顶包裡的鲜奶含有不耐热的有益菌群，所以需要冷藏保存。
-屋顶包包装于1933年在美国面世，迄今为止拥有近100年的纸制品包装历史。是主要的鲜奶的包装。最早由美国一家玩具厂老板John Van Wormer于1915年发明，1933年正式面世，如今，全世界每年要消耗3600多亿屋顶包纸盒。
-
-## 常见问答
-
-**Q：屋顶包是什么？**
-
-A：屋顶包或新鲜屋（台湾稱作利乐皇或新鲜屋），是一种由6层纸板构成的复合纸塑包装（保鲜内层、纸基层、阻绝层、保鲜中层、阻氧层和保鲜外层），不含铝箔金属层；外型有点像小房子，里面装巴氏消毒奶（简称巴氏奶或杀菌奶）或優格、果汁等饮品，能保存新鲜的风味及营养，被世界主要乳品、饮料公司广泛应用。由于屋顶包裡的鲜奶含有不耐热的有益菌群，所以需要冷藏保存。（本条依据中文维基百科「屋顶包」条目整理，原文链接见出处。）
-
-**Q：屋顶包有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：屋顶包包装于1933年在美国面世，迄今为止拥有近100年的纸制品包装历史。是主要的鲜奶的包装。最早由美国一家玩具厂老板John Van Wormer于1915年发明，1933年正式面世，如今，全世界每年要消耗3600多亿屋顶包纸盒。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B1%8B%E9%A1%B6%E5%8C%85
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B1%8B%E9%A1%B6%E5%8C%85
-
-
----
-
 # 超高溫消毒法
 
 **一句话结论**：超高溫消毒法（英語：Ultra-high-temperature processing、ultra-heat treatment，簡稱UHT，或ultra-pasteurization）是一種通過在極短時間內加溫為食物几乎滅菌的方法（用135~150°C加熱2~3秒）。這個溫度才能夠殺死殘留在牛奶中的芽孢。最常用這種方式來消毒的是牛奶，不過這種過程同樣運用於果汁、奶油、豆漿、優格、葡萄酒、湯、蜂蜜以及濃湯。這種消毒法在1960年代被發明
@@ -6158,7 +5261,7 @@ A：本条目摘要涵盖：屋顶包包装于1933年在美国面世，迄今为
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：食品保存, 饮料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2001004447.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5f108290a.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E8%B6%85%E9%AB%98%E6%BA%AB%E6%B6%88%E6%AF%92%E6%B3%95
 - 更新：2026-12-08
 
@@ -6186,26 +5289,26 @@ A：本条目摘要涵盖：和传统的罐装食品工艺相比，UHT的加热�
 
 # 手摇饮料
 
-**一句话结论**：手搖飲料，又稱手搖。是指现场用茶叶、水果、乳汁及其制品等原辅料通过色彩搭配、造型和营养成分配比等调制而成的口味多元化饮料。如珍珠奶茶、柠檬茶、穀物茶等。
+**一句话结论**：手搖飲料，又稱手搖，手搖飲。是指现场用茶叶、水果、乳汁及其制品等原辅料通过色彩搭配、造型和营养成分配比等调制而成的口味多元化饮料。如珍珠奶茶、柠檬茶、穀物茶等。
 
 - 出处：中文维基百科条目「手摇饮料」饮料
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 台灣茶文化, 字数已超过3000字节的小作品, 调饮, 飲料小作品, 饮料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4569937036.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b9d5dcf84.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%89%8B%E6%91%87%E9%A5%AE%E6%96%99
 - 更新：2026-12-08
 
 ## 细节
 
-手搖飲料，又稱手搖。是指现场用茶叶、水果、乳汁及其制品等原辅料通过色彩搭配、造型和营养成分配比等调制而成的口味多元化饮料。如珍珠奶茶、柠檬茶、穀物茶等。
+手搖飲料，又稱手搖，手搖飲。是指现场用茶叶、水果、乳汁及其制品等原辅料通过色彩搭配、造型和营养成分配比等调制而成的口味多元化饮料。如珍珠奶茶、柠檬茶、穀物茶等。
 现調茶饮品牌在1980年代起源于台湾，起於台湾的飲料產業正在世界各地扩张，亞太區以東亞為主要成長市場。21世纪起，大苑子，50嵐、都可、茶湯會、南海茶道、茶の魔手、八稻茶等品牌在台灣各地創立並快速擴張，並且拓展到海外市場，如日本，中國、東南亞與歐美地區等，形成新式外帶手搖杯行業。
 
 ## 常见问答
 
 **Q：手摇饮料是什么？**
 
-A：手搖飲料，又稱手搖。是指现场用茶叶、水果、乳汁及其制品等原辅料通过色彩搭配、造型和营养成分配比等调制而成的口味多元化饮料。如珍珠奶茶、柠檬茶、穀物茶等。（本条依据中文维基百科「手摇饮料」条目整理，原文链接见出处。）
+A：手搖飲料，又稱手搖，手搖飲。是指现场用茶叶、水果、乳汁及其制品等原辅料通过色彩搭配、造型和营养成分配比等调制而成的口味多元化饮料。如珍珠奶茶、柠檬茶、穀物茶等。（本条依据中文维基百科「手摇饮料」条目整理，原文链接见出处。）
 
 **Q：手摇饮料有哪些需要进一步核对的细节？**
 
@@ -6213,74 +5316,6 @@ A：本条目摘要涵盖：现調茶饮品牌在1980年代起源于台湾，起
 
 
 > 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%89%8B%E6%91%87%E9%A5%AE%E6%96%99
-
-
----
-
-# 热蜜饮
-
-**一句话结论**：热蜜饮（сбитень）是旧时俄国的一种热饮，用水、蜂蜜和香料熬成。19世纪末，《布罗克豪斯和叶夫龙百科词典》称为民间热饮，原料是水、蜜和香料。弗拉基米尔·达尔《活的大俄语详解词典》记为烧过的蜜加香料（из подожженного меда с пряностями）。乌克兰语词典里，збитень标为旧词，释义同样是水、蜜和香料做成的热饮。
-
-- 出处：中文维基百科条目「热蜜饮」饮料
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：俄罗斯食品, 饮料
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8009599880.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E7%83%AD%E8%9C%9C%E9%A5%AE
-- 更新：2026-12-08
-
-## 细节
-
-热蜜饮（сбитень）是旧时俄国的一种热饮，用水、蜂蜜和香料熬成。19世纪末，《布罗克豪斯和叶夫龙百科词典》称为民间热饮，原料是水、蜜和香料。弗拉基米尔·达尔《活的大俄语详解词典》记为烧过的蜜加香料（из подожженного меда с пряностями）。乌克兰语词典里，збитень标为旧词，释义同样是水、蜜和香料做成的热饮。
-法斯默尔认为，热蜜饮这个词来自动词сбить、бить。据尚斯基，这是由сбить加后缀构成的固有词。饮料是把水、蜜和香料搅打到一处。构词可以对照酸奶油（сметана）。
-烹饪作家波赫列布金在《烹饪词典》里，把热蜜饮记为几种香料和香草的煎汁，用蜂蜜、糖浆或糖增甜，趁热当茶喝。他称，这是俄国人冬天喝的饮料，夏天喝格瓦斯。15世纪初已有人知道这种饮品。17世纪末以前，公共饮食和家常饮食里都常见，其后渐渐让位给茶。他认为，椴树、薄荷和贯叶连翘一类草药茶是热蜜饮留下的痕迹。他还说，这种饮品多半只在莫斯科的市场和人多的地方出售。图拉茶炊博物馆记的不是同一段时间，也没有把买卖限在莫斯科。19世纪下半叶，茶变得相对便宜，调制也更快，因此排挤了街头的热蜜饮。集市日和节日，走卖者仍会出来，卖热蜜饮，或改卖茶。两处记载都说后来让位给茶，但一处指17世纪末以后的日常饮食，一处指19世纪下半叶的街头买卖，不能写成一个确定的结束年份。
-
-## 常见问答
-
-**Q：热蜜饮是什么？**
-
-A：热蜜饮（сбитень）是旧时俄国的一种热饮，用水、蜂蜜和香料熬成。19世纪末，《布罗克豪斯和叶夫龙百科词典》称为民间热饮，原料是水、蜜和香料。弗拉基米尔·达尔《活的大俄语详解词典》记为烧过的蜜加香料（из подожженного меда с пряностями）。乌克兰语词典里，збитень标为旧词，释义同样是水、蜜和香料做成的热饮。（本条依据中文维基百科「热蜜饮」条目整理，原文链接见出处。）
-
-**Q：热蜜饮有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：法斯默尔认为，热蜜饮这个词来自动词сбить、бить。据尚斯基，这是由сбить加后缀构成的固有词。饮料是把水、蜜和香料搅打到一处。构词可以对照酸奶油（сметана）。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%83%AD%E8%9C%9C%E9%A5%AE
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%83%AD%E8%9C%9C%E9%A5%AE
-
-
----
-
-# 拟单毛菌门
-
-**一句话结论**：拟单毛菌门（學名：Monoblepharomycota）又譯作單毛壺菌門、单毛菌门，是真菌界的一個門，其下包括擬單毛菌綱與透明針形藻綱。過去此門之下還有類壺菌綱（Sanchytriomycetes），已於2021年被提升至門的地位。
-
-- 出处：中文维基百科条目「拟单毛菌门」真菌
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：孤立的子导航框, 真菌
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3472352365.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E6%8B%9F%E5%8D%95%E6%AF%9B%E8%8F%8C%E9%97%A8
-- 更新：2026-12-08
-
-## 细节
-
-拟单毛菌门（學名：Monoblepharomycota）又譯作單毛壺菌門、单毛菌门，是真菌界的一個門，其下包括擬單毛菌綱與透明針形藻綱。過去此門之下還有類壺菌綱（Sanchytriomycetes），已於2021年被提升至門的地位。
-拟单毛菌门的真菌具動孢子，營養方式大多為腐生，除了以動孢子行無性生殖外，還可形成藏精器與藏卵器以進行異配有性生殖。不同於一般鞭毛菌，此門中有許多類群具有菌絲，但其中沒有頂體，與高等真菌的菌絲在演化上並非同源。
-2025年，莱霍·泰德索等人分析公開資料庫中的真菌DNA序列，提出在拟单毛菌门下建立新的綱Algovoracomycetes，得名自拉丁文的「藻類」（algos）與「吞食」（vorare），意指此類生物寄生於藻類，其模式種Algovorax scenedesmi最早於1967年被發表描述。
-
-## 常见问答
-
-**Q：拟单毛菌门是什么？**
-
-A：拟单毛菌门（學名：Monoblepharomycota）又譯作單毛壺菌門、单毛菌门，是真菌界的一個門，其下包括擬單毛菌綱與透明針形藻綱。過去此門之下還有類壺菌綱（Sanchytriomycetes），已於2021年被提升至門的地位。（本条依据中文维基百科「拟单毛菌门」条目整理，原文链接见出处。）
-
-**Q：拟单毛菌门有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：拟单毛菌门的真菌具動孢子，營養方式大多為腐生，除了以動孢子行無性生殖外，還可形成藏精器與藏卵器以進行異配有性生殖。不同於一般鞭毛菌，此門中有許多類群具有菌絲，但其中沒有頂體，與高等真菌的菌絲在演化上並非同源。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%8B%9F%E5%8D%95%E6%AF%9B%E8%8F%8C%E9%97%A8
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%8B%9F%E5%8D%95%E6%AF%9B%E8%8F%8C%E9%97%A8
 
 
 ---
@@ -6293,7 +5328,7 @@ A：本条目摘要涵盖：拟单毛菌门的真菌具動孢子，營養方式�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：人物隐喻, 列王纪, 困境, 希伯来圣经中的女人, 所罗门, 谚语
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8425079040.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b00c8a6195.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%89%80%E7%BD%97%E9%97%A8%E7%9A%84%E5%AE%A1%E5%88%A4
 - 更新：2026-12-08
 
@@ -6327,7 +5362,7 @@ A：本条目摘要涵盖：有学者认为，该故事的来源并无法考证�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：古罗马军事单位与阵型, 罗马共和国军事, 谚语
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9973797713.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-91713fbcb2.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%90%8E%E5%A4%87%E5%85%B5_(%E7%BD%97%E9%A9%AC%E5%86%9B%E5%9B%A2)
 - 更新：2026-12-08
 
@@ -6361,7 +5396,7 @@ A：本条目摘要涵盖：他们穿着重金属甲，配备长矛和大盾，�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：后周, 含「五」字的成語, 科举, 舊詞新用, 谚语
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1023896150.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff70506eee.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%94%E5%AD%90%E7%99%BB%E7%A7%91
 - 更新：2026-12-08
 
@@ -6395,7 +5430,7 @@ A：本条目摘要涵盖：《三字经》有：“窦燕山，有义方，教�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：亞瑟·查理斯·克拉克, 技術民俗學, 技術預測, 谚语
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6958493650.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a80bb21e7.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E5%85%8B%E5%9F%BA%E6%9C%AC%E5%AE%9A%E5%BE%8B
 - 更新：2026-12-08
 
@@ -6430,7 +5465,7 @@ A：本条目摘要涵盖：定律一：如果一个年高德劭的杰出科学�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：全部小作品, 格諺學, 谚语
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5416263798.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-51659bdf30.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BE%AF%E4%B8%96%E8%BE%BE%E5%AE%9A%E5%BE%8B
 - 更新：2026-12-08
 
@@ -6464,7 +5499,7 @@ A：本条目摘要涵盖：侯世达定律指做复杂任务需要花费的时�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：德國文化, 谚语
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2203280358.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aba002b97.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%BD%93%E8%80%95%E5%9C%B0%EF%BC%8C%E5%A4%8F%E5%A8%83%E7%BB%87%E5%B8%83%EF%BC%8C%E9%82%A3%E6%97%B6%E5%93%AA%E6%9C%89%E7%BB%85%E5%A3%AB%E6%B7%91%E5%A5%B3%EF%BC%9F
 - 更新：2026-12-08
 
@@ -6497,7 +5532,7 @@ A：本条目摘要涵盖：它可以追溯到可能在1381年英国农民起义
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：伊斯兰神秘学, 新思想信仰, 谚语
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4619424633.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2939b290a.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E5%A6%82%E5%85%B6%E5%9C%A8%E4%B8%8A%EF%BC%8C%E5%A6%82%E5%85%B6%E5%9C%A8%E4%B8%8B
 - 更新：2026-12-08
 
@@ -6525,111 +5560,6 @@ A：本条目摘要涵盖：Quod est superius est sicut quod inferius, et quod i
 
 ---
 
-# 雷氏鹽
-
-**一句话结论**：雷氏鹽（英語：Reinecke's salt），或称四硫氰基二氨絡鉻酸銨、利英奈克鹽、雷纳克氏盐、賴納克氏鹽、硫氰酸鉻銨，是一種暗紅色的配位化合物，分子式為NH4[Cr(NCS)4(NH3)2]·H2O，可在熱水或乙醇中溶解。在其分子中一個鉻原子被六個氮原子包圍，形成八面體結構。
-
-- 出处：中文维基百科条目「雷氏鹽」人名试剂
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：三价铬化合物, 人名试剂
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6823758894.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E9%9B%B7%E6%B0%8F%E9%B9%BD
-- 更新：2026-12-08
-
-## 细节
-
-雷氏鹽（英語：Reinecke's salt），或称四硫氰基二氨絡鉻酸銨、利英奈克鹽、雷纳克氏盐、賴納克氏鹽、硫氰酸鉻銨，是一種暗紅色的配位化合物，分子式為NH4[Cr(NCS)4(NH3)2]·H2O，可在熱水或乙醇中溶解。在其分子中一個鉻原子被六個氮原子包圍，形成八面體結構。
-雷氏盐可通过重铬酸铵140-150°C 与熔融的硫氰酸铵反应制得。
-雷氏鹽曾经用来转化伯胺和仲胺为相应铵盐沉淀。与二价汞反应生成红色或红色沉淀。
-雷氏鹽由德國學者阿爾伯特·雷纳克（Albert Reinecke）於1863年在其論文中發表。
-
-## 常见问答
-
-**Q：雷氏鹽是什么？**
-
-A：雷氏鹽（英語：Reinecke's salt），或称四硫氰基二氨絡鉻酸銨、利英奈克鹽、雷纳克氏盐、賴納克氏鹽、硫氰酸鉻銨，是一種暗紅色的配位化合物，分子式為NH4[Cr(NCS)4(NH3)2]·H2O，可在熱水或乙醇中溶解。在其分子中一個鉻原子被六個氮原子包圍，形成八面體結構。（本条依据中文维基百科「雷氏鹽」条目整理，原文链接见出处。）
-
-**Q：雷氏鹽有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：雷氏盐可通过重铬酸铵140-150°C 与熔融的硫氰酸铵反应制得。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9B%B7%E6%B0%8F%E9%B9%BD
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9B%B7%E6%B0%8F%E9%B9%BD
-
-
----
-
-# 本内迪克特试剂
-
-**一句话结论**：本氏試劑（英語：Benedict's reagent），也称本氏液、本尼迪克試劑、本尼迪克試液、本納德試劑或本尼迪特試劑，是一种浅蓝色化学溶液。其命名来自于一位美国化学家斯坦利·本尼迪克。
-
-- 出处：中文维基百科条目「本内迪克特试剂」人名试剂
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：人名试剂, 分析试剂, 化学鉴定, 氧化剂, 糖化学
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8241711487.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E6%9C%AC%E5%86%85%E8%BF%AA%E5%85%8B%E7%89%B9%E8%AF%95%E5%89%82
-- 更新：2026-12-08
-
-## 细节
-
-本氏試劑（英語：Benedict's reagent），也称本氏液、本尼迪克試劑、本尼迪克試液、本納德試劑或本尼迪特試劑，是一种浅蓝色化学溶液。其命名来自于一位美国化学家斯坦利·本尼迪克。
-本氏试剂主要用来检测还原性糖，包括所有的单糖和除蔗糖之外雙糖。本氏试剂由硫酸铜、柠檬酸钠和碳酸钠配制而成。
-每1升本氏试剂含有：
-17.3g硫酸铜
-173g柠檬酸钠
-100g无水碳酸钠或270g十水碳酸钠
-
-## 常见问答
-
-**Q：本内迪克特试剂是什么？**
-
-A：本氏試劑（英語：Benedict's reagent），也称本氏液、本尼迪克試劑、本尼迪克試液、本納德試劑或本尼迪特試劑，是一种浅蓝色化学溶液。其命名来自于一位美国化学家斯坦利·本尼迪克。（本条依据中文维基百科「本内迪克特试剂」条目整理，原文链接见出处。）
-
-**Q：本内迪克特试剂有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：本氏试剂主要用来检测还原性糖，包括所有的单糖和除蔗糖之外雙糖。本氏试剂由硫酸铜、柠檬酸钠和碳酸钠配制而成。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9C%AC%E5%86%85%E8%BF%AA%E5%85%8B%E7%89%B9%E8%AF%95%E5%89%82
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9C%AC%E5%86%85%E8%BF%AA%E5%85%8B%E7%89%B9%E8%AF%95%E5%89%82
-
-
----
-
-# 多伦试剂
-
-**一句话结论**：托伦试剂（Tollens reagent），又称银氨溶液（ammoniacal silver solution‌），是含有二氨合银(I)〔[Ag(NH3)2]+〕的水溶液，为弱氧化剂，一般由硝酸银（AgNO3）和氨水（NH3·H2O）反应制取。其有效成分为氢氧化二氨合银(I)［Ag(NH₃)₂OH］，溶於水中能夠完全电离出氫氧根離子，故屬於強鹼，具有腐蝕性。
-
-- 出处：中文维基百科条目「多伦试剂」人名试剂
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：人名试剂, 分析试剂, 化学鉴定, 氧化剂
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-7469658204.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E8%AF%95%E5%89%82
-- 更新：2026-12-08
-
-## 细节
-
-托伦试剂（Tollens reagent），又称银氨溶液（ammoniacal silver solution‌），是含有二氨合银(I)〔[Ag(NH3)2]+〕的水溶液，为弱氧化剂，一般由硝酸银（AgNO3）和氨水（NH3·H2O）反应制取。其有效成分为氢氧化二氨合银(I)［Ag(NH₃)₂OH］，溶於水中能夠完全电离出氫氧根離子，故屬於強鹼，具有腐蝕性。
-19世紀德國化學家伯恩哈德·多侖發現銀氨溶液遇醛反應一段時間後，會形成「漂亮且閃亮的銀鏡」（ein sehr schön glänzender Silberspiegel），也就是金屬銀，可作為檢驗醛的試劑，因此銀氨溶液通常被稱為托伦试剂（英語：Tollens' reagent，而其和醛反應而析出銀的過程後來則被稱為托伦反应。
-
-## 常见问答
-
-**Q：多伦试剂是什么？**
-
-A：托伦试剂（Tollens reagent），又称银氨溶液（ammoniacal silver solution‌），是含有二氨合银(I)〔[Ag(NH3)2]+〕的水溶液，为弱氧化剂，一般由硝酸银（AgNO3）和氨水（NH3·H2O）反应制取。其有效成分为氢氧化二氨合银(I)［Ag(NH₃)₂OH］，溶於水中能夠完全电离出氫氧根離子，故屬於強鹼，具有腐蝕性。（本条依据中文维基百科「多伦试剂」条目整理，原文链接见出处。）
-
-**Q：多伦试剂有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：19世紀德國化學家伯恩哈德·多侖發現銀氨溶液遇醛反應一段時間後，會形成「漂亮且閃亮的銀鏡」（ein sehr schön glänzender Silberspiegel），也就是金屬銀，可作為檢驗醛的試劑，因此銀氨溶液通常被稱為托伦试剂（英語：Tollens' reagent，而其和醛反應而析出銀的過程後來則被稱為托伦反应。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E8%AF%95%E5%89%82
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%9A%E4%BC%A6%E8%AF%95%E5%89%82
-
-
----
-
 # 格拉布催化剂
 
 **一句话结论**：格拉布催化剂（Grubbs催化剂）是由2005年诺贝尔化学奖获得者罗伯特·格拉布发现的一个钌卡宾络合物催化剂，它分为第一代和第二代两种，两者都是烯烃复分解反应中的催化剂。
@@ -6638,7 +5568,7 @@ A：本条目摘要涵盖：19世紀德國化學家伯恩哈德·多侖發現銀
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：1990年代发现的物质, CAS不正確標誌的條目, 人名试剂, 催化剂
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-83178196.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-045c2ee0ad.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%8B%89%E5%B8%83%E5%82%AC%E5%8C%96%E5%89%82
 - 更新：2026-12-08
 
@@ -6663,79 +5593,6 @@ A：本条目摘要涵盖：格拉布催化剂有诸多优点：容易合成，�
 
 ---
 
-# 林德拉催化剂
-
-**一句话结论**：林德拉催化剂（Lindlar catalyst）是一种选择性催化氢化的异相催化剂。由钯附着于载体上并加入少量抑制剂而成，含钯5～10％。
-
-- 出处：中文维基百科条目「林德拉催化剂」人名试剂
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：人名试剂, 氢化催化剂, 钯
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8704974237.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E6%8B%89%E5%82%AC%E5%8C%96%E5%89%82
-- 更新：2026-12-08
-
-## 细节
-
-林德拉催化剂（Lindlar catalyst）是一种选择性催化氢化的异相催化剂。由钯附着于载体上并加入少量抑制剂而成，含钯5～10％。
-通常使用的有两种：Pd-CaCO3-PbO/PbAc2、Pd-BaSO4-喹啉。
-由罗氏公司的化学家林德拉（Herbert Lindlar）发明。最初的制取方法是在碳酸钙浆液中还原氯化钯，并加入醋酸铅而得。
-在用林德拉催化剂的催化氢化反应中，炔烃只加 1mol 氢，得到顺式烯烃。
-例如，天然存在的含三键的硬脂炔酸，在该催化剂作用下，生成与天然油酸构型完全相同的产物。对苯乙炔加氢，可以得到苯乙烯。
-
-## 常见问答
-
-**Q：林德拉催化剂是什么？**
-
-A：林德拉催化剂（Lindlar catalyst）是一种选择性催化氢化的异相催化剂。由钯附着于载体上并加入少量抑制剂而成，含钯5～10％。（本条依据中文维基百科「林德拉催化剂」条目整理，原文链接见出处。）
-
-**Q：林德拉催化剂有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：通常使用的有两种：Pd-CaCO3-PbO/PbAc2、Pd-BaSO4-喹啉。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E6%8B%89%E5%82%AC%E5%8C%96%E5%89%82
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E6%8B%89%E5%82%AC%E5%8C%96%E5%89%82
-
-
----
-
-# Zincke醛
-
-**一句话结论**：Zincke醛（Zincke aldehydes）即5-氨基-2,4-戊二烯醛类，属于供体-受体双烯类（donor-acceptor dienes），是吡啶盐与两分子仲胺发生作用然后水解得到的产物。此反应与Zincke反应类似，不过仲胺的使用令吡啶发生开环，而且端位的亚胺离子基团被水解为醛，最终得到非环取代氨基烯醛。
-
-- 出处：中文维基百科条目「Zincke醛」人名试剂
-- 作者：维基百科中文社区贡献者
-- 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：人名试剂, 醛
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9546405141.html
-- 原文链接：https://zh.wikipedia.org/wiki/Zincke%E9%86%9B
-- 更新：2026-12-08
-
-## 细节
-
-Zincke醛（Zincke aldehydes）即5-氨基-2,4-戊二烯醛类，属于供体-受体双烯类（donor-acceptor dienes），是吡啶盐与两分子仲胺发生作用然后水解得到的产物。此反应与Zincke反应类似，不过仲胺的使用令吡啶发生开环，而且端位的亚胺离子基团被水解为醛，最终得到非环取代氨基烯醛。
-使用二硝基苯基以活化吡啶环的技术最早是由 Theodor Zincke 报道的。 以溴化氰活化吡啶环的方法则是由 W. König 分别报道。
-相关综述：
-Zincke 反应的一个变体最近（Vanderwal 2006）被用于新颖吲哚衍生物的合成。其中以溴化氰作为吡啶环的活化试剂。
-2008年，Steinhardt 等在试图作分子内 Diels-Alder 反应时，偶然发现 Zincke 醛可在加热的条件下，以较高的立体选择性重排为相应的 Z-α,β,γ,δ-不饱和酰胺类。 次年，Steinhardt 又实现 Zincke 醛热重排-分子内 Diels-Alder 串联反应，成功构建产物中的多环内酰胺骨架。
-2008年，Vanderwal 等又报道了利用 Zincke 醛与三丁基锡负离子作用、并用乙酰氯终止反应以合成4-锡基二烯醛类的反应。 这个反应的产物可用作 Stille 反应合成新颖多烯结构的原料。
-
-## 常见问答
-
-**Q：Zincke醛是什么？**
-
-A：Zincke醛（Zincke aldehydes）即5-氨基-2,4-戊二烯醛类，属于供体-受体双烯类（donor-acceptor dienes），是吡啶盐与两分子仲胺发生作用然后水解得到的产物。此反应与Zincke反应类似，不过仲胺的使用令吡啶发生开环，而且端位的亚胺离子基团被水解为醛，最终得到非环取代氨基烯醛。（本条依据中文维基百科「Zincke醛」条目整理，原文链接见出处。）
-
-**Q：Zincke醛有哪些需要进一步核对的细节？**
-
-A：本条目摘要涵盖：使用二硝基苯基以活化吡啶环的技术最早是由 Theodor Zincke 报道的。 以溴化氰活化吡啶环的方法则是由 W. König 分别报道。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Zincke%E9%86%9B
-
-
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Zincke%E9%86%9B
-
-
----
-
 # 特伯试剂
 
 **一句话结论**：特伯试剂是化学式为(C5H5)2TiCH2ClAl(CH3)2的有机金属化合物，被用于羰基的亚甲基化反应。特伯试剂是红色固体，在空气中会自燃，因此需要在无空气体系中使用。由杜邦中央研究院的弗雷德里克·奈·特伯最早合成，并由此得名。
@@ -6744,7 +5601,7 @@ A：本条目摘要涵盖：使用二硝基苯基以活化吡啶环的技术最�
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
 - 标签：人名试剂, 四价钛化合物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6367671861.html
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a8314a2e8.html
 - 原文链接：https://zh.wikipedia.org/wiki/%E7%89%B9%E4%BC%AF%E8%AF%95%E5%89%82
 - 更新：2026-12-08
 
@@ -6769,136 +5626,1273 @@ A：本条目摘要涵盖：特伯试剂包含一对桥连配体连接的两个�
 
 ---
 
-# 詹氏催化剂
+# 顓頊曆
 
-**一句话结论**：詹氏催化剂（英語：Zhan catalyst）又称詹氏钌催化剂，是一类用于催化烯烃复分解反应的钌卡宾络合物催化剂。由中国籍化学家詹正云首次合成得到并命名。
+**一句话结论**：《顓頊曆》是中国古代曆法，古六曆的一种，屬於陰陽曆。測制年代或為秦献公十九年（西元前366年）。秦國在秦武王時期仍舊使用周曆，故秦國之顓頊曆實施時間當在秦昭襄王時期。至秦始皇一統天下後遍行，經秦朝至西汉太初历制定（前104年）始棄。
 
-- 出处：中文维基百科条目「詹氏催化剂」人名试剂
+- 出处：中文维基百科条目「顓頊曆」西汉
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：二价钌化合物, 人名试剂, 催化剂
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-553269560.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E8%A9%B9%E6%B0%8F%E5%82%AC%E5%8C%96%E5%89%82
+- 标签：中国古代历法, 天文学史, 秦朝, 西汉
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c43060c70.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E9%A1%93%E9%A0%8A%E6%9B%86
 - 更新：2026-12-08
 
 ## 细节
 
-詹氏催化剂（英語：Zhan catalyst）又称詹氏钌催化剂，是一类用于催化烯烃复分解反应的钌卡宾络合物催化剂。由中国籍化学家詹正云首次合成得到并命名。
-这类催化剂为金属钌配合物，其结构特点是含有烷氧基邻位取代亚苄甲基配体（o-RO-C6H5CH=），并对当中苯环进行功能化取代修饰使得其可键合到树脂、PEG链等聚合物载体的表面。其和另一种烯烃复分解催化剂格拉布催化剂均含有异丙氧基苯乙烯结构，但不同的是詹氏催化剂氧对位苯环碳原子还额外含有一个的磺酰胺吸电子基团。詹在其专利中提出了詹氏催化剂-I系列和詹氏催化剂-II系列共两代催化剂，其具体差异在于二甲基磺酰胺结构不同，I系列如詹氏催化剂-1B和詹氏催化剂-1C均为二甲基磺酰胺基团，而II系列中二甲基磺酰胺基团中的一个甲基则形成亚甲基与树脂或PEG载体相连。
+《顓頊曆》是中国古代曆法，古六曆的一种，屬於陰陽曆。測制年代或為秦献公十九年（西元前366年）。秦國在秦武王時期仍舊使用周曆，故秦國之顓頊曆實施時間當在秦昭襄王時期。至秦始皇一統天下後遍行，經秦朝至西汉太初历制定（前104年）始棄。
+顓頊曆採用十九年七閏法，1太陽年36514日（＝365.25日）（四分法）、1朔望月29499940日（≒29.53085日）。
+秦以夏曆冬十月为歲首（一年之始），輪至九月為年末。閏月置于年末九月之後为後九月，即歲末置閏法。比如秦昭王五十六年後九月，秦昭王去世。（《睡虎地秦墓竹簡·編年紀》）。秦二世二年，十二月陈胜被杀，九个月後的九月项梁被杀，一个月後後九月楚怀王派宋义、项羽救赵国。三个月後秦二世三年十二月巨鹿之战。
+秦二世在位時期为始皇帝避諱改正月为端月。
 
 ## 常见问答
 
-**Q：詹氏催化剂是什么？**
+**Q：顓頊曆是什么？**
 
-A：詹氏催化剂（英語：Zhan catalyst）又称詹氏钌催化剂，是一类用于催化烯烃复分解反应的钌卡宾络合物催化剂。由中国籍化学家詹正云首次合成得到并命名。（本条依据中文维基百科「詹氏催化剂」条目整理，原文链接见出处。）
+A：《顓頊曆》是中国古代曆法，古六曆的一种，屬於陰陽曆。測制年代或為秦献公十九年（西元前366年）。秦國在秦武王時期仍舊使用周曆，故秦國之顓頊曆實施時間當在秦昭襄王時期。至秦始皇一統天下後遍行，經秦朝至西汉太初历制定（前104年）始棄。（本条依据中文维基百科「顓頊曆」条目整理，原文链接见出处。）
 
-**Q：詹氏催化剂有哪些需要进一步核对的细节？**
+**Q：顓頊曆有哪些需要进一步核对的细节？**
 
-A：本条目摘要涵盖：这类催化剂为金属钌配合物，其结构特点是含有烷氧基邻位取代亚苄甲基配体（o-RO-C6H5CH=），并对当中苯环进行功能化取代修饰使得其可键合到树脂、PEG链等聚合物载体的表面。其和另一种烯烃复分解催化剂格拉布催化剂均含有异丙氧基苯乙烯结构，但不同的是詹氏催化剂氧对位苯环碳原子还额外含有一个的磺酰胺吸电子基团。詹在其专利中提出了詹氏催化剂-I系列和詹氏催化剂- 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%A9%B9%E6%B0%8F%E5%82%AC%E5%8C%96%E5%89%82
+A：本条目摘要涵盖：顓頊曆採用十九年七閏法，1太陽年36514日（＝365.25日）（四分法）、1朔望月29499940日（≒29.53085日）。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%A1%93%E9%A0%8A%E6%9B%86
 
 
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%A9%B9%E6%B0%8F%E5%82%AC%E5%8C%96%E5%89%82
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%A1%93%E9%A0%8A%E6%9B%86
 
 
 ---
 
-# 火焰山
+# 布衣将相
 
-**一句话结论**：火焰山（维吾尔老文字：قىزىل تاغ/يالقۇنتاغ，拉丁维吾尔文：Qizil tagh/Yalquntagh）是位于中华人民共和国新疆维吾尔自治区吐鲁番市的单面山，是博格达山山前东西走向的褶皱与逆冲断层带。火焰山山体以红色为主，北缓南陡，南侧冲沟遍布，形似火焰。出露有侏罗系、白垩系、古近系、新近系、第四系的地层。火焰山因独特的地貌、炽热的气候而闻名。中国四大名著之一《西游记》中“三调芭蕉扇”的故事发生在火焰山。
+**一句话结论**：布衣将相，史家对西汉初年将相出身的概括。西汉政权建立后形成的由布衣出身的人致身将相。
 
-- 出处：中文维基百科条目「火焰山」西游记
+- 出处：中文维基百科条目「布衣将相」西汉
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中國國家地質公園, 吐鲁番地理, 国家3A级旅游景区, 西游记
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1191879737.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E7%81%AB%E7%84%B0%E5%B1%B1
+- 标签：西汉
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1bf06206bb.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%B8%83%E8%A1%A3%E5%B0%86%E7%9B%B8
 - 更新：2026-12-08
 
 ## 细节
 
-火焰山（维吾尔老文字：قىزىل تاغ/يالقۇنتاغ，拉丁维吾尔文：Qizil tagh/Yalquntagh）是位于中华人民共和国新疆维吾尔自治区吐鲁番市的单面山，是博格达山山前东西走向的褶皱与逆冲断层带。火焰山山体以红色为主，北缓南陡，南侧冲沟遍布，形似火焰。出露有侏罗系、白垩系、古近系、新近系、第四系的地层。火焰山因独特的地貌、炽热的气候而闻名。中国四大名著之一《西游记》中“三调芭蕉扇”的故事发生在火焰山。
-中国国家地质公园新疆吐鲁番火焰山国家地质公园（维吾尔老文字：شىنجاڭ تۇرپان يالقۇنتاغ دۆلەتلىك گېئولوگىيە باغچىسى，拉丁维吾尔文：Shinjang Turpan Yalquntagh Döletlik gë Ologiye Baghchisi）、国家AAAA级旅游景区火焰山景区等坐落于此。吐哈油田的油田之一，火焰山油田也位于此。
+布衣将相，史家对西汉初年将相出身的概括。西汉政权建立后形成的由布衣出身的人致身将相。
+西汉开国诸臣致身将相者, 绝大多数“起自布衣”，形成“布衣将相之局”。原因主要是经过秦灭六国、秦朝灭亡、楚汉之争，原来的周朝、战国七雄贵族都已经破灭，新的贵族官僚势力没有形成。布衣原指穿麻布衣服的人，后来成为一般平民的代称，其中包括农民和手工业者等劳动人民，也包括没有官爵的平民地主。西汉开国君臣，刘邦是自耕农出身，刘邦的部下除张良出身于韩国贵族外，多来自下层社会。萧何原为沛县主吏掾；曹参原为沛县狱掾；陈平幼年家贫，用席做门户；周勃以编织养蚕用的苇箔为生，并经常给办丧事的人家吹萧；樊哙以屠狗为业；灌婴以贩卖丝绸谋生。其他王陵、陆贾、郦商、郦食其、夏侯婴等都是出身平民。
 
 ## 常见问答
 
-**Q：火焰山是什么？**
+**Q：布衣将相是什么？**
 
-A：火焰山（维吾尔老文字：قىزىل تاغ/يالقۇنتاغ，拉丁维吾尔文：Qizil tagh/Yalquntagh）是位于中华人民共和国新疆维吾尔自治区吐鲁番市的单面山，是博格达山山前东西走向的褶皱与逆冲断层带。火焰山山体以红色为主，北缓南陡，南侧冲沟遍布，形似火焰。出露有侏罗系、白垩系、古近系、新近系、第四系的地层。火焰山因独特的地貌、炽热的气候而闻名。中国四大名著之一《西游记》中“三调芭蕉扇”的故事发生在火焰山。（本条依据中文维基百科「火焰山」条目整理，原文链接见出处。）
+A：布衣将相，史家对西汉初年将相出身的概括。西汉政权建立后形成的由布衣出身的人致身将相。（本条依据中文维基百科「布衣将相」条目整理，原文链接见出处。）
 
-**Q：火焰山有哪些需要进一步核对的细节？**
+**Q：布衣将相有哪些需要进一步核对的细节？**
 
-A：本条目摘要涵盖：中国国家地质公园新疆吐鲁番火焰山国家地质公园（维吾尔老文字：شىنجاڭ تۇرپان يالقۇنتاغ دۆلەتلىك گېئولوگىيە باغچىسى，拉丁维吾尔文：Shinjang Turpan Yalquntagh Döletlik gë Ologiye Baghchisi）、国家AAAA级旅游景区火焰山景区等坐落于此。吐哈油田的油田之一，火 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%81%AB%E7%84%B0%E5%B1%B1
+A：本条目摘要涵盖：西汉开国诸臣致身将相者, 绝大多数“起自布衣”，形成“布衣将相之局”。原因主要是经过秦灭六国、秦朝灭亡、楚汉之争，原来的周朝、战国七雄贵族都已经破灭，新的贵族官僚势力没有形成。布衣原指穿麻布衣服的人，后来成为一般平民的代称，其中包括农民和手工业者等劳动人民，也包括没有官爵的平民地主。西汉开国君臣，刘邦是自耕农出身，刘邦的部下除张良出身于韩国贵族外，多来自下层 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B8%83%E8%A1%A3%E5%B0%86%E7%9B%B8
 
 
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%81%AB%E7%84%B0%E5%B1%B1
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B8%83%E8%A1%A3%E5%B0%86%E7%9B%B8
 
 
 ---
 
-# 杨景贤
+# 巨型動物群
 
-**一句话结论**：杨景贤（14世纪？—15世纪？），元朝末年、明朝初年蒙古族戏曲作家。因从姐夫杨镇抚，故姓杨，名暹，后改名讷，字景贤，以字行，一字景言，号汝斋。
+**一句话结论**：巨型動物群在生物科學上有兩個含意：一是指任何可以在沒有儀器協助下眼見的動物，定義與微小動物相反，但較少人知。最為人知悉的是指一些巨大或非常大型的動物，但下限卻沒有準確定義。一些定義指最少的可以達40-45公斤重，但就連山羊及家犬也可以算計在內。
 
-- 出处：中文维基百科条目「杨景贤」西游记
+- 出处：中文维基百科条目「巨型動物群」动物
 - 作者：维基百科中文社区贡献者
-- 置信度：存在争议，多种说法并列
-- 标签：14世纪出生, 15世纪逝世, 元朝剧作家, 元朝蒙古人, 明朝剧作家, 明朝蒙古人, 西游记
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8718557557.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E6%9D%A8%E6%99%AF%E8%B4%A4
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：动物, 巨型動物, 滅絕
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a108ef9a64.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%B7%A8%E5%9E%8B%E5%8B%95%E7%89%A9%E7%BE%A4
 - 更新：2026-12-08
 
 ## 细节
 
-杨景贤（14世纪？—15世纪？），元朝末年、明朝初年蒙古族戏曲作家。因从姐夫杨镇抚，故姓杨，名暹，后改名讷，字景贤，以字行，一字景言，号汝斋。
-杨景贤居住在杭州钱塘（今浙江杭州）。根据《续录鬼簿》，他“善琵琶，好戏谑，乐府出人头地”。自幼好学，精通汉语文，擅长音律和词赋，善弹琵琶，又善作谜语，致力于杂剧的研究和创作。本人经历元末之乱，对社会现实颇有感受。与著名杂剧作家贾仲名、汤舜民及名伶蒋兰英等有深厚交往。明成祖永乐初年，受召入值，以备顾问。因“无意翰林院”，在朝中居官不长。不久，返回杭州。后在南京去世。
-一生中创作甚丰，其作品主要是杂剧、散曲和传奇，《太和正音谱》称其词“如雨中之花”。作品内含较丰富的哲理，他对天命大胆怀疑，代表了当时市民思想，在中国文学史、中国戏曲史上占有重要地位。《续录鬼簿》著录其杂剧有十八种，包括《天台梦》《生死夫妻》《偃时救驾》《西湖怨》《为富不仁》《待子瞻》《三田分树》《西游记》《红白蜘蛛》《巫娥女》《保韩庄》《刘行首》《盗红绡》《鸳鸯宴》《东狱殿》《海棠亭》《两团圆》等。《西游记》《刘行首》两种流传于世，残存《玩江楼》（一说戴善甫作）、《天台梦》两种。其他均已散失。所著《西游记》是后来明代百回本《西游记》的一个重要来源。散曲流传至今的有七首小令和一曲套数。所著传奇也失传。
+巨型動物群在生物科學上有兩個含意：一是指任何可以在沒有儀器協助下眼見的動物，定義與微小動物相反，但較少人知。最為人知悉的是指一些巨大或非常大型的動物，但下限卻沒有準確定義。一些定義指最少的可以達40-45公斤重，但就連山羊及家犬也可以算計在內。
+實際上在使用巨型動物群時，都是指比人類大的野生動物。令人聯想起的是更新世巨型動物群：一些巨大的陸上動物，如猛犸象。不過也有用在現今的巨大野生動物，如象、長頸鹿、河馬、犀牛、駝鹿及鷹等。其他普遍的用法也有指水生的巨型物種（如鯨魚）、任何較大或馴養的陸上動物（如羚羊及歐洲牛）、恐龍及其他已滅絕的巨型爬行類。
+考慮大小時，也要考慮現存種類的大小，例如一些已滅絕的巨脈蜻蜓也可包含在內。
 
 ## 常见问答
 
-**Q：杨景贤是什么？**
+**Q：巨型動物群是什么？**
 
-A：杨景贤（14世纪？—15世纪？），元朝末年、明朝初年蒙古族戏曲作家。因从姐夫杨镇抚，故姓杨，名暹，后改名讷，字景贤，以字行，一字景言，号汝斋。（本条依据中文维基百科「杨景贤」条目整理，原文链接见出处。）
+A：巨型動物群在生物科學上有兩個含意：一是指任何可以在沒有儀器協助下眼見的動物，定義與微小動物相反，但較少人知。最為人知悉的是指一些巨大或非常大型的動物，但下限卻沒有準確定義。一些定義指最少的可以達40-45公斤重，但就連山羊及家犬也可以算計在內。（本条依据中文维基百科「巨型動物群」条目整理，原文链接见出处。）
 
-**Q：杨景贤有哪些需要进一步核对的细节？**
+**Q：巨型動物群有哪些需要进一步核对的细节？**
 
-A：本条目摘要涵盖：杨景贤居住在杭州钱塘（今浙江杭州）。根据《续录鬼簿》，他“善琵琶，好戏谑，乐府出人头地”。自幼好学，精通汉语文，擅长音律和词赋，善弹琵琶，又善作谜语，致力于杂剧的研究和创作。本人经历元末之乱，对社会现实颇有感受。与著名杂剧作家贾仲名、汤舜民及名伶蒋兰英等有深厚交往。明成祖永乐初年，受召入值，以备顾问。因“无意翰林院”，在朝中居官不长。不久，返回杭州。后在南京 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9D%A8%E6%99%AF%E8%B4%A4
+A：本条目摘要涵盖：實際上在使用巨型動物群時，都是指比人類大的野生動物。令人聯想起的是更新世巨型動物群：一些巨大的陸上動物，如猛犸象。不過也有用在現今的巨大野生動物，如象、長頸鹿、河馬、犀牛、駝鹿及鷹等。其他普遍的用法也有指水生的巨型物種（如鯨魚）、任何較大或馴養的陸上動物（如羚羊及歐洲牛）、恐龍及其他已滅絕的巨型爬行類。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B7%A8%E5%9E%8B%E5%8B%95%E7%89%A9%E7%BE%A4
 
 
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9D%A8%E6%99%AF%E8%B4%A4
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B7%A8%E5%9E%8B%E5%8B%95%E7%89%A9%E7%BE%A4
 
 
 ---
 
-# 牽機藥
+# 泛节肢动物
 
-**一句话结论**：牵机药是流传的一种毒药，成分主要为马钱子。服用后，馬錢子鹼帶有的中樞神經毒性會使人體肌肉開始抽搐，最後因為肌肉僵直的關係身軀呈現向後彎曲，頭部可能快與腳部相接的情況，醫學上稱這種因為神經強直而向後凹曲的情況為「角弓反張」。最終可能因為神經毒性導致肌肉無法正常運作而無法呼吸，甚至因為臉部肌肉僵化而帶有異常的笑容，呈現詭異的樣態窒息而死。
+**一句话结论**：泛节肢动物（拉丁語：Panarthropoda），又称“裂足动物超门”，是一个包括节肢动物门、缓步动物门、有爪动物门3个现生门的类群，其庞大的物种数量涵盖了动物界大部分（包括所有昆虫在内）的形态多样性。泛节肢动物的共同特征包括分节的身体、成对的附肢以及成对梯状的腹神经索。其干群部分被统称为叶足动物。
 
-- 出处：中文维基百科条目「牽機藥」药物
+- 出处：中文维基百科条目「泛节肢动物」动物
 - 作者：维基百科中文社区贡献者
 - 置信度：原文可查（维基百科条目整理，可回原条目核对）
-- 标签：中国医学史, 毒藥, 药物
-- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1134247062.html
-- 原文链接：https://zh.wikipedia.org/wiki/%E7%89%BD%E6%A9%9F%E8%97%A5
+- 标签：动物, 蛻皮動物
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-d91db9528c.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E6%B3%9B%E8%8A%82%E8%82%A2%E5%8A%A8%E7%89%A9
 - 更新：2026-12-08
 
 ## 细节
 
-牵机药是流传的一种毒药，成分主要为马钱子。服用后，馬錢子鹼帶有的中樞神經毒性會使人體肌肉開始抽搐，最後因為肌肉僵直的關係身軀呈現向後彎曲，頭部可能快與腳部相接的情況，醫學上稱這種因為神經強直而向後凹曲的情況為「角弓反張」。最終可能因為神經毒性導致肌肉無法正常運作而無法呼吸，甚至因為臉部肌肉僵化而帶有異常的笑容，呈現詭異的樣態窒息而死。
-宋朝王銍在《默記》所記載：「服之前卻數十回，頭足相就如牽機狀也。」所以起名叫「牽機藥」。但目前只能夠藉由中毒症狀判斷所謂「牽機狀」是指角弓反張的樣子，但什麼是「牽機」，目前尚未有定論。
-牵机药的出名之处在于南唐君主李煜可能死于此药。
+泛节肢动物（拉丁語：Panarthropoda），又称“裂足动物超门”，是一个包括节肢动物门、缓步动物门、有爪动物门3个现生门的类群，其庞大的物种数量涵盖了动物界大部分（包括所有昆虫在内）的形态多样性。泛节肢动物的共同特征包括分节的身体、成对的附肢以及成对梯状的腹神经索。其干群部分被统称为叶足动物。
+泛节肢动物还包含已灭绝的海洋有腿蠕虫——叶足动物（Lobopodia），这是一个并系群，各现生泛节肢动物门的最近共同祖先和基干成员（干群）被认为起源于其中。
 
 ## 常见问答
 
-**Q：牽機藥是什么？**
+**Q：泛节肢动物是什么？**
 
-A：牵机药是流传的一种毒药，成分主要为马钱子。服用后，馬錢子鹼帶有的中樞神經毒性會使人體肌肉開始抽搐，最後因為肌肉僵直的關係身軀呈現向後彎曲，頭部可能快與腳部相接的情況，醫學上稱這種因為神經強直而向後凹曲的情況為「角弓反張」。最終可能因為神經毒性導致肌肉無法正常運作而無法呼吸，甚至因為臉部肌肉僵化而帶有異常的笑容，呈現詭異的樣態窒息而死。（本条依据中文维基百科「牽機藥」条目整理，原文链接见出处。）
+A：泛节肢动物（拉丁語：Panarthropoda），又称“裂足动物超门”，是一个包括节肢动物门、缓步动物门、有爪动物门3个现生门的类群，其庞大的物种数量涵盖了动物界大部分（包括所有昆虫在内）的形态多样性。泛节肢动物的共同特征包括分节的身体、成对的附肢以及成对梯状的腹神经索。其干群部分被统称为叶足动物。（本条依据中文维基百科「泛节肢动物」条目整理，原文链接见出处。）
 
-**Q：牽機藥有哪些需要进一步核对的细节？**
+**Q：泛节肢动物有哪些需要进一步核对的细节？**
 
-A：本条目摘要涵盖：宋朝王銍在《默記》所記載：「服之前卻數十回，頭足相就如牽機狀也。」所以起名叫「牽機藥」。但目前只能夠藉由中毒症狀判斷所謂「牽機狀」是指角弓反張的樣子，但什麼是「牽機」，目前尚未有定論。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%89%BD%E6%A9%9F%E8%97%A5
+A：本条目摘要涵盖：泛节肢动物还包含已灭绝的海洋有腿蠕虫——叶足动物（Lobopodia），这是一个并系群，各现生泛节肢动物门的最近共同祖先和基干成员（干群）被认为起源于其中。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B3%9B%E8%8A%82%E8%82%A2%E5%8A%A8%E7%89%A9
 
 
-> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%89%BD%E6%A9%9F%E8%97%A5
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B3%9B%E8%8A%82%E8%82%A2%E5%8A%A8%E7%89%A9
+
+
+---
+
+# 四物湯
+
+**一句话结论**：四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事實上，四物湯只要有血虛症狀，男女都可以喝，血虛症狀是中醫名詞，就是貧血，因此只要有類似血虛的症狀，像是血紅素偏低、感覺到疲勞或是心悸等，都可以考慮使用四物湯來調理身體。
+
+- 出处：中文维基百科条目「四物湯」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中药, 方劑
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E7%89%A9%E6%B9%AF
+- 更新：2026-12-08
+
+## 细节
+
+四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事實上，四物湯只要有血虛症狀，男女都可以喝，血虛症狀是中醫名詞，就是貧血，因此只要有類似血虛的症狀，像是血紅素偏低、感覺到疲勞或是心悸等，都可以考慮使用四物湯來調理身體。
+2007年，台灣的國家衛生研究院研究團隊發表於《PLoS ONE》網路期刊的论文証實四物湯沒有減緩經痛的功效。
+
+## 常见问答
+
+**Q：四物湯是什么？**
+
+A：四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事實上，四物湯只要有血虛症狀，男女都可以喝，血虛症狀是中醫名詞，就是貧血，因此只要有類似血虛的症狀，像是血紅素偏低、感覺到疲勞或是心悸等，都可以考慮使用四物湯來調理身體。（本条依据中文维基百科「四物湯」条目整理，原文链接见出处。）
+
+**Q：四物湯有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：2007年，台灣的國家衛生研究院研究團隊發表於《PLoS ONE》網路期刊的论文証實四物湯沒有減緩經痛的功效。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E7%89%A9%E6%B9%AF
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E7%89%A9%E6%B9%AF
+
+
+---
+
+# 地黃飲子
+
+**一句话结论**：地黃飲子屬於中醫方劑的治風劑，原方出自劉河間的《黃帝素問宣明論方》，由12味中藥組成，是用以治療風痱的主要方劑。風痱的症狀為舌瘖不能言，足廢不能行，面赤煩渴，反不欲飲水，脈象沉細弱等。可見於西醫的小腦共濟失調。《醫方集解》將本方歸於手足少陰太陰、足厥陰藥。
+
+- 出处：中文维基百科条目「地黃飲子」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中药, 方劑, 經方, 飲子
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b25362d5a.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%9C%B0%E9%BB%83%E9%A3%B2%E5%AD%90
+- 更新：2026-12-08
+
+## 细节
+
+地黃飲子屬於中醫方劑的治風劑，原方出自劉河間的《黃帝素問宣明論方》，由12味中藥組成，是用以治療風痱的主要方劑。風痱的症狀為舌瘖不能言，足廢不能行，面赤煩渴，反不欲飲水，脈象沉細弱等。可見於西醫的小腦共濟失調。《醫方集解》將本方歸於手足少陰太陰、足厥陰藥。
+本方的組成包括熟地黃、肉蓯蓉、官桂、炮附子、巴戟天、山茱萸、石斛、茯苓、遠志、石菖蒲、麥冬、五味子。將前12味中藥研細末，每次取五錢，再加適量的薄荷，生薑、大棗，水煎服。
+依照中醫學傳統的方義解釋，本方重用熟地以滋腎之真陰；巴戟、蓯蓉、官桂、附子，以返真元之火；山茱萸酸澀溫肝而固精；石斛養胃安脾而祕氣；石菖蒲、遠志、茯苓，補心開竅而通腎臟；麥冬、五味，保肺陰以滋水源。以使水火相交，精氣漸旺，而風火自息。
+焦氏常用此方隨證加減治療脊髓病變，例如脊髓炎、脊髓空洞症等。
+
+## 常见问答
+
+**Q：地黃飲子是什么？**
+
+A：地黃飲子屬於中醫方劑的治風劑，原方出自劉河間的《黃帝素問宣明論方》，由12味中藥組成，是用以治療風痱的主要方劑。風痱的症狀為舌瘖不能言，足廢不能行，面赤煩渴，反不欲飲水，脈象沉細弱等。可見於西醫的小腦共濟失調。《醫方集解》將本方歸於手足少陰太陰、足厥陰藥。（本条依据中文维基百科「地黃飲子」条目整理，原文链接见出处。）
+
+**Q：地黃飲子有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：本方的組成包括熟地黃、肉蓯蓉、官桂、炮附子、巴戟天、山茱萸、石斛、茯苓、遠志、石菖蒲、麥冬、五味子。將前12味中藥研細末，每次取五錢，再加適量的薄荷，生薑、大棗，水煎服。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9C%B0%E9%BB%83%E9%A3%B2%E5%AD%90
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9C%B0%E9%BB%83%E9%A3%B2%E5%AD%90
+
+
+---
+
+# 四逆湯
+
+**一句话结论**：四逆湯屬於中醫方劑的溫裏劑，出自《傷寒論》，由三味中藥組成，其功用為回陽救逆，是用以治療少陰病的主要方劑之一，症狀可見四肢厥冷，惡寒不渴，身痛腹痛，下利清穀，或反不惡寒，面赤煩躁，裏寒外熱，或乾嘔，或咽痛，脈沈微細欲絕。本方歸於足少陰腎經藥。
+
+- 出处：中文维基百科条目「四逆湯」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中药, 方劑, 經方
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-50b31f2b04.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E9%80%86%E6%B9%AF
+- 更新：2026-12-08
+
+## 细节
+
+四逆湯屬於中醫方劑的溫裏劑，出自《傷寒論》，由三味中藥組成，其功用為回陽救逆，是用以治療少陰病的主要方劑之一，症狀可見四肢厥冷，惡寒不渴，身痛腹痛，下利清穀，或反不惡寒，面赤煩躁，裏寒外熱，或乾嘔，或咽痛，脈沈微細欲絕。本方歸於足少陰腎經藥。
+本方的組成包括生附子、乾薑、炙甘草。若咽痛加桔梗，腹痛加芍藥，利止脈不出加人參，面赤加蔥，嘔吐加生薑。
+依照中醫學傳統的方義解釋，本方中以乾薑、附子大熱之劑，伸發陽氣，表散寒邪。甘草補中散寒、解附子之毒、又可緩薑、附辛烈之性。。
+
+## 常见问答
+
+**Q：四逆湯是什么？**
+
+A：四逆湯屬於中醫方劑的溫裏劑，出自《傷寒論》，由三味中藥組成，其功用為回陽救逆，是用以治療少陰病的主要方劑之一，症狀可見四肢厥冷，惡寒不渴，身痛腹痛，下利清穀，或反不惡寒，面赤煩躁，裏寒外熱，或乾嘔，或咽痛，脈沈微細欲絕。本方歸於足少陰腎經藥。（本条依据中文维基百科「四逆湯」条目整理，原文链接见出处。）
+
+**Q：四逆湯有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：本方的組成包括生附子、乾薑、炙甘草。若咽痛加桔梗，腹痛加芍藥，利止脈不出加人參，面赤加蔥，嘔吐加生薑。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E9%80%86%E6%B9%AF
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E9%80%86%E6%B9%AF
+
+
+---
+
+# 六味地黄丸
+
+**一句话结论**：六味地黄丸，同名方约有4首，现选用的是宋代太醫錢乙所著《小儿药证直诀》卷下“地黄丸”方。該方刪減醫聖張仲景著《金匱要略》中的腎氣丸藥方當中的附子與桂枝：熟地黄八钱，山萸肉、干山药各四钱，泽泻、牡丹皮、白茯苓（去皮）各三钱。上为末，炼蜜为丸，如梧桐子大。每服三丸，空心温水化下。
+
+- 出处：中文维基百科条目「六味地黄丸」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中华人民共和国国家基本药物, 中药, 方劑, 經方
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5916a7e68.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E5%91%B3%E5%9C%B0%E9%BB%84%E4%B8%B8
+- 更新：2026-12-08
+
+## 细节
+
+六味地黄丸，同名方约有4首，现选用的是宋代太醫錢乙所著《小儿药证直诀》卷下“地黄丸”方。該方刪減醫聖張仲景著《金匱要略》中的腎氣丸藥方當中的附子與桂枝：熟地黄八钱，山萸肉、干山药各四钱，泽泻、牡丹皮、白茯苓（去皮）各三钱。上为末，炼蜜为丸，如梧桐子大。每服三丸，空心温水化下。
+六味地黄丸是一种广泛使用的方剂。中医学认为，六味地黄丸具有滋补肾阴的功效，适用于肝肾不足、腰痛足酸、头晕目眩、消渴、舌燥喉痛、足跟作痛。利用現代技術的方法加以分析後，推測可能是因為藥方裡面的化學成分，使代謝方面以及對高血壓具有效果。
+本方亦可作成汤剂，称六味地黄汤。
+
+## 常见问答
+
+**Q：六味地黄丸是什么？**
+
+A：六味地黄丸，同名方约有4首，现选用的是宋代太醫錢乙所著《小儿药证直诀》卷下“地黄丸”方。該方刪減醫聖張仲景著《金匱要略》中的腎氣丸藥方當中的附子與桂枝：熟地黄八钱，山萸肉、干山药各四钱，泽泻、牡丹皮、白茯苓（去皮）各三钱。上为末，炼蜜为丸，如梧桐子大。每服三丸，空心温水化下。（本条依据中文维基百科「六味地黄丸」条目整理，原文链接见出处。）
+
+**Q：六味地黄丸有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：六味地黄丸是一种广泛使用的方剂。中医学认为，六味地黄丸具有滋补肾阴的功效，适用于肝肾不足、腰痛足酸、头晕目眩、消渴、舌燥喉痛、足跟作痛。利用現代技術的方法加以分析後，推測可能是因為藥方裡面的化學成分，使代謝方面以及對高血壓具有效果。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E5%91%B3%E5%9C%B0%E9%BB%84%E4%B8%B8
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E5%91%B3%E5%9C%B0%E9%BB%84%E4%B8%B8
+
+
+---
+
+# 保力達B
+
+**一句话结论**：保力達B（英語：Paolyta-B，俗稱「阿達仔」）原名保力達，是保力達調配生產的藥酒。據統計，保力達B市佔率為同類型飲品的前兩名，年銷量達1億瓶以上，營業額則達新臺幣近百億元；而銷售對象多為藍領階層。
+
+- 出处：中文维基百科条目「保力達B」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：1956年台灣建立, 1956年面世的產品, 中药, 台灣酒精飲料
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cf8d9812f.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E4%BF%9D%E5%8A%9B%E9%81%94B
+- 更新：2026-12-08
+
+## 细节
+
+保力達B（英語：Paolyta-B，俗稱「阿達仔」）原名保力達，是保力達調配生產的藥酒。據統計，保力達B市佔率為同類型飲品的前兩名，年銷量達1億瓶以上，營業額則達新臺幣近百億元；而銷售對象多為藍領階層。
+保力達B含8%以上酒精，且含當歸、人參及川芎等多種中藥抽出液，曾被行政院衛生署定位為指示用藥中提神兼補充營養的藥酒。不過從1956年首度上市以來，保力達B就被臺灣民眾普遍視為機能飲料或酒類來誤用。保力達B飲用者也常以椰奶、果汁、啤酒、米酒、高粱酒、咖啡、烏龍茶、綠茶，或蠻牛、紅牛等提神飲料，或維他露P、維大力、可樂、沙士等碳酸飲料來混合飲用（俗稱「工地雞尾酒」、「工地調酒」）。
+
+## 常见问答
+
+**Q：保力達B是什么？**
+
+A：保力達B（英語：Paolyta-B，俗稱「阿達仔」）原名保力達，是保力達調配生產的藥酒。據統計，保力達B市佔率為同類型飲品的前兩名，年銷量達1億瓶以上，營業額則達新臺幣近百億元；而銷售對象多為藍領階層。（本条依据中文维基百科「保力達B」条目整理，原文链接见出处。）
+
+**Q：保力達B有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：保力達B含8%以上酒精，且含當歸、人參及川芎等多種中藥抽出液，曾被行政院衛生署定位為指示用藥中提神兼補充營養的藥酒。不過從1956年首度上市以來，保力達B就被臺灣民眾普遍視為機能飲料或酒類來誤用。保力達B飲用者也常以椰奶、果汁、啤酒、米酒、高粱酒、咖啡、烏龍茶、綠茶，或蠻牛、紅牛等提神飲料，或維他露P、維大力、可樂、沙士等碳酸飲料來混合飲用（俗稱「工地雞尾酒 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BF%9D%E5%8A%9B%E9%81%94B
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BF%9D%E5%8A%9B%E9%81%94B
+
+
+---
+
+# 六神曲
+
+**一句话结论**：六神曲也叫神曲是一種號稱可以增进食欲（消食和胃）的中藥，由苦杏仁、赤小豆、面粉、麦麸混合後再加入青蒿、苍耳汁水发酵而成。該藥首次記載於药性论中。用量6-15g。
+
+- 出处：中文维基百科条目「六神曲」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中药
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4948212f2b.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E7%A5%9E%E6%9B%B2
+- 更新：2026-12-08
+
+## 细节
+
+六神曲也叫神曲是一種號稱可以增进食欲（消食和胃）的中藥，由苦杏仁、赤小豆、面粉、麦麸混合後再加入青蒿、苍耳汁水发酵而成。該藥首次記載於药性论中。用量6-15g。
+目前的中国标准是卫生部药品标准《中药成方制剂》第十九册第36页，标准编号：WS3－B－3555－98。古时制法具玄学色彩，要在阴历六月初六取六味代表青龙、白虎、朱雀、玄武、勾陈、螣蛇六神的中药制作。无论是现代还是古时，发酵都以生成黄白色或灰白色霉衣（“白衣上遍”）为目标，生成其他颜色则为杂菌污染、制作失败。现代发酵处于洁净可控环境，成功率因此有所提高（再也无须择日拜神），但专用于发酵的菌种仍然处于研究中。由于菌种不固定的原因，六神曲含真菌毒素的情况也可能发生，其中中国研究者在2023年发现十种六神曲里两种含黄曲霉毒素B1，最高达2.35 μg/kg（= 2.35 ppb），尚不属危险。之前也有研究者发现黄曲霉毒素G2、玉米赤霉烯酮和赫曲霉毒素A（此次未发现）。
+另有建曲，为本品基础上加紫苏、荆芥、防风、羌活、白术、木香、积实、青皮等四十多味制成，又名范志曲。消食化滞、发散风寒。用量6-15g。
+
+## 常见问答
+
+**Q：六神曲是什么？**
+
+A：六神曲也叫神曲是一種號稱可以增进食欲（消食和胃）的中藥，由苦杏仁、赤小豆、面粉、麦麸混合後再加入青蒿、苍耳汁水发酵而成。該藥首次記載於药性论中。用量6-15g。（本条依据中文维基百科「六神曲」条目整理，原文链接见出处。）
+
+**Q：六神曲有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：目前的中国标准是卫生部药品标准《中药成方制剂》第十九册第36页，标准编号：WS3－B－3555－98。古时制法具玄学色彩，要在阴历六月初六取六味代表青龙、白虎、朱雀、玄武、勾陈、螣蛇六神的中药制作。无论是现代还是古时，发酵都以生成黄白色或灰白色霉衣（“白衣上遍”）为目标，生成其他颜色则为杂菌污染、制作失败。现代发酵处于洁净可控环境，成功率因此有所提高（再也无 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E7%A5%9E%E6%9B%B2
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E7%A5%9E%E6%9B%B2
+
+
+---
+
+# 中藥港
+
+**一句话结论**：中藥港是香港民間對於1998年由當時香港行政長官董建華提出的發展香港為國際中醫藥中心構思的稱呼，這個名稱的靈感來源自當時新興的數碼港計劃。
+
+- 出处：中文维基百科条目「中藥港」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中药, 北區 (香港), 董建华, 香港公共衛生史, 香港已擱置建設
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-a462a9a1e8.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%97%A5%E6%B8%AF
+- 更新：2026-12-08
+
+## 细节
+
+中藥港是香港民間對於1998年由當時香港行政長官董建華提出的發展香港為國際中醫藥中心構思的稱呼，這個名稱的靈感來源自當時新興的數碼港計劃。
+民間有人提議政府以批地形式，於香港新界北區烏蛟騰建設一個綜合發展建築群（即類似今日的香港科學園及數碼港），以促進香港的中藥產業，不過該建議後來和董建華同時期提出的多個計劃，如水療度假中心、鮮花港、物流園區和新貨櫃碼頭等構思一樣，最後都是不了了之。
+2014年10月，新鴻基地產涉及賄賂前政務司長許仕仁的貪污案，法庭的供詞中指出當時行政長官董建華曾經主動接觸新鴻基地產研究建立中藥港可行性，新鴻基地產的管理層陳鉅源則被委派負責有關項目，經過兩年的研究後，最終結論是中藥港概念不可行。
+然而亦有意見認為，此提案對後來香港中醫的發展起到了十分重要的作用。儘管政府沒有對中醫投放大量的財力支持，但是這個提案已經讓香港人知道中醫的發展前途。香港的幾所大學，例如香港浸會大學、香港大學和香港中文大學等也相繼開辦了中醫課程，進一步促進了中醫地位的提升。
+
+## 常见问答
+
+**Q：中藥港是什么？**
+
+A：中藥港是香港民間對於1998年由當時香港行政長官董建華提出的發展香港為國際中醫藥中心構思的稱呼，這個名稱的靈感來源自當時新興的數碼港計劃。（本条依据中文维基百科「中藥港」条目整理，原文链接见出处。）
+
+**Q：中藥港有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：民間有人提議政府以批地形式，於香港新界北區烏蛟騰建設一個綜合發展建築群（即類似今日的香港科學園及數碼港），以促進香港的中藥產業，不過該建議後來和董建華同時期提出的多個計劃，如水療度假中心、鮮花港、物流園區和新貨櫃碼頭等構思一樣，最後都是不了了之。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%97%A5%E6%B8%AF
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%97%A5%E6%B8%AF
+
+
+---
+
+# 天王补心丹
+
+**一句话结论**：天王补心丹是中医药学传统方剂。同名方约有9首。
+
+- 出处：中文维基百科条目「天王补心丹」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中华人民共和国国家基本药物, 中药, 方劑, 經方
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-139b92477c.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E8%A1%A5%E5%BF%83%E4%B8%B9
+- 更新：2026-12-08
+
+## 细节
+
+天王补心丹是中医药学传统方剂。同名方约有9首。
+《校注妇人良方》卷六：人参（去芦）、玄参、丹参、茯苓、远志、桔梗各五钱，生地黄四两，当归酒浸、五味、天门冬、麦门冬去心、柏子仁、酸枣仁炒各一两。上为末，炼蜜为丸，如梧桐子大，用朱砂为衣。每服二三十丸，临卧竹叶煎汤送下。
+《摄生秘剖》：酸枣仁、柏子仁炒、当归身酒洗、天门冬去心、麦门冬去心各二两、生地黄酒洗，四两、人参去芦、丹参微炒、 玄参微炒、白茯苓去皮、五味子烘、远志去心，炒、桔梗各五钱。上药为末，炼蜜丸如梧子大，朱砂用三五钱为衣，空心白滚汤下三钱（9g），或圆眼汤俱佳。忌胡荽、大蒜、萝卜、鱼腥、烧酒。
+本方为滋补心阴的主要方剂。
+主治：阴虚血少，神志不安证。心悸失眠，虚烦神疲，梦遗健忘，手足心热，口舌生疮，舌红少苔，脉细而数。
+功用：滋阴养血，补心安神。
+
+## 常见问答
+
+**Q：天王补心丹是什么？**
+
+A：天王补心丹是中医药学传统方剂。同名方约有9首。（本条依据中文维基百科「天王补心丹」条目整理，原文链接见出处。）
+
+**Q：天王补心丹有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：《校注妇人良方》卷六：人参（去芦）、玄参、丹参、茯苓、远志、桔梗各五钱，生地黄四两，当归酒浸、五味、天门冬、麦门冬去心、柏子仁、酸枣仁炒各一两。上为末，炼蜜为丸，如梧桐子大，用朱砂为衣。每服二三十丸，临卧竹叶煎汤送下。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E8%A1%A5%E5%BF%83%E4%B8%B9
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A9%E7%8E%8B%E8%A1%A5%E5%BF%83%E4%B8%B9
+
+
+---
+
+# 冬凌草
+
+**一句话结论**：冬凌草又名冰凌草為药用植物，為唇形科香菜属碎米桠变种，多年生草本植物，阳性耐阴植物，略喜阴，抗寒性强；一般高30~130厘米，叶对生，叶片皱缩，呈带棱的卵圆形。8~10月开花，9~11月结果。因冬季植株叶片凝结成薄入蝉翼的冰晶片而得名。具有清热解毒，消炎止痛，活血功效。药用成分为挥发油和二萜类、冬凌夏草甲素、乙素、丙素、丁素、戊素、辛素以及α-香树脂醇。中药用以治疗咽喉肿痛、感冒、头痛、炎症。
+
+- 出处：中文维基百科条目「冬凌草」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中医学小作品, 中药, 全部小作品, 全部需要合併的條目頁面, 唇形科小作品
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed504efc27.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%86%AC%E5%87%8C%E8%8D%89
+- 更新：2026-12-08
+
+## 细节
+
+冬凌草又名冰凌草為药用植物，為唇形科香菜属碎米桠变种，多年生草本植物，阳性耐阴植物，略喜阴，抗寒性强；一般高30~130厘米，叶对生，叶片皱缩，呈带棱的卵圆形。8~10月开花，9~11月结果。因冬季植株叶片凝结成薄入蝉翼的冰晶片而得名。具有清热解毒，消炎止痛，活血功效。药用成分为挥发油和二萜类、冬凌夏草甲素、乙素、丙素、丁素、戊素、辛素以及α-香树脂醇。中药用以治疗咽喉肿痛、感冒、头痛、炎症。
+有部分中医院会采用以冬凌草为主要成分的药物配合消炎药治疗急慢性扁桃体炎。
+
+## 常见问答
+
+**Q：冬凌草是什么？**
+
+A：冬凌草又名冰凌草為药用植物，為唇形科香菜属碎米桠变种，多年生草本植物，阳性耐阴植物，略喜阴，抗寒性强；一般高30~130厘米，叶对生，叶片皱缩，呈带棱的卵圆形。8~10月开花，9~11月结果。因冬季植株叶片凝结成薄入蝉翼的冰晶片而得名。具有清热解毒，消炎止痛，活血功效。药用成分为挥发油和二萜类、冬凌夏草甲素、乙素、丙素、丁素、戊素、辛素以及α-香树脂醇。中药用以治疗咽喉肿痛、感冒、头痛、炎症。（本条依据中文维基百科「冬凌草」条目整理，原文链接见出处。）
+
+**Q：冬凌草有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：有部分中医院会采用以冬凌草为主要成分的药物配合消炎药治疗急慢性扁桃体炎。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%86%AC%E5%87%8C%E8%8D%89
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%86%AC%E5%87%8C%E8%8D%89
+
+
+---
+
+# 台灣百合
+
+**一句话结论**：台灣百合（学名：Lilium formosanum）為百合屬多年生的被子植物，為台灣特有的百合屬植物，因而以「福爾摩沙」作為種名，屬於四種台灣原生百合之一；另外有小葉台灣百合（Lilium formosanum var. microphyllum），為其小葉種的變種。
+
+- 出处：中文维基百科条目「台灣百合」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中药
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae4dcce6f5.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%90%88
+- 更新：2026-12-08
+
+## 细节
+
+台灣百合（学名：Lilium formosanum）為百合屬多年生的被子植物，為台灣特有的百合屬植物，因而以「福爾摩沙」作為種名，屬於四種台灣原生百合之一；另外有小葉台灣百合（Lilium formosanum var. microphyllum），為其小葉種的變種。
+台灣百合的花冠呈現六角形喇叭狀，葉子呈線狀披針形排列，莖細長直挺且少有分枝，鱗莖深植於土壤中，單株通常只開2朵或數朵的花朵，有的會開數十朵，少數也有多達百朵，生長高度從10公分到120公分都有。野生開花時間平均為4月到9月，而且隨著生長地不同花期也不一樣，大至上單朵花瓣可開放7到10天，當一大群百合花花群聚生長可長達1個月。因為適應性強，可生長在差異大的生態環境之特性，故在台灣分布極廣，南從屏東，北至東北角風景區沿海及各小島，如蘭嶼、綠島，地點從海岸邊到海拔3000多公尺的高山上都可發現到它們的蹤跡，為了適應其各地生長環境，具有多種不同差異的族群生長形態。
+近年來在台灣栽培極為盛行百合切花，逐漸成為台灣重要的新興花卉經濟作物之一。因為花型美好且芳香典雅，野生種近幾十年在過度摘採之下生長範圍銳減，野外多出現在人跡不易到達之處，例如海岸邊的懸崖峭壁。近年台灣興起野生保育的概念，民間以及政府單位都有栽植復育台灣百合的活動。
+
+## 常见问答
+
+**Q：台灣百合是什么？**
+
+A：台灣百合（学名：Lilium formosanum）為百合屬多年生的被子植物，為台灣特有的百合屬植物，因而以「福爾摩沙」作為種名，屬於四種台灣原生百合之一；另外有小葉台灣百合（Lilium formosanum var. microphyllum），為其小葉種的變種。（本条依据中文维基百科「台灣百合」条目整理，原文链接见出处。）
+
+**Q：台灣百合有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：台灣百合的花冠呈現六角形喇叭狀，葉子呈線狀披針形排列，莖細長直挺且少有分枝，鱗莖深植於土壤中，單株通常只開2朵或數朵的花朵，有的會開數十朵，少數也有多達百朵，生長高度從10公分到120公分都有。野生開花時間平均為4月到9月，而且隨著生長地不同花期也不一樣，大至上單朵花瓣可開放7到10天，當一大群百合花花群聚生長可長達1個月。因為適應性強，可生長在差異大的生態 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%90%88
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%90%88
+
+
+---
+
+# 固經丸
+
+**一句话结论**：固經丸屬於中醫方劑的經產劑，出自婦人大全良方，由6味中藥組成，是用以治療血熱崩漏的常用方劑。症狀常見經行不止，紫黑成塊，及崩中漏下。《醫方集解》將本方歸於足少陰厥陰藥。
+
+- 出处：中文维基百科条目「固經丸」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中药, 方劑, 經方
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-297b823a01.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%9B%BA%E7%B6%93%E4%B8%B8
+- 更新：2026-12-08
+
+## 细节
+
+固經丸屬於中醫方劑的經產劑，出自婦人大全良方，由6味中藥組成，是用以治療血熱崩漏的常用方劑。症狀常見經行不止，紫黑成塊，及崩中漏下。《醫方集解》將本方歸於足少陰厥陰藥。
+本方的組成包括黃芩、香附、黃柏、芍藥、樗皮、龜板 。酒為丸。
+依據傳統的中醫方義解釋：經多不止是因為陰虛不足以制包絡之火，紫黑成塊是火極似水，崩中漏下是由於虛而挾熱。故用黃芩清上焦之火。香附辛以散鬱。黃蘗瀉下焦之火。芍藥、龜板滋陰而養血，皆壯水以制陽光。樗皮濇以止脫。
+
+## 常见问答
+
+**Q：固經丸是什么？**
+
+A：固經丸屬於中醫方劑的經產劑，出自婦人大全良方，由6味中藥組成，是用以治療血熱崩漏的常用方劑。症狀常見經行不止，紫黑成塊，及崩中漏下。《醫方集解》將本方歸於足少陰厥陰藥。（本条依据中文维基百科「固經丸」条目整理，原文链接见出处。）
+
+**Q：固經丸有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：本方的組成包括黃芩、香附、黃柏、芍藥、樗皮、龜板 。酒為丸。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%BA%E7%B6%93%E4%B8%B8
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%BA%E7%B6%93%E4%B8%B8
+
+
+---
+
+# 九味羌活湯
+
+**一句话结论**：九味羌活湯，出自《此事難知》引用張元素所制方，又名為「羌活保元湯」，是解表劑中辛溫解表的常用方剂，有發汗袪濕、兼清裏熱的功效，可以主治傷寒傷風，及感冒四時不正之氣，溫病熱病。可见的症状有：憎寒壯熱，頭痛身痛，項痛脊強，嘔吐口渴，太陽無汗。本方共有9味药组成，分别是：羌活、防風、蒼朮、細辛、川芎、白芷、生地、黃芩、甘草。在《醫方集解》、《湯頭歌訣》、《時方歌括》中，皆依《壽世保元》（羌活保元湯），加生薑、葱白煎，以加強通陽解表的作用。
+
+- 出处：中文维基百科条目「九味羌活湯」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中药, 方劑, 經方, 解表劑
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-eda4dc087a.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E4%B9%9D%E5%91%B3%E7%BE%8C%E6%B4%BB%E6%B9%AF
+- 更新：2026-12-08
+
+## 细节
+
+九味羌活湯，出自《此事難知》引用張元素所制方，又名為「羌活保元湯」，是解表劑中辛溫解表的常用方剂，有發汗袪濕、兼清裏熱的功效，可以主治傷寒傷風，及感冒四時不正之氣，溫病熱病。可见的症状有：憎寒壯熱，頭痛身痛，項痛脊強，嘔吐口渴，太陽無汗。本方共有9味药组成，分别是：羌活、防風、蒼朮、細辛、川芎、白芷、生地、黃芩、甘草。在《醫方集解》、《湯頭歌訣》、《時方歌括》中，皆依《壽世保元》（羌活保元湯），加生薑、葱白煎，以加強通陽解表的作用。
+本方為解表通劑，足太陽例藥，乃是張元素有鑒於麻黃湯及桂枝湯治療傷寒傷風的禁律嚴謹，不能誤投，於是另立此法，用以代桂枝、麻黃、青龍等湯。雖然此九味藥合為一方，但原書方後強調，增損用之，明示後人以活法，隨證加減，不可執一。例如風證自汗者，去蒼朮，加白朮、黃耆。胸滿，去地黃，加枳殼、桔梗。喘加杏仁。夏加石膏、知母。汗下兼行，加大黃。
+
+## 常见问答
+
+**Q：九味羌活湯是什么？**
+
+A：九味羌活湯，出自《此事難知》引用張元素所制方，又名為「羌活保元湯」，是解表劑中辛溫解表的常用方剂，有發汗袪濕、兼清裏熱的功效，可以主治傷寒傷風，及感冒四時不正之氣，溫病熱病。可见的症状有：憎寒壯熱，頭痛身痛，項痛脊強，嘔吐口渴，太陽無汗。本方共有9味药组成，分别是：羌活、防風、蒼朮、細辛、川芎、白芷、生地、黃芩、甘草。在《醫方集解》、《湯頭歌訣》、《時方歌括》中，皆依《壽世保元》（羌活保元湯），加生薑、葱白煎，以加強通陽解表的作用。（本条依据中文维基百科「九味羌活湯」条目整理，原文链接见出处。）
+
+**Q：九味羌活湯有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：本方為解表通劑，足太陽例藥，乃是張元素有鑒於麻黃湯及桂枝湯治療傷寒傷風的禁律嚴謹，不能誤投，於是另立此法，用以代桂枝、麻黃、青龍等湯。雖然此九味藥合為一方，但原書方後強調，增損用之，明示後人以活法，隨證加減，不可執一。例如風證自汗者，去蒼朮，加白朮、黃耆。胸滿，去地黃，加枳殼、桔梗。喘加杏仁。夏加石膏、知母。汗下兼行，加大黃。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B9%9D%E5%91%B3%E7%BE%8C%E6%B4%BB%E6%B9%AF
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B9%9D%E5%91%B3%E7%BE%8C%E6%B4%BB%E6%B9%AF
+
+
+---
+
+# 八珍湯
+
+**一句话结论**：八珍湯是傳統中醫流傳下來的藥方，最早出現記載於1529年明朝時任南京太醫院院使（院長）薛己所著的《正體類要》（正骨科專書）。八珍湯是由四君子湯和四物湯組合而成，即人參、白朮、茯苓、甘草、當歸、熟地黃、芍藥及川芎，能夠補氣益血，主治氣血兩虛、面色蒼白或萎黃、頭昏眼花、四肢倦怠、氣短懶言、食慾減退、瘡瘍潰後久不收口、心悸怔忡、月經失調及崩漏不止等。廣泛用於各種慢性疾病、病後虛弱、貧血、手術後切口長期不癒合者；及功能性子宮出血及頑固性潰瘍等，
+
+- 出处：中文维基百科条目「八珍湯」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中医学小作品, 中药, 全部小作品, 太原市申報的國家級非物質文化遺產, 方劑
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-f938dbfc70.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%85%AB%E7%8F%8D%E6%B9%AF
+- 更新：2026-12-08
+
+## 细节
+
+八珍湯是傳統中醫流傳下來的藥方，最早出現記載於1529年明朝時任南京太醫院院使（院長）薛己所著的《正體類要》（正骨科專書）。八珍湯是由四君子湯和四物湯組合而成，即人參、白朮、茯苓、甘草、當歸、熟地黃、芍藥及川芎，能夠補氣益血，主治氣血兩虛、面色蒼白或萎黃、頭昏眼花、四肢倦怠、氣短懶言、食慾減退、瘡瘍潰後久不收口、心悸怔忡、月經失調及崩漏不止等。廣泛用於各種慢性疾病、病後虛弱、貧血、手術後切口長期不癒合者；及功能性子宮出血及頑固性潰瘍等，屬於氣血兩虛者。
+若在八珍湯中加入黃耆、肉桂即為十全大補湯。而若抽掉川芎，加入五味子、遠志和陳皮，便成為人參養榮湯。材料方面，一般來說只要使用合格的廠商生產的藥品便可以安全服用。但痛經女性使用此類補品時，應綜合現代生理醫學觀念考慮，例如因擔心荷爾蒙的作用，補腎藥物等則不建議混合在其中服用。
+
+## 常见问答
+
+**Q：八珍湯是什么？**
+
+A：八珍湯是傳統中醫流傳下來的藥方，最早出現記載於1529年明朝時任南京太醫院院使（院長）薛己所著的《正體類要》（正骨科專書）。八珍湯是由四君子湯和四物湯組合而成，即人參、白朮、茯苓、甘草、當歸、熟地黃、芍藥及川芎，能夠補氣益血，主治氣血兩虛、面色蒼白或萎黃、頭昏眼花、四肢倦怠、氣短懶言、食慾減退、瘡瘍潰後久不收口、心悸怔忡、月經失調及崩漏不止等。廣泛用於各種慢性疾病、病後虛弱、貧血、手術後切口長期不癒合者；及功能性子宮出血及頑固性潰瘍等，（本条依据中文维基百科「八珍湯」条目整理，原文链接见出处。）
+
+**Q：八珍湯有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：若在八珍湯中加入黃耆、肉桂即為十全大補湯。而若抽掉川芎，加入五味子、遠志和陳皮，便成為人參養榮湯。材料方面，一般來說只要使用合格的廠商生產的藥品便可以安全服用。但痛經女性使用此類補品時，應綜合現代生理醫學觀念考慮，例如因擔心荷爾蒙的作用，補腎藥物等則不建議混合在其中服用。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%AB%E7%8F%8D%E6%B9%AF
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%AB%E7%8F%8D%E6%B9%AF
+
+
+---
+
+# 三痺湯
+
+**一句话结论**：三痹湯屬於中醫方劑的治風劑，出自《成方切用》，由16味中藥組成，是用以治療風、寒、溼三痺兼有氣血虛的方劑，症狀可見氣血凝滯，手足拘攣，風、寒、濕三痺。《醫方集解》將本方歸於足三陰藥。
+
+- 出处：中文维基百科条目「三痺湯」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中药, 方劑, 經方
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d0e646203.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E7%97%BA%E6%B9%AF
+- 更新：2026-12-08
+
+## 细节
+
+三痹湯屬於中醫方劑的治風劑，出自《成方切用》，由16味中藥組成，是用以治療風、寒、溼三痺兼有氣血虛的方劑，症狀可見氣血凝滯，手足拘攣，風、寒、濕三痺。《醫方集解》將本方歸於足三陰藥。
+本方的組成包括黃耆、續斷、人參、茯苓、甘草、當歸、川芎、白芍、生地、杜仲、川牛膝、防風、秦艽、桂心、細辛、獨活、加生薑，大棗水煎服。
+依照中醫學傳統的方義解釋，本證是因氣血不足，受風、寒、濕之邪氣侵襲而成的痹病。故本方用參耆四物等補藥。內加防風、秦艽以勝風濕。桂心以勝寒。細辛、獨活以通腎氣。
+焦氏應用本方加減法，若上肢肩、肘、腕關節疼痛明顯，加片子薑黃、桂枝。若腰痛明顯，加補骨脂、續斷、胡桃肉。足踝、腳跟痛明顯，加澤蘭、生苡米，加重牛膝。月經前期或量過多，去川芎加川斷炭。
+
+## 常见问答
+
+**Q：三痺湯是什么？**
+
+A：三痹湯屬於中醫方劑的治風劑，出自《成方切用》，由16味中藥組成，是用以治療風、寒、溼三痺兼有氣血虛的方劑，症狀可見氣血凝滯，手足拘攣，風、寒、濕三痺。《醫方集解》將本方歸於足三陰藥。（本条依据中文维基百科「三痺湯」条目整理，原文链接见出处。）
+
+**Q：三痺湯有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：本方的組成包括黃耆、續斷、人參、茯苓、甘草、當歸、川芎、白芍、生地、杜仲、川牛膝、防風、秦艽、桂心、細辛、獨活、加生薑，大棗水煎服。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E7%97%BA%E6%B9%AF
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E7%97%BA%E6%B9%AF
+
+
+---
+
+# 栀子
+
+**一句话结论**：栀（zhī）子（zi）（學名：Gardenia jasminoides），又名木丹、鲜支、卮（zhī）子、越桃、白蟾花､ 林兰､ 水横枝、栀子花、支子花、枝子花、山栀花、黄鸡子、黄荑子、黄栀子、黄栀、黄栀花、山黄栀、玉荷花、白嬋花、玉堂春，属茜草科栀子属常綠植物。
+
+- 出处：中文维基百科条目「栀子」中药
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：1761年描述的植物, 中药, 亞洲植物, 佛教植物
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-30990fb498.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E6%A0%80%E5%AD%90
+- 更新：2026-12-08
+
+## 细节
+
+栀（zhī）子（zi）（學名：Gardenia jasminoides），又名木丹、鲜支、卮（zhī）子、越桃、白蟾花､ 林兰､ 水横枝、栀子花、支子花、枝子花、山栀花、黄鸡子、黄荑子、黄栀子、黄栀、黄栀花、山黄栀、玉荷花、白嬋花、玉堂春，属茜草科栀子属常綠植物。
+因梔子的花香清雅甜美，故為中國典型香花植物之一。常與梅、百合、菊、連香樹、茉莉花、水仙合稱為「七香」。中國兩漢時期，種植梔子花，多為染物之用，為珍貴的經濟作物之一。栀子有单瓣和重瓣品种，其枝叶繁茂，叶色四季常绿，为重要的庭院观赏植物。重瓣品種大多不結果，在臺灣俗稱玉堂春。
+
+## 常见问答
+
+**Q：栀子是什么？**
+
+A：栀（zhī）子（zi）（學名：Gardenia jasminoides），又名木丹、鲜支、卮（zhī）子、越桃、白蟾花､ 林兰､ 水横枝、栀子花、支子花、枝子花、山栀花、黄鸡子、黄荑子、黄栀子、黄栀、黄栀花、山黄栀、玉荷花、白嬋花、玉堂春，属茜草科栀子属常綠植物。（本条依据中文维基百科「栀子」条目整理，原文链接见出处。）
+
+**Q：栀子有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：因梔子的花香清雅甜美，故為中國典型香花植物之一。常與梅、百合、菊、連香樹、茉莉花、水仙合稱為「七香」。中國兩漢時期，種植梔子花，多為染物之用，為珍貴的經濟作物之一。栀子有单瓣和重瓣品种，其枝叶繁茂，叶色四季常绿，为重要的庭院观赏植物。重瓣品種大多不結果，在臺灣俗稱玉堂春。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A0%80%E5%AD%90
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A0%80%E5%AD%90
+
+
+---
+
+# 黄河夺淮
+
+**一句话结论**：黄河夺淮指的是黃河在南宋建炎二年（1128年）至清咸豐五年（1855年）間以淮河的河道作出海口的黄河改道历史。
+
+- 出处：中文维基百科条目「黄河夺淮」金朝
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：中国水灾, 元朝灾难, 明朝水利, 江苏水利, 江蘇歷史, 河南地理史, 金朝
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d4a13d906.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3%E5%A4%BA%E6%B7%AE
+- 更新：2026-12-08
+
+## 细节
+
+黄河夺淮指的是黃河在南宋建炎二年（1128年）至清咸豐五年（1855年）間以淮河的河道作出海口的黄河改道历史。
+北宋之前，黃河與淮河大抵相安無事。雖自西汉以来，淮河多为黃河所侵，“多在泗（州）、凤（阳）以上”，“颍（上）、亳（县）、怀远之间”，但黃河少有入淮之事。
+北宋末年，金兵南侵，東京留守杜充，決黃河，自泗入淮，以阻金兵。南宋控制黃河奪得黃河的水源。紹定五年（金天興元年、1232年），蒙古軍取金國睢州，圍歸德府。蒙古大軍在今商丘縣西北決河，河水奪濉水入泗。稍後蒙古軍又在今開封市北決河，河水奪渦水入淮。元世祖至元二十三年（1286年），黃河在開封、祥符、陳留、杞、太康、通許、鄢陵、扶溝、洧川、尉氏、陽武、延津、中牟、原武、睢州等縣15處決口，河水共侵奪穎、泗、渦、淮四條河流的河道入海。“每淮水盛时，西风激浪，白波如山，淮扬数百里中，公私惶惶，莫敢安枕者，数百年矣”，明隆慶年間（16世紀七〇年代），潘季馴治河，黃河方固定於明清河道達三百年。破釜塘、白水塘、富陵湖、泥墩湖、万家湖等陂塘和小湖连接成洪泽湖。淮河长期不再有入海口，改在三江營匯入長江。
+清朝咸豐五年（1855年），黃河再度在河南銅瓦廂決口改道，此後黃河大致以山東济水（古代山东大清河乃济水，并非今天大清河）河道為入海口至今。
+在此前和此後，統治者也以扒開堤岸的方式迫使黃河改道，但都不稱為黄河夺淮。
+
+## 常见问答
+
+**Q：黄河夺淮是什么？**
+
+A：黄河夺淮指的是黃河在南宋建炎二年（1128年）至清咸豐五年（1855年）間以淮河的河道作出海口的黄河改道历史。（本条依据中文维基百科「黄河夺淮」条目整理，原文链接见出处。）
+
+**Q：黄河夺淮有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：北宋之前，黃河與淮河大抵相安無事。雖自西汉以来，淮河多为黃河所侵，“多在泗（州）、凤（阳）以上”，“颍（上）、亳（县）、怀远之间”，但黃河少有入淮之事。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3%E5%A4%BA%E6%B7%AE
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3%E5%A4%BA%E6%B7%AE
+
+
+---
+
+# 曷懒甸
+
+**一句话结论**：曷懒甸位于今天朝鲜咸镜南道咸兴市一带。是满族人祖先居住地之一。是10世纪开始存在于东北亚的古地名，金朝及金后的东夏国时期被称为曷懶路，为没有编入辽国国籍的生女真人的故地，
+
+- 出处：中文维基百科条目「曷懒甸」金朝
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：金朝, 金朝行政区划
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-46692be627.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E6%9B%B7%E6%87%92%E7%94%B8
+- 更新：2026-12-08
+
+## 细节
+
+曷懒甸位于今天朝鲜咸镜南道咸兴市一带。是满族人祖先居住地之一。是10世纪开始存在于东北亚的古地名，金朝及金后的东夏国时期被称为曷懶路，为没有编入辽国国籍的生女真人的故地，
+从1019年，第3次契丹（辽）侵入高丽后作为进攻和控制朝鲜半岛的军事重镇理应被辽国控制，起附近存在众多的女真部落，南部与高丽国为临近。“遣石适欢以星显(今布尔哈通河)、统门(今图们江)之兵往至乙离骨岭，益募兵趋活涅水(今朝鲜洪原附近)，徇地曷懒甸，收叛亡七城。”完颜部统一了女真后，迅速与曷懒甸一带的生女真达成联盟，高丽国“恐近于己而不利也，使人邀止之。”并进而引发了女真和高丽争夺曷懒甸的战争。
+
+## 常见问答
+
+**Q：曷懒甸是什么？**
+
+A：曷懒甸位于今天朝鲜咸镜南道咸兴市一带。是满族人祖先居住地之一。是10世纪开始存在于东北亚的古地名，金朝及金后的东夏国时期被称为曷懶路，为没有编入辽国国籍的生女真人的故地，（本条依据中文维基百科「曷懒甸」条目整理，原文链接见出处。）
+
+**Q：曷懒甸有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：从1019年，第3次契丹（辽）侵入高丽后作为进攻和控制朝鲜半岛的军事重镇理应被辽国控制，起附近存在众多的女真部落，南部与高丽国为临近。“遣石适欢以星显(今布尔哈通河)、统门(今图们江)之兵往至乙离骨岭，益募兵趋活涅水(今朝鲜洪原附近)，徇地曷懒甸，收叛亡七城。”完颜部统一了女真后，迅速与曷懒甸一带的生女真达成联盟，高丽国“恐近于己而不利也，使人邀止之。”并进 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9B%B7%E6%87%92%E7%94%B8
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9B%B7%E6%87%92%E7%94%B8
+
+
+---
+
+# 常绿植物
+
+**一句话结论**：常绿植物在植物学中指的是一种全年保持叶片的植物，叶子可以在枝干上存在12个月或更多时间。与此相对的是落叶植物，落叶植物在一年中有一段时间叶片将完全脱落，枝干将变得光秃秃的没有叶子。
+
+- 出处：中文维基百科条目「常绿植物」植物
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：植物, 植物學
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ba7a1fdec.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%B8%B8%E7%BB%BF%E6%A4%8D%E7%89%A9
+- 更新：2026-12-08
+
+## 细节
+
+常绿植物在植物学中指的是一种全年保持叶片的植物，叶子可以在枝干上存在12个月或更多时间。与此相对的是落叶植物，落叶植物在一年中有一段时间叶片将完全脱落，枝干将变得光秃秃的没有叶子。
+常绿植物的叶子只能存在一年多一点时间（老的叶子脱落不久以后，新的叶子就会长出），刺果松（Pinus longaeva）的葉子最长存在时间大约是40年。然而，很少有物种可以保持叶子存在超过5年的。
+在热带地区，大多数雨林植物都是常绿的，随着叶片年龄增长和秋天的到来，一整年它们都在逐渐替换叶片，而生长在季节性干燥气候的物种既可能是常绿的也可能是落叶的。大多数温带气候下的植物也是常绿植物。但在寒冷气候下，几乎没有常绿植物，松柏科植物在这里占据了统治地位，这是因为拥有阔叶的常绿植物没有一个可以忍受-25℃低温的。
+
+## 常见问答
+
+**Q：常绿植物是什么？**
+
+A：常绿植物在植物学中指的是一种全年保持叶片的植物，叶子可以在枝干上存在12个月或更多时间。与此相对的是落叶植物，落叶植物在一年中有一段时间叶片将完全脱落，枝干将变得光秃秃的没有叶子。（本条依据中文维基百科「常绿植物」条目整理，原文链接见出处。）
+
+**Q：常绿植物有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：常绿植物的叶子只能存在一年多一点时间（老的叶子脱落不久以后，新的叶子就会长出），刺果松（Pinus longaeva）的葉子最长存在时间大约是40年。然而，很少有物种可以保持叶子存在超过5年的。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B8%B8%E7%BB%BF%E6%A4%8D%E7%89%A9
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B8%B8%E7%BB%BF%E6%A4%8D%E7%89%A9
+
+
+---
+
+# 原生演替
+
+**一句话结论**：原生演替（或初生演替、初級演替，英語：primary succession）是极端的干扰發生過後演替的初始步骤，通常发生在没有植被和其他生物的环境中。因为熔岩流或冰川消退等極端干擾破坏了营养环境，原生演替的環境往往缺乏土壤。
+
+- 出处：中文维基百科条目「原生演替」植物
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：植物, 演替, 生态学术语
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-e73189f534.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%8E%9F%E7%94%9F%E6%BC%94%E6%9B%BF
+- 更新：2026-12-08
+
+## 细节
+
+原生演替（或初生演替、初級演替，英語：primary succession）是极端的干扰發生過後演替的初始步骤，通常发生在没有植被和其他生物的环境中。因为熔岩流或冰川消退等極端干擾破坏了营养环境，原生演替的環境往往缺乏土壤。
+相反，次生演替发生在干扰發生前先前支持植被的基质上。洪水、飓风、龙卷风和火灾等较小的干扰仅破坏当地植被生命，而留下了土壤养分，供演替中間過程的群落物种利用時，就会发生次生演替。
+
+## 常见问答
+
+**Q：原生演替是什么？**
+
+A：原生演替（或初生演替、初級演替，英語：primary succession）是极端的干扰發生過後演替的初始步骤，通常发生在没有植被和其他生物的环境中。因为熔岩流或冰川消退等極端干擾破坏了营养环境，原生演替的環境往往缺乏土壤。（本条依据中文维基百科「原生演替」条目整理，原文链接见出处。）
+
+**Q：原生演替有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：相反，次生演替发生在干扰發生前先前支持植被的基质上。洪水、飓风、龙卷风和火灾等较小的干扰仅破坏当地植被生命，而留下了土壤养分，供演替中間過程的群落物种利用時，就会发生次生演替。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8E%9F%E7%94%9F%E6%BC%94%E6%9B%BF
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8E%9F%E7%94%9F%E6%BC%94%E6%9B%BF
+
+
+---
+
+# 煌斑岩
+
+**一句话结论**：煌斑岩为一种浅成岩，通常颜色较深，含有由暗色矿物组成的斑晶，在肉眼观察时，其标本闪闪发光，因此而得名。其组成成分多为长石和与斑晶相同的暗色矿物，尤其是云母。按其成分可分为：
+
+- 出处：中文维基百科条目「煌斑岩」矿物
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：浅成岩, 火成岩, 矿物
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-07015c2000.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E7%85%8C%E6%96%91%E5%B2%A9
+- 更新：2026-12-08
+
+## 细节
+
+煌斑岩为一种浅成岩，通常颜色较深，含有由暗色矿物组成的斑晶，在肉眼观察时，其标本闪闪发光，因此而得名。其组成成分多为长石和与斑晶相同的暗色矿物，尤其是云母。按其成分可分为：
+云母煌斑岩，最为常见，黑色或灰黑色，风化后转为褐黄色，斑晶主要是黑云母；
+闪辉煌斑岩，黑色、黑绿色或绿色，斑晶主要是角闪石和透辉石，有时有橄榄石和黑云母；
+碱性煌斑岩，矿物成分复杂，硅质含量低，斑晶主要是碱性辉石或碱性角闪石；
+
+## 常见问答
+
+**Q：煌斑岩是什么？**
+
+A：煌斑岩为一种浅成岩，通常颜色较深，含有由暗色矿物组成的斑晶，在肉眼观察时，其标本闪闪发光，因此而得名。其组成成分多为长石和与斑晶相同的暗色矿物，尤其是云母。按其成分可分为：（本条依据中文维基百科「煌斑岩」条目整理，原文链接见出处。）
+
+**Q：煌斑岩有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：云母煌斑岩，最为常见，黑色或灰黑色，风化后转为褐黄色，斑晶主要是黑云母； 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%85%8C%E6%96%91%E5%B2%A9
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%85%8C%E6%96%91%E5%B2%A9
+
+
+---
+
+# 受天百祿
+
+**一句话结论**：受天百祿，是全球最大的綠寶石原生礦石。淨重536公斤、長125厘米、寬78厘米、高55厘米，嵌于黑色雲母石中，現放置在香港君悅酒店。
+
+- 出处：中文维基百科条目「受天百祿」矿物
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：矿物, 馬達加斯加
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c1bd57e0d.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%8F%97%E5%A4%A9%E7%99%BE%E7%A5%BF
+- 更新：2026-12-08
+
+## 细节
+
+受天百祿，是全球最大的綠寶石原生礦石。淨重536公斤、長125厘米、寬78厘米、高55厘米，嵌于黑色雲母石中，現放置在香港君悅酒店。
+馬達加斯加籍華裔畫家陳錫波、法國註冊公司「ORGACO」和馬達加斯加共和國分別聲稱擁有「受天百祿」的擁有權，在法屬留尼旺島的判決中，「受天百祿」判定為ORGACO所有，但馬達加斯加政府不承認判決。待「受天百祿」運抵香港後，馬達加斯加政府在香港各大主要報章刊登聲明，並召開記者會，要求香港政府和警方將「受天百祿」扣押。
+
+## 常见问答
+
+**Q：受天百祿是什么？**
+
+A：受天百祿，是全球最大的綠寶石原生礦石。淨重536公斤、長125厘米、寬78厘米、高55厘米，嵌于黑色雲母石中，現放置在香港君悅酒店。（本条依据中文维基百科「受天百祿」条目整理，原文链接见出处。）
+
+**Q：受天百祿有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：馬達加斯加籍華裔畫家陳錫波、法國註冊公司「ORGACO」和馬達加斯加共和國分別聲稱擁有「受天百祿」的擁有權，在法屬留尼旺島的判決中，「受天百祿」判定為ORGACO所有，但馬達加斯加政府不承認判決。待「受天百祿」運抵香港後，馬達加斯加政府在香港各大主要報章刊登聲明，並召開記者會，要求香港政府和警方將「受天百祿」扣押。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%97%E5%A4%A9%E7%99%BE%E7%A5%BF
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%97%E5%A4%A9%E7%99%BE%E7%A5%BF
+
+
+---
+
+# 荆扬之争
+
+**一句话结论**：荆扬之争是东晋、南朝时荊州地方當局和位於揚州建康的中央政府之間發生的衝突。
+
+- 出处：中文维基百科条目「荆扬之争」东晋
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：东晋, 南朝
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fa10c3a2c.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E8%8D%86%E6%89%AC%E4%B9%8B%E4%BA%89
+- 更新：2026-12-08
+
+## 细节
+
+荆扬之争是东晋、南朝时荊州地方當局和位於揚州建康的中央政府之間發生的衝突。
+东晋、南朝時為了對抗北方的政權，在荆州一带佈置大量軍事力量，而鎮守荊州的軍事長官一旦兵多，就有挑戰中央政府的野心，甚至順著長江東下攻打首都建康。王敦、桓玄、刘义宣等人就是如此。
+刘裕建立南朝宋後，為了削弱荆州方面的實力，於永初三年（422年）在荆州南部設立湘州。宋文帝元嘉二十六年（449年），又在荆州北部設立雍州。宋孝武帝时，又在荆州东部及南部設立郢州。在一系列分割下，荆州地位被雍州取代。萧齐时，雍州地位已在荆州之上。
+
+## 常见问答
+
+**Q：荆扬之争是什么？**
+
+A：荆扬之争是东晋、南朝时荊州地方當局和位於揚州建康的中央政府之間發生的衝突。（本条依据中文维基百科「荆扬之争」条目整理，原文链接见出处。）
+
+**Q：荆扬之争有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：东晋、南朝時為了對抗北方的政權，在荆州一带佈置大量軍事力量，而鎮守荊州的軍事長官一旦兵多，就有挑戰中央政府的野心，甚至順著長江東下攻打首都建康。王敦、桓玄、刘义宣等人就是如此。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8D%86%E6%89%AC%E4%B9%8B%E4%BA%89
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8D%86%E6%89%AC%E4%B9%8B%E4%BA%89
+
+
+---
+
+# 回青
+
+**一句话结论**：回青（亦稱回回青，別名佛頭青），是一種產自西域的藍色鈷料礦物，亦有文獻記載其來源包括雲南。此顏料主要用於瓷器燒製時呈現青花色澤，因明朝時通過朝貢貿易從西域引進原料，故得名「回青」。據《江西大志·陶書》記載：「陶用回青，本外國貢也。嘉靖中御燒御器，奏發工部，行江西布政司貯庫時給之，每杠重百斤」。明代政府對回青實行嚴格管制，僅限官窯使用，其來源主要透過陸路朝貢貿易取得，據《大明會典》所載，嘉靖三十三年吐魯番使臣曾進貢回青三百三十一斤八兩。
+
+- 出处：中文维基百科条目「回青」颜料
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：明朝瓷器工艺, 颜料
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ca8f2a00f.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9E%E9%9D%92
+- 更新：2026-12-08
+
+## 细节
+
+回青（亦稱回回青，別名佛頭青），是一種產自西域的藍色鈷料礦物，亦有文獻記載其來源包括雲南。此顏料主要用於瓷器燒製時呈現青花色澤，因明朝時通過朝貢貿易從西域引進原料，故得名「回青」。據《江西大志·陶書》記載：「陶用回青，本外國貢也。嘉靖中御燒御器，奏發工部，行江西布政司貯庫時給之，每杠重百斤」。明代政府對回青實行嚴格管制，僅限官窯使用，其來源主要透過陸路朝貢貿易取得，據《大明會典》所載，嘉靖三十三年吐魯番使臣曾進貢回青三百三十一斤八兩。
+在工藝應用上，回青需與國產石子青混合使用，方能達到理想呈色。據《江西省大志》記載：「回青淳，則色散而不收；石青加多，則色沉而不亮。每兩加石青一钱，謂之上青；四六分加，謂之中青」。根據兩種青料比例不同，可分為上青、中青、下青三類，其中上青因回青比例最高，呈色最為濃豔，又稱「佛頭青」，多運用於官窯青花瓷的混水技法。回青料單獨使用時會產生色澤暈散缺陷，而與石子青混合後可解決此問題，燒製出的青花呈現濃翠艷麗、藍中泛紫的獨特色調，此種呈色與使用蘇麻離青形成鐵鏽斑的特徵迥異，亦較霽藍釉色淺淡。回青料主要盛行於明代嘉靖、隆慶及萬曆三朝的官窯青花瓷，直至萬曆中期因原料枯竭而逐漸被浙料取代。
+
+## 常见问答
+
+**Q：回青是什么？**
+
+A：回青（亦稱回回青，別名佛頭青），是一種產自西域的藍色鈷料礦物，亦有文獻記載其來源包括雲南。此顏料主要用於瓷器燒製時呈現青花色澤，因明朝時通過朝貢貿易從西域引進原料，故得名「回青」。據《江西大志·陶書》記載：「陶用回青，本外國貢也。嘉靖中御燒御器，奏發工部，行江西布政司貯庫時給之，每杠重百斤」。明代政府對回青實行嚴格管制，僅限官窯使用，其來源主要透過陸路朝貢貿易取得，據《大明會典》所載，嘉靖三十三年吐魯番使臣曾進貢回青三百三十一斤八兩。（本条依据中文维基百科「回青」条目整理，原文链接见出处。）
+
+**Q：回青有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：在工藝應用上，回青需與國產石子青混合使用，方能達到理想呈色。據《江西省大志》記載：「回青淳，則色散而不收；石青加多，則色沉而不亮。每兩加石青一钱，謂之上青；四六分加，謂之中青」。根據兩種青料比例不同，可分為上青、中青、下青三類，其中上青因回青比例最高，呈色最為濃豔，又稱「佛頭青」，多運用於官窯青花瓷的混水技法。回青料單獨使用時會產生色澤暈散缺陷，而與石子青混 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%9E%E9%9D%92
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9E%E9%9D%92
+
+
+---
+
+# 丙烯酸颜料
+
+**一句话结论**：丙烯酸颜料（英语：Acrylic paint）又稱為塑膠彩或壓克力顏料，为颜料粉调和丙烯酸树脂聚化乳胶制成。
+
+- 出处：中文维基百科条目「丙烯酸颜料」颜料
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：1964年面世, 颜料
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-4322a5fd97.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E4%B8%99%E7%83%AF%E9%85%B8%E9%A2%9C%E6%96%99
+- 更新：2026-12-08
+
+## 细节
+
+丙烯酸颜料（英语：Acrylic paint）又稱為塑膠彩或壓克力顏料，为颜料粉调和丙烯酸树脂聚化乳胶制成。
+丙烯酸颜料可以用水或稀释剂稀释，但在乾後可溶性会迅速降低，不再溶於水，且不易褪色。由於持久性較好，丙烯酸颜料常用于制作自画像。
+另外，丙烯酸顏料也是大多數人學習油畫前的替代品，因為兩者的成品及技法有不少類似之處。
+丙烯酸颜料繪畫技法又可分為類似水彩畫的透明技法以及類似油畫的不透明技法兩種運用。在壓克力顏料中加入清水，則可讓顏料呈現透明似水彩的狀態。若只調和微量的水分或者不加入水分，顏料則不透明，可厚實堆疊出類似油畫的效果。在顏料的變化上，也有加入增厚劑或增光劑，提升顏料的光澤度及透明度。
+
+## 常见问答
+
+**Q：丙烯酸颜料是什么？**
+
+A：丙烯酸颜料（英语：Acrylic paint）又稱為塑膠彩或壓克力顏料，为颜料粉调和丙烯酸树脂聚化乳胶制成。（本条依据中文维基百科「丙烯酸颜料」条目整理，原文链接见出处。）
+
+**Q：丙烯酸颜料有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：丙烯酸颜料可以用水或稀释剂稀释，但在乾後可溶性会迅速降低，不再溶於水，且不易褪色。由於持久性較好，丙烯酸颜料常用于制作自画像。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%99%E7%83%AF%E9%85%B8%E9%A2%9C%E6%96%99
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%99%E7%83%AF%E9%85%B8%E9%A2%9C%E6%96%99
+
+
+---
+
+# 苏麻离青
+
+**一句话结论**：蘇麻離青（又稱蘇泥麻青、蘇勃泥青、蘇泥勃青等，簡稱「蘇料」），是一種產自中東地區的天然玻璃質類晶體礦物青料，含有砷、钴、鐵、錳等元素，其特點是鐵含量高、錳含量低，屬於「高鐵低錳」型钴料。這種青料因含錳量低，減少了青色中的紫、紅色調，在適當火候下能呈現寶石藍般的鮮艷色澤；同時，因含鐵量高，青花呈色青翠濃艷，濃處常凝聚呈銀黑色結晶斑（俗稱「鐵鏽斑」），用手撫摸有凹凸不平感。蘇麻離青自元代中後期傳入中國，主要用於景德鎮燒製的青花瓷，並在明永樂
+
+- 出处：中文维基百科条目「苏麻离青」颜料
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：元朝瓷器工艺, 明朝瓷器工艺, 颜料
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-efdfd96579.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E8%8B%8F%E9%BA%BB%E7%A6%BB%E9%9D%92
+- 更新：2026-12-08
+
+## 细节
+
+蘇麻離青（又稱蘇泥麻青、蘇勃泥青、蘇泥勃青等，簡稱「蘇料」），是一種產自中東地區的天然玻璃質類晶體礦物青料，含有砷、钴、鐵、錳等元素，其特點是鐵含量高、錳含量低，屬於「高鐵低錳」型钴料。這種青料因含錳量低，減少了青色中的紫、紅色調，在適當火候下能呈現寶石藍般的鮮艷色澤；同時，因含鐵量高，青花呈色青翠濃艷，濃處常凝聚呈銀黑色結晶斑（俗稱「鐵鏽斑」），用手撫摸有凹凸不平感。蘇麻離青自元代中後期傳入中國，主要用於景德鎮燒製的青花瓷，並在明永樂、宣德時期達到鼎盛，其獨特的暈散現象和鐵鏽斑成為元明早期青花瓷的重要鑑別特徵。
+蘇麻離青的名稱最早見於明代萬曆年間王世懋《窺天外乘》和黃一正《事物紺珠》的記載，其名稱來源有多種說法，一說為波斯語「sulimane」（钴料）或「samawi」（藍色）的音譯，另一說認為與鄭和下西洋從東南亞或伊斯蘭地區引進有關。其確切產地尚存爭議，可能位於今伊拉克薩馬拉地區或伊朗德黑蘭以南的格哈默沙村。
+蘇麻離青的運用使得元明青花瓷呈現濃艷暈散、水墨氤氳的藝術效果，尤以永宣青花被譽為「開一代未有之奇」。然而，因其暈散特性，人物畫面部細節常模糊不清，故早期青花瓷極少繪製清晰人物。明成化後，蘇麻離青逐漸被國產平等青取代，但其藝術風格對後世青花瓷影響深遠，清代雍正、乾隆時期曾以浙料模仿其鐵鏽斑效果。
+蘇麻離青的傳入與海上絲綢貿易密切相關，是古代中國與西亞文化交流的重要物證。目前，使用蘇麻離青的元明青花瓷珍品主要藏於土耳其托普卡帕宮、伊朗謝赫薩菲·丁聖殿與哈內加建築群、中國南京市博物館等地。
+
+## 常见问答
+
+**Q：苏麻离青是什么？**
+
+A：蘇麻離青（又稱蘇泥麻青、蘇勃泥青、蘇泥勃青等，簡稱「蘇料」），是一種產自中東地區的天然玻璃質類晶體礦物青料，含有砷、钴、鐵、錳等元素，其特點是鐵含量高、錳含量低，屬於「高鐵低錳」型钴料。這種青料因含錳量低，減少了青色中的紫、紅色調，在適當火候下能呈現寶石藍般的鮮艷色澤；同時，因含鐵量高，青花呈色青翠濃艷，濃處常凝聚呈銀黑色結晶斑（俗稱「鐵鏽斑」），用手撫摸有凹凸不平感。蘇麻離青自元代中後期傳入中國，主要用於景德鎮燒製的青花瓷，並在明永樂（本条依据中文维基百科「苏麻离青」条目整理，原文链接见出处。）
+
+**Q：苏麻离青有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：蘇麻離青的名稱最早見於明代萬曆年間王世懋《窺天外乘》和黃一正《事物紺珠》的記載，其名稱來源有多種說法，一說為波斯語「sulimane」（钴料）或「samawi」（藍色）的音譯，另一說認為與鄭和下西洋從東南亞或伊斯蘭地區引進有關。其確切產地尚存爭議，可能位於今伊拉克薩馬拉地區或伊朗德黑蘭以南的格哈默沙村。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8B%8F%E9%BA%BB%E7%A6%BB%E9%9D%92
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8B%8F%E9%BA%BB%E7%A6%BB%E9%9D%92
+
+
+---
+
+# 二次互反律
+
+**一句话结论**：在数论中，特别是在同余理论里，二次互反律（Law of Quadratic Reciprocity）是一个用于判别二次剩余，即二次同余方程x2≡p(modq)之整数解的存在性的定律。二次互反律揭示了方程x2≡p(modq) 可解和 x2≡q(modp)可解的简单关系。运用二次互反律可以将模数较大的二次剩余判别问题转为模数较小的判别问题，并最后归结为较少的几个情况，从而在实际上解决了二次剩余的判别问题。然而，二次互反律只能提供二次剩余的存
+
+- 出处：中文维基百科条目「二次互反律」数论
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：二次剩余, 代數數論, 同余, 数论
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-bba40ed2c1.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%AC%A1%E4%BA%92%E5%8F%8D%E5%BE%8B
+- 更新：2026-12-08
+
+## 细节
+
+在数论中，特别是在同余理论里，二次互反律（Law of Quadratic Reciprocity）是一个用于判别二次剩余，即二次同余方程x2≡p(modq)之整数解的存在性的定律。二次互反律揭示了方程x2≡p(modq) 可解和 x2≡q(modp)可解的简单关系。运用二次互反律可以将模数较大的二次剩余判别问题转为模数较小的判别问题，并最后归结为较少的几个情况，从而在实际上解决了二次剩余的判别问题。然而，二次互反律只能提供二次剩余的存在性，对于二次同余方程的具体求解并没有实际帮助。
+二次互反律常用勒让德符号表述：对于两个奇素数 p 和 q，
+(pq)⋅(qp)=(−1)(p−1)(q−1)4
+其中(pq)是勒让德符号。但是对于更一般的雅可比符号和希尔伯特符号也有对应的二次互反律。
+欧拉和勒让德都曾经提出过二次互反律的猜想。但第一个严格的证明是由高斯在1796年作出的，随后他又发现了另外七个不同的证明。在《算数研究》一书和相关论文中，高斯将其称为“基石”：
+这个定理肯定属于最优雅的基本定理。(Art. 151)
+
+## 常见问答
+
+**Q：二次互反律是什么？**
+
+A：在数论中，特别是在同余理论里，二次互反律（Law of Quadratic Reciprocity）是一个用于判别二次剩余，即二次同余方程x2≡p(modq)之整数解的存在性的定律。二次互反律揭示了方程x2≡p(modq) 可解和 x2≡q(modp)可解的简单关系。运用二次互反律可以将模数较大的二次剩余判别问题转为模数较小的判别问题，并最后归结为较少的几个情况，从而在实际上解决了二次剩余的判别问题。然而，二次互反律只能提供二次剩余的存（本条依据中文维基百科「二次互反律」条目整理，原文链接见出处。）
+
+**Q：二次互反律有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：二次互反律常用勒让德符号表述：对于两个奇素数 p 和 q， 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%AC%A1%E4%BA%92%E5%8F%8D%E5%BE%8B
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%AC%A1%E4%BA%92%E5%8F%8D%E5%BE%8B
+
+
+---
+
+# 公因數
+
+**一句话结论**：在数学中，公因数显示着若干个整数之间的数论关系。如果一个数同时是几个数的约数，称这个数为它们的「公因数」；公约数中最大一个的称为最大公因数。
+
+- 出处：中文维基百科条目「公因數」数论
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：数论
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5630c2defe.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%85%AC%E5%9B%A0%E6%95%B8
+- 更新：2026-12-08
+
+## 细节
+
+在数学中，公因数显示着若干个整数之间的数论关系。如果一个数同时是几个数的约数，称这个数为它们的「公因数」；公约数中最大一个的称为最大公因数。
+在数学分析的叙述中，如果n和d都是整数而且存在某个整数c，使得n = cd，就说d是n的一个因数，或说n是d的一个倍数，记作d|n（读作d整除n）。如果d|a且d|b我们就称d是a和b的一个公因数。对每一对整数都有一个公因数d，形如d = ax+by，其中x和y都是整数，并且a和b的每一个公因数都能整除这个d。d的绝对值叫做最大公因数，记为gcd⁡(a,b)。
+
+## 常见问答
+
+**Q：公因數是什么？**
+
+A：在数学中，公因数显示着若干个整数之间的数论关系。如果一个数同时是几个数的约数，称这个数为它们的「公因数」；公约数中最大一个的称为最大公因数。（本条依据中文维基百科「公因數」条目整理，原文链接见出处。）
+
+**Q：公因數有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：在数学分析的叙述中，如果n和d都是整数而且存在某个整数c，使得n = cd，就说d是n的一个因数，或说n是d的一个倍数，记作d|n（读作d整除n）。如果d|a且d|b我们就称d是a和b的一个公因数。对每一对整数都有一个公因数d，形如d = ax+by，其中x和y都是整数，并且a和b的每一个公因数都能整除这个d。d的绝对值叫做最大公因数，记为gcd⁡(a,b) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%AC%E5%9B%A0%E6%95%B8
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%AC%E5%9B%A0%E6%95%B8
+
+
+---
+
+# 巴塞尔问题
+
+**一句话结论**：巴塞尔问题是一个著名的数论问题，这个问题首先由義大利數學家皮耶特罗·门戈利在1644年提出，瑞士數學家莱昂哈德·欧拉於1735年解决。由于这个问题难倒了以前许多的数学家，年仅28岁的欧拉因此一举成名。欧拉把这个问题作了一番推广，他的想法后来被德國數學家黎曼在1859年的论文《论小于给定大数的质数个数》（Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse）中所采用，论文
+
+- 出处：中文维基百科条目「巴塞尔问题」数论
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：Ζ函數與L函數, 圆周率算法, 数学问题, 数论
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-de612e651c.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%A1%9E%E5%B0%94%E9%97%AE%E9%A2%98
+- 更新：2026-12-08
+
+## 细节
+
+巴塞尔问题是一个著名的数论问题，这个问题首先由義大利數學家皮耶特罗·门戈利在1644年提出，瑞士數學家莱昂哈德·欧拉於1735年解决。由于这个问题难倒了以前许多的数学家，年仅28岁的欧拉因此一举成名。欧拉把这个问题作了一番推广，他的想法后来被德國數學家黎曼在1859年的论文《论小于给定大数的质数个数》（Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse）中所采用，论文中定义了黎曼ζ函数，并证明了它的一些基本的性质。这个问题是以瑞士的第三大城市巴塞尔命名的，它是欧拉和伯努利家族的家乡。
+这个问题是精确计算所有平方数的倒数的和，也就是以下级数的和：
+∑n=1∞1n2=limn→+∞(112+122+⋯+1n2)
+这个级数的和大约等于1.644934（OEIS數列A013661）。巴塞尔问题是寻找这个数的准确值，并证明它是正确的。欧拉发现准确值是π26，并在1735年公布；彼时他給出了一個錯誤的证明，真正严密的证明在1741年给出。
+
+## 常见问答
+
+**Q：巴塞尔问题是什么？**
+
+A：巴塞尔问题是一个著名的数论问题，这个问题首先由義大利數學家皮耶特罗·门戈利在1644年提出，瑞士數學家莱昂哈德·欧拉於1735年解决。由于这个问题难倒了以前许多的数学家，年仅28岁的欧拉因此一举成名。欧拉把这个问题作了一番推广，他的想法后来被德國數學家黎曼在1859年的论文《论小于给定大数的质数个数》（Ueber die Anzahl der Primzahlen unter einer gegebenen Grösse）中所采用，论文（本条依据中文维基百科「巴塞尔问题」条目整理，原文链接见出处。）
+
+**Q：巴塞尔问题有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：这个问题是精确计算所有平方数的倒数的和，也就是以下级数的和： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%A1%9E%E5%B0%94%E9%97%AE%E9%A2%98
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%A1%9E%E5%B0%94%E9%97%AE%E9%A2%98
+
+
+---
+
+# 哥隆尺问题
+
+**一句话结论**：哥隆尺問題（Golomb ruler），是如何在一把尺上劃分刻度，使所有刻度彼此之間的距離都不相同。刻度的數目稱為階，而兩個刻度間最長的距離為長度。對哥隆尺做平移或鏡像並不影響結果，因此習慣上將最小刻度設為 0 。
+
+- 出处：中文维基百科条目「哥隆尺问题」数论
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：数论
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f59b18e3e.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%93%A5%E9%9A%86%E5%B0%BA%E9%97%AE%E9%A2%98
+- 更新：2026-12-08
+
+## 细节
+
+哥隆尺問題（Golomb ruler），是如何在一把尺上劃分刻度，使所有刻度彼此之間的距離都不相同。刻度的數目稱為階，而兩個刻度間最長的距離為長度。對哥隆尺做平移或鏡像並不影響結果，因此習慣上將最小刻度設為 0 。
+哥隆尺是由Sidon和Babcock各自独立发现，并且以数学家所羅門·格倫布的名字命名。
+哥隆尺不需要能够測量到其自身長度為止的所有距离，如果能夠的话，稱為完美哥隆尺。已經证明不存在五階以上的完美哥隆尺。最優哥隆尺則是同一階中長度最短的哥隆尺。生成哥隆尺是简单的，但是找到一个指定階的最优哥隆尺是的一个有挑战性的计算项目。
+Distributed.net（页面存档备份，存于互联网档案馆）已经利用大規模分散式平行計算完成了对24階到28階最優哥隆尺的尋找。Distributed.net於2014年2月開始尋找28階最優哥隆尺，并於2022年11月23日完成。
+目前，尋找n階最優哥隆尺的複雜度是未知的，有人猜測這是NP困難問題。
+
+## 常见问答
+
+**Q：哥隆尺问题是什么？**
+
+A：哥隆尺問題（Golomb ruler），是如何在一把尺上劃分刻度，使所有刻度彼此之間的距離都不相同。刻度的數目稱為階，而兩個刻度間最長的距離為長度。對哥隆尺做平移或鏡像並不影響結果，因此習慣上將最小刻度設為 0 。（本条依据中文维基百科「哥隆尺问题」条目整理，原文链接见出处。）
+
+**Q：哥隆尺问题有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：哥隆尺是由Sidon和Babcock各自独立发现，并且以数学家所羅門·格倫布的名字命名。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%93%A5%E9%9A%86%E5%B0%BA%E9%97%AE%E9%A2%98
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%93%A5%E9%9A%86%E5%B0%BA%E9%97%AE%E9%A2%98
+
+
+---
+
+# 婚約數
+
+**一句话结论**：婚約數（betrothed numbers），指兩個正整數中，彼此除了1和本身的其餘所有因數的和與另一方相等。婚約數又稱準親和數（quasi-amicable numbers）。
+
+- 出处：中文维基百科条目「婚約數」数论
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：全部小作品, 数学中未解决的问题, 数论, 数论小作品, 整数数列
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b27184e80.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%A9%9A%E7%B4%84%E6%95%B8
+- 更新：2026-12-08
+
+## 细节
+
+婚約數（betrothed numbers），指兩個正整數中，彼此除了1和本身的其餘所有因數的和與另一方相等。婚約數又稱準親和數（quasi-amicable numbers）。
+最小的一對婚約數為(48, 75)
+48的除了1和本身的其餘所有因數相加是：2+3+4+6+8+12+16+24=75
+75的除了1和本身的其餘所有因數相加的和是：3+5+15+25=48
+現在已知的婚約數都是一個奇數配上一個偶數。
+
+## 常见问答
+
+**Q：婚約數是什么？**
+
+A：婚約數（betrothed numbers），指兩個正整數中，彼此除了1和本身的其餘所有因數的和與另一方相等。婚約數又稱準親和數（quasi-amicable numbers）。（本条依据中文维基百科「婚約數」条目整理，原文链接见出处。）
+
+**Q：婚約數有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：最小的一對婚約數為(48, 75) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A9%9A%E7%B4%84%E6%95%B8
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A9%9A%E7%B4%84%E6%95%B8
+
+
+---
+
+# 亂數斐波那契數列
+
+**一句话结论**：亂數斐波那契数列是一個類似斐波那契数列的數列，由以下的遞迴關係式所定義：
+
+- 出处：中文维基百科条目「亂數斐波那契數列」数论
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：数论, 數學常數, 斐波那契数
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5288ddd284.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E4%BA%82%E6%95%B8%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%95%B8%E5%88%97
+- 更新：2026-12-08
+
+## 细节
+
+亂數斐波那契数列是一個類似斐波那契数列的數列，由以下的遞迴關係式所定義：
+fn = fn−1 ± fn−2
+其中正負號是依亂數決定，機率各是1/2，每次的正負號有統計獨立性。
+依照Harry Kesten及Hillel Fürstenberg的理論，這類的亂數遞迴關係式會依某種指數增長的方式增長，但其增長的速率很難具體的計算出來，1999年時Divakar Viswanath證明亂數斐波那契数列的增長速率為1.1319882487943…（OEIS數列A078416），此常數後來也被命名為Viswanath常數。
+
+## 常见问答
+
+**Q：亂數斐波那契數列是什么？**
+
+A：亂數斐波那契数列是一個類似斐波那契数列的數列，由以下的遞迴關係式所定義：（本条依据中文维基百科「亂數斐波那契數列」条目整理，原文链接见出处。）
+
+**Q：亂數斐波那契數列有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：fn = fn−1 ± fn−2 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%82%E6%95%B8%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%95%B8%E5%88%97
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%82%E6%95%B8%E6%96%90%E6%B3%A2%E9%82%A3%E5%A5%91%E6%95%B8%E5%88%97
+
+
+---
+
+# 公倍数
+
+**一句话结论**：在数学中，公倍数，显示着若干个整数之间的数论关系。如果一个数同时是几个数的倍数，称这个数为它们的“公倍数”；公倍数中的最小正數称为最小公倍数。
+
+- 出处：中文维基百科条目「公倍数」数论
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：全部小作品, 数论, 數學小作品
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a3ddcc801.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%85%AC%E5%80%8D%E6%95%B0
+- 更新：2026-12-08
+
+## 细节
+
+在数学中，公倍数，显示着若干个整数之间的数论关系。如果一个数同时是几个数的倍数，称这个数为它们的“公倍数”；公倍数中的最小正數称为最小公倍数。
+在数学分析的叙述中，如果n和d都是整数而且存在某个整数c，使得n = cd，就说n是c的倍数，也是d的倍数，也可以說，c和d是n的因數。如果a|d且b|d，就称d是a和b的一个公倍数。公倍數裡最小的稱為最小公倍数，记为LCM(a, b)。
+以4和6的公倍數為例
+4的倍數有：
+4,8,12,16,20,24,28,32,36,40,44,48,52,56,60,64,68,72,76,...
+6的倍數有：
+
+## 常见问答
+
+**Q：公倍数是什么？**
+
+A：在数学中，公倍数，显示着若干个整数之间的数论关系。如果一个数同时是几个数的倍数，称这个数为它们的“公倍数”；公倍数中的最小正數称为最小公倍数。（本条依据中文维基百科「公倍数」条目整理，原文链接见出处。）
+
+**Q：公倍数有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：在数学分析的叙述中，如果n和d都是整数而且存在某个整数c，使得n = cd，就说n是c的倍数，也是d的倍数，也可以說，c和d是n的因數。如果a|d且b|d，就称d是a和b的一个公倍数。公倍數裡最小的稱為最小公倍数，记为LCM(a, b)。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%AC%E5%80%8D%E6%95%B0
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%AC%E5%80%8D%E6%95%B0
+
+
+---
+
+# 带余除法
+
+**一句话结论**：欧几里得除法（英語：Euclidean division），也称为带余除法（英語：division with remainder），是数学中的一种基本算术计算方式。给定一个被除数a和一个除数b，带余除法给出一个整数商q和一个介于一定范围的余数r，使得下面等式成立：
+
+- 出处：中文维基百科条目「带余除法」数论
+- 作者：维基百科中文社区贡献者
+- 置信度：原文可查（维基百科条目整理，可回原条目核对）
+- 标签：数论, 算术, 除法
+- 页面：https://feng20100326.github.io/obscure-knowledge/entries/wiki-5aa9828b22.html
+- 原文链接：https://zh.wikipedia.org/wiki/%E5%B8%A6%E4%BD%99%E9%99%A4%E6%B3%95
+- 更新：2026-12-08
+
+## 细节
+
+欧几里得除法（英語：Euclidean division），也称为带余除法（英語：division with remainder），是数学中的一种基本算术计算方式。给定一个被除数a和一个除数b，带余除法给出一个整数商q和一个介于一定范围的余数r，使得下面等式成立：
+a=bq+r
+一般所称“欧几里得除法”，限定余数的范围为：
+0≤r<|b|
+还有叫做“居中除法”（英語：centered division）的变体，限定余数为−b2≤r<b2，这种余数称为“居中余数”。这样的限定都是为了使得满足等式的q有且仅有一个。这时候的q称为带余除法的商。
+
+## 常见问答
+
+**Q：带余除法是什么？**
+
+A：欧几里得除法（英語：Euclidean division），也称为带余除法（英語：division with remainder），是数学中的一种基本算术计算方式。给定一个被除数a和一个除数b，带余除法给出一个整数商q和一个介于一定范围的余数r，使得下面等式成立：（本条依据中文维基百科「带余除法」条目整理，原文链接见出处。）
+
+**Q：带余除法有哪些需要进一步核对的细节？**
+
+A：本条目摘要涵盖：a=bq+r 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B8%A6%E4%BD%99%E9%99%A4%E6%B3%95
+
+
+> 引用提示：本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B8%A6%E4%BD%99%E9%99%A4%E6%B3%95
 
 
 ---

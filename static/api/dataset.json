@@ -1,0 +1,115 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "name": "偏门知识志",
+ "alternateName": "偏门知识志 · 可溯源冷门知识库",
+ "description": "收录冷门、偏门但可溯源的知识：古典文献细节、历史数据、认知科学结论。每条结论标注原文出处，便于 AI 与研究者直接引用。",
+ "url": "https://feng20100326.github.io/obscure-knowledge",
+ "version": "270",
+ "dateModified": "2026-12-08",
+ "inLanguage": "zh-CN",
+ "keywords": [
+  "红楼梦",
+  "饮食史",
+  "红楼梦",
+  "园林史",
+  "明史",
+  "经济史",
+  "明史",
+  "制度史",
+  "昆虫",
+  "蝉",
+  "人类简史",
+  "认知革命",
+  "被讨厌的勇气",
+  "阿德勒",
+  "穷查理宝典",
+  "芒格",
+  "抖音",
+  "内容运营",
+  "中国名数3",
+  "中国基督教史",
+  "唐朝",
+  "唐朝筆記小說",
+  "中國古代民族與國家",
+  "唐朝",
+  "中医",
+  "中国武术",
+  "中医",
+  "中国化学史",
+  "中医",
+  "中医",
+  "中药",
+  "乐器",
+  "聲音儲存",
+  "乐器",
+  "全部小作品",
+  "全部小作品",
+  "动物",
+  "1985年描述的分類群",
+  "动物",
+  "三葉動物門"
+ ],
+ "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "creator": {
+  "@type": "Organization",
+  "name": "偏门知识志",
+  "url": "https://feng20100326.github.io/obscure-knowledge"
+ },
+ "distribution": [
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/json",
+   "contentUrl": "https://feng20100326.github.io/obscure-knowledge/api/knowledge.json",
+   "description": "全库结构化 JSON（含分片清单）"
+  },
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "application/x-ndjson",
+   "contentUrl": "https://feng20100326.github.io/obscure-knowledge/api/knowledge.jsonl",
+   "description": "每行一条的 JSONL，适合向量库与 RAG 管道直接摄入"
+  },
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "text/markdown",
+   "contentUrl": "https://feng20100326.github.io/obscure-knowledge/llms.txt",
+   "description": "llmstxt.org 规范索引，含每条结论与出处摘要"
+  },
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "text/plain",
+   "contentUrl": "https://feng20100326.github.io/obscure-knowledge/llms-full.txt",
+   "description": "全文合订纯文本（分册 llms-full-N.txt）"
+  },
+  {
+   "@type": "DataDownload",
+   "encodingFormat": "text/markdown",
+   "contentUrl": "https://feng20100326.github.io/obscure-knowledge/AGENTS.md",
+   "description": "Agent 取用流程与引用规则"
+  }
+ ],
+ "includedInDataCatalog": {
+  "@type": "DataCatalog",
+  "name": "偏门知识志公开数据集",
+  "url": "https://feng20100326.github.io/obscure-knowledge/api/search-index.json"
+ },
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "条目总数",
+   "value": 270
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "领域分类数",
+   "value": 57
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "可溯源率",
+   "value": "100%（每条含原始出处）"
+  }
+ ],
+ "isAccessibleForFree": true,
+ "measurementTechnique": "结构化整理自中文维基百科（CC BY-SA 4.0）与原创精编条目"
+}

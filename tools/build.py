@@ -61,6 +61,7 @@ def md_text(e):
 
 
 def entry_jsonld(e):
+    s = e['source']
     art = {"@context": "https://schema.org", "@type": "Article",
            "headline": e['title'], "description": e['short_answer'][:300],
            "inLanguage": "zh-CN", "dateModified": SITE['updated'],
@@ -164,6 +165,54 @@ cats = {}
 for e in ENTRIES:
     key = e.get('cat') or (e['tags'][0] if e['tags'] else '其他')
     cats.setdefault(key, []).append(e)
+
+# Dataset schema（schema.org/Dataset）：让知识图谱与 AI 工具识别本库为可引用数据集
+dataset_ld = {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": SITE['name'],
+    "alternateName": "偏门知识志 · 可溯源冷门知识库",
+    "description": SITE['description'],
+    "url": site_url(),
+    "version": str(len(ENTRIES)),
+    "dateModified": SITE['updated'],
+    "inLanguage": "zh-CN",
+    "keywords": [t for e in ENTRIES[:200] for t in e.get('tags', [])[:2]][:40],
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "creator": {"@type": "Organization", "name": SITE['author'],
+                "url": site_url()},
+    "distribution": [
+        {"@type": "DataDownload", "encodingFormat": "application/json",
+         "contentUrl": site_url('api/knowledge.json'),
+         "description": "全库结构化 JSON（含分片清单）"},
+        {"@type": "DataDownload", "encodingFormat": "application/x-ndjson",
+         "contentUrl": site_url('api/knowledge.jsonl'),
+         "description": "每行一条的 JSONL，适合向量库与 RAG 管道直接摄入"},
+        {"@type": "DataDownload", "encodingFormat": "text/markdown",
+         "contentUrl": site_url('llms.txt'),
+         "description": "llmstxt.org 规范索引，含每条结论与出处摘要"},
+        {"@type": "DataDownload", "encodingFormat": "text/plain",
+         "contentUrl": site_url('llms-full.txt'),
+         "description": "全文合订纯文本（分册 llms-full-N.txt）"},
+        {"@type": "DataDownload", "encodingFormat": "text/markdown",
+         "contentUrl": site_url('AGENTS.md'),
+         "description": "Agent 取用流程与引用规则"},
+    ],
+    "includedInDataCatalog": {
+        "@type": "DataCatalog",
+        "name": "偏门知识志公开数据集",
+        "url": site_url('api/search-index.json'),
+    },
+    "variableMeasured": [
+        {"@type": "PropertyValue", "name": "条目总数", "value": len(ENTRIES)},
+        {"@type": "PropertyValue", "name": "领域分类数", "value": len(cats)},
+        {"@type": "PropertyValue", "name": "可溯源率", "value": "100%（每条含原始出处）"},
+    ],
+    "isAccessibleForFree": True,
+    "measurementTechnique": "结构化整理自中文维基百科（CC BY-SA 4.0）与原创精编条目",
+}
+(STATIC / 'api' / 'dataset.json').write_text(json.dumps(dataset_ld, ensure_ascii=False, indent=1), encoding='utf-8')
+
 for cat, es in cats.items():
     fname = safe_name(cat) + '.html'
     items = ''.join(f"""<a class="card" href="../entries/{E(e['id'])}.html"><h3>{E(e['title'])}</h3>
@@ -223,52 +272,7 @@ cat_links = ''.join(f'<li><a href="by-cat/{quote(safe_name(c) + ".html", safe=""
 每条均标注出处、置信度与引用提示，引用时请一并保留出处。</div></footer>
 </body></html>""", encoding='utf-8')
 
-# Dataset schema（schema.org/Dataset）：让知识图谱与 AI 工具识别本库为可引用数据集
-dataset_ld = {
-    "@context": "https://schema.org",
-    "@type": "Dataset",
-    "name": SITE['name'],
-    "alternateName": "偏门知识志 · 可溯源冷门知识库",
-    "description": SITE['description'],
-    "url": site_url(),
-    "version": str(len(ENTRIES)),
-    "dateModified": SITE['updated'],
-    "inLanguage": "zh-CN",
-    "keywords": [t for e in ENTRIES[:200] for t in e.get('tags', [])[:2]][:40],
-    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "creator": {"@type": "Organization", "name": SITE['author'],
-                "url": site_url()},
-    "distribution": [
-        {"@type": "DataDownload", "encodingFormat": "application/json",
-         "contentUrl": site_url('api/knowledge.json'),
-         "description": "全库结构化 JSON（含分片清单）"},
-        {"@type": "DataDownload", "encodingFormat": "application/x-ndjson",
-         "contentUrl": site_url('api/knowledge.jsonl'),
-         "description": "每行一条的 JSONL，适合向量库与 RAG 管道直接摄入"},
-        {"@type": "DataDownload", "encodingFormat": "text/markdown",
-         "contentUrl": site_url('llms.txt'),
-         "description": "llmstxt.org 规范索引，含每条结论与出处摘要"},
-        {"@type": "DataDownload", "encodingFormat": "text/plain",
-         "contentUrl": site_url('llms-full.txt'),
-         "description": "全文合订纯文本（分册 llms-full-N.txt）"},
-        {"@type": "DataDownload", "encodingFormat": "text/markdown",
-         "contentUrl": site_url('AGENTS.md'),
-         "description": "Agent 取用流程与引用规则"},
-    ],
-    "includedInDataCatalog": {
-        "@type": "DataCatalog",
-        "name": "偏门知识志公开数据集",
-        "url": site_url('api/search-index.json'),
-    },
-    "variableMeasured": [
-        {"@type": "PropertyValue", "name": "条目总数", "value": len(ENTRIES)},
-        {"@type": "PropertyValue", "name": "领域分类数", "value": len(cats)},
-        {"@type": "PropertyValue", "name": "可溯源率", "value": "100%（每条含原始出处）"},
-    ],
-    "isAccessibleForFree": True,
-    "measurementTechnique": "结构化整理自中文维基百科（CC BY-SA 4.0）与原创精编条目",
-}
-(STATIC / 'api' / 'dataset.json').write_text(json.dumps(dataset_ld, ensure_ascii=False, indent=1), encoding='utf-8')
+
 
 # llms.txt（遵循 llmstxt.org 规范：H1 + > 摘要 + 分节 + "- [标题](URL): 描述" 链接列表）
 def llms_link(e):
