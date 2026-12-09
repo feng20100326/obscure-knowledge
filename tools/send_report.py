@@ -6,6 +6,7 @@ import os
 import json
 import smtplib
 import ssl
+import time
 from email.message import EmailMessage
 from email.utils import formataddr
 from pathlib import Path
@@ -63,6 +64,20 @@ def build_body(data):
     for a in data.get('今日动作', ['（本次为自动体检，未做内容改动）']):
         lines.append(f"  - {a}")
     lines.append('')
+
+    hist = data.get('增长历史') or []
+    if len(hist) > 1:
+        lines.append('【七】增长曲线（近 7 日）')
+        lines.append(f"  {'日期':<12}{'条目总数':>8}{'分类':>6}{'sitemap URL':>12}{'Agent通道':>10}")
+        for r in hist[-7:]:
+            ok = f"{r.get('agent_channels_ok', 0)}/{r.get('agent_channels_total', 0)}"
+            lines.append(f"  {r.get('date', ''):<12}{str(r.get('total', '')):>8}{str(r.get('categories', '')):>6}"
+                         f"{str(r.get('sitemap_urls', '')):>12}{ok:>10}")
+        first, last = hist[0], hist[-1]
+        d = (last.get('total') or 0) - (first.get('total') or 0)
+        lines.append(f"  期间净增：{d} 条")
+        lines.append('')
+
     lines.append('—— 运营CEO')
     return '\n'.join(lines)
 
@@ -86,14 +101,62 @@ def send(subject, body):
 
 
 def main():
+    # ===== 每日只发一封邮件 =====
+    # 用户明确要求：每天一封，不许多发。三重防护：
+    #   ① 当日标记文件：同一天第二次调用直接跳过
+    #   ② 发送前再检查一次（防并发/防重入）
+    #   ③ 发送成功后写入标记（含时间戳）
+    sent_marker = ROOT / '_last_mail_date.txt'
+    today = datetime.now().strftime('%Y-%m-%d')
+    force = '--force' in __import__('sys').argv
+    if sent_marker.exists() and sent_marker.read_text(encoding='utf-8').strip().startswith(today) and not force:
+        print(f'SEND: skipped（{today} 已发过邮件；--force 可强制重发）')
+        return
+    # 防并发：若标记文件在 5 分钟内刚写入，也跳过
+    if sent_marker.exists() and not force:
+        try:
+            age = time.time() - sent_marker.stat().st_mtime
+            if age < 300:
+                print(f'SEND: skipped（{int(age)}秒前刚发过，防重复）')
+                return
+        except OSError:
+            pass
+
     data_file = ROOT / '_seo_data.json'
     data = json.loads(data_file.read_text(encoding='utf-8')) if data_file.exists() else {
         '时间': datetime.now().strftime('%Y-%m-%d %H:%M'), '可用性': {}, '搜索引擎': [], '条目清单': []}
     body = build_body(data)
     (ROOT / '_last_report.txt').write_text(body, encoding='utf-8')
     subject = f"[偏门知识志] 每日数据汇报 {datetime.now().strftime('%Y-%m-%d')} — 收录{sum(1 for e in data.get('搜索引擎',[]) if e.get('收录'))}/{len(data.get('搜索引擎',[]))}引擎"
-    r = send(subject, body)
-    print('SEND:', r)
+    # 防并发：原子锁文件，保证同一时刻只有一个发信进程
+    lock = ROOT / '_mail_lock'
+    try:
+        fd = os.open(str(lock), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+        os.close(fd)
+    except FileExistsError:
+        # 锁已存在：若超过 10 分钟视为陈旧锁，清掉继续
+        try:
+            if time.time() - lock.stat().st_mtime > 600:
+                lock.unlink()
+                fd = os.open(str(lock), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                os.close(fd)
+            else:
+                print('SEND: skipped（另一发信进程正在运行，加锁互斥）')
+                return
+        except OSError:
+            print('SEND: skipped（锁文件异常，保守跳过）')
+            return
+
+    try:
+        r = send(subject, body)
+        print('SEND:', r)
+        if r.get('ok'):
+            sent_marker.write_text(f"{today} {datetime.now().strftime('%H:%M:%S')}", encoding='utf-8')
+    finally:
+        try:
+            lock.unlink()
+        except OSError:
+            pass
     print('---- BODY ----')
     print(body[:1800])
 

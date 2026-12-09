@@ -204,6 +204,34 @@ def main():
 
     out = ROOT / '_seo_data.json'
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
+
+    # 增长历史：每次采集追加一行，供每日邮件画增长曲线
+    hist = ROOT / '_growth_history.json'
+    rows = []
+    if hist.exists():
+        try:
+            rows = json.loads(hist.read_text(encoding='utf-8'))
+        except Exception:
+            rows = []
+    ca = data.get('内容资产', {})
+    rows.append({
+        'date': datetime.now().strftime('%Y-%m-%d'),
+        'time': datetime.now().strftime('%H:%M'),
+        'total': ca.get('total'),
+        'categories': ca.get('分类数'),
+        'sitemap_urls': ca.get('sitemap_urls'),
+        'agent_channels_ok': sum(1 for v in (data.get('Agent通道') or {}).values() if v == 200),
+        'agent_channels_total': len(data.get('Agent通道') or {}),
+    })
+    # 同一天只保留最后一条
+    seen_days = {}
+    for r in rows:
+        seen_days[r['date']] = r
+    rows = [seen_days[d] for d in sorted(seen_days)][-30:]
+    hist.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding='utf-8')
+    data['增长历史'] = rows
+    out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
+
     print(json.dumps(data, ensure_ascii=False, indent=1)[:3000])
     return data
 

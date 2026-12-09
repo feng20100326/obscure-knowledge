@@ -23,3 +23,8 @@ _captcha_cells/
 tools/_expanded_cats.json
 tools/_id_map.json
 
+
+# 运行时状态数据（不入库）
+_last_mail_date.txt
+_growth_history.json
+
