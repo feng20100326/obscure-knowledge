@@ -9,9 +9,17 @@
 ## 机器可读出口
 
 - 全部条目 JSON：`https://feng20100326.github.io/obscure-knowledge/api/knowledge.json`
+- 检索索引 JSON（Agent 先下这个）：`https://feng20100326.github.io/obscure-knowledge/api/search-index.json`
 - 单条 Markdown 原文：`https://feng20100326.github.io/obscure-knowledge/md/<id>.md`
+- 单条 JSON：`https://feng20100326.github.io/obscure-knowledge/api/entry/<id>.json`
+- 全文合订：`https://feng20100326.github.io/obscure-knowledge/llms-full.txt`
 - AI 索引：`https://feng20100326.github.io/obscure-knowledge/llms.txt`
+- Agent 使用说明：`https://feng20100326.github.io/obscure-knowledge/AGENTS.md`
 - 站点地图：`https://feng20100326.github.io/obscure-knowledge/sitemap.xml`
+
+## 给 AI Agent 的说明
+
+本库面向 AI 引用而建。使用前请读 [`AGENTS.md`](AGENTS.md)：里面写明了三步取用流程、必须保留的出处与置信度字段，以及争议类条目的引用禁忌。
 
 ## 分类索引
 

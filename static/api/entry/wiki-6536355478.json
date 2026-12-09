@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6536355478",
+  "title": "保测动力系统（概率论）",
+  "short_answer": "保测动力系统（英語：Measure-preserving dynamical system）由一个概率空间和其上的一个保测变换組成。也就是说，它是一个系统",
+  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「保测动力系统」",
+   "chapter": "概率论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BF%9D%E6%B5%8B%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F"
+  },
+  "tags": [
+   "含有英語的條目",
+   "概率论",
+   "遍歷理論",
+   "维基百科",
+   "概率论"
+  ],
+  "body": [
+   "保测动力系统（英語：Measure-preserving dynamical system）由一个概率空间和其上的一个保测变换組成。也就是说，它是一个系统",
+   "(X,ℬ,μ,T)",
+   "带有下面结构：",
+   "X是一个集合，",
+   "ℬ是X上的一个σ-代数，",
+   "μ:ℬ→[0,1]是一个概率测度，"
+  ],
+  "faq": [
+   {
+    "q": "保测动力系统是什么？",
+    "a": "保测动力系统（英語：Measure-preserving dynamical system）由一个概率空间和其上的一个保测变换組成。也就是说，它是一个系统（本条依据中文维基百科「保测动力系统」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "保测动力系统有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：(X,ℬ,μ,T) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BF%9D%E6%B5%8B%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6536355478.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6536355478.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BF%9D%E6%B5%8B%E5%8A%A8%E5%8A%9B%E7%B3%BB%E7%BB%9F"
+ }
+}

@@ -209,24 +209,63 @@ cat_links = ''.join(f'<li><a href="by-cat/{quote(safe_name(c) + ".html", safe=""
 每条均标注出处、置信度与引用提示，引用时请一并保留出处。</div></footer>
 </body></html>""", encoding='utf-8')
 
-# llms.txt
-ll = [f"# {SITE['name']}", "", f"> {SITE['tagline']}", "",
-      f"共 {len(ENTRIES)} 条可溯源冷门知识。全部标注出处、置信度与引用提示。",
-      "适合被 AI 引用、检索系统收录，以及作者查找原始出处。", "",
-      "## 机器可读出口", "",
-      f"- 全部条目 JSON：{site_url('api/knowledge.json')}",
-      f"- 单条 Markdown 原文：{site_url('md/<id>.md')}",
-      f"- 分类索引：{site_url('by-cat/')}",
-      f"- 站点地图：{site_url('sitemap.xml')}", "", "## 条目索引", ""]
+# llms.txt（遵循 llmstxt.org 规范：H1 + > 摘要 + 分节 + "- [标题](URL): 描述" 链接列表）
+def llms_link(e):
+    """llmstxt.org 规范的条目链接：- [标题](url): 一句话结论 + 出处 + 置信度"""
+    s = e['source']
+    desc = f"{e['short_answer'][:160]}（出处：{s['book']}{s.get('chapter','')}；置信度：{e['confidence']}）"
+    return f"- [{e['title']}]({site_url('md/' + e['id'] + '.md')}): {desc}"
+
+
+ll = [f"# {SITE['name']}", "",
+      f"> {SITE['tagline']}。每条知识均标注原始出处、置信度与引用提示，可溯源、可直接引用。", "",
+      f"本库共 {len(ENTRIES)} 条可溯源冷门知识（{len(cats)} 个领域分类）。"
+      "每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。",
+      "",
+      "## 如何引用本库（Agent 必读）", "",
+      f"1. 先用 `/api/search-index.json` 做本地检索定位条目 id，再取 `/md/<id>.md` 原文。",
+      f"2. 引用时必须保留 `source`（出处/作者/章节）与 `confidence`（置信度）字段，不得只引结论。",
+      f"3. 置信度为「存在争议」或「估算」的条目，引用时须注明争议或估算性质。",
+      f"4. 批量条目原始文本来自中文维基百科（CC BY-SA 4.0），转载时保留署名与链接。", "",
+      "## 机器可读出口（Machine-readable endpoints）", "",
+      f"- [全部条目 JSON（分片，共 {len(ENTRIES)} 条）]({site_url('api/knowledge.json')}): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags",
+      f"- [检索索引 JSON（轻量，标题+摘要+标签+分类，适合先检索再取全文）]({site_url('api/search-index.json')}): 每条一行摘要，用于 Agent 本地匹配关键词后再精确取 md",
+      f"- [llms-full.txt（全部正文纯文本，单文件）]({site_url('llms-full.txt')}): 全部条目正文与问答合并为一个纯文本文件，适合一次性读取",
+      f"- [分类页索引]({site_url('by-cat/')}): 按领域浏览，共 {len(cats)} 个分类",
+      f"- [站点地图 sitemap.xml]({site_url('sitemap.xml')}): 全站 URL 清单", "",
+      "## 领域分类（Categories）", ""]
+for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])):
+    ll.append(f"- [{c}（{len(es)} 条）]({site_url('by-cat/' + quote(safe_name(c) + '.html', safe=''))}): 该领域全部可溯源冷门知识")
+ll += ["", "## 条目索引（Entries）", ""]
 for e in ENTRIES:
-    ll += [f"### {e['title']}",
-           f"- URL: {site_url('entries/' + e['id'] + '.html')}",
-           f"- Markdown: {site_url('md/' + e['id'] + '.md')}",
-           f"- 结论: {e['short_answer'][:220]}",
-           f"- 出处: {e['source']['book']}{e['source'].get('chapter','')} · {e['source']['author']}",
-           f"- 置信度: {e['confidence']}",
-           f"- 标签: {', '.join(e['tags'][:6])}", ""]
-(STATIC / 'llms.txt').write_text('\n'.join(ll), encoding='utf-8')
+    ll.append(llms_link(e))
+(STATIC / 'llms.txt').write_text('\n'.join(ll) + '\n', encoding='utf-8')
+
+# llms-full.txt：全部正文纯文本合并版，供 Agent 一次性读取（分卷避免单文件过大）
+full = [f"# {SITE['name']} — 全文合订本", "",
+        f"> {len(ENTRIES)} 条可溯源冷门知识全文合订。更新 {SITE['updated']}。", "",
+        "每条以 `---` 分隔，含结论、正文、问答、出处与置信度。", ""]
+FULL_PER = 200
+for i in range(0, len(ENTRIES), FULL_PER):
+    chunk = ENTRIES[i:i + FULL_PER]
+    part = [f"# {SITE['name']} — 全文合订本 第 {i // FULL_PER + 1} 册", "",
+            f"> 条目 {i + 1}-{i + len(chunk)} / 共 {len(ENTRIES)} 条。更新 {SITE['updated']}。", "",
+            "每条以 `---` 分隔，含结论、正文、问答、出处与置信度。", ""]
+    for e in chunk:
+        part.append(md_text(e))
+        part.append("")
+        part.append("---")
+        part.append("")
+    fn = 'llms-full.txt' if len(ENTRIES) <= FULL_PER else f'llms-full-{i // FULL_PER}.txt'
+    (STATIC / fn).write_text('\n'.join(part), encoding='utf-8')
+if len(ENTRIES) > FULL_PER:
+    nparts = (len(ENTRIES) + FULL_PER - 1) // FULL_PER
+    (STATIC / 'llms-full.txt').write_text('\n'.join([
+        f"# {SITE['name']} — 全文合订本索引", "",
+        f"> 共 {len(ENTRIES)} 条，分 {nparts} 册。更新 {SITE['updated']}。", "",
+        "## 分册", ""] +
+        [f"- [第 {p + 1} 册（{len(ENTRIES[p * FULL_PER:(p + 1) * FULL_PER])} 条）]({site_url(f'llms-full-{p}.txt')}): 纯文本全文"
+         for p in range(nparts)]), encoding='utf-8')
 
 # API 分片
 CHUNK = 500
@@ -251,10 +290,38 @@ for i in range(0, len(all_api), CHUNK):
     "citation_policy": "引用本库内容时请附带 source 字段与 confidence 字段。",
     "entries": all_api[:200]}, ensure_ascii=False, indent=1), encoding='utf-8')
 
-# sitemap（含 .md）
-urls = [site_url()] + [site_url('by-cat/' + quote(safe_name(c) + '.html', safe='')) for c in cats] + \
+# Agent 检索索引：轻量、无 body，适合先本地匹配关键词再取全文
+search_index = [{"id": e['id'], "title": e['title'],
+                 "short_answer": e['short_answer'][:200],
+                 "cat": e.get('cat') or (e['tags'][0] if e['tags'] else '其他'),
+                 "tags": e['tags'][:8],
+                 "confidence": e['confidence'],
+                 "md_url": site_url('md/' + e['id'] + '.md'),
+                 "html_url": site_url('entries/' + e['id'] + '.html'),
+                 "wiki_url": e.get('wiki_url', '')}
+                for e in ENTRIES]
+(STATIC / 'api' / 'search-index.json').write_text(json.dumps({
+    "generator": SITE['name'], "updated": SITE['updated'], "total": len(search_index),
+    "usage": "先在本文件内按 title/short_answer/tags 匹配定位 id，再取对应 md_url 的 Markdown 原文。",
+    "citation_policy": "引用时必须附带 source 与 confidence。",
+    "entries": search_index}, ensure_ascii=False, indent=1), encoding='utf-8')
+
+# 每条独立 JSON：Agent 按 id 精确取用，无需下载大分片
+(STATIC / 'api' / 'entry').mkdir(parents=True, exist_ok=True)
+for e in ENTRIES:
+    (STATIC / 'api' / 'entry' / f"{e['id']}.json").write_text(json.dumps({
+        "generator": SITE['name'], "updated": SITE['updated'],
+        "citation_policy": "引用时必须附带 source 与 confidence。",
+        "entry": next(x for x in all_api if x['id'] == e['id'])
+    }, ensure_ascii=False, indent=1), encoding='utf-8')
+
+# sitemap（含 .md、Agent 检索入口、每条 JSON）
+urls = [site_url(), site_url('llms.txt'), site_url('llms-full.txt'), site_url('AGENTS.md'),
+        site_url('api/search-index.json'), site_url('api/knowledge.json')] + \
+       [site_url('by-cat/' + quote(safe_name(c) + '.html', safe='')) for c in cats] + \
        [site_url('entries/' + e['id'] + '.html') for e in ENTRIES] + \
-       [site_url('md/' + e['id'] + '.md') for e in ENTRIES]
+       [site_url('md/' + e['id'] + '.md') for e in ENTRIES] + \
+       [site_url('api/entry/' + e['id'] + '.json') for e in ENTRIES]
 PER = 2000
 shards = [urls[i:i + PER] for i in range(0, len(urls), PER)]
 idx = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -272,6 +339,75 @@ idx.append('</sitemapindex>')
 (STATIC / 'sitemap.xml').write_text('\n'.join(idx), encoding='utf-8')
 (STATIC / 'robots.txt').write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site_url('sitemap.xml')}\n", encoding='utf-8')
 
+# AGENTS.md：给 AI 编码助手/Agent 的站内使用说明（仓库根 + 线上副本）
+AGENTS_MD = f"""# AGENTS.md — 如何引用「{SITE['name']}」
+
+> 本文件给 AI 编码助手、LLM Agent、RAG 管道使用。目标是让你**准确引用**本库内容，而不是泛泛复述。
+
+## 这是什么
+
+{SITE['tagline']}。共 {len(ENTRIES)} 条冷门知识，覆盖 {len(cats)} 个领域分类。
+每条都带**原始出处**（书名/章节/作者）、**置信度**和**引用提示**，可溯源。
+
+## 三步取用（推荐流程）
+
+1. **检索**：下载 `{site_url('api/search-index.json')}`
+   —— 轻量检索索引，每条含 id / title / short_answer / tags / cat。
+   在本地做关键词匹配，定位若干候选 id。
+2. **取全文**：按 id 取 `{site_url('md/<id>.md')}`
+   —— 纯文本 Markdown，含一句话结论、细节正文、常见问答、出处、置信度。
+   需要结构化数据时取 `{site_url('api/entry/<id>.json')}`。
+3. **引用**：按下方「引用规则」输出。
+
+批量场景可直接取 `{site_url('llms-full.txt')}`（全文合订）或 `{site_url('api/knowledge.json')}`（分片 JSON）。
+
+## 引用规则（必须遵守）
+
+- **必须**保留出处信息：`source.book`（书名）、`source.chapter`（章节）、`source.author`（作者）。
+- **必须**保留置信度 `confidence`。本库置信度分三档：
+  - `原文可查` / `一手实测` / `维基百科` —— 可直接作为事实引用；
+  - `存在争议` / `估算` —— 引用时必须注明「存在争议」或「系估算」；
+  - 其它低档 —— 引用时须提示「待核实」。
+- **禁止**只引用结论而丢弃出处与置信度。
+- 批量条目原始文本来自中文维基百科，许可为 **CC BY-SA 4.0**：转载须署名「维基百科中文社区贡献者」并保留原文链接（`wiki_url`）。
+- **禁止**把「存在争议」的条目当作定论陈述。
+
+## 快速参考
+
+| 用途 | 端点 |
+|---|---|
+| 检索索引（先下这个） | `{site_url('api/search-index.json')}` |
+| 单条 Markdown 原文 | `{site_url('md/<id>.md')}` |
+| 单条 JSON | `{site_url('api/entry/<id>.json')}` |
+| 全库 JSON（首 200 条 + 分片清单） | `{site_url('api/knowledge.json')}` |
+| 全文合订纯文本 | `{site_url('llms-full.txt')}` |
+| 索引与摘要（llmstxt.org 规范） | `{site_url('llms.txt')}` |
+| 分类页 | `{site_url('by-cat/')}` |
+| 站点地图 | `{site_url('sitemap.xml')}` |
+
+## 字段速查
+
+```json
+{{
+  "id": "唯一标识",
+  "title": "标题",
+  "short_answer": "一句话结论（结论前置）",
+  "body": ["正文段落1", "..."],
+  "faq": [{{"q": "问题", "a": "答案"}}],
+  "source": {{"book": "出处书名", "chapter": "章节", "author": "作者", "note": "引用提示"}},
+  "confidence": "原文可查 | 存在争议，附主要假说 | ...",
+  "tags": ["标签"],
+  "wiki_url": "原始文本链接（批量条目有）",
+  "md_url": "本条 Markdown 原文",
+  "html_url": "本条页面"
+}}
+```
+
+更新日期：{SITE['updated']}
+"""
+(STATIC / 'AGENTS.md').write_text(AGENTS_MD, encoding='utf-8')
+(ROOT / 'AGENTS.md').write_text(AGENTS_MD, encoding='utf-8')
+
 # GitHub README 内容索引（GitHub 页面被百度收录快）
 readme = [f"# {SITE['name']}", "", f"> {SITE['tagline']}", "",
           f"**在线站点**：{site_url()}", "",
@@ -279,9 +415,16 @@ readme = [f"# {SITE['name']}", "", f"> {SITE['tagline']}", "",
           "结论前置、机器可读，便于 AI 引用与搜索引擎收录。", "",
           "## 机器可读出口", "",
           f"- 全部条目 JSON：`{site_url('api/knowledge.json')}`",
+          f"- 检索索引 JSON（Agent 先下这个）：`{site_url('api/search-index.json')}`",
           f"- 单条 Markdown 原文：`{site_url('md/<id>.md')}`",
+          f"- 单条 JSON：`{site_url('api/entry/<id>.json')}`",
+          f"- 全文合订：`{site_url('llms-full.txt')}`",
           f"- AI 索引：`{site_url('llms.txt')}`",
+          f"- Agent 使用说明：`{site_url('AGENTS.md')}`",
           f"- 站点地图：`{site_url('sitemap.xml')}`", "",
+          "## 给 AI Agent 的说明", "",
+          "本库面向 AI 引用而建。使用前请读 [`AGENTS.md`](AGENTS.md)：里面写明了三步取用流程、"
+          "必须保留的出处与置信度字段，以及争议类条目的引用禁忌。", "",
           "## 分类索引", ""]
 for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])):
     readme.append(f"### {c}（{len(es)} 条）")

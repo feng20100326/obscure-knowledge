@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4969154775",
+  "title": "生花植物（植物）",
+  "short_answer": "生花植物（Anthophytes）是一個已過時的植物分類觀點，被認為是植物中帶有花狀結構的演化支。",
+  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「生花植物」",
+   "chapter": "植物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%94%9F%E8%8A%B1%E6%A4%8D%E7%89%A9"
+  },
+  "tags": [
+   "CS1英语来源 (en)",
+   "已棄用的分類單元",
+   "植物",
+   "维基百科",
+   "植物"
+  ],
+  "body": [
+   "生花植物（Anthophytes）是一個已過時的植物分類觀點，被認為是植物中帶有花狀結構的演化支。",
+   "本群組包括所有被子植物：除了薔薇類、禾本科等開花植物以外，也包括買麻藤目（Gnetales）及已滅絕的本內蘇鐵目（Bennettitales）。",
+   "根據詳細的形態學和分子研究表明，該組實際上並不是單系群，而是與買麻藤目平行發展。",
+   "這使得分子時鐘數據更容易調和，表明了被子植物一約在300百萬年前與裸子植物分歧開。",
+   "一些比較近期的研究中使用了「anthophyte」一詞來描述一組包括了被子植物和多種化石（舌羊齒目、五柱木、本內蘇鐵目和開通果屬 ），但不包括買麻藤目（Gnetales）物種。"
+  ],
+  "faq": [
+   {
+    "q": "生花植物是什么？",
+    "a": "生花植物（Anthophytes）是一個已過時的植物分類觀點，被認為是植物中帶有花狀結構的演化支。（本条依据中文维基百科「生花植物」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "生花植物有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：本群組包括所有被子植物：除了薔薇類、禾本科等開花植物以外，也包括買麻藤目（Gnetales）及已滅絕的本內蘇鐵目（Bennettitales）。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%94%9F%E8%8A%B1%E6%A4%8D%E7%89%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4969154775.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4969154775.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%94%9F%E8%8A%B1%E6%A4%8D%E7%89%A9"
+ }
+}

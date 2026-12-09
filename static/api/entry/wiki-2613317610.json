@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2613317610",
+  "title": "巴尼斯G函数（数论）",
+  "short_answer": "巴尼斯G函数是超级阶乘函数在复数上的扩展。它与Γ函数、K函数以及格莱舍常数（Glaisher constant）有关。以数学家欧尼斯特·巴尼斯（Ernest William Barnes）的名字命名。",
+  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「巴尼斯G函数」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B0%BC%E6%96%AFG%E5%87%BD%E6%95%B0"
+  },
+  "tags": [
+   "伽玛及相关函数",
+   "数论",
+   "维基百科",
+   "数论"
+  ],
+  "body": [
+   "巴尼斯G函数是超级阶乘函数在复数上的扩展。它与Γ函数、K函数以及格莱舍常数（Glaisher constant）有关。以数学家欧尼斯特·巴尼斯（Ernest William Barnes）的名字命名。",
+   "巴尼斯G函数可以通用魏尔施特拉斯分解定理的形式定义为：",
+   "G(z+1)=(2π)z/2e−[z(z+1)+γz2]/2∏n=1∞[(1+zn)ne−z+z2/(2n)].",
+   "其中，γ表示欧拉-马歇罗尼常数。"
+  ],
+  "faq": [
+   {
+    "q": "巴尼斯G函数是什么？",
+    "a": "巴尼斯G函数是超级阶乘函数在复数上的扩展。它与Γ函数、K函数以及格莱舍常数（Glaisher constant）有关。以数学家欧尼斯特·巴尼斯（Ernest William Barnes）的名字命名。（本条依据中文维基百科「巴尼斯G函数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "巴尼斯G函数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：巴尼斯G函数可以通用魏尔施特拉斯分解定理的形式定义为： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B0%BC%E6%96%AFG%E5%87%BD%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2613317610.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2613317610.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B7%B4%E5%B0%BC%E6%96%AFG%E5%87%BD%E6%95%B0"
+ }
+}

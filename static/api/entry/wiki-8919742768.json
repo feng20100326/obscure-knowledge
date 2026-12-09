@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8919742768",
+  "title": "林德拉催化剂（人名试剂）",
+  "short_answer": "林德拉催化剂（Lindlar catalyst）是一种选择性催化氢化的异相催化剂。由钯附着于载体上并加入少量抑制剂而成，含钯5～10％。",
+  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「林德拉催化剂」",
+   "chapter": "人名试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E6%8B%89%E5%82%AC%E5%8C%96%E5%89%82"
+  },
+  "tags": [
+   "人名试剂",
+   "氢化催化剂",
+   "自2022年9月需要從英語維基百科翻譯的條目",
+   "钯",
+   "维基百科",
+   "人名试剂"
+  ],
+  "body": [
+   "林德拉催化剂（Lindlar catalyst）是一种选择性催化氢化的异相催化剂。由钯附着于载体上并加入少量抑制剂而成，含钯5～10％。",
+   "通常使用的有两种：Pd-CaCO3-PbO/PbAc2、Pd-BaSO4-喹啉。",
+   "由罗氏公司的化学家林德拉（Herbert Lindlar）发明。最初的制取方法是在碳酸钙浆液中还原氯化钯，并加入醋酸铅而得。",
+   "在用林德拉催化剂的催化氢化反应中，炔烃只加 1mol 氢，得到顺式烯烃。",
+   "例如，天然存在的含三键的硬脂炔酸，在该催化剂作用下，生成与天然油酸构型完全相同的产物。对苯乙炔加氢，可以得到苯乙烯。"
+  ],
+  "faq": [
+   {
+    "q": "林德拉催化剂是什么？",
+    "a": "林德拉催化剂（Lindlar catalyst）是一种选择性催化氢化的异相催化剂。由钯附着于载体上并加入少量抑制剂而成，含钯5～10％。（本条依据中文维基百科「林德拉催化剂」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "林德拉催化剂有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：通常使用的有两种：Pd-CaCO3-PbO/PbAc2、Pd-BaSO4-喹啉。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E6%8B%89%E5%82%AC%E5%8C%96%E5%89%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8919742768.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8919742768.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E6%8B%89%E5%82%AC%E5%8C%96%E5%89%82"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6438876394",
+  "title": "AD-混合物（有机化学试剂）",
+  "short_answer": "AD-混合物（英語：AD-mix）在有机化学中指一种市售的混合试剂，主要用途是作为不对称催化剂，如烯烃的Sharpless不对称双羟基化反应。字母AD代表不对称二羟基化（asymmetric dihydroxylation），根据配体的不同可分为\"AD-mix α\" 和 \"AD-mix β\" ，其组成由卡尔·巴里·沙普利斯发表。",
+  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「AD-混合物」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/AD-%E6%B7%B7%E5%90%88%E7%89%A9"
+  },
+  "tags": [
+   "含有英語的條目",
+   "有机化学试剂",
+   "维基百科",
+   "有机化学试剂"
+  ],
+  "body": [
+   "AD-混合物（英語：AD-mix）在有机化学中指一种市售的混合试剂，主要用途是作为不对称催化剂，如烯烃的Sharpless不对称双羟基化反应。字母AD代表不对称二羟基化（asymmetric dihydroxylation），根据配体的不同可分为\"AD-mix α\" 和 \"AD-mix β\" ，其组成由卡尔·巴里·沙普利斯发表。",
+   "该混合物中有：",
+   "锇酸钾 K2OsO2(OH)4作四氧化锇源。",
+   "铁氰化钾 K3Fe(CN)6作为催化循环中的再氧化剂。",
+   "碳酸钾",
+   "手性配体："
+  ],
+  "faq": [
+   {
+    "q": "AD-混合物是什么？",
+    "a": "AD-混合物（英語：AD-mix）在有机化学中指一种市售的混合试剂，主要用途是作为不对称催化剂，如烯烃的Sharpless不对称双羟基化反应。字母AD代表不对称二羟基化（asymmetric dihydroxylation），根据配体的不同可分为\"AD-mix α\" 和 \"AD-mix β\" ，其组成由卡尔·巴里·沙普利斯发表。（本条依据中文维基百科「AD-混合物」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "AD-混合物有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：该混合物中有： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/AD-%E6%B7%B7%E5%90%88%E7%89%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6438876394.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6438876394.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/AD-%E6%B7%B7%E5%90%88%E7%89%A9"
+ }
+}

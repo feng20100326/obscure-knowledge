@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8956777600",
+  "title": "安氏犬（化石）",
+  "short_answer": "安氏犬（学名：Canis antonii）是一种犬属化石。选型标本来自中国河南渑池仰韶村，时代可能为泥河湾期。早期研究将其归入归入异豺（Xenocyon），最新的评估则认为它是直隶犬（Canis chihliensis）的变异。",
+  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「安氏犬」",
+   "chapter": "化石",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AE%89%E6%B0%8F%E7%8A%AC"
+  },
+  "tags": [
+   "化石",
+   "物种微格式条目",
+   "犬属",
+   "维基百科",
+   "化石"
+  ],
+  "body": [
+   "安氏犬（学名：Canis antonii）是一种犬属化石。选型标本来自中国河南渑池仰韶村，时代可能为泥河湾期。早期研究将其归入归入异豺（Xenocyon），最新的评估则认为它是直隶犬（Canis chihliensis）的变异。",
+   "归入安氏犬的化石，除选型标本外，还有山西乡宁龙王麻地的上下颌前部和下颌残片。‪Lorenzo Rook‬将山西太谷范村的一件完整头骨和巴基斯坦阿塔克的一些破碎颌骨、牙齿全部归入安氏犬，并将安氏犬应归入异豺（Xenocyon）。但对此归类一直存在争议。"
+  ],
+  "faq": [
+   {
+    "q": "安氏犬是什么？",
+    "a": "安氏犬（学名：Canis antonii）是一种犬属化石。选型标本来自中国河南渑池仰韶村，时代可能为泥河湾期。早期研究将其归入归入异豺（Xenocyon），最新的评估则认为它是直隶犬（Canis chihliensis）的变异。（本条依据中文维基百科「安氏犬」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "安氏犬有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：归入安氏犬的化石，除选型标本外，还有山西乡宁龙王麻地的上下颌前部和下颌残片。‪Lorenzo Rook‬将山西太谷范村的一件完整头骨和巴基斯坦阿塔克的一些破碎颌骨、牙齿全部归入安氏犬，并将安氏犬应归入异豺（Xenocyon）。但对此归类一直存在争议。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AE%89%E6%B0%8F%E7%8A%AC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8956777600.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8956777600.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AE%89%E6%B0%8F%E7%8A%AC"
+ }
+}

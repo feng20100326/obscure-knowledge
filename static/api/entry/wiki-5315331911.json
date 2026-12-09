@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5315331911",
+  "title": "超高溫消毒法（饮料）",
+  "short_answer": "超高溫消毒法（英語：Ultra-high-temperature processing、ultra-heat treatment，簡稱UHT，或ultra-pasteurization）是一種通過在極短時間內加溫為食物几乎滅菌的方法（用135~150°C加熱2~3秒）。這個溫度才能夠殺死殘留在牛奶中的芽孢。最常用這種方式來消毒的是牛奶，不過這種過程同樣運用於果汁、奶油、豆漿、優格、葡萄酒、湯、蜂蜜以及濃湯。這種消毒法在1960年代被發明",
+  "confidence": "维基百科条目整理（可溯源；专有数值请回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「超高溫消毒法」",
+   "chapter": "饮料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B6%85%E9%AB%98%E6%BA%AB%E6%B6%88%E6%AF%92%E6%B3%95"
+  },
+  "tags": [
+   "包含GND标识符的维基百科条目",
+   "含有英語的條目",
+   "食品保存",
+   "饮料",
+   "维基百科",
+   "饮料"
+  ],
+  "body": [
+   "超高溫消毒法（英語：Ultra-high-temperature processing、ultra-heat treatment，簡稱UHT，或ultra-pasteurization）是一種通過在極短時間內加溫為食物几乎滅菌的方法（用135~150°C加熱2~3秒）。這個溫度才能夠殺死殘留在牛奶中的芽孢。最常用這種方式來消毒的是牛奶，不過這種過程同樣運用於果汁、奶油、豆漿、優格、葡萄酒、湯、蜂蜜以及濃湯。這種消毒法在1960年代被發明，並於1970年代逐漸可行起來。",
+   "和传统的罐装食品工艺相比，UHT的加热时间更短，能够更好地保持风味。即使这样，UHT处理的温度也足够造成梅納反應，会改变乳品的风味和色泽。",
+   "经过UHT处理的牛奶储存在无菌容器中，在常温情况下有6—9个月的保质期。相比之下，使用更温和的高温短时间杀菌法（72 °C，十五秒）的牛奶只有两周的保质期。"
+  ],
+  "faq": [
+   {
+    "q": "超高溫消毒法是什么？",
+    "a": "超高溫消毒法（英語：Ultra-high-temperature processing、ultra-heat treatment，簡稱UHT，或ultra-pasteurization）是一種通過在極短時間內加溫為食物几乎滅菌的方法（用135~150°C加熱2~3秒）。這個溫度才能夠殺死殘留在牛奶中的芽孢。最常用這種方式來消毒的是牛奶，不過這種過程同樣運用於果汁、奶油、豆漿、優格、葡萄酒、湯、蜂蜜以及濃湯。這種消毒法在1960年代被發明（本条依据中文维基百科「超高溫消毒法」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "超高溫消毒法有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：和传统的罐装食品工艺相比，UHT的加热时间更短，能够更好地保持风味。即使这样，UHT处理的温度也足够造成梅納反應，会改变乳品的风味和色泽。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B6%85%E9%AB%98%E6%BA%AB%E6%B6%88%E6%AF%92%E6%B3%95"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5315331911.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5315331911.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B6%85%E9%AB%98%E6%BA%AB%E6%B6%88%E6%AF%92%E6%B3%95"
+ }
+}
