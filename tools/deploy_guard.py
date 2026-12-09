@@ -1,0 +1,97 @@
+# -*- coding: utf-8 -*-
+"""部署守护：推 main 后确认 GitHub Pages 部署成功且线上数据已更新；失败则重跑工作流并重试。
+用法：python tools/deploy_guard.py [期望线上条目数]
+"""
+import json
+import ssl
+import subprocess
+import sys
+import time
+import urllib.request as u
+from pathlib import Path
+
+ROOT = Path(r'C:\Users\35282\.dsh\bot\workspace\knowledge-site')
+SITE = 'https://feng20100326.github.io/obscure-knowledge'
+REPO = 'feng20100326/obscure-knowledge'
+CTX = ssl.create_default_context()
+CTX.check_hostname = False
+CTX.verify_mode = ssl.CERT_NONE
+OP = u.build_opener(u.HTTPSHandler(context=CTX))
+
+
+def gh_token():
+    p = subprocess.run(['git', 'credential', 'fill'], input='protocol=https\nhost=github.com\n\n',
+                       capture_output=True, text=True, encoding='utf-8', errors='ignore')
+    for line in (p.stdout or '').split('\n'):
+        if line.startswith('password='):
+            return line.split('=', 1)[1].strip()
+    return ''
+
+
+def gh(method, path, data=None):
+    tok = gh_token()
+    h = {'Authorization': f'Bearer {tok}', 'User-Agent': 'dsh', 'Accept': 'application/vnd.github+json'}
+    body = json.dumps(data).encode() if data is not None else None
+    req = u.Request(f'https://api.github.com{path}', data=body, headers=h, method=method)
+    try:
+        r = OP.open(req, timeout=45)
+        t = r.read().decode('utf-8', 'ignore')
+        return r.status, (json.loads(t) if t.strip() else {})
+    except u.HTTPError as e:
+        return e.code, {'err': e.read().decode('utf-8', 'ignore')[:200]}
+    except Exception as e:
+        return 0, {'err': f'{type(e).__name__}: {str(e)[:100]}'}
+
+
+def live_total():
+    try:
+        r = OP.open(u.Request(SITE + '/api/manifest.json',
+                              headers={'User-Agent': 'dsh'}), timeout=30)
+        return json.load(r).get('total')
+    except Exception:
+        return None
+
+
+def latest_run():
+    st, j = gh('GET', f'/repos/{REPO}/actions/workflows/deploy.yml/runs?per_page=1')
+    runs = j.get('workflow_runs') or []
+    return runs[0] if runs else None
+
+
+def main():
+    expect = int(sys.argv[1]) if len(sys.argv) > 1 else 0
+    deadline = time.time() + 900
+    rerun_done = False
+    while time.time() < deadline:
+        run = latest_run()
+        if run:
+            concl = run.get('conclusion')
+            st = run.get('status')
+            lt = live_total()
+            ok_live = (expect == 0) or (lt is not None and lt >= expect)
+            print(f"[{time.strftime('%H:%M:%S')}] run={run['id']} {st}/{concl} | 线上 total={lt}"
+                  f" | 期望>={expect} | {'OK' if ok_live else '未到位'}")
+            if st == 'completed' and concl == 'success' and ok_live:
+                print('DEPLOY_OK', json.dumps({'run': run['id'], 'total': lt}, ensure_ascii=False))
+                return 0
+            if st == 'completed' and concl == 'failure' and not rerun_done:
+                print('  → 部署失败，触发重跑')
+                gh('POST', f'/repos/{REPO}/actions/runs/{run["id"]}/rerun')
+                rerun_done = True
+                time.sleep(30)
+                continue
+            if st == 'completed' and concl == 'success' and not ok_live and not rerun_done:
+                print('  → 部署成功但线上数据未到位，触发重跑')
+                gh('POST', f'/repos/{REPO}/actions/runs/{run["id"]}/rerun')
+                rerun_done = True
+                time.sleep(30)
+                continue
+        else:
+            print('  暂无工作流记录')
+        time.sleep(20)
+    print('DEPLOY_TIMEOUT', json.dumps({'expect': expect, 'live': live_total()}, ensure_ascii=False))
+    return 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

@@ -157,7 +157,8 @@ def content_assets():
     """内容资产统计：条目数、唯一标题数（必须相等）、分类数、置信度分布"""
     import json as _json
     try:
-        idx = _json.loads(get(SITE + '/api/search-index.json', timeout=40)[1])
+        _txt, _code = get(SITE + '/api/search-index.json', timeout=40)
+        idx = _json.loads(_txt)
         ents = idx.get('entries', [])
         titles = {e.get('title') for e in ents}
         cats = {e.get('cat') for e in ents}

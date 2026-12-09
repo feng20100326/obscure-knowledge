@@ -27,6 +27,15 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Upload artifact
+        id: upload
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './static'
+
+      # Pages artifact 上传偶发失败（2026-12-09 实测：同一 commit 首次 failure、rerun 即 success）。
+      # 这里显式重试，避免部署静默失败导致线上数据长期滞后。
+      - name: Retry upload on failure
+        if: failure() && steps.upload.outcome == 'failure'
         uses: actions/upload-pages-artifact@v3
         with:
           path: './static'
