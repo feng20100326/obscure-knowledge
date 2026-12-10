@@ -731,6 +731,19 @@ for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])):
     for e in es[:50]:
         readme.append(f"- [{e['title']}]({site_url('entries/' + e['id'] + '.html')}) — {e['short_answer'][:90]}")
     readme.append("")
+
+# 姊妹站区块：用户 2026-12-09 22:52 手动加的链接。README 由本脚本整体重写，
+# 若不在此固化，下次 build 会把用户手加的内容覆盖掉。
+SISTER_SITES = [
+    ("Rare Atlas", "https://feng20100326.github.io/rare-atlas/",
+     "每天 100 条冷门实体，带 Wikidata QID、结构化事实与现成引用格式，llms.txt / api/entries.json / sitemap.xml 齐全。"),
+]
+if SISTER_SITES:
+    readme += ["", "---", "", "## 同作者的姊妹站", ""]
+    for name, url, desc in SISTER_SITES:
+        readme.append(f"- [{name}]({url}) — {desc}")
+    readme.append("")
+
 (ROOT / 'README.md').write_text('\n'.join(readme), encoding='utf-8')
 
 print(f'生成完成: {len(ENTRIES)} 条目 / {len(cats)} 分类 / {len(shards)} sitemap分片 / {len(urls)} URL（含.md）')
