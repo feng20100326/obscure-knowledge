@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7e179cf65a",
+  "title": "余切定理",
+  "short_answer": "余切定理是三角学中关于三角形内切圆半径的定理。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「余切定理」",
+   "chapter": "三角学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BD%99%E5%88%87%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "三角学"
+  ],
+  "body": [
+   "余切定理是三角学中关于三角形内切圆半径的定理。",
+   "假设α, β, 与γ是三角形的三个内角，a, b, 与c是与之对应的三个对边，若",
+   "ζ=1s(s−a)(s−b)(s−c) （ζ 为这个三角形的内切圆半径），其中：",
+   "s=a+b+c2（s为三角形的半周长），",
+   "那么余切定理告诉我们：",
+   "cot⁡α2=s−aζ"
+  ],
+  "faq": [
+   {
+    "q": "余切定理是什么？",
+    "a": "余切定理是三角学中关于三角形内切圆半径的定理。（本条依据中文维基百科「余切定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "余切定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：假设α, β, 与γ是三角形的三个内角，a, b, 与c是与之对应的三个对边，若 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BD%99%E5%88%87%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e179cf65a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7e179cf65a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BD%99%E5%88%87%E5%AE%9A%E7%90%86"
+ }
+}

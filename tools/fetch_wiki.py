@@ -339,24 +339,28 @@ def build_entry(p, cat):
     }
 
 
-def fetch_members_parallel(cats, pages=5, workers=8):
+def fetch_members_parallel(cats, pages=5, workers=4):
     """并发拉取所有分类的成员列表。
     串行时 400 个分类 × 5 页 = 2000+ 次请求，每页 sleep 0.25s，耗时几十分钟；
-    并发后压到 1-2 分钟。"""
+    并发后压到 5-6 分钟。
+    注意：并发过高会触发维基 SSL EOF（连接被重置），workers 必须 ≤ 6。
+    """
     from concurrent.futures import ThreadPoolExecutor
 
     def one(c):
-        try:
-            return c, cat_members(c, 50, pages)
-        except Exception:
-            return c, []
+        for attempt in range(3):
+            try:
+                return c, cat_members(c, 50, pages)
+            except Exception:
+                time.sleep(1.0 * (attempt + 1))
+        return c, []
 
     out = []
     with ThreadPoolExecutor(max_workers=workers) as ex:
         for i, (c, m) in enumerate(ex.map(one, cats)):
             if m:
                 out.append((c, m))
-            if (i + 1) % 50 == 0:
+            if (i + 1) % 100 == 0:
                 print(f'  成员列表 {i+1}/{len(cats)}，有货分类 {len(out)}', flush=True)
     return out
 
@@ -377,6 +381,30 @@ def fetch_details_parallel(titles, workers=6):
         for res in ex.map(one, batches):
             pages.extend(res)
     return pages
+
+
+def _append_to_disk(new_entries):
+    """增量落盘：把新增条目合并进 wiki_entries.json（按标题去重）。
+    抓取中途被中断时，已完成的部分不会丢失。"""
+    if not new_entries:
+        return
+    old = []
+    if OUT.exists():
+        try:
+            old = json.loads(OUT.read_text(encoding='utf-8'))
+        except Exception:
+            old = []
+    merged = []
+    by_title = {}
+    for e in old + new_entries:
+        k = (e.get('wiki_title') or e.get('title') or e.get('id')).strip()
+        if k not in by_title:
+            by_title[k] = e
+            merged.append(e)
+        elif len(' '.join(e.get('body') or [])) > len(' '.join(by_title[k].get('body') or [])):
+            merged[merged.index(by_title[k])] = e
+            by_title[k] = e
+    OUT.write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding='utf-8')
 
 
 def main(target=300):
@@ -405,24 +433,25 @@ def main(target=300):
     print(f'阶段1完成：{len(cat_members_map)} 个分类有货，耗时 {round(time.time()-t0)}s', flush=True)
 
     # 第二阶段：筛出未收录的标题，并发取详情
+    # 注意：seen_titles 存的是原始标题，而 members 里也是原始标题，可直接比对。
+    # 候选量要多取一些——build_entry 还会按长度/分类数过滤掉一部分不合格的。
     cand = []          # (title, cat)
     for cat, members in cat_members_map:
         random.shuffle(members)
-        for t in members:
-            if t not in seen_titles:
-                cand.append((t, cat.replace('Category:', '')))
-                if len(cand) >= target * 3:   # 多取一些以抵去被过滤掉的
-                    break
-        if len(cand) >= target * 3:
+        fresh = [t for t in members if t not in seen_titles]
+        for t in fresh:
+            cand.append((t, cat.replace('Category:', '')))
+        if len(cand) >= target * 6:   # 多取以抵去 build_entry 的过滤损耗
             break
     tried = len(cand)
-    print(f'阶段2/2：候选 {tried} 个标题，并发取详情…', flush=True)
+    print(f'阶段2/2：候选 {tried} 个未收录标题，并发取详情…', flush=True)
     t1 = time.time()
     detail_pages = fetch_details_parallel([t for t, _ in cand], workers=6)
     print(f'阶段2完成：取回 {len(detail_pages)} 条详情，耗时 {round(time.time()-t1)}s', flush=True)
 
     cat_of = dict(cand)
-    for p in detail_pages:
+    # 增量落盘：每处理 50 条就写一次，中途被 kill 也不丢已完成内容
+    for n, p in enumerate(detail_pages, 1):
         e = build_entry(p, cat_of.get(p.get('title'), '其他'))
         if e and e['id'] not in seen_ids:
             seen_ids.add(e['id'])
@@ -430,6 +459,9 @@ def main(target=300):
             new.append(e)
             if len(new) >= target:
                 break
+        if n % 50 == 0:
+            _append_to_disk(new)
+            print(f'  已处理 {n}/{len(detail_pages)}，新增 {len(new)}（已增量落盘）', flush=True)
     print(f'  过滤后新增 {len(new)} 条', flush=True)
     # 写文件
     old = []

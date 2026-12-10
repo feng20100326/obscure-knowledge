@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-45d32e17e4",
+  "title": "C型尼曼匹克氏症",
+  "short_answer": "C型尼曼匹克氏症（Niemann–Pick disease, type C、NPC）是一種具有遺傳性和不可逆性的慢性惡化性腦脊髓交感神經疾病，然而可以被治療。C型尼曼匹克氏症的最低發生率大約為1:100,000至1:120,000",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「C型尼曼匹克氏症」",
+   "chapter": "罕見疾病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/C%E5%9E%8B%E5%B0%BC%E6%9B%BC%E5%8C%B9%E5%85%8B%E6%B0%8F%E7%97%87"
+  },
+  "tags": [
+   "常染色体隐性遗传疾病",
+   "罕見疾病",
+   "脂类贮积症"
+  ],
+  "body": [
+   "C型尼曼匹克氏症（Niemann–Pick disease, type C、NPC）是一種具有遺傳性和不可逆性的慢性惡化性腦脊髓交感神經疾病，然而可以被治療。C型尼曼匹克氏症的最低發生率大約為1:100,000至1:120,000",
+   "，發病年齡差異甚大，約有50％的病例在10歲之前出現，但是亦可能在60歲後才出現。大部分患者的疾病特徵為具有漸進性及致殘性的神經症狀，以及提早死亡。目前已知C型尼曼匹克氏症與NPC1和NPC2基因的突變有關。"
+  ],
+  "faq": [
+   {
+    "q": "C型尼曼匹克氏症是什么？",
+    "a": "C型尼曼匹克氏症（Niemann–Pick disease, type C、NPC）是一種具有遺傳性和不可逆性的慢性惡化性腦脊髓交感神經疾病，然而可以被治療。C型尼曼匹克氏症的最低發生率大約為1:100,000至1:120,000（本条依据中文维基百科「C型尼曼匹克氏症」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "C型尼曼匹克氏症有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：，發病年齡差異甚大，約有50％的病例在10歲之前出現，但是亦可能在60歲後才出現。大部分患者的疾病特徵為具有漸進性及致殘性的神經症狀，以及提早死亡。目前已知C型尼曼匹克氏症與NPC1和NPC2基因的突變有關。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/C%E5%9E%8B%E5%B0%BC%E6%9B%BC%E5%8C%B9%E5%85%8B%E6%B0%8F%E7%97%87"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-45d32e17e4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-45d32e17e4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/C%E5%9E%8B%E5%B0%BC%E6%9B%BC%E5%8C%B9%E5%85%8B%E6%B0%8F%E7%97%87"
+ }
+}

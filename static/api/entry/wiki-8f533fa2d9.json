@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8f533fa2d9",
+  "title": "射影微分几何",
+  "short_answer": "在数学领域中，射影微分几何研究的是在射影群变换下保持不变的数学对象（如函数、微分同胚和子流形）的性质。它融合了黎曼几何中探究不变性的思路，以及埃尔朗根纲领中通过群对称性来刻画几何学的理念。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「射影微分几何」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B0%84%E5%BD%B1%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95"
+  },
+  "tags": [
+   "射影几何",
+   "微分几何"
+  ],
+  "body": [
+   "在数学领域中，射影微分几何研究的是在射影群变换下保持不变的数学对象（如函数、微分同胚和子流形）的性质。它融合了黎曼几何中探究不变性的思路，以及埃尔朗根纲领中通过群对称性来刻画几何学的理念。",
+   "自约1890年起的一代人时间里，许多数学家对该领域进行了深入研究（包括讓·加斯東·達布、George Henri Halphen、Ernest Julius Wilczynski、E. Bompiani、圭多·富比尼和爱德华·切赫等），但尚未形成一套关于微分不变量的完整理论。",
+   "埃利·嘉当在其活动标架法中提出了一般射影联络（general projective connection）的概念。从抽象角度来看，这是埃尔朗根纲领能与微分几何相协调的普遍性层面；它也发展了射影微分几何最古老的一部分理论——即针对射影直线（projective line）的施瓦茨导数（Schwarzian derivative），这也是最简单的射影微分不变量。",
+   "从1930年代起，J. Kanitani、陈省身、A. P. Norden、G. Bol、S. P. Finikov和G. F. Laptev等人又开展了进一步的工作。然而，即使是关于曲线密切（osculation，一个明显的射影不变量主题）的基本结果，至今也缺乏一个全面的理论。",
+   "射影微分几何的理念在数学及其应用中会反复出现，但其表述方式仍然深深植根于20世纪早期的语言体系之中。"
+  ],
+  "faq": [
+   {
+    "q": "射影微分几何是什么？",
+    "a": "在数学领域中，射影微分几何研究的是在射影群变换下保持不变的数学对象（如函数、微分同胚和子流形）的性质。它融合了黎曼几何中探究不变性的思路，以及埃尔朗根纲领中通过群对称性来刻画几何学的理念。（本条依据中文维基百科「射影微分几何」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "射影微分几何有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：自约1890年起的一代人时间里，许多数学家对该领域进行了深入研究（包括讓·加斯東·達布、George Henri Halphen、Ernest Julius Wilczynski、E. Bompiani、圭多·富比尼和爱德华·切赫等），但尚未形成一套关于微分不变量的完整理论。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B0%84%E5%BD%B1%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f533fa2d9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8f533fa2d9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B0%84%E5%BD%B1%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95"
+ }
+}

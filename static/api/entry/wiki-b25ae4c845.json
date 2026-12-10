@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b25ae4c845",
+  "title": "八弦吉他",
+  "short_answer": "八弦吉他（英語：eight-string guitar）是一种有这八根弦的吉他，八弦吉不如六弦吉他和七弦吉他常见，但少数古典、爵士和重金属吉他手会使用它们。八弦吉他允许更宽的音调范围，或非标准调弦（如大三度调弦）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「八弦吉他」",
+   "chapter": "樂器小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%AB%E5%BC%A6%E5%90%89%E4%BB%96"
+  },
+  "tags": [
+   "電吉他",
+   "樂器小作品"
+  ],
+  "body": [
+   "八弦吉他（英語：eight-string guitar）是一种有这八根弦的吉他，八弦吉不如六弦吉他和七弦吉他常见，但少数古典、爵士和重金属吉他手会使用它们。八弦吉他允许更宽的音调范围，或非标准调弦（如大三度调弦）。",
+   "19世纪制作了各种非标准吉他，包括意大利人制作的Giulio Regondi和Luigi Legnani的八弦吉他。",
+   "八弦电吉在金属乐队中很受欢迎，很大程度上受到瑞典前卫金属乐队Meshuggah（成立1987年）的启发。过去十几年，金属乐队之外的当代使用也逐渐兴起，这在很大程度上要归功于Animals as Leaders及其风格上的折衷主义。"
+  ],
+  "faq": [
+   {
+    "q": "八弦吉他是什么？",
+    "a": "八弦吉他（英語：eight-string guitar）是一种有这八根弦的吉他，八弦吉不如六弦吉他和七弦吉他常见，但少数古典、爵士和重金属吉他手会使用它们。八弦吉他允许更宽的音调范围，或非标准调弦（如大三度调弦）。（本条依据中文维基百科「八弦吉他」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "八弦吉他有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：19世纪制作了各种非标准吉他，包括意大利人制作的Giulio Regondi和Luigi Legnani的八弦吉他。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%AB%E5%BC%A6%E5%90%89%E4%BB%96"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b25ae4c845.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b25ae4c845.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%AB%E5%BC%A6%E5%90%89%E4%BB%96"
+ }
+}

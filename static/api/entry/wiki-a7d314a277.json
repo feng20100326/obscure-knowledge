@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a7d314a277",
+  "title": "孔雀石綠",
+  "short_answer": "孔雀石綠（malachite green，aniline green）又稱孔雀绿，IUPAC名稱 4-[(4-dimethylaminophenyl)-phenyl-methyl]-N,N-dimethyl-aniline，是一種有毒的三苯甲烷類人工合成有機化合物，既是染料，也是消毒劑，可致癌。其製成可由1摩爾的苯甲醛和2摩爾的二甲苯胺在濃鹽酸混合下，加熱縮合成隱色素鹼，在酸性下加過氧化鉛使其氧化，並在溶液中沉澱出色素鹼。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「孔雀石綠」",
+   "chapter": "染色着色剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AD%94%E9%9B%80%E7%9F%B3%E7%B6%A0"
+  },
+  "tags": [
+   "三芳基甲烷染料",
+   "抗真菌药物",
+   "染色着色剂",
+   "生物染色剂",
+   "綠色系",
+   "色彩系"
+  ],
+  "body": [
+   "孔雀石綠（malachite green，aniline green）又稱孔雀绿，IUPAC名稱 4-[(4-dimethylaminophenyl)-phenyl-methyl]-N,N-dimethyl-aniline，是一種有毒的三苯甲烷類人工合成有機化合物，既是染料，也是消毒劑，可致癌。其製成可由1摩爾的苯甲醛和2摩爾的二甲苯胺在濃鹽酸混合下，加熱縮合成隱色素鹼，在酸性下加過氧化鉛使其氧化，並在溶液中沉澱出色素鹼。",
+   "雖然稱作孔雀石綠，但其實它不含有孔雀石（水合鹼式碳酸銅）的成份，只是兩者顏色相似而已。孔雀石主要用於銅的提煉和供作顏料，並不用於水產養殖業。"
+  ],
+  "faq": [
+   {
+    "q": "孔雀石綠是什么？",
+    "a": "孔雀石綠（malachite green，aniline green）又稱孔雀绿，IUPAC名稱 4-[(4-dimethylaminophenyl)-phenyl-methyl]-N,N-dimethyl-aniline，是一種有毒的三苯甲烷類人工合成有機化合物，既是染料，也是消毒劑，可致癌。其製成可由1摩爾的苯甲醛和2摩爾的二甲苯胺在濃鹽酸混合下，加熱縮合成隱色素鹼，在酸性下加過氧化鉛使其氧化，並在溶液中沉澱出色素鹼。（本条依据中文维基百科「孔雀石綠」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "孔雀石綠有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：雖然稱作孔雀石綠，但其實它不含有孔雀石（水合鹼式碳酸銅）的成份，只是兩者顏色相似而已。孔雀石主要用於銅的提煉和供作顏料，並不用於水產養殖業。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AD%94%E9%9B%80%E7%9F%B3%E7%B6%A0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7d314a277.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a7d314a277.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AD%94%E9%9B%80%E7%9F%B3%E7%B6%A0"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a67dce8baa",
+  "title": "与符曲线",
+  "short_answer": "“与”符曲线（英語：Ampersand curve）是二维平面内的一种四次曲线，因形状酷似“&”号而得名。其曲线方程为：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「与符曲线」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%8E%E7%AC%A6%E6%9B%B2%E7%BA%BF"
+  },
+  "tags": [
+   "四次曲线",
+   "幾何學小作品"
+  ],
+  "body": [
+   "“与”符曲线（英語：Ampersand curve）是二维平面内的一种四次曲线，因形状酷似“&”号而得名。其曲线方程为：",
+   "(y2−x2)(x−1)(2x−3)=4(x2+y2−2x)2.",
+   "所圍成的面積約為1.066555…（OEIS數列A101801）",
+   "假若在方程右邊加一個足夠小的正常數，則曲線會斷成四個閉合的連通分支，此時曲線在實域上有28條互異的雙切線，是實平面上四次曲線的雙切線數目的最大可能值。"
+  ],
+  "faq": [
+   {
+    "q": "与符曲线是什么？",
+    "a": "“与”符曲线（英語：Ampersand curve）是二维平面内的一种四次曲线，因形状酷似“&”号而得名。其曲线方程为：（本条依据中文维基百科「与符曲线」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "与符曲线有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：(y2−x2)(x−1)(2x−3)=4(x2+y2−2x)2. 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%8E%E7%AC%A6%E6%9B%B2%E7%BA%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a67dce8baa.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a67dce8baa.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%8E%E7%AC%A6%E6%9B%B2%E7%BA%BF"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-fe05bfd9cf",
+  "title": "Abc猜想",
+  "short_answer": "abc猜想（英語：abc conjecture）是一個未解決的數學猜想，最先由約瑟夫·奧斯特莱及大衛·馬瑟在1985年提出。abc猜想以三個互質正整數a, b, c描述，c是a及b的和，猜想因此得名。京都大學數理解析研究所望月新一教授於2012年提出論文證明，經過8年同行審查後於2020年4月发表，但对于该证明的正确性仍存在极大争议。对此也衍生出一BOINC項目「ABC@Home」。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Abc猜想」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Abc%E7%8C%9C%E6%83%B3"
+  },
+  "tags": [
+   "数论",
+   "猜想"
+  ],
+  "body": [
+   "abc猜想（英語：abc conjecture）是一個未解決的數學猜想，最先由約瑟夫·奧斯特莱及大衛·馬瑟在1985年提出。abc猜想以三個互質正整數a, b, c描述，c是a及b的和，猜想因此得名。京都大學數理解析研究所望月新一教授於2012年提出論文證明，經過8年同行審查後於2020年4月发表，但对于该证明的正确性仍存在极大争议。对此也衍生出一BOINC項目「ABC@Home」。",
+   "abc猜想若得證，數論中很多著名猜想可以立時得出。多利安·哥德費爾德稱abc猜想為「丟番圖分析中最重要的未解問題」。(Goldfeld 1996)"
+  ],
+  "faq": [
+   {
+    "q": "Abc猜想是什么？",
+    "a": "abc猜想（英語：abc conjecture）是一個未解決的數學猜想，最先由約瑟夫·奧斯特莱及大衛·馬瑟在1985年提出。abc猜想以三個互質正整數a, b, c描述，c是a及b的和，猜想因此得名。京都大學數理解析研究所望月新一教授於2012年提出論文證明，經過8年同行審查後於2020年4月发表，但对于该证明的正确性仍存在极大争议。对此也衍生出一BOINC項目「ABC@Home」。（本条依据中文维基百科「Abc猜想」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Abc猜想有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：abc猜想若得證，數論中很多著名猜想可以立時得出。多利安·哥德費爾德稱abc猜想為「丟番圖分析中最重要的未解問題」。(Goldfeld 1996) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Abc%E7%8C%9C%E6%83%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe05bfd9cf.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-fe05bfd9cf.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Abc%E7%8C%9C%E6%83%B3"
+ }
+}

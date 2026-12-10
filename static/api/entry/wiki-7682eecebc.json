@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7682eecebc",
+  "title": "坐標系",
+  "short_answer": "坐標（coordinates）是用來描述或標示某點在空間中絕對位置的有序數組。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「坐標系」",
+   "chapter": "坐标系",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9D%90%E6%A8%99%E7%B3%BB"
+  },
+  "tags": [
+   "坐标系",
+   "解析几何"
+  ],
+  "body": [
+   "坐標（coordinates）是用來描述或標示某點在空間中絕對位置的有序數組。",
+   "坐标轴（coordinate axis）是在某 n 维空间中的一组参数化路径，其操作型定义为：固定其他所有坐标变数，只让其中一个变数改变时，点在空间中移动所形成的轨迹，就是该变数的坐标轴。坐标轴不必然为直线，且不需要遍布全空间；两坐标轴的夹角可以是任意非零角度。",
+   "坐標系（coordinate system）是一特定的位置註記系統（參考系），用以確定某點或某目標的空間位置；其定義為：对于一个 n 维系统，能够使每一个点（目標）和一组 n 个标量（有序數組）构成一一对应的系统。坐标轴是组成坐标系的基本元素。",
+   "坐标图（coordinate graph）或坐标图形（coordinate graphic），是一个映射机制，它通过一组作为参照基准的坐标轴，将空间中的点与数值序列（坐标）建立起一对一的对应关系。"
+  ],
+  "faq": [
+   {
+    "q": "坐標系是什么？",
+    "a": "坐標（coordinates）是用來描述或標示某點在空間中絕對位置的有序數組。（本条依据中文维基百科「坐標系」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "坐標系有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：坐标轴（coordinate axis）是在某 n 维空间中的一组参数化路径，其操作型定义为：固定其他所有坐标变数，只让其中一个变数改变时，点在空间中移动所形成的轨迹，就是该变数的坐标轴。坐标轴不必然为直线，且不需要遍布全空间；两坐标轴的夹角可以是任意非零角度。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9D%90%E6%A8%99%E7%B3%BB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7682eecebc.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7682eecebc.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9D%90%E6%A8%99%E7%B3%BB"
+ }
+}

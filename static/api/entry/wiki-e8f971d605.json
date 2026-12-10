@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e8f971d605",
+  "title": "柴胡",
+  "short_answer": "柴胡（拉丁文：Bupleuri Radix），《神農本草經》中稱為茈胡，為繖形科多年生草本植物北柴胡（Bupleurum chinense DC.）和紅柴胡（Bupleurum scorzonerifolium Willd.）的根或全草。其中北柴胡又名硬柴胡，而紅柴胡又名南柴胡、軟柴胡。同屬植物如銀州柴胡、興安柴胡、長白柴胡、三島柴胡、台灣柴胡等亦可入藥。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「柴胡」",
+   "chapter": "中草藥",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9F%B4%E8%83%A1"
+  },
+  "tags": [
+   "中草藥",
+   "伞形科",
+   "发散风热药",
+   "柴胡属"
+  ],
+  "body": [
+   "柴胡（拉丁文：Bupleuri Radix），《神農本草經》中稱為茈胡，為繖形科多年生草本植物北柴胡（Bupleurum chinense DC.）和紅柴胡（Bupleurum scorzonerifolium Willd.）的根或全草。其中北柴胡又名硬柴胡，而紅柴胡又名南柴胡、軟柴胡。同屬植物如銀州柴胡、興安柴胡、長白柴胡、三島柴胡、台灣柴胡等亦可入藥。",
+   "《神农本草经》言：柴胡“主心腹肠胃结气，饮食积聚，寒热邪气，推陈致新。”现代用以疏散退热，疏肝解郁，升阳举陷。"
+  ],
+  "faq": [
+   {
+    "q": "柴胡是什么？",
+    "a": "柴胡（拉丁文：Bupleuri Radix），《神農本草經》中稱為茈胡，為繖形科多年生草本植物北柴胡（Bupleurum chinense DC.）和紅柴胡（Bupleurum scorzonerifolium Willd.）的根或全草。其中北柴胡又名硬柴胡，而紅柴胡又名南柴胡、軟柴胡。同屬植物如銀州柴胡、興安柴胡、長白柴胡、三島柴胡、台灣柴胡等亦可入藥。（本条依据中文维基百科「柴胡」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "柴胡有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：《神农本草经》言：柴胡“主心腹肠胃结气，饮食积聚，寒热邪气，推陈致新。”现代用以疏散退热，疏肝解郁，升阳举陷。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9F%B4%E8%83%A1"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8f971d605.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e8f971d605.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%9F%B4%E8%83%A1"
+ }
+}

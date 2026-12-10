@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d7d2bbb521",
+  "title": "代數幾何討論班",
+  "short_answer": "瑪麗樹林代數幾何討論班（法語：Séminaire de géométrie algébrique du Bois Marie，簡稱SGA）是20世紀60年代格羅滕迪克等人在法國高等科學研究所指導的一系列討論班。討論班的報告後來陸續出版，成為現代代數幾何的基本參考文獻。部分内容原計劃以更為詳細完整的形式寫進《代數幾何基礎》，但沒有實現。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「代數幾何討論班」",
+   "chapter": "代数几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%A8%8E%E8%AB%96%E7%8F%AD"
+  },
+  "tags": [
+   "代数几何",
+   "數學書籍"
+  ],
+  "body": [
+   "瑪麗樹林代數幾何討論班（法語：Séminaire de géométrie algébrique du Bois Marie，簡稱SGA）是20世紀60年代格羅滕迪克等人在法國高等科學研究所指導的一系列討論班。討論班的報告後來陸續出版，成為現代代數幾何的基本參考文獻。部分内容原計劃以更為詳細完整的形式寫進《代數幾何基礎》，但沒有實現。",
+   "討論班的具體情況如下。除SGA 2由北荷蘭出版公司出版以外，其他各卷都屬於施普林格出版社的Lecture Notes in Mathematics系列。",
+   "法國數學會正在進行LaTeX排版和再版。"
+  ],
+  "faq": [
+   {
+    "q": "代數幾何討論班是什么？",
+    "a": "瑪麗樹林代數幾何討論班（法語：Séminaire de géométrie algébrique du Bois Marie，簡稱SGA）是20世紀60年代格羅滕迪克等人在法國高等科學研究所指導的一系列討論班。討論班的報告後來陸續出版，成為現代代數幾何的基本參考文獻。部分内容原計劃以更為詳細完整的形式寫進《代數幾何基礎》，但沒有實現。（本条依据中文维基百科「代數幾何討論班」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "代數幾何討論班有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：討論班的具體情況如下。除SGA 2由北荷蘭出版公司出版以外，其他各卷都屬於施普林格出版社的Lecture Notes in Mathematics系列。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%A8%8E%E8%AB%96%E7%8F%AD"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7d2bbb521.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d7d2bbb521.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BB%A3%E6%95%B8%E5%B9%BE%E4%BD%95%E8%A8%8E%E8%AB%96%E7%8F%AD"
+ }
+}

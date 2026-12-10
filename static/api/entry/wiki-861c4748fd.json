@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-861c4748fd",
+  "title": "宋式彩画",
+  "short_answer": "宋式彩画指宋李诫《营造法式》中规定用于宋代建筑的彩画。宋式彩画分为三等六类：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「宋式彩画」",
+   "chapter": "宋朝建筑",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%BC%8F%E5%BD%A9%E7%94%BB"
+  },
+  "tags": [
+   "中國傳統建築",
+   "中國傳統裝飾彩畫",
+   "宋朝建筑",
+   "宋朝绘画"
+  ],
+  "body": [
+   "宋式彩画指宋李诫《营造法式》中规定用于宋代建筑的彩画。宋式彩画分为三等六类：",
+   "第一等",
+   "五彩遍装",
+   "辗玉装",
+   "第二等：",
+   "青绿叠晕棱间装"
+  ],
+  "faq": [
+   {
+    "q": "宋式彩画是什么？",
+    "a": "宋式彩画指宋李诫《营造法式》中规定用于宋代建筑的彩画。宋式彩画分为三等六类：（本条依据中文维基百科「宋式彩画」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "宋式彩画有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：第一等 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%BC%8F%E5%BD%A9%E7%94%BB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-861c4748fd.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-861c4748fd.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AE%8B%E5%BC%8F%E5%BD%A9%E7%94%BB"
+ }
+}

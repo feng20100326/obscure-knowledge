@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-897db04733",
+  "title": "小角度近似",
+  "short_answer": "小角度近似（small-angle approximations）可以在角度以弧度表示，且角度很小的情形下，近似部份三角函数的值：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「小角度近似」",
+   "chapter": "三角学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%A7%92%E5%BA%A6%E8%BF%91%E4%BC%BC"
+  },
+  "tags": [
+   "三角学"
+  ],
+  "body": [
+   "小角度近似（small-angle approximations）可以在角度以弧度表示，且角度很小的情形下，近似部份三角函数的值：",
+   "sin⁡θ≈θcos⁡θ≈1−θ22≈1tan⁡θ≈θ",
+   "上述的近似常用在物理学和工程学的各分支學科中，包括力学、电磁学、光学、地图学、天文學和计算机科学。近似的一個理由是可以大幅簡化微分方程的計算，可以用在不需要精確解的情形下。",
+   "小角度近似可以用許多的方式說明，最直接的是用三角函數的馬克勞林級數，依照逼近的階數不同，cos⁡θ可以近似為1或1−θ22.。"
+  ],
+  "faq": [
+   {
+    "q": "小角度近似是什么？",
+    "a": "小角度近似（small-angle approximations）可以在角度以弧度表示，且角度很小的情形下，近似部份三角函数的值：（本条依据中文维基百科「小角度近似」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "小角度近似有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：sin⁡θ≈θcos⁡θ≈1−θ22≈1tan⁡θ≈θ 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%A7%92%E5%BA%A6%E8%BF%91%E4%BC%BC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-897db04733.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-897db04733.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E8%A7%92%E5%BA%A6%E8%BF%91%E4%BC%BC"
+ }
+}

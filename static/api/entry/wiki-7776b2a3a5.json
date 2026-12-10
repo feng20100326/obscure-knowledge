@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7776b2a3a5",
+  "title": "克魯澤猜想",
+  "short_answer": "克魯澤猜想（英語：Crouzeix's conjecture）是矩阵分析中的一个问题，由米歇尔·克鲁泽（Michel Crouzeix）于2004年提出，其内容为：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「克魯澤猜想」",
+   "chapter": "數學領域中的人工智慧",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%8B%E9%AD%AF%E6%BE%A4%E7%8C%9C%E6%83%B3"
+  },
+  "tags": [
+   "數學領域中的人工智慧",
+   "猜想",
+   "矩陣論"
+  ],
+  "body": [
+   "克魯澤猜想（英語：Crouzeix's conjecture）是矩阵分析中的一个问题，由米歇尔·克鲁泽（Michel Crouzeix）于2004年提出，其内容为：",
+   "‖f(A)‖≤2supz∈W(A)|f(z)|,",
+   "其中W(A)是n×n复方阵A的数值域，f是在W(A)内部解析、且可连续延拓到W(A)边界的复函数。该猜想也可等价地表述为：对任意复方阵A和任意复系数多项式p，",
+   "‖p(A)‖≤2supz∈W(A)|p(z)|",
+   "成立。"
+  ],
+  "faq": [
+   {
+    "q": "克魯澤猜想是什么？",
+    "a": "克魯澤猜想（英語：Crouzeix's conjecture）是矩阵分析中的一个问题，由米歇尔·克鲁泽（Michel Crouzeix）于2004年提出，其内容为：（本条依据中文维基百科「克魯澤猜想」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "克魯澤猜想有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：‖f(A)‖≤2supz∈W(A)|f(z)|, 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%8B%E9%AD%AF%E6%BE%A4%E7%8C%9C%E6%83%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7776b2a3a5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7776b2a3a5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E9%AD%AF%E6%BE%A4%E7%8C%9C%E6%83%B3"
+ }
+}

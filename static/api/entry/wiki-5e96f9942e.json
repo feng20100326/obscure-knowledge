@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5e96f9942e",
+  "title": "外共变导数",
+  "short_answer": "在数学中，外共变导数（exterior covariant derivative），时或称为共变外导数（covariant exterior derivative），是流形上的微积分中一个非常有用的概念，它可能将利用主联络的公式化简。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「外共变导数」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%96%E5%85%B1%E5%8F%98%E5%AF%BC%E6%95%B0"
+  },
+  "tags": [
+   "微分几何",
+   "纤维丛",
+   "联络",
+   "幾何學小作品"
+  ],
+  "body": [
+   "在数学中，外共变导数（exterior covariant derivative），时或称为共变外导数（covariant exterior derivative），是流形上的微积分中一个非常有用的概念，它可能将利用主联络的公式化简。",
+   "设 P → M 是光滑流形 M 上一个主 G-丛。如果 ϕ 是 P 上一个张量性 k-形式，则其外共变导数定义为：",
+   "Dϕ(X0,X1,…,Xk)=dϕ(h(X0),h(X1),…,h(Xk))",
+   "这里 h 表示到水平子空间的投影，Hx 由联络定义，其核为该纤维丛的全空间切丛的 Vx（铅直子空间）。这里 Xi 是 P 上任何向量场。Dφ 是 P 上一个张量性 k+1 形式。",
+   "不像通常的外导数的平方是 0，我们有",
+   "D2ϕ=Ω∧ϕ"
+  ],
+  "faq": [
+   {
+    "q": "外共变导数是什么？",
+    "a": "在数学中，外共变导数（exterior covariant derivative），时或称为共变外导数（covariant exterior derivative），是流形上的微积分中一个非常有用的概念，它可能将利用主联络的公式化简。（本条依据中文维基百科「外共变导数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "外共变导数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：设 P → M 是光滑流形 M 上一个主 G-丛。如果 ϕ 是 P 上一个张量性 k-形式，则其外共变导数定义为： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%96%E5%85%B1%E5%8F%98%E5%AF%BC%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e96f9942e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5e96f9942e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A4%96%E5%85%B1%E5%8F%98%E5%AF%BC%E6%95%B0"
+ }
+}

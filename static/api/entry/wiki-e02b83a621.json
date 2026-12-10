@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e02b83a621",
+  "title": "对偶 (数学)",
+  "short_answer": "在数学领域中，对偶一般来说是以一对一的方式，常常（但并不总是）通过某个对合算子，把一种概念、公理或数学结构转化为另一种概念、公理或数学结构：如果A的对偶是B，那么B的对偶是A。由于对合有时候会存在不动点，因此A的对偶有时候会是A自身。比如射影几何中的笛沙格定理，即是在这一意义下的自对偶。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「对偶 (数学)」",
+   "chapter": "对偶理论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AF%B9%E5%81%B6_(%E6%95%B0%E5%AD%A6)"
+  },
+  "tags": [
+   "对偶理论"
+  ],
+  "body": [
+   "在数学领域中，对偶一般来说是以一对一的方式，常常（但并不总是）通过某个对合算子，把一种概念、公理或数学结构转化为另一种概念、公理或数学结构：如果A的对偶是B，那么B的对偶是A。由于对合有时候会存在不动点，因此A的对偶有时候会是A自身。比如射影几何中的笛沙格定理，即是在这一意义下的自对偶。",
+   "对偶在数学背景当中具有很多种意义，而且，尽管它是“现代数学中极为普遍且重要的概念（a very pervasive and important concept in (modern) mathematics）”并且是“在数学几乎每一个分支中都会出现的重要的一般性主题（an important general theme that has manifestations in almost every area of mathematics）”，但仍然没有一个能把对偶的所有概念统一起来的普适定义。",
+   "在两类对象之间的对偶很多都和配对（pairing），也就是把一类对象和另一类对象映射到某一族标量上的双线性函数相对应。例如，线性代数的对偶对应着把线性空间中的向量对双线性映射到标量上，广义函数及其相关的试验函数也对应着一个配对且在该配对中可用试验函数来对广义函数进行积分，庞加莱对偶从给定流形的子流形之间的配对的角度看同样也对应着交数。"
+  ],
+  "faq": [
+   {
+    "q": "对偶 (数学)是什么？",
+    "a": "在数学领域中，对偶一般来说是以一对一的方式，常常（但并不总是）通过某个对合算子，把一种概念、公理或数学结构转化为另一种概念、公理或数学结构：如果A的对偶是B，那么B的对偶是A。由于对合有时候会存在不动点，因此A的对偶有时候会是A自身。比如射影几何中的笛沙格定理，即是在这一意义下的自对偶。（本条依据中文维基百科「对偶 (数学)」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "对偶 (数学)有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：对偶在数学背景当中具有很多种意义，而且，尽管它是“现代数学中极为普遍且重要的概念（a very pervasive and important concept in (modern) mathematics）”并且是“在数学几乎每一个分支中都会出现的重要的一般性主题（an important general theme that has manifestat 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AF%B9%E5%81%B6_(%E6%95%B0%E5%AD%A6)"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e02b83a621.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e02b83a621.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AF%B9%E5%81%B6_(%E6%95%B0%E5%AD%A6)"
+ }
+}

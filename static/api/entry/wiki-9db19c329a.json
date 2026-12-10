@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9db19c329a",
+  "title": "猫琴",
+  "short_answer": "猫琴（英語：cat piano或cat organ，德語：Katzenklavier或Katzenorgel ）是一种由活猫组成的乐器。先挑选音色纯正的猫，将它们按音调高低的顺序放在笼子内，再把它们的尾巴固定在琴的键盘之下。当演奏者敲击琴键时，机械装置就会将锐利的长钉打进猫的尾巴，使得它们发出悲惨的哀鸣声。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「猫琴」",
+   "chapter": "鍵盤樂器",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%8C%AB%E7%90%B4"
+  },
+  "tags": [
+   "虐猫",
+   "鍵盤樂器"
+  ],
+  "body": [
+   "猫琴（英語：cat piano或cat organ，德語：Katzenklavier或Katzenorgel ）是一种由活猫组成的乐器。先挑选音色纯正的猫，将它们按音调高低的顺序放在笼子内，再把它们的尾巴固定在琴的键盘之下。当演奏者敲击琴键时，机械装置就会将锐利的长钉打进猫的尾巴，使得它们发出悲惨的哀鸣声。",
+   "关于猫琴在正史中没有记载。法国作家 Jean-Baptiste Weckerlin 在他的作品Musiciana记录过猫琴是用于西班牙王室的消遣；德国学者Christian Reil描述过猫琴的作用是治疗无法集中注意力的病人集中注意力。而德国学者阿塔納斯·珂雪則在他的《Musurgia Universalis》裏首次提到這種樂器。",
+   "猫琴的做法十分残忍，在历史上出现的时间非常短暂，随着人类对动物保护的重视，猫琴漸漸變得不被大眾所接受。"
+  ],
+  "faq": [
+   {
+    "q": "猫琴是什么？",
+    "a": "猫琴（英語：cat piano或cat organ，德語：Katzenklavier或Katzenorgel ）是一种由活猫组成的乐器。先挑选音色纯正的猫，将它们按音调高低的顺序放在笼子内，再把它们的尾巴固定在琴的键盘之下。当演奏者敲击琴键时，机械装置就会将锐利的长钉打进猫的尾巴，使得它们发出悲惨的哀鸣声。（本条依据中文维基百科「猫琴」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "猫琴有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：关于猫琴在正史中没有记载。法国作家 Jean-Baptiste Weckerlin 在他的作品Musiciana记录过猫琴是用于西班牙王室的消遣；德国学者Christian Reil描述过猫琴的作用是治疗无法集中注意力的病人集中注意力。而德国学者阿塔納斯·珂雪則在他的《Musurgia Universalis》裏首次提到這種樂器。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%8C%AB%E7%90%B4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9db19c329a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9db19c329a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%8C%AB%E7%90%B4"
+ }
+}

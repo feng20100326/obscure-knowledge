@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-fe6d1fe54d",
+  "title": "L系統",
+  "short_answer": "Lindenmayer系統，簡稱L系統，是由荷兰烏特勒支大學的生物学和植物学家，匈牙利裔的阿里斯蒂德·林登麦伊尔（Aristid Lindenmayer）於1968年提出的有关生长发展中的细胞交互作用的数学模型，尤其被廣泛應用於植物生長過程的研究。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「L系統」",
+   "chapter": "分形",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/L%E7%B3%BB%E7%B5%B1"
+  },
+  "tags": [
+   "分形",
+   "形式语言",
+   "计算机图形算法"
+  ],
+  "body": [
+   "Lindenmayer系統，簡稱L系統，是由荷兰烏特勒支大學的生物学和植物学家，匈牙利裔的阿里斯蒂德·林登麦伊尔（Aristid Lindenmayer）於1968年提出的有关生长发展中的细胞交互作用的数学模型，尤其被廣泛應用於植物生長過程的研究。",
+   "L-system是一系列不同形式的正规语法规则，多被用于植物生长过程建模，但是也被用于模拟各种生物体的形态。L-system也能用于生成自相似的分形，例如迭代函数系统。"
+  ],
+  "faq": [
+   {
+    "q": "L系統是什么？",
+    "a": "Lindenmayer系統，簡稱L系統，是由荷兰烏特勒支大學的生物学和植物学家，匈牙利裔的阿里斯蒂德·林登麦伊尔（Aristid Lindenmayer）於1968年提出的有关生长发展中的细胞交互作用的数学模型，尤其被廣泛應用於植物生長過程的研究。（本条依据中文维基百科「L系統」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "L系統有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：L-system是一系列不同形式的正规语法规则，多被用于植物生长过程建模，但是也被用于模拟各种生物体的形态。L-system也能用于生成自相似的分形，例如迭代函数系统。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/L%E7%B3%BB%E7%B5%B1"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe6d1fe54d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-fe6d1fe54d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/L%E7%B3%BB%E7%B5%B1"
+ }
+}

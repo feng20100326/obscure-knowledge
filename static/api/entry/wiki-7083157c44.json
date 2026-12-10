@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7083157c44",
+  "title": "PH大鋼琴",
+  "short_answer": "PH大鋼琴（英語：PH Grand Piano，簡稱：PH Piano）是一個由丹麥設計師保爾·漢寧森設計的鋼琴模型。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「PH大鋼琴」",
+   "chapter": "樂器小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/PH%E5%A4%A7%E9%8B%BC%E7%90%B4"
+  },
+  "tags": [
+   "保爾·漢寧森",
+   "艺术设计",
+   "钢琴",
+   "樂器小作品"
+  ],
+  "body": [
+   "PH大鋼琴（英語：PH Grand Piano，簡稱：PH Piano）是一個由丹麥設計師保爾·漢寧森設計的鋼琴模型。",
+   "這個設計要求是由Andreas Christensen製造公司提出的，目的是要一架即現代化又實用的鋼琴。同時，1935年漢寧森還為這家公司設計了PH立型小鋼琴。",
+   "這架鋼琴曾在多個場合和博物館中展出，包括紐約市的大都會藝術博物館和哥本哈根的丹麥藝術與設計博物館。這架鋼琴曾被阿爾瓦爾·阿爾托在他的瑪利亞別墅的音樂室里使用過。"
+  ],
+  "faq": [
+   {
+    "q": "PH大鋼琴是什么？",
+    "a": "PH大鋼琴（英語：PH Grand Piano，簡稱：PH Piano）是一個由丹麥設計師保爾·漢寧森設計的鋼琴模型。（本条依据中文维基百科「PH大鋼琴」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "PH大鋼琴有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：這個設計要求是由Andreas Christensen製造公司提出的，目的是要一架即現代化又實用的鋼琴。同時，1935年漢寧森還為這家公司設計了PH立型小鋼琴。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/PH%E5%A4%A7%E9%8B%BC%E7%90%B4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7083157c44.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7083157c44.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/PH%E5%A4%A7%E9%8B%BC%E7%90%B4"
+ }
+}

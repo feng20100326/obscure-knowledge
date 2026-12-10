@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2289323df4",
+  "title": "砷酸明礬石",
+  "short_answer": "砷酸明礬石（英語：Beudandite）是一種次生礦物，產於多金屬礦床的氧化帶。含鉛、鐵、砷酸鹽、硫酸鹽，端元分子式為：PbFe3(OH)6SO4AsO4。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「砷酸明礬石」",
+   "chapter": "硫酸鹽礦物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A0%B7%E9%85%B8%E6%98%8E%E7%A4%AC%E7%9F%B3"
+  },
+  "tags": [
+   "三方晶系矿物",
+   "含铁矿物",
+   "含铅矿物",
+   "砷酸鹽礦物",
+   "硫酸鹽礦物"
+  ],
+  "body": [
+   "砷酸明礬石（英語：Beudandite）是一種次生礦物，產於多金屬礦床的氧化帶。含鉛、鐵、砷酸鹽、硫酸鹽，端元分子式為：PbFe3(OH)6SO4AsO4。",
+   "砷酸明礬石屬於明礬石礦物的一個成員，似軟錳礦（corkite）的砷酸鹽礦物。砷酸明礬石與鉛鉄砷酸礦（segnitite）和鉛硫銻鉛礦（plumbojarosite）形成固溶體。",
+   "砷酸明礬屬三斜晶系，晶體呈板狀、銳角菱面體、假立方和假立方八面體等多種晶體習性。",
+   "伴生礦物包括胭脂紅石、臭蔥石、硫鐵礦、菱鐵礦、橄欖石、乳砷鉛銅石（bayldonite）、砷銅鉛礦（duftite）、白鉛礦和藍銅礦。"
+  ],
+  "faq": [
+   {
+    "q": "砷酸明礬石是什么？",
+    "a": "砷酸明礬石（英語：Beudandite）是一種次生礦物，產於多金屬礦床的氧化帶。含鉛、鐵、砷酸鹽、硫酸鹽，端元分子式為：PbFe3(OH)6SO4AsO4。（本条依据中文维基百科「砷酸明礬石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "砷酸明礬石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：砷酸明礬石屬於明礬石礦物的一個成員，似軟錳礦（corkite）的砷酸鹽礦物。砷酸明礬石與鉛鉄砷酸礦（segnitite）和鉛硫銻鉛礦（plumbojarosite）形成固溶體。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A0%B7%E9%85%B8%E6%98%8E%E7%A4%AC%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2289323df4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2289323df4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A0%B7%E9%85%B8%E6%98%8E%E7%A4%AC%E7%9F%B3"
+ }
+}

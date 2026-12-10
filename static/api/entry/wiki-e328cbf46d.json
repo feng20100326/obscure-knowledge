@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e328cbf46d",
+  "title": "Dar al Gani",
+  "short_answer": "Dar al Gani（也可以寫成DaG）是位於利比亞撒哈拉的一處隕石場，是一個長200公里（120英里）和最寬處為60公里（37英里）的石灰岩高原。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Dar al Gani」",
+   "chapter": "陨石",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Dar_al_Gani"
+  },
+  "tags": [
+   "利比亞地理學",
+   "散布區",
+   "陨石"
+  ],
+  "body": [
+   "Dar al Gani（也可以寫成DaG）是位於利比亞撒哈拉的一處隕石場，是一個長200公里（120英里）和最寬處為60公里（37英里）的石灰岩高原。",
+   "該處由於氣候乾燥，有利 基岩（黏土、白雲石、和石灰石）存在的地理條件，和缺乏腐蝕性的石英和砂，深色和淺色的隕石，在這一個區域都很容易被發現。",
+   "迄2001年7月，已經有869顆隕石，總重量687公斤（1,515磅）在該處被發現，最大的一顆重95公斤（209磅）。",
+   "Dar al Gani這個名稱是 隕石學會的命名委員會給的，它並不存在於利比亞的地圖上。然而，在利比亞的地質地圖上是Sarir al Qattusah高原的一部分。"
+  ],
+  "faq": [
+   {
+    "q": "Dar al Gani是什么？",
+    "a": "Dar al Gani（也可以寫成DaG）是位於利比亞撒哈拉的一處隕石場，是一個長200公里（120英里）和最寬處為60公里（37英里）的石灰岩高原。（本条依据中文维基百科「Dar al Gani」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Dar al Gani有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：該處由於氣候乾燥，有利 基岩（黏土、白雲石、和石灰石）存在的地理條件，和缺乏腐蝕性的石英和砂，深色和淺色的隕石，在這一個區域都很容易被發現。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Dar_al_Gani"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e328cbf46d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e328cbf46d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Dar_al_Gani"
+ }
+}

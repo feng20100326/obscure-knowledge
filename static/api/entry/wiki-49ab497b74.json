@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-49ab497b74",
+  "title": "燒石膏",
+  "short_answer": "燒石膏（英語：Bassanite），又稱半水石膏、熟石膏，是一種含鈣硫酸鹽礦物，化學式為CaSO4·0.5H2O或2CaSO4·H2O。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「燒石膏」",
+   "chapter": "硫酸鹽礦物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%87%92%E7%9F%B3%E8%86%8F"
+  },
+  "tags": [
+   "单斜晶系矿物",
+   "含钙矿物",
+   "硫酸鹽礦物"
+  ],
+  "body": [
+   "燒石膏（英語：Bassanite），又稱半水石膏、熟石膏，是一種含鈣硫酸鹽礦物，化學式為CaSO4·0.5H2O或2CaSO4·H2O。",
+   "燒石膏於1910年首次被描述為在維蘇威火山上出現。它以意大利古生物學家Francesco Bassani（1853–1916）的名字命名。",
+   "在維蘇威火山，它由白榴石鹼玄岩中的石膏變質和火山噴氣孔沉積物的形式出現。它出現在美國加利福尼亞州和澳大利亞的干湖床上。它也在洞穴中與石膏交疊產生。",
+   "H. Schmidt和合作研究人員在2011年報告稱，在乾燥條件下，該結構是具有空間群C2的單斜結構，但在75%的濕度下，該結構是具有空間群P3221的三方結構。 這反映出有額外的水被吸收，因此三方形式的化學式為CaSO4·0.625H2O。",
+   "中药里叫做煅石膏。甘、辛、涩，寒。归肺、胃经。"
+  ],
+  "faq": [
+   {
+    "q": "燒石膏是什么？",
+    "a": "燒石膏（英語：Bassanite），又稱半水石膏、熟石膏，是一種含鈣硫酸鹽礦物，化學式為CaSO4·0.5H2O或2CaSO4·H2O。（本条依据中文维基百科「燒石膏」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "燒石膏有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：燒石膏於1910年首次被描述為在維蘇威火山上出現。它以意大利古生物學家Francesco Bassani（1853–1916）的名字命名。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%87%92%E7%9F%B3%E8%86%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-49ab497b74.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-49ab497b74.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%87%92%E7%9F%B3%E8%86%8F"
+ }
+}

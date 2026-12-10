@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-50c31619dc",
+  "title": "地球坐标系统",
+  "short_answer": "地球坐标参考系统，简称地球坐标系统（英語：Terrestrial Coordinate System）、地球参考系统（英語：Terrestrial Reference System, TRS）或地球坐标系，是描述物体在地球及近地空间的位置的坐标参考系统。地球坐标系在大地测量学中也常被称作大地坐标系（英語：Geodetic Coordinate System）。由于地球坐标系描述的是地球及近地物体的相对位置，它与地球体应当是相对固定的，且",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「地球坐标系统」",
+   "chapter": "坐标系",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E5%9D%90%E6%A0%87%E7%B3%BB%E7%BB%9F"
+  },
+  "tags": [
+   "坐标系",
+   "大地测量学"
+  ],
+  "body": [
+   "地球坐标参考系统，简称地球坐标系统（英語：Terrestrial Coordinate System）、地球参考系统（英語：Terrestrial Reference System, TRS）或地球坐标系，是描述物体在地球及近地空间的位置的坐标参考系统。地球坐标系在大地测量学中也常被称作大地坐标系（英語：Geodetic Coordinate System）。由于地球坐标系描述的是地球及近地物体的相对位置，它与地球体应当是相对固定的，且应与地球体以相同的速率和方向一同自转，因此又称地固坐标系（英語：Earth-Fixed Coordinate System）。地球参考框架（英語：Terrestrial Reference Frame, TRF）是地球坐标系统的具体实现。",
+   "地球参考系统与天球参考系统常用于大地测量学和地球动力学等研究中，两个参考系统可以通过地球定向参数进行转换。根据国际天文联合会、国际大地测量协会以及国际大地测量学与地球物理学联合会等机构的决议，国际地球自转服务负责实现国际上常用的国际地球参考系统（ITRS）、国际天球参考系统（ICRS），并给出它们之间的转换参数。"
+  ],
+  "faq": [
+   {
+    "q": "地球坐标系统是什么？",
+    "a": "地球坐标参考系统，简称地球坐标系统（英語：Terrestrial Coordinate System）、地球参考系统（英語：Terrestrial Reference System, TRS）或地球坐标系，是描述物体在地球及近地空间的位置的坐标参考系统。地球坐标系在大地测量学中也常被称作大地坐标系（英語：Geodetic Coordinate System）。由于地球坐标系描述的是地球及近地物体的相对位置，它与地球体应当是相对固定的，且（本条依据中文维基百科「地球坐标系统」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "地球坐标系统有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：地球参考系统与天球参考系统常用于大地测量学和地球动力学等研究中，两个参考系统可以通过地球定向参数进行转换。根据国际天文联合会、国际大地测量协会以及国际大地测量学与地球物理学联合会等机构的决议，国际地球自转服务负责实现国际上常用的国际地球参考系统（ITRS）、国际天球参考系统（ICRS），并给出它们之间的转换参数。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E5%9D%90%E6%A0%87%E7%B3%BB%E7%BB%9F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-50c31619dc.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-50c31619dc.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9C%B0%E7%90%83%E5%9D%90%E6%A0%87%E7%B3%BB%E7%BB%9F"
+ }
+}

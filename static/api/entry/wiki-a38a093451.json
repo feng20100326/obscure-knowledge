@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a38a093451",
+  "title": "德摩根定律",
+  "short_answer": "在命题逻辑和逻辑代数中，德摩根定律（英語：De Morgan's laws，又称笛摩根定理、第摩根定律、对偶律等）是关于命题逻辑规律的一对法则。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「德摩根定律」",
+   "chapter": "对偶理论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%91%A9%E6%A0%B9%E5%AE%9A%E5%BE%8B"
+  },
+  "tags": [
+   "对偶理论",
+   "布尔代数",
+   "邏輯"
+  ],
+  "body": [
+   "在命题逻辑和逻辑代数中，德摩根定律（英語：De Morgan's laws，又称笛摩根定理、第摩根定律、对偶律等）是关于命题逻辑规律的一对法则。",
+   "19世纪英国数学家奥古斯塔斯·德摩根首先发现了在命题逻辑中存在着下面这些关系：",
+   "¬(p∧q)≡(¬p)∨(¬q)",
+   "¬(p∨q)≡(¬p)∧(¬q)",
+   "即：",
+   "非（ p 且 q ）等价于（ 非 p ）或（ 非 q ）"
+  ],
+  "faq": [
+   {
+    "q": "德摩根定律是什么？",
+    "a": "在命题逻辑和逻辑代数中，德摩根定律（英語：De Morgan's laws，又称笛摩根定理、第摩根定律、对偶律等）是关于命题逻辑规律的一对法则。（本条依据中文维基百科「德摩根定律」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "德摩根定律有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：19世纪英国数学家奥古斯塔斯·德摩根首先发现了在命题逻辑中存在着下面这些关系： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%91%A9%E6%A0%B9%E5%AE%9A%E5%BE%8B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a38a093451.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a38a093451.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E6%91%A9%E6%A0%B9%E5%AE%9A%E5%BE%8B"
+ }
+}

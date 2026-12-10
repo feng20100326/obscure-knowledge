@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-172239bb9e",
+  "title": "扭曲幾何",
+  "short_answer": "數學與物理學中，特別是在微分幾何與廣義相對論中，扭曲幾何（warped geometry）是度規張量可寫成如下形式的黎曼流形或勞侖茲流形：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「扭曲幾何」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%89%AD%E6%9B%B2%E5%B9%BE%E4%BD%95"
+  },
+  "tags": [
+   "廣義相對論",
+   "微分几何",
+   "幾何學小作品"
+  ],
+  "body": [
+   "數學與物理學中，特別是在微分幾何與廣義相對論中，扭曲幾何（warped geometry）是度規張量可寫成如下形式的黎曼流形或勞侖茲流形：",
+   "ds2=gab(y)dyadyb+f(y)gij(x)dxidxj",
+   "注意到幾何可以分解成y幾何與x幾何的卡氏積（Cartesian product），不過x部份受到扭曲，亦即它的大小尺度受到了一個y座標的純量函數f(y)的調整。基於此理由，扭曲幾何的度規常稱為「扭曲積度規」（warped product metric）。",
+   "扭曲幾何很有用處，以其可以運用分離變數法來解與它們有關的偏微分方程式。"
+  ],
+  "faq": [
+   {
+    "q": "扭曲幾何是什么？",
+    "a": "數學與物理學中，特別是在微分幾何與廣義相對論中，扭曲幾何（warped geometry）是度規張量可寫成如下形式的黎曼流形或勞侖茲流形：（本条依据中文维基百科「扭曲幾何」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "扭曲幾何有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：ds2=gab(y)dyadyb+f(y)gij(x)dxidxj 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%89%AD%E6%9B%B2%E5%B9%BE%E4%BD%95"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-172239bb9e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-172239bb9e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%89%AD%E6%9B%B2%E5%B9%BE%E4%BD%95"
+ }
+}

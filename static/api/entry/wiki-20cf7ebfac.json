@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-20cf7ebfac",
+  "title": "包絡線",
+  "short_answer": "包絡線（Envelope）是幾何學裡的概念，代表一條曲線與某個曲線族中的每條線都有至少一點相切。（曲線族即一些曲線的無窮集，它們有一些特定的關係。）",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「包絡線」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8C%85%E7%B5%A1%E7%B7%9A"
+  },
+  "tags": [
+   "微分几何"
+  ],
+  "body": [
+   "包絡線（Envelope）是幾何學裡的概念，代表一條曲線與某個曲線族中的每條線都有至少一點相切。（曲線族即一些曲線的無窮集，它們有一些特定的關係。）",
+   "設一個曲線族的每條曲線Cs可表示為t↦(x(s,t),y(s,t))，其中s是曲線族的參數，t是特定曲線的參數。若包絡線存在，它是由s↦(x(s,h(s)),y(s,h(s)))得出，其中h(s)以以下的方程求得：",
+   "∂y∂h∂x∂s=∂y∂s∂x∂h",
+   "若曲線族以隱函數形式 F(x,y,s)=0 表示，其包絡線的隱方程，便是求下面兩個方程的解x和y之隱函數關係。",
+   "{F(x,y,s)=0∂F(x,y,s)∂s=0",
+   "繡曲線是包絡線的例子。直線族(A−s)x+sy=(A−s)(s)（其中A是常數，s是直線族的變數）的包絡線為拋物線。"
+  ],
+  "faq": [
+   {
+    "q": "包絡線是什么？",
+    "a": "包絡線（Envelope）是幾何學裡的概念，代表一條曲線與某個曲線族中的每條線都有至少一點相切。（曲線族即一些曲線的無窮集，它們有一些特定的關係。）（本条依据中文维基百科「包絡線」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "包絡線有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：設一個曲線族的每條曲線Cs可表示為t↦(x(s,t),y(s,t))，其中s是曲線族的參數，t是特定曲線的參數。若包絡線存在，它是由s↦(x(s,h(s)),y(s,h(s)))得出，其中h(s)以以下的方程求得： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8C%85%E7%B5%A1%E7%B7%9A"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-20cf7ebfac.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-20cf7ebfac.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8C%85%E7%B5%A1%E7%B7%9A"
+ }
+}

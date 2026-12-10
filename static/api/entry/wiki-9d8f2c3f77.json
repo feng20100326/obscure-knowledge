@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9d8f2c3f77",
+  "title": "UTAU",
+  "short_answer": "UTAU是一款由日本开发者饴屋/菖蒲氏（饴屋P）于2008年3月，发布的歌声合成（Singing Voice Synthesis）软件。其名称源自日语“うたう”（意为“歌唱”）的罗马音。该软件以免费软件的形式分发，采用共享软件模式，即允许用户在不付费的情况下使用全部核心功能。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「UTAU」",
+   "chapter": "电子乐器",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/UTAU"
+  },
+  "tags": [
+   "UTAU",
+   "免费软件",
+   "电子乐器",
+   "音樂軟件"
+  ],
+  "body": [
+   "UTAU是一款由日本开发者饴屋/菖蒲氏（饴屋P）于2008年3月，发布的歌声合成（Singing Voice Synthesis）软件。其名称源自日语“うたう”（意为“歌唱”）的罗马音。该软件以免费软件的形式分发，采用共享软件模式，即允许用户在不付费的情况下使用全部核心功能。",
+   "UTAU的核心设计理念是允许终端用户自行制作并复用语音音源（Voicebanks），从而在非商业创作领域中形成了独特的生态体系。"
+  ],
+  "faq": [
+   {
+    "q": "UTAU是什么？",
+    "a": "UTAU是一款由日本开发者饴屋/菖蒲氏（饴屋P）于2008年3月，发布的歌声合成（Singing Voice Synthesis）软件。其名称源自日语“うたう”（意为“歌唱”）的罗马音。该软件以免费软件的形式分发，采用共享软件模式，即允许用户在不付费的情况下使用全部核心功能。（本条依据中文维基百科「UTAU」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "UTAU有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：UTAU的核心设计理念是允许终端用户自行制作并复用语音音源（Voicebanks），从而在非商业创作领域中形成了独特的生态体系。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/UTAU"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d8f2c3f77.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9d8f2c3f77.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/UTAU"
+ }
+}

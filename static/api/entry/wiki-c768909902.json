@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c768909902",
+  "title": "梅涅劳斯定理",
+  "short_answer": "梅涅劳斯定理（Menelaus' theorem），以古希腊数学家梅涅勞斯為名。它指出：如果一直线与△ABC的边BC、CA、AB或其延長線分别交于L、M、N，则有：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「梅涅劳斯定理」",
+   "chapter": "几何定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A2%85%E6%B6%85%E5%8A%B3%E6%96%AF%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "三角形几何",
+   "仿射几何",
+   "几何定理",
+   "欧几里得几何"
+  ],
+  "body": [
+   "梅涅劳斯定理（Menelaus' theorem），以古希腊数学家梅涅勞斯為名。它指出：如果一直线与△ABC的边BC、CA、AB或其延長線分别交于L、M、N，则有：",
+   "ANNB⋅BLLC⋅CMMA=1。",
+   "它的逆定理也成立：若有三点L、M、N分别在△ABC的边BC、CA、AB或其延长线上（有一点或三点在延长线上），且满足",
+   "ANNB⋅BLLC⋅CMMA=1",
+   "则L、M、N三点共线。利用这个逆定理，可以判断三点共线。",
+   "如果在上式中线段用有向线段表示，那么右面的结果为-1。"
+  ],
+  "faq": [
+   {
+    "q": "梅涅劳斯定理是什么？",
+    "a": "梅涅劳斯定理（Menelaus' theorem），以古希腊数学家梅涅勞斯為名。它指出：如果一直线与△ABC的边BC、CA、AB或其延長線分别交于L、M、N，则有：（本条依据中文维基百科「梅涅劳斯定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "梅涅劳斯定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：ANNB⋅BLLC⋅CMMA=1。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A2%85%E6%B6%85%E5%8A%B3%E6%96%AF%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c768909902.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c768909902.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E6%B6%85%E5%8A%B3%E6%96%AF%E5%AE%9A%E7%90%86"
+ }
+}

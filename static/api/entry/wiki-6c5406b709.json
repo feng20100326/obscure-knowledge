@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6c5406b709",
+  "title": "下四管",
+  "short_answer": "南管中的下手樂器指下列4種樂器：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「下四管」",
+   "chapter": "樂器小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%8B%E5%9B%9B%E7%AE%A1"
+  },
+  "tags": [
+   "南管",
+   "樂器小作品"
+  ],
+  "body": [
+   "南管中的下手樂器指下列4種樂器：",
+   "響盞",
+   "小竹簍中置一小鑼，隨南管琵琶指法敲擊，遇拍位則不敲。敲擊時需用手固定鑼面。",
+   "雙鐘",
+   "隨南管譜中的撩位固定敲擊，遇拍位則不敲。",
+   "叫鑼"
+  ],
+  "faq": [
+   {
+    "q": "下四管是什么？",
+    "a": "南管中的下手樂器指下列4種樂器：（本条依据中文维基百科「下四管」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "下四管有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：響盞 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%8B%E5%9B%9B%E7%AE%A1"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c5406b709.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6c5406b709.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%8B%E5%9B%9B%E7%AE%A1"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c0819aa173",
+  "title": "塞瓦定理",
+  "short_answer": "塞瓦線，或稱為賽瓦線段是三角形各顶点与其对边或对边延长线上的一点连接而成的直线段。塞瓦定理（英語：Ceva's theorem）指出：如果△ABC的塞瓦線段AD‾ 、BE‾、CF‾ 通过同一点O，则",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「塞瓦定理」",
+   "chapter": "几何定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A1%9E%E7%93%A6%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "三角形几何",
+   "仿射几何",
+   "几何定理"
+  ],
+  "body": [
+   "塞瓦線，或稱為賽瓦線段是三角形各顶点与其对边或对边延长线上的一点连接而成的直线段。塞瓦定理（英語：Ceva's theorem）指出：如果△ABC的塞瓦線段AD‾ 、BE‾、CF‾ 通过同一点O，则",
+   "BD‾DC‾⋅CE‾EA‾⋅AF‾FB‾=1",
+   "它的逆定理同样成立：若D、E、F分别在△ABC的边BC‾、CA‾、AB‾或其延长线上（都在边上或有两点在延长线上），且满足",
+   "BD‾DC‾⋅CE‾EA‾⋅AF‾FB‾=1，",
+   "则直线AD‾、BE‾、CF‾共点或彼此平行（於無限遠處共點）。当AD‾、BE‾、CF‾中的任意两直线交于一点時，则三直线共点；当AD‾、BE‾、CF‾中的任意两直线平行时，则三直线平行。",
+   "它最先由意大利數學家喬瓦尼·塞瓦證明，因而得名。此定理又譯西瓦定理或帥氏定理。"
+  ],
+  "faq": [
+   {
+    "q": "塞瓦定理是什么？",
+    "a": "塞瓦線，或稱為賽瓦線段是三角形各顶点与其对边或对边延长线上的一点连接而成的直线段。塞瓦定理（英語：Ceva's theorem）指出：如果△ABC的塞瓦線段AD‾ 、BE‾、CF‾ 通过同一点O，则（本条依据中文维基百科「塞瓦定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "塞瓦定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：BD‾DC‾⋅CE‾EA‾⋅AF‾FB‾=1 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A1%9E%E7%93%A6%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c0819aa173.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c0819aa173.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E7%93%A6%E5%AE%9A%E7%90%86"
+ }
+}

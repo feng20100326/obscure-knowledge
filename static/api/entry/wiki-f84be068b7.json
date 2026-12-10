@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f84be068b7",
+  "title": "石棺",
+  "short_answer": "石棺（英語：Sarcophagus），是一種石製的棺材或屍體容器。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「石棺」",
+   "chapter": "石头",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%A3%BA"
+  },
+  "tags": [
+   "棺材",
+   "石头"
+  ],
+  "body": [
+   "石棺（英語：Sarcophagus），是一種石製的棺材或屍體容器。",
+   "公元前5世紀，希臘歷史學家希羅多德指出，早期石棺由一種特殊的岩石造成，它們能侵蝕棺內屍體的肉。尤其是採用自特洛亞特阿蘇斯的石灰岩“lapis assius”造的棺木，他們能夠侵蝕放在裡面的屍體，因此也被稱為“sarkophagos lithos”（食肉石）。所有用石灰岩做的棺木都有這個特性，但是侵蝕的程度則有不同。",
+   "石棺通常會有華麗的紋飾，製作工藝精湛。有些更會獨立地建在地面上，作為墓碑的一部分。有些會被埋葬，或放置在地下墓室。在古埃及，石棺通常被用作皇家木乃伊的外部保護層，此外，還有數層的棺木會保著木乃伊。",
+   "另外，在切尔诺贝利核事故發生後，Sarcophagus這字也常用來形容隔絕切爾諾貝利核電站的大型混凝土結構。而在蒼蠅家族麻蠅科（Sarcophagidae，“goo-goo”）名稱的來由也一樣，其字根同時也可以翻譯成“肉食者”，但含義有所不同。"
+  ],
+  "faq": [
+   {
+    "q": "石棺是什么？",
+    "a": "石棺（英語：Sarcophagus），是一種石製的棺材或屍體容器。（本条依据中文维基百科「石棺」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "石棺有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：公元前5世紀，希臘歷史學家希羅多德指出，早期石棺由一種特殊的岩石造成，它們能侵蝕棺內屍體的肉。尤其是採用自特洛亞特阿蘇斯的石灰岩“lapis assius”造的棺木，他們能夠侵蝕放在裡面的屍體，因此也被稱為“sarkophagos lithos”（食肉石）。所有用石灰岩做的棺木都有這個特性，但是侵蝕的程度則有不同。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%A3%BA"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f84be068b7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f84be068b7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%9F%B3%E6%A3%BA"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e3b6a3551f",
+  "title": "扩张 (度量空间)",
+  "short_answer": "在数学中，扩张（英語：dilation）是从度量空间M映射到M本身的函数f，使得恒等式",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「扩张 (度量空间)」",
+   "chapter": "度量几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%89%A9%E5%BC%A0_(%E5%BA%A6%E9%87%8F%E7%A9%BA%E9%97%B4)"
+  },
+  "tags": [
+   "度量几何"
+  ],
+  "body": [
+   "在数学中，扩张（英語：dilation）是从度量空间M映射到M本身的函数f，使得恒等式",
+   "d(f(x),f(y))=rd(x,y)",
+   "对任意x,y∈M 都成立，其中d(x,y)是x到y的距离，r是正实数。",
+   "对于欧氏空间，这样的扩张相当于空间的相似。 扩张只改变对象或者说图形的大小，而不改变其形状。",
+   "欧氏空间的每个不是全等的扩张都有唯一的不动点 ，称为扩张中心。 而在全等关系中，有些全等有固定点，有些则没有。"
+  ],
+  "faq": [
+   {
+    "q": "扩张 (度量空间)是什么？",
+    "a": "在数学中，扩张（英語：dilation）是从度量空间M映射到M本身的函数f，使得恒等式（本条依据中文维基百科「扩张 (度量空间)」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "扩张 (度量空间)有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：d(f(x),f(y))=rd(x,y) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%89%A9%E5%BC%A0_(%E5%BA%A6%E9%87%8F%E7%A9%BA%E9%97%B4)"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3b6a3551f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e3b6a3551f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%89%A9%E5%BC%A0_(%E5%BA%A6%E9%87%8F%E7%A9%BA%E9%97%B4)"
+ }
+}

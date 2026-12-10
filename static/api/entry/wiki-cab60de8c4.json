@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cab60de8c4",
+  "title": "性激素",
+  "short_answer": "性激素（sex hormone）又稱性类固醇（sex steroid）、性腺皮质激素（gonadocorticoid）、性腺类固醇（gonadal steroid），是由脊椎动物性腺和肾上腺皮质网状带分泌，负责第二性征发育和副生殖器官发育的一类激素。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「性激素」",
+   "chapter": "动物的性",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%80%A7%E6%BF%80%E7%B4%A0"
+  },
+  "tags": [
+   "下丘脑—垂体—性腺轴激素",
+   "动物的性",
+   "性激素",
+   "生殖系统"
+  ],
+  "body": [
+   "性激素（sex hormone）又稱性类固醇（sex steroid）、性腺皮质激素（gonadocorticoid）、性腺类固醇（gonadal steroid），是由脊椎动物性腺和肾上腺皮质网状带分泌，负责第二性征发育和副生殖器官发育的一类激素。",
+   "性激素包括雄性激素、雌性激素和孕激素，性激素借助通过核受体的减缓基因组机制以及通过信号级联与细胞膜相关受体的快速非基因机制来传递的。多肽激素黄体生成素 、促卵泡激素和促性腺激素释放激素通常不被视为性激素，尽管它们发挥着与性相关的主要作用。"
+  ],
+  "faq": [
+   {
+    "q": "性激素是什么？",
+    "a": "性激素（sex hormone）又稱性类固醇（sex steroid）、性腺皮质激素（gonadocorticoid）、性腺类固醇（gonadal steroid），是由脊椎动物性腺和肾上腺皮质网状带分泌，负责第二性征发育和副生殖器官发育的一类激素。（本条依据中文维基百科「性激素」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "性激素有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：性激素包括雄性激素、雌性激素和孕激素，性激素借助通过核受体的减缓基因组机制以及通过信号级联与细胞膜相关受体的快速非基因机制来传递的。多肽激素黄体生成素 、促卵泡激素和促性腺激素释放激素通常不被视为性激素，尽管它们发挥着与性相关的主要作用。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%80%A7%E6%BF%80%E7%B4%A0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cab60de8c4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cab60de8c4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%80%A7%E6%BF%80%E7%B4%A0"
+ }
+}

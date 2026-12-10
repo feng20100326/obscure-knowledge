@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-80103043e7",
+  "title": "岩相学",
+  "short_answer": "岩象学（英語：Petrography）是岩石学的一个分支，专注于岩石的详细描述。研究岩相学的人被称为岩象学家（英語：petrographer）。岩石中的矿物含量和組織(texture)的关系被详细的描述。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「岩相学」",
+   "chapter": "岩石学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B2%A9%E7%9B%B8%E5%AD%A6"
+  },
+  "tags": [
+   "光学矿物学",
+   "岩相学",
+   "岩石学",
+   "考古学的方法和原则"
+  ],
+  "body": [
+   "岩象学（英語：Petrography）是岩石学的一个分支，专注于岩石的详细描述。研究岩相学的人被称为岩象学家（英語：petrographer）。岩石中的矿物含量和組織(texture)的关系被详细的描述。",
+   "岩象的描述开始与实地现场记录，其中包括手工样品放大镜描述。然而，对于岩象学家最重要的工具是岩石顯微鏡(英語：Petrographic microscope)用光學礦物學對礦物進行詳細分析在薄片中，微觀紋理和結構對於理解岩石的起源至關重要。",
+   "另外，岩象學（Petrography）雖也有人譯作岩相學，但容易與地層學中的岩相（lithofacies）誤用。故應譯作使用岩象較為標準。"
+  ],
+  "faq": [
+   {
+    "q": "岩相学是什么？",
+    "a": "岩象学（英語：Petrography）是岩石学的一个分支，专注于岩石的详细描述。研究岩相学的人被称为岩象学家（英語：petrographer）。岩石中的矿物含量和組織(texture)的关系被详细的描述。（本条依据中文维基百科「岩相学」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "岩相学有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：岩象的描述开始与实地现场记录，其中包括手工样品放大镜描述。然而，对于岩象学家最重要的工具是岩石顯微鏡(英語：Petrographic microscope)用光學礦物學對礦物進行詳細分析在薄片中，微觀紋理和結構對於理解岩石的起源至關重要。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B2%A9%E7%9B%B8%E5%AD%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-80103043e7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-80103043e7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B2%A9%E7%9B%B8%E5%AD%A6"
+ }
+}

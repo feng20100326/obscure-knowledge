@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6800b65479",
+  "title": "孤立点",
+  "short_answer": "孤立点（英語：Acnode），在数学上是指坐标满足曲线方程，但并不落在曲线上的点，是一種奇点。以下函數為例，",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「孤立点」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AD%A4%E7%AB%8B%E7%82%B9"
+  },
+  "tags": [
+   "曲線",
+   "幾何學小作品"
+  ],
+  "body": [
+   "孤立点（英語：Acnode），在数学上是指坐标满足曲线方程，但并不落在曲线上的点，是一種奇点。以下函數為例，",
+   "f(x,y)=y2+x2−x3=0",
+   "此函數在原點有一孤立點，此函數可改寫成",
+   "y2=x2(x−1)",
+   "注意x2(x−1)只在x≥1或x=0時非負，從而y有實數解，所以在x<1時，此函數只在原點(0, 0)有解。但若考慮複數，原點就不再是孤立點，因為複數平方可以是負數。事實上，雙複變數多項式之解不可能含有孤立點。"
+  ],
+  "faq": [
+   {
+    "q": "孤立点是什么？",
+    "a": "孤立点（英語：Acnode），在数学上是指坐标满足曲线方程，但并不落在曲线上的点，是一種奇点。以下函數為例，（本条依据中文维基百科「孤立点」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "孤立点有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：f(x,y)=y2+x2−x3=0 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AD%A4%E7%AB%8B%E7%82%B9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6800b65479.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6800b65479.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AD%A4%E7%AB%8B%E7%82%B9"
+ }
+}

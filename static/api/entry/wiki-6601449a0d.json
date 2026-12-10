@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6601449a0d",
+  "title": "Kappa曲线",
+  "short_answer": "Kappa曲线（kappa curve）也稱為Gutschoven曲線（Gutschoven's curve），是外形類似希臘字母ϰ的二維代數曲線，Gérard van Gutschoven在1662年就開始研究此一曲線。Kappa曲线是伊萨克·巴罗第一批用rudimentary calculus來判斷曲線切線的曲線之一。艾萨克·牛顿及約翰·白努利後來也有研究過此曲線。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Kappa曲线」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Kappa%E6%9B%B2%E7%BA%BF"
+  },
+  "tags": [
+   "曲線",
+   "幾何學小作品"
+  ],
+  "body": [
+   "Kappa曲线（kappa curve）也稱為Gutschoven曲線（Gutschoven's curve），是外形類似希臘字母ϰ的二維代數曲線，Gérard van Gutschoven在1662年就開始研究此一曲線。Kappa曲线是伊萨克·巴罗第一批用rudimentary calculus來判斷曲線切線的曲線之一。艾萨克·牛顿及約翰·白努利後來也有研究過此曲線。",
+   "Kappa曲线在笛卡兒座標系下的方程為",
+   "x2(x2+y2)=a2y2",
+   "其參數方程為",
+   "x=asin⁡t,y=asin⁡ttan⁡t.",
+   "极坐标系的方程簡單很多"
+  ],
+  "faq": [
+   {
+    "q": "Kappa曲线是什么？",
+    "a": "Kappa曲线（kappa curve）也稱為Gutschoven曲線（Gutschoven's curve），是外形類似希臘字母ϰ的二維代數曲線，Gérard van Gutschoven在1662年就開始研究此一曲線。Kappa曲线是伊萨克·巴罗第一批用rudimentary calculus來判斷曲線切線的曲線之一。艾萨克·牛顿及約翰·白努利後來也有研究過此曲線。（本条依据中文维基百科「Kappa曲线」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Kappa曲线有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：Kappa曲线在笛卡兒座標系下的方程為 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Kappa%E6%9B%B2%E7%BA%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6601449a0d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6601449a0d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Kappa%E6%9B%B2%E7%BA%BF"
+ }
+}

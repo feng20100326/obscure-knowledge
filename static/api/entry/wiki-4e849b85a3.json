@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4e849b85a3",
+  "title": "硼鋁石",
+  "short_answer": "硼鋁石（Jeremejevite）是一種鋁和硼的氟化物聚合礦物，屬硼酸鹽礦物，非常極度罕見，化學代號Al6B5O15(F,OH)3。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「硼鋁石」",
+   "chapter": "硼酸盐矿物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A1%BC%E9%8B%81%E7%9F%B3"
+  },
+  "tags": [
+   "六方晶系矿物",
+   "宝石",
+   "硼酸盐矿物"
+  ],
+  "body": [
+   "硼鋁石（Jeremejevite）是一種鋁和硼的氟化物聚合礦物，屬硼酸鹽礦物，非常極度罕見，化學代號Al6B5O15(F,OH)3。",
+   "首度於1883由Mt. Soktui, Nerschinsk發現於西伯利亞Adun-Chilon山區，並由蘇聯礦學家Pavel Vladimirovich Eremeev（1830–1899）命名。",
+   "通常夾藏於花崗岩和偉晶岩之間同電氣石、鈉長石、石英等一起參雜。已知礦區僅在帕米爾高原的塔吉克段和非洲納米比亞、德國艾菲爾山三處若干小礦坑。"
+  ],
+  "faq": [
+   {
+    "q": "硼鋁石是什么？",
+    "a": "硼鋁石（Jeremejevite）是一種鋁和硼的氟化物聚合礦物，屬硼酸鹽礦物，非常極度罕見，化學代號Al6B5O15(F,OH)3。（本条依据中文维基百科「硼鋁石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "硼鋁石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：首度於1883由Mt. Soktui, Nerschinsk發現於西伯利亞Adun-Chilon山區，並由蘇聯礦學家Pavel Vladimirovich Eremeev（1830–1899）命名。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A1%BC%E9%8B%81%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e849b85a3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4e849b85a3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A1%BC%E9%8B%81%E7%9F%B3"
+ }
+}
