@@ -79,12 +79,14 @@ def api(params, tries=3):
     for i in range(tries):
         try:
             req = u.Request(url, headers=UA)
-            return json.loads(OPENER.open(req, timeout=25).read().decode())
+            r = OPENER.open(req, timeout=25)
+            time.sleep(0.08)          # 轻微限速，避免并发下被维基限流
+            return json.loads(r.read().decode())
         except Exception as e:
             if i == tries - 1:
-                print('   API失败:', type(e).__name__, str(e)[:60])
+                print('   API失败:', type(e).__name__, str(e)[:60], flush=True)
                 return {}
-            time.sleep(2)
+            time.sleep(1.5 * (i + 1))
     return {}
 
 
@@ -337,6 +339,46 @@ def build_entry(p, cat):
     }
 
 
+def fetch_members_parallel(cats, pages=5, workers=8):
+    """并发拉取所有分类的成员列表。
+    串行时 400 个分类 × 5 页 = 2000+ 次请求，每页 sleep 0.25s，耗时几十分钟；
+    并发后压到 1-2 分钟。"""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def one(c):
+        try:
+            return c, cat_members(c, 50, pages)
+        except Exception:
+            return c, []
+
+    out = []
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        for i, (c, m) in enumerate(ex.map(one, cats)):
+            if m:
+                out.append((c, m))
+            if (i + 1) % 50 == 0:
+                print(f'  成员列表 {i+1}/{len(cats)}，有货分类 {len(out)}', flush=True)
+    return out
+
+
+def fetch_details_parallel(titles, workers=6):
+    """并发取条目详情（每次 40 个标题一批）"""
+    from concurrent.futures import ThreadPoolExecutor
+    batches = [titles[i:i + 40] for i in range(0, len(titles), 40)]
+
+    def one(b):
+        try:
+            return page_detail(b)
+        except Exception:
+            return []
+
+    pages = []
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        for res in ex.map(one, batches):
+            pages.extend(res)
+    return pages
+
+
 def main(target=300):
     # seen_titles：已收录条目的原始标题（去重主键）；seen_ids：稳定 id 集合
     raw = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else []
@@ -355,28 +397,40 @@ def main(target=300):
     if EXPAND_DEPTH >= 1:
         cats = expand_cats(cats)
         random.shuffle(cats)
-    for cat in cats:
-        if len(new) >= target:
-            break
-        # 翻页拉全量成员（每类可到数百条），否则只取前 50 个会反复撞已收录内容
-        members = cat_members(cat, 50, pages=5)
-        if not members:
-            continue
-        # 打散以避免全是同批
+
+    # 第一阶段：并发拉所有分类的成员
+    print(f'阶段1/2：并发拉取 {len(cats)} 个分类的成员列表…', flush=True)
+    t0 = time.time()
+    cat_members_map = fetch_members_parallel(cats, pages=5, workers=8)
+    print(f'阶段1完成：{len(cat_members_map)} 个分类有货，耗时 {round(time.time()-t0)}s', flush=True)
+
+    # 第二阶段：筛出未收录的标题，并发取详情
+    cand = []          # (title, cat)
+    for cat, members in cat_members_map:
         random.shuffle(members)
-        for i in range(0, len(members), 40):
+        for t in members:
+            if t not in seen_titles:
+                cand.append((t, cat.replace('Category:', '')))
+                if len(cand) >= target * 3:   # 多取一些以抵去被过滤掉的
+                    break
+        if len(cand) >= target * 3:
+            break
+    tried = len(cand)
+    print(f'阶段2/2：候选 {tried} 个标题，并发取详情…', flush=True)
+    t1 = time.time()
+    detail_pages = fetch_details_parallel([t for t, _ in cand], workers=6)
+    print(f'阶段2完成：取回 {len(detail_pages)} 条详情，耗时 {round(time.time()-t1)}s', flush=True)
+
+    cat_of = dict(cand)
+    for p in detail_pages:
+        e = build_entry(p, cat_of.get(p.get('title'), '其他'))
+        if e and e['id'] not in seen_ids:
+            seen_ids.add(e['id'])
+            seen_titles.add((e.get('wiki_title') or e['title']).strip())
+            new.append(e)
             if len(new) >= target:
                 break
-            batch = [t for t in members[i:i + 40] if t not in seen_titles]
-            tried += len(batch)
-            for p in page_detail(batch):
-                e = build_entry(p, cat.replace('Category:', ''))
-                if e and e['id'] not in seen_ids:
-                    seen_ids.add(e['id'])
-                    seen_titles.add((e.get('wiki_title') or e['title']).strip())
-                    new.append(e)
-            time.sleep(0.25)
-        print(f'  {cat}: 累计 {len(new)}', flush=True)
+    print(f'  过滤后新增 {len(new)} 条', flush=True)
     # 写文件
     old = []
     if OUT.exists():
