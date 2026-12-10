@@ -66,19 +66,25 @@ def acquire_lock():
 
 
 def git_push():
-    """串行推送，失败自动重试，避免并发撞 pack"""
+    """串行推送，失败自动重试并切换 SSL 后端/代理，避免并发撞 pack 或 schannel 抖动"""
     run(['git', 'add', '-A'])
     rc, out = run(['git', 'commit', '-m', f"auto: nightly {datetime.now():%m-%d %H:%M}"], timeout=120)
     if rc != 0 and 'nothing to commit' not in out:
         print('commit 未成功:', out[-300:])
         return False
-    for i in range(3):
-        rc, out = run(['git', 'push', 'origin', 'main'], timeout=300)
+    attempts = [
+        ['git', 'push', 'origin', 'main'],
+        ['git', '-c', 'http.sslBackend=openssl', 'push', 'origin', 'main'],
+        ['git', '-c', 'http.proxy=http://127.0.0.1:7890', 'push', 'origin', 'main'],
+        ['git', '-c', 'http.sslBackend=openssl', '-c', 'http.proxy=http://127.0.0.1:7890', 'push', 'origin', 'main'],
+    ]
+    for i, cmd in enumerate(attempts):
+        rc, out = run(cmd, timeout=300)
         if rc == 0:
-            print('push ok')
+            print(f'push ok（第{i+1}种方式）')
             return True
-        print(f'push 失败(第{i+1}次):', out[-200:])
-        time.sleep(12)
+        print(f'push 失败(第{i+1}种):', out[-200:])
+        time.sleep(10)
     return False
 
 
