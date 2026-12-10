@@ -145,10 +145,21 @@ AGENT_ENDPOINTS = [
 
 
 def agent_channels():
-    """实测每个 Agent 消费端点的 HTTP 状态——这是本库的核心可用性指标"""
+    """实测每个 Agent 消费端点的 HTTP 状态——这是本库的核心可用性指标
+    大文件（knowledge.json / jsonl）需要更长超时，否则会误报为不可达"""
+    TIMEOUTS = {
+        'api/knowledge.json': 120,
+        'api/knowledge.jsonl': 120,
+        'api/search-index.json': 90,
+        'llms.txt': 90,
+        'llms-full-0.txt': 90,
+        'api/entry/hlm-jiageng.json': 30,
+    }
     out = {}
     for path, desc in AGENT_ENDPOINTS:
-        _, code = get(SITE + '/' + path, timeout=20)
+        _, code = get(SITE + '/' + path, timeout=TIMEOUTS.get(path, 30))
+        if code == 0:  # 超时或瞬时失败，再试一次
+            _, code = get(SITE + '/' + path, timeout=TIMEOUTS.get(path, 30))
         out[f'{path} ({desc})'] = code
     return out
 
