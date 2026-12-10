@@ -1,0 +1,134 @@
+# -*- coding: utf-8 -*-
+"""Ming-Image 监控基线（每日 10:00）
+监控三处：①知乎帖评论区 ②ModelScope 模型列表 ③hf-mirror Space
+判定：出现「量化版权重 / ComfyUI 工作流 / 显存要求降低」= 重大进展才汇报，否则静默。
+
+用法：python tools/ming_probe.py
+"""
+import json
+import re
+import ssl
+import urllib.request as u
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(r'C:\Users\35282\.dsh\bot\workspace\knowledge-site')
+STATE = ROOT / 'tools' / '_ming_state.json'
+SITE = 'https://modelscope.cn/models?name=Ming-Image'
+ZHIHU = 'https://www.zhihu.com/question/2111561440633024645'
+UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36'}
+CTX = ssl.create_default_context()
+CTX.check_hostname = False
+CTX.verify_mode = ssl.CERT_NONE
+OP = u.build_opener(u.HTTPSHandler(context=CTX))
+
+# 重大进展关键词
+KEY_MAJOR = ('量化', 'GGUF', 'int8', 'int4', '4bit', '8bit', 'ONNX', 'ComfyUI', 'comfyui',
+              '工作流', '显存', 'VRAM', '量化版权重')
+
+
+def get(url, t=40):
+    try:
+        r = OP.open(u.Request(url, headers=UA), timeout=t)
+        return r.status, r.read().decode('utf-8', 'ignore')
+    except u.HTTPError as e:
+        return e.code, ''
+    except Exception as e:
+        return 0, f'{type(e).__name__}: {str(e)[:80]}'
+
+
+def probe_zhihu():
+    """知乎评论区。40362 = 风控拦截（非机器人问题），标记为 BLOCKED 不算异常"""
+    c, b = get(ZHIHU)
+    if c == 200 and '40362' not in b:
+        # 提取评论文本
+        texts = re.findall(r'"content":"(.{0,200}?)"', b)
+        return {'status': 'OK', 'hits': len(texts), 'text': ' '.join(texts)[:600]}
+    if c == 403 or '40362' in b:
+        return {'status': 'BLOCKED', 'hits': 0, 'text': ''}
+    return {'status': f'ERR{c}', 'hits': 0, 'text': ''}
+
+
+def probe_modelscope():
+    """ModelScope 是 JS 渲染，纯 HTTP 拿不到内容。
+    优先用可选的浏览器快照文件（由 ego-lite 抓取后写入 static/_ms_snapshot.txt），
+    否则退回 HTTP 判定 JS_ONLY。"""
+    snap = ROOT / 'tools' / '_ms_snapshot.txt'
+    if snap.exists():
+        txt = snap.read_text(encoding='utf-8', errors='ignore')
+        links = re.findall(r'([\w\-]+/Ming-Image[\w\-\.]*)', txt)
+        uniq = list(dict.fromkeys(links))
+        if uniq:
+            return {'status': 'OK', 'models': uniq, 'text': txt[:2000]}
+    c, b = get(SITE)
+    if c != 200:
+        return {'status': f'ERR{c}', 'models': [], 'text': ''}
+    links = re.findall(r'/models/([\w\-]+/Ming-Image[\w\-\.]*)', b)
+    uniq = list(dict.fromkeys(links))
+    return {'status': 'OK' if uniq else 'JS_ONLY', 'models': uniq, 'text': ''}
+
+
+def probe_hf():
+    c, b = get('https://hf-mirror.com/api/models?search=Ming-Image&limit=30', t=45)
+    if c == 200:
+        try:
+            ms = json.loads(b)
+            return {'status': 'OK', 'models': [m.get('id') for m in ms][:30]}
+        except Exception:
+            return {'status': 'PARSE_FAIL', 'models': []}
+    return {'status': f'ERR{c}', 'models': []}
+
+
+def main():
+    now = datetime.now().strftime('%Y-%m-%d %H:%M')
+    zh = probe_zhihu()
+    ms = probe_modelscope()
+    hf = probe_hf()
+
+    prev = {}
+    if STATE.exists():
+        try:
+            prev = json.loads(STATE.read_text(encoding='utf-8'))
+        except Exception:
+            prev = {}
+
+    new_models = []
+    old_models = set(prev.get('modelscope_models') or [])
+    first_run = not prev.get('modelscope_models')
+    if ms['models'] and not first_run:
+        new_models = [m for m in ms['models'] if m not in old_models]
+
+    # 判定重大进展（首轮只建基线，不报增量）
+    major = []
+    if not first_run:
+        for m in new_models:
+            if any(k.lower() in m.lower() for k in KEY_MAJOR):
+                major.append(f'新模型（含量化/ComfyUI 关键词）：{m}')
+    zh_new = ''
+    if zh['status'] == 'OK' and prev.get('zhihu_text'):
+        # 与上次比对是否有新内容
+        if zh['text'] and zh['text'] != prev['zhihu_text']:
+            zh_new = '知乎评论区内容有更新'
+            if any(k in zh['text'] for k in ('量化', 'GGUF', 'ComfyUI', '工作流', '显存', 'int8', 'int4')):
+                major.append('知乎评论区出现量化/ComfyUI/显存相关讨论')
+
+    STATE.write_text(json.dumps({
+        'time': now,
+        'zhihu': zh,
+        'modelscope_models': ms['models'],
+        'hf_models': hf['models'],
+        'zhihu_text': zh['text'][:600],
+    }, ensure_ascii=False, indent=1), encoding='utf-8')
+
+    print(json.dumps({
+        'time': now, 'zhihu': zh['status'], 'modelscope': ms['status'],
+        'modelscope_count': len(ms['models']), 'first_run': first_run,
+        'new_models': new_models,
+        'hf': hf['status'], 'hf_count': len(hf['models']),
+        'major': major, 'zhihu_changed': bool(zh_new),
+    }, ensure_ascii=False, indent=1))
+    return major
+
+
+if __name__ == '__main__':
+    main()
