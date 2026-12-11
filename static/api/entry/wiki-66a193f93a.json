@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-66a193f93a",
+  "title": "皮质",
+  "short_answer": "皮质（英語：cortex）又称皮層、皮質層，指的是一个动物或植物器官表面或近表面的结构层。例如：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「皮质」",
+   "chapter": "解剖学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%9A%AE%E8%B4%A8"
+  },
+  "tags": [
+   "解剖学"
+  ],
+  "body": [
+   "皮质（英語：cortex）又称皮層、皮質層，指的是一个动物或植物器官表面或近表面的结构层。例如：",
+   "大脑皮质，又称大脑皮层，大脑的一个解剖结构，即覆盖大脑半球表面的灰质",
+   "視覺皮質",
+   "運動皮質",
+   "前額叶皮質",
+   "皮質層 (頭髮)"
+  ],
+  "faq": [
+   {
+    "q": "皮质是什么？",
+    "a": "皮质（英語：cortex）又称皮層、皮質層，指的是一个动物或植物器官表面或近表面的结构层。例如：（本条依据中文维基百科「皮质」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "皮质有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：大脑皮质，又称大脑皮层，大脑的一个解剖结构，即覆盖大脑半球表面的灰质 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%9A%AE%E8%B4%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-66a193f93a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-66a193f93a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%9A%AE%E8%B4%A8"
+ }
+}

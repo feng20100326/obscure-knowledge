@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d191babcbd",
+  "title": "沸石",
+  "short_answer": "沸石（英語：zeolite）是一类微孔结晶铝硅酸盐矿物，常用作商业吸附剂和催化剂。沸石族礦物主要由硅、铝和氧组成，其化學通式為Mn+1/n(AlO2)−(SiO2)x･yH2O，其中Mn+1/n是金属离子或H+。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「沸石」",
+   "chapter": "工业矿物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B2%B8%E7%9F%B3"
+  },
+  "tags": [
+   "催化剂",
+   "多孔介质",
+   "工业矿物",
+   "抗出血药",
+   "沸石族",
+   "网硅酸盐矿物"
+  ],
+  "body": [
+   "沸石（英語：zeolite）是一类微孔结晶铝硅酸盐矿物，常用作商业吸附剂和催化剂。沸石族礦物主要由硅、铝和氧组成，其化學通式為Mn+1/n(AlO2)−(SiO2)x･yH2O，其中Mn+1/n是金属离子或H+。",
+   "该术语最初由瑞典矿物学家阿克塞尔·弗雷德里克·克龙斯泰特 (Axel Fredrik Cronstedt) 于 1756 年提出。他观察到，快速加热一种被认为是沸石的物质，会产生大量蒸汽，这些蒸汽来自该物质吸附的水分。因此命名为沸石（瑞典語：zeolit），其名稱來自希腊文“ζέω (zéō)”（意思為沸騰的）和“λίθος (líthos)”（意思為石頭）。此后人们对沸石的研究不断深入。"
+  ],
+  "faq": [
+   {
+    "q": "沸石是什么？",
+    "a": "沸石（英語：zeolite）是一类微孔结晶铝硅酸盐矿物，常用作商业吸附剂和催化剂。沸石族礦物主要由硅、铝和氧组成，其化學通式為Mn+1/n(AlO2)−(SiO2)x･yH2O，其中Mn+1/n是金属离子或H+。（本条依据中文维基百科「沸石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "沸石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：该术语最初由瑞典矿物学家阿克塞尔·弗雷德里克·克龙斯泰特 (Axel Fredrik Cronstedt) 于 1756 年提出。他观察到，快速加热一种被认为是沸石的物质，会产生大量蒸汽，这些蒸汽来自该物质吸附的水分。因此命名为沸石（瑞典語：zeolit），其名稱來自希腊文“ζέω (zéō)”（意思為沸騰的）和“λίθος (líthos)”（意思為石頭） 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B2%B8%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d191babcbd.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d191babcbd.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%B2%B8%E7%9F%B3"
+ }
+}

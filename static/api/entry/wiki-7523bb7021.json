@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7523bb7021",
+  "title": "硅铈石",
+  "short_answer": "硅铈石（英語：Cerite）是一种含铈的复杂硅酸盐矿物族，化学式为(Ce,La,Ca)9(Mg,Fe3+)(SiO4)6(SiO3OH)(OH)3.铈和镧的含量随富铈品种（铈硅铈石，英語：cerite-(Ce)）和富镧品种（镧硅铈石，英語：cerite-(La)）而变化。 对来自芒廷帕斯的碳酸盐岩样品的分析表明，Ce2O3含量为 35.05%，La2O3为30.04%。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「硅铈石」",
+   "chapter": "礦物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A1%85%E9%93%88%E7%9F%B3"
+  },
+  "tags": [
+   "三方晶系矿物",
+   "含铁矿物",
+   "含铈矿物",
+   "岛硅酸盐矿物",
+   "稀土矿物",
+   "礦物小作品"
+  ],
+  "body": [
+   "硅铈石（英語：Cerite）是一种含铈的复杂硅酸盐矿物族，化学式为(Ce,La,Ca)9(Mg,Fe3+)(SiO4)6(SiO3OH)(OH)3.铈和镧的含量随富铈品种（铈硅铈石，英語：cerite-(Ce)）和富镧品种（镧硅铈石，英語：cerite-(La)）而变化。 对来自芒廷帕斯的碳酸盐岩样品的分析表明，Ce2O3含量为 35.05%，La2O3为30.04%。",
+   "硅铈石于1803年首次在瑞典西曼兰的Bastnäs发现。富含镧的物种镧硅铈石于2002年首次在俄罗斯科拉半岛的Khibina地块中发现。"
+  ],
+  "faq": [
+   {
+    "q": "硅铈石是什么？",
+    "a": "硅铈石（英語：Cerite）是一种含铈的复杂硅酸盐矿物族，化学式为(Ce,La,Ca)9(Mg,Fe3+)(SiO4)6(SiO3OH)(OH)3.铈和镧的含量随富铈品种（铈硅铈石，英語：cerite-(Ce)）和富镧品种（镧硅铈石，英語：cerite-(La)）而变化。 对来自芒廷帕斯的碳酸盐岩样品的分析表明，Ce2O3含量为 35.05%，La2O3为30.04%。（本条依据中文维基百科「硅铈石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "硅铈石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：硅铈石于1803年首次在瑞典西曼兰的Bastnäs发现。富含镧的物种镧硅铈石于2002年首次在俄罗斯科拉半岛的Khibina地块中发现。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A1%85%E9%93%88%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7523bb7021.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7523bb7021.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A1%85%E9%93%88%E7%9F%B3"
+ }
+}

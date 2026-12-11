@@ -144,6 +144,33 @@ AGENT_ENDPOINTS = [
 ]
 
 
+def _today_actions():
+    """从 git 当日提交自动提取「今日动作」，避免邮件里出现与事实不符的默认文案"""
+    import subprocess
+    from datetime import datetime as _dt
+    today = _dt.now().strftime('%Y-%m-%d')
+    try:
+        p = subprocess.run(['git', 'log', '--since', f'{today} 00:00', '--pretty=format:%h %s'],
+                           cwd=str(ROOT), capture_output=True, text=True,
+                           encoding='utf-8', errors='ignore', timeout=30)
+        lines = [x.strip() for x in (p.stdout or '').split('\n') if x.strip()]
+    except Exception:
+        lines = []
+    if not lines:
+        return ['（今日无提交记录）']
+    # 归纳：内容批次 / 修复 / 监控
+    batch = [x for x in lines if x.startswith(today[5:]) or 'auto:' in x or '批量' in x]
+    fixes = [x for x in lines if any(k in x for k in ('fix', '修复', 'perf', 'feat'))]
+    acts = []
+    if batch:
+        acts.append(f'内容批次 {len(batch)} 次提交（最近：{batch[-1].split(" ", 1)[-1][:40]}）')
+    if fixes:
+        acts.append(f'工程修复 {len(fixes)} 项（{fixes[0].split(" ", 1)[-1][:50]} 等）')
+    if not acts:
+        acts.append(f'今日提交 {len(lines)} 次')
+    return acts
+
+
 def agent_channels():
     """实测每个 Agent 消费端点的 HTTP 状态——这是本库的核心可用性指标
     大文件（knowledge.json / jsonl）需要更长超时，否则会误报为不可达"""
@@ -216,12 +243,14 @@ def main():
     out = ROOT / '_seo_data.json'
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
 
+    # 今日动作：从 git 当日提交自动提取，不再用「未做内容改动」这种默认文案
+    data['今日动作'] = _today_actions()
     # 增长历史：每次采集追加一行，供每日邮件画增长曲线
-    hist = ROOT / '_growth_history.json'
+    hist_file = ROOT / '_growth_history.json'
     rows = []
-    if hist.exists():
+    if hist_file.exists():
         try:
-            rows = json.loads(hist.read_text(encoding='utf-8'))
+            rows = json.loads(hist_file.read_text(encoding='utf-8'))
         except Exception:
             rows = []
     ca = data.get('内容资产', {})
@@ -239,7 +268,7 @@ def main():
     for r in rows:
         seen_days[r['date']] = r
     rows = [seen_days[d] for d in sorted(seen_days)][-30:]
-    hist.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding='utf-8')
+    hist_file.write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding='utf-8')
     data['增长历史'] = rows
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
 

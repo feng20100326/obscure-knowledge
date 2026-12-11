@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6878d66131",
+  "title": "前庭神经节",
+  "short_answer": "前庭神经节（英文：Vestibular ganglion），是前庭神经的神经节，位于内耳道中。前庭神经节又被称为“斯卡帕神经节（Scarpa's ganglion）”，以纪念意大利解剖学家安东尼奥·斯卡帕。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「前庭神经节」",
+   "chapter": "解剖学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%89%8D%E5%BA%AD%E7%A5%9E%E7%BB%8F%E8%8A%82"
+  },
+  "tags": [
+   "前庭系统",
+   "神經科學",
+   "解剖学"
+  ],
+  "body": [
+   "前庭神经节（英文：Vestibular ganglion），是前庭神经的神经节，位于内耳道中。前庭神经节又被称为“斯卡帕神经节（Scarpa's ganglion）”，以纪念意大利解剖学家安东尼奥·斯卡帕。",
+   "前庭神经节内含有双极神经元的细胞体，这些细胞体的长轴突（传入神经纤维）与前庭系统内的毛细胞（平衡觉感受器）形成的突触连接。这包括位于半规管内以及耳前庭（球囊、椭圆囊）内的毛细胞。",
+   "前庭神经节的大小在人出生时就基本定型。前庭神经节与螺旋神经节（听觉）是由同个神经节在早期发育时分裂而来。"
+  ],
+  "faq": [
+   {
+    "q": "前庭神经节是什么？",
+    "a": "前庭神经节（英文：Vestibular ganglion），是前庭神经的神经节，位于内耳道中。前庭神经节又被称为“斯卡帕神经节（Scarpa's ganglion）”，以纪念意大利解剖学家安东尼奥·斯卡帕。（本条依据中文维基百科「前庭神经节」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "前庭神经节有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：前庭神经节内含有双极神经元的细胞体，这些细胞体的长轴突（传入神经纤维）与前庭系统内的毛细胞（平衡觉感受器）形成的突触连接。这包括位于半规管内以及耳前庭（球囊、椭圆囊）内的毛细胞。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%89%8D%E5%BA%AD%E7%A5%9E%E7%BB%8F%E8%8A%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6878d66131.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6878d66131.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%89%8D%E5%BA%AD%E7%A5%9E%E7%BB%8F%E8%8A%82"
+ }
+}

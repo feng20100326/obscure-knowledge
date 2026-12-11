@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-bdbd8c2571",
+  "title": "歐德斯-史特勞斯猜想",
+  "short_answer": "歐德斯-史特勞斯猜想（Erdős–Straus conjecture），簡稱歐德斯猜想，是由匈牙利犹太数学家保罗·埃尔德什與德裔美國數學家恩斯特·史特勞斯於1948年共同提出的數論猜想，其陳述为：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「歐德斯-史特勞斯猜想」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AD%90%E5%BE%B7%E6%96%AF-%E5%8F%B2%E7%89%B9%E5%8B%9E%E6%96%AF%E7%8C%9C%E6%83%B3"
+  },
+  "tags": [
+   "数论",
+   "猜想"
+  ],
+  "body": [
+   "歐德斯-史特勞斯猜想（Erdős–Straus conjecture），簡稱歐德斯猜想，是由匈牙利犹太数学家保罗·埃尔德什與德裔美國數學家恩斯特·史特勞斯於1948年共同提出的數論猜想，其陳述为：",
+   "对于任何一个大于1的整数n，都有",
+   "4n=1x+1y+1z 。其中x, y, z为正整数。",
+   "例如，若n = 1801，則存在一組 x = 451、y = 295364、z = 3249004 的解，使得",
+   "41801=1451+1295364+13249004",
+   "在基本式子中，只需考慮 n = p 為素數的情況，因為若"
+  ],
+  "faq": [
+   {
+    "q": "歐德斯-史特勞斯猜想是什么？",
+    "a": "歐德斯-史特勞斯猜想（Erdős–Straus conjecture），簡稱歐德斯猜想，是由匈牙利犹太数学家保罗·埃尔德什與德裔美國數學家恩斯特·史特勞斯於1948年共同提出的數論猜想，其陳述为：（本条依据中文维基百科「歐德斯-史特勞斯猜想」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "歐德斯-史特勞斯猜想有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：对于任何一个大于1的整数n，都有 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AD%90%E5%BE%B7%E6%96%AF-%E5%8F%B2%E7%89%B9%E5%8B%9E%E6%96%AF%E7%8C%9C%E6%83%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdbd8c2571.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-bdbd8c2571.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%AD%90%E5%BE%B7%E6%96%AF-%E5%8F%B2%E7%89%B9%E5%8B%9E%E6%96%AF%E7%8C%9C%E6%83%B3"
+ }
+}

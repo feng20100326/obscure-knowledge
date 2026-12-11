@@ -31,11 +31,18 @@ def build_body(data):
     lines.append('')
     lines.append('【一】内容资产（核心：供 AI Agent 引用）')
     ca = data.get('内容资产', {})
+    hist = data.get('增长历史') or []
     if ca:
         lines.append(f"  条目总数：{ca.get('total')}（唯一标题 {ca.get('唯一标题')}，必须相等）")
         lines.append(f"  领域分类：{ca.get('分类数')}")
         lines.append(f"  置信度分布：{ca.get('置信度分布', '')}")
         lines.append(f"  sitemap URL：{ca.get('sitemap_urls')}  |  llms-full 分册：{ca.get('llms_full_分册')}")
+        # 较前一日的净增（真实新增量）
+        if len(hist) >= 2:
+            prev, last = hist[-2], hist[-1]
+            d = (last.get('total') or 0) - (prev.get('total') or 0)
+            dc = (last.get('categories') or 0) - (prev.get('categories') or 0)
+            lines.append(f"  较 {prev.get('date', '')}：净增 {d} 条，分类 {dc:+d}")
     else:
         lines.append('  （本次未采集）')
     lines.append('')

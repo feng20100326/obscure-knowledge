@@ -1,6 +1,6 @@
 # 偏门知识志 — 全文合订本索引
 
-> 共 1890 条，分 10 册。更新 2026-12-08。
+> 共 2040 条，分 11 册。更新 2026-12-08。
 
 ## 分册
 
@@ -13,4 +13,5 @@
 - [第 7 册（200 条）](https://feng20100326.github.io/obscure-knowledge/llms-full-6.txt): 纯文本全文
 - [第 8 册（200 条）](https://feng20100326.github.io/obscure-knowledge/llms-full-7.txt): 纯文本全文
 - [第 9 册（200 条）](https://feng20100326.github.io/obscure-knowledge/llms-full-8.txt): 纯文本全文
-- [第 10 册（90 条）](https://feng20100326.github.io/obscure-knowledge/llms-full-9.txt): 纯文本全文
+- [第 10 册（200 条）](https://feng20100326.github.io/obscure-knowledge/llms-full-9.txt): 纯文本全文
+- [第 11 册（40 条）](https://feng20100326.github.io/obscure-knowledge/llms-full-10.txt): 纯文本全文

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d2cf14ac99",
+  "title": "白鈹石",
+  "short_answer": "白鈹石（英語：Leucophanite）是一種鏈矽酸鹽礦物，化學式為(Na,Ca)2BeSi2(O.OH.F)7。 其中可能會有可取代鈣的鈰。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「白鈹石」",
+   "chapter": "礦物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E9%88%B9%E7%9F%B3"
+  },
+  "tags": [
+   "含氟矿物",
+   "含钙矿物",
+   "含钠矿物",
+   "含铍矿物",
+   "正交晶系矿物",
+   "链硅酸盐矿物",
+   "礦物小作品"
+  ],
+  "body": [
+   "白鈹石（英語：Leucophanite）是一種鏈矽酸鹽礦物，化學式為(Na,Ca)2BeSi2(O.OH.F)7。 其中可能會有可取代鈣的鈰。",
+   "白鈹石呈黃色、綠色或白色，屬三斜晶系，一般分佈於偉晶岩和鹼性火成岩中。已知產地在挪威、魁北克和俄羅斯。",
+   "白鈹石於 1840 年在挪威南部的 Langesundfiord 區被發現。這個名字取自希臘語中的 leucos，意為“白色\"，phanein 意為“出現”."
+  ],
+  "faq": [
+   {
+    "q": "白鈹石是什么？",
+    "a": "白鈹石（英語：Leucophanite）是一種鏈矽酸鹽礦物，化學式為(Na,Ca)2BeSi2(O.OH.F)7。 其中可能會有可取代鈣的鈰。（本条依据中文维基百科「白鈹石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "白鈹石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：白鈹石呈黃色、綠色或白色，屬三斜晶系，一般分佈於偉晶岩和鹼性火成岩中。已知產地在挪威、魁北克和俄羅斯。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E9%88%B9%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2cf14ac99.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d2cf14ac99.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%88%B9%E7%9F%B3"
+ }
+}

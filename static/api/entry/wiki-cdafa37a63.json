@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cdafa37a63",
+  "title": "最大公因數",
+  "short_answer": "最大公因數（英語：highest common factor，hcf）也稱最大公約數（英語：greatest common divisor，gcd）是數學詞彙，指能够整除多個非零整數的最大正整数。例如8和12的最大公因数为4。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「最大公因數」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9C%80%E5%A4%A7%E5%85%AC%E5%9B%A0%E6%95%B8"
+  },
+  "tags": [
+   "二元運算",
+   "数论",
+   "积性函数",
+   "算术"
+  ],
+  "body": [
+   "最大公因數（英語：highest common factor，hcf）也稱最大公約數（英語：greatest common divisor，gcd）是數學詞彙，指能够整除多個非零整數的最大正整数。例如8和12的最大公因数为4。",
+   "最大公因数的值至少為1，例如gcd⁡(3,7)=1；最大則為該組整數中絕對值最小的絕對值，例如gcd⁡(3,9)=3和gcd⁡(−3,9)=3。",
+   "求兩個整數最大公因數主要的方法：",
+   "列舉法：分別列出兩整數的所有因數，並找出最大的公因數。",
+   "質因數分解：分別列出兩數的質因數分解式，並計算共同項的乘積。",
+   "短除法：兩數除以其共同質因數，直到兩數互質時，所有除數的乘積即為最大公因數。"
+  ],
+  "faq": [
+   {
+    "q": "最大公因數是什么？",
+    "a": "最大公因數（英語：highest common factor，hcf）也稱最大公約數（英語：greatest common divisor，gcd）是數學詞彙，指能够整除多個非零整數的最大正整数。例如8和12的最大公因数为4。（本条依据中文维基百科「最大公因數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "最大公因數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：最大公因数的值至少為1，例如gcd⁡(3,7)=1；最大則為該組整數中絕對值最小的絕對值，例如gcd⁡(3,9)=3和gcd⁡(−3,9)=3。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9C%80%E5%A4%A7%E5%85%AC%E5%9B%A0%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cdafa37a63.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cdafa37a63.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%9C%80%E5%A4%A7%E5%85%AC%E5%9B%A0%E6%95%B8"
+ }
+}
