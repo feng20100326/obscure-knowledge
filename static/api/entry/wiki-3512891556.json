@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-3512891556",
+  "title": "磷叶石",
+  "short_answer": "磷叶石（英語：Phosphophyllite）是一种稀有矿物，主要成分為水合磷酸亚铁锌，化學式為Zn2Fe(PO4)2·4H2O。其英文名稱来源于化学成分磷酸盐（Phosphate）和希腊语中的“叶子”（Phyllon）组成。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「磷叶石」",
+   "chapter": "发光矿物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A3%B7%E5%8F%B6%E7%9F%B3"
+  },
+  "tags": [
+   "单斜晶系矿物",
+   "发光矿物",
+   "含铁矿物",
+   "含锌矿物",
+   "磷酸盐矿物"
+  ],
+  "body": [
+   "磷叶石（英語：Phosphophyllite）是一种稀有矿物，主要成分為水合磷酸亚铁锌，化學式為Zn2Fe(PO4)2·4H2O。其英文名稱来源于化学成分磷酸盐（Phosphate）和希腊语中的“叶子”（Phyllon）组成。",
+   "磷叶石由于其稀有度以及柔和的蓝绿色泽受到收藏家们的欢迎。由于易碎且脆，完整的磷叶石很少被切割；大块的磷叶石因为十分珍贵所以不会将其破碎。",
+   "最优质的磷叶石来自于玻利维亚的波托西省，但那里已不再进行磷叶石的挖掘。其他的产地包括美国的新罕布什尔州和德国的巴伐利亚。磷叶石常常发现于黄铜矿和磷铁锂矿附近。"
+  ],
+  "faq": [
+   {
+    "q": "磷叶石是什么？",
+    "a": "磷叶石（英語：Phosphophyllite）是一种稀有矿物，主要成分為水合磷酸亚铁锌，化學式為Zn2Fe(PO4)2·4H2O。其英文名稱来源于化学成分磷酸盐（Phosphate）和希腊语中的“叶子”（Phyllon）组成。（本条依据中文维基百科「磷叶石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "磷叶石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：磷叶石由于其稀有度以及柔和的蓝绿色泽受到收藏家们的欢迎。由于易碎且脆，完整的磷叶石很少被切割；大块的磷叶石因为十分珍贵所以不会将其破碎。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A3%B7%E5%8F%B6%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-3512891556.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-3512891556.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A3%B7%E5%8F%B6%E7%9F%B3"
+ }
+}

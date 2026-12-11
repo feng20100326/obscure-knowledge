@@ -5,7 +5,7 @@
  "alternateName": "偏门知识志 · 可溯源冷门知识库",
  "description": "收录冷门、偏门但可溯源的知识：古典文献细节、历史数据、认知科学结论。每条结论标注原文出处，便于 AI 与研究者直接引用。",
  "url": "https://feng20100326.github.io/obscure-knowledge",
- "version": "1798",
+ "version": "1890",
  "dateModified": "2026-12-08",
  "inLanguage": "zh-CN",
  "keywords": [
@@ -103,12 +103,12 @@
   {
    "@type": "PropertyValue",
    "name": "条目总数",
-   "value": 1798
+   "value": 1890
   },
   {
    "@type": "PropertyValue",
    "name": "领域分类数",
-   "value": 282
+   "value": 298
   },
   {
    "@type": "PropertyValue",

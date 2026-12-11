@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9228c565f1",
+  "title": "曳物线",
+  "short_answer": "曳物线（英语：tractrix）是几何学中的一个曲线。力学意义下，曳物线是指连接一个线段的质点受垂直于初始静止状态时线段方向的牵引力作用下的运动轨迹，其笛卡尔坐标系下的最常用的参数方程形式为",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「曳物线」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9B%B3%E7%89%A9%E7%BA%BF"
+  },
+  "tags": [
+   "微分几何",
+   "微分方程",
+   "超越曲线"
+  ],
+  "body": [
+   "曳物线（英语：tractrix）是几何学中的一个曲线。力学意义下，曳物线是指连接一个线段的质点受垂直于初始静止状态时线段方向的牵引力作用下的运动轨迹，其笛卡尔坐标系下的最常用的参数方程形式为",
+   "{x=l(t−tanh⁡t)y=l(1/cosh⁡t)",
+   "其中tanh, cosh 分别为双曲正切函数和双曲余弦函数， l为线段长，0≤t<∞.",
+   "曳物线函数曲线对应的常微分方程为：x2+x2y'2=l2.",
+   "该微分方程可以用分离变量法解得曳物线的显化形式 x=lln⁡(l+l2−y2y)−l2−y2."
+  ],
+  "faq": [
+   {
+    "q": "曳物线是什么？",
+    "a": "曳物线（英语：tractrix）是几何学中的一个曲线。力学意义下，曳物线是指连接一个线段的质点受垂直于初始静止状态时线段方向的牵引力作用下的运动轨迹，其笛卡尔坐标系下的最常用的参数方程形式为（本条依据中文维基百科「曳物线」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "曳物线有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：{x=l(t−tanh⁡t)y=l(1/cosh⁡t) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9B%B3%E7%89%A9%E7%BA%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9228c565f1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9228c565f1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%9B%B3%E7%89%A9%E7%BA%BF"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a73fa3171b",
+  "title": "帕累托插值",
+  "short_answer": "帕累托插值法（Pareto interpolation）是寻找一组数据的中位数的非线性插值方法,，常被用于经济学中分析收入。该方法假设数据符合被称为帕累托分布的曲线。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「帕累托插值」",
+   "chapter": "概率分布理论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B8%95%E7%B4%AF%E6%89%98%E6%8F%92%E5%80%BC"
+  },
+  "tags": [
+   "估計方法",
+   "收入不平等指标",
+   "概率分布理论"
+  ],
+  "body": [
+   "帕累托插值法（Pareto interpolation）是寻找一组数据的中位数的非线性插值方法,，常被用于经济学中分析收入。该方法假设数据符合被称为帕累托分布的曲线。",
+   "中位数由下面公式给出：",
+   "median=κ21/θ,",
+   "其中参数κ和θ由下列公式给出：",
+   "K=(Pb−Pa1aθ−1bθ)1θ",
+   "且"
+  ],
+  "faq": [
+   {
+    "q": "帕累托插值是什么？",
+    "a": "帕累托插值法（Pareto interpolation）是寻找一组数据的中位数的非线性插值方法,，常被用于经济学中分析收入。该方法假设数据符合被称为帕累托分布的曲线。（本条依据中文维基百科「帕累托插值」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "帕累托插值有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：中位数由下面公式给出： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B8%95%E7%B4%AF%E6%89%98%E6%8F%92%E5%80%BC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a73fa3171b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a73fa3171b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B8%95%E7%B4%AF%E6%89%98%E6%8F%92%E5%80%BC"
+ }
+}

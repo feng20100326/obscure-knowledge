@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-db9716fc2e",
+  "title": "国际数学物理联合会",
+  "short_answer": "国际数学物理联合会（International Association of Mathematical Physics, IAMP）是一个在1976年成立的国际组织，目的是增进数学物理学的研究，加强数学家与理论物理学家（还包括学生）的交流。联合会的普通会员一般是个人研究者，企业与组织也可以成为准会员。IAMP由一个由普通会员选举产生的执行委员会管理。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「国际数学物理联合会」",
+   "chapter": "數學組織",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E8%81%94%E5%90%88%E4%BC%9A"
+  },
+  "tags": [
+   "1976年成立的组织",
+   "數學組織",
+   "物理组织"
+  ],
+  "body": [
+   "国际数学物理联合会（International Association of Mathematical Physics, IAMP）是一个在1976年成立的国际组织，目的是增进数学物理学的研究，加强数学家与理论物理学家（还包括学生）的交流。联合会的普通会员一般是个人研究者，企业与组织也可以成为准会员。IAMP由一个由普通会员选举产生的执行委员会管理。",
+   "IAMP主办三年一次的国际数学物理大会（ICMP）。此外IAMP还会支持一些小型会议。",
+   "IAMP目前颁发两个奖项：庞加莱奖（1997年创办）、早期职业奖（Early Career Award，2009年创办）。"
+  ],
+  "faq": [
+   {
+    "q": "国际数学物理联合会是什么？",
+    "a": "国际数学物理联合会（International Association of Mathematical Physics, IAMP）是一个在1976年成立的国际组织，目的是增进数学物理学的研究，加强数学家与理论物理学家（还包括学生）的交流。联合会的普通会员一般是个人研究者，企业与组织也可以成为准会员。IAMP由一个由普通会员选举产生的执行委员会管理。（本条依据中文维基百科「国际数学物理联合会」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "国际数学物理联合会有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：IAMP主办三年一次的国际数学物理大会（ICMP）。此外IAMP还会支持一些小型会议。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E8%81%94%E5%90%88%E4%BC%9A"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-db9716fc2e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-db9716fc2e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E8%81%94%E5%90%88%E4%BC%9A"
+ }
+}

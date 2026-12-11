@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-bcb9cad172",
+  "title": "形式球",
+  "short_answer": "形式球是一個拓樸學上的概念，將球體的概念繼續延伸至包括球心距為負數的「球體」及不被包圍的狀況。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「形式球」",
+   "chapter": "拓扑学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%BD%A2%E5%BC%8F%E7%90%83"
+  },
+  "tags": [
+   "拓扑学"
+  ],
+  "body": [
+   "形式球是一個拓樸學上的概念，將球體的概念繼續延伸至包括球心距為負數的「球體」及不被包圍的狀況。",
+   "形式球這個概念由Weihrauch & Schreiber (1981)提出，然後再由Tsuiki & Hattori (2008)一般化至包括球心距為負數（即一般化的形式球）的個案。",
+   "具體來說，如果(X,d)是一個度量空間，以ℝ+表示非負實數，則B+(X,d)=X×ℝ+的元素就是在X空間內的一個形式球。B(X,d)=X×ℝ的元素則被稱為「一般化的形式球」。"
+  ],
+  "faq": [
+   {
+    "q": "形式球是什么？",
+    "a": "形式球是一個拓樸學上的概念，將球體的概念繼續延伸至包括球心距為負數的「球體」及不被包圍的狀況。（本条依据中文维基百科「形式球」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "形式球有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：形式球這個概念由Weihrauch & Schreiber (1981)提出，然後再由Tsuiki & Hattori (2008)一般化至包括球心距為負數（即一般化的形式球）的個案。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%BD%A2%E5%BC%8F%E7%90%83"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcb9cad172.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-bcb9cad172.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%BD%A2%E5%BC%8F%E7%90%83"
+ }
+}

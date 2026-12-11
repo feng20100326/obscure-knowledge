@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d5b96c4339",
+  "title": "手性",
+  "short_answer": "手性，又稱對掌性（英语：chirality、/kaɪˈrælɪtiː/）一词源于希腊语词干“手”χειρ（ch[e]ir），在多种学科中表示一种重要的对称特点。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「手性」",
+   "chapter": "對稱",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%89%8B%E6%80%A7"
+  },
+  "tags": [
+   "偏振",
+   "化学性质",
+   "對稱",
+   "立體化學"
+  ],
+  "body": [
+   "手性，又稱對掌性（英语：chirality、/kaɪˈrælɪtiː/）一词源于希腊语词干“手”χειρ（ch[e]ir），在多种学科中表示一种重要的对称特点。",
+   "如果某物体与其镜像不同，则其被称为“手性的（英语：chiral）”，且其镜像是不能与原物体重合的，就如同左手和右手互为镜像而无法叠合。手性物体与其镜像被称为对映体（enantiomorph，希腊语意为“相对/相反形式”）；在有关分子概念的引用中也被称为对映异构体。可与其镜像叠合的物体被称为非手性的（achiral），有时也称为双向的（amphichiral）。"
+  ],
+  "faq": [
+   {
+    "q": "手性是什么？",
+    "a": "手性，又稱對掌性（英语：chirality、/kaɪˈrælɪtiː/）一词源于希腊语词干“手”χειρ（ch[e]ir），在多种学科中表示一种重要的对称特点。（本条依据中文维基百科「手性」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "手性有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：如果某物体与其镜像不同，则其被称为“手性的（英语：chiral）”，且其镜像是不能与原物体重合的，就如同左手和右手互为镜像而无法叠合。手性物体与其镜像被称为对映体（enantiomorph，希腊语意为“相对/相反形式”）；在有关分子概念的引用中也被称为对映异构体。可与其镜像叠合的物体被称为非手性的（achiral），有时也称为双向的（amphichiral） 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%89%8B%E6%80%A7"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5b96c4339.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d5b96c4339.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%89%8B%E6%80%A7"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c780309dd5",
+  "title": "磷氯鉛礦",
+  "short_answer": "磷氯鉛礦（英語：Pyromorphite）是一種由含鉛磷酸鹽礦物，化學式為Pb5(PO4)3Cl。有時含量足以作為鉛礦石開採。它與其他兩種礦物同屬一個系列：砷鉛礦（Pb5(AsO4)3Cl）和釩鉛礦（Pb5(VO4)3Cl），它們的外部特徵非常相似，通常只能通過化學測試區分。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「磷氯鉛礦」",
+   "chapter": "发光矿物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A3%B7%E6%B0%AF%E9%89%9B%E7%A4%A6"
+  },
+  "tags": [
+   "六方晶系矿物",
+   "发光矿物",
+   "含铅矿物",
+   "磷酸盐矿物",
+   "鹵化物礦物"
+  ],
+  "body": [
+   "磷氯鉛礦（英語：Pyromorphite）是一種由含鉛磷酸鹽礦物，化學式為Pb5(PO4)3Cl。有時含量足以作為鉛礦石開採。它與其他兩種礦物同屬一個系列：砷鉛礦（Pb5(AsO4)3Cl）和釩鉛礦（Pb5(VO4)3Cl），它們的外部特徵非常相似，通常只能通過化學測試區分。",
+   "磷氯鉛礦首先由馬丁·克拉普羅特于1784年在化学上加以区分，并于1813年由约翰·弗里德里希·路德维希·豪斯曼命名为Pyromorphite，",
+   "该名称源自希腊语的pyr（火）和morfe（形式），因為其熔化后的结晶行为。",
+   "爪哇擬青黴（Paecilomyces javanicus）是一種能從鉛污染土壤中收集並生物礦化形成磷氯鉛礦的黴菌。"
+  ],
+  "faq": [
+   {
+    "q": "磷氯鉛礦是什么？",
+    "a": "磷氯鉛礦（英語：Pyromorphite）是一種由含鉛磷酸鹽礦物，化學式為Pb5(PO4)3Cl。有時含量足以作為鉛礦石開採。它與其他兩種礦物同屬一個系列：砷鉛礦（Pb5(AsO4)3Cl）和釩鉛礦（Pb5(VO4)3Cl），它們的外部特徵非常相似，通常只能通過化學測試區分。（本条依据中文维基百科「磷氯鉛礦」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "磷氯鉛礦有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：磷氯鉛礦首先由馬丁·克拉普羅特于1784年在化学上加以区分，并于1813年由约翰·弗里德里希·路德维希·豪斯曼命名为Pyromorphite， 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A3%B7%E6%B0%AF%E9%89%9B%E7%A4%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c780309dd5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c780309dd5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A3%B7%E6%B0%AF%E9%89%9B%E7%A4%A6"
+ }
+}

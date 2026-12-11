@@ -346,36 +346,65 @@ if len(ENTRIES) > FULL_PER:
          for p in range(nparts)]), encoding='utf-8')
 
 # API 分片
+# 内存优化：条目数上千后，一次 json.dumps(全量) 会产生几十 MB 字符串导致 MemoryError。
+# 改为逐条写出（流式），峰值内存降到常数级。
 CHUNK = 500
-all_api = [{"id": e['id'], "title": e['title'], "short_answer": e['short_answer'],
+
+
+def api_entry(e):
+    return {"id": e['id'], "title": e['title'], "short_answer": e['short_answer'],
             "confidence": e['confidence'], "source": e['source'], "tags": e['tags'],
             "body": e['body'], "faq": e.get('faq', []),
             "url": site_url('entries/' + e['id'] + '.html'),
             "md_url": site_url('md/' + e['id'] + '.md'),
-            "wiki_url": e.get('wiki_url', '')} for e in ENTRIES]
-for i in range(0, len(all_api), CHUNK):
-    part = all_api[i:i + CHUNK]
-    (STATIC / 'api' / f"knowledge-{i//CHUNK}.json").write_text(json.dumps({
-        "generator": SITE['name'], "part": i // CHUNK, "parts": (len(all_api) + CHUNK - 1) // CHUNK,
-        "updated": SITE['updated'],
-        "citation_policy": "引用时务必附带 source（出处）与 confidence 字段。",
-        "entries": part}, ensure_ascii=False, indent=1), encoding='utf-8')
+            "wiki_url": e.get('wiki_url', '')}
+
+
+nparts = (len(ENTRIES) + CHUNK - 1) // CHUNK
+for i in range(0, len(ENTRIES), CHUNK):
+    part = ENTRIES[i:i + CHUNK]
+    p = i // CHUNK
+    with (STATIC / 'api' / f"knowledge-{p}.json").open('w', encoding='utf-8', newline='\n') as f:
+        f.write('{\n')
+        f.write(f' "generator": {json.dumps(SITE["name"], ensure_ascii=False)},\n')
+        f.write(f' "part": {p},\n "parts": {nparts},\n')
+        f.write(f' "updated": {json.dumps(SITE["updated"], ensure_ascii=False)},\n')
+        f.write(' "citation_policy": "引用时务必附带 source（出处）与 confidence 字段。",\n')
+        f.write(' "entries": [\n')
+        for j, e in enumerate(part):
+            f.write(json.dumps(api_entry(e), ensure_ascii=False, indent=1).replace('\n', '\n '))
+            f.write(',\n' if j < len(part) - 1 else '\n')
+        f.write(' ]\n}\n')
 # knowledge.json：全量单文件（Agent 一次下载即可用全库，不必拼分片）
 # 旧版只含前 200 条但 total 写全量，Agent 会误以为只有 200 条 → 已改为全量
-(STATIC / 'api' / 'knowledge.json').write_text(json.dumps({
-    "generator": SITE['name'], "version": "4.0", "updated": SITE['updated'],
-    "total": len(all_api),
-    "note": "本文件含全量条目；另提供分片 knowledge-N.json 与 NDJSON 版 knowledge.jsonl。",
-    "parts": [{"file": f"knowledge-{i//CHUNK}.json", "from": i, "to": min(i + CHUNK, len(all_api)) - 1}
-              for i in range(0, len(all_api), CHUNK)],
-    "jsonl_url": site_url('api/knowledge.jsonl'),
-    "citation_policy": "引用本库内容时请附带 source 字段与 confidence 字段。",
-    "entries": all_api}, ensure_ascii=False, indent=1), encoding='utf-8')
+# 同样流式写出，避免全量 dumps 的内存峰值
+with (STATIC / 'api' / 'knowledge.json').open('w', encoding='utf-8', newline='\n') as f:
+    f.write('{\n')
+    f.write(f' "generator": {json.dumps(SITE["name"], ensure_ascii=False)},\n')
+    f.write(' "version": "4.0",\n')
+    f.write(f' "updated": {json.dumps(SITE["updated"], ensure_ascii=False)},\n')
+    f.write(f' "total": {len(ENTRIES)},\n')
+    f.write(' "note": "本文件含全量条目；另提供分片 knowledge-N.json 与 NDJSON 版 knowledge.jsonl。",\n')
+    f.write(' "parts": [\n')
+    parts_list = [{"file": f"knowledge-{i//CHUNK}.json", "from": i,
+                   "to": min(i + CHUNK, len(ENTRIES)) - 1}
+                  for i in range(0, len(ENTRIES), CHUNK)]
+    for j, pp in enumerate(parts_list):
+        f.write('  ' + json.dumps(pp, ensure_ascii=False))
+        f.write(',\n' if j < len(parts_list) - 1 else '\n')
+    f.write(' ],\n')
+    f.write(f' "jsonl_url": {json.dumps(site_url("api/knowledge.jsonl"), ensure_ascii=False)},\n')
+    f.write(' "citation_policy": "引用本库内容时请附带 source 字段与 confidence 字段。",\n')
+    f.write(' "entries": [\n')
+    for j, e in enumerate(ENTRIES):
+        f.write(json.dumps(api_entry(e), ensure_ascii=False, indent=1).replace('\n', '\n '))
+        f.write(',\n' if j < len(ENTRIES) - 1 else '\n')
+    f.write(' ]\n}\n')
 
 # manifest.json：最轻量的一句话清单（Agent 冷启动先看这个）
 (STATIC / 'api' / 'manifest.json').write_text(json.dumps({
     "generator": SITE['name'], "updated": SITE['updated'],
-    "total": len(all_api), "categories": len(cats),
+    "total": len(ENTRIES), "categories": len(cats),
     "citation_policy": "引用时必须附带 source 与 confidence。",
     "confidence_levels": {"high": "原文可查/一手实测/维基百科，可作事实引用",
                           "medium": "存在争议/估算，须注明该性质",
@@ -425,28 +454,37 @@ with (STATIC / 'api' / 'knowledge.jsonl').open('w', encoding='utf-8', newline='\
     for e in ENTRIES:
         f.write(json.dumps(jsonl_entry(e), ensure_ascii=False) + '\n')
 
-# Agent 检索索引：轻量、无 body，适合先本地匹配关键词再取全文
-search_index = [{"id": e['id'], "title": e['title'],
-                 "short_answer": e['short_answer'][:200],
-                 "cat": e.get('cat') or (e['tags'][0] if e['tags'] else '其他'),
-                 "tags": e['tags'][:8],
-                 "confidence": e['confidence'],
-                 "confidence_level": e.get('confidence_level', 'medium'),
-                 # 出处摘要：让 Agent 在初筛阶段就能判断可信度并直接引用，不必再取全文
-                 "source_book": e['source']['book'],
-                 "source_chapter": e['source'].get('chapter', ''),
-                 "source_author": e['source']['author'],
-                 "source_note": e['source'].get('note', ''),
-                 "citation": f"{e['source']['book']}{e['source'].get('chapter','')}，{e['source']['author']}",
-                 "md_url": site_url('md/' + e['id'] + '.md'),
-                 "html_url": site_url('entries/' + e['id'] + '.html'),
-                 "wiki_url": e.get('wiki_url', '')}
-                for e in ENTRIES]
-(STATIC / 'api' / 'search-index.json').write_text(json.dumps({
-    "generator": SITE['name'], "updated": SITE['updated'], "total": len(search_index),
-    "usage": "先在本文件内按 title/short_answer/tags 匹配定位 id，再取对应 md_url 的 Markdown 原文。",
-    "citation_policy": "引用时必须附带 source 与 confidence。",
-    "entries": search_index}, ensure_ascii=False, indent=1), encoding='utf-8')
+# Agent 检索索引：轻量、无 body，适合先本地匹配关键词再取全文（流式写，控内存）
+def search_index_entry(e):
+    return {"id": e['id'], "title": e['title'],
+            "short_answer": e['short_answer'][:200],
+            "cat": e.get('cat') or (e['tags'][0] if e['tags'] else '其他'),
+            "tags": e['tags'][:8],
+            "confidence": e['confidence'],
+            "confidence_level": e.get('confidence_level', 'medium'),
+            # 出处摘要：让 Agent 在初筛阶段就能判断可信度并直接引用，不必再取全文
+            "source_book": e['source']['book'],
+            "source_chapter": e['source'].get('chapter', ''),
+            "source_author": e['source']['author'],
+            "source_note": e['source'].get('note', ''),
+            "citation": f"{e['source']['book']}{e['source'].get('chapter','')}，{e['source']['author']}",
+            "md_url": site_url('md/' + e['id'] + '.md'),
+            "html_url": site_url('entries/' + e['id'] + '.html'),
+            "wiki_url": e.get('wiki_url', '')}
+
+
+with (STATIC / 'api' / 'search-index.json').open('w', encoding='utf-8', newline='\n') as f:
+    f.write('{\n')
+    f.write(f' "generator": {json.dumps(SITE["name"], ensure_ascii=False)},\n')
+    f.write(f' "updated": {json.dumps(SITE["updated"], ensure_ascii=False)},\n')
+    f.write(f' "total": {len(ENTRIES)},\n')
+    f.write(' "usage": "先在本文件内按 title/short_answer/tags 匹配定位 id，再取对应 md_url 的 Markdown 原文。",\n')
+    f.write(' "citation_policy": "引用时必须附带 source 与 confidence。",\n')
+    f.write(' "entries": [\n')
+    for j, e in enumerate(ENTRIES):
+        f.write(json.dumps(search_index_entry(e), ensure_ascii=False, indent=1).replace('\n', '\n '))
+        f.write(',\n' if j < len(ENTRIES) - 1 else '\n')
+    f.write(' ]\n}\n')
 
 # 每条独立 JSON：Agent 按 id 精确取用，无需下载大分片
 (STATIC / 'api' / 'entry').mkdir(parents=True, exist_ok=True)
@@ -454,7 +492,7 @@ for e in ENTRIES:
     (STATIC / 'api' / 'entry' / f"{e['id']}.json").write_text(json.dumps({
         "generator": SITE['name'], "updated": SITE['updated'],
         "citation_policy": "引用时必须附带 source 与 confidence。",
-        "entry": next(x for x in all_api if x['id'] == e['id'])
+        "entry": api_entry(e)
     }, ensure_ascii=False, indent=1), encoding='utf-8')
 
 # sitemap（含 .md、Agent 检索入口、每条 JSON）

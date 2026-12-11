@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e232a50dc8",
+  "title": "卤化物矿物",
+  "short_answer": "卤化物矿物是具有主要卤化物阴离子（F−、Cl−、Br−和I−）的矿物。复杂的卤化物矿物也可能含有多原子阴离子。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「卤化物矿物」",
+   "chapter": "鹵化物礦物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%A4%E5%8C%96%E7%89%A9%E7%9F%BF%E7%89%A9"
+  },
+  "tags": [
+   "鹵化物礦物"
+  ],
+  "body": [
+   "卤化物矿物是具有主要卤化物阴离子（F−、Cl−、Br−和I−）的矿物。复杂的卤化物矿物也可能含有多原子阴离子。",
+   "包括以下几个例子：",
+   "氯铜矿 Cu2Cl(OH)3",
+   "氟硼钾矿  (K,Cs)BF",
+   "氟硅铵石 (β)(NH4)2SiF6",
+   "水氯镁石 MgCl2·6H2O"
+  ],
+  "faq": [
+   {
+    "q": "卤化物矿物是什么？",
+    "a": "卤化物矿物是具有主要卤化物阴离子（F−、Cl−、Br−和I−）的矿物。复杂的卤化物矿物也可能含有多原子阴离子。（本条依据中文维基百科「卤化物矿物」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "卤化物矿物有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：包括以下几个例子： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%A4%E5%8C%96%E7%89%A9%E7%9F%BF%E7%89%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e232a50dc8.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e232a50dc8.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%A4%E5%8C%96%E7%89%A9%E7%9F%BF%E7%89%A9"
+ }
+}
