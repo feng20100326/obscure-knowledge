@@ -19,9 +19,47 @@ OUT = ROOT / 'content' / 'wiki_entries.json'
 STATE = ROOT / '_seen_ids.json'
 
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
-OPENER = u.build_opener(u.HTTPSHandler(context=CTX))
+# 12-12 抓取稳定性实测结论（重要，别改反）：
+#   直连 zh.wikipedia.org：25 次请求 25 次成功（0 失败）
+#   走代理 127.0.0.1:7897：25 次请求只有 1 次成功（21 次 URLError + 3 次 HTTP 400）
+# → **必须直连**。之前的"直连会随机 SSL EOF"是短暂网络抖动，用重试即可吸收；
+#   走代理反而是主要故障源。
+# 另外两点：
+# - 环境变量里有 NO_PROXY/no_proxy、http_proxy/HTTP_PROXY 大小写双份，
+#   urllib.getproxies() 遇到会异常 → 用 ProxyHandler({}) 显式"不走环境代理"。
+# - OpenerDirector 有连接池状态，多线程共享同一 opener 会 native crash
+#   （退出码 4294967295，整条 shell 命令链被拖垮）→ 每线程独立 opener。
+import threading
+
+_TLS = threading.local()
+
+
+def _opener():
+    """当前线程专属 opener：显式直连，绕开环境变量大小写冲突"""
+    op = getattr(_TLS, 'opener', None)
+    if op is None:
+        op = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
+        _TLS.opener = op
+    return op
+
+
+OPENER = _opener()          # 主线程用
 UA = {'User-Agent': 'BiasKnowledgeBot/1.0 (educational knowledge site; contact 2194421821@qq.com)'}
 API = 'https://zh.wikipedia.org/w/api.php'
+
+# 全局限流：避免多线程同时打 API 触发维基 400 / 握手超时。
+_RATE_LOCK = threading.Lock()
+_MIN_INTERVAL = 0.12        # 秒，两次请求最小间隔
+_LAST = [0.0]
+
+
+def _throttle():
+    with _RATE_LOCK:
+        now = time.monotonic()
+        wait = _MIN_INTERVAL - (now - _LAST[0])
+        if wait > 0:
+            time.sleep(wait)
+        _LAST[0] = time.monotonic()
 
 # 冷门领域种子分类（存在性会自动校验）
 SEED_CATS = [
@@ -74,19 +112,30 @@ BAD_CATS = ('消歧义', '列表', '模板', '维基百科', '年份', 'Films', 
 BAD_TITLE = ('列表', '消歧义', '模板', '帮助', '分类:', 'Portal:', 'Wiktionary')
 
 
-def api(params, tries=3):
+def api(params, tries=6):
+    """维基 API 调用（直连）。
+    12-12 实测：直连 25/25 成功；偶发 SSL EOF/握手超时用重试吸收。
+    HTTP 400/429/503 视为维基限流，退避更久。"""
     url = API + '?' + up.urlencode(params)
+    last = ''
     for i in range(tries):
         try:
+            _throttle()
             req = u.Request(url, headers=UA)
-            r = OPENER.open(req, timeout=25)
-            time.sleep(0.08)          # 轻微限速，避免并发下被维基限流
+            r = _opener().open(req, timeout=30)
+            time.sleep(0.06)
             return json.loads(r.read().decode())
+        except u.HTTPError as e:
+            last = f'HTTP {e.code}'
+            if e.code in (400, 429, 503):
+                time.sleep(min(30, 3 * (2 ** min(i, 3))))
+            elif i < tries - 1:
+                time.sleep(1.5 * (i + 1))
         except Exception as e:
-            if i == tries - 1:
-                print('   API失败:', type(e).__name__, str(e)[:60], flush=True)
-                return {}
-            time.sleep(1.5 * (i + 1))
+            last = f'{type(e).__name__}: {str(e)[:60]}'
+            if i < tries - 1:
+                time.sleep(1.0 * (2 ** min(i, 3)))
+    print('   API失败(重试%d次):'%tries, last, flush=True)
     return {}
 
 
@@ -174,18 +223,48 @@ def expand_cats(seeds):
 
 
 def page_detail(titles):
-    """批量取 40 条的摘要+分类+URL"""
+    """批量取 40 条的摘要+分类+URL。
+    12-12 实测：经代理访问维基 API 时，exintro 参数返回的 extract 长度极不稳定
+    （同一批标题有时 0、有时数百字），导致 build_entry 大量返回 None（转换率 0/20）。
+    对策：按 exintro→无intro→exchars 三种参数组合依次尝试，取首个拿到非空 extract 的结果。
+    """
     if not titles:
         return []
-    d = api({'action': 'query', 'format': 'json', 'titles': '|'.join(titles),
-             'prop': 'extracts|info|categories', 'exintro': '1', 'explaintext': '1',
-             'inprop': 'url', 'cllimit': 'max', 'formatversion': '2'})
-    out = []
-    for p in d.get('query', {}).get('pages', []):
-        if p.get('missing'):
+    variants = [
+        {'exintro': '1', 'explaintext': '1', 'exchars': '1200'},
+        {'explaintext': '1', 'exchars': '1200'},
+        {'explaintext': '1'},
+    ]
+    best = []
+    for v in variants:
+        d = api({'action': 'query', 'format': 'json', 'titles': '|'.join(titles),
+                 'prop': 'extracts|info|categories', **v,
+                 'inprop': 'url', 'cllimit': 'max', 'formatversion': '2'})
+        pages = [p for p in d.get('query', {}).get('pages', []) if not p.get('missing')]
+        if not pages:
             continue
-        out.append(p)
-    return out
+        good = sum(1 for p in pages if len((p.get('extract') or '').strip()) >= 200)
+        if good > len([p for p in best if len((p.get('extract') or '').strip()) >= 200]):
+            best = pages
+        if good >= len(pages) * 0.8:   # 大部分拿到摘要，直接用
+            break
+
+    # 兜底：批量请求里部分条目 extract 为空（代理节点缓存差异）→ 逐条重取
+    blank = [p.get('title') for p in best if len((p.get('extract') or '').strip()) < 200]
+    if blank:
+        for t in blank:
+            d = api({'action': 'query', 'format': 'json', 'titles': t,
+                     'prop': 'extracts|info|categories', 'explaintext': '1',
+                     'inprop': 'url', 'cllimit': 'max', 'formatversion': '2'})
+            pp = d.get('query', {}).get('pages', [])
+            if not pp:
+                continue
+            for i, p in enumerate(best):
+                if p.get('title') == t:
+                    if len((pp[0].get('extract') or '').strip()) > len((p.get('extract') or '').strip()):
+                        best[i] = pp[0]
+                    break
+    return best
 
 
 # 维基百科站点维护/质量标记类分类，不是内容主题，必须剔除，否则污染标签与检索
@@ -209,14 +288,17 @@ META_CATS = {
 def clean_cats(cats):
     """剔除维基维护/质量标记类分类，保留真实主题分类"""
     # 模式匹配维基站点维护模板类分类（涵盖变体，无法穷举）
+    # 注意：'^有'、'^存在'、'^具有'、'^可'、'^未' 这类宽泛前缀会误伤真实主题分类
+    #（如「有機化學」「有蹄類」「可能世界」「未上市公司」），12-12 起改为更精确的前缀表。
     META_PATTERNS = [
-        r'^含有', r'^使用', r'^有', r'^涉及', r'^需要', r'^可能', r'^可', r'^未', r'^待',
+        r'^含有', r'^使用', r'^涉及', r'^需要', r'^可能存在', r'^未能',
         r'^引用', r'^引文', r'^格式', r'^链接', r'^注音', r'^拼音', r'^消歧义', r'^重定向',
         r'^維基百科', r'^维基百科', r'^Wikipedia:', r'^模板', r'^专题', r'^手册', r'^帮助',
         r'^条目', r'^页面', r'^特殊', r'^日期', r'^年份', r'^分类', r'^归档', r'^删除',
         r'^请求', r'^存疑', r'^非正式', r'^原始', r'^所有', r'^所有条目', r'^ISO',
         r'^Mainframe', r'^ISBN', r'^SVG', r'^IPA', r'^CJK', r'^繁體', r'^簡體',
-        r'^以.*排序', r'^需.*的頁面', r'^包含', r'^附有', r'^附帶', r'^具有', r'^存在',
+        r'^以.*排序', r'^需.*的頁面', r'^包含', r'^附有', r'^附帶', r'^具有.*特徵',
+        r'^存在.*錯誤', r'^可能.*錯誤', r'^未被', r'^可用',
     ]
     out = []
     for c in cats:
@@ -285,6 +367,10 @@ def build_entry(p, cat):
     url = (p.get('fullurl') or '').strip()
     cats = [c['title'].replace('Category:', '') for c in (p.get('categories') or [])]
     cats = clean_cats(cats)
+    # 兜底：维基 API 返回的 categories 常被 clean_cats 清空（全是维护性标签），
+    # 此时用抓取时所属的来源分类顶上，避免条目被误杀。
+    if not cats and cat:
+        cats = [cat]
     # 过滤
     if not title or not extract or not url:
         return None
@@ -339,12 +425,12 @@ def build_entry(p, cat):
     }
 
 
-def fetch_members_parallel(cats, pages=5, workers=4):
+def fetch_members_parallel(cats, pages=5, workers=3):
     """并发拉取所有分类的成员列表。
     串行时 400 个分类 × 5 页 = 2000+ 次请求，每页 sleep 0.25s，耗时几十分钟；
     并发后压到 5-6 分钟。
-    注意：并发过高会触发维基 SSL EOF（连接被重置），workers 必须 ≤ 6。
-    """
+    注意：并发过高会触发维基限流（HTTP 400）或 SSL EOF，workers 必须 ≤ 4，
+    且必须配合 api() 里的全局限流器（_throttle）。"""
     from concurrent.futures import ThreadPoolExecutor
 
     def one(c):
@@ -365,16 +451,22 @@ def fetch_members_parallel(cats, pages=5, workers=4):
     return out
 
 
-def fetch_details_parallel(titles, workers=6):
-    """并发取条目详情（每次 40 个标题一批）"""
+def fetch_details_parallel(titles, workers=3):
+    """并发取条目详情（每次 40 个标题一批）。
+    workers 保持较低（3）：经代理访问维基时并发过高会随机返回空 extract。"""
     from concurrent.futures import ThreadPoolExecutor
     batches = [titles[i:i + 40] for i in range(0, len(titles), 40)]
 
     def one(b):
-        try:
-            return page_detail(b)
-        except Exception:
-            return []
+        for _ in range(2):
+            try:
+                r = page_detail(b)
+                if r:
+                    return r
+            except Exception:
+                pass
+            time.sleep(1.0)
+        return []
 
     pages = []
     with ThreadPoolExecutor(max_workers=workers) as ex:

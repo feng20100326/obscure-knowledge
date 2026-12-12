@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-955c5af6d1",
+  "title": "当归",
+  "short_answer": "当归（学名：Angelica sinensis），属繖形科的一种植物，別名：白蘄、乾歸、補血草、馬尾歸。一般作为药用。產季：秋末。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「当归」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%BD%93%E5%BD%92"
+  },
+  "tags": [
+   "1900年描述的植物",
+   "中药",
+   "可食用伞形科",
+   "当归属",
+   "藥用植物"
+  ],
+  "body": [
+   "当归（学名：Angelica sinensis），属繖形科的一种植物，別名：白蘄、乾歸、補血草、馬尾歸。一般作为药用。產季：秋末。",
+   "其种加词“sinensis”意为“中华的”。",
+   "== 形态 ==",
+   "多年生草本植物，高0.4～1米。茎直立，有纵直槽纹，无毛。二或三回三出式羽状复叶，小叶卵形，浅裂或有缺刻。开白色花，复伞状花序，顶生。矩圆形双悬果，侧棱有宽翅，边缘为淡紫色。花期6～7月，果期7～8月。",
+   "== 分布 ==",
+   "在中国分布于甘肃、云南、四川、青海、陕西、湖南、湖北、贵州等地，各地均有栽培，以甘肅岷縣出產的最佳，又称为“岷归”。当归的根可入药，是最常用的中药之一。"
+  ],
+  "faq": [
+   {
+    "q": "当归是什么？",
+    "a": "当归（学名：Angelica sinensis），属繖形科的一种植物，別名：白蘄、乾歸、補血草、馬尾歸。一般作为药用。產季：秋末。（本条依据中文维基百科「当归」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "当归有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：其种加词“sinensis”意为“中华的”。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%BD%93%E5%BD%92"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-955c5af6d1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-955c5af6d1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%BD%93%E5%BD%92"
+ }
+}

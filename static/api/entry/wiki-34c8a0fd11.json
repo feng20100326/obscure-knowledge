@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-34c8a0fd11",
+  "title": "刺 (植物)",
+  "short_answer": "在植物形態學中，刺指植物外部尖利而坚硬的结构，主要功能是防止植食性动物啮食，具保护作用。植物的刺可分為：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「刺 (植物)」",
+   "chapter": "植物形態學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%88%BA_(%E6%A4%8D%E7%89%A9)"
+  },
+  "tags": [
+   "反捕适应",
+   "植物形態學",
+   "生態學"
+  ],
+  "body": [
+   "在植物形態學中，刺指植物外部尖利而坚硬的结构，主要功能是防止植食性动物啮食，具保护作用。植物的刺可分為：",
+   "== 枝刺 ==",
+   "枝刺（英語：thorn）也叫茎刺，是特化的枝条，簡單或分叉。",
+   "== 根刺 ==",
+   "根刺（英語：root thorn）是特化的不定根。",
+   "== 葉刺 =="
+  ],
+  "faq": [
+   {
+    "q": "刺 (植物)是什么？",
+    "a": "在植物形態學中，刺指植物外部尖利而坚硬的结构，主要功能是防止植食性动物啮食，具保护作用。植物的刺可分為：（本条依据中文维基百科「刺 (植物)」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "刺 (植物)有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 枝刺 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%88%BA_(%E6%A4%8D%E7%89%A9)"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-34c8a0fd11.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-34c8a0fd11.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%88%BA_(%E6%A4%8D%E7%89%A9)"
+ }
+}

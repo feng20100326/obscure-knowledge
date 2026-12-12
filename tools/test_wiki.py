@@ -7,7 +7,7 @@ import time
 import ssl
 
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
-OPENER = u.build_opener(u.HTTPSHandler(context=CTX))
+OPENER = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
 UA = {'User-Agent': 'BiasKnowledgeBot/1.0 (educational static site; contact: 2194421821@qq.com)'}
 
 

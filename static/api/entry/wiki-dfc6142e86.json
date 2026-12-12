@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-dfc6142e86",
+  "title": "器官脫落",
+  "short_answer": "脱落（英語：Abscission，來自拉丁語 ab-，意即：“away”,和 scindere，意即：“to cut”）指生物器官的脱落, 例如：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「器官脫落」",
+   "chapter": "植物形態學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%99%A8%E5%AE%98%E8%84%AB%E8%90%BD"
+  },
+  "tags": [
+   "植物形態學",
+   "植物生理學",
+   "植物解剖學"
+  ],
+  "body": [
+   "脱落（英語：Abscission，來自拉丁語 ab-，意即：“away”,和 scindere，意即：“to cut”）指生物器官的脱落, 例如：",
+   "植物掉落叶子,果实,花朵或种子.",
+   "在动物学中，脱落是指刻意斷開身体的一部分，像是脱落爪子、外壳，或斷開尾巴以逃避捕食者。",
+   "在真菌学中，它是指真菌孢子的释放。",
+   "在细胞生物学中，脱落是指胞质分裂完成时两个子细胞的分离。",
+   "== 植物 =="
+  ],
+  "faq": [
+   {
+    "q": "器官脫落是什么？",
+    "a": "脱落（英語：Abscission，來自拉丁語 ab-，意即：“away”,和 scindere，意即：“to cut”）指生物器官的脱落, 例如：（本条依据中文维基百科「器官脫落」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "器官脫落有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：植物掉落叶子,果实,花朵或种子. 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%99%A8%E5%AE%98%E8%84%AB%E8%90%BD"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-dfc6142e86.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-dfc6142e86.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%99%A8%E5%AE%98%E8%84%AB%E8%90%BD"
+ }
+}

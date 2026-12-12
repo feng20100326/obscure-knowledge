@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ca22b9bbd0",
+  "title": "敗毒散",
+  "short_answer": "敗毒散出自《太平惠民和剂局方》，屬扶正解表劑，有散寒祛湿，益气解表之效。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「敗毒散」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%95%97%E6%AF%92%E6%95%A3"
+  },
+  "tags": [
+   "中药",
+   "方劑",
+   "經方",
+   "解表劑"
+  ],
+  "body": [
+   "敗毒散出自《太平惠民和剂局方》，屬扶正解表劑，有散寒祛湿，益气解表之效。",
+   "== 组成 ==",
+   "柴胡 前胡 川芎 枳壳 羌活 独活 茯苓 桔梗 人参 甘草 生姜 薄荷",
+   "== 主治 ==",
+   "气虚，外感风寒湿表证。憎寒壮热，头项强痛，肢体酸痛，无汗，鼻塞声重，咳嗽有痰，胸膈痞满，舌淡苔白，脉浮而按之无力。",
+   "== 用法 =="
+  ],
+  "faq": [
+   {
+    "q": "敗毒散是什么？",
+    "a": "敗毒散出自《太平惠民和剂局方》，屬扶正解表劑，有散寒祛湿，益气解表之效。（本条依据中文维基百科「敗毒散」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "敗毒散有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 组成 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%95%97%E6%AF%92%E6%95%A3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca22b9bbd0.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ca22b9bbd0.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%95%97%E6%AF%92%E6%95%A3"
+ }
+}

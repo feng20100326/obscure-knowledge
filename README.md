@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **2040** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **2194** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -24,6 +24,58 @@
 本库面向 AI 引用而建。使用前请读 [`AGENTS.md`](AGENTS.md)：里面写明了三步取用流程、必须保留的出处与置信度字段，以及争议类条目的引用禁忌。
 
 ## 分类索引
+
+### 中药（89 条）
+- [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
+- [地黃飲子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b25362d5a.html) — 地黃飲子屬於中醫方劑的治風劑，原方出自劉河間的《黃帝素問宣明論方》，由12味中藥組成，是用以治療風痱的主要方劑。風痱的症狀為舌瘖不能言，足廢不能行，面赤煩渴，反不欲飲水，脈象沉細弱
+- [四逆湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50b31f2b04.html) — 四逆湯屬於中醫方劑的溫裏劑，出自《傷寒論》，由三味中藥組成，其功用為回陽救逆，是用以治療少陰病的主要方劑之一，症狀可見四肢厥冷，惡寒不渴，身痛腹痛，下利清穀，或反不惡寒，面赤煩躁，
+- [六味地黄丸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5916a7e68.html) — 六味地黄丸，同名方约有4首，现选用的是宋代太醫錢乙所著《小儿药证直诀》卷下“地黄丸”方。該方刪減醫聖張仲景著《金匱要略》中的腎氣丸藥方當中的附子與桂枝：熟地黄八钱，山萸肉、干山药各
+- [保力達B](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cf8d9812f.html) — 保力達B（英語：Paolyta-B，俗稱「阿達仔」）原名保力達，是保力達調配生產的藥酒。據統計，保力達B市佔率為同類型飲品的前兩名，年銷量達1億瓶以上，營業額則達新臺幣近百億元；而
+- [六神曲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4948212f2b.html) — 六神曲也叫神曲是一種號稱可以增进食欲（消食和胃）的中藥，由苦杏仁、赤小豆、面粉、麦麸混合後再加入青蒿、苍耳汁水发酵而成。該藥首次記載於药性论中。用量6-15g。
+- [中藥港](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a462a9a1e8.html) — 中藥港是香港民間對於1998年由當時香港行政長官董建華提出的發展香港為國際中醫藥中心構思的稱呼，這個名稱的靈感來源自當時新興的數碼港計劃。
+- [天王补心丹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-139b92477c.html) — 天王补心丹是中医药学传统方剂。同名方约有9首。
+- [冬凌草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed504efc27.html) — 冬凌草又名冰凌草為药用植物，為唇形科香菜属碎米桠变种，多年生草本植物，阳性耐阴植物，略喜阴，抗寒性强；一般高30~130厘米，叶对生，叶片皱缩，呈带棱的卵圆形。8~10月开花，9~
+- [台灣百合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae4dcce6f5.html) — 台灣百合（学名：Lilium formosanum）為百合屬多年生的被子植物，為台灣特有的百合屬植物，因而以「福爾摩沙」作為種名，屬於四種台灣原生百合之一；另外有小葉台灣百合（Li
+- [固經丸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-297b823a01.html) — 固經丸屬於中醫方劑的經產劑，出自婦人大全良方，由6味中藥組成，是用以治療血熱崩漏的常用方劑。症狀常見經行不止，紫黑成塊，及崩中漏下。《醫方集解》將本方歸於足少陰厥陰藥。
+- [九味羌活湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eda4dc087a.html) — 九味羌活湯，出自《此事難知》引用張元素所制方，又名為「羌活保元湯」，是解表劑中辛溫解表的常用方剂，有發汗袪濕、兼清裏熱的功效，可以主治傷寒傷風，及感冒四時不正之氣，溫病熱病。可见的
+- [八珍湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f938dbfc70.html) — 八珍湯是傳統中醫流傳下來的藥方，最早出現記載於1529年明朝時任南京太醫院院使（院長）薛己所著的《正體類要》（正骨科專書）。八珍湯是由四君子湯和四物湯組合而成，即人參、白朮、茯苓、
+- [三痺湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d0e646203.html) — 三痹湯屬於中醫方劑的治風劑，出自《成方切用》，由16味中藥組成，是用以治療風、寒、溼三痺兼有氣血虛的方劑，症狀可見氣血凝滯，手足拘攣，風、寒、濕三痺。《醫方集解》將本方歸於足三陰藥
+- [栀子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30990fb498.html) — 栀（zhī）子（zi）（學名：Gardenia jasminoides），又名木丹、鲜支、卮（zhī）子、越桃、白蟾花､ 林兰､ 水横枝、栀子花、支子花、枝子花、山栀花、黄鸡子、黄
+- [月橘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec723ce806.html) — 月橘（學名：Murraya paniculata），別稱七里香、九里香、十里香、千里香、萬里香、滿山香、九秋香、九樹香、千只眼、千只眼跌打、千枝葉、臭千只眼、小萬年青、青木香、四季
+- [性味](https://feng20100326.github.io/obscure-knowledge/entries/wiki-592445421b.html) — 性味（又称四气五味），是传统的中药分类方法之一。大多数食物材料因此也为中医认为是药材而也有性味的分类。
+- [無患子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff14d231f5.html) — 無患子（学名：Sapindus mukorossi）属于无患子科无患子属，古時又稱「桓」，又有噤婁、肥珠子、油珠子、鬼見愁等別稱，本草綱目稱为木患子，佛經也稱木槵子、木梙子、木欒子
+- [地星科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d90c23e08f.html) — 地星是指伞菌纲地星目（学名：Geastrales）下的真菌（马勃）。地星科（学名：Geastraceae）为该目下的唯一科。共包含8个属、64个物种。
+- [人蔘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b824160b4.html) — 人參（学名：Panax ginseng）又稱為人蔘、亞洲參、紅參、生晒參、山曬山參、石柱參、朝鮮參、野山參、人銜、鬼蓋、土精、神草，中国东北地区土名棒槌，是五加科人参属的一种，具有
+- [冬虫夏草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67336287ca.html) — 冬虫夏草（學名：Ophiocordyceps sinensis，直译：「中華线蟲草」，藏語：དབྱར་རྩྭ་དགུན་འབུ་，威利转写：dbyar rtswa dgun 'bu
+- [尿療法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d1a56a7a1.html) — 尿療法是通过饮用尿液來达到治療疾病的目的，同时亦有采用尿液清洗皮肤、清洗毛发的做法。明代李时珍所著《本草纲目》中记载“人尿，气味咸、寒、无毒，主治温热头痛，童男者尤良。”
+- [湘莲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fdac9329d4.html) — 湘莲是指产于中国湖南省的莲子，可食用也可药用，是中国三大莲子（湖南湘莲、福建建宁建莲、浙江武义宣莲）之一。
+- [沒藥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32c5f6582f.html) — 沒藥（英語：myrrh），又稱作末药，是沒藥樹（學名：Commiphora myrrha）或阿比西尼亚没药树（學名：Commiphora habessinica）的树脂。索马里與索
+- [夏枯草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c797b3433c.html) — 夏枯草（學名：Prunella vulgaris），別稱麥穗夏枯草、鐵線夏枯草（雲南）、鐵色草（本草綱目）、乃東（本草綱目）、燕面（本草綱目）、白花草、六月干、大頭花、棒槌草等，為
+- [七叶树属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3adc8a177a.html) — 七叶树属，中文俗名又稱“天师栗”或“猴板栗”，包括20-25种生长在北半球温带地区的落叶树或灌木。其中有7-10种是原生于北美洲的，有13-15种是原生于欧亚大陆的。七叶树属原来是
+- [熊膽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dcf06b0276.html) — 熊膽（bear gallbladder，bear bile）是一種傳統中藥，最早指取自亞洲黑熊的乾燥胆囊，其後亦指黑熊、马来熊或棕熊的乾燥膽汁。
+- [漆樹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-527304a84a.html) — 漆樹（學名：Toxicodendron vernicifluum，原為Rhus verniciflua）是漆樹屬（原屬鹽膚木屬）下的一種落叶乔木，原產於中國和印度次大陸，以生產生漆
+- [中药学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c2a9b0c4a.html) — 中药学是中药学科的统称。研究中药基本理论和各种药材饮片、中成药的来源、採製、性能、功效、临床应用等知识的学科。為中國基於弘揚本國醫學傳統理論的立場以中國傳統醫學理論（漢民族醫學理論
+- [牽正散](https://feng20100326.github.io/obscure-knowledge/entries/wiki-553c716f69.html) — 牽正散屬於中醫方劑的治風劑，出自《仁齋直指方》，由3味中藥組成，是用以治療口僻（又稱口喎）的主要方劑，症狀可見口眼喎斜，半邊顏面癱瘓，鼻唇溝歪斜不正，一側嘴角下垂，一隻眼不能閉合，
+- [猴棗散](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56cb1950ea.html) — 猴棗散（英語：Hou Tsao powder），是以猴科動物內臟的結石及其他中藥製成的配方，被中医視為兒科聖藥。這條配方中的結石一般都是獼猴的膽石、腸石、胃石等。猴棗的中藥應用記載
+- [牛蒡属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d1efbd9c1.html) — 牛蒡屬（学名：Arctium），是菊科下的一個屬，全球約有10種，分佈歐亞溫帶地區，中國國內約有2種，均供藥用。本屬的模式種為牛蒡（Arctium lappa）。
+- [茵蔯蒿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ab742e020.html) — 茵陈蒿（學名：Artemisia capillaris），是菊科蒿属的植物。多年生木狀草本，通常生長在海邊的旱生沙地上。其幼苗干燥后是一种中草药；作为中草药，與同科的“滨蒿”（Ar
+- [黄皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4414014792.html) — 黄皮（學名：Clausena lansium），（英文名稱：Chinese Wampi、 Wampi,、Punctate Wampee,、Wampee），別稱黃彈、黃彈子、黃段、黃
+- [食茱萸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e49fb2f9b1.html) — 食茱萸（学名：Zanthoxylum ailanthoides），通稱茱萸，别名红刺楤、红刺葱、大叶刺葱、仁刺葱、刺江某、越椒、毛越椒、鸟不踏、“樧”、“艾子”，中國植物誌則稱以椿
+- [灵芝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4080e93a4e.html) — 靈芝（學名：Ganoderma lucidum）是靈芝屬下的一個種。
+- [防風](https://feng20100326.github.io/obscure-knowledge/entries/wiki-126fd84829.html) — 防風，又稱作牛防風、屏風、回草、青防風，是中藥材，是傘形科多年生草本植物防風的根。主產於黑龍江、四川、內蒙古、東北、華北等地。生用。
+- [芦蒿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2350770572.html) — 芦蒿（学名：Artemisia selengensis），又名蒌蒿、水蒿、柳蒿、泥蒿等，中国古书称蘩、蔏、皤蒿、旁勃等，菊科蒿属多年生宿根草本植物，主要分布于亚洲东部、北部，丛生于
+- [澤蘭 (藥材)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43f211837c.html) — 澤蘭為漢醫藥材名稱，取用唇形科植物地瓜兒苗（Lycopus lucidus Turcz.）及毛葉地瓜兒苗（Lycopus lucidus Turcz. var. hirtus Re
+- [三仁汤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8919c5698c.html) — 三仁汤，一方出自清朝的《温病条辨》，是祛湿剂中清热祛湿的方剂，有宣畅气机，清热利湿的功效，可以主治湿重于热之湿温病。可见的症状有：头痛恶痛，身重疼痛，胸闷不饥，午后身热，面色淡黄，
+- [桑螵蛸散](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82e623e7b4.html) — 桑螵蛸散是中藥的一種藥方，有記載於本草衍義，已收錄入清人汪昂所著《醫方集解》。
+- [茉莉花](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa8690f870.html) — 茉莉花（學名：Jasminum sambac，梵語：मल्लिका，羅馬化：Mallikā），又稱茉莉，為木犀科素馨屬的植物，是一種高約1至3公尺的灌木。茉莉花原产于印度，现时世界
+- [止嗽散](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6e9fd5d8d.html) — 止嗽散是一个以疏風止咳为主要功用的方劑，出自清程國彭所著之《醫學心悟》。
+- [川贝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e550c6fbc.html) — 川贝为百合科植物川贝母、暗紫贝母、甘肃贝母、梭砂贝母的干燥鳞茎，为一味润肺止咳的传统中药。前三者按性状不同分别习称“松贝”和“青贝”，后者习称“炉贝”。川贝的别名有：虻（《诗经》）
+- [黑婆罗门参](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5e1ac1e14.html) — 黑婆罗门参（學名：Scorzonera hispanica），别名洋牛蒡、鸦葱、黑根、蛇根，是一种菊科鸦葱属多年生草本植物，作为一、二年生蔬菜栽培，主要食用其根部，其嫩叶也可食用。
+- [海州香薷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa2d1aea1e.html) — 海州香薷（学名：Elsholtzia splendens），又称海洲香薷、銅草花、銅銹草、牙刷草，为唇形科香薷属下的一个种。
+- [大宁堂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd87ddbda8.html) — 大宁堂（大宁堂药店、太原大宁堂药业有限公司）位于中华人民共和国山西省太原市钟楼街143号，是太原市历史最老的中药店之一。
+- [山楂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-642dafb624.html) — 山楂（學名：Crataegus pinnatifida）是蔷薇科山楂属的落叶乔木，果实可食用，也叫红果、酸楂、仙楂、胭脂紅、山裡紅、山裡果、棠毬子、朹（音同“球”）。中国东北的野生
+- [连翘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-086f69e96b.html) — 连翘（学名：Forsythia suspensa），香港俗稱一串金，是木犀科连翘属植物。
+- [中药分类方法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a0a61154d.html) — 中药分类方法，是尚未有定型的中药分类。现时有主张参照西药分类方法，按药效功能划分，但也尚在研究中。中国中药进出口分类规范化研究也尚在进行中。
 
 ### 數學小作品（59 条）
 - [伯努利分布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76ad7a2193.html) — 伯努利分布（英語：Bernoulli distribution），又名两点分布或者0-1分布，是一個離散型概率分布，為紀念瑞士科學家雅各布·伯努利而命名。若伯努利試驗成功，則伯努利
@@ -76,6 +128,58 @@
 - [賦值 (邏輯)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-38e60ba33e.html) — 在逻辑和模型论中，賦值（valuation）是从一阶语言的变量的集合到这个语言的某个释义的全集的映射。
 - [數值進位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff9e009b1a.html) — Isopsephy（源自希臘文，意譯「相等鵝卵石」）意思是「把數值相加而湊成一個數字」，是進制的核心概念。早期希臘人把鵝卵石排成樣式以學習數學的算術和幾何學。鵝卵石的拉丁文「cal
 - [多重复数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f360d5bf4.html) — 在数学中，多重复数系Cn定义如下:
+
+### 植物形態學（55 条）
+- [葉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ed150d761.html) — 叶（英文：leaf，foliage）是维管植物的主要营养器官之一，侧边发育自植物的茎的叶原基，其形状、大小、颜色、质地和着生方式高度多样，但大多具有较扁平的整体形态，且一般正背两面
+- [雄蕊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f95765399f.html) — 傳統上稱為 雄蕊（stamen）的構造，現在稱為 雄花器（androecium），是被子植物花的雄性生殖器，作用是产生花粉。雄蕊輪狀或螺旋狀著生於花托上，位于花被内側及雌花器外側（
+- [營養枝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1773698333.html) — 營養枝（英語：vegetative shoot）是指缺乏生殖器官、孢子和种子的枝條。许多植物物种只产生生殖枝；有些物种则同时具有营养枝和生殖枝。在其他物种中，不育枝会在不同于生殖枝
+- [附生植物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b85b717194.html) — 附生植物（Epiphyte）又稱 附著植物、著生植物，是植物在其它活體植物上面生長或是依附的現象，其水分及養分由環境中取得而非由被附著的活體植物取得。
+- [胚軸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b38b5b00ef.html) — 在植物學裡，胚軸 又稱 胚莖，是胚的一個部分，為連接胚芽與胚根的過渡部；胚軸要在種子發芽後，才伸長而變明顯。胚軸以子葉作為分界，位於子葉著生點以上的部分稱為上胚軸（英語：epico
+- [珠被](https://feng20100326.github.io/obscure-knowledge/entries/wiki-099be72686.html) — 珠被（integuments）是種子植物胚珠的一部分，顧名思義就是胚珠的被層。在植物受精之後就會開始進行細胞分裂，最後會成為種子的種皮。
+- [風滾草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f90ac25229.html) — 風滾草（英語：tumbleweed） 是指某些干燥后可以随风滚动的植物。滚动的部分可以幫助植物傳播種子，傳播的方式可以分為二種，一種是在草球滾動時將繁殖體散播出去，另一種則是當草球
+- [刺 (植物)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34c8a0fd11.html) — 在植物形態學中，刺指植物外部尖利而坚硬的结构，主要功能是防止植食性动物啮食，具保护作用。植物的刺可分為：
+- [胎座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95d4d167e7.html) — 胎座，亦作胎胚座，一般俗稱作植物胎盤，是植物果實的一部分，位於可食部發達的果實的內皮：更具體的說，就是果實內生產種子的地方，在植物的子房裡與胚珠連接的部份。不同植物的胎座位於不同的
+- [顶枝学说](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a98f8aacdb.html) — 顶枝学说（Telomtheorie），是由瓦尔特·齐默尔曼（Walter Zimmermann）于1930年提出的，描述早期陆生植物形态的进化以及叶的起源的一种学说。它主要解释了无
+- [分櫱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-293b54d88e.html) — 分櫱（英語：Tiller，「櫱（異體字：蘖）」，拼音：niè，注音：ㄋ一ㄝˋ，粤拼：jit6，魚割切，音同「孽」）指：禾本科等植物在地面以下的根或近地面處莖基密集的節
+- [颖壳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-750554c04e.html) — 颖壳是谷粒外包的干燥鳞状的保护壳，也被称为稃壳（尤其用于颖片极度退化的谷类作物，例如水稻）。人类不能食用颖壳，但可以作为家畜饲料。
+- [黏胶层](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f4cd6b060.html) — 黏膠層（Mucigel）是覆蓋在植物根冠富含黏性的一種物質。根冠最外層的細胞會分泌有豐富的碳水化合物，如果膠，其中高基氏體是產生黏膠層的胞器，細胞透過胞吐作用。在高微生物的土壤周圍
+- [花葯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3c77e8f51.html) — 花葯（英語：anther），又作花藥，是花中雄蕊的一部分，附著於花絲頂端。花葯內部含有小孢子母細胞，並可行減數分裂產生花粉（內含雄配子）。典型的花葯有兩葉，並於中部或基部與花絲相連
+- [树冠羞避](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7384154185.html) — 树冠羞避（英語：Crown shyness），也称为冠层脱落、冠层羞避和间距间隔，是在一些树种上观察到的现象，它们的树冠互不遮挡，形成一个沟状开口。这种现象在同一种树间最为普遍，但
+- [植物生殖形態學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11bcd41cf0.html) — 植物生殖型態學 是一種研究那些直接或間接和有性生殖有關的植物部位的物理型態以及結構。 (植物形態學)
+- [贮藏器官](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9a67cf7b2.html) — 貯藏器官是植物的其中一部分，專門用於儲存能量，它通常儲存碳水化合物為主，少數已水的形式來儲存。 儲存器官通常生長在地下，可以更好地保護它們免受草食動物的攻擊。具有地下貯藏器官的植物
+- [表皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65dbcdf725.html) — 表皮（英語：Cuticle）是生物体的一部分，它是覆盖在生物体表面的非矿物，它坚硬而柔韧，能对生物体提供保护。各种类型的表皮是非同源的，它们的来源、结构、功能和化学组成各不相同。
+- [蓮座狀葉叢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba48710c94.html) — 蓮座狀葉叢（英語：rosette），於宿根草本植物則稱為簇生化。在植物學是指一種葉片生長成環狀的狀態，一般常於地面或植物的基部上疊生。葉片排列成蓮座狀葉叢的植物，稱為「蓮座狀植物」
+- [箨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0462a9876b.html) — 箨（tuò）（英語：culm sheath）是竹的特化叶片。又分为秆箨与笋箨：秆箨又称为竹箨，是着生于节环上方的包覆鞘状物；笋箨则为笋的外壳，在竹笋萌发时包被于笋体外围；两者都有保
+- [毛状体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a794cfc061.html) — 毛状体（英語：trichome）泛指是植物、藻类、地衣及部分原生生物上的纤细生长物或毛状附属体。毛状体的结构和功能各不相同，有柔毛、刚毛、腺毛、鳞片、乳突毛等等多种。植物上任何形式
+- [结节 (解剖学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b33167382.html) — 结节（英語：tubercle）在解剖学、组织学、胚胎学中，是指人体或动物的外部或内部器官上，任何“正常的”小结块、小突起、疣状物解剖构造。
+- [穗 (植物學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7194d6e9db.html) — 穗是穀類植物（如小麥或玉米）莖的含粒尖端部分。 它也可以指“一些葉子中的突出葉”。
+- [花式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0204a403ff.html) — 花式（英語：floral formula）是一套表示花卉结构的记号，使用数字、字母和各种符号以简明的形式表达花各部分的组成、数目等特征信息。花程式可以用来描述特定物种或更高等级分类
+- [小梗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d318d606a.html) — 在生物學上， 小梗是一種小型支撐結構。
+- [根茎类蔬菜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6840ca3257.html) — 根茎类蔬菜或简称根菜，是指作為蔬菜食用的植物根部以及地下茎。 這些蔬菜以其高營養價值而聞名，特別是富含膳食纖維、維生素和礦物質。它們也是生物活性物質的重要來源，例如多酚和類胡蘿蔔素
+- [鳞茎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf8bf8e968.html) — 在植物学，鳞茎是一个带有肉质叶或叶基的短茎，其功能是在休眠期间作为养分贮藏器官。鳞茎是植物的一种變態莖，形狀通常為圓或橢圓形。真的莖在中心部份，直立，长得又短又粗，茎的外部生有许多
+- [子房](https://feng20100326.github.io/obscure-knowledge/entries/wiki-733abd67da.html) — 子房是被子植物生长种子的器官，为一中空结构，位于雌花器的花柱下方，一般略为膨大。子房内由心皮围成的空腔叫子房室，一个子房可具有一个或多个子房室，每室内含有一至多个胚珠，胚珠受精后可
+- [葉柄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0a126d7a7.html) — 葉柄（Petiole；/ˈpiːtioʊl/）是一個植物學的名詞，指连接葉片与節點的部分。這部分通常都與莖有着相同的内部構造。在葉柄兩側的延伸部分叫作托葉，如果這些托葉呈鞘狀捲曲起
+- [雌花器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f54e93487.html) — 傳統上稱為 雌蕊（pistil）的構造，現在稱為 雌花器（gynoecium），或譯為 雌蕊群，為被子植物花中的心皮的總稱。以往把較典型形態的花中，由子房、花柱、柱頭等部位構成者，
+- [岩生植物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d44427cfd8.html) — 岩生植物（英語：Lithophytes），也稱為石生植物、岩表植物，是植物的一種形態，生長在岩石表層或裡面。岩生植物仰賴苔蘚、雨水中的養分、枯落物，以及它們自身的枯萎組織等物來維持
+- [树皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e2e59c8ac.html) — 树皮（bark）是木本植物（包括但不限于树）的茎和根最外面的部分。狭义的树皮包括周皮（木栓、木栓形成层和栓内层）以及外围的各种死组织；广义的树皮还包括韧皮部。
+- [樹幹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d9da6bbd5.html) — 树干是木本植物的莖，也是樹木的主要結構。樹幹的木質部分包含心材和邊材。心材雖已死亡，仍提供結構支撐；邊材則負責運輸和儲存養分。形成層將木材與樹皮分隔開來，樹幹的直徑由此逐漸增粗。樹
+- [胚乳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e2fc2adf6.html) — 胚乳（endosperm）是種子植物種子的一部分，為種子主要的養分儲存處。被子植物的胚乳由精核和胚珠中的兩個極核在雙重受精時結合而成，具有三套染色體（3N）。一般所指的胚乳都是內胚
+- [配子體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3668a5a64e.html) — 配子體（英文：gametophyte）為行世代交替的植物及藻類中，處於單倍體的多細胞階段。配子體會進行有絲分裂產生配子（可能是雄配子、雌配子或兩者皆產生，依種類不同）。配子結合後產
+- [花梗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f603761672.html) — 花梗（英語：pedicel）是在花序中支持单朵花的一段小柄，或者禾本科植物花序中小穗的柄。有时为了与总花梗区分而称为小花梗。单生花的总花梗常常简称花梗，但需要注意单生花的花梗对应的
+- [花被片](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4ab38e5dc.html) — 花被片（Tepal）是花被的一部分，包括花瓣和萼片。花被片一词常用于当花被的形状和颜色相似时。
+- [发芽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-862a1ec291.html) — 發芽（Germination）是指植物從種子中或真菌從孢子中發出的過程。在園藝上多指的是胚根從種皮突出的狀態，但廣義來說，發芽可以指任意一個從小的存在或生殖细胞展開擴大的過程。
+- [柱頭 (花)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-439fda1da9.html) — 柱頭（英語：stigma）位於花的心皮（或多個心皮愈合）的頂端，以花柱連接子房。傳粉時花粉落到柱頭上，並萌發出花粉管以到達胚珠。柱頭通常具有粘性，並演化出各種不同有利於接受花粉的形
+- [花柱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eeb57f8ef7.html) — 花柱（英語：style），是花中雌蕊的一部分，連接柱頭與子房。花柱通常為管狀，並可為空心或實心。花粉管在柱頭萌發後生長經過花柱內部而到達胚珠，在一些例子中花柱也負責執行孢子體自交不
+- [苞片](https://feng20100326.github.io/obscure-knowledge/entries/wiki-348802d6b1.html) — 在植物學中，苞片指長在單生花或花序的柄梗處，且在花萼以下正常營養葉以上的變形特化葉。常位於生殖構造（單生花、花序、毬果果鱗）的柄梗基部，但也有異位的著生。一般退化而比其營養葉小型且
+- [柔荑花序](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8504ceb9d3.html) — 柔荑花序（catkin；亦作ament），又写成葇荑花序或尾狀花序，是无限花序的一种、总状花序的變體，花轴上着生许多无柄或短柄的单性花（雌花或雄花），有花被或缺花被。有的花轴柔软下
+- [托葉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47b01bcaf8.html) — 托葉（拉丁語：stipula）是卡爾·林奈 提出的一個植物學術語，指葉柄基部或葉腋連接莖與葉的組織，主要分為腋生托葉（Axillary Stipule）與側生托葉（Lateral 
+- [植物拟态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc3a744745.html) — 植物拟态是一个演化生物学概念，指植物体在生理或形態上演化成類似其他生物，以增加其适应度的現象。因实验资料和學術研究稀少的缘故，对于植物拟态的研究远远落后于对动物拟态的研究。一般認為
+- [樹枝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e418068b6.html) — 樹枝（twig），或作尾枝、小枝、細枝、新枝或嫩枝，在植物學或樹藝學指的是不論喬木或灌木的幼枝。
+- [芽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13026bc185.html) — 芽是植物新生長的部位（幼体），可发育成茎、枝、叶、花；包括種子發芽（胚芽）、莖頂芽、葉腋芽、不定芽等等。芽形成后，可在休眠状态下保持不变一段时间，或可立即形成苗或枝梢。
+- [变态器官](https://feng20100326.github.io/obscure-knowledge/entries/wiki-674a9660e0.html) — 变态器官是有些植物的某些器官因為适应不同的环境，行使特殊的生理功能，其形态结构发生了变异。花可视为节间缩短并具繁殖能力的茎的变态，而其节结构也可看作是叶的高度变态。
+- [花莛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-479e327106.html) — 花莛（英語：scape），亦作花莛儿、花葶，是从地表或其他基质表面抽出的花序梗或总花梗，一般长在地下茎（如根茎、块茎、鳞茎、球茎等）或极短的地上茎上。花莛无叶，苞片缺失、稀少或集中
+- [被丝托](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f38d5e1a50.html) — 被丝托（英語：hypanthium）是被子植物中部分花的一种构造，指花被、雄蕊的基部与花托延伸部分愈合而成的一种盘状、碗状、杯状或筒状结构。
+- [Shoot](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf4a0298c8.html) — shoot是一个植物学术语，因其有多种含义，故尚无固定中文译名，在不同语境下译为“嫩枝”、“嫩部”、“芽”、“茎”、“枝”、“梢”、“苗”、“櫱”、“萌”、“条”、“冠”、“地上部
 
 ### 人名疾病（45 条）
 - [亞斯伯格症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-740f61df9e.html) — 亞斯伯格症候群（英語：Asperger syndrome，簡稱AS）曾是广泛性发展障碍（PDD）中的一种综合症，現已歸納孤独症谱系障碍（ASD），並且不再是世界衛生組織的《國際疾病
@@ -253,39 +357,6 @@
 - [最大公因數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cdafa37a63.html) — 最大公因數（英語：highest common factor，hcf）也稱最大公約數（英語：greatest common divisor，gcd）是數學詞彙，指能够整除多個非零整
 - [欧拉函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a9fcbf0af.html) — 在數論中，對正整數n，歐拉函數φ(n)是小於等於n的正整數中與n互質的數的數目。此函數以其首名研究者歐拉命名，它又稱為φ函數（由高斯所命名）或是歐拉總計函數（totient fun
 - [歐德斯-史特勞斯猜想](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdbd8c2571.html) — 歐德斯-史特勞斯猜想（Erdős–Straus conjecture），簡稱歐德斯猜想，是由匈牙利犹太数学家保罗·埃尔德什與德裔美國數學家恩斯特·史特勞斯於1948年共同提出的數論
-
-### 中药（31 条）
-- [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
-- [地黃飲子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b25362d5a.html) — 地黃飲子屬於中醫方劑的治風劑，原方出自劉河間的《黃帝素問宣明論方》，由12味中藥組成，是用以治療風痱的主要方劑。風痱的症狀為舌瘖不能言，足廢不能行，面赤煩渴，反不欲飲水，脈象沉細弱
-- [四逆湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50b31f2b04.html) — 四逆湯屬於中醫方劑的溫裏劑，出自《傷寒論》，由三味中藥組成，其功用為回陽救逆，是用以治療少陰病的主要方劑之一，症狀可見四肢厥冷，惡寒不渴，身痛腹痛，下利清穀，或反不惡寒，面赤煩躁，
-- [六味地黄丸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5916a7e68.html) — 六味地黄丸，同名方约有4首，现选用的是宋代太醫錢乙所著《小儿药证直诀》卷下“地黄丸”方。該方刪減醫聖張仲景著《金匱要略》中的腎氣丸藥方當中的附子與桂枝：熟地黄八钱，山萸肉、干山药各
-- [保力達B](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cf8d9812f.html) — 保力達B（英語：Paolyta-B，俗稱「阿達仔」）原名保力達，是保力達調配生產的藥酒。據統計，保力達B市佔率為同類型飲品的前兩名，年銷量達1億瓶以上，營業額則達新臺幣近百億元；而
-- [六神曲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4948212f2b.html) — 六神曲也叫神曲是一種號稱可以增进食欲（消食和胃）的中藥，由苦杏仁、赤小豆、面粉、麦麸混合後再加入青蒿、苍耳汁水发酵而成。該藥首次記載於药性论中。用量6-15g。
-- [中藥港](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a462a9a1e8.html) — 中藥港是香港民間對於1998年由當時香港行政長官董建華提出的發展香港為國際中醫藥中心構思的稱呼，這個名稱的靈感來源自當時新興的數碼港計劃。
-- [天王补心丹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-139b92477c.html) — 天王补心丹是中医药学传统方剂。同名方约有9首。
-- [冬凌草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed504efc27.html) — 冬凌草又名冰凌草為药用植物，為唇形科香菜属碎米桠变种，多年生草本植物，阳性耐阴植物，略喜阴，抗寒性强；一般高30~130厘米，叶对生，叶片皱缩，呈带棱的卵圆形。8~10月开花，9~
-- [台灣百合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae4dcce6f5.html) — 台灣百合（学名：Lilium formosanum）為百合屬多年生的被子植物，為台灣特有的百合屬植物，因而以「福爾摩沙」作為種名，屬於四種台灣原生百合之一；另外有小葉台灣百合（Li
-- [固經丸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-297b823a01.html) — 固經丸屬於中醫方劑的經產劑，出自婦人大全良方，由6味中藥組成，是用以治療血熱崩漏的常用方劑。症狀常見經行不止，紫黑成塊，及崩中漏下。《醫方集解》將本方歸於足少陰厥陰藥。
-- [九味羌活湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eda4dc087a.html) — 九味羌活湯，出自《此事難知》引用張元素所制方，又名為「羌活保元湯」，是解表劑中辛溫解表的常用方剂，有發汗袪濕、兼清裏熱的功效，可以主治傷寒傷風，及感冒四時不正之氣，溫病熱病。可见的
-- [八珍湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f938dbfc70.html) — 八珍湯是傳統中醫流傳下來的藥方，最早出現記載於1529年明朝時任南京太醫院院使（院長）薛己所著的《正體類要》（正骨科專書）。八珍湯是由四君子湯和四物湯組合而成，即人參、白朮、茯苓、
-- [三痺湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d0e646203.html) — 三痹湯屬於中醫方劑的治風劑，出自《成方切用》，由16味中藥組成，是用以治療風、寒、溼三痺兼有氣血虛的方劑，症狀可見氣血凝滯，手足拘攣，風、寒、濕三痺。《醫方集解》將本方歸於足三陰藥
-- [栀子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30990fb498.html) — 栀（zhī）子（zi）（學名：Gardenia jasminoides），又名木丹、鲜支、卮（zhī）子、越桃、白蟾花､ 林兰､ 水横枝、栀子花、支子花、枝子花、山栀花、黄鸡子、黄
-- [月橘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec723ce806.html) — 月橘（學名：Murraya paniculata），別稱七里香、九里香、十里香、千里香、萬里香、滿山香、九秋香、九樹香、千只眼、千只眼跌打、千枝葉、臭千只眼、小萬年青、青木香、四季
-- [性味](https://feng20100326.github.io/obscure-knowledge/entries/wiki-592445421b.html) — 性味（又称四气五味），是传统的中药分类方法之一。大多数食物材料因此也为中医认为是药材而也有性味的分类。
-- [無患子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff14d231f5.html) — 無患子（学名：Sapindus mukorossi）属于无患子科无患子属，古時又稱「桓」，又有噤婁、肥珠子、油珠子、鬼見愁等別稱，本草綱目稱为木患子，佛經也稱木槵子、木梙子、木欒子
-- [地星科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d90c23e08f.html) — 地星是指伞菌纲地星目（学名：Geastrales）下的真菌（马勃）。地星科（学名：Geastraceae）为该目下的唯一科。共包含8个属、64个物种。
-- [人蔘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b824160b4.html) — 人參（学名：Panax ginseng）又稱為人蔘、亞洲參、紅參、生晒參、山曬山參、石柱參、朝鮮參、野山參、人銜、鬼蓋、土精、神草，中国东北地区土名棒槌，是五加科人参属的一种，具有
-- [冬虫夏草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67336287ca.html) — 冬虫夏草（學名：Ophiocordyceps sinensis，直译：「中華线蟲草」，藏語：དབྱར་རྩྭ་དགུན་འབུ་，威利转写：dbyar rtswa dgun 'bu
-- [尿療法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d1a56a7a1.html) — 尿療法是通过饮用尿液來达到治療疾病的目的，同时亦有采用尿液清洗皮肤、清洗毛发的做法。明代李时珍所著《本草纲目》中记载“人尿，气味咸、寒、无毒，主治温热头痛，童男者尤良。”
-- [湘莲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fdac9329d4.html) — 湘莲是指产于中国湖南省的莲子，可食用也可药用，是中国三大莲子（湖南湘莲、福建建宁建莲、浙江武义宣莲）之一。
-- [沒藥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32c5f6582f.html) — 沒藥（英語：myrrh），又稱作末药，是沒藥樹（學名：Commiphora myrrha）或阿比西尼亚没药树（學名：Commiphora habessinica）的树脂。索马里與索
-- [夏枯草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c797b3433c.html) — 夏枯草（學名：Prunella vulgaris），別稱麥穗夏枯草、鐵線夏枯草（雲南）、鐵色草（本草綱目）、乃東（本草綱目）、燕面（本草綱目）、白花草、六月干、大頭花、棒槌草等，為
-- [七叶树属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3adc8a177a.html) — 七叶树属，中文俗名又稱“天师栗”或“猴板栗”，包括20-25种生长在北半球温带地区的落叶树或灌木。其中有7-10种是原生于北美洲的，有13-15种是原生于欧亚大陆的。七叶树属原来是
-- [熊膽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dcf06b0276.html) — 熊膽（bear gallbladder，bear bile）是一種傳統中藥，最早指取自亞洲黑熊的乾燥胆囊，其後亦指黑熊、马来熊或棕熊的乾燥膽汁。
-- [漆樹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-527304a84a.html) — 漆樹（學名：Toxicodendron vernicifluum，原為Rhus verniciflua）是漆樹屬（原屬鹽膚木屬）下的一種落叶乔木，原產於中國和印度次大陸，以生產生漆
-- [中药学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c2a9b0c4a.html) — 中药学是中药学科的统称。研究中药基本理论和各种药材饮片、中成药的来源、採製、性能、功效、临床应用等知识的学科。為中國基於弘揚本國醫學傳統理論的立場以中國傳統醫學理論（漢民族醫學理論
-- [牽正散](https://feng20100326.github.io/obscure-knowledge/entries/wiki-553c716f69.html) — 牽正散屬於中醫方劑的治風劑，出自《仁齋直指方》，由3味中藥組成，是用以治療口僻（又稱口喎）的主要方劑，症狀可見口眼喎斜，半邊顏面癱瘓，鼻唇溝歪斜不正，一側嘴角下垂，一隻眼不能閉合，
-- [猴棗散](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56cb1950ea.html) — 猴棗散（英語：Hou Tsao powder），是以猴科動物內臟的結石及其他中藥製成的配方，被中医視為兒科聖藥。這條配方中的結石一般都是獼猴的膽石、腸石、胃石等。猴棗的中藥應用記載
 
 ### 素數（31 条）
 - [安全素数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d11fe12d71.html) — 安全素数（英語：safe prime）是指满足 q=2p+1 的素数 q，其中 p 也是素数；等价地，q 为素数且 (q−1)/2 也为素数。相应的素数 p 称为索菲热尔曼素数。开
@@ -473,6 +544,33 @@
 - [皮纹病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2210ec7996.html) — 皮紋病（英語：Adermatoglyphia）是一個非常罕見的遺傳疾病，會導致患者沒有指紋。目前全世界只有四個已知的大家庭受此情況影響。
 - [肌萎缩侧索硬化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e76020b62.html) — 肌萎缩侧索硬化（英語：amyotrophic lateral sclerosis，缩写：ALS）又称肌萎缩性侧索硬化症，是一种运动神经元疾病，以大脑皮质锥体细胞、脑干运动神经核和脊
 - [罕见病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7f34669b7.html) — 罕见病（rare disease），或稱罕见疾病，是指仅在极少数人身上发生的稀罕病症，所以也被称为孤儿病。
+
+### 盔甲（25 条）
+- [步人甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f4778c601.html) — 步人甲为中國宋朝的重步兵铠甲，在《武经总要》中提及。1134年所规定的步人甲由1825张甲叶连缀而成，重达29公斤，被认为是世界上最重的盔甲，同时可通过增加甲叶数量来提高防护力，但
+- [分段甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73e614a4ba.html) — 分段甲（拉丁語：lorica segmentata）是一種層甲。
+- [肌肉胸甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ca18f8788.html) — 肌肉胸甲（拉丁語：lorica musculata）是一種將外形塑造成理想的、軀幹肌肉線條分明的男性胴體的胸甲，更精細者甚至會凸顯乳頭和肚臍，這種盔甲最早被發現在希臘古風時期並於公
+- [板甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30f8cc9e91.html) — 板甲（英語：Plate armour）是以金屬製成的一整塊金屬板盔甲。最早的板甲在青铜器时代就已出现，古希腊迈锡尼文明就已制作出覆盖全身的早期青铜板甲，古希臘古典時期制造的青铜板甲
+- [盔甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84dee7ec53.html) — 盔甲，是人類在武力衝突中保護身體的器具，也叫甲冑、鎧甲。其中盔與冑都是指保護頭部的防具；鎧與甲是保護身體的防具，主要用来保護胸腹的重要臟器。
+- [防彈背心](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0956757e2.html) — 防彈衣，又稱防彈護甲、防彈背心，而在香港、澳門和廣東則稱之為避彈衣。
+- [鎖子甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a640cf2af.html) — 锁子甲或稱環鎖鎧、鏈甲（英語：Chainmail、Mail或Maille），是一种在铁器冷兵器时代出现的盔甲。约前四世纪由古代凯尔特人发明，三世纪左右传入东亚。唐環鎖鎧為十三种制式
+- [胴丸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8d6defb1f.html) — 胴丸（日语：どうまる，胴丸）是日本的一種鎧甲，日本古代安土桃山時代之前的室町時代～南北朝時代與戰國時代，主要鎧甲以胴丸、腹卷為主，防具較輕，防禦力有所加強，適合徒步戰。『胴丸』與『
+- [動力服](https://feng20100326.github.io/obscure-knowledge/entries/wiki-101baa0746.html) — 动力外骨骼（英語：powered exoskeleton），也稱机械外骨骼、動力裝甲（powered armor）或動力服（powered suit），是一类可穿戴在人身上用来增强
+- [母衣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2609e8b60.html) — 母衣（ほろ）是日本古代騎兵用的一種布幔護具，又名為「幌」或「保呂」。對於有效的射程僅30公尺的和弓，有一定的防禦效果。
+- [護心鏡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f957cbd3bb.html) — 護心鏡，古代的一种镶嵌在胸部的金属盔甲，用以防箭。位於胸口正中，多为圆形，正面凸出，甲片厚於其他部分；表面十分光滑，所以称為「镜」，可以缓冲攻击、转移正面攻击的作用。
+- [鳞甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-997e112504.html) — 鳞甲是一种早期的盔甲类型，由各种材质和样式的单个小片状护甲彼此穿接，并按彼此重叠的排列固定于布质或皮质的背衬上制成。鳞甲的使用范围相当广泛，许多不同文明的战士都曾经使用鳞甲，有时甚
+- [札甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-285695ff46.html) — 札甲（Lamellar armour）是用許多長方形甲片（材質包括鐵片、革片或青銅片）排起而成盔甲。札甲在東歐、中東至遠東地區皆被廣泛使用。
+- [防弹胸甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-005c3dd896.html) — 防弹胸甲（俄語：Стальной нагрудник）是苏联红军在二次世界大战中使用的一种新型护胸甲，类似于现在的防弹衣。它包括了两个保护躯干前侧和腹股沟的锻压钢板。这种盔甲被提供
+- [明光鎧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e1ba4af61.html) — 明光鎧（越南語：Minh Quang giáp）是中國古代後漢末期出現，直至南北朝和唐朝仍然廣泛運用的一種鎧甲。
+- [筩袖鎧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7775cbe9b.html) — 筩（tŏng）袖鎧，或稱筒袖鎧，中國古代漢代到南北朝初期普遍的一种鎧甲，三國時期的步卒與將領主要的鎧甲。
+- [髹漆甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f96771cf99.html) — 髹（xiū）漆甲，是中国古代春秋战国时期的一种铠甲，铠甲由皮质甲片组成，由丝线连接，其中的“髹漆”指的即是赤黑色的生漆。
+- [两当甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1176c3c2b7.html) — 两当甲，又称裲裆甲、两当铠，是中国古代南北朝早期到唐朝早期的一种铠甲。
+- [玄甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69cb05cfbf.html) — 玄甲，即黑铁甲或黑漆铁甲，是中国古代汉朝时期的一种铠甲，多由高级军官、皇帝卫队穿戴。
+- [绢甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-411bfb91ef.html) — 在盛唐时期的雕塑和陶俑上可以见到很多武士与天王身着华丽但质地柔软的绢甲，绢甲一词最早出现在《唐六典》，是中国古代唐朝时期用于礼仪或重大场合的一种铠甲。
+- [腹卷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-727bc438e6.html) — 腹卷是一種日式盔甲，是簡易盔甲腹當 的進化版，出現在鎌倉時代後期，現在被稱為腹卷 的鎧甲，即是室町時代以前的胴丸，傳說是源義經的鎧甲式樣(色色威腹卷)，所以受到武士們的歡迎，與火繩
+- [面罩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4657831abd.html) — 面罩是一种防具，旨在保护佩戴者的整个面部免受诸如拋體、道路碎片、实验室中化学品飞溅或醫院內潜在的病毒或細菌造成的傷害。
+- [板鏈甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27cf1ee985.html) — 板鏈甲（英語：Plated Mail）是一種嵌入金屬板的锁子甲。過去在中東、日本、中國、朝鮮、中亞、大伊朗、印度、東歐，以及摩爾人都有使用這種鎧甲。
+- [中国锁子甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02c0f59e6a.html) — 锁子甲至早于公元2世纪传入中国，最早以“环锁铠”一词被记录于三国时期曹植所著《先帝赐臣铠表》中。
+- [胸甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c8c6bb72f.html) — 胸甲是一种覆盖軀幹（胸部、腹部和背部）的盔甲，由一块或多块金属或其他坚硬材料制成。胸甲同时包括正面和背面。胸甲一般由士兵穿戴。17世纪起穿胸甲的人開始越來越少，不過它从未彻底退出历
 
 ### 数学术语（25 条）
 - [当且仅当](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0849458a8b.html) — 当且仅当（英語：if and only if，iff），在數位邏輯中，逻辑算符反互斥或閘（英語：Exclusive NOR）是对两个运算元的一种邏輯分析类型，符号为XNOR或ENO
@@ -1287,6 +1385,18 @@
 - [公孙卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43d43dac7e.html) — 公孙卿（?—?）。齐国（治今山东淄博市临淄）人，西汉方士。
 - [任氏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-308816b33a.html) — 任氏（?—?），西汉初年宣曲（约今陕西西安附近）人。秦汉间关中的粮食囤积商。
 
+### 生命（10 条）
+- [生命](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e4382b2e9.html) — 生命是一种特征，物质存在的一种活跃形式。目前对于生命的定义在学术界还无共识，较流行的定义是一类维持体内平衡、具有生命周期和稳定的物质和能量代谢现象、能对刺激做反应、能进行自我复制和
+- [灵魂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c0245894b7.html) — 靈魂是在從古至今的眾多宗教的教義及神話和哲学學派的思想中非常重要的概念，其被描述为對前生今世的情況如何一事起決定性作用的无形精髓，其被認為寄居于生靈的肉體或其他物质躯体之内并能主宰
+- [岁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2854fa1c12.html) — 岁為中國傳統的時間计量單位，指地球繞太陽公轉的周期，即一個回歸年。具體測量方法是當年冬至至次年冬至的時間，約為365.2422天。詩句中有「離離原上草，一歲一枯榮」，「年年歲歲花相
+- [生命系统理论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4b15764f.html) — 生命系统理论是关于所有生命系统的存在及其结构、交互、行为和发展的一般理论。这项工作是由James Grier Miller开创，其目的是使生命概念形成固定的体系。据Miller在他
+- [非传统生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ee33c0872.html) — 非传统生物（英语：Unconventional biology、non-traditional biology、alternative biology，亦作另类生物、替代生物、异质
+- [非细胞生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09f6fc1a26.html) — 非细胞生物（英語：Non-cellular life），也称为无细胞生命（acellular life），是一種没有细胞结构存在的生命；其首要候选者是病毒，但目前对于病毒是否为一种
+- [生命探測器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0fe44b8b99.html) — 生命探測器是一種偵測生物呼吸或律動的儀器。主要用於肉眼無法到達的地方，例如災害現場發生砃塌的災民救援；以及海關、海巡單位偵查夾層中是否有偷渡人員；或軍、警單位攻堅時，判定對方人員及
+- [碳基生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c2b311ecd.html) — 碳基生物（英語：Carbon-based life）是指以碳元素为有机物质基础的生物。在构成碳基生物的氨基酸中，连接氨基与羧基的是碳元素，所以称作碳基生物。目前地球上已知的所有生物
+- [月球生命](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1864e363be.html) — 尽管月球在目前十分荒芜，人類目前仍在研究月球是否存在生命。古时，人们对月球生命做出了许多幻想，也因此製作了大量艺术作品。而现今科学家认为，尽管月球在目前十分荒芜，但在40亿及35亿
+- [组装理论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d76414f332.html) — 组装理论并非将物体的复杂性视为空间中粒子的集合，而是通过其组装历史来表征。应用于化合物复杂性研究时，它是首个可进行实验验证的技术，这与其他无法验证的算法截然不同。
+
 ### 有机化学试剂（9 条）
 - [AD-混合物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65cfad91e2.html) — AD-混合物（英語：AD-mix）在有机化学中指一种市售的混合试剂，主要用途是作为不对称催化剂，如烯烃的Sharpless不对称双羟基化反应。字母AD代表不对称二羟基化（asymm
 - [丹尼謝夫斯基雙烯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e74c8ce863.html) — 丹尼谢夫斯基双烯（英語：Danishefsky-Diene）是一种有机硅化合物。其系统名称是反-1-甲氧基-3-(三甲基硅氧基)-1,3-丁二烯。通常它以化学家塞缪尔·丹尼谢夫斯基
@@ -1924,6 +2034,13 @@
 - [粟酒裂殖酵母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-baa7937773.html) — 粟酒裂殖酵母（學名：Schizosaccharomyces pombe）簡稱裂殖酵母（fission yeast），為用於釀酒的一種酵母菌，也是分子生物學研究中一種重要的模式生物。
 - [奇異酵母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d5c7c70bd.html) — 奇異酵母（學名：Saccharomyces paradoxus）是子囊菌門酵母屬的一種真菌，最早於1914年自俄羅斯的落葉樹樣本中發現，一度被視為釀酒酵母的變型或異名，後因分子證據
 
+### 隋朝（5 条）
+- [隋书](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e65114cba.html) — 《隋书》，唐魏徵等撰。隋文帝時，王劭已撰成《隋書》八十卷。唐高祖武德四年（621年），令狐德棻首先提出修齊、梁、陳、周、隋等五朝史的建議，隔年，唐朝廷命史臣编修，数年仍未成书。唐太
+- [租庸調制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dfdc6801cb.html) — 租庸调制是隋唐时期一度实行的赋稅和徭役制度，以征收穀物、布匹或者为政府服役为主。租庸调制需要均田制的配合，一旦均田破坏，租庸调法便无法施行。
+- [開皇之治](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0f2af4798.html) — 開皇之治是中國隋朝隋文帝楊堅在位二十多年時間開創的治世，當時社會民生富庶、人民安居樂業、政治安定。
+- [輸籍法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6d4a42153.html) — 輸籍法，是隋朝戶籍制度，為戶口等第與納稅標準的辦法。輸籍法是隋朝初年隋文帝整頓政治、經濟的重要措施，以解決人民隱匿戶口逃稅問題，並抑制地方豪強。
+- [元经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d78563e12c.html) — 《元经》，旧本题隋王通撰。共十卷，是仿《春秋》体例而作的编年体史书。
+
 ### 饮料（4 条）
 - [屋顶包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5561dffb8.html) — 屋顶包或新鲜屋（台湾稱作利乐皇或新鲜屋），是一种由6层纸板构成的复合纸塑包装（保鲜内层、纸基层、阻绝层、保鲜中层、阻氧层和保鲜外层），不含铝箔金属层；外型有点像小房子，里面装巴氏消
 - [热蜜饮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bfae5c0a24.html) — 热蜜饮（сбитень）是旧时俄国的一种热饮，用水、蜂蜜和香料熬成。19世纪末，《布罗克豪斯和叶夫龙百科词典》称为民间热饮，原料是水、蜜和香料。弗拉基米尔·达尔《活的大俄语详解词典
@@ -1947,12 +2064,6 @@
 - [香港觀鳥會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c84f1572d.html) — 香港觀鳥會（英語：Hong Kong Bird Watching Society）是香港一個旨在欣賞及保育香港鳥類及其自然生態的民間組織。觀鳥會成立於1957年，於2002年被認可
 - [幸福观鸟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d45d8fadaa.html) — 《幸福观鸟》（日語：しあわせ鳥見んぐ）是わらびもちきなこ所创作的日本漫画作品，体裁为四格漫画，本作于芳文社下属《Manga Time Kirara》杂志在2020年7月号至9月号中
 - [世界鸟类](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7148c4d8b1.html) — 世界鸟类（Birds of the World，BoW）是一个在线鸟类学数据库，其内容整合改编自《世界鸟类手册》（Handbook of the Birds of the Worl
-
-### 盔甲（4 条）
-- [步人甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f4778c601.html) — 步人甲为中國宋朝的重步兵铠甲，在《武经总要》中提及。1134年所规定的步人甲由1825张甲叶连缀而成，重达29公斤，被认为是世界上最重的盔甲，同时可通过增加甲叶数量来提高防护力，但
-- [分段甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73e614a4ba.html) — 分段甲（拉丁語：lorica segmentata）是一種層甲。
-- [肌肉胸甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ca18f8788.html) — 肌肉胸甲（拉丁語：lorica musculata）是一種將外形塑造成理想的、軀幹肌肉線條分明的男性胴體的胸甲，更精細者甚至會凸顯乳頭和肚臍，這種盔甲最早被發現在希臘古風時期並於公
-- [板甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30f8cc9e91.html) — 板甲（英語：Plate armour）是以金屬製成的一整塊金屬板盔甲。最早的板甲在青铜器时代就已出现，古希腊迈锡尼文明就已制作出覆盖全身的早期青铜板甲，古希臘古典時期制造的青铜板甲
 
 ### 非晶态固体（4 条）
 - [聚甲基丙烯酸甲酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69c53d331b.html) — 聚甲基丙烯酸甲酯（英語：poly(methyl methacrylate)，縮寫：PMMA），又称壓克力、有机玻璃，是由重复单元为甲基丙烯酸甲酯（MMA）所合成的高度透明、无定形、
@@ -2514,6 +2625,14 @@
 - [半知菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cee7fde365.html) — 半知菌（Deuteromycota，希臘語，意思是「第二種真菌」）是一種已廢止的生物分類，指因未发现有性生殖阶段而在分类学中位置不明的真菌，也包括了子囊菌门和担子菌门物种的无性生殖
 - [假羊肚菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2632d714bb.html) — 假羊肚菌（英語：false morels）是對一些子囊菌門盤菌目真菌的非正式稱呼，包括了屬於羊肚菌科、平盘菌科和馬鞍菌科，彼此間親緣關係並不接近的若干類群，如鹿花菌屬、馬鞍菌屬與鐘
 
+### 益蟲（2 条）
+- [无尾目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-699471b234.html) — 無尾目（学名：Anura）是脊椎动物亚门两栖纲下的一个目，是两栖纲仅存的滑体亚纲三个目中物种多样性最多的一个。无尾目的成员通常统称为蛙类，其中皮肤上遍布疙瘩（隆起的毒液腺）的种类称
+- [有益生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f349dbed0.html) — 有益生物泛指進行對人類有益作用的生物。人類往往以衡量某個品種的生物對人類的貢獻多寡去判斷其是否有益。例如從農業的角度看，種植農作物是首要的目標，所以任何協助農作物生長的昆蟲均被視為
+
+### 生長障礙（2 条）
+- [巨人症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f289c8a96.html) — 巨人症，亦称为巨大症，是一种疾病，表现为过度生长且其身高明显高于人类平均身高。该疾病是由于人类在童年時期生产过多的生长激素，常由垂体腺瘤导致，使得患者身高異於常人，達2.13米（7
+- [生長激素缺乏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-00d845fc9c.html) — 生长激素缺乏症是由于生长激素不足而引起的一种疾病。 一般来说，生長激素缺乏症患者最明显的症状就是身材矮小。 患有生長激素缺乏症的新生儿也可能出现低血糖或小阴茎等症状。
+
 ### 昆虫（1 条）
 - [蝉在地下待的时间，最长可达十七年](https://feng20100326.github.io/obscure-knowledge/entries/dianji-jiuyue.html) — 《昆虫记》中记录了蝉的若虫期极长：蝉在土中靠吸食树根汁液生活，出土羽化后寿命仅约两到三周；其中周期长达十七年的种类，学界称其为“十七年蝉”。
 
@@ -2699,6 +2818,9 @@
 
 ### 苔蘚植物（1 条）
 - [原槐葉萍藻屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2de028fb59.html) — 原槐葉萍藻屬是一種史前植物，一般會在泥盆紀初期時的海岸線中的頁岩裡所發現。此一名稱是不正確的，其字義上是指「早期的槐葉萍」，來自於對此一化石是現存水生蕨類「槐葉萍」的古老樣式的錯誤
+
+### 植物生活型（1 条）
+- [木質藤本](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2b61daf58.html) — 木質藤本（英語：lianas）是蔓生性木質莖植物的總稱；主要的特徵是莖部細長，匍匐地面或攀緣、纏繞其他物體而生長；屬於藤本植物的一種，且為其主要種類。亦可簡稱為 藤木 或 蔓木，相
 
 
 ---

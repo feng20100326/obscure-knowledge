@@ -16,7 +16,7 @@ REPO = 'feng20100326/obscure-knowledge'
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
-OP = u.build_opener(u.HTTPSHandler(context=CTX))
+OP = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
 
 
 def gh_token():

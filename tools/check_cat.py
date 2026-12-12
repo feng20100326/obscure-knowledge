@@ -5,7 +5,7 @@ import os
 
 SITE = 'https://feng20100326.github.io/obscure-knowledge'
 ctx = ssl.create_default_context(); ctx.check_hostname = False; ctx.verify_mode = ssl.CERT_NONE
-op = u.build_opener(u.HTTPSHandler(context=ctx))
+op = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=ctx))
 D = r'C:\Users\35282\.dsh\bot\workspace\knowledge-site\static\by-cat'
 
 names = os.listdir(D)

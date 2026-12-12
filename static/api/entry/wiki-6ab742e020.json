@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6ab742e020",
+  "title": "茵蔯蒿",
+  "short_answer": "茵陈蒿（學名：Artemisia capillaris），是菊科蒿属的植物。多年生木狀草本，通常生長在海邊的旱生沙地上。其幼苗干燥后是一种中草药；作为中草药，與同科的“滨蒿”（Artemisia scoparia）共稱為“茵陈”。亦寫作「茵陳」、「茵陳蒿」。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「茵蔯蒿」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8C%B5%E8%94%AF%E8%92%BF"
+  },
+  "tags": [
+   "中药",
+   "蒿属"
+  ],
+  "body": [
+   "茵陈蒿（學名：Artemisia capillaris），是菊科蒿属的植物。多年生木狀草本，通常生長在海邊的旱生沙地上。其幼苗干燥后是一种中草药；作为中草药，與同科的“滨蒿”（Artemisia scoparia）共稱為“茵陈”。亦寫作「茵陳」、「茵陳蒿」。",
+   "== 型態 ==",
+   "茎呈圆柱形，多分枝，长30-100厘米，直径2～8厘米，表面淡紫色或紫色，有纵条纹，体轻，质脆。绵茵陈多卷曲成团状，灰白色或灰绿色。茵陈蒿叶密集，或多脱落。下部叶二至三回羽状深裂，裂片条形或细条形，茎生叶一至二回羽状全裂，基部抱茎，裂片细丝状；头状花序卵形，多数集成圆锥状，长1.2～1.5mm，直径1～1.2mm，有短梗；总苞片3～4层，卵形，苞片3裂；外层雌花6～10个，可多达15个，内层两性花2～10个；瘦果长圆形，黄棕色。",
+   "== 藥用成分 ==",
+   "是治療肝病的重要中藥。入药部分为全草乾幼苗， 含有6,7-二甲基七叶树内酯(6,7-dimethylsculetin)、α-蒎烯(α-pinene)、茵陈二炔酮(capillin)、茵陈烯块(capillene)等化学成分。",
+   "== 中醫所用的茵陳 =="
+  ],
+  "faq": [
+   {
+    "q": "茵蔯蒿是什么？",
+    "a": "茵陈蒿（學名：Artemisia capillaris），是菊科蒿属的植物。多年生木狀草本，通常生長在海邊的旱生沙地上。其幼苗干燥后是一种中草药；作为中草药，與同科的“滨蒿”（Artemisia scoparia）共稱為“茵陈”。亦寫作「茵陳」、「茵陳蒿」。（本条依据中文维基百科「茵蔯蒿」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "茵蔯蒿有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 型態 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8C%B5%E8%94%AF%E8%92%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ab742e020.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6ab742e020.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8C%B5%E8%94%AF%E8%92%BF"
+ }
+}

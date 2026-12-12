@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c4e10a0f5b",
+  "title": "紅花酢漿草",
+  "short_answer": "紅花酢（cù）浆（jiāng）草（學名：Oxalis corymbosa）为酢浆草科酢浆草属下的一个种，又名紫花酢漿草、铜锤草。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「紅花酢漿草」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B4%85%E8%8A%B1%E9%85%A2%E6%BC%BF%E8%8D%89"
+  },
+  "tags": [
+   "WikispeciesLatinName",
+   "中药",
+   "球根花卉",
+   "酢漿草屬",
+   "香港植物"
+  ],
+  "body": [
+   "紅花酢（cù）浆（jiāng）草（學名：Oxalis corymbosa）为酢浆草科酢浆草属下的一个种，又名紫花酢漿草、铜锤草。",
+   "== 形态 ==",
+   "多年生草本植物，地下有小鳞茎。茎和叶含草酸，有酸味；复叶由3片闊倒卵形小叶組成，叶尖凹缺；夏季开紫紅色花，在總梗上排列成伞状花序；短线形蒴果有毛，成熟时裂开。株高約35厘米。叶長約3.5厘米。生長於平地。",
+   "在原產地之外罕見結果，主要用鱗莖繁殖。",
+   "== 分布 ==",
+   "原产南美洲，中国大陸南北都有栽培。它們長於耕地邊、疏林、路邊和荒地或栽种于庭园。在台灣從海邊到低海拔山區皆有分布，台灣中部以北極為常見，包括市區、城鄉的巷弄內都有其蹤跡。主要生長期為冬、春兩季，夏、秋時節以地下鱗莖渡過。"
+  ],
+  "faq": [
+   {
+    "q": "紅花酢漿草是什么？",
+    "a": "紅花酢（cù）浆（jiāng）草（學名：Oxalis corymbosa）为酢浆草科酢浆草属下的一个种，又名紫花酢漿草、铜锤草。（本条依据中文维基百科「紅花酢漿草」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "紅花酢漿草有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 形态 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B4%85%E8%8A%B1%E9%85%A2%E6%BC%BF%E8%8D%89"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4e10a0f5b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c4e10a0f5b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%B4%85%E8%8A%B1%E9%85%A2%E6%BC%BF%E8%8D%89"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9d1efbd9c1",
+  "title": "牛蒡属",
+  "short_answer": "牛蒡屬（学名：Arctium），是菊科下的一個屬，全球約有10種，分佈歐亞溫帶地區，中國國內約有2種，均供藥用。本屬的模式種為牛蒡（Arctium lappa）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「牛蒡属」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%89%9B%E8%92%A1%E5%B1%9E"
+  },
+  "tags": [
+   "WikispeciesLatinName",
+   "中药",
+   "卡尔·林奈命名的生物分类",
+   "根菜類",
+   "牛蒡属"
+  ],
+  "body": [
+   "牛蒡屬（学名：Arctium），是菊科下的一個屬，全球約有10種，分佈歐亞溫帶地區，中國國內約有2種，均供藥用。本屬的模式種為牛蒡（Arctium lappa）。",
+   "== 形態特徵 ==",
+   "牛蒡屬中包含多年生或二年生草本植物；根粗壯；莖粗壯，直立，有棱槽，多分枝；全株近無刺。",
+   "=== 葉 ===",
+   "基部葉常為心形，叢生，具葉柄；莖部葉互生，葉片基部心形或卵形，常為大型，不分裂，表面無毛，背面披白色綿毛，具長柄。",
+   "=== 花 ==="
+  ],
+  "faq": [
+   {
+    "q": "牛蒡属是什么？",
+    "a": "牛蒡屬（学名：Arctium），是菊科下的一個屬，全球約有10種，分佈歐亞溫帶地區，中國國內約有2種，均供藥用。本屬的模式種為牛蒡（Arctium lappa）。（本条依据中文维基百科「牛蒡属」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "牛蒡属有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 形態特徵 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%89%9B%E8%92%A1%E5%B1%9E"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d1efbd9c1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9d1efbd9c1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%89%9B%E8%92%A1%E5%B1%9E"
+ }
+}

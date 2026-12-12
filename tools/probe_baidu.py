@@ -6,7 +6,7 @@ import ssl
 import json
 
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
-OPENER = u.build_opener(u.HTTPSHandler(context=CTX))
+OPENER = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'}
 
 

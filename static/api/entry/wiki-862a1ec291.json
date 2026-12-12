@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-862a1ec291",
+  "title": "发芽",
+  "short_answer": "發芽（Germination）是指植物從種子中或真菌從孢子中發出的過程。在園藝上多指的是胚根從種皮突出的狀態，但廣義來說，發芽可以指任意一個從小的存在或生殖细胞展開擴大的過程。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「发芽」",
+   "chapter": "植物形態學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%91%E8%8A%BD"
+  },
+  "tags": [
+   "植物形態學",
+   "种子"
+  ],
+  "body": [
+   "發芽（Germination）是指植物從種子中或真菌從孢子中發出的過程。在園藝上多指的是胚根從種皮突出的狀態，但廣義來說，發芽可以指任意一個從小的存在或生殖细胞展開擴大的過程。",
+   "== 發芽指標 ==",
+   "==== 發芽率(germination percentage)： ====",
+   "發芽種子數佔總播種種子數之百分率。",
+   "==== T50： ====",
+   "達到發芽率50%所需要的時間。"
+  ],
+  "faq": [
+   {
+    "q": "发芽是什么？",
+    "a": "發芽（Germination）是指植物從種子中或真菌從孢子中發出的過程。在園藝上多指的是胚根從種皮突出的狀態，但廣義來說，發芽可以指任意一個從小的存在或生殖细胞展開擴大的過程。（本条依据中文维基百科「发芽」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "发芽有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 發芽指標 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%91%E8%8A%BD"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-862a1ec291.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-862a1ec291.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%91%E8%8A%BD"
+ }
+}

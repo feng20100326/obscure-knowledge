@@ -18,7 +18,7 @@ ROOT = Path(r'C:\Users\35282\.dsh\bot\workspace\knowledge-site')
 STATIC = ROOT / 'static'
 SITE = 'https://feng20100326.github.io/obscure-knowledge'
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
-OPENER = u.build_opener(u.HTTPSHandler(context=CTX))
+OPENER = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
 
 
 def all_urls(limit=None):

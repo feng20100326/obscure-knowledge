@@ -8,7 +8,7 @@ SITE = 'https://feng20100326.github.io/obscure-knowledge'
 ctx = ssl.create_default_context()
 ctx.check_hostname = False
 ctx.verify_mode = ssl.CERT_NONE
-opener = u.build_opener(u.HTTPSHandler(context=ctx))
+opener = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=ctx))
 
 res = {}
 for path in ('/', '/entries/hlm-jiageng.html', '/entries/douyin-cangzanshui-shuju.html',

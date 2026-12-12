@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cd5c036b94",
+  "title": "蓼藍",
+  "short_answer": "蓼藍（学名：Persicaria tinctoria），亦略稱為藍或靛青，為蓼科一年生的草本植物。主要用作藍染及藥用。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「蓼藍」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%93%BC%E8%97%8D"
+  },
+  "tags": [
+   "1789年描述的植物",
+   "一年生植物",
+   "中药",
+   "天然染料",
+   "蓼屬",
+   "藥用植物"
+  ],
+  "body": [
+   "蓼藍（学名：Persicaria tinctoria），亦略稱為藍或靛青，為蓼科一年生的草本植物。主要用作藍染及藥用。",
+   "== 形態和原产地 ==",
+   "蓼藍植株外形与犬蓼類似。高約50公分到80公分，葉互生，卵形或橢圓形，葉下表面沿葉脈常有毛茸分布；鞘狀托葉 (ocrea) 管狀、膜質，長1-1.5厘米，花為紫紅色。",
+   "蓼蓝原產于中南半島和中國。蓼藍亦有在歐洲生長，是當地的主要藍染植物。",
+   "== 用途 ==",
+   "一般作染料用的是它的葉，葉子含有尿藍母，這是一種天然的藍色色素，遇水分解，氧化後變成靛藍。"
+  ],
+  "faq": [
+   {
+    "q": "蓼藍是什么？",
+    "a": "蓼藍（学名：Persicaria tinctoria），亦略稱為藍或靛青，為蓼科一年生的草本植物。主要用作藍染及藥用。（本条依据中文维基百科「蓼藍」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "蓼藍有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 形態和原产地 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%93%BC%E8%97%8D"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd5c036b94.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cd5c036b94.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%93%BC%E8%97%8D"
+ }
+}

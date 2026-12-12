@@ -20,7 +20,7 @@ UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
-OP = u.build_opener(u.HTTPSHandler(context=CTX))
+OP = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
 
 
 def req(url, data=None, headers=None, method=None, timeout=40):
