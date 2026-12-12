@@ -37,3 +37,5 @@ tools/_ms_snapshot.txt
 tools/_nightly.lock
 _nightly.lock
 
+tools/_ms_scan.mjs
+

@@ -8,6 +8,7 @@
 import json
 import re
 import ssl
+import time
 import urllib.request as u
 from datetime import datetime
 from pathlib import Path
@@ -21,20 +22,33 @@ CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 OP = u.build_opener(u.HTTPSHandler(context=CTX))
+# 代理兜底：直连连续 SSL EOF 时走 127.0.0.1:7890（12-12 实测有效）
+PROXY_OP = u.build_opener(
+    u.HTTPSHandler(context=CTX),
+    u.ProxyHandler({'http': 'http://127.0.0.1:7890', 'https': 'http://127.0.0.1:7890'}),
+)
 
 # 重大进展关键词
 KEY_MAJOR = ('量化', 'GGUF', 'int8', 'int4', '4bit', '8bit', 'ONNX', 'ComfyUI', 'comfyui',
               '工作流', '显存', 'VRAM', '量化版权重')
 
 
-def get(url, t=40):
-    try:
-        r = OP.open(u.Request(url, headers=UA), timeout=t)
-        return r.status, r.read().decode('utf-8', 'ignore')
-    except u.HTTPError as e:
-        return e.code, ''
-    except Exception as e:
-        return 0, f'{type(e).__name__}: {str(e)[:80]}'
+def get(url, t=40, retries=2):
+    """直连失败时自动切代理（127.0.0.1:7890）重试。
+    12-12 实测：hf-mirror 直连连续 SSL EOF，代理可通。"""
+    for attempt in range(retries + 1):
+        try:
+            op = OP if attempt == 0 else PROXY_OP
+            r = op.open(u.Request(url, headers=UA), timeout=t)
+            return r.status, r.read().decode('utf-8', 'ignore')
+        except u.HTTPError as e:
+            return e.code, ''
+        except Exception as e:
+            if attempt < retries:
+                time.sleep(2)
+                continue
+            return 0, f'{type(e).__name__}: {str(e)[:80]}'
+    return 0, ''
 
 
 def probe_zhihu():
