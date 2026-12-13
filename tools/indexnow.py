@@ -93,6 +93,24 @@ def main():
         print(f'  {ep:42s} -> {code} {msg}')
     ok = sum(1 for _, c, _ in res if c in (200, 202))
     print(f'成功 {ok}/{len(res)} 端点')
+
+    # 提交记录：收录进度需要可追踪，否则只能靠搜索引擎侧猜测
+    log = ROOT / '_indexnow_log.json'
+    hist = []
+    if log.exists():
+        try:
+            hist = json.loads(log.read_text(encoding='utf-8'))
+        except Exception:
+            hist = []
+    hist.append({
+        'time': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+        'urls': len(urls),
+        'ok_endpoints': ok,
+        'total_endpoints': len(res),
+        'results': [{'endpoint': ep, 'code': c} for ep, c, _ in res],
+    })
+    hist = hist[-60:]
+    log.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding='utf-8')
     return ok
 
 

@@ -39,3 +39,5 @@ _nightly.lock
 
 tools/_ms_scan.mjs
 
+_indexnow_log.json
+
