@@ -21,6 +21,9 @@ KNOWN_DOWN = {
     'search video': 'CLI 1.0.12 已移除 search 命令组',
     'user profile': 'CLI 1.0.12 已移除 user profile',
     'follower-count': 'CLI 1.0.12 已移除 follower-count',
+    # 12-13 用 4 个真实作品 id 复测，全部返回 28001007 item_id not available，
+    # 而 video list 能正常返回作品列表 → 判定为官方下线作品文本解析能力，不是 id 选错。
+    'video text': '官方已下线作品文本解析（err_no=28001007 item_id not available，多个真实 id 复测一致）',
 }
 
 PROBES = [
