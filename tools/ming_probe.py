@@ -65,8 +65,20 @@ def probe_zhihu():
 
 def probe_modelscope():
     """ModelScope 是 JS 渲染，纯 HTTP 拿不到内容。
-    优先用可选的浏览器快照文件（由 ego-lite 抓取后写入 static/_ms_snapshot.txt），
-    否则退回 HTTP 判定 JS_ONLY。"""
+    优先用 tools/_ms_full.json（由 ego-browser 的 _ms_full.mjs 生成，
+    DOM 选择器直接取仓库名/日期/下载量，比纯文本回溯可靠）；
+    其次退回 _ms_snapshot.txt；最后退回 HTTP 判定 JS_ONLY。"""
+    full = ROOT / 'tools' / '_ms_full.json'
+    if full.exists():
+        try:
+            d = json.loads(full.read_text(encoding='utf-8'))
+            ms = d.get('models') or []
+            names = [m['repo'] for m in ms if m.get('repo')]
+            if names:
+                return {'status': 'OK', 'models': names, 'text': '',
+                        'total_shown': d.get('total'), 'count': len(names)}
+        except Exception:
+            pass
     snap = ROOT / 'tools' / '_ms_snapshot.txt'
     if snap.exists():
         txt = snap.read_text(encoding='utf-8', errors='ignore')
@@ -109,12 +121,18 @@ def main():
     new_models = []
     old_models = set(prev.get('modelscope_models') or [])
     first_run = not prev.get('modelscope_models')
-    if ms['models'] and not first_run:
+    # 护栏：ModelScope 是懒加载，本次解析到的数量可能少于基线（页面没滚到底）。
+    # 若本次解析数明显少于基线，说明数据不完整，此时不做"新增"判定，避免误报。
+    incomplete = False
+    if ms['models'] and old_models:
+        if len(ms['models']) < len(old_models) * 0.8:
+            incomplete = True
+    if ms['models'] and not first_run and not incomplete:
         new_models = [m for m in ms['models'] if m not in old_models]
 
     # 判定重大进展（首轮只建基线，不报增量）
     major = []
-    if not first_run:
+    if not first_run and not incomplete:
         for m in new_models:
             if any(k.lower() in m.lower() for k in KEY_MAJOR):
                 major.append(f'新模型（含量化/ComfyUI 关键词）：{m}')
@@ -137,7 +155,7 @@ def main():
     print(json.dumps({
         'time': now, 'zhihu': zh['status'], 'modelscope': ms['status'],
         'modelscope_count': len(ms['models']), 'first_run': first_run,
-        'new_models': new_models,
+        'incomplete': incomplete, 'new_models': new_models,
         'hf': hf['status'], 'hf_count': len(hf['models']),
         'major': major, 'zhihu_changed': bool(zh_new),
     }, ensure_ascii=False, indent=1))
