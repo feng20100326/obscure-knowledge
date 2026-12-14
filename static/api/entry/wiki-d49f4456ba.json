@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d49f4456ba",
+  "title": "拉贝洛尔",
+  "short_answer": "拉贝洛尔（Labetalol、Normodyne、Trandate，复方二氢氯噻：Normozyde）是一种甲型肾上腺受体阻断剂和乙型肾上腺受体阻滞剂，用于治疗高血压。原理是阻断肾上腺素受体，放缓窦性心律，减少外周血管阻力。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「拉贝洛尔」",
+   "chapter": "外周选择性药物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%8B%89%E8%B4%9D%E6%B4%9B%E5%B0%94"
+  },
+  "tags": [
+   "CYP2D6抑制剂",
+   "Infobox-drug molecular-weight unexpected-character",
+   "Β阻滞药",
+   "中华人民共和国国家基本药物",
+   "外周选择性药物",
+   "水楊醯胺類"
+  ],
+  "body": [
+   "拉贝洛尔（Labetalol、Normodyne、Trandate，复方二氢氯噻：Normozyde）是一种甲型肾上腺受体阻断剂和乙型肾上腺受体阻滞剂，用于治疗高血压。原理是阻断肾上腺素受体，放缓窦性心律，减少外周血管阻力。",
+   "这种药物对於治疗妊娠高血压综合征有特別顯著的疗效。",
+   "== 用药 ==",
+   "拉贝洛尔有着100, 200和300mg三种计量的口服药片，静脉注射(只有Trandate)为5 mg/ml。成人服用从100mg起每天早晚服用两次，每日最大计量为2.4g，紧急情况下，量可加大。静脉注射通常为2分钟以上注射20mg，加大量为40mg。如果需要时，每10分钟可注射80mg，注射最大计量为300mg。拉贝洛尔的静脉注射率为每分钟2mg，最大剂量为300mg。",
+   "== 副作用 ==",
+   "有以下不良反应:"
+  ],
+  "faq": [
+   {
+    "q": "拉贝洛尔是什么？",
+    "a": "拉贝洛尔（Labetalol、Normodyne、Trandate，复方二氢氯噻：Normozyde）是一种甲型肾上腺受体阻断剂和乙型肾上腺受体阻滞剂，用于治疗高血压。原理是阻断肾上腺素受体，放缓窦性心律，减少外周血管阻力。（本条依据中文维基百科「拉贝洛尔」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "拉贝洛尔有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：这种药物对於治疗妊娠高血压综合征有特別顯著的疗效。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%8B%89%E8%B4%9D%E6%B4%9B%E5%B0%94"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d49f4456ba.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d49f4456ba.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E8%B4%9D%E6%B4%9B%E5%B0%94"
+ }
+}

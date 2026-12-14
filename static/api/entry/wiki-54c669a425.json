@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-54c669a425",
+  "title": "歐洲黑木耳",
+  "short_answer": "歐洲黑木耳（學名：Auricularia auricula-judae），歷史上的稱謂有「猶大的耳朵」或者「猶太人的耳朵」（Jew's ear），為木耳科的一種真菌。其子實體呈現如耳朵般的褐色和膠質特徵，多生長於木頭之上，尤其是接骨木。此物種的學名與猶大上吊於接骨木的傳說有所關聯。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「歐洲黑木耳」",
+   "chapter": "藥用真菌",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AD%90%E6%B4%B2%E9%BB%91%E6%9C%A8%E8%80%B3"
+  },
+  "tags": [
+   "1789年描述的真菌",
+   "木耳目",
+   "欧洲真菌",
+   "猶大",
+   "真菌物種",
+   "藥用真菌"
+  ],
+  "body": [
+   "歐洲黑木耳（學名：Auricularia auricula-judae），歷史上的稱謂有「猶大的耳朵」或者「猶太人的耳朵」（Jew's ear），為木耳科的一種真菌。其子實體呈現如耳朵般的褐色和膠質特徵，多生長於木頭之上，尤其是接骨木。此物種的學名與猶大上吊於接骨木的傳說有所關聯。",
+   "== 分類學 ==",
+   "此種真菌最初由林奈於1753年發表在《植物種誌》中，被歸類為銀耳屬，成為Tremella auricula。1789年，比利亞爾重新描述此物種，命名為Tremella auricula-judae。在學名中，「auricula」為拉丁語「耳朵」的意思，「judae」則意指「猶大的」。",
+   "== 俗名 ==",
+   "由於與猶大上吊於接骨木的傳說相連，此種真菌在中世紀時以「auricula Judae」，意即「猶大的耳朵」，作為其拉丁名稱。此名稱在歐洲多國語言中均有相對應的俗稱，例如法語中的「oreille de Judas」和德語中的「Judasohr」。在英語中，此物種的俗名最初為「Judas's ear」，隨後簡化為「Judas ear」，再後來則稱為「Jew's ear」（猶太人的耳朵）。",
+   "== 描述 =="
+  ],
+  "faq": [
+   {
+    "q": "歐洲黑木耳是什么？",
+    "a": "歐洲黑木耳（學名：Auricularia auricula-judae），歷史上的稱謂有「猶大的耳朵」或者「猶太人的耳朵」（Jew's ear），為木耳科的一種真菌。其子實體呈現如耳朵般的褐色和膠質特徵，多生長於木頭之上，尤其是接骨木。此物種的學名與猶大上吊於接骨木的傳說有所關聯。（本条依据中文维基百科「歐洲黑木耳」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "歐洲黑木耳有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 分類學 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AD%90%E6%B4%B2%E9%BB%91%E6%9C%A8%E8%80%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-54c669a425.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-54c669a425.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%AD%90%E6%B4%B2%E9%BB%91%E6%9C%A8%E8%80%B3"
+ }
+}

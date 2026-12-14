@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8cc5642917",
+  "title": "子午流注",
+  "short_answer": "子午流注（midnight-noon and ebb-flow doctrine），意即根據中醫學說，一日的十二個時辰，和人體的十二條主要經絡互相對應，如下表所列。中醫認為，在每一個時辰內，其所對應之經絡上之血氣會特別興盛，而該經絡所管之臟腑亦較活躍。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「子午流注」",
+   "chapter": "中醫理論",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AD%90%E5%8D%88%E6%B5%81%E6%B3%A8"
+  },
+  "tags": [
+   "中醫理論",
+   "十二正經",
+   "经络"
+  ],
+  "body": [
+   "子午流注（midnight-noon and ebb-flow doctrine），意即根據中醫學說，一日的十二個時辰，和人體的十二條主要經絡互相對應，如下表所列。中醫認為，在每一個時辰內，其所對應之經絡上之血氣會特別興盛，而該經絡所管之臟腑亦較活躍。",
+   "== 子午流注列表 ==",
+   "== 參考 ==",
+   "== 參見 ==",
+   "针灸",
+   "中醫"
+  ],
+  "faq": [
+   {
+    "q": "子午流注是什么？",
+    "a": "子午流注（midnight-noon and ebb-flow doctrine），意即根據中醫學說，一日的十二個時辰，和人體的十二條主要經絡互相對應，如下表所列。中醫認為，在每一個時辰內，其所對應之經絡上之血氣會特別興盛，而該經絡所管之臟腑亦較活躍。（本条依据中文维基百科「子午流注」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "子午流注有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 子午流注列表 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AD%90%E5%8D%88%E6%B5%81%E6%B3%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cc5642917.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8cc5642917.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AD%90%E5%8D%88%E6%B5%81%E6%B3%A8"
+ }
+}

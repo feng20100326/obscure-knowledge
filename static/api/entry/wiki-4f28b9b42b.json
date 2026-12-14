@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4f28b9b42b",
+  "title": "卡爾德拉塔",
+  "short_answer": "卡爾德拉塔，是一種菲律賓的燉山羊肉料理，有時改用牛肉、豬肉或雞肉。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「卡爾德拉塔」",
+   "chapter": "食品小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%88%BE%E5%BE%B7%E6%8B%89%E5%A1%94"
+  },
+  "tags": [
+   "菲律賓飲食",
+   "食品小作品"
+  ],
+  "body": [
+   "卡爾德拉塔，是一種菲律賓的燉山羊肉料理，有時改用牛肉、豬肉或雞肉。",
+   "該菜使用山羊的肝臟和蔬菜製成，蔬菜可能包括西紅柿，土豆，橄欖，青椒和辣椒，有時加入番茄醬。",
+   "卡爾德拉塔一名源自西班牙文caldera，意思是大鍋。這道菜與伊比利亞半島的燉肉類似，是在西班牙統治菲律賓300多年期間被西班牙人帶到菲律賓。",
+   "卡爾德拉塔是在特殊場合，派對和慶祝活動中食用的。",
+   "== 參考 ==",
+   "Dagoon, Jesse D; Dagoon, Aida L; Dagoon, Jasmin Flora L (1999). Culinary Arts I. Manila: Rex Book Store, Inc. p. 138. ISBN 971-23-2603-9. Retrieved 30 June 2016"
+  ],
+  "faq": [
+   {
+    "q": "卡爾德拉塔是什么？",
+    "a": "卡爾德拉塔，是一種菲律賓的燉山羊肉料理，有時改用牛肉、豬肉或雞肉。（本条依据中文维基百科「卡爾德拉塔」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "卡爾德拉塔有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：該菜使用山羊的肝臟和蔬菜製成，蔬菜可能包括西紅柿，土豆，橄欖，青椒和辣椒，有時加入番茄醬。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%88%BE%E5%BE%B7%E6%8B%89%E5%A1%94"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f28b9b42b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4f28b9b42b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E7%88%BE%E5%BE%B7%E6%8B%89%E5%A1%94"
+ }
+}

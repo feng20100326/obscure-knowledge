@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-1f9c8e7b8c",
+  "title": "彈音器",
+  "short_answer": "彈音器（英語：flexatone），是一種20世紀初才出現的體鳴樂器，由於它能製造出不同的音高，所以它和定音鼓、木琴、鐘琴或顫音琴一樣，都被稱為「有音調敲擊樂器」（Tuned Percussion）。它最先於1922年和1923年於英國申請專利註冊；到了1924年亦於美國申請了專利註冊。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「彈音器」",
+   "chapter": "打击乐器",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%BD%88%E9%9F%B3%E5%99%A8"
+  },
+  "tags": [
+   "打击乐器",
+   "體鳴樂器"
+  ],
+  "body": [
+   "彈音器（英語：flexatone），是一種20世紀初才出現的體鳴樂器，由於它能製造出不同的音高，所以它和定音鼓、木琴、鐘琴或顫音琴一樣，都被稱為「有音調敲擊樂器」（Tuned Percussion）。它最先於1922年和1923年於英國申請專利註冊；到了1924年亦於美國申請了專利註冊。",
+   "“flexatone”為“flex－a－tone”的組合字，透過金屬片的收縮(flex)，可隨意地改變音高的意思。"
+  ],
+  "faq": [
+   {
+    "q": "彈音器是什么？",
+    "a": "彈音器（英語：flexatone），是一種20世紀初才出現的體鳴樂器，由於它能製造出不同的音高，所以它和定音鼓、木琴、鐘琴或顫音琴一樣，都被稱為「有音調敲擊樂器」（Tuned Percussion）。它最先於1922年和1923年於英國申請專利註冊；到了1924年亦於美國申請了專利註冊。（本条依据中文维基百科「彈音器」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "彈音器有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：“flexatone”為“flex－a－tone”的組合字，透過金屬片的收縮(flex)，可隨意地改變音高的意思。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%BD%88%E9%9F%B3%E5%99%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f9c8e7b8c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-1f9c8e7b8c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%BD%88%E9%9F%B3%E5%99%A8"
+ }
+}
