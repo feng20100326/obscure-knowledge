@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-eb6ff099ac",
+  "title": "Teh talua",
+  "short_answer": "Teh talua或雞蛋茶是西苏门答腊島典型的甜飲料，可以在Lapau、傳統的米南佳保攤位和巴東餐館找到，通常是為增加工作體力而飲用。這種茶的獨特之處在於它使用蛋黃來制作，一般使用的是雞蛋或鴨蛋。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Teh talua」",
+   "chapter": "饮料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Teh_talua"
+  },
+  "tags": [
+   "饮料"
+  ],
+  "body": [
+   "Teh talua或雞蛋茶是西苏门答腊島典型的甜飲料，可以在Lapau、傳統的米南佳保攤位和巴東餐館找到，通常是為增加工作體力而飲用。這種茶的獨特之處在於它使用蛋黃來制作，一般使用的是雞蛋或鴨蛋。",
+   "== 製作方法 ==",
+   "Teh talua製作起來十分容易。主要原料有蛋黄和茶叶。 使用的鸡蛋通常是散养鸡蛋，但也可以用鸭蛋代替。首先，將蛋白和蛋黄分开，只取蛋黄。然后，把打好的鴨蛋或雞蛋，加入少許牛奶和糖混合，直至起泡。接著，準備大约 250 毫升的热水或白开水冲泡適量茶粉，並用其（熱茶水）沖泡混合物。完成後可以加一點酸橙（四季橘或青檸）汁來掩蓋蛋的腥味。最后，添加大约两三汤匙的糖或也可以根据口味添加。用熱茶水沖泡一段時間後，Teh talua會便分層。頂層為泡沫，中間層為白色，底層為棕色。"
+  ],
+  "faq": [
+   {
+    "q": "Teh talua是什么？",
+    "a": "Teh talua或雞蛋茶是西苏门答腊島典型的甜飲料，可以在Lapau、傳統的米南佳保攤位和巴東餐館找到，通常是為增加工作體力而飲用。這種茶的獨特之處在於它使用蛋黃來制作，一般使用的是雞蛋或鴨蛋。（本条依据中文维基百科「Teh talua」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Teh talua有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 製作方法 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Teh_talua"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb6ff099ac.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-eb6ff099ac.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Teh_talua"
+ }
+}

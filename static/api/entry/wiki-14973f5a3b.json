@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-14973f5a3b",
+  "title": "卡马西平",
+  "short_answer": "卡馬西平 （INN：carbamazepine，CBZ），常见商品名 Tegretol（得理多），是一種治療癲癇和神經性疼痛的抗癲癇藥。它可作為輔助藥物，與其他藥物一起治療思覺失調，並用作治療雙相情緒障礙症的二線藥物。卡馬西平對於局部性和全身性癲癇發作的作用似乎與苯妥英和丙戊酸一樣有效。它對於失神癲癇發作或肌陣攣發作無治療效果。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「卡马西平」",
+   "chapter": "前药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%A1%E9%A9%AC%E8%A5%BF%E5%B9%B3"
+  },
+  "tags": [
+   "CYP3A4诱导剂",
+   "GABAA受体正向变构调节剂",
+   "RTT",
+   "世界卫生组织基本药物",
+   "中华人民共和国国家基本药物",
+   "二苯并氮䓬",
+   "前药"
+  ],
+  "body": [
+   "卡馬西平 （INN：carbamazepine，CBZ），常见商品名 Tegretol（得理多），是一種治療癲癇和神經性疼痛的抗癲癇藥。它可作為輔助藥物，與其他藥物一起治療思覺失調，並用作治療雙相情緒障礙症的二線藥物。卡馬西平對於局部性和全身性癲癇發作的作用似乎與苯妥英和丙戊酸一樣有效。它對於失神癲癇發作或肌陣攣發作無治療效果。",
+   "卡馬西平於1953年由瑞士化學家Walter Schindler發現。於1962年首次被核准在瑞士用於治療癲癇。"
+  ],
+  "faq": [
+   {
+    "q": "卡马西平是什么？",
+    "a": "卡馬西平 （INN：carbamazepine，CBZ），常见商品名 Tegretol（得理多），是一種治療癲癇和神經性疼痛的抗癲癇藥。它可作為輔助藥物，與其他藥物一起治療思覺失調，並用作治療雙相情緒障礙症的二線藥物。卡馬西平對於局部性和全身性癲癇發作的作用似乎與苯妥英和丙戊酸一樣有效。它對於失神癲癇發作或肌陣攣發作無治療效果。（本条依据中文维基百科「卡马西平」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "卡马西平有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：卡馬西平於1953年由瑞士化學家Walter Schindler發現。於1962年首次被核准在瑞士用於治療癲癇。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%A1%E9%A9%AC%E8%A5%BF%E5%B9%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-14973f5a3b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-14973f5a3b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E9%A9%AC%E8%A5%BF%E5%B9%B3"
+ }
+}

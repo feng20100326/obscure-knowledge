@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e6226a0fa8",
+  "title": "福沙那韦",
+  "short_answer": "福沙那韦（英语：Fosamprenavir），商品名Lexiva和Telzir，是一种用于治疗HIV/AIDS的药物。它是蛋白酶抑制剂和抗逆转录病毒药物安普那韦的前药。它由ViiV医疗保健公司作为钙盐销售。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「福沙那韦」",
+   "chapter": "前药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B2%99%E9%82%A3%E9%9F%A6"
+  },
+  "tags": [
+   "CYP3A4抑制剂",
+   "Drugs with non-standard legal status",
+   "HIV蛋白酶抑制劑",
+   "前药",
+   "四氢呋喃",
+   "带有非标准子页面的Template:drugs.com链接"
+  ],
+  "body": [
+   "福沙那韦（英语：Fosamprenavir），商品名Lexiva和Telzir，是一种用于治疗HIV/AIDS的药物。它是蛋白酶抑制剂和抗逆转录病毒药物安普那韦的前药。它由ViiV医疗保健公司作为钙盐销售。",
+   "福沙那韦于2003年10月在美国被批准用于医疗用途，并于2004年7月在欧盟获得批准。人体代谢福沙那韦以形成作为活性成分的安普那韦。",
+   "一项与洛匹那韦的头对头研究表明，这两种药物具有相当的效力，但服用福沙那韦的患者往往具有更高的血清胆固醇。",
+   "== 医疗用途 ==",
+   "福沙那韦用于治疗HIV-1感染，通常但不一定与低剂量利托那韦或其他抗病毒药物联合使用。",
+   "== 副作用 =="
+  ],
+  "faq": [
+   {
+    "q": "福沙那韦是什么？",
+    "a": "福沙那韦（英语：Fosamprenavir），商品名Lexiva和Telzir，是一种用于治疗HIV/AIDS的药物。它是蛋白酶抑制剂和抗逆转录病毒药物安普那韦的前药。它由ViiV医疗保健公司作为钙盐销售。（本条依据中文维基百科「福沙那韦」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "福沙那韦有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：福沙那韦于2003年10月在美国被批准用于医疗用途，并于2004年7月在欧盟获得批准。人体代谢福沙那韦以形成作为活性成分的安普那韦。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B2%99%E9%82%A3%E9%9F%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6226a0fa8.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e6226a0fa8.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B2%99%E9%82%A3%E9%9F%A6"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4d2c940818",
+  "title": "福沙匹坦",
+  "short_answer": "福沙匹坦（Fosaprepitant）是一種肿瘤辅助用药，用于肿瘤治疗过程中，化疗的辅助用药，防止化疗引起的恶心、呕吐。化学特征為阿瑞匹坦的磷酸酯前药。在美国的商品名为Emend，在欧洲的商品名为Ivmend。福沙匹坦是由默克公司开发上市的药物，美国食品药品监督管理局（FDA）在2008年1月25日批准其上市，同年1月11日，欧洲药物管理局（EMA）批准其上市销售。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「福沙匹坦」",
+   "chapter": "前药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B2%99%E5%8C%B9%E5%9D%A6"
+  },
+  "tags": [
+   "CYP3A4抑制剂",
+   "Drugs with non-standard legal status",
+   "三唑",
+   "三氟甲基化合物",
+   "前药",
+   "吗啉"
+  ],
+  "body": [
+   "福沙匹坦（Fosaprepitant）是一種肿瘤辅助用药，用于肿瘤治疗过程中，化疗的辅助用药，防止化疗引起的恶心、呕吐。化学特征為阿瑞匹坦的磷酸酯前药。在美国的商品名为Emend，在欧洲的商品名为Ivmend。福沙匹坦是由默克公司开发上市的药物，美国食品药品监督管理局（FDA）在2008年1月25日批准其上市，同年1月11日，欧洲药物管理局（EMA）批准其上市销售。",
+   "== 参考 ==",
+   "FDA Approves Emend (fosaprepitant dimeglumine) for Injection, Merck's New Intravenous Therapy, for Use in Combination with Other Antiemetics for Prevention of Nausea and Vomiting Caused by Chemotherapy （页面存档备份，存于互联网档案馆）"
+  ],
+  "faq": [
+   {
+    "q": "福沙匹坦是什么？",
+    "a": "福沙匹坦（Fosaprepitant）是一種肿瘤辅助用药，用于肿瘤治疗过程中，化疗的辅助用药，防止化疗引起的恶心、呕吐。化学特征為阿瑞匹坦的磷酸酯前药。在美国的商品名为Emend，在欧洲的商品名为Ivmend。福沙匹坦是由默克公司开发上市的药物，美国食品药品监督管理局（FDA）在2008年1月25日批准其上市，同年1月11日，欧洲药物管理局（EMA）批准其上市销售。（本条依据中文维基百科「福沙匹坦」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "福沙匹坦有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参考 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B2%99%E5%8C%B9%E5%9D%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d2c940818.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4d2c940818.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E6%B2%99%E5%8C%B9%E5%9D%A6"
+ }
+}

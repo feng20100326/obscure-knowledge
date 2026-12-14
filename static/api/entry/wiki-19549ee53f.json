@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-19549ee53f",
+  "title": "小麥草",
+  "short_answer": "小麥草 / 貓草  （Wheatgrass / Catgrass）是鵝觀草屬 （Agropyron），特別是雞冠鵝觀草 （Agropyron cristatum，小麥的同類）的幼芽。其嫩葉可以搾汁或晒乾磨粉。未經加工的植株含大量纖維素，難以為人消化。但其也含有葉綠素、氨基酸、維生素、礦物質和酵素。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「小麥草」",
+   "chapter": "饮料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%BA%A5%E8%8D%89"
+  },
+  "tags": [
+   "可食用植物",
+   "饮料",
+   "鹅观草属"
+  ],
+  "body": [
+   "小麥草 / 貓草  （Wheatgrass / Catgrass）是鵝觀草屬 （Agropyron），特別是雞冠鵝觀草 （Agropyron cristatum，小麥的同類）的幼芽。其嫩葉可以搾汁或晒乾磨粉。未經加工的植株含大量纖維素，難以為人消化。但其也含有葉綠素、氨基酸、維生素、礦物質和酵素。",
+   "有些小麥草產品會用上普通小麥 （Triticum aestivum ）。",
+   "== 歷史 ==",
+   "《本草綱目》裡記載小麥草的療效，",
+   "「麥苗，氣味辛、寒、無毒。主治消酒毒、暴熱、酒疽、目黃……搗爛絞汁日飲之，解渴，退胸隔熱，利小腸…」--- 摘自《本草綱目》， 可見古人已發現小麥草汁有消炎退熱、健胃消食、疏利腸胃的卓越功效。",
+   "小麥草的應用在西方社會始於1930年代。由 Charles F Schnabel嘗試推廣，至1940年代安·威格摩爾 （Ann Wigmore）繼續：她相信是小麥草緩解的她的癌症，她為此寫了幾本書。"
+  ],
+  "faq": [
+   {
+    "q": "小麥草是什么？",
+    "a": "小麥草 / 貓草  （Wheatgrass / Catgrass）是鵝觀草屬 （Agropyron），特別是雞冠鵝觀草 （Agropyron cristatum，小麥的同類）的幼芽。其嫩葉可以搾汁或晒乾磨粉。未經加工的植株含大量纖維素，難以為人消化。但其也含有葉綠素、氨基酸、維生素、礦物質和酵素。（本条依据中文维基百科「小麥草」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "小麥草有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：有些小麥草產品會用上普通小麥 （Triticum aestivum ）。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%BA%A5%E8%8D%89"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-19549ee53f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-19549ee53f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%BA%A5%E8%8D%89"
+ }
+}

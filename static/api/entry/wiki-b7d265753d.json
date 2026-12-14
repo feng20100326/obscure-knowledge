@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b7d265753d",
+  "title": "国际矿物学协会",
+  "short_answer": "国际矿物学协会 (英語：International Mineralogical Association, IMA) 是一个由40个国家协会组成的国际組織，成立於1958年。目标是促进矿物学的科学，并使超過5000已知矿物品种的命名标准化。IMA隶属于國際地質科學聯盟（IUGS）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「国际矿物学协会」",
+   "chapter": "地質學組織",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E7%9F%BF%E7%89%A9%E5%AD%A6%E5%8D%8F%E4%BC%9A"
+  },
+  "tags": [
+   "1958年建立的組織",
+   "国际科学组织",
+   "地質學組織",
+   "总部在加拿大的国际组织",
+   "礦物學"
+  ],
+  "body": [
+   "国际矿物学协会 (英語：International Mineralogical Association, IMA) 是一个由40个国家协会组成的国际組織，成立於1958年。目标是促进矿物学的科学，并使超過5000已知矿物品种的命名标准化。IMA隶属于國際地質科學聯盟（IUGS）。",
+   "== 外部链接 ==",
+   "（英文）国际矿物学协会(IMA)主页（页面存档备份，存于互联网档案馆）",
+   "（英文）IMA medal（页面存档备份，存于互联网档案馆）",
+   "（英文）IMA - Commission on New Minerals, Nomenclature and Classification (CNMNC)（页面存档备份，存于互联网档案馆）",
+   "（英文）IMA - Mineralogical Society of America（页面存档备份，存于互联网档案馆）"
+  ],
+  "faq": [
+   {
+    "q": "国际矿物学协会是什么？",
+    "a": "国际矿物学协会 (英語：International Mineralogical Association, IMA) 是一个由40个国家协会组成的国际組織，成立於1958年。目标是促进矿物学的科学，并使超過5000已知矿物品种的命名标准化。IMA隶属于國際地質科學聯盟（IUGS）。（本条依据中文维基百科「国际矿物学协会」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "国际矿物学协会有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 外部链接 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E7%9F%BF%E7%89%A9%E5%AD%A6%E5%8D%8F%E4%BC%9A"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7d265753d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b7d265753d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9B%BD%E9%99%85%E7%9F%BF%E7%89%A9%E5%AD%A6%E5%8D%8F%E4%BC%9A"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cd796e617c",
+  "title": "班布特罗",
+  "short_answer": "班布特罗（INN：bambuterol）是一种长效β肾上腺素受体激动剂（LABA），用于治疗哮喘；它也是特布他林的前药。阿斯利康制药公司以商品名Bambec和Oxeol生产和销售班布特罗。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「班布特罗」",
+   "chapter": "前药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%8F%AD%E5%B8%83%E7%89%B9%E7%BD%97"
+  },
+  "tags": [
+   "Drugs with non-standard legal status",
+   "Β2肾上腺素激动剂",
+   "前药",
+   "带有非标准子页面的Template:drugs.com链接",
+   "有CAS號重定向的物質條目",
+   "有多個CAS號的物質條目"
+  ],
+  "body": [
+   "班布特罗（INN：bambuterol）是一种长效β肾上腺素受体激动剂（LABA），用于治疗哮喘；它也是特布他林的前药。阿斯利康制药公司以商品名Bambec和Oxeol生产和销售班布特罗。",
+   "== 适应症 ==",
+   "与其他LABA一样，班布特罗用于持续性哮喘的长期治疗。它不应该用作短期缓解哮喘症状的急救药物。",
+   "=== 禁忌症 ===",
+   "班布特罗禁用于妊娠期和肝功能严重受损的人群。肾功能不全的人可以使用，但需要调整剂量。",
+   "== 副作用 =="
+  ],
+  "faq": [
+   {
+    "q": "班布特罗是什么？",
+    "a": "班布特罗（INN：bambuterol）是一种长效β肾上腺素受体激动剂（LABA），用于治疗哮喘；它也是特布他林的前药。阿斯利康制药公司以商品名Bambec和Oxeol生产和销售班布特罗。（本条依据中文维基百科「班布特罗」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "班布特罗有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 适应症 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%8F%AD%E5%B8%83%E7%89%B9%E7%BD%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd796e617c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cd796e617c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%8F%AD%E5%B8%83%E7%89%B9%E7%BD%97"
+ }
+}

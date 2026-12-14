@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5253ead256",
+  "title": "类比目鱼属",
+  "short_answer": "类比目鱼属（学名：amphistium）是一种已灭绝的比目鱼，生存于始新世早期的欧洲義大利，屬於過渡化石，其中一顆眼睛在成年個體中仍然僅位於頭頂位置，而非像現代比目魚那樣位於同一側。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「类比目鱼属」",
+   "chapter": "過渡化石",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B1%BB%E6%AF%94%E7%9B%AE%E9%B1%BC%E5%B1%9E"
+  },
+  "tags": [
+   "始新世鱼类",
+   "路易·阿加西命名的分類單元",
+   "過渡化石",
+   "鰈形目"
+  ],
+  "body": [
+   "类比目鱼属（学名：amphistium）是一种已灭绝的比目鱼，生存于始新世早期的欧洲義大利，屬於過渡化石，其中一顆眼睛在成年個體中仍然僅位於頭頂位置，而非像現代比目魚那樣位於同一側。",
+   "== 发现 ==",
+   "弗里德曼检查了这些化石样品，并起名叫heteronectes chaneti，意思是与众不同的游泳者。他还发现另一种鱼化石，叫amphistium paradoxum。这2种鱼化石都是在意大利北部的石灰石矿区中发现的。他还查看了法国巴黎挖掘出来的另一种鱼化石amphistium altum。",
+   "== 參考文獻 =="
+  ],
+  "faq": [
+   {
+    "q": "类比目鱼属是什么？",
+    "a": "类比目鱼属（学名：amphistium）是一种已灭绝的比目鱼，生存于始新世早期的欧洲義大利，屬於過渡化石，其中一顆眼睛在成年個體中仍然僅位於頭頂位置，而非像現代比目魚那樣位於同一側。（本条依据中文维基百科「类比目鱼属」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "类比目鱼属有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 发现 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B1%BB%E6%AF%94%E7%9B%AE%E9%B1%BC%E5%B1%9E"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5253ead256.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5253ead256.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%B1%BB%E6%AF%94%E7%9B%AE%E9%B1%BC%E5%B1%9E"
+ }
+}

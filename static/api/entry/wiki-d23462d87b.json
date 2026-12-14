@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d23462d87b",
+  "title": "爪蝠屬",
+  "short_answer": "爪蝠屬（學名：Onychonycteris）為目前已知最原始的兩個蝙蝠單型屬演化支之一，棲息於52.5百萬年前始新世的美國懷俄明州。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「爪蝠屬」",
+   "chapter": "過渡化石",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%88%AA%E8%9D%A0%E5%B1%AC"
+  },
+  "tags": [
+   "2008年描述的分類群",
+   "始新世翼手目",
+   "過渡化石"
+  ],
+  "body": [
+   "爪蝠屬（學名：Onychonycteris）為目前已知最原始的兩個蝙蝠單型屬演化支之一，棲息於52.5百萬年前始新世的美國懷俄明州。",
+   "== 分類學 ==",
+   "於2003年，兩具爪蝠的化石出土於綠河組，並於2008年二月將發現發表於《自然》，將爪蝠分類於獨立的爪蝠科下。爪蝠屬的學名Onychonycteris其意思為「有爪的蝙蝠」，種加詞則是來自於發現者，化石探勘與標本製作人員邦妮·芬尼（Bonnie Finney）。",
+   "== 描述 ==",
+   "爪蝠屬與其他蝙蝠最大的區別在於牠們的五指上均具有爪，而目前已知的蝙蝠均只有其中的二或三指有爪 。",
+   "== 古生物學 =="
+  ],
+  "faq": [
+   {
+    "q": "爪蝠屬是什么？",
+    "a": "爪蝠屬（學名：Onychonycteris）為目前已知最原始的兩個蝙蝠單型屬演化支之一，棲息於52.5百萬年前始新世的美國懷俄明州。（本条依据中文维基百科「爪蝠屬」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "爪蝠屬有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 分類學 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%88%AA%E8%9D%A0%E5%B1%AC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d23462d87b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d23462d87b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%88%AA%E8%9D%A0%E5%B1%AC"
+ }
+}

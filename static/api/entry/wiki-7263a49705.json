@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7263a49705",
+  "title": "氯胍",
+  "short_answer": "氯胍（INN：proguanil）是一种治疗和预防疟疾的口服药物 。常與氯喹或阿托伐醌併用 。与氯喹併用時可治疗轻度氯喹無效的疟疾（chloroquine resistant malaria）。。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「氯胍」",
+   "chapter": "前药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B0%AF%E8%83%8D"
+  },
+  "tags": [
+   "Drugs with non-standard legal status",
+   "世界卫生组织基本药物",
+   "前药",
+   "双胍",
+   "对氯苯基化合物",
+   "带有非标准子页面的Template:drugs.com链接"
+  ],
+  "body": [
+   "氯胍（INN：proguanil）是一种治疗和预防疟疾的口服药物 。常與氯喹或阿托伐醌併用 。与氯喹併用時可治疗轻度氯喹無效的疟疾（chloroquine resistant malaria）。。",
+   "副作用包括腹泻、便秘、皮疹、脱发和瘙痒。因疟疾在怀孕期症状会更严重，因此用藥的好处通常大于风险。若在孕期使用，应与叶酸併用。母乳哺育期使用可能是安全的。氯胍在肝脏中代謝為活性代谢物环氯胍。",
+   "氯胍的研究始于 1945 年。名列世界卫生组织基本药物标准清单。在美国和加拿大，此药只有以阿托伐醌/氯胍的複方藥形式存在。",
+   "== 参考文獻 =="
+  ],
+  "faq": [
+   {
+    "q": "氯胍是什么？",
+    "a": "氯胍（INN：proguanil）是一种治疗和预防疟疾的口服药物 。常與氯喹或阿托伐醌併用 。与氯喹併用時可治疗轻度氯喹無效的疟疾（chloroquine resistant malaria）。。（本条依据中文维基百科「氯胍」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "氯胍有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：副作用包括腹泻、便秘、皮疹、脱发和瘙痒。因疟疾在怀孕期症状会更严重，因此用藥的好处通常大于风险。若在孕期使用，应与叶酸併用。母乳哺育期使用可能是安全的。氯胍在肝脏中代謝為活性代谢物环氯胍。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B0%AF%E8%83%8D"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7263a49705.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7263a49705.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E8%83%8D"
+ }
+}

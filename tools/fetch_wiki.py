@@ -426,7 +426,7 @@ def build_entry(p, cat):
     }
 
 
-def fetch_members_parallel(cats, pages=5, workers=3, time_budget=600):
+def fetch_members_parallel(cats, pages=3, workers=3, time_budget=420):
     """并发拉取所有分类的成员列表。
     串行时 400 个分类 × 5 页 = 2000+ 次请求，每页 sleep 0.25s，耗时几十分钟；
     并发后压到 5-6 分钟。
@@ -435,7 +435,9 @@ def fetch_members_parallel(cats, pages=5, workers=3, time_budget=600):
 
     **时间预算（12-13/12-14 实测必需）**：维基上游会间歇性抖动（单请求 30s 超时、
     大量 SSL EOF），此时 377 分类 × pages 页的总量会拖到 1 小时以上，整轮产出为零。
-    加时间预算：到点就用已拿到的结果继续，保证「不完美但有产出」优于「完美但没产出」。
+    **实现要点（12-14 修复）**：break 出 for 循环后，`with ThreadPoolExecutor` 退出时会
+    调用 shutdown(wait=True) 等所有在途任务跑完 —— 预算形同虚设（实测超预算 51 分钟仍在跑）。
+    必须显式 `ex.shutdown(wait=False, cancel_futures=True)` 才能真正中断。
     """
     from concurrent.futures import ThreadPoolExecutor
 
@@ -449,7 +451,8 @@ def fetch_members_parallel(cats, pages=5, workers=3, time_budget=600):
 
     out = []
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=workers) as ex:
+    ex = ThreadPoolExecutor(max_workers=workers)
+    try:
         for i, (c, m) in enumerate(ex.map(one, cats)):
             if m:
                 out.append((c, m))
@@ -457,14 +460,20 @@ def fetch_members_parallel(cats, pages=5, workers=3, time_budget=600):
                 print(f'  成员列表 {i+1}/{len(cats)}，有货分类 {len(out)}，'
                       f'已用 {int(time.time()-t0)}s', flush=True)
             if time.time() - t0 > time_budget:
-                print(f'  ! 阶段1 超出时间预算 {time_budget}s，用已取到的 {len(out)} 个分类继续', flush=True)
+                print(f'  ! 阶段1 超出时间预算 {time_budget}s，'
+                      f'用已取到的 {len(out)} 个分类继续', flush=True)
                 break
+    finally:
+        # 硬取消：不等在途任务
+        ex.shutdown(wait=False, cancel_futures=True)
     return out
 
 
-def fetch_details_parallel(titles, workers=3):
+def fetch_details_parallel(titles, workers=3, time_budget=900):
     """并发取条目详情（每次 40 个标题一批）。
-    workers 保持较低（3）：经代理访问维基时并发过高会随机返回空 extract。"""
+    workers 保持较低（3）：经代理访问维基时并发过高会随机返回空 extract。
+    **时间预算（12-14 实测必需）**：详情量可达 2000+ 条，上游慢时单个批次可能卡几分钟，
+    没有预算会导致整轮拖到 1 小时以上、产出为零。加预算后到点就用已完成批次继续。"""
     from concurrent.futures import ThreadPoolExecutor
     batches = [titles[i:i + 40] for i in range(0, len(titles), 40)]
 
@@ -480,9 +489,20 @@ def fetch_details_parallel(titles, workers=3):
         return []
 
     pages = []
-    with ThreadPoolExecutor(max_workers=workers) as ex:
-        for res in ex.map(one, batches):
+    t0 = time.time()
+    ex = ThreadPoolExecutor(max_workers=workers)
+    try:
+        for i, res in enumerate(ex.map(one, batches)):
             pages.extend(res)
+            if (i + 1) % 10 == 0:
+                print(f'  详情 {i+1}/{len(batches)} 批，已取 {len(pages)} 条，'
+                      f'已用 {int(time.time()-t0)}s', flush=True)
+            if time.time() - t0 > time_budget:
+                print(f'  ! 阶段2 超出时间预算 {time_budget}s，'
+                      f'用已取到的 {len(pages)} 条继续', flush=True)
+                break
+    finally:
+        ex.shutdown(wait=False, cancel_futures=True)
     return pages
 
 
@@ -535,13 +555,15 @@ def probe_health(n=6):
 
 
 def plan_strategy():
-    """按上游健康度选策略：健康就正常抓，抖动就降并发少翻页保产出。"""
+    """按上游健康度选策略：健康就正常抓，抖动就降并发少翻页保产出。
+    pages 上限 3：每类 3 页 = 150 个成员已足够挑选冷门条目，
+    5 页（250 个）对产出贡献很小但请求量翻倍（12-14 实测拖到 51 分钟）。"""
     rate, avg = probe_health()
     if rate >= 0.8 and avg < 6:
-        return {'workers': 3, 'pages': 5, 'detail_workers': 3, 'label': '正常'}
+        return {'workers': 3, 'pages': 3, 'detail_workers': 3, 'label': '正常'}
     if rate >= 0.5:
-        return {'workers': 2, 'pages': 3, 'detail_workers': 2, 'label': '降级(中等抖动)'}
-    return {'workers': 1, 'pages': 2, 'detail_workers': 1, 'label': '降级(严重抖动)'}
+        return {'workers': 2, 'pages': 2, 'detail_workers': 2, 'label': '降级(中等抖动)'}
+    return {'workers': 1, 'pages': 1, 'detail_workers': 1, 'label': '降级(严重抖动)'}
 
 
 def main(target=300):
