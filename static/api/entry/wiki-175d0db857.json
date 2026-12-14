@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-175d0db857",
+  "title": "銀翹湯",
+  "short_answer": "銀翹湯出自《温病条辨》，屬辛涼解表劑，有滋阴透表之效。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「銀翹湯」",
+   "chapter": "中医学小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%8A%80%E7%BF%B9%E6%B9%AF"
+  },
+  "tags": [
+   "中药",
+   "方劑",
+   "經方",
+   "解表劑",
+   "中医学小作品"
+  ],
+  "body": [
+   "銀翹湯出自《温病条辨》，屬辛涼解表劑，有滋阴透表之效。",
+   "== 组成 ==",
+   "金銀花5钱，连翘3钱，淡竹葉2钱，甘草1钱，麦冬4钱，生地4钱。",
+   "== 主治及用法 ==",
+   "阳明温病，下后无汗脉浮者。",
+   "因風熱外邪，引起感冒，咽喉炎， 麻疹初期。從皮毛（肺主皮毛）散解熱毒出去。"
+  ],
+  "faq": [
+   {
+    "q": "銀翹湯是什么？",
+    "a": "銀翹湯出自《温病条辨》，屬辛涼解表劑，有滋阴透表之效。（本条依据中文维基百科「銀翹湯」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "銀翹湯有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 组成 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%8A%80%E7%BF%B9%E6%B9%AF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-175d0db857.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-175d0db857.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%8A%80%E7%BF%B9%E6%B9%AF"
+ }
+}

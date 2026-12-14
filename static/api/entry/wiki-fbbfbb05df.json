@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-fbbfbb05df",
+  "title": "统计语言学",
+  "short_answer": "统计语言学是数理语言学的一个分支，是运用统计学的方法研究各种语言现象的学科。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「统计语言学」",
+   "chapter": "语言学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%BB%9F%E8%AE%A1%E8%AF%AD%E8%A8%80%E5%AD%A6"
+  },
+  "tags": [
+   "统计学",
+   "语言学"
+  ],
+  "body": [
+   "统计语言学是数理语言学的一个分支，是运用统计学的方法研究各种语言现象的学科。",
+   "== 歷史 ==",
+   "18世纪时，开始用统计学来解释语言的消失与保存。1880年代，青年语法学派中的一些学者也使用过统计方法来研究语言。自发明电子计算机以后，统计语言学得到了迅速发展。",
+   "== 研究方向 ==",
+   "统计语言学主要研究：",
+   "语言单位的出现频率"
+  ],
+  "faq": [
+   {
+    "q": "统计语言学是什么？",
+    "a": "统计语言学是数理语言学的一个分支，是运用统计学的方法研究各种语言现象的学科。（本条依据中文维基百科「统计语言学」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "统计语言学有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%BB%9F%E8%AE%A1%E8%AF%AD%E8%A8%80%E5%AD%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-fbbfbb05df.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-fbbfbb05df.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%BB%9F%E8%AE%A1%E8%AF%AD%E8%A8%80%E5%AD%A6"
+ }
+}

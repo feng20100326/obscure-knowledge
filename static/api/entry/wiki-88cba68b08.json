@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-88cba68b08",
+  "title": "级 (语法)",
+  "short_answer": "级范畴，是语言学中的术语，是关于形容词和副词的性质、状态在用于比较时的不同程度的语法范畴，属于比较常见的一类语法范畴。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「级 (语法)」",
+   "chapter": "语言学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%BA%A7_(%E8%AF%AD%E6%B3%95)"
+  },
+  "tags": [
+   "最高程度",
+   "比較學",
+   "語法範疇",
+   "语言学"
+  ],
+  "body": [
+   "级范畴，是语言学中的术语，是关于形容词和副词的性质、状态在用于比较时的不同程度的语法范畴，属于比较常见的一类语法范畴。",
+   "== 级別 ==",
+   "级范畴可能包括以下几类：",
+   "原级 （拉丁语ponere）",
+   "比较级（拉丁语comparare）",
+   "最高级（拉丁语superferre）"
+  ],
+  "faq": [
+   {
+    "q": "级 (语法)是什么？",
+    "a": "级范畴，是语言学中的术语，是关于形容词和副词的性质、状态在用于比较时的不同程度的语法范畴，属于比较常见的一类语法范畴。（本条依据中文维基百科「级 (语法)」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "级 (语法)有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 级別 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%BA%A7_(%E8%AF%AD%E6%B3%95)"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-88cba68b08.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-88cba68b08.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%BA%A7_(%E8%AF%AD%E6%B3%95)"
+ }
+}

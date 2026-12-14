@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-3a61839aa5",
+  "title": "語言替換",
+  "short_answer": "语言替换（英語：language replacement）或语言转用（languages shift）是某语言的使用群体改用另一种语言的現象。作为语言替换的一个因素，是文化和社会地位的绝对优势，并通过建立的通用语而减少少数民族语言的使用。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「語言替換」",
+   "chapter": "语言学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%AA%9E%E8%A8%80%E6%9B%BF%E6%8F%9B"
+  },
+  "tags": [
+   "社會語言學",
+   "语言学"
+  ],
+  "body": [
+   "语言替换（英語：language replacement）或语言转用（languages shift）是某语言的使用群体改用另一种语言的現象。作为语言替换的一个因素，是文化和社会地位的绝对优势，并通过建立的通用语而减少少数民族语言的使用。",
+   "== 舉例 ==",
+   "西欧：巴斯克语等（前印欧语）→印欧语系",
+   "意大利：伊特鲁里亚语・奥斯坎语・翁布里亚语・希腊语等→拉丁语（罗曼语族）",
+   "法国：原始日耳曼语（诺曼语）→拉丁语（法语）",
+   "中亚：印欧语系伊朗语支→突厥语（參見：突厥化）"
+  ],
+  "faq": [
+   {
+    "q": "語言替換是什么？",
+    "a": "语言替换（英語：language replacement）或语言转用（languages shift）是某语言的使用群体改用另一种语言的現象。作为语言替换的一个因素，是文化和社会地位的绝对优势，并通过建立的通用语而减少少数民族语言的使用。（本条依据中文维基百科「語言替換」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "語言替換有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 舉例 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%AA%9E%E8%A8%80%E6%9B%BF%E6%8F%9B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a61839aa5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-3a61839aa5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%AA%9E%E8%A8%80%E6%9B%BF%E6%8F%9B"
+ }
+}

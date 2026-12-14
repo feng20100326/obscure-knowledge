@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-66ee8db015",
+  "title": "主从复句",
+  "short_answer": "主从复句，又称偏正复句，是由一个主句和一个从句构成的复句。从句通常分为三种：定语从句、状语从句和名词性从句。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「主从复句」",
+   "chapter": "语言学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%BB%E4%BB%8E%E5%A4%8D%E5%8F%A5"
+  },
+  "tags": [
+   "语言学术语"
+  ],
+  "body": [
+   "主从复句，又称偏正复句，是由一个主句和一个从句构成的复句。从句通常分为三种：定语从句、状语从句和名词性从句。",
+   "== 定语从句 ==",
+   "“我非常珍惜他提供给我的这个机会。”",
+   "“我遇见皮埃尔了，他跟我谈起你。”",
+   "汉语：我们没有去你推荐的那间画廊。",
+   "“我见到的那个人是著名的歌唱家。”"
+  ],
+  "faq": [
+   {
+    "q": "主从复句是什么？",
+    "a": "主从复句，又称偏正复句，是由一个主句和一个从句构成的复句。从句通常分为三种：定语从句、状语从句和名词性从句。（本条依据中文维基百科「主从复句」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "主从复句有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定语从句 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%BB%E4%BB%8E%E5%A4%8D%E5%8F%A5"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-66ee8db015.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-66ee8db015.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%BB%E4%BB%8E%E5%A4%8D%E5%8F%A5"
+ }
+}

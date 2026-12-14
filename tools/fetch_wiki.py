@@ -122,7 +122,8 @@ def api(params, tries=6):
         try:
             _throttle()
             req = u.Request(url, headers=UA)
-            r = _opener().open(req, timeout=30)
+            # 超时收紧到 15s：上游抖动时单个卡死请求会拖垮整个阶段（12-13 实测 30s 超时 × 数百请求）
+            r = _opener().open(req, timeout=15)
             time.sleep(0.06)
             return json.loads(r.read().decode())
         except u.HTTPError as e:
@@ -425,12 +426,17 @@ def build_entry(p, cat):
     }
 
 
-def fetch_members_parallel(cats, pages=5, workers=3):
+def fetch_members_parallel(cats, pages=5, workers=3, time_budget=600):
     """并发拉取所有分类的成员列表。
     串行时 400 个分类 × 5 页 = 2000+ 次请求，每页 sleep 0.25s，耗时几十分钟；
     并发后压到 5-6 分钟。
     注意：并发过高会触发维基限流（HTTP 400）或 SSL EOF，workers 必须 ≤ 4，
-    且必须配合 api() 里的全局限流器（_throttle）。"""
+    且必须配合 api() 里的全局限流器（_throttle）。
+
+    **时间预算（12-13/12-14 实测必需）**：维基上游会间歇性抖动（单请求 30s 超时、
+    大量 SSL EOF），此时 377 分类 × pages 页的总量会拖到 1 小时以上，整轮产出为零。
+    加时间预算：到点就用已拿到的结果继续，保证「不完美但有产出」优于「完美但没产出」。
+    """
     from concurrent.futures import ThreadPoolExecutor
 
     def one(c):
@@ -442,12 +448,17 @@ def fetch_members_parallel(cats, pages=5, workers=3):
         return c, []
 
     out = []
+    t0 = time.time()
     with ThreadPoolExecutor(max_workers=workers) as ex:
         for i, (c, m) in enumerate(ex.map(one, cats)):
             if m:
                 out.append((c, m))
-            if (i + 1) % 100 == 0:
-                print(f'  成员列表 {i+1}/{len(cats)}，有货分类 {len(out)}', flush=True)
+            if (i + 1) % 50 == 0:
+                print(f'  成员列表 {i+1}/{len(cats)}，有货分类 {len(out)}，'
+                      f'已用 {int(time.time()-t0)}s', flush=True)
+            if time.time() - t0 > time_budget:
+                print(f'  ! 阶段1 超出时间预算 {time_budget}s，用已取到的 {len(out)} 个分类继续', flush=True)
+                break
     return out
 
 
@@ -499,6 +510,40 @@ def _append_to_disk(new_entries):
     OUT.write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding='utf-8')
 
 
+def probe_health(n=6):
+    """探测维基 API 当前健康度：连打 n 个请求看成功率与平均耗时。
+    12-13 实测：上游会间歇性超时/EOF（5 次里 2 次失败，1 次超时 32s），
+    这时高并发只会互相拖慢。"""
+    ok = 0
+    total_t = 0.0
+    for i in range(n):
+        p = {'action': 'query', 'format': 'json', 'list': 'categorymembers',
+             'cmtitle': 'Category:矿物', 'cmlimit': '10', 'cmnamespace': '0',
+             'cmtype': 'page', 'formatversion': '2'}
+        url = API + '?' + up.urlencode(p)
+        t0 = time.time()
+        try:
+            _opener().open(u.Request(url, headers=UA), timeout=20).read()
+            ok += 1
+        except Exception:
+            pass
+        total_t += time.time() - t0
+        time.sleep(0.2)
+    rate = ok / n
+    avg = total_t / n
+    return rate, avg
+
+
+def plan_strategy():
+    """按上游健康度选策略：健康就正常抓，抖动就降并发少翻页保产出。"""
+    rate, avg = probe_health()
+    if rate >= 0.8 and avg < 6:
+        return {'workers': 3, 'pages': 5, 'detail_workers': 3, 'label': '正常'}
+    if rate >= 0.5:
+        return {'workers': 2, 'pages': 3, 'detail_workers': 2, 'label': '降级(中等抖动)'}
+    return {'workers': 1, 'pages': 2, 'detail_workers': 1, 'label': '降级(严重抖动)'}
+
+
 def main(target=300):
     # seen_titles：已收录条目的原始标题（去重主键）；seen_ids：稳定 id 集合
     raw = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else []
@@ -507,6 +552,23 @@ def main(target=300):
     # 兼容旧状态文件（存的是 id）
     seen_ids |= {x for x in raw if x.startswith('wiki-')}
     seen_titles -= seen_ids
+
+    # 关键修复（12-14）：STATE 文件会落后于 wiki_entries.json ——
+    # 增量落盘把新条目写进了 wiki_entries.json，但 STATE 没同步，
+    # 于是这批条目每轮都被当成"新条目"重复抓取，占满候选额度，
+    # 真正的新条目一个都进不来（12-13/12-14 连续两天零产出）。
+    # 对策：以 wiki_entries.json 为准，把所有已收录标题并进 seen_titles。
+    if OUT.exists():
+        try:
+            cur = json.loads(OUT.read_text(encoding='utf-8'))
+            for e in cur:
+                t = (e.get('wiki_title') or e.get('title') or '').strip()
+                if t:
+                    seen_titles.add(t)
+                if e.get('id'):
+                    seen_ids.add(e['id'])
+        except Exception:
+            pass
     print(f'已收录 {len(seen_titles)} 条，本次目标新增 {target} 条')
     new = []
     tried = 0
@@ -518,10 +580,14 @@ def main(target=300):
         cats = expand_cats(cats)
         random.shuffle(cats)
 
+    # 自适应策略：先探测上游健康度再决定并发与翻页数
+    plan = plan_strategy()
+    print(f'上游健康度探测：策略={plan["label"]} workers={plan["workers"]} pages={plan["pages"]}', flush=True)
+
     # 第一阶段：并发拉所有分类的成员
     print(f'阶段1/2：并发拉取 {len(cats)} 个分类的成员列表…', flush=True)
     t0 = time.time()
-    cat_members_map = fetch_members_parallel(cats, pages=5, workers=8)
+    cat_members_map = fetch_members_parallel(cats, pages=plan['pages'], workers=plan['workers'])
     print(f'阶段1完成：{len(cat_members_map)} 个分类有货，耗时 {round(time.time()-t0)}s', flush=True)
 
     # 第二阶段：筛出未收录的标题，并发取详情
@@ -538,7 +604,7 @@ def main(target=300):
     tried = len(cand)
     print(f'阶段2/2：候选 {tried} 个未收录标题，并发取详情…', flush=True)
     t1 = time.time()
-    detail_pages = fetch_details_parallel([t for t, _ in cand], workers=6)
+    detail_pages = fetch_details_parallel([t for t, _ in cand], workers=plan['detail_workers'])
     print(f'阶段2完成：取回 {len(detail_pages)} 条详情，耗时 {round(time.time()-t1)}s', flush=True)
 
     cat_of = dict(cand)
@@ -572,8 +638,18 @@ def main(target=300):
             by_title[k] = e
     allv = merged
     OUT.write_text(json.dumps(allv, ensure_ascii=False, indent=1), encoding='utf-8')
-    STATE.write_text(json.dumps(sorted(seen_titles), ensure_ascii=False), encoding='utf-8')
+    # STATE 必须与 wiki_entries.json 完全一致（12-14 修复）：
+    # 直接从最终文件反推所有标题，而不是写 seen_titles ——
+    # seen_titles 少了合并进来的旧标题，会导致 STATE 再次落后，
+    # 下轮把老条目当新条目重复抓、占满候选额度、真实新增为零。
+    final_titles = set()
+    for e in allv:
+        t = (e.get('wiki_title') or e.get('title') or '').strip()
+        if t:
+            final_titles.add(t)
+    STATE.write_text(json.dumps(sorted(final_titles), ensure_ascii=False), encoding='utf-8')
     print(f'\n完成：新增 {len(new)} 条（尝试 {tried} 个候选），去重后 wiki 条目库累计 {len(allv)} 条')
+    print(f'STATE 已同步：{len(final_titles)} 个标题')
     print(f'耗时 {time.time() - 0:.0f}s')
 
 

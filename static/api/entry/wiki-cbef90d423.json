@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cbef90d423",
+  "title": "牛奶蛋白過敏",
+  "short_answer": "牛奶蛋白過敏（英語：cow's milk protein allergy），是嬰兒期常見的食物過敏之一。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「牛奶蛋白過敏」",
+   "chapter": "症狀",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%89%9B%E5%A5%B6%E8%9B%8B%E7%99%BD%E9%81%8E%E6%95%8F"
+  },
+  "tags": [
+   "免疫学",
+   "症狀"
+  ],
+  "body": [
+   "牛奶蛋白過敏（英語：cow's milk protein allergy），是嬰兒期常見的食物過敏之一。",
+   "嬰兒期以牛奶為主食，但部分孩子在接觸牛奶後，未成熟的免疫系統會將牛奶中的蛋白質當成有害物質，引發身體作出激烈過敏反應。研究發現，若2%-7%的嬰兒對牛奶蛋白過敏，而部分的孩子在3-5歲後的過敏情況會逐漸消失。",
+   "== 成因 ==",
+   "接觸牛奶蛋白質後，免疫系統認定為有害物質，迅即產生過敏反應",
+   "== 徵狀 ==",
+   "過敏徵狀都是進食致敏食物後，即時在皮膚、腸道和呼吸道出現的反應"
+  ],
+  "faq": [
+   {
+    "q": "牛奶蛋白過敏是什么？",
+    "a": "牛奶蛋白過敏（英語：cow's milk protein allergy），是嬰兒期常見的食物過敏之一。（本条依据中文维基百科「牛奶蛋白過敏」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "牛奶蛋白過敏有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：嬰兒期以牛奶為主食，但部分孩子在接觸牛奶後，未成熟的免疫系統會將牛奶中的蛋白質當成有害物質，引發身體作出激烈過敏反應。研究發現，若2%-7%的嬰兒對牛奶蛋白過敏，而部分的孩子在3-5歲後的過敏情況會逐漸消失。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%89%9B%E5%A5%B6%E8%9B%8B%E7%99%BD%E9%81%8E%E6%95%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cbef90d423.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cbef90d423.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%89%9B%E5%A5%B6%E8%9B%8B%E7%99%BD%E9%81%8E%E6%95%8F"
+ }
+}
