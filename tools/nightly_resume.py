@@ -102,6 +102,26 @@ def main():
             pass
 
 
+def run_fetch(target, retries=2):
+    """抓取并检查实际产出。12-13/12-14 实测：上游抖动时抓取能"成功"但产出 0，
+    这种假成功必须靠产出量判定并自动重试，否则一轮白跑。
+    返回实际新增条数。"""
+    before = local_total()
+    for attempt in range(retries + 1):
+        if attempt:
+            print(f'  上轮产出为 0，第 {attempt} 次重试（等待 60s 让上游恢复）…', flush=True)
+            time.sleep(60)
+        print(f'  抓取中（目标 {target}）…', flush=True)
+        run([PY, '-u', 'tools\\fetch_wiki.py', str(target)], timeout=3600)
+        after = local_total()
+        gained = after - before
+        print(f'  本轮新增 {gained} 条（{before} → {after}）', flush=True)
+        if gained > 0:
+            return gained
+    print('  ! 连续多轮零产出，放弃（可能是上游持续故障或分类池已枯竭）', flush=True)
+    return 0
+
+
 def _main():
     target = 700
     if '--fetch' in sys.argv:
@@ -118,15 +138,34 @@ def _main():
         git_push()
     else:
         print('本地与线上一致或线上更新，重新抓取')
-        run([PY, '-u', 'tools\\fetch_wiki.py', str(target)], timeout=3600)
+        gained = run_fetch(target)
         run([PY, 'tools\\build.py'], timeout=600)
         git_push()
+        print(f'  本次新增 {gained} 条')
 
     # 部署守护
     rc, out = run([PY, 'tools\\deploy_guard.py', str(local_total())], timeout=1200)
     print(out[-800:])
     run([PY, 'tools\\indexnow.py'], timeout=300)
-    print(f'[{datetime.now():%H:%M:%S}] 线上={live_total()} 本地={local_total()}')
+    final = live_total()
+    print(f'[{datetime.now():%H:%M:%S}] 线上={final} 本地={local_total()}')
+
+    # 抓取产出历史：连续零产出必须有数据可查，不能只靠印象
+    hist_file = ROOT / '_fetch_history.json'
+    hist = []
+    if hist_file.exists():
+        try:
+            hist = json.loads(hist_file.read_text(encoding='utf-8'))
+        except Exception:
+            hist = []
+    hist.append({
+        'time': datetime.now().strftime('%Y-%m-%d %H:%M'),
+        'total': local_total(),
+        'live': final,
+        'target': target,
+    })
+    hist = hist[-40:]
+    hist_file.write_text(json.dumps(hist, ensure_ascii=False, indent=1), encoding='utf-8')
 
 
 if __name__ == '__main__':
