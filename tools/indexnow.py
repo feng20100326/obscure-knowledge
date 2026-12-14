@@ -6,6 +6,7 @@ IndexNow 是开放协议，Bing/百度/搜狗/360/Yandex 均已支持，key 以�
 import json
 import os
 import ssl
+import time
 import urllib.request as u
 from pathlib import Path
 from datetime import datetime
@@ -61,25 +62,33 @@ def sitemap_urls():
     return list(dict.fromkeys(urls))
 
 
+MAX_BATCH = 10000   # IndexNow 规范：单次 urlList 最多 10000 条
+
+
 def push(urls, key):
-    body = json.dumps({
-        'host': 'feng20100326.github.io',
-        'key': key,
-        'keyLocation': f'{SITE}/{key}.txt',
-        'urlList': urls,
-    }).encode('utf-8')
+    """提交 URL。**必须分批**：12-14 实测，URL 达 10569 条时单次提交会被拒
+    （400 InvalidRequestParameters / Invalid request），规范上限是每次 10000 条。"""
+    batches = [urls[i:i + MAX_BATCH] for i in range(0, len(urls), MAX_BATCH)]
     results = []
-    for ep in ENDPOINTS:
-        try:
-            req = u.Request(ep, data=body, method='POST',
-                            headers={'Content-Type': 'application/json; charset=utf-8',
-                                     'User-Agent': 'IndexNowBot/1.0'})
-            r = OPENER.open(req, timeout=20)
-            results.append((ep, r.status, 'ok'))
-        except u.HTTPError as e:
-            results.append((ep, e.code, (e.read().decode('utf-8', 'ignore') or '')[:80]))
-        except Exception as e:
-            results.append((ep, 0, f'{type(e).__name__}'))
+    for bi, batch in enumerate(batches):
+        body = json.dumps({
+            'host': 'feng20100326.github.io',
+            'key': key,
+            'keyLocation': f'{SITE}/{key}.txt',
+            'urlList': batch,
+        }).encode('utf-8')
+        for ep in ENDPOINTS:
+            try:
+                req = u.Request(ep, data=body, method='POST',
+                                headers={'Content-Type': 'application/json; charset=utf-8',
+                                         'User-Agent': 'IndexNowBot/1.0'})
+                r = OPENER.open(req, timeout=30)
+                results.append((ep, r.status, f'ok batch{bi+1}/{len(batches)}'))
+            except u.HTTPError as e:
+                results.append((ep, e.code, (e.read().decode('utf-8', 'ignore') or '')[:120]))
+            except Exception as e:
+                results.append((ep, 0, f'{type(e).__name__}'))
+            time.sleep(0.3)
     return results
 
 
