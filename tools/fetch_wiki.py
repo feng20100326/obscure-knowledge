@@ -54,17 +54,33 @@ def _opener():
 
 
 def _open_any(req, timeout=20):
-    """依次尝试直连与各代理端口，返回第一个成功的 response"""
+    """依次尝试直连与各代理端口，返回第一个成功的 response。
+    **链路自适应**：若当前首选链路连续失败（直连超时），自动把它降到优先级，
+    下次直接走已验证可用的链路 —— 避免每个请求都先浪费 5-15 秒等直连超时。
+    12-15 实测：链路断时直连要 25s 才失败，若每请求都试一遍，抓取会慢 10 倍。"""
     last = None
-    for op in _opener():
+    ops = _opener()
+    # _PREF 是当前首选 opener 的下标（线程无关的全局偏好）
+    pref = _PREF[0]
+    order = list(range(len(ops)))
+    if pref:
+        order.remove(pref)
+        order.insert(0, pref)
+    for idx in order:
         try:
-            return op.open(req, timeout=timeout)
+            r = ops[idx].open(req, timeout=timeout)
+            if idx != pref:
+                _PREF[0] = idx      # 记住可用的链路
+            return r
         except Exception as e:
             last = e
+            if idx == pref:
+                _PREF[0] = 0        # 首选失败，降回直连优先
     raise last if last else RuntimeError('no opener')
 
 
 OPENER = _opener()          # 主线程用
+_PREF = [0]                 # 当前首选链路下标（0=直连，1=代理7897，2=代理7890）
 UA = {'User-Agent': 'BiasKnowledgeBot/1.0 (educational knowledge site; contact 2194421821@qq.com)'}
 API = 'https://zh.wikipedia.org/w/api.php'
 
@@ -554,9 +570,10 @@ def _append_to_disk(new_entries):
 def probe_health(n=6):
     """探测维基 API 当前健康度：连打 n 个请求看成功率与平均耗时。
     12-13 实测：上游会间歇性超时/EOF（5 次里 2 次失败，1 次超时 32s），
-    这时高并发只会互相拖慢。"""
+    这时高并发只会互相拖慢。
+    12-15：用 _open_any（带链路自适应），探测完成后会把可用链路锁定到 _PREF。"""
     ok = 0
-    total_t = 0.0
+    times = []
     for i in range(n):
         p = {'action': 'query', 'format': 'json', 'list': 'categorymembers',
              'cmtitle': 'Category:矿物', 'cmlimit': '10', 'cmnamespace': '0',
@@ -564,14 +581,19 @@ def probe_health(n=6):
         url = API + '?' + up.urlencode(p)
         t0 = time.time()
         try:
-            _opener().open(u.Request(url, headers=UA), timeout=20).read()
+            _open_any(u.Request(url, headers=UA), timeout=12).read()
             ok += 1
         except Exception:
             pass
-        total_t += time.time() - t0
+        times.append(time.time() - t0)
         time.sleep(0.2)
     rate = ok / n
-    avg = total_t / n
+    # 用中位数而非平均值：首个请求可能含「直连超时→切代理」的代价（可达 25s），
+    # 会把平均值拉高导致误判为「不健康」而过度降级。
+    times.sort()
+    avg = times[len(times) // 2]
+    print(f'  链路锁定：下标 {_PREF[0]}（0=直连 1=代理7897 2=代理7890）'
+          f' | 成功率 {rate:.0%} | 中位耗时 {avg:.2f}s', flush=True)
     return rate, avg
 
 
@@ -580,7 +602,7 @@ def plan_strategy():
     pages 上限 3：每类 3 页 = 150 个成员已足够挑选冷门条目，
     5 页（250 个）对产出贡献很小但请求量翻倍（12-14 实测拖到 51 分钟）。"""
     rate, avg = probe_health()
-    if rate >= 0.8 and avg < 6:
+    if rate >= 0.8 and avg < 8:
         return {'workers': 3, 'pages': 3, 'detail_workers': 3, 'label': '正常'}
     if rate >= 0.5:
         return {'workers': 2, 'pages': 2, 'detail_workers': 2, 'label': '降级(中等抖动)'}
