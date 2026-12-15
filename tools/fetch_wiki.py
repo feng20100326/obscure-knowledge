@@ -19,28 +19,49 @@ OUT = ROOT / 'content' / 'wiki_entries.json'
 STATE = ROOT / '_seen_ids.json'
 
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
-# 12-12 抓取稳定性实测结论（重要，别改反）：
-#   直连 zh.wikipedia.org：25 次请求 25 次成功（0 失败）
-#   走代理 127.0.0.1:7897：25 次请求只有 1 次成功（21 次 URLError + 3 次 HTTP 400）
-# → **必须直连**。之前的"直连会随机 SSL EOF"是短暂网络抖动，用重试即可吸收；
-#   走代理反而是主要故障源。
-# 另外两点：
+# 抓取链路策略（12-12 实测 + 12-15 修正）：
+# - 12-12：直连维基 25/25 成功，走代理 127.0.0.1:7897 只有 1/25 成功 → 当时判断"必须直连"。
+# - 12-15：本机到 GitHub/维基的链路整条断了（Clash TUN fake-IP，直连 0/5 全失败），
+#   但 7897 代理端口正常（0.6s 返回）。→ **策略升级为「直连优先，失败切代理」**：
+#   链路好时直连更快更稳；链路断时代理能救回来。两全其美，不再二选一。
 # - 环境变量里有 NO_PROXY/no_proxy、http_proxy/HTTP_PROXY 大小写双份，
-#   urllib.getproxies() 遇到会异常 → 用 ProxyHandler({}) 显式"不走环境代理"。
+#   urllib.getproxies() 遇到会异常 → 每个 opener 都显式指定，不依赖环境变量。
 # - OpenerDirector 有连接池状态，多线程共享同一 opener 会 native crash
 #   （退出码 4294967295，整条 shell 命令链被拖垮）→ 每线程独立 opener。
 import threading
 
 _TLS = threading.local()
+PROXY_PORTS = ['127.0.0.1:7897', '127.0.0.1:7890']
+
+
+def _build_openers():
+    """[直连, 代理7897, 代理7890] —— 顺序即优先级"""
+    ops = [u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))]
+    for p in PROXY_PORTS:
+        ops.append(u.build_opener(
+            u.ProxyHandler({'http': f'http://{p}', 'https': f'http://{p}'}),
+            u.HTTPSHandler(context=CTX)))
+    return ops
 
 
 def _opener():
-    """当前线程专属 opener：显式直连，绕开环境变量大小写冲突"""
-    op = getattr(_TLS, 'opener', None)
-    if op is None:
-        op = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
-        _TLS.opener = op
-    return op
+    """当前线程专属 opener 组：显式指定，不受环境变量大小写冲突影响"""
+    ops = getattr(_TLS, 'openers', None)
+    if ops is None:
+        ops = _build_openers()
+        _TLS.openers = ops
+    return ops
+
+
+def _open_any(req, timeout=20):
+    """依次尝试直连与各代理端口，返回第一个成功的 response"""
+    last = None
+    for op in _opener():
+        try:
+            return op.open(req, timeout=timeout)
+        except Exception as e:
+            last = e
+    raise last if last else RuntimeError('no opener')
 
 
 OPENER = _opener()          # 主线程用
@@ -123,7 +144,7 @@ def api(params, tries=6):
             _throttle()
             req = u.Request(url, headers=UA)
             # 超时收紧到 15s：上游抖动时单个卡死请求会拖垮整个阶段（12-13 实测 30s 超时 × 数百请求）
-            r = _opener().open(req, timeout=15)
+            r = _open_any(req, timeout=15)
             time.sleep(0.06)
             return json.loads(r.read().decode())
         except u.HTTPError as e:
