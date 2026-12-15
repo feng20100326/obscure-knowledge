@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f5b1246447",
+  "title": "格林-陶定理",
+  "short_answer": "格林-陶定理（英語：Green-Tao theorem）是本·格林和陶哲轩于2004年证明的一个关于质数组成的等差数列存在性定理。质数序列包含任意长的等差数列，是格林-陶定理的著名推论。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「格林-陶定理」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%9E%97-%E9%99%B6%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "拉姆齊理論",
+   "数论",
+   "素數"
+  ],
+  "body": [
+   "格林-陶定理（英語：Green-Tao theorem）是本·格林和陶哲轩于2004年证明的一个关于质数组成的等差数列存在性定理。质数序列包含任意长的等差数列，是格林-陶定理的著名推论。",
+   "== 定理内容 ==",
+   "对于任意的素数集合的子集A，若A相对于素数集合的上密度（英語：upper density）为正，即：",
+   "lim supN→∞|A∩[1,N]|π(N)>0",
+   "其中，π(N)代表不大于N的素数的个数。",
+   "那么："
+  ],
+  "faq": [
+   {
+    "q": "格林-陶定理是什么？",
+    "a": "格林-陶定理（英語：Green-Tao theorem）是本·格林和陶哲轩于2004年证明的一个关于质数组成的等差数列存在性定理。质数序列包含任意长的等差数列，是格林-陶定理的著名推论。（本条依据中文维基百科「格林-陶定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "格林-陶定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定理内容 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%9E%97-%E9%99%B6%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5b1246447.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f5b1246447.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E6%9E%97-%E9%99%B6%E5%AE%9A%E7%90%86"
+ }
+}

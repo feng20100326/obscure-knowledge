@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a64fc5cf3e",
+  "title": "CREST综合征",
+  "short_answer": "CREST综合征，即局限性硬皮病，是系统性硬皮病的一个亚型 。它的名字来源于疾病的典型表现：钙质沉着（Calcinosis, C）、雷诺氏综合征（Raynaud's syndrome, R）、食道运动功能障碍（Esophageal dysmotility, E）、指端硬化（Sclerodactyly, S）、毛细血管扩张（Telangiectasis, T）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「CREST综合征」",
+   "chapter": "症候群",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/CREST%E7%BB%BC%E5%90%88%E5%BE%81"
+  },
+  "tags": [
+   "症候群",
+   "结缔组织疾病"
+  ],
+  "body": [
+   "CREST综合征，即局限性硬皮病，是系统性硬皮病的一个亚型 。它的名字来源于疾病的典型表现：钙质沉着（Calcinosis, C）、雷诺氏综合征（Raynaud's syndrome, R）、食道运动功能障碍（Esophageal dysmotility, E）、指端硬化（Sclerodactyly, S）、毛细血管扩张（Telangiectasis, T）。",
+   "== 参考资料 ==",
+   "== 外部链接 =="
+  ],
+  "faq": [
+   {
+    "q": "CREST综合征是什么？",
+    "a": "CREST综合征，即局限性硬皮病，是系统性硬皮病的一个亚型 。它的名字来源于疾病的典型表现：钙质沉着（Calcinosis, C）、雷诺氏综合征（Raynaud's syndrome, R）、食道运动功能障碍（Esophageal dysmotility, E）、指端硬化（Sclerodactyly, S）、毛细血管扩张（Telangiectasis, T）。（本条依据中文维基百科「CREST综合征」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "CREST综合征有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参考资料 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/CREST%E7%BB%BC%E5%90%88%E5%BE%81"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a64fc5cf3e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a64fc5cf3e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/CREST%E7%BB%BC%E5%90%88%E5%BE%81"
+ }
+}

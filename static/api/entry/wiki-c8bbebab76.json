@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c8bbebab76",
+  "title": "醫療照顧相關感染",
+  "short_answer": "醫療照顧相關感染（英語：health care–associated infection，缩写：HAI或HCAI），舊稱院內感染、醫院感染（nosocomial infection，源自希腊语nosokomeion，意思是“医院”）或醫院獲得性感染（hospital-acquired infection，缩写：HAI）是指在醫院內發生傳染病傳染院內的其他病患、醫護人員的情形。當一個人在院內有感染病時，醫院內也有可能有病菌，如果沒有做好防",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「醫療照顧相關感染」",
+   "chapter": "传染病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%86%AB%E7%99%82%E7%85%A7%E9%A1%A7%E7%9B%B8%E9%97%9C%E6%84%9F%E6%9F%93"
+  },
+  "tags": [
+   "传染病",
+   "健康照護品質",
+   "其他需要專家關注的頁面",
+   "孤立的子导航框"
+  ],
+  "body": [
+   "醫療照顧相關感染（英語：health care–associated infection，缩写：HAI或HCAI），舊稱院內感染、醫院感染（nosocomial infection，源自希腊语nosokomeion，意思是“医院”）或醫院獲得性感染（hospital-acquired infection，缩写：HAI）是指在醫院內發生傳染病傳染院內的其他病患、醫護人員的情形。當一個人在院內有感染病時，醫院內也有可能有病菌，如果沒有做好防護措施，有很大的可能會讓院內的人也都感染病毒。",
+   "== 影響 ==",
+   "2002年在美国，疾病控制与预防中心估計，大約有 170 萬起與醫療保健相關的感染，這些感染來自各種類型的微生物，包括細菌和真菌，導致或導致了 99,000 人死亡。 在歐洲，對醫院進行了調查，估計每年 25,000 例死亡病例中有三分之二是由革兰氏阴性菌感染引起的。 醫院內感染可引起嚴重肺炎以及泌尿道、血液和身體其他部位的感染。 許多類型表現出抗生素抗藥性，這會使治療變得複雜。",
+   "在英國，2017 年約有 30 萬名患者受到影響，據估計，英國國民保健署(NHS)每年為此花費約 £10億英鎊。",
+   "== 常見的院內感染菌 ==",
+   "=== 接觸感染 ==="
+  ],
+  "faq": [
+   {
+    "q": "醫療照顧相關感染是什么？",
+    "a": "醫療照顧相關感染（英語：health care–associated infection，缩写：HAI或HCAI），舊稱院內感染、醫院感染（nosocomial infection，源自希腊语nosokomeion，意思是“医院”）或醫院獲得性感染（hospital-acquired infection，缩写：HAI）是指在醫院內發生傳染病傳染院內的其他病患、醫護人員的情形。當一個人在院內有感染病時，醫院內也有可能有病菌，如果沒有做好防（本条依据中文维基百科「醫療照顧相關感染」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "醫療照顧相關感染有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 影響 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%86%AB%E7%99%82%E7%85%A7%E9%A1%A7%E7%9B%B8%E9%97%9C%E6%84%9F%E6%9F%93"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8bbebab76.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c8bbebab76.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%86%AB%E7%99%82%E7%85%A7%E9%A1%A7%E7%9B%B8%E9%97%9C%E6%84%9F%E6%9F%93"
+ }
+}

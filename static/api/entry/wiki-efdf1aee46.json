@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-efdf1aee46",
+  "title": "德國天文學會星表",
+  "short_answer": "德國天文學會星表（德語：Astronomische Gesellschaft Katalog，AGK星表）是由德國天文學會編製的天文測量星表。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「德國天文學會星表」",
+   "chapter": "天文学目录",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9C%8B%E5%A4%A9%E6%96%87%E5%AD%B8%E6%9C%83%E6%98%9F%E8%A1%A8"
+  },
+  "tags": [
+   "天文学目录"
+  ],
+  "body": [
+   "德國天文學會星表（德語：Astronomische Gesellschaft Katalog，AGK星表）是由德國天文學會編製的天文測量星表。",
+   "== 歷史 ==",
+   "該星表的第一版 AGK1 於1861年由弗里德里希·阿格兰德主編，並於1890年和1954年間出版。列出了視星等最暗9等的恆星20萬顆。",
+   "第二版星表 AGK2 於1920年代開始編製，使用波昂天文台和漢堡天文台的攝影資料。於1951和1958年間出版。",
+   "第三版星表 AGK3 於1956年開始編製，1975年出版。該星表列出了赤緯–2°以北183145顆恆星，平均位置誤差±0.13\"，以及平均自行誤差每年±0.009\"。",
+   "== 參見 =="
+  ],
+  "faq": [
+   {
+    "q": "德國天文學會星表是什么？",
+    "a": "德國天文學會星表（德語：Astronomische Gesellschaft Katalog，AGK星表）是由德國天文學會編製的天文測量星表。（本条依据中文维基百科「德國天文學會星表」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "德國天文學會星表有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9C%8B%E5%A4%A9%E6%96%87%E5%AD%B8%E6%9C%83%E6%98%9F%E8%A1%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-efdf1aee46.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-efdf1aee46.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%9C%8B%E5%A4%A9%E6%96%87%E5%AD%B8%E6%9C%83%E6%98%9F%E8%A1%A8"
+ }
+}

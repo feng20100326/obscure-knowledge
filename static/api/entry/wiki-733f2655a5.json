@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-733f2655a5",
+  "title": "格语法",
+  "short_answer": "格语法（case grammar）是美国语言学家查尔斯·菲尔墨（Charles J. Fillmore）于1960年代末对转换语法进行修正而提出的一种语法分析理论。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「格语法」",
+   "chapter": "语法",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A0%BC%E8%AF%AD%E6%B3%95"
+  },
+  "tags": [
+   "语法"
+  ],
+  "body": [
+   "格语法（case grammar）是美国语言学家查尔斯·菲尔墨（Charles J. Fillmore）于1960年代末对转换语法进行修正而提出的一种语法分析理论。",
+   "格语法继承了转换语法关于深层结构经过转换得到表层结构的基本假设，但在格语法中深层结构表现为中心动词与一组名词短语。这些名词短语与动词间存在语义关系，被称为“深层格”。其中“格”这一术词即是对传统屈折语中表层格概念的推广。菲尔墨认为深层格与表层格不同，它是所有语言共有的，只是转换规则的不同导致了表层结构中表现的不同。但对语言中有多少格并没有定论，可根据需要来确定。菲尔墨建议使用九个格，分别为施事格、感受格、对象格、工具格、来源格、目的格、场所格、时间格、路径格。",
+   "例如使用格语法分析“The student solved problems with a calculator in the classroom this morning”（这个学生今天上午在教室用计算器解决问题）一句，其中solve（解决）为中心动词，the student（学生）为施事格，problems（问题）为对象格，with a calculator（计算器）为工具格，in the classroom（教室）为场所格，this morning（上午）为时间格。"
+  ],
+  "faq": [
+   {
+    "q": "格语法是什么？",
+    "a": "格语法（case grammar）是美国语言学家查尔斯·菲尔墨（Charles J. Fillmore）于1960年代末对转换语法进行修正而提出的一种语法分析理论。（本条依据中文维基百科「格语法」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "格语法有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：格语法继承了转换语法关于深层结构经过转换得到表层结构的基本假设，但在格语法中深层结构表现为中心动词与一组名词短语。这些名词短语与动词间存在语义关系，被称为“深层格”。其中“格”这一术词即是对传统屈折语中表层格概念的推广。菲尔墨认为深层格与表层格不同，它是所有语言共有的，只是转换规则的不同导致了表层结构中表现的不同。但对语言中有多少格并没有定论，可根据需要来确 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A0%BC%E8%AF%AD%E6%B3%95"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-733f2655a5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-733f2655a5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A0%BC%E8%AF%AD%E6%B3%95"
+ }
+}

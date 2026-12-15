@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-454f96367b",
+  "title": "整方根函数",
+  "short_answer": "整方根函数（英語：integer square root function），是指函数值为不大于自变量a的算术平方根的最大整数，定义域为自然数，符号表示为⌊a⌋。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「整方根函数」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%95%B4%E6%96%B9%E6%A0%B9%E5%87%BD%E6%95%B0"
+  },
+  "tags": [
+   "数论",
+   "数论算法",
+   "求根算法"
+  ],
+  "body": [
+   "整方根函数（英語：integer square root function），是指函数值为不大于自变量a的算术平方根的最大整数，定义域为自然数，符号表示为⌊a⌋。",
+   "== 定义 ==",
+   "整方根函数⌊a⌋用原始递归函数可定义为：",
+   "{⌊0⌋=0⌊Sa⌋=⌊a⌋+N(Sa−˙(S⌊a⌋)2",
+   "== 牛顿法 ==",
+   "由牛顿法迭代公式xn+1=xn−f(xn)f′(xn+1)，欲计算⌊a⌋，可令"
+  ],
+  "faq": [
+   {
+    "q": "整方根函数是什么？",
+    "a": "整方根函数（英語：integer square root function），是指函数值为不大于自变量a的算术平方根的最大整数，定义域为自然数，符号表示为⌊a⌋。（本条依据中文维基百科「整方根函数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "整方根函数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定义 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%95%B4%E6%96%B9%E6%A0%B9%E5%87%BD%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-454f96367b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-454f96367b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%95%B4%E6%96%B9%E6%A0%B9%E5%87%BD%E6%95%B0"
+ }
+}

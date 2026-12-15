@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-913d447736",
+  "title": "Q阶乘幂",
+  "short_answer": "q阶乘幂是阶乘幂的Q-模拟。与阶乘幂在广义超几何函数中的作用类似，q阶乘幂也是定义基本超几何函数的基础。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Q阶乘幂」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Q%E9%98%B6%E4%B9%98%E5%B9%82"
+  },
+  "tags": [
+   "数论"
+  ],
+  "body": [
+   "q阶乘幂是阶乘幂的Q-模拟。与阶乘幂在广义超几何函数中的作用类似，q阶乘幂也是定义基本超几何函数的基础。",
+   "== 定义 ==",
+   "=== n为正整数时 ===",
+   "当n为正整数时,q阶乘幂定义为",
+   "(a;q)n=∏k=0n−1(1−aqk)=(1−a)(1−aq)(1−aq2)⋯(1−aqn−1),",
+   "=== n为0时 ==="
+  ],
+  "faq": [
+   {
+    "q": "Q阶乘幂是什么？",
+    "a": "q阶乘幂是阶乘幂的Q-模拟。与阶乘幂在广义超几何函数中的作用类似，q阶乘幂也是定义基本超几何函数的基础。（本条依据中文维基百科「Q阶乘幂」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Q阶乘幂有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定义 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Q%E9%98%B6%E4%B9%98%E5%B9%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-913d447736.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-913d447736.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Q%E9%98%B6%E4%B9%98%E5%B9%82"
+ }
+}

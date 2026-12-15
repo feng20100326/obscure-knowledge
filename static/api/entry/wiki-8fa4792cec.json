@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8fa4792cec",
+  "title": "斯奎斯数",
+  "short_answer": "在数论中，斯奎斯数（英語：Skewes' number）是指南非数学家斯坦利·斯奎斯（Stanley Skewes）用以表示满足下式之最小自然数x的上界的极大数字。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「斯奎斯数」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A5%8E%E6%96%AF%E6%95%B0"
+  },
+  "tags": [
+   "大整数",
+   "数论"
+  ],
+  "body": [
+   "在数论中，斯奎斯数（英語：Skewes' number）是指南非数学家斯坦利·斯奎斯（Stanley Skewes）用以表示满足下式之最小自然数x的上界的极大数字。",
+   "π(x)>li⁡(x)",
+   "，其中π表示素数计数函数，li则表示对数积分。经过数学家对这一上界的不断改进，目前发现在e727.95133≈1.39822×10316附近有满足上式的自然数，不过仍不清楚这是否是最小的斯奎斯数。",
+   "== 大小 ==",
+   "約翰·恩瑟·李特爾伍德於1914年證明確實存在斯奎斯數，而且還進一步證明了π(x)和li(x)兩個函數會交叉無數次，也就是有無窮個交叉點。然而不管代入什麼數字，π(x)都小於li(x)，因此，可以知道x一定是比人們所能計算的數字都來得大的。",
+   "斯奎斯於1933年證明了其中一個上界（需要黎曼假設），又被稱作第一斯奎斯數："
+  ],
+  "faq": [
+   {
+    "q": "斯奎斯数是什么？",
+    "a": "在数论中，斯奎斯数（英語：Skewes' number）是指南非数学家斯坦利·斯奎斯（Stanley Skewes）用以表示满足下式之最小自然数x的上界的极大数字。（本条依据中文维基百科「斯奎斯数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "斯奎斯数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：π(x)>li⁡(x) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A5%8E%E6%96%AF%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fa4792cec.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8fa4792cec.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E5%A5%8E%E6%96%AF%E6%95%B0"
+ }
+}

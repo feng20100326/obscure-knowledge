@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2ba1cd3e3f",
+  "title": "互質",
+  "short_answer": "在數論中，互質（英語：coprime，符號：⊥，又稱互质）是指如果兩個或兩個以上的整數的最大公因數是1。依此定義：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「互質」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%92%E8%B3%AA"
+  },
+  "tags": [
+   "数论",
+   "避免破坏保护"
+  ],
+  "body": [
+   "在數論中，互質（英語：coprime，符號：⊥，又稱互质）是指如果兩個或兩個以上的整數的最大公因數是1。依此定義：",
+   "如果數域是正整數ℕ+，那麼1與所有正整數互質。",
+   "如果數域是整數 ℤ，那麼1和-1與所有整數互質，而且它們是僅有與0互質的整數。",
+   "兩個整數a與b互質，記為a⊥b，也可以依其定义写成gcd⁡(a,b)=1或(a,b)=1。",
+   "== 互質的例子 ==",
+   "例如8與10的最大公因數是2，不互質。"
+  ],
+  "faq": [
+   {
+    "q": "互質是什么？",
+    "a": "在數論中，互質（英語：coprime，符號：⊥，又稱互质）是指如果兩個或兩個以上的整數的最大公因數是1。依此定義：（本条依据中文维基百科「互質」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "互質有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：如果數域是正整數ℕ+，那麼1與所有正整數互質。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%92%E8%B3%AA"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ba1cd3e3f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2ba1cd3e3f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%92%E8%B3%AA"
+ }
+}

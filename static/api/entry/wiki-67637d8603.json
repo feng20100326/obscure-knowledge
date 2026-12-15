@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-67637d8603",
+  "title": "RNA複製酶",
+  "short_answer": "RNA複製酶（英語：RNA replicase）或名RNA依賴性RNA聚合酶（RNA-dependent RNA polymerase，缩写：RdRp或RdRP)，是一類能以RNA爲模板複製RNA的酶。值得注意的是，這類酶與以DNA爲模板合成RNA的RNA聚合酶（在轉錄中扮演重要角色的酶）不是同一類酶。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「RNA複製酶」",
+   "chapter": "生物化学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/RNA%E8%A4%87%E8%A3%BD%E9%85%B6"
+  },
+  "tags": [
+   "RNA病毒",
+   "分子生物学",
+   "生物化学",
+   "酶"
+  ],
+  "body": [
+   "RNA複製酶（英語：RNA replicase）或名RNA依賴性RNA聚合酶（RNA-dependent RNA polymerase，缩写：RdRp或RdRP)，是一類能以RNA爲模板複製RNA的酶。值得注意的是，這類酶與以DNA爲模板合成RNA的RNA聚合酶（在轉錄中扮演重要角色的酶）不是同一類酶。",
+   "RNA複製酶對於那些反義RNA病毒（例如流感病毒）的增殖來說，是一種至關重要的蛋白質。RNA複製酶能合成一條RNA單鏈的互補鏈。"
+  ],
+  "faq": [
+   {
+    "q": "RNA複製酶是什么？",
+    "a": "RNA複製酶（英語：RNA replicase）或名RNA依賴性RNA聚合酶（RNA-dependent RNA polymerase，缩写：RdRp或RdRP)，是一類能以RNA爲模板複製RNA的酶。值得注意的是，這類酶與以DNA爲模板合成RNA的RNA聚合酶（在轉錄中扮演重要角色的酶）不是同一類酶。（本条依据中文维基百科「RNA複製酶」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "RNA複製酶有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：RNA複製酶對於那些反義RNA病毒（例如流感病毒）的增殖來說，是一種至關重要的蛋白質。RNA複製酶能合成一條RNA單鏈的互補鏈。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/RNA%E8%A4%87%E8%A3%BD%E9%85%B6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-67637d8603.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-67637d8603.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/RNA%E8%A4%87%E8%A3%BD%E9%85%B6"
+ }
+}

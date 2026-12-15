@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-be9fb20a6a",
+  "title": "欧拉乘积",
+  "short_answer": "数论中，欧拉乘积（英語：Euler product）是指狄利克雷级数可表示为一指标为素数的无穷乘积。这一乘积以瑞士数学家莱昂哈德·欧拉的名字命名，他证明了黎曼ζ函数可表示为此无穷乘积的形式。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「欧拉乘积」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%8B%89%E4%B9%98%E7%A7%AF"
+  },
+  "tags": [
+   "Ζ函數與L函數",
+   "数论"
+  ],
+  "body": [
+   "数论中，欧拉乘积（英語：Euler product）是指狄利克雷级数可表示为一指标为素数的无穷乘积。这一乘积以瑞士数学家莱昂哈德·欧拉的名字命名，他证明了黎曼ζ函数可表示为此无穷乘积的形式。",
+   "== 定义 ==",
+   "假设a为一积性函数，则狄利克雷级数",
+   "∑na(n)n−s",
+   "等于欧拉乘积",
+   "∏pP(p,s)"
+  ],
+  "faq": [
+   {
+    "q": "欧拉乘积是什么？",
+    "a": "数论中，欧拉乘积（英語：Euler product）是指狄利克雷级数可表示为一指标为素数的无穷乘积。这一乘积以瑞士数学家莱昂哈德·欧拉的名字命名，他证明了黎曼ζ函数可表示为此无穷乘积的形式。（本条依据中文维基百科「欧拉乘积」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "欧拉乘积有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定义 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%8B%89%E4%B9%98%E7%A7%AF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-be9fb20a6a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-be9fb20a6a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%8B%89%E4%B9%98%E7%A7%AF"
+ }
+}

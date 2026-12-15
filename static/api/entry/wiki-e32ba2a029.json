@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e32ba2a029",
+  "title": "圖蘭-庫比柳斯不等式",
+  "short_answer": "圖蘭-庫比柳斯不等式（英語：Turán–Kubilius inequality）是概率數論中的數學定理。其常被用以證明有關算術函數的常態階的結果。本定理的特例被圖蘭·帕爾於1934年證明，並由喬納斯·庫比柳斯於1956及1964年進行一般化。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「圖蘭-庫比柳斯不等式」",
+   "chapter": "数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9C%96%E8%98%AD-%E5%BA%AB%E6%AF%94%E6%9F%B3%E6%96%AF%E4%B8%8D%E7%AD%89%E5%BC%8F"
+  },
+  "tags": [
+   "数论"
+  ],
+  "body": [
+   "圖蘭-庫比柳斯不等式（英語：Turán–Kubilius inequality）是概率數論中的數學定理。其常被用以證明有關算術函數的常態階的結果。本定理的特例被圖蘭·帕爾於1934年證明，並由喬納斯·庫比柳斯於1956及1964年進行一般化。",
+   "== 定理敘述 ==",
+   "本文之定理形式化來自泰能鮑姆。其他的形式化則由諸如納克耶維茲或由科約卡魯與墨提提出。",
+   "給定具可加性複值算術函數f，並記p為任意的質數，ν為任意的正整數。定義",
+   "A(x)=∑pν≤xf(pν)⋅p−ν(1−p−1),",
+   "以及"
+  ],
+  "faq": [
+   {
+    "q": "圖蘭-庫比柳斯不等式是什么？",
+    "a": "圖蘭-庫比柳斯不等式（英語：Turán–Kubilius inequality）是概率數論中的數學定理。其常被用以證明有關算術函數的常態階的結果。本定理的特例被圖蘭·帕爾於1934年證明，並由喬納斯·庫比柳斯於1956及1964年進行一般化。（本条依据中文维基百科「圖蘭-庫比柳斯不等式」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "圖蘭-庫比柳斯不等式有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定理敘述 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9C%96%E8%98%AD-%E5%BA%AB%E6%AF%94%E6%9F%B3%E6%96%AF%E4%B8%8D%E7%AD%89%E5%BC%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e32ba2a029.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e32ba2a029.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9C%96%E8%98%AD-%E5%BA%AB%E6%AF%94%E6%9F%B3%E6%96%AF%E4%B8%8D%E7%AD%89%E5%BC%8F"
+ }
+}

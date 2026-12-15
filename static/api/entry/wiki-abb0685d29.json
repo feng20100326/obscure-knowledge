@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-abb0685d29",
+  "title": "併發症",
+  "short_answer": "併發症（medical complication，complication）是指由一种疾病、操作或治疗所引起的另一种新的不良临床状况。并发症可能对疾病的预后或结果产生不利影响。并发症通常包括疾病严重程度恶化或出现新的体征、症状或病理变化，这些变化可能会在全身蔓延并影响其他器官系统。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「併發症」",
+   "chapter": "传染病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BD%B5%E7%99%BC%E7%97%87"
+  },
+  "tags": [
+   "传染病",
+   "病毒学"
+  ],
+  "body": [
+   "併發症（medical complication，complication）是指由一种疾病、操作或治疗所引起的另一种新的不良临床状况。并发症可能对疾病的预后或结果产生不利影响。并发症通常包括疾病严重程度恶化或出现新的体征、症状或病理变化，这些变化可能会在全身蔓延并影响其他器官系统。",
+   "因此，并发症可能导致新疾病的发展，而这些新疾病是由先前存在的疾病引发的。此外，各种治疗方法也可能是引发并发症的原因。"
+  ],
+  "faq": [
+   {
+    "q": "併發症是什么？",
+    "a": "併發症（medical complication，complication）是指由一种疾病、操作或治疗所引起的另一种新的不良临床状况。并发症可能对疾病的预后或结果产生不利影响。并发症通常包括疾病严重程度恶化或出现新的体征、症状或病理变化，这些变化可能会在全身蔓延并影响其他器官系统。（本条依据中文维基百科「併發症」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "併發症有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：因此，并发症可能导致新疾病的发展，而这些新疾病是由先前存在的疾病引发的。此外，各种治疗方法也可能是引发并发症的原因。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BD%B5%E7%99%BC%E7%97%87"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-abb0685d29.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-abb0685d29.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BD%B5%E7%99%BC%E7%97%87"
+ }
+}

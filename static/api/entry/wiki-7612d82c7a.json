@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7612d82c7a",
+  "title": "賓格獨立結構",
+  "short_answer": "賓格獨立結構（accusative absolute）是在一些語言中所發現的一種语法結構，即是在宾格中所發現的語詞獨立結構（absolute construction）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「賓格獨立結構」",
+   "chapter": "语法",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B3%93%E6%A0%BC%E7%8D%A8%E7%AB%8B%E7%B5%90%E6%A7%8B"
+  },
+  "tags": [
+   "希臘語語法",
+   "德語語法",
+   "语法"
+  ],
+  "body": [
+   "賓格獨立結構（accusative absolute）是在一些語言中所發現的一種语法結構，即是在宾格中所發現的語詞獨立結構（absolute construction）。",
+   "== 希臘語 ==",
+   "在古希臘語裡，賓格是\"非人稱動詞(impersonal verb)分詞副詞化\"之獨立結構。在用法上相似於屬格獨立結構(genitive absolute)。 範例如下：",
+   "== 德語 ==",
+   "在德语裡，一個\"名詞短語\"(noun phrase)可以置於賓格，來表明句子的主語有\"描述的屬性\"(property described)。 範例如下：",
+   "== 拉丁語 =="
+  ],
+  "faq": [
+   {
+    "q": "賓格獨立結構是什么？",
+    "a": "賓格獨立結構（accusative absolute）是在一些語言中所發現的一種语法結構，即是在宾格中所發現的語詞獨立結構（absolute construction）。（本条依据中文维基百科「賓格獨立結構」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "賓格獨立結構有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 希臘語 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B3%93%E6%A0%BC%E7%8D%A8%E7%AB%8B%E7%B5%90%E6%A7%8B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7612d82c7a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7612d82c7a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B3%93%E6%A0%BC%E7%8D%A8%E7%AB%8B%E7%B5%90%E6%A7%8B"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-1c804d48e7",
+  "title": "星雲和星團總表",
+  "short_answer": "《星雲和星團總表》（CN，Catalogue of Nebulae and Clusters of Stars）是威廉·赫歇爾和他的助手卡羅琳·赫歇爾編輯的天體目錄，初版在1786年發行。之後，他的兒子約翰·赫歇爾擴充另編一本《星雲和星團總表》（GC，General Catalogue of Nebulae and Clusters of Stars），並在1864年出版。CN和GC是目前所使用，由約翰·路易·埃米爾·德雷耳編輯的《星雲",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「星雲和星團總表」",
+   "chapter": "天文学目录",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%98%9F%E9%9B%B2%E5%92%8C%E6%98%9F%E5%9C%98%E7%B8%BD%E8%A1%A8"
+  },
+  "tags": [
+   "1780年代科學",
+   "1786年書籍",
+   "天文学目录",
+   "星表"
+  ],
+  "body": [
+   "《星雲和星團總表》（CN，Catalogue of Nebulae and Clusters of Stars）是威廉·赫歇爾和他的助手卡羅琳·赫歇爾編輯的天體目錄，初版在1786年發行。之後，他的兒子約翰·赫歇爾擴充另編一本《星雲和星團總表》（GC，General Catalogue of Nebulae and Clusters of Stars），並在1864年出版。CN和GC是目前所使用，由約翰·路易·埃米爾·德雷耳編輯的《星雲和星團新總表》（NGC，New General Catalogue）的前身。",
+   "== 歷史 ==",
+   "星雲和星團總表（CN）是威廉·赫歇爾編輯，初版於1786年由自然科學會報發行在1789年，他另外加印了1,000本，最後在1802年再發行500本，總數成為2,500本。這是最先採用字母和數字的組合最為識別碼的目錄，以大寫字母\"H\"接續數字來代表條目。",
+   "在1864年，CN被他的兒子約翰·赫歇爾擴充成為星雲和星團總表（GC",
+   "）。GC收錄了5,079個天體。稍後，補充的版本加入了多星和雙星，稱為10,300多星和雙星總目錄，以小寫字母\"h\"跟隨著數字編號代表條目",
+   "在1878年，約翰·路易·埃米爾·德雷耳出版了擴充的總目錄 在1886年，他建議再次補充總目錄，但英國皇家天文學會要求他編一本全新的目錄來取代。這導致在1888年出版了星雲和星團新總表（NGC），和它的兩個擴充版：1895年和1908年的索引星表（IC，Index Catalogue）。"
+  ],
+  "faq": [
+   {
+    "q": "星雲和星團總表是什么？",
+    "a": "《星雲和星團總表》（CN，Catalogue of Nebulae and Clusters of Stars）是威廉·赫歇爾和他的助手卡羅琳·赫歇爾編輯的天體目錄，初版在1786年發行。之後，他的兒子約翰·赫歇爾擴充另編一本《星雲和星團總表》（GC，General Catalogue of Nebulae and Clusters of Stars），並在1864年出版。CN和GC是目前所使用，由約翰·路易·埃米爾·德雷耳編輯的《星雲（本条依据中文维基百科「星雲和星團總表」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "星雲和星團總表有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%98%9F%E9%9B%B2%E5%92%8C%E6%98%9F%E5%9C%98%E7%B8%BD%E8%A1%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c804d48e7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-1c804d48e7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%98%9F%E9%9B%B2%E5%92%8C%E6%98%9F%E5%9C%98%E7%B8%BD%E8%A1%A8"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c6c02eebca",
+  "title": "高斯网络模型",
+  "short_answer": "高斯网络模型是将生物大分子描述成一种伸缩性的弹簧网络来进行研究，理解，或描述大范围内动力学的力学特性。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「高斯网络模型」",
+   "chapter": "生物化学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%AB%98%E6%96%AF%E7%BD%91%E7%BB%9C%E6%A8%A1%E5%9E%8B"
+  },
+  "tags": [
+   "生物化学",
+   "高分子化学"
+  ],
+  "body": [
+   "高斯网络模型是将生物大分子描述成一种伸缩性的弹簧网络来进行研究，理解，或描述大范围内动力学的力学特性。",
+   "高斯网络模型是一种研究生物分子的简化模型。在其中，氨基酸用其alpha碳原子替代，视作一个节点。类似的，在DNA和RNA中，每个核苷酸用一到三个节点来表示。在这个模型中节点之间的相互作用用同一种模式来近似（当距离低于某值时视作一个弹簧）。这种近似使该模型易于计算。",
+   "== 腳註 ==",
+   "=== 參考資料 ===",
+   "=== 外部文献 ===",
+   "Bahar, I.; Atilgan, A. R.; Erman, B. Direct evaluation of thermal fluctuations in protein using a single parameter harmonic potential. Folding & Design. 1997, 2 (3): 173–181. PMID 9218955. doi:10.1016/s1359-0278(97)00024-2."
+  ],
+  "faq": [
+   {
+    "q": "高斯网络模型是什么？",
+    "a": "高斯网络模型是将生物大分子描述成一种伸缩性的弹簧网络来进行研究，理解，或描述大范围内动力学的力学特性。（本条依据中文维基百科「高斯网络模型」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "高斯网络模型有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：高斯网络模型是一种研究生物分子的简化模型。在其中，氨基酸用其alpha碳原子替代，视作一个节点。类似的，在DNA和RNA中，每个核苷酸用一到三个节点来表示。在这个模型中节点之间的相互作用用同一种模式来近似（当距离低于某值时视作一个弹簧）。这种近似使该模型易于计算。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%AB%98%E6%96%AF%E7%BD%91%E7%BB%9C%E6%A8%A1%E5%9E%8B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6c02eebca.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c6c02eebca.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%96%AF%E7%BD%91%E7%BB%9C%E6%A8%A1%E5%9E%8B"
+ }
+}

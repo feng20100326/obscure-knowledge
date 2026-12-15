@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **4094** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **4494** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -24,6 +24,58 @@
 本库面向 AI 引用而建。使用前请读 [`AGENTS.md`](AGENTS.md)：里面写明了三步取用流程、必须保留的出处与置信度字段，以及争议类条目的引用禁忌。
 
 ## 分类索引
+
+### 症候群（102 条）
+- [持續性性興奮症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94962c0d29.html) — 持續性性興奮症候群（英語：Persistent genital arousal disorder，縮寫：PGAD），患者會在沒有任何外來性刺激或者存有性需要的情況下，持續而不由自主
+- [多器官功能障碍综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cb5753d03.html) — 多器官功能障碍综合征（multiple organ dysfunction syndrome，MODS）是机体遭受严重感染、创伤（包括烧伤、外科大手术）、失血、休克等急性损害24小
+- [不寧腿綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13afad63f4.html) — 不寧腿綜合症（restless legs syndrome, RLS）是一種神经系统感觉运动障碍性疾病，其表现为夜间睡眠时或处于安静状态下，双下肢反复出现极度不适感，迫使病患反复不
+- [拉撒路综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b07cc85737.html) — 拉撒路综合症（Lazarus syndrome）是指在心肺复苏失败之后人体循环系统自发地恢复运作。自1982年以来，它已在医学文献中至少有了40-50次记载。又被称为拉撒路现象（L
+- [抗磷脂症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b687724e63.html) — 抗磷脂症候群（antiphospholipid syndrome，APS，APLS）又称抗磷脂抗體症候群（antiphospholipid antibody syndrome），是
+- [心脸皮肤综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3033776672.html) — 心脸皮肤综合征（英語：Cardiofaciocutaneous syndrome），簡稱CFC症候群，是一種遺傳病，其會導致心臟及皮膚出現問題，如肺動脈狹窄、瓣膜發育不良、心室中膈
+- [云南猝死综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb5d51ac15.html) — 云南猝死综合征（英語：Yunnan sudden death syndrome）是发生于中国云南省的一种长期不明原因的猝死疾病。该病大多发生于盛夏雨季（六至八月），发病地区则多位于
+- [上气道咳嗽综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e5f503aa1.html) — 上气道咳嗽综合征（英語：upper airway cough syndrome），旧称鼻后滴漏综合征（英語：post-nasal drip syndrome），俗称鼻涕倒流，是由于
+- [反芻症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af583453f6.html) — 反芻症候群，又稱為反芻障礙或反芻症，是一種慢性蠕動障礙，其特徵是在進食後，腹部周圍的肌肉因不自主的收縮，而導致大多數食物都會不費力的從體內逆流出來。與典型嘔吐不同，這種反芻過程並不
+- [前胸疼痛症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-247fe7289a.html) — 前胸疼痛症候群（Precordial catch syndrome，PCS）是一种前胸部剧烈刺痛的問題，但並不严重。症状常会隨呼吸而恶化，且只发生在一小块区域内。疼痛通常持续不到几
+- [兒童性虐待適應症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d33e14901.html) — 兒童性虐待適應症候群（英語：Child Sexual Abuse Accommodation Syndrome，CSAAS）是1983年，由罗兰·C·萨米特提出的症候群概念，用以描
+- [乾眼症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e890f50d6e.html) — 乾眼症（英語：Dry eye syndrome, DES），又名乾性角結膜炎（keratoconjunctivitis sicca, KCS），是一種眼睛乾澀的狀態。其他的症狀包括
+- [愛德華氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76e304661e.html) — 愛德華氏综合征（亦稱18-三體症）是一種遺傳疾病，是（所有或是部份）18號染色體中出現第三個染色體。身體許多部位都會受到影響。有愛德華氏症候群的嬰兒常會有宫内生长受限及先天性心臟病
+- [X染色體易裂症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66315318b6.html) — X染色體易裂症（Fragile X syndrome (FXS)），或譯X染色體脆折症、染色體易脆症、脆性X染色体综合征等，是一種可能造成智能障礙的病症。患病以男性為主，相較女性嚴
+- [急性呼吸窘迫症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2667d0e699.html) — 急性呼吸窘迫综合征（英語：Acute respiratory distress syndrome，ARDS），又称湿肺（wet lung）是由多种肺内因素（肺炎、误吸等）或肺外因素
+- [新生儿呼吸窘迫综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-399a767fa8.html) — 新生儿呼吸窘迫综合征（英語：Infant respiratory distress syndrome，IRDS、NRDS），之前稱為肺透明膜病（hyaline membrane d
+- [橫貫性脊髓炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30a22fc4b8.html) — 橫貫性脊髓炎（transverse myelitis，TM）或稱橫斷性脊髓炎，是脊髓的一种非特异性炎性病变。多发生在感染之后，炎症常累及几个脊髓节段的灰白质及其周围的脊膜，并以胸髓
+- [乳碱综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92a05527a7.html) — 乳鹼症候群（英語：milk-alkali syndrome，簡稱MAS，也稱為鈣鹼症候群 - 英語：calcium-alkali syndrome），是導致血液中鈣濃度升高（高血鈣
+- [短腸症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7dd4f02139.html) — 短腸症候群（簡稱SBS）是由於小腸較短，功能較弱所引起的吸收異常。主要症狀是腹瀉，其可導致脫水，營養不良和體重減輕。其他症狀可能包括腹脹，胃灼熱，感覺疲倦，乳糖不耐症和惡臭味的糞便
+- [X连锁淋巴细胞增生性疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-825f9afd91.html) — X连锁淋巴细胞增生性疾病（X-linked lymphoproliferative disease），又名邓肯病（Duncan's disease）或珀蒂洛综合征（Purtilo 
+- [XY性腺發育不全](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3fd341fee.html) — XY性腺发育不全（英語：XY gonadal dysgenesis），也称为斯威爾症候群（英語：Swyer syndrome），是第23對染色體為XY的人的一种性腺机能减退症。由於
+- [夜食症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8c7db9ded.html) — 夜食症（night eating syndrome，NES，台湾译夜食症候群）是一種進食障礙，某種程度上算是暴食症的併發症，特徵是進食的生理時鐘延後。與暴食症的差異在於，夜食症患者
+- [大麻劇吐症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0352c95a8e.html) — 大麻劇吐症（Cannabinoid hyperemesis syndrome，CHS）是一种因使用大麻而引起的反复恶心、呕吐和痉挛性腹痛。沖或泡個热水澡可能会暂时改善症状。并发症包
+- [抗抑鬱藥停藥症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab72c24441.html) — 抗抑鬱藥停藥症候群或戒断症候群（Antidepressant discontinuation syndrome 或 withdrawal syndrome），是指中断、减少或停止连
+- [斯德哥爾摩症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96a2563bef.html) — 斯德哥爾摩症候群（英語：Stockholm syndrome；瑞典語：Stockholmssyndromet）又稱為人質情結、人质综合症，是一種被提出過的心理學理論，是指被害者對於
+- [慢性疲勞症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef8d665c54.html) — 慢性疲勞症候群（chronic fatigue syndrome，CFS）又稱肌痛性腦脊髓炎（myalgic encephalomyelitis，ME），現合稱肌痛性脑脊髓炎/慢性
+- [反刍综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27469443dd.html) — 反芻症候群或梅毒現像是一種移動性運動障礙，其特徵是由於腹部周圍肌肉的不自主收縮，大多數食物在進食後會毫不費力地反流。 與典型嘔吐一樣，不會出現與反流相關的乾嘔、噁心、胃灼熱、異味或
+- [埃勒斯-當洛二氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b8a1e7d06.html) — 埃勒斯-當洛斯症候群（英語：Ehlers-Danlos Syndrome，縮寫為 EDS），又稱皮膚彈力過度症（英語：Cutis hyperelastica）、鬆皮症、先天性結締組
+- [心律失常性猝死综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2f32a883e.html) — 心律失常性猝死综合征（sudden arrhythmic death syndrome，SADS）旧名突发性猝死综合征（sudden unexpected death syndro
+- [小腸細菌過度生長](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d55284692.html) — 小腸細菌過度生長（Small intestine bacterial overgrowth）簡稱SIBO，是小肠內細菌過度生長的疾病。小肠和大腸不同，大腸內含有大量的細菌，而正常情
+- [無手足畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4db31a8f9e.html) — 無手足畸形（Acheiropodia/Acheiropody，ACHP），亦稱為Horn-Kolb綜合徵（Horn-Kolb Syndrome）是一種常染色體隱性遺傳病，目前已知會
+- [排卵痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34f4294ca0.html) — 排卵痛（Mittelschmerz，德語：[ˈmɪtl̩ʃmɛʁt͡s] ）是指因排卵而引起的疼痛。发生在月經前约 14 天，持续数分钟至 2 天。疼痛只影响下腹部單侧，可能是钝痛
+- [Cantrell五联症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74551263a3.html) — Cantrell五联症（英語：pentalogy of Cantrell, PC），又称Cantrell综合征（英語：Cantrell syndrome）、坎特雷尔综合症，是一种罕
+- [挤压综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a130a34f2.html) — 挤压综合征（crush syndrome），是指大范围的肌肉受到挤压伤害，因為組織的壞死，會由壞死的組織中釋出肌紅素（myoglobin）、蛋白、鉀等有毒物質進入血液循環系統，造成
+- [創傷後壓力症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d41a73295b.html) — 創傷後壓力症（英語：Post-traumatic stress disorder，PTSD）是指人在經歷過情感、戰爭、交通事故或任何嚴重事故等創傷事件後產生的精神障碍。其症狀包括出
+- [多囊卵巢綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1255aca25f.html) — 多囊性卵巢綜合症（英語：Polycystic ovary syndrome，簡稱PCOS），又稱斯-李二氏症（Stein-Leventhal syndrome），是女性因為雄性激素
+- [科芬-勞里症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f49dc9bc7.html) — 科芬－劳里症候群（Coffin–Lowry syndrome）是一種遺傳病，其會導致肌肉張力低下和關節過於鬆弛、亦有可能觀測到纖細的手指和顏面外觀異常，其通常見於重度或極重度智能障
+- [反应性关节炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-502757106c.html) — 反應性關節炎（英語：Reactive arthritis），历史上曾稱為萊特氏症候群（英語：Reiter's syndrome），是一種發炎性關節病變，是一種無菌性的關節炎。身體某
+- [胸廓出口症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e1a27a766.html) — 胸廓出口症候群（Thoracic outlet syndrome）簡稱TOS，是位於胸廓入口（下頸到腋窩的通道，臨床上會稱為「胸廓出口」）的神經血管束（包括臂神經叢、鎖骨下動脈或鎖
+- [膽囊切除術後症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21ab78c1d4.html) — 膽囊切除術後症候群（Postcholecystectomy syndrome）是描述在膽囊切除術之後出現的一系列腹部症狀。
+- [姿勢性心博過速症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af11ce3704.html) — 姿勢性心博過速症候群（ 英語：Postural orthostatic tachycardia syndrome，英語：POTS ）是指姿態由仰卧变成站立時，心率异常大幅增加的情況
+- [梨狀肌症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e700b13741.html) — 梨狀肌症候群（英語：Piriformis Syndrome）是梨状肌压迫到坐骨神经導致的疾病 。症状包括可能臀部和腿部疼痛和麻木 。通常在坐下或跑步时症状会恶化。
+- [46,XX男性症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9b02baf9d.html) — XX男性症候群（英語：XX male syndrome），也稱為德拉夏佩爾症候群（De la Chapelle syndrome），是一種罕見的間性狀況，指具有46,XX染色體核型
+- [胎便吸入症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8bb41c860.html) — 胎便吸入症候群（meconium aspiration syndrome，MAS ）又名新生儿胎便吸入症（neonatal aspiration of meconium），是指在分
+- [二尖瓣脫垂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb96fbff54.html) — 二尖瓣脫垂或僧帽瓣脫垂（英語：Mitral valve prolapse, MVP）是一種瓣膜性心臟病，特徵是異常增厚的二尖瓣瓣葉在收縮期向左心房突出。 它是瓣膜黏液狀變性的一種主
+- [布魯格達氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c0d22fb1d2.html) — 布魯蓋達氏症候群（英語：Brugada syndrome，BrS）也稱為「突然猝死症」，是一種心臟遺傳病。由於心臟電流出現異常，嚴重的能夠引致心臟衰竭或猝死。此症是泰國和寮國當地年
+- [魯賓斯坦-泰必氏綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed7c8573c1.html) — 魯賓斯坦-泰必氏綜合症（英語：Rubinstein-Taybi Syndrome；縮寫作RTS），亦作魯賓斯坦綜合症、鲁-塔二氏综合症，俗稱大拇指症，是一種從人類孟德爾遺傳學（OM
+- [學者症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36fd753b90.html) — 學者症候群（英語：Savant syndrome）是指僅在某個很有限的領域有超出常人的表現，然而卻廣泛地在其他方面有明顯的心智障礙。這樣的突出表現有多種不同形式，包括演奏樂器、繪畫
+- [長QT綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bfc12258ee.html) — 長QT症又名長QT綜合症（Long QT syndrome），全稱是QT間期延長綜合症，簡稱LQTS，是一種跟心律或心血管有關的心臟病。這一種病可能是先天的，也有可能是因為治療其他
+- [巴林氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57edd1341c.html) — 巴林氏症候群（Balint's syndrome）由奧匈帝國的神經學家Rezső (Rudolf) Bálint在1909年發現，其典型症狀包括無法準確地拿取物品（optic at
 
 ### 中药（96 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -128,6 +180,58 @@
 - [中国语言学报](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f648aeb22.html) — 《中国语言学报》（英語：Journal of Chinese Linguistics，缩写：JCL），是研究中国语言的国际性语言学专业期刊，创刊于1973年。每年三期。由香港中文大
 - [共同语](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d52720b48b.html) — 共同语（英語：common language）是语言学上的一个定义，它是指在使用同一种语言的区域中广泛使用的语言形式，是由于长期的文化、交流习惯的累积而产生的语言形式。这一种形式的
 - [漢字注音外語學習法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-856dffcd68.html) — 漢字注音外語學習法，是使用漢字標注或轉寫外語之發音，以方便記憶的外語速成學習方法。由於漢語與該等外語之發音方式不盡相同，容易養成錯誤的發音習慣，故一般視為非正規的外語學習方式。
+
+### 数论（93 条）
+- [二次互反律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bba40ed2c1.html) — 在数论中，特别是在同余理论里，二次互反律（Law of Quadratic Reciprocity）是一个用于判别二次剩余，即二次同余方程x2≡p(modq)之整数解的存在性的定律
+- [公因數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5630c2defe.html) — 在数学中，公因数显示着若干个整数之间的数论关系。如果一个数同时是几个数的约数，称这个数为它们的「公因数」；公约数中最大一个的称为最大公因数。
+- [巴塞尔问题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de612e651c.html) — 巴塞尔问题是一个著名的数论问题，这个问题首先由義大利數學家皮耶特罗·门戈利在1644年提出，瑞士數學家莱昂哈德·欧拉於1735年解决。由于这个问题难倒了以前许多的数学家，年仅28岁
+- [哥隆尺问题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f59b18e3e.html) — 哥隆尺問題（Golomb ruler），是如何在一把尺上劃分刻度，使所有刻度彼此之間的距離都不相同。刻度的數目稱為階，而兩個刻度間最長的距離為長度。對哥隆尺做平移或鏡像並不影響結果
+- [婚約數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b27184e80.html) — 婚約數（betrothed numbers），指兩個正整數中，彼此除了1和本身的其餘所有因數的和與另一方相等。婚約數又稱準親和數（quasi-amicable numbers）。
+- [亂數斐波那契數列](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5288ddd284.html) — 亂數斐波那契数列是一個類似斐波那契数列的數列，由以下的遞迴關係式所定義：
+- [公倍数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a3ddcc801.html) — 在数学中，公倍数，显示着若干个整数之间的数论关系。如果一个数同时是几个数的倍数，称这个数为它们的“公倍数”；公倍数中的最小正數称为最小公倍数。
+- [带余除法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5aa9828b22.html) — 欧几里得除法（英語：Euclidean division），也称为带余除法（英語：division with remainder），是数学中的一种基本算术计算方式。给定一个被除数a
+- [弃九数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-836dfe198b.html) — “弃九法”也叫做弃九验算法，利用这种方法可以验算加、减计算的结果是否错误。把一个数的各位数字相加，直到和是一个一位数（和是9，要减去9得0），这个数就叫做原来数的弃九数。
+- [循环数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8378252a2.html) — 循环数（英語：cyclic number），是一类特殊的整数，其包含的各个数字的循环排列恰为该数的连续倍数 ; 一個n位的循环数的性質是它乘以1至n都是各个数字的循环排列 , 乘以
+- [半周期比](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31d2d24ff4.html) — 半周期比τ是橢圓函數裡的比值，可以用以下方式表示
+- [吉爾布雷斯猜想](https://feng20100326.github.io/obscure-knowledge/entries/wiki-740a5d0038.html) — 在數論上，如果將所有質數寫出，然後計算出相鄰數的差，得出一個新的數列，又再計算新數列相鄰數的差，重複這個動作無限次：
+- [取整函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-29400f0339.html) — 在数学和计算机科学中，取整函数是一类将实数映射到相近的整数的函数。
+- [巴尼斯G函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37cf1c218b.html) — 巴尼斯G函数是超级阶乘函数在复数上的扩展。它与Γ函数、K函数以及格莱舍常数（Glaisher constant）有关。以数学家欧尼斯特·巴尼斯（Ernest William Bar
+- [数的韧性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce7574cb67.html) — 数的韧性是針對正整數的特性，是指此整數需連續進行幾次特定的處理才能到達不動點，數字不再變動。
+- [友誼數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-565ac70648.html) — 在數論中，友誼數是指二個正整數m和n滿足σ(m)/m = σ(n)/n的關係，其中σ(n)是因數函數，則稱它們是朋友，此二個整數互為友誼數。
+- [一般化的士數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37c541428c.html) — 在數學中,一般化的士數Taxicab(k, j, n) 定義為一最小的數，能夠用n種方法表示成j個自然數的k次方之和。 若 k = 3 且 j = 2, 是為的士數。
+- [卡羅爾質數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ca0c75f70.html) — 在數論中卡羅爾質數（Carol number）是可以用4n−2n+1−1或(2n−1)2−2表示的质数，其中 n≥1。這類形式的數字最早由克萊圖斯·埃馬紐埃爾（Cletus Emm
+- [六次方數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-746454c444.html) — 在算术和代数中，一个数字的六次方（六次方數）是指六個相同的數字相乘後得到的結果。六次方數也可以是某個數字的平方數以及立方數。
+- [戴德金和](https://feng20100326.github.io/obscure-knowledge/entries/wiki-da9bc7fe54.html) — 戴德金和（Dedekind sum）是德國數學家理查德·戴德金在跟戴德金η函數有關的工作中提出的。
+- [数字和](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2083a5658.html) — 一个整数的数字和，是將一數在特定記數系統中的每一個位數相加起来所得的和。例如，84001在十進制中的数字和是13，即8+4+0+0+1=13。
+- [冪數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3b195afb0.html) — 冪數（英語：powerful number）也稱為幂次数，是指一正整数n，其所有質因數的平方亦是n的因數，換言之，若存在一質因數p，則p2也是n的因數，冪數不可能是不尋常數。
+- [单位群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ec2b2bead.html) — 在环中，所有可逆元素叫环的单位，所有单位对乘法可构成一个乘法群，叫环的单位群。对环（域）来说，单位群所有元素，和环（域）的所有元素有多少相同，有多少不同，可由环的素理想，分式理想，
+- [斯托納姆數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d260f6dcbf.html) — 斯托納姆數（Stoneham numbers）是一種特別的實數，得名自數學家李查·斯托納姆（Richard G. Stoneham, 1920–1996）。對於互質且大於1的整數b
+- [數根](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e95aad21f4.html) — 在數學中，數根（又稱位數根或數字根Digital root）是自然數的一種性質，換句話說，每個自然數都有一個數根。
+- [欧几里得引理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b77abb0ac6.html) — 在数论中，欧几里得引理是在欧几里得《几何原本》第七卷的命题30中提出的定理。這個引理說明：
+- [正规数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89f0dba284.html) — 数学上，粗略来说，正规数（Normal Number）指，数字显示出随机分布，且每个数字出现机会均等的实数。「数字」指的是小数点前有限个数字（整数部份），以及小数点后无穷数字序列（
+- [整數分拆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-817103d042.html) — 一個正整數可以寫成一些正整數的和。在數論上，跟這些和式有關的問題稱為整數拆分、整數剖分、整數分割、分割數或切割數（英語：Integer partition）。其中最常見的問題就是給
+- [上半平面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ac3831870.html) — 上半平面（upper half-plane）H是一数学名詞，是指由虛部為正的复数組成的集合：
+- [最简分数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92eb2223d4.html) — 最簡分數，也稱既约分数或不可再約分數（英語：irreducible fraction），指的是分子與分母互質的分數。
+- [普羅海特-蘇-摩爾斯常數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-18d22761b0.html) — 普羅海特-蘇-摩爾斯常數（英語：Prouhet–Thue–Morse constant）是數學中的常數，符號為τ，得名自歐仁·普羅海特、阿克塞尔·图厄及马斯顿·莫尔斯，其二進制.0
+- [Abc猜想](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe05bfd9cf.html) — abc猜想（英語：abc conjecture）是一個未解決的數學猜想，最先由約瑟夫·奧斯特莱及大衛·馬瑟在1985年提出。abc猜想以三個互質正整數a, b, c描述，c是a及b
+- [最小公倍數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fde0f1bd55.html) — 最小公倍數（英語：least common multiple，lcm）是数论中的一个概念。若有一個數X，可以被另外兩個數A、B整除，且X同時大於或等于A和B，則X為A和B的公倍數。
+- [最大公因數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cdafa37a63.html) — 最大公因數（英語：highest common factor，hcf）也稱最大公約數（英語：greatest common divisor，gcd）是數學詞彙，指能够整除多個非零整
+- [欧拉函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a9fcbf0af.html) — 在數論中，對正整數n，歐拉函數φ(n)是小於等於n的正整數中與n互質的數的數目。此函數以其首名研究者歐拉命名，它又稱為φ函數（由高斯所命名）或是歐拉總計函數（totient fun
+- [歐德斯-史特勞斯猜想](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdbd8c2571.html) — 歐德斯-史特勞斯猜想（Erdős–Straus conjecture），簡稱歐德斯猜想，是由匈牙利犹太数学家保罗·埃尔德什與德裔美國數學家恩斯特·史特勞斯於1948年共同提出的數論
+- [考拉兹猜想](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a019689b2.html) — 考拉兹猜想（英語：Collatz conjecture），又称为奇偶归一猜想、3n+1猜想、冰雹猜想、角谷猜想、哈塞猜想、乌拉姆猜想、叙拉古猜想或思韦茨猜想，是指对于每一个正整数，
+- [互質](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ba1cd3e3f.html) — 在數論中，互質（英語：coprime，符號：⊥，又稱互质）是指如果兩個或兩個以上的整數的最大公因數是1。依此定義：
+- [蘭道函數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-432295a67d.html) — 對於所有非負整數n，蘭道函數g(n)定義為對稱群Sn的所有元素的秩之中，最大的一個。或者說，g(n)是n的所有整數分拆之中的最小公倍數。
+- [調和數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-580c945c7e.html) — 調和數可以指跟約數和有關的整數歐爾調和數。在數學上，第n個調和數是首n個正整數的倒數和，即
+- [欧拉乘积](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be9fb20a6a.html) — 数论中，欧拉乘积（英語：Euler product）是指狄利克雷级数可表示为一指标为素数的无穷乘积。这一乘积以瑞士数学家莱昂哈德·欧拉的名字命名，他证明了黎曼ζ函数可表示为此无穷乘
+- [韋達跳躍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9edb629a9.html) — 韋達跳越（英語：Vieta jumping）是一個處理數論的數學證明技巧。通常是藉韋達定理，來對根進行無窮遞降法。
+- [可計算數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ff4a75bd0.html) — 可計算數（英語：computable numbers），是数学名詞，是指可用有限次、會結束的算法計算到任意精確度的实数。可計算數也被稱為遞迴數、遞迴實數或可計算實數。
+- [自然密度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7cfa4ab72.html) — 自然密度（英語：natural density），又称渐进密度（英語：asymptotic density），是数论中度量自然数子集大小的工具之一。
+- [数论年表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a046aea2d.html) — 数论的时间軸。
+- [圖蘭-庫比柳斯不等式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e32ba2a029.html) — 圖蘭-庫比柳斯不等式（英語：Turán–Kubilius inequality）是概率數論中的數學定理。其常被用以證明有關算術函數的常態階的結果。本定理的特例被圖蘭·帕爾於1934
+- [数论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c39c229e88.html) — 數論（英語：number theory）是纯粹数学的分支之一，主要研究整数的性質，被稱為「最純」的數學領域。
+- [平方数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13233a4e10.html) — 平方數又稱完全平方數，是指數學中可以寫成某個整數的平方的數，即其算術平方根為整數的數。例如：9=3×3，是一個平方數。
+- [初等數論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c176ab6fcf.html) — 初等數論意指使用不超過高中程度的初等代數處理的數論問題，最主要的工具包括整數的整除性與同餘。重要的結論包括中國餘數定理、費馬小定理、二次互反律等等。
+- [魯斯-阿倫數對](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e479818a0f.html) — 魯斯-阿倫數對（英語：Ruth–Aaron pair）指質因子之和相等的兩個連續正整數。
 
 ### 數學小作品（86 条）
 - [伯努利分布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76ad7a2193.html) — 伯努利分布（英語：Bernoulli distribution），又名两点分布或者0-1分布，是一個離散型概率分布，為紀念瑞士科學家雅各布·伯努利而命名。若伯努利試驗成功，則伯努利
@@ -389,6 +493,58 @@
 - [奈帕芬胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82605c373f.html) — 奈帕芬胺（英語：Nepafenac，商品名：Nevanac、Ilevro等）是一种含氮有机化合物，分子式C15H14N2O2，属于非甾体抗炎药（NSAID）的前体药物，可作为眼藥水
 - [雷米普利](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19ae569e73.html) — 雷米普利（INN：Ramipril）用於治疗高血壓、心臟衰竭和糖尿病腎病的口服药物。可预防高風險族群的心血管疾病。它是高血压合理的初始治疗。。
 
+### 语法（61 条）
+- [词形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-065dbb5130.html) — 词形是词语的书写形式，是书面语言的主要元素之一。词形的具体含义在不同语言中有很大的区别。例如：在英语中，词形变化指同一单词在不同语境下，由于人称、时态和语态差异而使用不同的形式；这
+- [生成文法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b89a145519.html) — 在理論語言學中，生成文法（英語：generative grammar）是一種嘗試接近句法學（英語：Syntax）的方式 。生成文法嘗試給出一套規則，其能正確的預測，在一個語言中，甚
+- [感叹词](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f352d849e8.html) — 感叹词是用于表达各种感情的词。它与后面句子的其余成分无语法联系。
+- [有生性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d60b30286b.html) — 有生性（英語：Animacy）是一種基於名詞所指稱對象的知覺度和是否有生命等而來的、與語義和語法相關的範疇。有生性對一個語言的語法可產生影響，諸如代詞選擇、格位標記、語序或哪些動詞
+- [語言癌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adccff1de8.html) — 語言癌，台湾称语言癌，指在口語或書面表達上普遍存在用法不當的現象，例如話語中的冗言贅字過多、言語邏輯不通順、詞不達意、歐化中文等，和語病的差異在於語癌不一定不合語法規則，相反可能解
+- [及物型配列](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0fa6cfa19.html) — 及物型配列（Transitive alignment），又稱施受格配列、双重斜格配列、及物动词句中和型配列:32，是一类配列方式，即在句法或形态上，将、及物动词的施事论元和受事论元
+- [形式文法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-154e7c535b.html) — 在形式语言理论中，文法（formal grammar)是形式语言中字符串的一套产生式规则（production rule）。这些规则描述了如何用语言的字母表生成符合句法(synta
+- [同音词](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c55bae3014.html) — 同音词（Homophone），又称同音异义词，是指语言中读音相同，但是意义不同的词汇。這些詞可能寫法相同，以中文而言，例如「杜鵑」一詞，可以指杜鵑鳥，也可以指杜鵑花；也可能寫法不同
+- [语法手段](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb0317bcd7.html) — 语法手段是对具有共同特点的语法形式的概括。各种语言的语法形式虽然各种各样，但是归纳成语法手段则主要有词序、虚词、附加法、内部屈折、重叠、异根法、重音、语调几种。
+- [体 (语法)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c32dfa223.html) — 体又稱體貌、動貌詞，是一種語法范畴，表示事件的內部時間結構，例如关于该动作的开始、持续、完成或重复等方面的情况，但不涉及该动作发生的时间。
+- [语气](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b77a235027.html) — 语气或語式（英語：grammatical mood；modus），是指通过一定的语法形式说明动作或过程的进行方式。透過在語法上使用不同語氣，说话者可以傳達各種对行为或动作的态度，例
+- [语态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-175e043249.html) — 语态（拉丁语：vox，英語：voice）是在语法学中描述句子中动词和参与此动作之主语之间关系的一个术语。当主语是动作的发起者（或之一）时，称为主动语态；如果主语为动作之承受者，称为
+- [双数 (语言学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fe3209850.html) — 双数，在语言学中是指在某些语言中存在的除了单数和众数（复数）之外的语法，是“数”概念的一員。在一些语言中，双数形式精确地指两个人或物，只有指代多于两个事物时才使用众数（复数）。通常
+- [屈折变化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6bdfb5bde1.html) — 语言学的形态學中，屈折變化（又译作形态变化、詞形變化）（Inflection or inflexion）指單詞（或詞根）的變化，以導致語法功能、语法范畴发生改變。印歐語屈折變化又可
+- [複數 (語言學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4aacc8bba4.html) — 複數，或稱眾數（英語：plural，可簡寫為pl），在语言学中是詞素的其中一種，常和单数相对，在没有双数概念的语言中用於標示多於一個的物件，在有双数概念的语言中则表示多于两个的名词
+- [單數 (語言學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ece25d60a.html) — 單數，在语言学中是名詞的其中一種形式，用於標示物件數目為單一，而非零或者多於一。在語言學的語素上，單數的相反詞為眾數（复数），意思是指物件的數目多於一。在有些语言中亦有双数的概念，
+- [变格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22432029f9.html) — 变格（declension）在语言学上是指名词、代词、冠词、形容词在句子中为了实现特定的语法功能而产生的词形变化。动词的这种屈折变化一般被称作变位。
+- [語域](https://feng20100326.github.io/obscure-knowledge/entries/wiki-336d2bc07b.html) — 语域（Register）是在特定语言使用的场合或领域所使用的语言变体风格。根据英国语言学家韩礼德（M. A. K. Halliday）的定义，语域是可以按照用途区分的语言变体。
+- [James while John had had had had had had had had had had had a better effect on the teacher](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a3e01c6be.html) — “James while John had had had had had had had had had had had a better effect on the teach
+- [格语法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-733f2655a5.html) — 格语法（case grammar）是美国语言学家查尔斯·菲尔墨（Charles J. Fillmore）于1960年代末对转换语法进行修正而提出的一种语法分析理论。
+- [多重一致](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b17fbffaca.html) — 在語言學上，多重一致(polypersonal agreement或polypersonalism)是一種動詞有多種一致詞素，與不只一個論元的人稱等保持一致的一種現象。多重一致是一
+- [部份作格性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-323b426bbf.html) — 部份作格性(Split ergativity)或
+- [受詞異相標記](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb349ed2c0.html) — 受詞異相標記（Differential object marking，簡稱DOM）是一個存在於多於300個語言的現象；在有受詞異相標記現象的語言中，直接受詞往往根據其含意而分割成兩
+- [賓格獨立結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7612d82c7a.html) — 賓格獨立結構（accusative absolute）是在一些語言中所發現的一種语法結構，即是在宾格中所發現的語詞獨立結構（absolute construction）。
+- [偶然空缺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b433c9b564.html) — 偶然空缺（英語：accidental gap、lacuna、hole in the pattern）在語言學為一單詞或其它詞句形式在某種語言不存在，但是該語言的语法規則能允許此種現
+- [肯定句](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f958a2fefd.html) — 肯定句(Affirmative sentence)，是文法中，表達肯定的句子。而句裡帶有"是"，代表含意為"真"，或相關表達肯定意思的詞語，必定為肯定句。在中文裡，雙重否定句即肯定
+- [時-方法-地](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56b752de6f.html) — 在语言类型学中，時-方法-地是一般状语的顺序。例如，应以"昨天"（时间）、"车"（方法）、"到店铺"（地方）的顺序排列。日语、荷兰语和德语都属于这个类别。
+- [语义角色标注](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77d108017d.html) — 在自然語言處理中，语义角色标注 (英語：Semantic Role Labeling，SRL) 是一种浅层的语义分析技术，由标注句子中某些短语为给定谓词的论元 (语义角色) ，如施
+- [词汇意义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a94f1fb693.html) — 詞的詞彙意義是指人們對事物現象的反映以及由此帶來的人們對現實現象的主觀評價。
+- [中立型配列](https://feng20100326.github.io/obscure-knowledge/entries/wiki-042a9c1976.html) — 中立型配列，又称直接格配列（Direct alignment）:32，是一类配列方式，即在句法或形态上，同等对待及物动词的施事论元、受事论元以及不及物动词的单一变元（S=A=P）。
+- [论元](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e90134e5e5.html) — 论元（argument）也称行动元（actant）、项，不及物动词主语也称变元，在句法学上指句子当中具有指称功能、强制补充谓语语义的名词性成分。这些谓语往往指的是动词（V）及其助动
+- [语法单位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40f460ebc5.html) — 语法单位，是语法分析中描述任意音义结合体规模大小的单位，每一级语法单位在语法分析上的表现都有所不同。
+- [有界性 (语法)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20241a93c5.html) — 语法中，有界性是一种语义特征，与词项指称功能界限的理解有关。基本地，对于一般词项，能区分其所指的时空范围则是“有界”的，而允许流动、不定的解释的所指则是“无界”的。这个区分主要依赖
+- [領屬可易主性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bcd1b5a52.html) — 領屬可易主性（英語：alienability），又稱領屬可變讓性，是指在一些語言中將領屬關係區分成不可易主(inalienable)和可易主(alienable)兩類的現象。一般來
+- [限定词](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1422c99aab.html) — 限定词（determiner）是与名词或名词短语一起使用的单词、短语或词缀，用于指示名词或名词短语是特定的（definitive）或是不定的（indefinite）、近的或远的、归
+- [独立结构](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7578cb5c6f.html) — 在语言学中，独立结构（英語：absolute construction）是一种与其他词或句子成分的与正常或惯常句法关系无关的语法结构。它可以是从属子句形式的非限定小句，修饰一个整句
+- [能产性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d9ac65755.html) — 能产性（英語：productivity），又译生产率、生产性，是指语言的使用者通过特定的语法过程或语法规则创造新的语言形式的能力。
+- [分支 (语言学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d73b30f8e.html) — 在语言学中，分支指的是代表句子结构的分析树的形状。假设语言是从左到右书写，向下和向右生长的分析树是右分支，向下和向左生长的分析树是左分支。分支的方向反映了短语中心词的位置，因此，对
+- [语法范畴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e7b30182c.html) — 语法范畴（Grammatical category），也称语法特征（Grammatical feature），是指通过句法或形态上的特征对各种语法意义的归类。
+- [数 (语法)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-42067238c6.html) — 有的語言中，名词、代词、形容词、动词有数的範疇。大部分區分數的語言中，一般只有單數和複數，而一些語言中亦有雙數（例如阿拉伯語和古希臘語等）、三數（例如多羅馬科語）、微數（Pauca
+- [时态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49e9d808f6.html) — 在語法中，时或时态（拉丁語：tempus，英語：tense）是一种表示時間關係的语法范畴，經常透過動詞的詞形變化來表現。
+- [同义词](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9306a958c.html) — 同义词（synonym）或 近义词，或者更学术性的称呼 同义异形，是世界上各种语言都存在的一种现象。它指的是表达的意义“相同”或“相近”，但是表达形式不同的词汇。例如：「厕所」和“
+- [强调结构](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c900e571c5.html) — 强调结构（emphatic structure）是一種句子結構。在句子中，为了突出某些成分以加强语气，增强情感色彩或加强对比，就需要用強調結構。
+- [主語](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4eafb6734.html) — 主语（拉丁語：subjectum，也稱主詞。英語：subject）是一种句法成分，由名词、名词短语或代词充当。在英语和法语当中，主语决定谓语动词的形态，即与谓语动词达成语法一致。
+- [段落](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d482086f65.html) — 段落（英語: paragraph）簡稱段，是文章中最基本的单位。
+- [反义词](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f578eb9c10.html) — 反义词或相反词是语言学上的现象，指的是某多对字或单词具有相反意义或定义，如“有”和“无”、“爱”和“恨”、“冷”和“热”都是反义词。
+- [描寫文](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8e942b1b9.html) — 描寫文（英語：description / descriptive writing）是指描寫物件或人物的文章。多數是把一件事物或人深度描寫。描寫或描述是指通过语言生动再现某一场所、物
+- [贅語](https://feng20100326.github.io/obscure-knowledge/entries/wiki-441e35b3e2.html) — 贅語，或称贅字、贅詞、贅言、冗詞、冗語等（英語：Pleonasm）可視為話語中的表現方式，是種语病，即過多不必要的話，或是重複同樣意思的字詞。
+- [双重否定句](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12ff0f637d.html) — 是在同一句中用两个相互配合的否定詞来表达含义的现象。双重否定句可用于表达否定或肯定两种相反的含义。例子：不會不，即是「絕對會」；不得不，即是「必須」。
+- [生成语言学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e4d174735.html) — 生成语言学是语言学中关于生成语法的一种学说。对不同的人来说，“生成语法”可能表示不同的意思，涉及有不同的范围，意思也可能重叠。
+
 ### 症狀（55 条）
 - [暈厥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a596e3d013.html) — 晕厥（syncope）也作昏厥，俗称昏倒（fainting），中醫稱厥证，是速发、暫時且自限（可自行恢復）的意識及肌張力喪失，其发生机制在於全脑短時間內血流灌注不足，多发生于直立性
 - [心電靜止](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67bb3af2d4.html) — 心电静止（asystole）或称心脏停搏、無心律，是心室肌没有能测到的心电活动（cardiac flatline），因此心室处于完全静止状态，并丧失收缩舒张功能；而心房或可有电活动
@@ -597,6 +753,58 @@
 - [風鳴器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-42e78ff46a.html) — 風鳴器（英語：Wind Machine）是一款特殊的敲擊樂器，最先用於戲劇內以表達強風的聲音，後來開始用於劇場音樂內，二十世紀時開始放進古典音樂的曲目內，德國作曲家理察·史特勞斯的
 - [椰鈴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adf64662ee.html) — 椰鈴（約魯巴語：Ṣẹ̀kẹ̀rẹ̀、英語：Schkere）是一種敲擊樂器，屬於體鳴樂器，又可稱為「串珠葫蘆」或音譯「舒卡奈」，於西非及拉丁美洲都十分流行。
 
+### 生物化学（50 条）
+- [代谢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d597683d3.html) — 代謝（英語：metabolism）又稱新陳代謝、代谢反应，是生物体维持生命的化学反应总称。这些反应使得生物体能够生长、繁殖、保持它们的结构以及对环境作出反应。参与生物化学反应的物质
+- [环境化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5b3a404c4f.html) — 环境化学是研究化学物质在环境中迁移、转化、降解规律，研究化学物质在环境中的作用的学科。它不应与绿色化学，即探求如何减少潜在的污染源头的学科搞混。它可以定义为研究源头、反应、物质运动
+- [辅酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bca661770.html) — 辅酶（英語：coenzyme）是指酶的一种辅因子，为酶催化活性所需（但非绝对必需），且与酶蛋白结合松散的小分子量非蛋白复合有机分子。辅酶本身不是酶的组分，也无催化作用，但在酶促反应
+- [糖异生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e058830d2c.html) — 糖質新生（英語：Gluconeogenesis）又稱糖質新生作用、糖原異生作用，指的是非碳水化合物（乳酸、丙酮酸、甘油、生糖氨基酸等）转变为葡萄糖的过程，所以又称为葡萄糖新生。糖异
+- [醣基化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-93333ac158.html) — 醣基化（英語：Glycosylation）是在酶的控制下，蛋白質或脂質附加上糖類的過程。此過程為四種共轉譯（co-translational）與後轉譯修飾的一種形式，發生於高基氏體
+- [酰基](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d2677babe.html) — 酰（xiān）基（英語：acyl group）是無機或有機含氧酸分子中除去一或多組羥基團（-OH）後剩下的一價原子團所衍生的官能基。酰基的化学通式为 RC(＝O)－，包含一組雙鍵氧
+- [N,N'-二环己基碳二亚胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a074c36dc8.html) — N,N'-二環己基碳二亞胺（簡稱為DCC）是一個常用的脫水劑，化學式為C13H22N2，在多肽合成時尤其重要。
+- [生物有机化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78bdb11b74.html) — 生物有机化学是有机化学和生物化学的交叉领域，是将有机化学研究的理论和方法向生命科学渗透的学科，负责在分子水平上研究生物过程的化学本质，主要分析生物分子（如蛋白质、核酸）的结构、性质
+- [生物有機金屬化學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ebb553e173.html) — 生物有機金屬化學是對含有與金屬或類金屬直接鍵合的碳的生物活性分子的研究。 長期以來，人們一直認為主金屬的和過渡金屬的中心的重要性對酶和其他生物分子的功能至關重要。 但是，只有一小部
+- [艾默生效应](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c94b551a7.html) — 艾默生效应（英語：Emerson effect），绿色植物在红光（波长660nm）和紅外線（波长>680nm）分别照射下，各有各自的光合作用效率。但植物在这二种光同时照射下，它们的
+- [AP位點](https://feng20100326.github.io/obscure-knowledge/entries/wiki-234c0e27e8.html) — 在生物化學和分子遺傳學之中，AP位點(缺嘌呤/缺嘧啶位點)，也被稱作是缺鹼基位點，通常位在由嘌呤或是嘧啶組成的DNA之內(也有極小機率出現在双链RNA之內)，不是自發的話就是由DN
+- [浓度梯度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-870ab29c39.html) — 浓度梯度（又称浓度降度）是指某一化学物质在空间不同位置存在浓度差异的现象。若空间中位置x1与x2处的物质浓度分别为c1与c2且两者不相等，即表明两点间存在浓度梯度。
+- [人工合成結晶牛胰島素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8f7928f93.html) — 人工合成結晶牛胰島素（synthetic crystalline bovine insulin）是一項中華人民共和國於1965年達成的科學成就。人工合成牛胰島素是世界上首個在體外全
+- [褐变](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f131792f59.html) — 褐变或食物褐变（英語：Food browning），是由于食物内部发生的化学反应而变成褐色的过程。 褐变过程是食品化学中发生的化学反应之一，是有关健康、营养和食品技术的一个有趣的研
+- [Β-葡聚糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8f4623d61.html) — β-葡聚糖是指由β-葡萄糖通过β-糖苷键聚合形成的聚糖，多数的β-葡聚糖分子内糖苷键类型均为β-1,3-糖苷键或β-1,6-糖苷键。β-葡聚糖最早发现于地衣中。一部分β-葡聚糖对人
+- [氣態信號分子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3c8b07ee1.html) — 氣態信號分子（Gaseous signaling molecules）是氣態的信號分子，是生物體、组织或细胞中，傳遞化學信號，引發生理或是生化反應的气体分子，可能是生物自然合成（內
+- [N,N'-二異丙基碳二亞胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ccbe6cc33.html) — N,N'-二異丙基碳二亞胺是一种用于肽合成的碳二亚胺。因為N,N'-二異丙基碳二亞胺在常溫常壓下作液体，它比常用的蜡状固体N, N′-二环己基碳二亚胺更容易处理。此外，N,N'-二
+- [能量稳态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0599ec0038.html) — 能量稳态（英文：Energy homeostasis）或能量平衡的稳态控制，在生物学中，是一个生物过程，涉及食物摄入（能量流入）和能量消耗（能量流出）的协调稳态调节。人脑，尤其是下
+- [RNA催化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cc07944c7.html) — RNA催化指的是某些RNA分子具有催化特定生化反应的能力。这类具有酶功能的RNA分子被称为核酶（ribozymes）。这一发现颠覆了早期认为只有蛋白质才能作为生物催化剂的传统观念，
+- [糖代謝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1a26b1afa.html) — 糖代谢是在生物體内將碳水化合物代谢形成、分解和相互转化的所有生化过程。
+- [放射合成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35bb3b05ef.html) — 放射合成（英語：Radiosynthesis）是一种理论上的过程，指生物体获取并利用电离辐射能量的代谢机制，类似于光合作用。
+- [药理学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9166661dc4.html) — 药理学（英語：Pharmacology），是研究药品与有機體（含病原体）相互作用及作用规律的学科。它既研究药品对生物的作用及作用机制，即药品效应动力学（Pharmacodynami
+- [三羧酸循环](https://feng20100326.github.io/obscure-knowledge/entries/wiki-245c564001.html) — 三羧酸循環（英語：tricarboxylic acid cycle） 可簡稱為TCA循环（TCA cycle），亦作檸檬酸循環（citric acid cycle），是有氧呼吸的第
+- [生物无机化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-28571e8aff.html) — 生物无机化学是研究金屬在生物體內角色的學科，生物无机化学研究像金属蛋白及金属酶等天然的生物分子，金属与生物分子的相互作用，如金属离子通道，也研究在醫藥（金属药物）及毒物學中，金屬（
+- [种子扩大培养](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a1389d7b2.html) — 种子扩大培养简称种子扩培是发酵工程的一个组成部分，其实指将保存在砂土管、冷冻干燥管中处休眠状态的生产菌种接入试管斜面活化后，再经过扁瓶或摇瓶及种子罐逐级扩大培养,最终获得一定数量和
+- [蛋白质脂类相互作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b459be440d.html) — 蛋白质与脂类相互作用是指膜蛋白和脂类的相互的物理状态的影响。
+- [高斯网络模型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6c02eebca.html) — 高斯网络模型是将生物大分子描述成一种伸缩性的弹簧网络来进行研究，理解，或描述大范围内动力学的力学特性。
+- [嘌呤核苷酸循环](https://feng20100326.github.io/obscure-knowledge/entries/wiki-00daebed7f.html) — 嘌呤核苷酸循环（英語：Purine Nucleotide Cycle）是一种自天冬氨酸形成延胡索酸的代谢途径以增加三羧酸循环中间产物的量，或是作为联合脱氨的方法之一加快氨基酸脱去氨
+- [糖原生成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c30b829f1.html) — 糖原生成（英語：Glycogenesis）是指生物体中糖原合成的过程，其中葡萄糖分子被添加到糖原链上以用于储存。在肝脏进行完科里循环后的休息时期，此过程被启动起来；胰岛素也可以启动
+- [磷酸盐缓冲生理盐水](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee6c721ff4.html) — 磷酸盐缓冲生理盐水（英語：Phosphate buffered saline，简称为PBS）是生物学研究中常用的缓冲液。这是一种以水为溶剂的含磷酸钠的盐溶液，在某些配方中还加入了氯
+- [Percoll层析液](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d3b1af137.html) — Percoll层析液是生物化学中一种非常高效的层析方法，该方法由Pertoft研究并制定。结合离心技术，可用于离析细胞、细胞器或病毒等。Percoll层析液的主要成分为经过聚乙烯吡
+- [糖生物学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca27d18cda.html) — 糖生物学（英語：Glycobiology），在最狭义的意义上是对自然界广泛分布的糖类（醣链或聚糖）的结构，生物合成和生物学的研究。糖或糖类是所有生物的重要组成部分，在各种医学，生物
+- [血浆蛋白结合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aca89148a6.html) — 大多数药物可以与血浆中的蛋白质(如人血清白蛋白、脂蛋白、糖蛋白和α, β, γ 球蛋白)发生不同程度的结合。弱酸性药物主要与白蛋白结合，弱碱性药物除了与白蛋白结合外，还常与脂蛋白、
+- [RNA複製酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67637d8603.html) — RNA複製酶（英語：RNA replicase）或名RNA依賴性RNA聚合酶（RNA-dependent RNA polymerase，缩写：RdRp或RdRP)，是一類能以RNA
+- [酸性磷酸酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-390505c22f.html) — 酸性磷酸酶（英語：Acid phosphatase，EC 3.1.3.2）是一类磷酸酶（将磷酸基团从有机分子上水解下来的酶），且可进一步归类为磷酸单酯水解酶。酸性磷酸酶储存于溶酶体
+- [假結結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5e5719241.html) — 假結結構（pseudoknot）是一类RNA三级结构。假结结构包含至少两个茎环结构。其中，一个茎环结构的茎的一半插入了另一个茎环结构的茎结构中。假结结构最初于1982年在蕪青花葉病
+- [內環結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86b63ddf6b.html) — 內環結構（Internal loop）是一種RNA的高級結構，是RNA雙鏈中兩條鏈上對位的核苷酸殘基的鹼基無法配對產生的膨起環。內環分爲對稱和不對稱兩種。其中，對稱的內環是兩條鏈上
+- [Β-羟基-β-甲基丁酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b44e260f0.html) — β-羥基-β-甲基丁酸（英語：β-Hydroxy β-methylbutyric acid，HMB）其共轭碱为β-β-羥基-β-甲基丁酸（β-hydroxy β-methylbut
+- [保守性替换](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3892d405eb.html) — 保守性替换（英語：Conservative Replacement或Conservative Substitution），或称保守性突变（英語：conservative mutat
+- [超敏性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8f84a07f9.html) — 超敏性（ultrasensitivity）在分子生物学中是指某一体系对刺激的敏感性高，能产生强于米氏动力学理论值的反应。具有超敏性的反应体系在刺激强度低时反应强度也低，但刺激强度超
+- [小分子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73312ec856.html) — 小分子（英語：small molecule）是一个有机化学概念。一般将分子量小于900道尔顿的有机化合物分子称为小分子。小分子的直径以纳米计。目前大部分药物都是小分子类药物，蛋白质
+- [澱粉分解過程](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a684e86523.html) — 澱粉分解過程（Amylolytic process、amylolysis）是通過酸或酶（例如澱粉酶）的作用，將澱粉轉化為糖的過程。澱粉分解過程用於從穀物中釀造酒精。由於穀物中含有澱
+- [鏈切斷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b17a08bf2b.html) — 鏈切斷（Chain scission）是一個高分子化學的術語，用於描述聚合物主鏈的降解。它通常是由熱應力或致電離輻射（例如可見光、紫外線或伽馬射線）引起的，並且通常涉及到氧氣。如果
+- [钙循环](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2149b2f748.html) — 钙循环是指钙在溶解相和固体相之间的转移。岩石、生物和土壤會不断地向水体中释放钙离子。  钙离子在水环境中被消耗，因为它们会与水体反应生成不溶性產物，例如碳酸鈣和硅酸钙。 这些不溶性
+- [连接蛋白](https://feng20100326.github.io/obscure-knowledge/entries/wiki-988fb595a7.html) — 连接蛋白（英語：connexin，Cx）。在脊椎动物，由连接蛋白组成的间隙连接通道（Gap Junction channel）介导相邻细胞之间离子、小分子营养物质交换及信号分子传播
+- [G蛋白偶联受体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54eca2e7ca.html) — G蛋白偶联受体（G protein-coupled receptor，GPCRs），是一大类膜蛋白受体的统称。
+- [植物化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd95735eca.html) — 植物化学（英語：phytochemistry）严格地来说是对植物化学成分的研究。这些化合物取自植物。在更狭义的层面上，这个术语常被用于描述存在于植物中的大量的多种次级代谢化合物(次
+- [CHON](https://feng20100326.github.io/obscure-knowledge/entries/wiki-377eaacac9.html) — CHON是指構成地球上生命體的四種主要化學元素，包括碳（C）、氫（H）、氧（O）和氮（N）。生物學家和相關領域的科學家很多時候都會以這四種元素的化學符號將它們合稱做「CHON」。在
+- [脂滴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5db3966af.html) — 脂滴（英语：Lipid droplets、Lipid bodies或Adiposomes），是富含脂质的细胞器，可调节中性脂质的储存和水解，主要存在于脂肪组织中。它们还充当胆固醇和
+- [分子探针](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cbdbb7d658.html) — 分子探针（英语：Molecular probe）是分子生物学或化学中用于研究其他分子或结构的性质的一组原子或分子。如果所用分子探针的某些可测量特性在与分析物相互作用时发生变化（例如
+
 ### 三国演义登场人物（48 条）
 - [張肅 (東漢)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8e5bbdc11.html) — 張肅，或字君矫。東漢三國時期蜀郡成都人，容貌甚偉，為人有威嚴。是張松的兄長，益州別駕從事，曾奉命出使結交曹操，被闢為丞相府椽，拜廣漢太守。後來他發現弟弟張松暗中聯絡劉備，密謀出賣劉
 - [楊鋒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02249e7337.html) — 楊鋒，中国古典通俗历史小説《三国演義》登場的虚构人物。南蛮銀冶洞二十一洞洞主。
@@ -694,53 +902,6 @@
 - [貝賽特氏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8e65eb3e4.html) — 貝賽特氏症（Behçet / Behçet's disease）又稱貝歇氏病、貝西氏症、贝赫切特综合征 (Behçet's syndrome)、貝賽特氏症候群、 白賽病 (Morb
 - [貝克型肌肉萎縮症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8846e69a4c.html) — 貝克型肌肉萎縮症是肌肉萎縮蛋白缺陷造成的疾病，患者可以製造肌肉萎縮蛋白，但功能不正常且無法百分之百有效工作。雖與杜興氏肌肉營養不良症有相同的基因缺陷，但表現型有所不同，此症患者病症
 
-### 症候群（45 条）
-- [持續性性興奮症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94962c0d29.html) — 持續性性興奮症候群（英語：Persistent genital arousal disorder，縮寫：PGAD），患者會在沒有任何外來性刺激或者存有性需要的情況下，持續而不由自主
-- [多器官功能障碍综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cb5753d03.html) — 多器官功能障碍综合征（multiple organ dysfunction syndrome，MODS）是机体遭受严重感染、创伤（包括烧伤、外科大手术）、失血、休克等急性损害24小
-- [不寧腿綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13afad63f4.html) — 不寧腿綜合症（restless legs syndrome, RLS）是一種神经系统感觉运动障碍性疾病，其表现为夜间睡眠时或处于安静状态下，双下肢反复出现极度不适感，迫使病患反复不
-- [拉撒路综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b07cc85737.html) — 拉撒路综合症（Lazarus syndrome）是指在心肺复苏失败之后人体循环系统自发地恢复运作。自1982年以来，它已在医学文献中至少有了40-50次记载。又被称为拉撒路现象（L
-- [抗磷脂症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b687724e63.html) — 抗磷脂症候群（antiphospholipid syndrome，APS，APLS）又称抗磷脂抗體症候群（antiphospholipid antibody syndrome），是
-- [心脸皮肤综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3033776672.html) — 心脸皮肤综合征（英語：Cardiofaciocutaneous syndrome），簡稱CFC症候群，是一種遺傳病，其會導致心臟及皮膚出現問題，如肺動脈狹窄、瓣膜發育不良、心室中膈
-- [云南猝死综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb5d51ac15.html) — 云南猝死综合征（英語：Yunnan sudden death syndrome）是发生于中国云南省的一种长期不明原因的猝死疾病。该病大多发生于盛夏雨季（六至八月），发病地区则多位于
-- [上气道咳嗽综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e5f503aa1.html) — 上气道咳嗽综合征（英語：upper airway cough syndrome），旧称鼻后滴漏综合征（英語：post-nasal drip syndrome），俗称鼻涕倒流，是由于
-- [反芻症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af583453f6.html) — 反芻症候群，又稱為反芻障礙或反芻症，是一種慢性蠕動障礙，其特徵是在進食後，腹部周圍的肌肉因不自主的收縮，而導致大多數食物都會不費力的從體內逆流出來。與典型嘔吐不同，這種反芻過程並不
-- [前胸疼痛症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-247fe7289a.html) — 前胸疼痛症候群（Precordial catch syndrome，PCS）是一种前胸部剧烈刺痛的問題，但並不严重。症状常会隨呼吸而恶化，且只发生在一小块区域内。疼痛通常持续不到几
-- [兒童性虐待適應症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d33e14901.html) — 兒童性虐待適應症候群（英語：Child Sexual Abuse Accommodation Syndrome，CSAAS）是1983年，由罗兰·C·萨米特提出的症候群概念，用以描
-- [乾眼症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e890f50d6e.html) — 乾眼症（英語：Dry eye syndrome, DES），又名乾性角結膜炎（keratoconjunctivitis sicca, KCS），是一種眼睛乾澀的狀態。其他的症狀包括
-- [愛德華氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76e304661e.html) — 愛德華氏综合征（亦稱18-三體症）是一種遺傳疾病，是（所有或是部份）18號染色體中出現第三個染色體。身體許多部位都會受到影響。有愛德華氏症候群的嬰兒常會有宫内生长受限及先天性心臟病
-- [X染色體易裂症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66315318b6.html) — X染色體易裂症（Fragile X syndrome (FXS)），或譯X染色體脆折症、染色體易脆症、脆性X染色体综合征等，是一種可能造成智能障礙的病症。患病以男性為主，相較女性嚴
-- [急性呼吸窘迫症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2667d0e699.html) — 急性呼吸窘迫综合征（英語：Acute respiratory distress syndrome，ARDS），又称湿肺（wet lung）是由多种肺内因素（肺炎、误吸等）或肺外因素
-- [新生儿呼吸窘迫综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-399a767fa8.html) — 新生儿呼吸窘迫综合征（英語：Infant respiratory distress syndrome，IRDS、NRDS），之前稱為肺透明膜病（hyaline membrane d
-- [橫貫性脊髓炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30a22fc4b8.html) — 橫貫性脊髓炎（transverse myelitis，TM）或稱橫斷性脊髓炎，是脊髓的一种非特异性炎性病变。多发生在感染之后，炎症常累及几个脊髓节段的灰白质及其周围的脊膜，并以胸髓
-- [乳碱综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92a05527a7.html) — 乳鹼症候群（英語：milk-alkali syndrome，簡稱MAS，也稱為鈣鹼症候群 - 英語：calcium-alkali syndrome），是導致血液中鈣濃度升高（高血鈣
-- [短腸症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7dd4f02139.html) — 短腸症候群（簡稱SBS）是由於小腸較短，功能較弱所引起的吸收異常。主要症狀是腹瀉，其可導致脫水，營養不良和體重減輕。其他症狀可能包括腹脹，胃灼熱，感覺疲倦，乳糖不耐症和惡臭味的糞便
-- [X连锁淋巴细胞增生性疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-825f9afd91.html) — X连锁淋巴细胞增生性疾病（X-linked lymphoproliferative disease），又名邓肯病（Duncan's disease）或珀蒂洛综合征（Purtilo 
-- [XY性腺發育不全](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3fd341fee.html) — XY性腺发育不全（英語：XY gonadal dysgenesis），也称为斯威爾症候群（英語：Swyer syndrome），是第23對染色體為XY的人的一种性腺机能减退症。由於
-- [夜食症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8c7db9ded.html) — 夜食症（night eating syndrome，NES，台湾译夜食症候群）是一種進食障礙，某種程度上算是暴食症的併發症，特徵是進食的生理時鐘延後。與暴食症的差異在於，夜食症患者
-- [大麻劇吐症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0352c95a8e.html) — 大麻劇吐症（Cannabinoid hyperemesis syndrome，CHS）是一种因使用大麻而引起的反复恶心、呕吐和痉挛性腹痛。沖或泡個热水澡可能会暂时改善症状。并发症包
-- [抗抑鬱藥停藥症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab72c24441.html) — 抗抑鬱藥停藥症候群或戒断症候群（Antidepressant discontinuation syndrome 或 withdrawal syndrome），是指中断、减少或停止连
-- [斯德哥爾摩症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96a2563bef.html) — 斯德哥爾摩症候群（英語：Stockholm syndrome；瑞典語：Stockholmssyndromet）又稱為人質情結、人质综合症，是一種被提出過的心理學理論，是指被害者對於
-- [慢性疲勞症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef8d665c54.html) — 慢性疲勞症候群（chronic fatigue syndrome，CFS）又稱肌痛性腦脊髓炎（myalgic encephalomyelitis，ME），現合稱肌痛性脑脊髓炎/慢性
-- [反刍综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27469443dd.html) — 反芻症候群或梅毒現像是一種移動性運動障礙，其特徵是由於腹部周圍肌肉的不自主收縮，大多數食物在進食後會毫不費力地反流。 與典型嘔吐一樣，不會出現與反流相關的乾嘔、噁心、胃灼熱、異味或
-- [埃勒斯-當洛二氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b8a1e7d06.html) — 埃勒斯-當洛斯症候群（英語：Ehlers-Danlos Syndrome，縮寫為 EDS），又稱皮膚彈力過度症（英語：Cutis hyperelastica）、鬆皮症、先天性結締組
-- [心律失常性猝死综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2f32a883e.html) — 心律失常性猝死综合征（sudden arrhythmic death syndrome，SADS）旧名突发性猝死综合征（sudden unexpected death syndro
-- [小腸細菌過度生長](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d55284692.html) — 小腸細菌過度生長（Small intestine bacterial overgrowth）簡稱SIBO，是小肠內細菌過度生長的疾病。小肠和大腸不同，大腸內含有大量的細菌，而正常情
-- [無手足畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4db31a8f9e.html) — 無手足畸形（Acheiropodia/Acheiropody，ACHP），亦稱為Horn-Kolb綜合徵（Horn-Kolb Syndrome）是一種常染色體隱性遺傳病，目前已知會
-- [排卵痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34f4294ca0.html) — 排卵痛（Mittelschmerz，德語：[ˈmɪtl̩ʃmɛʁt͡s] ）是指因排卵而引起的疼痛。发生在月經前约 14 天，持续数分钟至 2 天。疼痛只影响下腹部單侧，可能是钝痛
-- [Cantrell五联症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74551263a3.html) — Cantrell五联症（英語：pentalogy of Cantrell, PC），又称Cantrell综合征（英語：Cantrell syndrome）、坎特雷尔综合症，是一种罕
-- [挤压综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a130a34f2.html) — 挤压综合征（crush syndrome），是指大范围的肌肉受到挤压伤害，因為組織的壞死，會由壞死的組織中釋出肌紅素（myoglobin）、蛋白、鉀等有毒物質進入血液循環系統，造成
-- [創傷後壓力症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d41a73295b.html) — 創傷後壓力症（英語：Post-traumatic stress disorder，PTSD）是指人在經歷過情感、戰爭、交通事故或任何嚴重事故等創傷事件後產生的精神障碍。其症狀包括出
-- [多囊卵巢綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1255aca25f.html) — 多囊性卵巢綜合症（英語：Polycystic ovary syndrome，簡稱PCOS），又稱斯-李二氏症（Stein-Leventhal syndrome），是女性因為雄性激素
-- [科芬-勞里症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f49dc9bc7.html) — 科芬－劳里症候群（Coffin–Lowry syndrome）是一種遺傳病，其會導致肌肉張力低下和關節過於鬆弛、亦有可能觀測到纖細的手指和顏面外觀異常，其通常見於重度或極重度智能障
-- [反应性关节炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-502757106c.html) — 反應性關節炎（英語：Reactive arthritis），历史上曾稱為萊特氏症候群（英語：Reiter's syndrome），是一種發炎性關節病變，是一種無菌性的關節炎。身體某
-- [胸廓出口症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e1a27a766.html) — 胸廓出口症候群（Thoracic outlet syndrome）簡稱TOS，是位於胸廓入口（下頸到腋窩的通道，臨床上會稱為「胸廓出口」）的神經血管束（包括臂神經叢、鎖骨下動脈或鎖
-- [膽囊切除術後症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21ab78c1d4.html) — 膽囊切除術後症候群（Postcholecystectomy syndrome）是描述在膽囊切除術之後出現的一系列腹部症狀。
-- [姿勢性心博過速症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af11ce3704.html) — 姿勢性心博過速症候群（ 英語：Postural orthostatic tachycardia syndrome，英語：POTS ）是指姿態由仰卧变成站立時，心率异常大幅增加的情況
-- [梨狀肌症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e700b13741.html) — 梨狀肌症候群（英語：Piriformis Syndrome）是梨状肌压迫到坐骨神经導致的疾病 。症状包括可能臀部和腿部疼痛和麻木 。通常在坐下或跑步时症状会恶化。
-- [46,XX男性症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9b02baf9d.html) — XX男性症候群（英語：XX male syndrome），也稱為德拉夏佩爾症候群（De la Chapelle syndrome），是一種罕見的間性狀況，指具有46,XX染色體核型
-- [胎便吸入症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8bb41c860.html) — 胎便吸入症候群（meconium aspiration syndrome，MAS ）又名新生儿胎便吸入症（neonatal aspiration of meconium），是指在分
-- [二尖瓣脫垂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb96fbff54.html) — 二尖瓣脫垂或僧帽瓣脫垂（英語：Mitral valve prolapse, MVP）是一種瓣膜性心臟病，特徵是異常增厚的二尖瓣瓣葉在收縮期向左心房突出。 它是瓣膜黏液狀變性的一種主
-
 ### 樂器小作品（44 条）
 - [口風琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d33f5365e.html) — 口風琴（英語：Melodica）是一種有鍵盤的吹奏樂器，在樂器分類上和口琴同一類，都屬於自由簧的吹奏樂器。口風琴上面有鍵盤，旁邊有吹嘴，可以在彈奏時吹氣，因此也可視為可吹奏的鍵盤樂
 - [指挥棒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15befeb75d.html) — 指挥棒是指挥家用于指定演出节奏的短小棍棒。一般来说，指挥棒由轻便的木头、玻璃钢或者碳纤维制成。棍棒的较粗的一端，常常覆有一层软胶，便于手持。
@@ -831,6 +992,51 @@
 - [本原過剩數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9c36558ae.html) — 本原過剩數（Primitive abundant number）也稱為本原豐數，為一數學用語，是指一個整數本身為過剩數，而其真因數（小於本身的因數）均為虧數。過剩數及完全數的倍數都
 - [邹赛尔数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13d95e7050.html) — 邹赛尔数（Zeisel number）是一種无平方数因数的数，而且至少有三個質因數可以用下式表示：
 - [可羅薩里過剩數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4951185b16.html) — 可羅薩里過剩數（Colossally superabundant number，有時會簡稱CA）是指一正整數n，存在一正數ε，使得對於所有正整數m，下式恆成立：
+
+### 传染病（43 条）
+- [先天性德國麻疹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc14cef9b7.html) — 先天性风疹综合征（congenital rubella syndrome，台湾作先天性德国麻疹，CRS）是指怀孕期间感染風疹（德國麻疹）造成婴儿出現先天性障碍。典型症状包括听力减退
+- [法定傳染病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1640b5b739.html) — 法定傳染病指的是各政府在其傳染病防治法規內，條列出特定項目的傳染病發生時，醫師或醫療機構需向衛生主管機關報告，並依照法律的規定進行治療甚至隔離等措施。被列為法定傳染病者通常是具傳播
+- [基本传染数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a2fe5ac2f.html) — 基本传染数（英語：basic reproduction number、basic reproductive number、basic reproduction ratio、basi
+- [脑炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a9ac50e59d.html) — 腦炎（encephalitis）是腦部的炎症，常为急性，且最常由病毒感染造成。
+- [醫療照顧相關感染](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8bbebab76.html) — 醫療照顧相關感染（英語：health care–associated infection，缩写：HAI或HCAI），舊稱院內感染、醫院感染（nosocomial infection
+- [檢疫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f979005a3.html) — 檢疫是風險管理的一種措施。當人類、動物或植物，由一個地方進入另一個地方，為防帶有傳染病会被要求進行檢疫。
+- [丙型肝炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84bcd008d5.html) — 丙型肝炎（英語：Hepatitis C），台湾译作C型肝炎，常简称C肝，是一種由C型肝炎病毒引起的體液傳染性疾病，主要影響肝臟。初期的症狀輕微，甚至沒有症狀。偶爾會有發燒、小便黄赤
+- [職業安全健康](https://feng20100326.github.io/obscure-knowledge/entries/wiki-42a4e550f6.html) — 職業安全健康（英語：Occupational Safety and Health）又稱職安健，內容研究和關注職業崗位上的安全問題，是職業安全與職業健康合稱。
+- [黃菌毛症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b0d38bd06.html) — 黃菌毛症（trichomycosis axillaris）為常見的皮膚病，腋毛變白或變黃，易折斷，是細菌或真菌寄生在潮濕的腋毛，形成白或黃色的披蓋物，並且有一種怪異的味道。黃菌毛症
+- [牙齦膿腫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e82b36fbe6.html) — 牙齒膿腫（英文：dentoalveolar abscess）又稱為牙根膿腫、或牙槽膿腫，是指與牙齒相關的膿包。最常見的牙齒膿腫類型為牙根尖周圍膿腫（periapical absce
+- [吸入性肺炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9742ed360.html) — 吸入性肺炎是一种肺部感染，这是由于胃或口腔进入肺部的物质相对较多引起的，症状通常包括相对较快发作的发热和咳嗽，并发症可能包括肺脓肿。其中一些病例为化学性肺炎亚型，由酸性且无感染性的
+- [水媒傳染病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-295519045a.html) — 水媒傳染病為直接或間接接觸到水源，可能是食入或是洗澡或休閒用水的皮膚接觸引发的疾病，大多數水媒傳染病的主要特徵是腹瀉，進而可能造成脫水與死亡。更廣義的水媒傳染病可涵蓋與水資源短缺有
+- [牛痘病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22091caa41.html) — 牛痘病（英語：cowpox）是发生在牛身上的一种传染病，症状通常是在母牛的乳房部位出现局部溃疡。牛痘由牛痘病毒引發，而該病毒是天花病毒的近親。如果挤奶工的皮肤上有伤口，該病會透過與
+- [乙型肝炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2520fefdea.html) — 乙型肝炎（拉丁語：hepatitis B），台湾译作B型肝炎，常简称B肝，是由B型肝炎病毒感染後，引起的肝臟急性或慢性發炎之疾病。感染B型肝炎病毒的潛伏期，可從30天至180天不等
+- [诺如病毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-984dc23e0e.html) — 诺如病毒（英語：norovirus，縮寫：NV）又稱诺罗病毒、诺瓦克病毒，或称学名诺沃克病毒（Norwalk virus），是一種易于冬季引起非细菌性急性胃肠炎的病毒。
+- [感染](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55cc77a8bb.html) — 感染（英語：infection）指的是疾病的病原體侵入生物的組織後，開始繁殖，以及宿主的組織對這些病原體及病原體產生毒素的反應。感染性疾病（infectious disease）是
+- [併發症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-abb0685d29.html) — 併發症（medical complication，complication）是指由一种疾病、操作或治疗所引起的另一种新的不良临床状况。并发症可能对疾病的预后或结果产生不利影响。并发
+- [全球化與疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7cff641594.html) — 全球化，即信息、货物、资本和人员跨越政治和地理边界的流动，使传染病在世界范围内迅速传播，同时也使饥饿和贫困等因素得到缓解，这些因素是全球健康的关键决定因素。历史上，疾病在广泛地理范
+- [机会性感染](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8e191e50e.html) — 机会性感染（opportunistic infection）又名伺机性感染，是指一些致病力较弱的病原体（机会性病原体），在机体免疫功能正常时不能致病，但当免疫功能降低时（如免疫功能
+- [链球菌性咽炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-701bcfc625.html) — 鏈球菌性咽炎（streptococcal pharyngitis、strep throat）是一種喉部後方含扁桃腺感染化脓性链球菌的疾病，是咽炎中的一種，常見症狀有發燒、喉嚨痛、扁
+- [熱帶肉芽腫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ab95320f5.html) — 熱帶肉芽腫（Yaws）也稱為雅司病，是發生在皮膚、骨骼及關節的熱帶感染病，病原是螺旋體門的細菌雅司螺旋體。熱帶肉芽腫一開始會在皮膚產生圓形的硬肿，直徑約二至五公分，之後會破皮，變成
+- [旅行者腹瀉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bc0a149d1.html) — 旅行者腹瀉（traveler's diarrhea，簡稱TD）是一種腸胃道感染疾病。旅行者腹瀉的定義是指在旅途之中，持續排出未成形糞便的狀態。常常伴隨著腹部痙攣性的疼痛、噁心、發燒
+- [感染性動脈瘤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3fa536a8ca.html) — 感染性動脈瘤（infected aneurysm），也稱為真菌性動脈瘤（mycotic aneurysm）或細菌性動脈炎（microbial），是因為細菌感染，在動脈壁產生的動脈瘤
+- [咽炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a9f59ce9f.html) — 咽炎（英語：Pharyngitis）是指人類喉部深處，即俗稱咽（咽喉后部）出现的炎症。通常会导致咽喉痛、 发热。其他病徵可能包括流鼻水还可能有流鼻涕、咳嗽、头痛、声音沙哑、呕吐和腹
+- [椎間盤炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91915c6032.html) — 椎間盤炎（英語：discitis或英語：diskitis）泛指發生在椎間盤的感染，在所有年齡層皆可能發病。在成人，可能造成嚴重後果，如敗血症或脊椎硬腦膜外膿腫，但也可能不藥而癒，特
+- [隔離 (醫療)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06b6433155.html) — 隔离（英語：isolation）是指为了达到感染控制的目的，即为了预防感染性疾病由患者身上传播给其他患者、医护人员、访客，或是从其他人传染给病患（逆向隔离），而采取的将患者完全隔绝
+- [日本感染症学会](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f49d5776f9.html) — 一般社團法人日本感染症学会（日語：一般社団法人日本感染症学会／～にほんかんせんしょうがっかい，The Japanese Association for Infectious Dis
+- [日本環境感染學會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46fffd1f41.html) — 一般社團法人日本環境感染学会（日語：一般社団法人日本環境感染学会／～にほんかんきょうかんせんがっかい）是日本在傳染病，特別是医療現場等環境的感染控制方面的大規模及中心性学術機構。除
+- [結合型疫苗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2b00e7be5.html) — 結合型疫苗是一種將弱抗原以強抗原作為載體結合製成的疫苗。混合兩者的目的是使免疫系統對弱抗原產生更強的反應。
+- [新生儿感染](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f60ae0ad32.html) — 新生儿感染（英语：Neonatal infections）是指新生儿在产前发育过程中或出生后的最初4周内获得的感染。新生儿感染可能通过垂直传播（母婴传播）、分娩时在产道中或出生后感
+- [妨害传染病防治罪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d85d84d33e.html) — 妨害传染病防治罪是《中华人民共和国刑法》第三百三十条所规定的罪名。该罪名是指违反传染病防治法规定，造成甲类传染病以及依法确定采取甲类传染病预防、控制措施的传染病传播或者有传播严重危
+- [妨害国境卫生检疫罪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0906b1e05.html) — 妨害国境卫生检疫罪是《中华人民共和国刑法》第三百三十二条所规定的罪名。该罪名是指违反国境卫生检疫规定，引起检疫传染病传播或者有传播严重危险的行为。
+- [疾病细菌说](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e9ac86c5f.html) — 疾病细菌说、细菌致病理论或病原体致病说（英語：Germ theory of disease），是目前公认与许多疾病有关的科学理论。该理论认为，被称为病原体（如细菌、原生生物、真菌、
+- [疫苗可預防的疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d999debf2.html) — 疫苗可預防（的）疾病（英語：vaccine preventable disease）是指已有有效疫苗以預防的傳染病。凡某人感染該類疾病並因此死亡，則歸為疫苗可預防（的）死亡（vac
+- [李斯特菌症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb4cb30bb7.html) — 李斯特菌症（英語：listeriosis）是一种细菌感染引發的病症，通常会出現腹泻、发烧和肌肉疼痛等症狀。并发症可能包括败血症、脑膜炎或脑炎。接触病菌后，可能需要长达4周的时间才会
+- [痘苗病毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9241eadaf.html) — 痘苗病毒（vaccinia virus；VACV、VV），是一种正痘病毒，用于天花疫苗的制造。世界卫生组织在1958–1977年间，通过推广这一病毒制成的疫苗，成功消灭了天花。19
+- [弯杆菌病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff3b5ca82b.html) — 弯杆菌病（campylobacteriosis，又称弯曲杆菌病）是由弯曲菌属（Campylobacter）细菌引起的一类人畜共患病，主要表现为急性肠炎、腹泻、发热与腹痛，亦可在猪、
+- [传染](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e5c301906.html) — 传染（contagion），在医学定义中，是一种特殊类型的感染 ，特指病原体从有病的生物体传到其他健康的生物体。术语“感染”的定义则较广泛，其可造成传染病和非传染性感染病；因为感染
+- [尿道炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a1db5e007.html) — 尿道炎（英語：urethritis）指尿道發炎，屬於泌尿道感染之一種。最常見的症狀是疼痛或排尿困難（dysuria）。
+- [抗链球菌溶血素O试验](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8408c382e.html) — 抗鏈球菌溶血素O試驗（Anti-streptolysin O），簡稱ASO试验，是一種毒素和抗毒素的中和试验，用於疑风湿热或急性肾小球肾炎患者。
+- [蚊子傳播的疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9601d00aa8.html) — 蚊子傳播的疾病包括各種以蚊子為主要傳播載體的疾病，包括有由病毒、寄生蟲或其他病原體引起的疾病。在各種以動物為傳播載體的疾病中，蚊子佔有相當大的比重，從動物傳動物、動物傳人及人傳人三
+- [新興傳染病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-efaa3f5afb.html) — 新興傳染病（英語：Emerging infectious disease，縮寫：EID）又称新发传染病，一般定義是近二十年以來，新出現在人類身上的傳染病，而該疾病的發生率除了有快速
+- [粪口路径](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31faeb3adf.html) — 粪口路径（也称为口腔-粪便路径或者口粪路径），是一种疾病传播途径。具体指的是，病原体由一个宿主的粪便中被引入另一个宿主的口腔中的传播方式。在一些发展中国家，粪口疾病传播的主要原因是
 
 ### 天文学史（42 条）
 - [历法改革](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57346ca2ac.html) — 曆法改革是一種對日曆系統的重大修正。這個詞有時適用於切換至不同的日曆，以取代現行的日曆。
@@ -1172,43 +1378,44 @@
 - [火矢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23e296f825.html) — 火矢，即古代的火箭，在近代以前最早是指在箭頭裝有縱火物的箭矢。在火藥發明後，將火藥綁於箭竿上用於推進箭矢與縱火的武器也稱作火箭。後者最早出現是中國的宋代。
 - [龍雀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-862cc36f01.html) — 龍雀，中國十六國時期的冷兵器，根據《晉書》記載，此為夏武烈帝赫連勃勃所造百練剛刀，為龍雀大環，號曰「大夏龍雀」，銘其背曰：「古之利器，吳、楚湛盧。大夏龍雀，名冠神都。可以懷遠，可以
 
-### 数论（36 条）
-- [二次互反律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bba40ed2c1.html) — 在数论中，特别是在同余理论里，二次互反律（Law of Quadratic Reciprocity）是一个用于判别二次剩余，即二次同余方程x2≡p(modq)之整数解的存在性的定律
-- [公因數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5630c2defe.html) — 在数学中，公因数显示着若干个整数之间的数论关系。如果一个数同时是几个数的约数，称这个数为它们的「公因数」；公约数中最大一个的称为最大公因数。
-- [巴塞尔问题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de612e651c.html) — 巴塞尔问题是一个著名的数论问题，这个问题首先由義大利數學家皮耶特罗·门戈利在1644年提出，瑞士數學家莱昂哈德·欧拉於1735年解决。由于这个问题难倒了以前许多的数学家，年仅28岁
-- [哥隆尺问题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f59b18e3e.html) — 哥隆尺問題（Golomb ruler），是如何在一把尺上劃分刻度，使所有刻度彼此之間的距離都不相同。刻度的數目稱為階，而兩個刻度間最長的距離為長度。對哥隆尺做平移或鏡像並不影響結果
-- [婚約數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b27184e80.html) — 婚約數（betrothed numbers），指兩個正整數中，彼此除了1和本身的其餘所有因數的和與另一方相等。婚約數又稱準親和數（quasi-amicable numbers）。
-- [亂數斐波那契數列](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5288ddd284.html) — 亂數斐波那契数列是一個類似斐波那契数列的數列，由以下的遞迴關係式所定義：
-- [公倍数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a3ddcc801.html) — 在数学中，公倍数，显示着若干个整数之间的数论关系。如果一个数同时是几个数的倍数，称这个数为它们的“公倍数”；公倍数中的最小正數称为最小公倍数。
-- [带余除法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5aa9828b22.html) — 欧几里得除法（英語：Euclidean division），也称为带余除法（英語：division with remainder），是数学中的一种基本算术计算方式。给定一个被除数a
-- [弃九数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-836dfe198b.html) — “弃九法”也叫做弃九验算法，利用这种方法可以验算加、减计算的结果是否错误。把一个数的各位数字相加，直到和是一个一位数（和是9，要减去9得0），这个数就叫做原来数的弃九数。
-- [循环数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8378252a2.html) — 循环数（英語：cyclic number），是一类特殊的整数，其包含的各个数字的循环排列恰为该数的连续倍数 ; 一個n位的循环数的性質是它乘以1至n都是各个数字的循环排列 , 乘以
-- [半周期比](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31d2d24ff4.html) — 半周期比τ是橢圓函數裡的比值，可以用以下方式表示
-- [吉爾布雷斯猜想](https://feng20100326.github.io/obscure-knowledge/entries/wiki-740a5d0038.html) — 在數論上，如果將所有質數寫出，然後計算出相鄰數的差，得出一個新的數列，又再計算新數列相鄰數的差，重複這個動作無限次：
-- [取整函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-29400f0339.html) — 在数学和计算机科学中，取整函数是一类将实数映射到相近的整数的函数。
-- [巴尼斯G函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37cf1c218b.html) — 巴尼斯G函数是超级阶乘函数在复数上的扩展。它与Γ函数、K函数以及格莱舍常数（Glaisher constant）有关。以数学家欧尼斯特·巴尼斯（Ernest William Bar
-- [数的韧性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce7574cb67.html) — 数的韧性是針對正整數的特性，是指此整數需連續進行幾次特定的處理才能到達不動點，數字不再變動。
-- [友誼數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-565ac70648.html) — 在數論中，友誼數是指二個正整數m和n滿足σ(m)/m = σ(n)/n的關係，其中σ(n)是因數函數，則稱它們是朋友，此二個整數互為友誼數。
-- [一般化的士數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37c541428c.html) — 在數學中,一般化的士數Taxicab(k, j, n) 定義為一最小的數，能夠用n種方法表示成j個自然數的k次方之和。 若 k = 3 且 j = 2, 是為的士數。
-- [卡羅爾質數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ca0c75f70.html) — 在數論中卡羅爾質數（Carol number）是可以用4n−2n+1−1或(2n−1)2−2表示的质数，其中 n≥1。這類形式的數字最早由克萊圖斯·埃馬紐埃爾（Cletus Emm
-- [六次方數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-746454c444.html) — 在算术和代数中，一个数字的六次方（六次方數）是指六個相同的數字相乘後得到的結果。六次方數也可以是某個數字的平方數以及立方數。
-- [戴德金和](https://feng20100326.github.io/obscure-knowledge/entries/wiki-da9bc7fe54.html) — 戴德金和（Dedekind sum）是德國數學家理查德·戴德金在跟戴德金η函數有關的工作中提出的。
-- [数字和](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2083a5658.html) — 一个整数的数字和，是將一數在特定記數系統中的每一個位數相加起来所得的和。例如，84001在十進制中的数字和是13，即8+4+0+0+1=13。
-- [冪數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3b195afb0.html) — 冪數（英語：powerful number）也稱為幂次数，是指一正整数n，其所有質因數的平方亦是n的因數，換言之，若存在一質因數p，則p2也是n的因數，冪數不可能是不尋常數。
-- [单位群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ec2b2bead.html) — 在环中，所有可逆元素叫环的单位，所有单位对乘法可构成一个乘法群，叫环的单位群。对环（域）来说，单位群所有元素，和环（域）的所有元素有多少相同，有多少不同，可由环的素理想，分式理想，
-- [斯托納姆數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d260f6dcbf.html) — 斯托納姆數（Stoneham numbers）是一種特別的實數，得名自數學家李查·斯托納姆（Richard G. Stoneham, 1920–1996）。對於互質且大於1的整數b
-- [數根](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e95aad21f4.html) — 在數學中，數根（又稱位數根或數字根Digital root）是自然數的一種性質，換句話說，每個自然數都有一個數根。
-- [欧几里得引理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b77abb0ac6.html) — 在数论中，欧几里得引理是在欧几里得《几何原本》第七卷的命题30中提出的定理。這個引理說明：
-- [正规数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89f0dba284.html) — 数学上，粗略来说，正规数（Normal Number）指，数字显示出随机分布，且每个数字出现机会均等的实数。「数字」指的是小数点前有限个数字（整数部份），以及小数点后无穷数字序列（
-- [整數分拆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-817103d042.html) — 一個正整數可以寫成一些正整數的和。在數論上，跟這些和式有關的問題稱為整數拆分、整數剖分、整數分割、分割數或切割數（英語：Integer partition）。其中最常見的問題就是給
-- [上半平面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ac3831870.html) — 上半平面（upper half-plane）H是一数学名詞，是指由虛部為正的复数組成的集合：
-- [最简分数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92eb2223d4.html) — 最簡分數，也稱既约分数或不可再約分數（英語：irreducible fraction），指的是分子與分母互質的分數。
-- [普羅海特-蘇-摩爾斯常數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-18d22761b0.html) — 普羅海特-蘇-摩爾斯常數（英語：Prouhet–Thue–Morse constant）是數學中的常數，符號為τ，得名自歐仁·普羅海特、阿克塞尔·图厄及马斯顿·莫尔斯，其二進制.0
-- [Abc猜想](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe05bfd9cf.html) — abc猜想（英語：abc conjecture）是一個未解決的數學猜想，最先由約瑟夫·奧斯特莱及大衛·馬瑟在1985年提出。abc猜想以三個互質正整數a, b, c描述，c是a及b
-- [最小公倍數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fde0f1bd55.html) — 最小公倍數（英語：least common multiple，lcm）是数论中的一个概念。若有一個數X，可以被另外兩個數A、B整除，且X同時大於或等于A和B，則X為A和B的公倍數。
-- [最大公因數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cdafa37a63.html) — 最大公因數（英語：highest common factor，hcf）也稱最大公約數（英語：greatest common divisor，gcd）是數學詞彙，指能够整除多個非零整
-- [欧拉函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a9fcbf0af.html) — 在數論中，對正整數n，歐拉函數φ(n)是小於等於n的正整數中與n互質的數的數目。此函數以其首名研究者歐拉命名，它又稱為φ函數（由高斯所命名）或是歐拉總計函數（totient fun
-- [歐德斯-史特勞斯猜想](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdbd8c2571.html) — 歐德斯-史特勞斯猜想（Erdős–Straus conjecture），簡稱歐德斯猜想，是由匈牙利犹太数学家保罗·埃尔德什與德裔美國數學家恩斯特·史特勞斯於1948年共同提出的數論
+### 罕見疾病（37 条）
+- [普卢默-文森综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e46ecdc7c.html) — 普卢默-文森综合征（Plummer-Vinson syndrome，PVS）又称佩特森-凯利综合征（Paterson-Kelly syndrome）（英），简称普-文综合征，旧称缺
+- [先天性遗传多毛症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40213547da.html) — 先天性遗传多毛症（hypertrichosis）是一种返祖现象，患者一般在出生后不久全身就长满了乌黑而坚硬的毛，有如傳說故事中的狼人，因此又稱狼人綜合症。患者身体其他状况与常人无异
+- [大疱性表皮鬆解症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b01f8e2422.html) — 大疱性表皮鬆解症（epidermolysis bullosa，EB）又稱表皮溶解水疱症，是一组皮肤和黏膜出现大疱（bulla）的遗传性结缔组织病。由角蛋白或胶原基因突变引起，导致蛋
+- [原发性CD4+淋巴细胞减少症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-797ad410ba.html) — 原发性 CD4+ 淋巴细胞减少症 (idiopathic CD4+ lymphocytopenia, ICL) 是一种极为罕见的综合徵。 发病时, 患者体内的 CD4+ T 淋巴细
+- [常染色体显性多囊肾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a43000527.html) — 常染色体显性多囊肾（Autosomal dominant polycystic kidney disease，ADPKD）又称为成人型多囊肾，是一种遗传性全身性疾病，主要影响肾脏，
+- [古巴斯捷氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07ec4814c1.html) — 古巴斯捷氏症候群（Goodpasture syndrome，GPS），又稱古德巴斯捷氏病（Goodpasture's disease）、肺出血腎炎症候群、抗腎小球基底膜抗體病（an
+- [Β-酮硫解酶缺乏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27558a14b6.html) — β-酮硫解酶缺乏症是一种罕见的常染色体隐性代謝疾病，全世界仅报告有50至60例。患者机体无法正确处理異亮氨酸或脂质分解产物，典型发作年龄为6个月至24个月。
+- [壞疽性膿皮症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbbb63918d.html) — 壞疽性膿皮症（英語：Pyoderma gangrenosum，縮寫成 PG）是一种皮膚病，通常先出现小肿块，再逐渐扩大为溃疡，面積隨後逐渐變大。溃疡边界清晰，常合併疼痛。虽然最常出
+- [泄殖腔外翻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee2d57bf51.html) — 泄殖腔外翻（ CE ）是一種嚴重的先天性缺陷，導致大部分腹部器官（如膀胱和肠道）外露。該缺陷通常會引起膀胱、生殖器官和肛門的分裂。它有時也被稱為 OEIS 綜合徵。
+- [剝脫性骨軟骨炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c26fb8c4b.html) — 剝脫性骨軟骨炎（英語：Osteochondritis dissecans，普遍縮寫為OCD或OD）是一種關節軟骨和下層的軟骨下骨中形成碎裂的關節疾病。剝脫性骨軟骨炎會造成受損關節的
+- [斑色鱼鳞癣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85201e4a01.html) — 斑色鱼鳞癣，又称为小丑鱼鳞癣（Harlequin-type ichthyosis ，在英文还有Harlequin ichthyosis、ichthyosis congenita、I
+- [先天性痛覺不敏感合併無汗症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-739dbf1524.html) — 先天性痛覺不敏感合併無汗症（congenital insensitivity to pain with anhidrosis，CIPA）又称先天性无痛无汗症、遗传性感觉和自主神经病
+- [C型尼曼匹克氏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45d32e17e4.html) — C型尼曼匹克氏症（Niemann–Pick disease, type C、NPC）是一種具有遺傳性和不可逆性的慢性惡化性腦脊髓交感神經疾病，然而可以被治療。C型尼曼匹克氏症的最低
+- [瀰漫性泛細支氣管炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95116153b4.html) — 弥漫性泛细支气管炎（英語：Diffuse panbronchiolitis，缩写：DPB）是一种病因尚未明确的进行性炎性肺部疾病，以细支气管为主要受累部位。当疾病累及整个肺部时称为
+- [三叉神經痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fe8d306b6.html) — 三叉神经痛（trigeminal neuralgia，TN，TGN）是局限于三叉神经的一个或两个分支区域内，以出现严重、阵发、短暂、单侧、电击样疼痛为特征的神经痛。三叉神经痛一般仅
+- [XMEN病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54f7a36ff0.html) — XMEN病是一種罕見遺傳性免疫疾病。英文病名簡寫XMEN，其全名為「X染色體性聯免疫缺乏合併鎂缺乏(M)、EB病毒(E)、腫瘤(N)」。疾病特徵為CD4+淋巴球不足、嚴重慢性病毒感
+- [恶性高热](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12919741f5.html) — 惡性高熱（malignant hyperthermia，MH）又称致命高熱，是某些全身麻醉药引起的全身骨骼肌强烈收缩、体温急剧升高及进行性循环衰竭的代谢亢进危象，属于常染色体显性遗
+- [副甲狀腺功能低下症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7f2a61712.html) — 副甲狀腺功能低下症（英語：Hypoparathyroidism）為一種罕見疾病，是由於副甲狀腺分泌之副甲狀腺素（PTH）不足導致的內分泌疾病。副甲狀腺功能低下症可能造成低血鈣，相關
+- [伊米苷酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-411ad8e906.html) — 伊米苷酶（商品名：思而赞，英文名称：Cerezyme）是由赛诺菲研发1994年在美国上市，罕见病戈谢病注射剂特效药。2009年开始，思而赞进入中国大陆。
+- [掌腱膜攣縮症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dce43a472.html) — 掌腱膜攣縮症（英語：Dupuytren's contracture）是一种造成一根或多根手指永久弯曲的疾病。开始时通常只是手掌皮肤下出現小而硬的结节，随着时间而恶化，直到手指无法再
+- [化膿性汗腺炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5908deac1e.html) — 化膿性汗腺炎（Hidradenitis suppurativa，HS）又名反常性痤瘡（acne inversa）。它是一种慢性皮膚病，會反复出现膿瘍  。这些伤口通常很痛，且会破裂
+- [先天性巨結腸症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2dbfbe1721.html) — 先天性巨结肠（Hirschsprung disease，简称HSCR）又称肠无神经节细胞症，是引起儿童肠梗阻最常见的消化系统先天发育异常性疾病。它的发病机制主要涉及胚胎发育期肠神经
+- [淋巴管平滑肌瘤病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-633d627448.html) — 淋巴管平滑肌瘤病（lymphangioleiomyomatosis，LAM）又称淋巴管肌瘤病、淋巴管平滑肌增生症，是一种罕见、进行性、多系统疾病，多以肺部弥漫性囊性病变为特征，為弥
+- [特雷徹·柯林斯症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-227f867ce9.html) — 特雷徹·柯林斯症候群（Treacher Collins syndrome，TCS）是一種先天性臉頰骨及下頷骨發育不全疾病，又稱為下頷骨顏面發育不全症，它也是第一腮弓症候群的其中一種
+- [皮纹病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2210ec7996.html) — 皮紋病（英語：Adermatoglyphia）是一個非常罕見的遺傳疾病，會導致患者沒有指紋。目前全世界只有四個已知的大家庭受此情況影響。
+- [肌萎缩侧索硬化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e76020b62.html) — 肌萎缩侧索硬化（英語：amyotrophic lateral sclerosis，缩写：ALS）又称肌萎缩性侧索硬化症，是一种运动神经元疾病，以大脑皮质锥体细胞、脑干运动神经核和脊
+- [罕见病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7f34669b7.html) — 罕见病（rare disease），或稱罕见疾病，是指仅在极少数人身上发生的稀罕病症，所以也被称为孤儿病。
+- [貓叫症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcea2fd54c.html) — 猫叫综合征（英語：Cri du chat syndrome），也称貓哭症、貓啼症、5號染色體短臂缺失症候群（chromosome 5p deletion syndrome），是一種
+- [腺苷脱氨酶缺乏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-671e8d6bd7.html) — 腺苷脱氨酶缺乏症（英語：Adenosine deaminase deficiency）缺乏症是一種體染色體隱性遺傳疾病，會破壞免疫系統並導致嚴重複合型免疫缺乏症（SCID）。此病的
+- [進行性骨化性纖維發育不良](https://feng20100326.github.io/obscure-knowledge/entries/wiki-611778131a.html) — 進行性骨化性纖維發育不良（英語：Fibrodysplasia Ossificans Progressiva，簡稱FOP）又稱進行性骨化性纖維增殖症或是進行性骨化性纖維炎，舊稱為進行
+- [臟器逆位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f108da17bf.html) — 臟器逆位（拉丁語：situs inversus或situs transversus，直译：「位置倒置、位置横向」）亦稱內臟反位（拉丁語：situs oppositus，直译：「位置
+- [阿拉吉歐症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-caf0593412.html) — 阿拉吉歐症候群是一種體染色體基因異常的疾病，其會導致膽汁鬱積、先天性心臟血管疾病、骨骼結構異常、眼球角膜異常以及特殊的外觀長相。此病通常藉由肝臟內膽管的數目來判定。
+- [阿爾斯特倫症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e7d01c933.html) — 阿尔斯特伦症候群，亦常稱為Alstrom氏症候群，是一罕見的遺傳性疾病，患者的基因突變使身體在嬰兒時使器官產生異常，包括失明、失聰、糖尿病、肥胖等。ALMS1基因與此症有相關。
+- [Léri-Weill軟骨骨生成障礙綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3cdb538c8.html) — Léri-Weill軟骨骨生成障礙綜合症（英語：Léri-Weill dyschondrosteosis，LWD），是一種罕見的基因疾病，肇因於性染色體上偽體染色體區的「SHOX基
+- [非24小時睡眠覺醒障礙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a85ce16add.html) — 非24小時睡眠覺醒障礙（英語：Non-24-hour sleep–wake disorder，簡稱：non-24、N24SWD），又稱非24小時睡眠周期綜合症、非24小時睡醒症候群
+- [進行性上眼神經核麻痺症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8d14b871e.html) — 進行性上眼神經核麻痺症（Progressive supranuclear palsy，PSP）是一种大脑的退行性疾病，病情会随时间而恶化 。症状包括平衡障碍、運動功能減退症、眼肌麻
+- [急性發熱性嗜中性皮病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-163f2480f0.html) — 急性發熱性嗜中性皮病（Acute febrile neutrophilic dermatosis），又稱史維德氏症候群（Sweet syndrome，簡稱SS）是一種皮膚病。其特徵
 
 ### 语言学术语（34 条）
 - [屈折语](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0eaeb422dd.html) — 屈折語（英語：fusional language，或稱inflectional language）為綜合語（synthetic language）之一種。屈折語和同为综合语的黏著語
@@ -1481,6 +1688,38 @@
 - [粗柄象腿蕉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-792ba75ff9.html) — 粗柄象腿蕉（学名：Ensete ventricosum），是芭蕉科象腿蕉属的一种植物。原产于热带非洲，从埃塞俄比亚向南分布至安哥拉、赞比亚、津巴布韦和南非北部省，并引入几内亚湾群岛
 - [屋顶长生草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67caa6145c.html) — 屋顶长生草（学名：Sempervivum tectorum），又称长生草、观音莲，是景天科长生草属的一种多年生肉质植物，常作为观赏植物栽培，原产于欧洲，北美洲部分地区有逸生或归化。
 
+### 醫療急症（30 条）
+- [氣胸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b994ecb56b.html) — 氣胸（英語：pneumothorax）是空氣積聚在肺與胸壁間胸膜腔的現象，典型症狀有突發性單邊胸部刺痛發作和呼吸困難，少部分案例中，受損的組織區域形成了一個只進不出的瓣膜，導致空氣
+- [失溫症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90947bb090.html) — 失溫症（英語：Hypothermia，源自希臘文「ὑποθερμία」），又稱低溫症、低體溫症，是指當人體核心溫度低於35.0 °C（95.0 °F）時出现的各种症状。失溫症的症狀
+- [急性腎損傷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f982eae243.html) — 急性腎損傷(Acute kidney injury，AKI)，以前稱為「急性腎衰竭」(acute renal failure、ARF)、急性腎功能衰竭，通常在7天內腎臟發展為腎功能
+- [植入性胎盤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8eed1b96c7.html) — 植入性胎盤（Placenta accreta）是指孕婦在孕期中，胎盤和子宫肌层有不正常的緊密附著，可以依胎盤附著或侵入子宫程度分為以下的三種：
+- [熱衰竭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5f53b03cc.html) — 熱衰竭（英語：Heat exhaustion）是一種熱相關疾病，特徵是身體無法有效散熱，通常發生在環境溫度偏高或劇烈身體活動期間。發生熱衰竭時，患者的核心體溫通常介於37 °C至4
+- [巨細胞動脈炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa34b3211.html) — 巨細胞動脈炎（Giant cell arteritis，GCA），又稱顳動脈炎，為主要進犯大型血管的發炎性疾病。症狀包含頭痛、太陽穴疼痛、流感樣症狀、複视、張口困難（jaw cla
+- [牙外伤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1114079c1d.html) — 牙外伤（traumatic dental injury，dental trauma）或牙创伤，是外力（跌倒、撞擊、交通事故等）對牙齒（牙体硬组织、牙髓）或牙周组织（牙齦、牙周膜、牙
+- [子宮破裂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7bcc5366a.html) — 子宮破裂是指在怀孕或分娩过程中子宫肌壁撕裂。典型症状包括疼痛加剧、阴道流血或子宮收縮改变，但患者并非一定就會有這些症狀 。可能导致母亲或婴儿残疾或死亡 。
+- [抗精神藥物惡性症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-950d2b1beb.html) — 抗精神藥物惡性症候群（Neuroleptic malignant syndrome，NMS），又称神经阻滞剂恶性综合征，是服用神經安定劑（neuroleptic）或抗精神病药物（a
+- [毒性表皮壞死溶解症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c177f44251.html) — 毒性表皮壞死溶解症（英語：toxic epidermal necrolysis, TEN），又名萊爾症候群（英語：Lyell's syndrome），是一種嚴重的皮膚病。 其與史蒂
+- [化學灼傷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5b859de888.html) — 當生物組織接觸到腐蝕性物質，例如強烈的酸、鹼或氧化劑，或是具細胞毒性的藥劑 ，例如芥子氣、路易氏劑或胂時，就會發生化學灼傷（英語：chemical burn）。化學灼傷同樣符合標準
+- [损伤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62ea858f1d.html) — 損傷（英語：injury）或傷害，是内外环境中有害因子刺激的强度、持续时间等超出细胞和组织适应性反应的能力，细胞及间质的代谢、结构出现的异常变化。
+- [主动脉夹层](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0c42a42d3.html) — 主動脈剝離（aortic dissection，AD）又称主动脉剥离（dissection of aorta），是因主動脈內膜破裂，使得血液可经裂口流入主動脈壁各層之間（主要是进入
+- [急性辐射综合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6946c90a18.html) — 急性辐射综合症，也被称为辐射毒害、辐射中毒、辐射病（缩写：ARS），是一种患者在24小时内暴露于大剂量的游离辐射下导致的症候群，症状可持续多达数个月。 本术语意指急性医疗问题，而不
+- [急性冠状动脉综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03551d5247.html) — 急性冠状动脉综合征（acute coronary syndrome，ACS）又称急性冠脉综合征，是一组由急性心肌缺血引起的临床综合征，包括不稳定型心绞痛、急性心肌梗死、心源性猝死。
+- [心臟驟停](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02f98b68be.html) — 心脏骤停（英語：sudden cardiac arrest、cardiac arrest）又称心搏骤停，是由各种原因导致的心脏突然不收缩或无效收缩，以致体循环衰竭、大动脉搏动消失、
+- [呼吸衰竭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ac19e32a0.html) — 呼吸衰竭（respiratory failure）是各种原因引起的肺通气和（或）换气功能严重障碍，以致不能进行有效的气体交换，在静息状态下呼吸平地空气时，产生缺氧伴（或不伴）二氧化
+- [會厭炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5bce011f8.html) — 會厭炎（Epiglottitis）是會厭部位（舌根部上方的軟骨，可避免食物進入氣管）的發炎。症狀一般會出現的很快，症狀包括吞嚥困難，也會造成流口水、聲音改變、發燒以及呼吸加快等症狀
+- [心包填塞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9782001fcd.html) — 心包填塞（cardiac tamponade）又称心脏压塞，是指心包（包圍心臟的雙層膜囊）腔内累積大量液體，並且引起心包腔内压上升、心脏受压、顺应性降低，导致心室舒张期充盈受损、心
+- [上腸系膜動脈症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d52a76e62.html) — 上肠系膜动脉症候群（ superior mesenteric artery syndrome ）是一种消化道血管疾病，因十二指腸第三與第四部份通過上腸系膜動脈（位於前方）與主動脈（
+- [心源性休克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1b766ef15.html) — 心源性休克（cardiogenic shock）又称心因性休克，是由于心脏泵功能严重衰竭，不能维持其最低限度的心排血量而引起的休克；其表现为血压下降，缺血缺氧，代谢障碍，重要脏器、
+- [上消化道出血](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6930031c64.html) — 上消化道出血（upper gastrointestinal bleeding，UGIB）是出现在上胃肠道的消化道出血，通常被定义为从食道，胃或十二指肠所产生的出血。血液可能以呕吐物
+- [创伤性脑损伤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe1d920e53.html) — 創伤性脑损伤（traumatic brain injury，TBI）或颅内损伤（intracranial injury，ICI）、腦创傷，是头部受到钝力或锐器作用力后，出现脑组织损
+- [急性胆管炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d9393c353.html) — 急性胆管炎（Acute cholangitis），也称为上行性胆管炎或简称胆管炎，是胆管炎症，通常由细菌从十二指肠（小肠的第一部分）交界处上行引起。如果胆管已经被胆结石部分阻塞，则
+- [敗血性關節炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef806b2e39.html) — 敗血性關節炎（英語：Septic arthritis），又作化膿性關節炎（英語：Pyogenic arthritis）或感染性關節炎（英語：Infectious arthritis
+- [高級心臟血管救命術](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a765ab1bb.html) — 高級心臟救命術（英語：Advanced cardiac life support，縮寫為 ACLS），或稱高級心血管救命術（advanced cardiovascular life
+- [腸胃穿孔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-639cb9dedb.html) — 腸胃穿孔（Gastrointestinal perforation）又稱為腸道破裂（Ruptured bowel），為部分消化道管壁破洞。消化道包含食道、胃、小腸與大腸。其症狀包含
+- [肺挫伤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed93c6bba6.html) — 肺挫傷是由胸部創傷引起的肺部瘀傷。由於微血管受損，血液和其他液體會積聚在肺組織中。多餘的液體會干擾氣體交換，可能導致氧氣水平不足（缺氧）。與肺裂傷（另一種肺損傷）不同，肺挫傷不涉及
+- [膿毒症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e77a39810a.html) — 脓毒症（英語：sepsis），又稱败血症（英語：septicemia），是微生物等病原或其毒素侵入血液循环，进而引发的全身炎症反应综合征（SIRS），即由於感染所引起的全身性發炎的
+- [腹膜炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6684b765fc.html) — 腹膜炎，是指一種發生於腹膜的炎症反應。該反應主要由細菌感染、化學物質、物理性傷害等因素引起，且很可能因沒有及時治療而危及生命。其徵狀可能包含劇烈疼痛、腹部腫脹、發燒或體重減少等。部
+
 ### 微分几何（30 条）
 - [向量丛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-017e8fed01.html) — 向量叢(vector bundle)也翻譯成向量束，是数学，特別是幾何學，上的一種幾何結構，在空間 X（X 可以是拓撲空間、流形或代数簇）的每一點指定(或"黏上")一個向量空间(比
 - [切点](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c89efbd873.html) — 数学上，函数的k阶切点，或称触点，接点（point of contact, tangent point）是一个等价关系，表示函数在点P有同样的取值并且有直到k阶的相同的导数。等价类
@@ -1574,64 +1813,35 @@
 - [二阶锥规划](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa8ddbb3ea.html) — 二阶锥规划（second-order cone program，SOCP）是一种特殊的凸优化问题，它具有如下形式：
 - [最小上界性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9ab136032.html) — 数学中，最小上界性（亦称上确界性，英語：least-upper bound property, LUB） 是实数集和其他一些有序集的基础属性，与实数的完备性等价
 
-### 醫療急症（28 条）
-- [氣胸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b994ecb56b.html) — 氣胸（英語：pneumothorax）是空氣積聚在肺與胸壁間胸膜腔的現象，典型症狀有突發性單邊胸部刺痛發作和呼吸困難，少部分案例中，受損的組織區域形成了一個只進不出的瓣膜，導致空氣
-- [失溫症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90947bb090.html) — 失溫症（英語：Hypothermia，源自希臘文「ὑποθερμία」），又稱低溫症、低體溫症，是指當人體核心溫度低於35.0 °C（95.0 °F）時出现的各种症状。失溫症的症狀
-- [急性腎損傷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f982eae243.html) — 急性腎損傷(Acute kidney injury，AKI)，以前稱為「急性腎衰竭」(acute renal failure、ARF)、急性腎功能衰竭，通常在7天內腎臟發展為腎功能
-- [植入性胎盤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8eed1b96c7.html) — 植入性胎盤（Placenta accreta）是指孕婦在孕期中，胎盤和子宫肌层有不正常的緊密附著，可以依胎盤附著或侵入子宫程度分為以下的三種：
-- [熱衰竭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5f53b03cc.html) — 熱衰竭（英語：Heat exhaustion）是一種熱相關疾病，特徵是身體無法有效散熱，通常發生在環境溫度偏高或劇烈身體活動期間。發生熱衰竭時，患者的核心體溫通常介於37 °C至4
-- [巨細胞動脈炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa34b3211.html) — 巨細胞動脈炎（Giant cell arteritis，GCA），又稱顳動脈炎，為主要進犯大型血管的發炎性疾病。症狀包含頭痛、太陽穴疼痛、流感樣症狀、複视、張口困難（jaw cla
-- [牙外伤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1114079c1d.html) — 牙外伤（traumatic dental injury，dental trauma）或牙创伤，是外力（跌倒、撞擊、交通事故等）對牙齒（牙体硬组织、牙髓）或牙周组织（牙齦、牙周膜、牙
-- [子宮破裂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7bcc5366a.html) — 子宮破裂是指在怀孕或分娩过程中子宫肌壁撕裂。典型症状包括疼痛加剧、阴道流血或子宮收縮改变，但患者并非一定就會有這些症狀 。可能导致母亲或婴儿残疾或死亡 。
-- [抗精神藥物惡性症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-950d2b1beb.html) — 抗精神藥物惡性症候群（Neuroleptic malignant syndrome，NMS），又称神经阻滞剂恶性综合征，是服用神經安定劑（neuroleptic）或抗精神病药物（a
-- [毒性表皮壞死溶解症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c177f44251.html) — 毒性表皮壞死溶解症（英語：toxic epidermal necrolysis, TEN），又名萊爾症候群（英語：Lyell's syndrome），是一種嚴重的皮膚病。 其與史蒂
-- [化學灼傷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5b859de888.html) — 當生物組織接觸到腐蝕性物質，例如強烈的酸、鹼或氧化劑，或是具細胞毒性的藥劑 ，例如芥子氣、路易氏劑或胂時，就會發生化學灼傷（英語：chemical burn）。化學灼傷同樣符合標準
-- [损伤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62ea858f1d.html) — 損傷（英語：injury）或傷害，是内外环境中有害因子刺激的强度、持续时间等超出细胞和组织适应性反应的能力，细胞及间质的代谢、结构出现的异常变化。
-- [主动脉夹层](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0c42a42d3.html) — 主動脈剝離（aortic dissection，AD）又称主动脉剥离（dissection of aorta），是因主動脈內膜破裂，使得血液可经裂口流入主動脈壁各層之間（主要是进入
-- [急性辐射综合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6946c90a18.html) — 急性辐射综合症，也被称为辐射毒害、辐射中毒、辐射病（缩写：ARS），是一种患者在24小时内暴露于大剂量的游离辐射下导致的症候群，症状可持续多达数个月。 本术语意指急性医疗问题，而不
-- [急性冠状动脉综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03551d5247.html) — 急性冠状动脉综合征（acute coronary syndrome，ACS）又称急性冠脉综合征，是一组由急性心肌缺血引起的临床综合征，包括不稳定型心绞痛、急性心肌梗死、心源性猝死。
-- [心臟驟停](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02f98b68be.html) — 心脏骤停（英語：sudden cardiac arrest、cardiac arrest）又称心搏骤停，是由各种原因导致的心脏突然不收缩或无效收缩，以致体循环衰竭、大动脉搏动消失、
-- [呼吸衰竭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ac19e32a0.html) — 呼吸衰竭（respiratory failure）是各种原因引起的肺通气和（或）换气功能严重障碍，以致不能进行有效的气体交换，在静息状态下呼吸平地空气时，产生缺氧伴（或不伴）二氧化
-- [會厭炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5bce011f8.html) — 會厭炎（Epiglottitis）是會厭部位（舌根部上方的軟骨，可避免食物進入氣管）的發炎。症狀一般會出現的很快，症狀包括吞嚥困難，也會造成流口水、聲音改變、發燒以及呼吸加快等症狀
-- [心包填塞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9782001fcd.html) — 心包填塞（cardiac tamponade）又称心脏压塞，是指心包（包圍心臟的雙層膜囊）腔内累積大量液體，並且引起心包腔内压上升、心脏受压、顺应性降低，导致心室舒张期充盈受损、心
-- [上腸系膜動脈症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d52a76e62.html) — 上肠系膜动脉症候群（ superior mesenteric artery syndrome ）是一种消化道血管疾病，因十二指腸第三與第四部份通過上腸系膜動脈（位於前方）與主動脈（
-- [心源性休克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1b766ef15.html) — 心源性休克（cardiogenic shock）又称心因性休克，是由于心脏泵功能严重衰竭，不能维持其最低限度的心排血量而引起的休克；其表现为血压下降，缺血缺氧，代谢障碍，重要脏器、
-- [上消化道出血](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6930031c64.html) — 上消化道出血（upper gastrointestinal bleeding，UGIB）是出现在上胃肠道的消化道出血，通常被定义为从食道，胃或十二指肠所产生的出血。血液可能以呕吐物
-- [创伤性脑损伤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe1d920e53.html) — 創伤性脑损伤（traumatic brain injury，TBI）或颅内损伤（intracranial injury，ICI）、腦创傷，是头部受到钝力或锐器作用力后，出现脑组织损
-- [急性胆管炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d9393c353.html) — 急性胆管炎（Acute cholangitis），也称为上行性胆管炎或简称胆管炎，是胆管炎症，通常由细菌从十二指肠（小肠的第一部分）交界处上行引起。如果胆管已经被胆结石部分阻塞，则
-- [敗血性關節炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef806b2e39.html) — 敗血性關節炎（英語：Septic arthritis），又作化膿性關節炎（英語：Pyogenic arthritis）或感染性關節炎（英語：Infectious arthritis
-- [高級心臟血管救命術](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a765ab1bb.html) — 高級心臟救命術（英語：Advanced cardiac life support，縮寫為 ACLS），或稱高級心血管救命術（advanced cardiovascular life
-- [腸胃穿孔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-639cb9dedb.html) — 腸胃穿孔（Gastrointestinal perforation）又稱為腸道破裂（Ruptured bowel），為部分消化道管壁破洞。消化道包含食道、胃、小腸與大腸。其症狀包含
-- [肺挫伤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed93c6bba6.html) — 肺挫傷是由胸部創傷引起的肺部瘀傷。由於微血管受損，血液和其他液體會積聚在肺組織中。多餘的液體會干擾氣體交換，可能導致氧氣水平不足（缺氧）。與肺裂傷（另一種肺損傷）不同，肺挫傷不涉及
-
-### 罕見疾病（27 条）
-- [普卢默-文森综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e46ecdc7c.html) — 普卢默-文森综合征（Plummer-Vinson syndrome，PVS）又称佩特森-凯利综合征（Paterson-Kelly syndrome）（英），简称普-文综合征，旧称缺
-- [先天性遗传多毛症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40213547da.html) — 先天性遗传多毛症（hypertrichosis）是一种返祖现象，患者一般在出生后不久全身就长满了乌黑而坚硬的毛，有如傳說故事中的狼人，因此又稱狼人綜合症。患者身体其他状况与常人无异
-- [大疱性表皮鬆解症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b01f8e2422.html) — 大疱性表皮鬆解症（epidermolysis bullosa，EB）又稱表皮溶解水疱症，是一组皮肤和黏膜出现大疱（bulla）的遗传性结缔组织病。由角蛋白或胶原基因突变引起，导致蛋
-- [原发性CD4+淋巴细胞减少症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-797ad410ba.html) — 原发性 CD4+ 淋巴细胞减少症 (idiopathic CD4+ lymphocytopenia, ICL) 是一种极为罕见的综合徵。 发病时, 患者体内的 CD4+ T 淋巴细
-- [常染色体显性多囊肾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a43000527.html) — 常染色体显性多囊肾（Autosomal dominant polycystic kidney disease，ADPKD）又称为成人型多囊肾，是一种遗传性全身性疾病，主要影响肾脏，
-- [古巴斯捷氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07ec4814c1.html) — 古巴斯捷氏症候群（Goodpasture syndrome，GPS），又稱古德巴斯捷氏病（Goodpasture's disease）、肺出血腎炎症候群、抗腎小球基底膜抗體病（an
-- [Β-酮硫解酶缺乏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27558a14b6.html) — β-酮硫解酶缺乏症是一种罕见的常染色体隐性代謝疾病，全世界仅报告有50至60例。患者机体无法正确处理異亮氨酸或脂质分解产物，典型发作年龄为6个月至24个月。
-- [壞疽性膿皮症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbbb63918d.html) — 壞疽性膿皮症（英語：Pyoderma gangrenosum，縮寫成 PG）是一种皮膚病，通常先出现小肿块，再逐渐扩大为溃疡，面積隨後逐渐變大。溃疡边界清晰，常合併疼痛。虽然最常出
-- [泄殖腔外翻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee2d57bf51.html) — 泄殖腔外翻（ CE ）是一種嚴重的先天性缺陷，導致大部分腹部器官（如膀胱和肠道）外露。該缺陷通常會引起膀胱、生殖器官和肛門的分裂。它有時也被稱為 OEIS 綜合徵。
-- [剝脫性骨軟骨炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c26fb8c4b.html) — 剝脫性骨軟骨炎（英語：Osteochondritis dissecans，普遍縮寫為OCD或OD）是一種關節軟骨和下層的軟骨下骨中形成碎裂的關節疾病。剝脫性骨軟骨炎會造成受損關節的
-- [斑色鱼鳞癣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85201e4a01.html) — 斑色鱼鳞癣，又称为小丑鱼鳞癣（Harlequin-type ichthyosis ，在英文还有Harlequin ichthyosis、ichthyosis congenita、I
-- [先天性痛覺不敏感合併無汗症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-739dbf1524.html) — 先天性痛覺不敏感合併無汗症（congenital insensitivity to pain with anhidrosis，CIPA）又称先天性无痛无汗症、遗传性感觉和自主神经病
-- [C型尼曼匹克氏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45d32e17e4.html) — C型尼曼匹克氏症（Niemann–Pick disease, type C、NPC）是一種具有遺傳性和不可逆性的慢性惡化性腦脊髓交感神經疾病，然而可以被治療。C型尼曼匹克氏症的最低
-- [瀰漫性泛細支氣管炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95116153b4.html) — 弥漫性泛细支气管炎（英語：Diffuse panbronchiolitis，缩写：DPB）是一种病因尚未明确的进行性炎性肺部疾病，以细支气管为主要受累部位。当疾病累及整个肺部时称为
-- [三叉神經痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fe8d306b6.html) — 三叉神经痛（trigeminal neuralgia，TN，TGN）是局限于三叉神经的一个或两个分支区域内，以出现严重、阵发、短暂、单侧、电击样疼痛为特征的神经痛。三叉神经痛一般仅
-- [XMEN病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54f7a36ff0.html) — XMEN病是一種罕見遺傳性免疫疾病。英文病名簡寫XMEN，其全名為「X染色體性聯免疫缺乏合併鎂缺乏(M)、EB病毒(E)、腫瘤(N)」。疾病特徵為CD4+淋巴球不足、嚴重慢性病毒感
-- [恶性高热](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12919741f5.html) — 惡性高熱（malignant hyperthermia，MH）又称致命高熱，是某些全身麻醉药引起的全身骨骼肌强烈收缩、体温急剧升高及进行性循环衰竭的代谢亢进危象，属于常染色体显性遗
-- [副甲狀腺功能低下症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7f2a61712.html) — 副甲狀腺功能低下症（英語：Hypoparathyroidism）為一種罕見疾病，是由於副甲狀腺分泌之副甲狀腺素（PTH）不足導致的內分泌疾病。副甲狀腺功能低下症可能造成低血鈣，相關
-- [伊米苷酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-411ad8e906.html) — 伊米苷酶（商品名：思而赞，英文名称：Cerezyme）是由赛诺菲研发1994年在美国上市，罕见病戈谢病注射剂特效药。2009年开始，思而赞进入中国大陆。
-- [掌腱膜攣縮症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dce43a472.html) — 掌腱膜攣縮症（英語：Dupuytren's contracture）是一种造成一根或多根手指永久弯曲的疾病。开始时通常只是手掌皮肤下出現小而硬的结节，随着时间而恶化，直到手指无法再
-- [化膿性汗腺炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5908deac1e.html) — 化膿性汗腺炎（Hidradenitis suppurativa，HS）又名反常性痤瘡（acne inversa）。它是一种慢性皮膚病，會反复出现膿瘍  。这些伤口通常很痛，且会破裂
-- [先天性巨結腸症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2dbfbe1721.html) — 先天性巨结肠（Hirschsprung disease，简称HSCR）又称肠无神经节细胞症，是引起儿童肠梗阻最常见的消化系统先天发育异常性疾病。它的发病机制主要涉及胚胎发育期肠神经
-- [淋巴管平滑肌瘤病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-633d627448.html) — 淋巴管平滑肌瘤病（lymphangioleiomyomatosis，LAM）又称淋巴管肌瘤病、淋巴管平滑肌增生症，是一种罕见、进行性、多系统疾病，多以肺部弥漫性囊性病变为特征，為弥
-- [特雷徹·柯林斯症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-227f867ce9.html) — 特雷徹·柯林斯症候群（Treacher Collins syndrome，TCS）是一種先天性臉頰骨及下頷骨發育不全疾病，又稱為下頷骨顏面發育不全症，它也是第一腮弓症候群的其中一種
-- [皮纹病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2210ec7996.html) — 皮紋病（英語：Adermatoglyphia）是一個非常罕見的遺傳疾病，會導致患者沒有指紋。目前全世界只有四個已知的大家庭受此情況影響。
-- [肌萎缩侧索硬化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e76020b62.html) — 肌萎缩侧索硬化（英語：amyotrophic lateral sclerosis，缩写：ALS）又称肌萎缩性侧索硬化症，是一种运动神经元疾病，以大脑皮质锥体细胞、脑干运动神经核和脊
-- [罕见病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7f34669b7.html) — 罕见病（rare disease），或稱罕见疾病，是指仅在极少数人身上发生的稀罕病症，所以也被称为孤儿病。
+### 天文学目录（28 条）
+- [天球](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d15cb4e6e.html) — 天球（英語：Celestial sphere），是在天文學和導航上想出的一個與地球同球心，並有相同的自轉軸，半徑無限大的球。天空中所有的物體都可以當成投影在天球上的物件。地球的赤道
+- [佛蘭斯蒂德命名法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19a54bbe5b.html) — 佛蘭斯蒂德命名法是一個數字和星座名稱的組合，它只標識了現代星座中從英格蘭南部以肉眼可以看見的大多數恒星。這些恆星的名稱是由約翰·佛蘭斯蒂德命名，並在他編輯的不列顛星表( Histo
+- [2微米全天巡天](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b93a0e1e5.html) — 2微米全天巡天（英語：Two Micron All-Sky Survey，簡稱2MASS）的工作開始於1997年，完成於2001年。使用的兩架望遠鏡，分別位於北半球美國亞利桑那州的
+- [索引星表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5bf99b11b9.html) — 索引星表（英語：Index Catalogue，IC）也可以稱為星雲索引星表Index Catalogue of Nebulae（Index Catalogue of Nebula
+- [沙普利斯亮星云表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b33f54d4ec.html) — 沙普利斯亮星雲表（英語：Sharpless catalog）是一個包含313個分布在赤緯-27°以北的電離氫區（發射星雲）亮星雲表（事實上，它也包括該赤緯以南的一些星雲。）。第一版
+- [RCW星表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01aee71af1.html) — RCW星表 (Rodgers、Campbell、和Whiteoak) 是南天的銀河系內電離氫區的H-α輻射的天文學目錄，是羅傑斯等人在1960年代評述的。它有180個天體，並且包括
+- [噴射推進實驗室小天體資料庫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dcd8456b12.html) — 噴射推進實驗室小天體資料庫（英語：JPL Small-Body Database，縮寫：SBDB）是一個附屬於天文學的太陽系小天體資料庫。它由NASA的噴射推進實驗室維護，提供所有
+- [聯合王國施密特-加州理工小行星巡天](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0aaff985a.html) — 聯合王國施密特-加州理工小行星巡天 (UCAS) 是在1982年聯合執行的巡天調查。這項調查的結果不是單獨的存在，而是整合到小行星的資料庫。
+- [VizieR天文星表資料庫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-306e9e126b.html) — VizieR天文星表数据库是由史特拉斯堡天文中心提供的天體目錄。
+- [耶魯天文台區域目錄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ce69aec58.html) — 耶魯天文台區域目錄（英語：Yale Observatory Zone Catalog）是耶魯大學天文台於1939年至1983年發佈的一系列恆星目錄，包含約400,000條記錄。
+- [INT光度H-α巡天](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7590d44e38.html) — INT光度H-α巡天（英語：INT Photometric H-Alpha Survey，IPHAS）是使用西班牙加那利群島的艾薩克·牛頓望遠鏡（英語：Isaac Newton T
+- [梅西耶天體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b3aaf67da.html) — 梅西耶天體（英語：Messier objects，Messier音[me.sje]）是一套110個深空天體表，其中的103個是法國天文學家夏爾·梅西耶在1771年和1781年發表的
+- [NGC天體表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ffb320e360.html) — 《星雲和星團新總表》（New General Catalogue of Nebulae and Clusters of Stars，縮寫：NGC），或稱NGC天體表，是由天文學家約
+- [3C星表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8adb171f5.html) — 3C星表是劍橋大學電波星表第三版的簡稱，是天體目錄的一種，起初是以159兆赫的電波巡天檢測電波源，後來又加上178兆赫。這份由劍橋大學電波天文小組編輯的星表於1959年出版。在科學
+- [1C星表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ffb6cd74ec.html) — 1C星表是劍橋大學電波星表第一版（英語：First Cambridge Catalogue of Radio Sources）的簡稱，是天體目錄的一種，指的是Ryle M、Smit
+- [9C星表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae620308b6.html) — 9C是使用15GHz電波完成的天體目錄，通常稱為第九次劍橋15GHz調查，在2003年由劍橋大學的卡文迪許天體物理學小組發表。這個目錄原本的目地是用來列出會干擾極小陣列的無線電波源
+- [科德韦尔深空天体表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-acb34e35d1.html) — 科德韦尔深空天体表（Caldwell Catalogue）是一个包含109个比较明亮的星团、星云和星系的天文星表。这个星表由英国天文科普作家、业余观测者、电视节目主持人帕特里克·穆
+- [星雲和星團總表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c804d48e7.html) — 《星雲和星團總表》（CN，Catalogue of Nebulae and Clusters of Stars）是威廉·赫歇爾和他的助手卡羅琳·赫歇爾編輯的天體目錄，初版在1786
+- [華盛頓雙星目錄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-368f497d57.html) — 華盛頓雙星目錄或WDS是由美國海軍天文台維護的天文學雙星目錄。這個目錄包括位置、星等、自行和光譜類型，並且收錄了102,387對的雙星 (2006年7月)。這個目錄也包括多星系統。
+- [德國天文學會星表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-efdf1aee46.html) — 德國天文學會星表（德語：Astronomische Gesellschaft Katalog，AGK星表）是由德國天文學會編製的天文測量星表。
+- [阿贝尔星系团表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83a72eff63.html) — 阿貝爾星系團表（英語：Abell catalogue）是一個全天的星團表，包含4,073個紅移z<= 0.2的富星系群。這個目錄在1958年原本只是喬治·阿貝爾只有2,712個的「
+- [古德命名法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-954c3d0db9.html) — 古德命名法（Gould designations）是一种星座恒星的命名法，与佛兰斯蒂德命名法类似，以数字和拉丁文所有格的星座名称结合作为恒星命名，在数字编号后加上“G.”(有时也写
+- [科林德目錄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96781c56fa.html) — 科林德目錄是瑞典天文學家佩爾·科林德收錄471個疏散星團的目錄。這本目錄於1931年出版，是科林德論文《疏散星團的結構特性及其在空間的分布》中的附錄。目錄中的物件用"Collind
+- [梅洛特目錄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c112b4fe32.html) — 梅洛特目錄是天文學中一份包含245個星團的目錄。它是天文學家菲利伯特·雅克·梅洛特所編撰，顯示在1915年出版的"富蘭克林-亞當斯圖表板塊上的星團目錄"。目錄中的天體用 Melot
+- [天體製圖學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50d44ca642.html) — 天體製圖學，又称星圖學（英語：Uranography），是天文學的初步和地圖學的分支，涉及在天球上測繪恒星、星系和其他天體。測量繪製圖表對象的位置和亮度，需要各種儀器和科技。這些科
+- [阿貝爾行星狀星雲目錄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d566ce09a.html) — 阿貝爾行星狀星雲目錄'是喬治·阿貝爾在1966年創建，包含86個被認為是行星狀星雲的天體。這些天體大約有一半是阿爾伯特·喬治·威爾遜蒐集的，其餘的則由阿貝爾、羅伯特·喬治·哈靈頓和
+- [蓋亞目錄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66f1068dab.html) — 蓋亞目錄是使用「蓋亞」太空望遠鏡獲得的結果創建的星表。
+- [天文年鑒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22d97c133d.html) — 《天文年鑒》（英語：Astronomical Almanac）是英國水文局出版的年鑒；它還包括來自世界各地的許多科學家提供的數據。第七頁列出了各部分的主要貢獻者：英國皇家航海年鑒辦
 
 ### 長兵器（27 条）
 - [長柄刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f4c657e67.html) — 長柄刀是有長握柄的刀，是一種長武器。起源可追溯到中國西漢傳說中的偃月刀等，可信至少在宋代之後成為軍隊常用的武器，宋代的《武經總要》中介紹了七種屬於長柄刀的刀具，如掉刀、屈刀、偃月刀
@@ -1973,6 +2183,30 @@
 - [雲芝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8af8ee4045.html) — 雲芝(Trametes versicolor，前稱Coriolus versicolor或Polyporus versicolor)，又稱彩雲革蓋菌或瓦菌，是多孔菌科植物雲芝的子實
 - [雷丸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e652925bcc.html) — 雷丸（Laccocephalum mylittae）是麻盖菌属的可食真菌，在中国作为内服驱虫药物使用，同时也是澳洲原住民的食物之一。
 
+### 先天性疾病（22 条）
+- [成骨不全症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf9baa1f54.html) — 成骨不全症（osteogenesis imperfecta），簡稱OI，又稱脆骨症，是一種主要影響骨骼的遺傳性疾病。它導致骨骼容易骨折。嚴重程度可能從輕微至嚴重。其他症狀可能包括藍
+- [囊腫性纖維化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-59d05b5bb8.html) — 囊肿性纤维化（英語：cystic fibrosis，缩写作 CF），亦稱為囊腫性纖維變性、囊腫纖維症、纖維性囊腫或囊纖維變性，是一种遺傳疾病，此病症最常影響肺臟，但也常發生於胰臟、
+- [天閹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20bcb1b242.html) — 天閹，亦称天宦、隱宮，意思是男子而先天性阴茎短小甚至缺失；或是非男非女的陰陽人。
+- [先天性橫膈疝氣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-973538f5cd.html) — 先天性橫膈疝氣（congenital diaphragmatic hernia）或先天性膈疝，是由于先天性膈肌发育缺损，腹腔脏器或内容物经缺损处进入胸腔而形成的疝。
+- [先天性碘缺乏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbb3242eab.html) — 先天性碘缺乏症候群（congenital iodine deficiency syndrome，CIDS），ICD-11称作缺碘性先天性甲状腺功能减退症（congenital hy
+- [扁平足](https://feng20100326.github.io/obscure-knowledge/entries/wiki-711aab3e31.html) — 扁平足（英語：Flat feet）為一種足部畸形。正常的脚底是自然的弓形，但扁平足脚底基本是平的，足弓不明顯，有双脚扁平和单脚扁平。
+- [動靜脈畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-313e848c21.html) — 動靜脈畸形（英語：arteriovenous malformation, AVM）是指動脈與靜脈間的異常連接，繞過微血管系統。此類血管異常通常是先天性障碍。較廣為人知的好發部位，在
+- [平腦症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a98a75b8e.html) — 平腦症（英語：lissencephaly） 是一种先天性的脑部缺陷病。为希腊文"lissos"（平滑的）和"encephalos"（大腦）的结合。
+- [無腦畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-245faf1727.html) — 无脑畸形（英語：anencephaly）是胚胎发育期間，出現顱骨缺陷导致脑组织暴露，以及腦部發育不全的罕見先天性疾病，肇因於受精后第23至第26天内神经管顶部闭合不全而形成，属于神
+- [先天性障碍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66f06ef865.html) — 先天性障礙（congenital disorder）又稱出生缺陷（birth defect）、先天缺陷（congenital defect），视情况有时称先天性疾病、先天畸形，是指
+- [腦動靜脈畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdff9d7e07.html) — 脑动静脉畸形（cerebral arteriovenous malformation，cerebral AVM，cAVM）是一种先天性、非肿瘤性的脑血管发育异常，其脑动脉和脑静脉直
+- [畸形秀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af72d914eb.html) — 畸形秀（英語：Freak Show）是一类以反常现象/畸形生物为主题的、给参观者带来精神上冲击的展览。内容通常千奇百怪，例如高得出奇的人、同时拥有男女第二性征的人或拥有其它怪异情况
+- [膝內翻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46db680b6e.html) — 膝内翻（genu varum）俗稱O形腿（bow-leggedness）、罗圈腿（bandy-leg），是一种膝关节异常内旋的畸形发育现象。当并拢双足、完全放松双腿直立时，如果两个
+- [海豹肢症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1d4740aa2.html) — 海豹肢症為一種天生的殘疾病類，此病可以廣泛亦指缺乏器官包括臉部五官、四肢或身體的任何部位。海豹肢症通常會發生於大量攝取沙利竇邁（Thalidomide）的孕婦，或是基因異常引起。沙
+- [貓眼症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e667766aa0.html) — 貓眼症候群（英語：Cat eye syndrome）是一種遺傳病，其會導致眼睛虹膜的缺損，使眼睛看起來像貓眼一樣。
+- [獨眼畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd3d2b6512.html) — 獨眼畸形（英語：cyclopia）是先天畸形的一種，本來2個正常的眼球只剩1個，形成在面部的正中央；鼻子的位置和形狀通常也是異常，甚至沒有形成。患此稀有病症的嬰兒多半是死胎，或是出
+- [脊柱裂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3bef8de0f.html) — 脊柱裂（spina bifida）是由于先天性部分椎管未完全闭合导致在脊柱后正中线出现裂隙的疾病，属于一種神經管缺陷。脊柱裂可发生于脊柱各段，常见于腰骶部；其严重程度不同，严重者会
+- [鸡胸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b337cfb0c3.html) — 鸡胸（英語：pigeon chest；拉丁語：pectus carinatum）或鸡胸症，是一種胸骨向前（外）不正常隆起的胸廓畸形症狀。病因因人而异。与之相对的胸骨向內凹陷畸形為漏
+- [苗勒管发育不全](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c7455c8c0.html) — 苗勒管发育不全（英語：Müllerian agenesis），又稱MRKH症候群（Mayer-Rokitansky-Küster-Hauser syndrome），取名于奥格斯特·
+- [漏斗胸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7bd4597fd9.html) — 胸凹陷（英語：Pectus excavatum）是一种前胸廓壁的胸骨和胸腔向内凹陷的一类先天畸形，中文将这种胸凹陷的畸形称为漏斗胸（英語：Funnel Chest）。这一畸形使得胸
+- [雙面畸胎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64f9985714.html) — 雙面畸胎（Diprosopus） ，是一種極為罕見的先天畸形症。擁有此症狀的個體僅擁有一顆頭，但臉部卻有不同程度的異常增生，進而導致其外觀上擁有多具臉部器官。
+- [胎中胎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2421444c44.html) — 胎中胎（foetus in foetu，fetus in fetu）又称寄生胎，是一種在體內形成了類似胎兒的組織塊的發育異常。喬治·威廉·楊（George William Youn
+
 ### 中醫理論（21 条）
 - [中医男科学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b9818c99b.html) — 中医男科学是中医学的一个分支学科，是20世纪80年代其从中医临床学科（中医内科、中医外科）中分化出来成为独立的学科；然而，记载男性疾病的医学文献在三千多年前就有。中医男科学发展迅速
 - [七損八益](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e065496e8.html) — 七損八益是中國古代關於性保健的學說，最早見於長沙馬王堆出土的醫書《天下至道談》中，後世書籍多有引用，并有所發展。
@@ -2105,6 +2339,28 @@
 - [砾石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cb9910c7b.html) — 砾石是指平均粒径大于2毫米，小于64毫米的岩石或矿物碎屑物，地质学中将粒径小于2毫米的定义为砂，大于64毫米至256毫米的为卵石。
 - [鬥石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f880e1bdb6.html) — 鬥石，乃過去流傳於東亞傳統節日如新春、元宵節及端午節的習俗，是兩方陣營以手將石頭互擲以傷害對手的競賽。
 - [鮑里斯石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac38f9534f.html) — 鮑里斯石（白俄羅斯語：Барысавы камяні；俄語：Борисовы камни），又稱德維納石（俄語：Двинские камни）是白俄羅斯波洛茨克至德里薩（上第文斯基
+
+### 語言爭議（20 条）
+- [公元](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d2ad5fa11.html) — 西元（英語：Common Era，縮寫為CE），又稱作西历纪元、公历纪元、西元，是當今國際社會最為廣泛使用的紀年標準。其源於西方國家使用的基督纪年，以當時認定的耶穌出生之后的一年為
+- [黑名單](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c91066c5c.html) — 黑名單，是一個名單，列出一些人物、組織、團體、國家或設施的名字，列者規定禁止表列者在指定时间内（或长期）進入指定範圍或從事指定行為。禁止某些人或團體進入受保護範圍，俗稱為「列入黑名
+- [關鍵期假說](https://feng20100326.github.io/obscure-knowledge/entries/wiki-188dbda3de.html) — 关键期假设（英文：critical period hypothesis）是一个长期存在争论的假说，关于人是否存在一个语言学习的关键年龄段。 该假说一般认为，存在一个理想时期更容易受
+- [文化挪用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8c7a9d141.html) — 文化挪用（英語：Cultural Appropriation）或文化誤用（Cultural Misappropriation）一般來說是指較強勢的個體或文化群體面對相對弱勢的個體或
+- [主从模式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b25fe7605.html) — 主从模式又名主仆模式，是一种概念模型，将设备分为主设备和从设备，主设备负责分配工作并整合结果，或作为指令的来源；从设备负责完成工作，一般只能和主设备通信。
+- [語言學之爭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcf6ead57c.html) — 語言學之爭是美國生成語言學派內部一場漫長的學術爭論，主要發生在1960年代和1970年代，源於諾姆·喬姆斯基與早期同事和博士生之間的思想分歧。這場爭論始於1967年，當時語言學家保
+- [麥基爾法語行動](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f9f67d6b5.html) — 麥基爾法語行動（法語︰Opération McGill français，英語︰Operation McGill français）是在寂静革命期間，於1969年3月28日舉行在加
+- [巴勒斯坦种族灭绝指控](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb17fc9dd4.html) — 巴勒斯坦种族灭绝指控是指以色列被指控在以巴冲突期间圖謀对巴勒斯坦人实施种族灭绝。
+- [順性別](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4afd59c744.html) — 順性別（英語：Cisgender）指的是一個人的性別認同與其在出生之時被指定的性別完全一致，且此人按照該性別進行生活的人群。在某些情況下，有時會簡稱為「順性」。這個術語是「跨性別」
+- [觉醒文化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33c7d20678.html) — 觉醒文化（英語：Woke）是一個起源於1930年代的詞語，在非裔美國人英語中，原用以指代對於種族歧視和偏見現象的察覺的形容詞，通常以“保持清醒”（英語：stay woke）的詞組形
+- [排跨基女](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ca9f84da7.html) — 排跨基女，也作排跨激女，英文稱爲TERF（/ˈtɜːrf/，trans-exclusionary radical feminist），即「排斥跨性別的激進女性主義者」。
+- [Latinx](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9eb75173c7.html) — Latinx（意為拉丁裔）是一個源自美國的新創詞語，多數用於指性別中立且具有拉丁美洲文化及血統的人。
+- [道德自我许可](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40be6abe1c.html) — 道德自我许可（英語：moral self-licensing, self-licensing, moral licensing, or licensing effect），也称为自
+- [父系语言假说](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7d7b65890.html) — 父系语言假说认为，人们倾向于说父亲所说的语言。1997年，人们发现语言和Y染色体突变之间的联系比线粒体DNA突变更密切。最初的工作由Laurent Excoffier领导的人口遗传
+- [外族中心主義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9faa2a7d06.html) — 外族中心主义（英語：xenocentrism）是一种对其他民族文化和社会的文化习俗的偏好，例如某人更偏好其他民族文化的生活方式和饮食习惯，而非本民族的。 一个典型的例子是18世纪欧
+- [微暴力](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ccdf20dd11.html) — 微暴力是指LGBT人士、贫困人群和残疾人群等被社會排斥的人群在日常生活中感到遭到他人轻视，无论這種輕視是有意还是无意的，這些輕視都讓部分人群感到被敌視以及被贬低。有時候這些人群感到
+- [芬兰的语言纷争](https://feng20100326.github.io/obscure-knowledge/entries/wiki-75ae496849.html) — 芬兰的语言纷争（瑞典语：Finska språkstriden，芬兰语：Suomen kielitaistelu）是发生在19世纪的芬兰的一场大型冲突。当时，芬兰国内的通用语言有芬
+- [加薩種族滅絕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b1671c981.html) — 加沙种族灭绝是指以色列目前在加沙戰爭期间对加沙地带的巴勒斯坦人实施的蓄意、系统性毁灭。其行为包括大规模杀戮、针对式杀害儿童（儿童占死者的30%）、蓄意人为饥荒、致使严重身心伤害、强
+- [圪夷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea883b442c.html) — “圪夷”（希伯來語：גוי，羅馬化：goy）是犹太教语境中一个用于指代“外邦人”或“非犹太人”的词，有时带有贬义色彩。该词源自希伯来语并经由意第绪语传入英语。在现代希伯来语中，它也
+- [共同语言宣言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-044524b784.html) — 《共同语言宣言》（塞爾維亞-克羅埃西亞語：Deklaracija o zajedničkom jeziku / Декларација о заједничком језику）是
 
 ### 药物（19 条）
 - [牽機藥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df0104de16.html) — 牵机药是流传的一种毒药，成分主要为马钱子。服用后，馬錢子鹼帶有的中樞神經毒性會使人體肌肉開始抽搐，最後因為肌肉僵直的關係身軀呈現向後彎曲，頭部可能快與腳部相接的情況，醫學上稱這種因
@@ -2622,6 +2878,22 @@
 - [漢影雲根碣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e6c5e870f.html) — 漢影雲根碣是位於中華民國金門縣金城鎮的碑刻，由明魯王朱以海所題。
 - [皇明監國魯王壙誌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d041c26509.html) — 皇明監國魯王壙（kuàng）誌是明朝末年，南明魯王朱以海的墓誌。1959年於中華民國福建省金門縣出土。 此壙誌內容記載魯王生平，於2011年被文化部文資局指定為國寶。
 
+### 天文学分支（14 条）
+- [天体测量学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53bf05452d.html) — 天体测量学或測天學（英语：Astrometry）是天文学中最古老也是最基礎的一個分支，主要以測量恆星的位置和其他會運動天體的距離和動態。他是傳統科學中的一個子科目，後來發展出以定性
+- [星系天文學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cf40323bb.html) — 星系天文學，又稱河外星系天文學（英語：Extragalactic astronomy），是天文學的一個分支，研究的對象是我們的銀河系以外的星系——研究所有不屬於銀河系天文學（英語：
+- [天文信息学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d00b99775.html) — 天文信息学（英語：astroinformatics）是一个跨学科的研究领域，涉及天文学、数据科学、信息学和信息及通信技术。
+- [射电天文学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-363d1c3cc2.html) — 無線電天文學（英語：Radio astronomy），是天文學的一個分支，通過電磁波頻譜以無線電頻率研究天體。無線電天文學的技術與光學相似，但是無線電望遠鏡因為觀察的波長較長，所以
+- [宇宙化學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e87f37dceb.html) — 宇宙化學（英語：Cosmochemistry）是研究宇宙中物體的化學組成和形成這些組成的過程。這主要是通過研究隕石的化學成分和其它實物的樣本。由於隕石母體的小行星有些是太陽系形成初
+- [天體力學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2719f7d25d.html) — 天體力學是天文學的一個分支，涉及天體的運動和萬有引力的作用，是應用物理学，特别是牛顿力学，研究天体的力學運動和形狀。研究對象是太陽系內天體與成員不多的恆星系統。以牛頓、拉格朗日與航
+- [可见光天文学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a60cc1bbe7.html) — 可见光天文學是通过光学天文望远镜接收到的宇宙天体发射的可见光来研究天体的物理、化学性质的一门学科。可见光天文學是光學天文學的一部份，光學天文學中也有利用電磁波譜中不可見光的天文學，
+- [空间天文学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d985e7cecc.html) — 空间天文学是指由地球外圍大氣層到大氣層外的空間進行天文觀測與研究的科學。因為大氣層的存在，許多電磁波段如 Xray與紅外線對天文學家來說是不透明的，即使在可見光波段，也會受到大氣擾
+- [观测天文学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13093ef275.html) — 觀測天文學（英語：Observational astronomy）是天文學的一個分支，常用於取得數據以與天文物理學的理論比對，或以測量所得的物理量解釋模型的涵義。在實務上，通過望遠
+- [銀河系天文學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd07e74ac2.html) — 銀河系天文學（英語：Galactic astronomy）是研究我們的銀河系和其所有内容。相對來說，星系天文學是研究在我們銀河系之外的一切，包括所有其他的星系。
+- [太陽天文學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b9a78351f.html) — 太陽天文學是恆星天文學中研究太陽的分支。
+- [天文统计学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b346527f4c.html) — 天文统计学（英語：Astrostatistics）是一门涉及了天体物理学，统计分析和数据挖掘的交叉学科。它用于处理自动化巡天扫描生成的海量数据，刻画复杂的数据集，并利用天文学数据限
+- [多信使天文学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a74d10e387.html) — 多信使天文学（英語：Multi-messenger astronomy）是基于针对各种不同的“信使”（messenger）信号的、相互协作的天文观测和解释的一种天文学。行星际探测器
+- [大地天文學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85017ea0a4.html) — 大地天文學或天文大地測量學（天體大地測量學）是將天文學的方法應用於大地測量網和其它大地測量科技項目。
+
 ### 东辽（13 条）
 - [耶律留哥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5207190bfb.html) — 耶律留哥（1165年—1220年），金朝末年人物，原来是生活在金朝东北地区的契丹人，後來起兵叛金，依附大蒙古国，並建立政權。
 - [耶律厮不](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c36d3ada54.html) — 耶律厮不（12世纪？—1216年），一作耶律斯布，契丹人，耶律留哥的弟弟。金朝贞祐元年（1213年），在辽东与耶律留哥反金，耶律留哥封他为郡王。贞祐三年（1215年），耶律留哥攻占
@@ -2854,6 +3126,19 @@
 - [软流圈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12e6d7dc52.html) — 软流圈（Asthenosphere）是地球地幔的一部分弱塑性变形区域，位于岩石圈的下面、中间圈的上面，其软流圈下界在地表以下80-200km深处。
 - [莫霍计划](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f399db5cf6.html) — 莫霍计划（英語：Project Mohole）是美国一项试图钻穿地壳到达莫霍面的计划，为高调的太空竞赛提供地球科学补充。该项计划最早于1952年由美国多样性协会向国家科学基金会提出
 
+### 乐器（11 条）
+- [音乐工艺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b813deef37.html) — 音乐工艺（或音乐技术，英文：Music Technology）是现代学术领域的一门，主要研究及开发工艺与技术在音乐艺术上的应用，如各类电子硬件配备及电脑软件在现代音乐制作上的使用，
+- [撥奏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f82bb09d2.html) — 撥奏（義大利語：Pizzicato，/ˌpɪtsɪˈkɑːtoʊ/，義大利語：[pittsiˈkaːto]；原意為“捏”，或概稱為“彈撥”）是一種彈撥弦樂器琴弦的演奏技巧。實際的演
+- [乐器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-deb1b2db04.html) — 樂器，也稱為音樂工具，泛指可以發聲演奏音樂的工具。根據構造或發聲原理，樂器可以細分作多个分類：氣鳴樂器、弦鳴樂器、膜鳴樂器巴松管體鳴樂器。從考古文物來看，史前時代的人類就已經使用多
+- [音叉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd40c47468.html) — 音叉由彈性金屬（多為鋼）製成，末有一柄，兩端分叉，型如拉丁字母‘U’。音叉擁有一固定的共振頻率，受到敲擊時則震動，在等待初始時的泛音列過去後，音叉發出的音響就具有固定的音高。一個音
+- [節拍器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e64677f9c0.html) — 節拍器（Metronome），又叫拍子機，是一種能規律發出聲音或視覺效果來顯示節拍的器材，通常用來提供一個穩定的節拍和速度；音樂上以每分鐘幾拍（Beats Per Minute，B
+- [拾音器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-452b03dd1c.html) — 拾音器（英語：pickup）是一種引起機械振動的換能器，常見於弦樂器的裝置上，如電吉他、電貝斯、或電提琴，將樂音轉換成電子訊號，樂器經由導線連接到放大器或吉他音箱之類的揚聲器，以便
+- [臀鈴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8dadfae072.html) — 臀鈴（賽夏語：Tabaa'sang），又稱為臀板或是背響，是台湾原住民赛夏族巴斯达隘唯一的傳統樂器，具有避邪招福的作用。
+- [水晶缽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f7b47facb.html) — 水晶缽（crystal singing bowls），是普遍利用石英砂製成的缽。透過敲擊缽，可產生類似梵音的音樂。也有許多瑜珈或心靈療程以其為招牌。該缽依大小單價可高可低。
+- [高加索多爾鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-99815831f0.html) — 高加索多爾鼓（亞美尼亞語：Դհոլ，阿塞拜疆語：Nağara，車臣語：Фуотт，喬治亞語：დოლი，俄語：Доули）是流行於高加索地区的多爾鼓。高加索戰士在战斗中使用這種鼓，今
+- [乐器法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a1f5418fa.html) — 乐器法是音乐领域配器学的一个分支，配器学包括乐器法与配器法两大块，乐器法是研究单个乐器的性能、音色、音域、特点等；配器法是研究多种乐器合奏时的音响效果。配器学应用在现代电声乐、流行
+- [阿拉伯乐器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b3be28094.html) — 阿拉伯乐器大致可分为三类：弦乐器、管乐器和打击乐器。它们都由阿拉伯地区的古代文明演变而来。
+
 ### 动物（11 条）
 - [社会性动物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-798bb154ce.html) — 社会性動物也稱為群居動物，例如狗、猴子、大猩猩、蜜蜂、狮子、蚂蚁。它们群族中，可能由一个到多个家庭组成。每个家庭成员各自有比较明显的地位。
 - [無腔動物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52137f328e.html) — 无腔动物亚门（學名：Acoelomorpha）是異無腔動物門下的一個亚门，擁有浮浪幼虫样动物的特徵。無腔動物差不多完全是水生的，除了兩種淡水物種外，全為海洋動物。牠們棲息在沉積物中
@@ -3016,18 +3301,6 @@
 - [日月盾牌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-708e161b3d.html) — 日月盾牌（邵語：Rifiz），是台灣邵族的傳統文物，象徵著最高祖靈，會在邵族的年祭上出現。
 - [炮挡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e475ab618.html) — 炮挡是一种装在步兵支援武器（如机枪、大砲）上的装甲板。一些配有支架的机枪和火炮装上金属装甲板後可以保护枪炮手免受輕型武器射击和爆炸帶來的破片杀伤。炮挡的主要缺点是它阻擋了使用者正面
 
-### 先天性疾病（10 条）
-- [成骨不全症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf9baa1f54.html) — 成骨不全症（osteogenesis imperfecta），簡稱OI，又稱脆骨症，是一種主要影響骨骼的遺傳性疾病。它導致骨骼容易骨折。嚴重程度可能從輕微至嚴重。其他症狀可能包括藍
-- [囊腫性纖維化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-59d05b5bb8.html) — 囊肿性纤维化（英語：cystic fibrosis，缩写作 CF），亦稱為囊腫性纖維變性、囊腫纖維症、纖維性囊腫或囊纖維變性，是一种遺傳疾病，此病症最常影響肺臟，但也常發生於胰臟、
-- [天閹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20bcb1b242.html) — 天閹，亦称天宦、隱宮，意思是男子而先天性阴茎短小甚至缺失；或是非男非女的陰陽人。
-- [先天性橫膈疝氣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-973538f5cd.html) — 先天性橫膈疝氣（congenital diaphragmatic hernia）或先天性膈疝，是由于先天性膈肌发育缺损，腹腔脏器或内容物经缺损处进入胸腔而形成的疝。
-- [先天性碘缺乏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbb3242eab.html) — 先天性碘缺乏症候群（congenital iodine deficiency syndrome，CIDS），ICD-11称作缺碘性先天性甲状腺功能减退症（congenital hy
-- [扁平足](https://feng20100326.github.io/obscure-knowledge/entries/wiki-711aab3e31.html) — 扁平足（英語：Flat feet）為一種足部畸形。正常的脚底是自然的弓形，但扁平足脚底基本是平的，足弓不明顯，有双脚扁平和单脚扁平。
-- [動靜脈畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-313e848c21.html) — 動靜脈畸形（英語：arteriovenous malformation, AVM）是指動脈與靜脈間的異常連接，繞過微血管系統。此類血管異常通常是先天性障碍。較廣為人知的好發部位，在
-- [平腦症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a98a75b8e.html) — 平腦症（英語：lissencephaly） 是一种先天性的脑部缺陷病。为希腊文"lissos"（平滑的）和"encephalos"（大腦）的结合。
-- [無腦畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-245faf1727.html) — 无脑畸形（英語：anencephaly）是胚胎发育期間，出現顱骨缺陷导致脑组织暴露，以及腦部發育不全的罕見先天性疾病，肇因於受精后第23至第26天内神经管顶部闭合不全而形成，属于神
-- [先天性障碍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66f06ef865.html) — 先天性障礙（congenital disorder）又稱出生缺陷（birth defect）、先天缺陷（congenital defect），视情况有时称先天性疾病、先天畸形，是指
-
 ### 发光矿物（10 条）
 - [無水芒硝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-101acf5572.html) — 無水芒硝（英語：Thénardite）是一種無水硫酸鹽礦物 ，化學式為Na2SO4。它存在於乾旱的蒸發岩環境中，特別是湖泊和旱湖。它也以風化和火山噴氣孔周圍的昇華沉積物的形式出現在
 - [硅硼钙石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6da3c286b6.html) — 硅硼钙石（英語：Datolite是一種氫氧化硼鈣矽酸鹽，CaBSiO4(OH)。 該礦物於 1806 年被埃斯馬克 (Jens Esmark)命名。名稱意爲為“分裂”和 “石頭”，
@@ -3075,6 +3348,18 @@
 - [台湾骨碎补](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c04ee5ab87.html) — 台湾骨碎补（学名：Davallia formosana），又名大叶骨碎补，为骨碎补科骨碎补属下的一个种，主要分布于‌台湾‌、福建、广东、海南、广西、云南等地，以及越南北部、柬埔寨等
 - [吊岩风](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f11d58847.html) — 吊岩风，别名：爬山虎，单吊根，上树蜈蚣。葡萄科爬山虎属植物-异叶爬山虎。拉丁学名：Parthenocissus heterophylla (Bl.)Merr.药用部分：异叶爬山虎的
 - [半夏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-491f3a21b3.html) — 半夏（學名：Pinellia ternata）又名三叶半夏（山西、河南、广西）、三步跳（湖北、四川、贵州、云南）、麻芋果（贵州）、田里心、无心菜、燕子尾、地慈姑、地鹧鸪、地文、和姑
+
+### 慢性病（10 条）
+- [子宮頸癌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-44fa879521.html) — 子宮頸癌（英語：Cervical cancer，又稱宮頸癌），為發生在子宮頸的癌症，源自於不正常細胞的生長，能侵襲或轉移至身體其他部位。早期通常不會有症狀，而晚期時可能有不正常的陰
+- [冠狀動脈疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3069f7d89c.html) — 冠状动脉疾病（coronary artery disease，CAD）简称冠脉病，是冠状动脉结构和（或）功能异常，引起冠脉狭窄、痉挛、闭塞、动脉瘤、夹层的疾病。冠脉病最常见由粥样硬
+- [哮喘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-878d76b2f8.html) — 哮喘（英語：asthma）又稱气喘，是与气道高反应性相关的慢性非特异性炎症性疾病，属I型超敏反应性疾病。主要特征是出现广泛多变的可逆性气流受限，并引起反复发作性的喘息、胸闷、咳嗽等
+- [癫痫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-877fffaa79.html) — 癲癇（英語：Epilepsy）又稱腦癇症，是一種神經性疾患，特徵為反覆地癲癇發作，即為重複發作或長或短的嚴重抽搐症狀，可能會造成物理性傷害，甚至骨折。患者傾向在無誘發原因下持續重複
+- [心血管疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0172de84c.html) — 心血管疾病（cardiovascular disease，CVD）是關於心臟或血管的疾病，又稱為循環系統疾病、迴圈系統疾病。常見的心血管疾病包括冠狀動脈症候群、中風、高血壓性心臟病
+- [慢性阻塞性肺病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ecaa21233.html) — 慢性阻塞性肺病（英語：Chronic obstructive pulmonary disease，缩写为COPD），常简称为肺阻塞或慢阻肺，是一种以持续性的气流受限为特征的阻塞性肺
+- [子宮內膜異位症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4387885bff.html) — 子宮內膜異位症（Endometriosis，缩写EMs，中文简称内异症）屬於婦科疾病，指的是本當存在於子宮內的內膜組織卻在子宮外的其他地方生長，多數會在卵巢、輸卵管以及子宮附近的組
+- [慢性肾脏病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9b2a21c13f.html) — 慢性肾脏病（chronic kidney disease，CKD）又称慢性肾功能不全或慢性肾衰竭，是一种长期肾脏疾病，在数月至数年期间出现肾功能逐渐丧失，或肾脏结构异常（但功能仍正
+- [溃疡性结肠炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-448be7c45e.html) — 溃疡性结肠炎（英語：ulcerative colitis，缩写作 UC），也称非特异性溃疡性结肠炎，是一種會導致結腸與直腸發炎與潰瘍的慢性疾病。病变通常起源于直肠，持续到结肠近端，
+- [自身炎症性疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cabca32076.html) — 自身炎症性疾病（Autoinflammatory diseases，AIDs）是由基因突变引起其编码蛋白发生改变，造成非抗原依赖性炎症机制被不恰当激活或固有免疫系统失调而引起全身炎
 
 ### 礦物小作品（10 条）
 - [安山岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4850b85d18.html) — 安山岩（英語：andesite）密度約為2.5 - 2.8g/cm3，是一种中性火山喷出岩，是造山带最普通的火山岩，其中含有斑晶，斑晶是中性斜长石，深色矿物有辉石、角闪石，基质为隐
@@ -3224,17 +3509,6 @@
 - [本特规则](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc0849969c.html) — 在化学中，本特法则（英語：Bent's rule）描述并解释了分子的中心原子的轨道杂化与取代基的电负性之间的关系。
 - [变形四面体构型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8069cb299.html) — 在化学上，变形四面体构型是一种分子构型，其中有四个键连接到具有具有C2v分子对称性的中心原子上。
 
-### 慢性病（9 条）
-- [子宮頸癌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-44fa879521.html) — 子宮頸癌（英語：Cervical cancer，又稱宮頸癌），為發生在子宮頸的癌症，源自於不正常細胞的生長，能侵襲或轉移至身體其他部位。早期通常不會有症狀，而晚期時可能有不正常的陰
-- [冠狀動脈疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3069f7d89c.html) — 冠状动脉疾病（coronary artery disease，CAD）简称冠脉病，是冠状动脉结构和（或）功能异常，引起冠脉狭窄、痉挛、闭塞、动脉瘤、夹层的疾病。冠脉病最常见由粥样硬
-- [哮喘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-878d76b2f8.html) — 哮喘（英語：asthma）又稱气喘，是与气道高反应性相关的慢性非特异性炎症性疾病，属I型超敏反应性疾病。主要特征是出现广泛多变的可逆性气流受限，并引起反复发作性的喘息、胸闷、咳嗽等
-- [癫痫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-877fffaa79.html) — 癲癇（英語：Epilepsy）又稱腦癇症，是一種神經性疾患，特徵為反覆地癲癇發作，即為重複發作或長或短的嚴重抽搐症狀，可能會造成物理性傷害，甚至骨折。患者傾向在無誘發原因下持續重複
-- [心血管疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0172de84c.html) — 心血管疾病（cardiovascular disease，CVD）是關於心臟或血管的疾病，又稱為循環系統疾病、迴圈系統疾病。常見的心血管疾病包括冠狀動脈症候群、中風、高血壓性心臟病
-- [慢性阻塞性肺病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ecaa21233.html) — 慢性阻塞性肺病（英語：Chronic obstructive pulmonary disease，缩写为COPD），常简称为肺阻塞或慢阻肺，是一种以持续性的气流受限为特征的阻塞性肺
-- [子宮內膜異位症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4387885bff.html) — 子宮內膜異位症（Endometriosis，缩写EMs，中文简称内异症）屬於婦科疾病，指的是本當存在於子宮內的內膜組織卻在子宮外的其他地方生長，多數會在卵巢、輸卵管以及子宮附近的組
-- [慢性肾脏病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9b2a21c13f.html) — 慢性肾脏病（chronic kidney disease，CKD）又称慢性肾功能不全或慢性肾衰竭，是一种长期肾脏疾病，在数月至数年期间出现肾功能逐渐丧失，或肾脏结构异常（但功能仍正
-- [溃疡性结肠炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-448be7c45e.html) — 溃疡性结肠炎（英語：ulcerative colitis，缩写作 UC），也称非特异性溃疡性结肠炎，是一種會導致結腸與直腸發炎與潰瘍的慢性疾病。病变通常起源于直肠，持续到结肠近端，
-
 ### 動物學（9 条）
 - [內骨骼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c371dd6f9.html) — 內骨骼是動物骨骼系统的一種，是处于表皮之下身体内部的支撐架構，由矿化的硬组织（硬骨）和致密结缔组织（软骨和韧带）組成，被皮肤或肌肉等软组织包裹覆盖。
 - [動物認知](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b038ca5201.html) — 動物認知是指非人類的動物精神能力的研究。動物認知從比較心理學發展出來，包括動物情緒和動物學習研究，但也受到動物行為學、行為生態學、演化心理學研究的強烈影響。因此科學家有時會使用認知
@@ -3278,6 +3552,17 @@
 - [三异丙胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-04778222b8.html) — 三异丙胺是一种有机化合物，由三个异丙基和中心的一个氮原子组成。作为一种受阻的叔胺，三异丙胺可用作非亲核碱和聚合物的受阻胺类光稳定剂。然而，其应用受到其相对较高的成本和合成难度的限制
 - [磷氮烯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-218947b31b.html) — 磷氮烯（又称磷腈）是指一类含有五价磷和磷-氮双键的有机磷化合物。一类磷氮烯的化学式为R–N=P(–NR2)3。这些磷氮烯又称为氨亚基-λ5-磷烷或膦酰亚胺。它们是超强碱。另一类磷氮
 - [3,5-二甲基吡啶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5979179230.html) — 3,5-二甲基吡啶（英語：3,5-Dimethylpyridine或3,5-Lutidine）是一种含氮杂环化合物，结构简式(CH3)2C5H3N，为二甲基吡啶的六种同分异构体之一
+
+### 建築小作品（9 条）
+- [建筑光学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d138de978.html) — 建筑光学是建筑物理的一个组成部分。主要研究建筑内部的天然光和人工光的照明，创造良好的光环境。
+- [動線](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ffef73298f.html) — 動線，是建築與室內設計的用語之一。意指人在室內室外移動的點，連合起來就成為動線。優良的動線設計在博物館等展示空間中特別重要，如何讓進到空間的人，在移動時感到舒服，沒有障礙物，不易迷
+- [地下聖堂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3789e522a1.html) — 地下聖堂，或稱為地下聖壇，是指位於教堂的地下空間，主要位於教堂祭台、後殿或聖所下方，通常為石室構造；如作為墓室使用，中文又別稱為「地下墓室」。其詞源來自拉丁文「crypta」（英文
+- [三合土](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e68212e433.html) — 三合土是指以三種或以上材料混合而成的建築用土壤。一般指一些傳統的混合建築用土如夯土、敲土等。常见的组成有石灰、粘土和细砂，其实际配比视泥土的含沙量而定。经分层夯实，具有一定强度和耐
+- [凱悅中心](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7af7fbbbe1.html) — 凱悅中心為一幢2005年完成位於美國芝加哥的大廈，为凯悦酒店集团总部。這幢48層的摩天樓高207公尺（679呎）立於偉基河畔南。凱悅中心樓地板面積約164,000平方公尺，裝有28
+- [巴格达塔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b75defa5b3.html) — 巴格达塔（阿拉伯語：برج بغداد）原名国际萨达姆塔，是一座位于伊拉克巴格达的电视塔。塔建成于1994年，取代了毁于海湾战争的通讯塔。在顶部有旋转餐厅和观景台。2003年伊拉克
+- [承壓含水層](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b86e13828b.html) — 承壓水所在的地質層面稱之爲承壓含水層，是充滿於上下兩隔水層之間的含水層中的水。它承受壓力，當上覆的隔水層被鑿穿時，水能從鑽孔上升或噴出。由於承壓水有頂板，因而有與潛水不一樣的特點：
+- [亭樓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6bf51a121c.html) — 亭樓（拉丁語：papilio；法語：pavillon；英語：pavilion）是一種由立柱支撐的中空建築。語源出自拉丁語papilio，係由鱗翅目昆蟲（蝶、蛾）翅膀的狀態隱喻而來。
+- [朗布依埃城堡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb5e6c88f9.html) — 朗布依埃城堡（法語：Château de Rambouillet）是法國法蘭西島大區城市朗布依埃的一座法式城堡，位於巴黎東南50公里處。朗布依埃城堡目前是法國總統的別邸之一。
 
 ### 唐朝（8 条）
 - [景教](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d37f5ece86.html) — 景教，又称虔贞教，即唐代正式传入中国的基督教聶斯脫里派，亦即現今的東方亞述教會。景教起源於今日敘利亞，由出生於安條克的敘利亞教士君士坦丁堡牧首聶斯脫里於公元428年至431年之間創
@@ -3580,6 +3865,15 @@
 - [自由基引发剂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de2d5dd020.html) — 自由基引发剂（英語：Radical initiator）指能够在化学反应中较容易地产生自由基的一类物质。这类物质一般都有容易断裂（低键离解能）的共价键。常用的自由基引发剂包括卤素（
 - [氢化三丁基锡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d57dd947f.html) — 氢化三丁基锡 是一种有机锡化合物 ，化学式 (C4H9)3SnH。 它是一种无色液体，可溶于有机溶剂。  这种化合物是有机合成里，氢原子的来源。
 
+### 天空区域（7 条）
+- [哈勃超深空](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc1ea4b4d8.html) — 哈伯深領域（英文：Hubble Ultra Deep Field，HUDF）是一張外太空照片，顯示的是天爐座的一小部份。哈勃空间望远镜的先進巡天照相機（Advanced Camer
+- [哈勃深空](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a19a1fea1.html) — 哈勃深空（英語：Hubble Deep Field，縮寫為HDF）是一張由哈勃太空望遠鏡所拍攝的小區域天空圖像。拍攝位置在大熊座，所覆蓋範圍之寬度只有2.6弧分，面積為全天面積的2
+- [哈勃南天深空](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0557fd4df4.html) — 哈伯南天深空（英語：Hubble Deep Field South）是使用哈伯太空望遠鏡的第二代廣域和行星照相機在1998年9月和10月間的數百張單張影像疊加合成的。它遵循了哈伯深
+- [創生之柱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-276a29c5ac.html) — 創生之柱是由哈伯太空望遠鏡及韋柏太空望遠鏡拍攝，位於巨蛇座的鷹星雲內由星際氣體和塵埃構成的四個象鼻管結構，距離地球6,500—7,000光年（2,000—2,100秒差距；61—6
+- [神秘山](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4c1628778.html) — 神秘山，是由哈勃太空望远镜拍摄的一幅照片，图中有大量五颜六色尘埃和气体，并且形成了崎岖陡峭的柱形结构。
+- [哈伯遺贈場](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5445236ee3.html) — 哈伯遺贈場是一張在天爐座中一小塊空間的影像，估計包含265,000個星系。最初發布的是哈伯太空望遠鏡16年來累積的數據。回顧大約130億年（宇宙大爆炸之後約4億至8億年），被用來尋
+- [韋伯的首次深空](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5d2b7e913.html) — 韋伯的首次深空（英語：Webb's First Deep Field），中国大陆又译韦布的首次深空，是詹姆斯·韦伯太空望远镜（JWST）正式運作所拍下的全假色星系照片，此張照片紀錄
+
 ### 染料（6 条）
 - [煌綠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f60739191a.html) — 煌綠（英語：Ethyl Green 或Brilliant Green）也稱為乙基綠，分子式C27H35N3ClBr，是具有金属光泽的绿色微结晶或亮绿色粉末。溶于水，显蓝绿色。稍溶于
 - [DyLight Fluor](https://feng20100326.github.io/obscure-knowledge/entries/wiki-afd0947255.html) — DyLight Fluor是由Dyomics和赛默飞世尔科技（英語：Thermo Fisher Scientific）合作开发的系列荧光染料。该类染料具有光谱覆盖范围广、荧光强度高
@@ -3723,6 +4017,14 @@
 - [裴岑纪功碑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc7a35e823.html) — 裴岑纪功碑，全称敦煌太守裴岑纪功碑，是清代将领岳钟琪在新疆巴尔库尔地区发现的记载汉代将领裴岑战绩的石碑。2019年5月为止，裴岑纪功碑是新疆境内发现的立碑时间第二早且最早被重新发现
 - [陷陣營](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea7122544a.html) — 陷陣營是指東漢末年呂布軍帳下一支獨特、裝備精良的精銳部隊。雖然士兵不多，但在作戰時極為勇猛，以至「每所攻擊無不破者」，故有美譽謂「陷陣營」。
 - [任尚碑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e9b650ec9.html) — 任尚碑，也被称为汉平戎碑、汉永元五年碑，是于中华人民共和国新疆维吾尔自治区哈密市巴里坤哈萨克自治县被发现的东汉碑刻。任尚碑可能是任尚征讨并斩杀了於除鞬后，南还伊吾（今新疆哈密）后于
+
+### 杂种植物（6 条）
+- [楮构](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d1ff326181.html) — 楮构（学名：Broussonetia × kazinoki），又名楮、小構樹，为桑科构属的一个杂交种。分布在朝鲜、台湾、日本以及中国大陆的西南、华南等地，生长于海拔200米至2,0
+- [加杨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4759221acd.html) — 加杨（学名：Populus × canadensis）是杨柳科杨属的一种杂交植物，由Populus nigra和Populus deltoides杂交而来。分布在中国大陆的广东、西
+- [臭鼬 (大麻)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ae54d9ad2.html) — 臭鼬（英語：Skunk）是多种高四氢大麻酚（THC）浓度的Hybrid大麻品种的总称。
+- [荷兰榆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3883b8e3c.html) — 荷蘭榆（學名：Ulmus × hollandica）是分佈于歐洲的歐洲山榆和歐洲野榆自然雜交產生一種榆，後來經過人工栽培其分佈範圍又進一步擴大。
+- [红叶石楠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f451eb0c0.html) — 红叶石楠（学名：Photinia × fraseri）是石楠属的一个杂交品种，由Photinia glabra和Photinia serratifolia杂交而成。高可达5米，耐寒
+- [令箭荷花](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66f38ce9d3.html) — 令箭荷花（英語：epicactus, orchid cactus）是某些花朵美丽的红尾令箭属植物及其杂交品种的统称，有红、粉、紫、黄、白等多种花色。英文中有时称之为“昙花”（epi
 
 ### 真菌（5 条）
 - [拟单毛菌门](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a87c0f6e0.html) — 拟单毛菌门（學名：Monoblepharomycota）又譯作單毛壺菌門、单毛菌门，是真菌界的一個門，其下包括擬單毛菌綱與透明針形藻綱。過去此門之下還有類壺菌綱（Sanchytri
@@ -4084,6 +4386,11 @@
 - [明朝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66ec28869e.html) — 明朝（1368年1月23日—1644年4月25日）是中國歷史上繼元朝之後的帝制政權，也是最后一个由汉族建立的大一统朝代。历经12世、16位皇帝，国祚276年。
 - [明朝歷史](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfc0b60417.html) — 明朝历史，在中國歷史學家的定義，自1368年朱元璋金陵稱帝為始，至1644年李自成攻入北京為止的历史情況 。但是明朝的餘絮有1662年滅亡的南明政权與1683年滅亡的臺灣明鄭王朝。
 
+### P進數（3 条）
+- [自守数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c792bbedc8.html) — 自守数（Automorphic Number，中国大陆一些文献中也称为同构数）：是其任意次幂的末几位数字等于这个数本身的数。在十进制数字中，5、6、25、76、376、625、……
+- [P進數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-deffec32cc.html) — p进数（英語：p-adic number），是数论中的概念，也称作局部数域，是有理数域拓展成的完备数域的一种。这种拓展与常见的有理数域ℚ到实数域ℝ、复数域ℂ的数系拓展不同，其具体在
+- [P进数分析](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2a4504710.html) — p进数分析是研究变量为p进数的函数之分析性质的数学分支，属于数论研究中的领域。
+
 ### 球囊菌門（3 条）
 - [球囊菌門](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a98477b25.html) — 球囊菌門（學名：Glomeromycota）又稱聚合菌門、鏽球菌門、叢枝菌根真菌（AM fungi, AMF），是真菌界的一個門，已發現超過400種物種。球囊菌門的真菌幾乎皆與陸生
 - [球囊菌綱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-185ef0537a.html) — 球囊菌綱（学名：Glomeromycetes）为球囊菌门的一纲。
@@ -4247,10 +4554,6 @@
 - [万历十五年：白银占明代 GDP 约四分之一](https://feng20100326.github.io/obscure-knowledge/entries/wanli-silver.html) — 据黄仁宇《万历十五年》的估算，明代白银流通量约占当时国民生产总值的四分之一，白银大量流入使货币地租成为赋税折色的基础，也使财政极度依赖外部输入。
 - [大明亡于制度性腐烂：财政、边防与纠错机制的三重失效](https://feng20100326.github.io/obscure-knowledge/entries/mingchao-zhidu.html) — 《明朝那些事儿》给出的解释框架是：明亡非因一人昏庸，而是制度被当作可交易工具、财政与边防同时失效、且系统内缺乏纠错机制，导致慢性崩塌。
 
-### 乐器（2 条）
-- [音乐工艺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b813deef37.html) — 音乐工艺（或音乐技术，英文：Music Technology）是现代学术领域的一门，主要研究及开发工艺与技术在音乐艺术上的应用，如各类电子硬件配备及电脑软件在现代音乐制作上的使用，
-- [撥奏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f82bb09d2.html) — 撥奏（義大利語：Pizzicato，/ˌpɪtsɪˈkɑːtoʊ/，義大利語：[pittsiˈkaːto]；原意為“捏”，或概稱為“彈撥”）是一種彈撥弦樂器琴弦的演奏技巧。實際的演
-
 ### 方言（2 条）
 - [乡音苑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ce910991e.html) — 乡音苑（Phonemica）是一个線上方言錄音資料庫，收錄中國各地方言短句和口述故事，由用戶發音投稿，以Creative Commons版權釋出。創辦人司圓直（Steve Hans
 - [越南語方言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83bab65436.html) — 越南語方言，大致分做3類。三者間的差異主要在音韻和詞彙上，文法上的差異非常小。
@@ -4298,10 +4601,6 @@
 ### 东晋政治（2 条）
 - [义熙土断](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad1b3ce4ba.html) — 义熙土断，是东晋末年的一次土断。土断是东晋南朝整顿地方行政机构，清查户籍、废除侨置郡县，使侨寓户口编入所在郡县、确保赋役的措施。
 - [鎮之以靜政策](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86731a9905.html) — 鎮之以靜政策，是在東晉初期由宰輔王導推行的政策。他以「鎮之以靜，群情自安」的方針穩固政局、安撫百姓及抵抗外敵。他為政寬簡，對世族息事寧人，自奉較儉約，協助司馬睿政權遷至人生地不熟的
-
-### P進數（2 条）
-- [自守数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c792bbedc8.html) — 自守数（Automorphic Number，中国大陆一些文献中也称为同构数）：是其任意次幂的末几位数字等于这个数本身的数。在十进制数字中，5、6、25、76、376、625、……
-- [P進數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-deffec32cc.html) — p进数（英語：p-adic number），是数论中的概念，也称作局部数域，是有理数域拓展成的完备数域的一种。这种拓展与常见的有理数域ℚ到实数域ℝ、复数域ℂ的数系拓展不同，其具体在
 
 ### 公害病（2 条）
 - [烏腳病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67648f436a.html) — 烏腳病（英語：blackfoot disease）為1950年代末期，台灣西南沿海地區特有的末梢動脈阻塞疾病，因患者雙足發黑而得名，臺語俗稱烏焦蛇 (oo-ta-tsuâ)。烏腳病
@@ -4511,6 +4810,30 @@
 - [浪葉花燭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-038c2bf922.html) — 浪葉花燭（学名：Anthurium cubense）為天南星科花燭属多年生宿根常綠草本植物。原生於熱帶美洲乾燥地區，1898年在古巴被發現。
 - [垂葉花燭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd5bf779e0.html) — 垂葉花燭（学名：Anthurium wendlingeri）為天南星科花燭属下之一種多年生宿根附生草本植物。原生於哥倫比亞、哥斯大黎加、尼加拉瓜與巴拿馬等地熱帶雨林中。習於叢生。
 
+### 西汉背景作品（2 条）
+- [帝国的兴衰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73059eb231.html) — 《帝国的兴衰》是中国中央电视台制作的一部5集电视紀錄片（后被剪辑成3集），于2011年制作。该片于2010年2月3日在中国中央电视台纪录频道首播。
+- [鱼藻宫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9ee81b48e.html) — 《鱼藻宫》，又名《斩戚姬》或《斩戚妃》，京剧剧目，1929年陈墨香编剧，取材于《史记》《汉书》等古典名著，情节略有差异，荀慧生饰演主角戚姬（花衫旦），是荀派经典悲剧，四大名旦“四妃
+
+### 南北朝军事（2 条）
+- [質任制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-879715be55.html) — 質任制是魏晉時期為了推行兵戶制而採取的措施，讓要出戰的將領和兵戶的家人居住在國家重地，如洛陽等地，以作為人質，防止他們叛逃。曹魏時期針對的是將領的家人和兵戶，而到兩晉時期則是只針對
+- [世兵制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-397eed7d36.html) — 世兵制為魏晉南北朝通行的一種強制部分國民世代當兵的制度，世兵制亦稱為軍戶制或士家制。創立於三國時期，盛於西晉，在東晉南朝時逐漸衰弱，北朝後期，世兵制逐漸為府兵制所取代。
+
+### 實驗樂器（2 条）
+- [腦波樂器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9119bf84e9.html) — 腦波樂器（英語：encephalophone）或腦電波樂器（electroencephalophone）是一種透過腦電波（測量原理同腦電圖）產生或調控音樂的實驗性樂器，其也可作為診
+- [水琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89b8ef8d30.html) — 水琴（英語：waterphone，ocean harp 或 AquaSonic waterphone）是一种利用装有液体（一般为水）的共鸣腔以及共鸣腔下方的共鸣盘进行发声的乐器。共
+
+### 生理學（2 条）
+- [稀有元素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcc6d01956.html) — 稀有元素是指自然界中储量稀少（一般地壳丰度为100ppm以下）或分布稀散、很少富集成礦的元素。部分稀有元素常用来制造特种金属材料或特殊元件，如特种钢、合金、永久磁鐵等，在飞机、火箭
+- [分泌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4cc74acde3.html) — 分泌（英語：Secretion）是使物质（比如细胞、腺体分泌的化学物质）从细胞或生命体中的一个点向另一点移动的过程。与之相对的是排泄作用，指的是从细胞或生命体中移除某些特定物质的过
+
+### 疾病題材作品（2 条）
+- [許個願吧！大喜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41301848cf.html) — 《許個願吧！大喜》，是颗粒所画的漫画。背景在校园，故事风格从甜蜜走向催泪。內容描述主角高大喜是不良少年除了戴老師没人敢和他過招。某日，老師要照顧住院的女兒天樂没办法就把大喜帶去，大
+- [空氣殺人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c75610366.html) — 《空氣殺人》（韓語：공기살인；英語：TOXIC）是2022年上映的一部韓國劇情片，本片改編自電影《希望：為愛重生》、《失控隧道》等原作者蘇在元作家的小說《菌》，劇本由《No Bre
+
+### 語言學期刊（2 条）
+- [方言 (季刊)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5177116154.html) — 《方言》季刊是中国社会科学出版社出版，商务印书馆印刷，北京市报刊发行局发行的刊登语言方言学的权威学术刊物之一，以刊登中国内外语言学界有关汉语方言研究的各种文章为主，其中包括专题论文
+- [大洋洲語言學期刊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bce000b3e0.html) — 大洋洲語言學期刊(Oceanic Linguistics)為一份同行評審的學術期刊，旨在報導大洋洲及部分东南亚原住民語之研究。內容包括了澳大利亚原住民语言、新畿內亞巴布亞諸語言，以
+
 ### 昆虫（1 条）
 - [蝉在地下待的时间，最长可达十七年](https://feng20100326.github.io/obscure-knowledge/entries/dianji-jiuyue.html) — 《昆虫记》中记录了蝉的若虫期极长：蝉在土中靠吸食树根汁液生活，出土羽化后寿命仅约两到三周；其中周期长达十七年的种类，学界称其为“十七年蝉”。
 
@@ -4678,6 +5001,9 @@
 
 ### 植物科名（1 条）
 - [柏科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7060f7c73.html) — 柏科（学名：Cupressaceae）植物广泛分布在全世界，包括27-30个属，（其中有17个属只有单一种），大约有130-140种。
+
+### 移調樂器（1 条）
+- [移调乐器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a55538f212.html) — 移調樂器（英語：transposing instrument）是指樂譜所記載的音高與實際發出聲音的音高（音樂會音高）不同的樂器。當移調樂器奏出一個記載為C音的音高時，將會發出一個不
 
 
 ---

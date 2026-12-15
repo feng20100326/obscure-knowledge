@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-306e9e126b",
+  "title": "VizieR天文星表資料庫",
+  "short_answer": "VizieR天文星表数据库是由史特拉斯堡天文中心提供的天體目錄。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「VizieR天文星表資料庫」",
+   "chapter": "天文学目录",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/VizieR%E5%A4%A9%E6%96%87%E6%98%9F%E8%A1%A8%E8%B3%87%E6%96%99%E5%BA%AB"
+  },
+  "tags": [
+   "天文学目录"
+  ],
+  "body": [
+   "VizieR天文星表数据库是由史特拉斯堡天文中心提供的天體目錄。",
+   "VizieR天文星表数据库的起源可以追溯到1993年的ESA歐洲空間信息系統目錄瀏覽器，一開始只是要服務天文科學的社群，ESIS專案提前用全球資訊網為網路資料庫，可以用一致的方式存取異質性的目錄及資料。",
+   "史特拉斯堡天文中心長期收集及整理天文數據，因此原始的ESIS目錄瀏覽器轉移到史特拉斯堡天文中心，自1996年成立以後，VizieR天文星表数据库就是全球天文學家參考資料的重要來源，這裡可以找到定期在天文学杂志更新的編目資料。新的VizieR服務在1997年由CDS翻新，提昇了資料量及搜尋功能。在2012年3月已有超過9800個目錄。",
+   "現在VizieR天文星表数据库是天体物理学虚拟观测站的主要資料來源之一。"
+  ],
+  "faq": [
+   {
+    "q": "VizieR天文星表資料庫是什么？",
+    "a": "VizieR天文星表数据库是由史特拉斯堡天文中心提供的天體目錄。（本条依据中文维基百科「VizieR天文星表資料庫」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "VizieR天文星表資料庫有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：VizieR天文星表数据库的起源可以追溯到1993年的ESA歐洲空間信息系統目錄瀏覽器，一開始只是要服務天文科學的社群，ESIS專案提前用全球資訊網為網路資料庫，可以用一致的方式存取異質性的目錄及資料。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/VizieR%E5%A4%A9%E6%96%87%E6%98%9F%E8%A1%A8%E8%B3%87%E6%96%99%E5%BA%AB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-306e9e126b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-306e9e126b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/VizieR%E5%A4%A9%E6%96%87%E6%98%9F%E8%A1%A8%E8%B3%87%E6%96%99%E5%BA%AB"
+ }
+}
