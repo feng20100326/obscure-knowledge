@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cfd1a7801c",
+  "title": "二氧基盐",
+  "short_answer": "二氧基盐指含有二氧基阳离子（O2+）的一类不多见的化合物，氧的氧化态为+1/2。该离子由氧气失电子得到：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「二氧基盐」",
+   "chapter": "氧化剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%A7%E5%9F%BA%E7%9B%90"
+  },
+  "tags": [
+   "含氧阳离子",
+   "按阳离子分类的化合物",
+   "有CAS號重定向的物質條目",
+   "氧-氧化合物",
+   "氧化剂"
+  ],
+  "body": [
+   "二氧基盐指含有二氧基阳离子（O2+）的一类不多见的化合物，氧的氧化态为+1/2。该离子由氧气失电子得到：",
+   "O2 → O2+ + e−",
+   "以上的反应需要很大的能量，约为1165kJ/mol，即氧气分子的电离能。",
+   "== 结构 ==",
+   "O2+离子呈顺磁性，与一氧化氮的价电子数相等，其中O-O键键级为2.5，键长为112.3pm，键能为625.1kJ/mol1，伸缩频率为1858cm−1。",
+   "== 制备 =="
+  ],
+  "faq": [
+   {
+    "q": "二氧基盐是什么？",
+    "a": "二氧基盐指含有二氧基阳离子（O2+）的一类不多见的化合物，氧的氧化态为+1/2。该离子由氧气失电子得到：（本条依据中文维基百科「二氧基盐」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "二氧基盐有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：O2 → O2+ + e− 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%A7%E5%9F%BA%E7%9B%90"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfd1a7801c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cfd1a7801c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%A7%E5%9F%BA%E7%9B%90"
+ }
+}

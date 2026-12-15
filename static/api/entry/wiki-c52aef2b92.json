@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c52aef2b92",
+  "title": "氯酸銫",
+  "short_answer": "氯酸銫（英語：cesium chlorate）是一種無機化合物，屬於氯酸鹽，由氯、銫、氧組成，為一種鹽類，其化學式為CsClO3。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「氯酸銫」",
+   "chapter": "氧化剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B0%AF%E9%85%B8%E9%8A%AB"
+  },
+  "tags": [
+   "有CAS號重定向的物質條目",
+   "氧化剂",
+   "氯酸盐",
+   "铯化合物"
+  ],
+  "body": [
+   "氯酸銫（英語：cesium chlorate）是一種無機化合物，屬於氯酸鹽，由氯、銫、氧組成，為一種鹽類，其化學式為CsClO3。",
+   "== 制備 ==",
+   "可由碳酸銫溶解於氯酸後，發生反應而制得",
+   "== 安全性 ==",
+   "由於氯酸銫與硫、磷、碳等还原性物质及有机物、可燃物混合時，经摩擦或撞击后就会发生燃烧和爆炸，所以需小心處理。",
+   "== 參考文獻 =="
+  ],
+  "faq": [
+   {
+    "q": "氯酸銫是什么？",
+    "a": "氯酸銫（英語：cesium chlorate）是一種無機化合物，屬於氯酸鹽，由氯、銫、氧組成，為一種鹽類，其化學式為CsClO3。（本条依据中文维基百科「氯酸銫」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "氯酸銫有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 制備 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B0%AF%E9%85%B8%E9%8A%AB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c52aef2b92.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c52aef2b92.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%B0%AF%E9%85%B8%E9%8A%AB"
+ }
+}

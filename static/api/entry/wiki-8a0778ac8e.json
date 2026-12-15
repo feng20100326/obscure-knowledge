@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8a0778ac8e",
+  "title": "亚历山大对偶",
+  "short_answer": "在数学中，亚历山大对偶是指由 J.W. Alexander于1915年的研究中所发现一种对偶理论。它在随后由帕维尔·亚历山德罗夫和列夫·庞特里亚金等人做了进一步发展。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「亚历山大对偶」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%E5%AF%B9%E5%81%B6"
+  },
+  "tags": [
+   "代数拓扑",
+   "对偶理论",
+   "數學小作品"
+  ],
+  "body": [
+   "在数学中，亚历山大对偶是指由 J.W. Alexander于1915年的研究中所发现一种对偶理论。它在随后由帕维尔·亚历山德罗夫和列夫·庞特里亚金等人做了进一步发展。",
+   "对于欧氏空间、球面或其他的某些流形的一个子空间 X，亚历山大对偶可以用于求 Xc 的同调群。亚历山大对偶是Spanier-Whitehead对偶的一种推广。",
+   "== 定理（亚历山大对偶） ==",
+   "考虑 n 维球面 Sn 的一个紧子空间X，若其局部可缩，则有：",
+   "H~q(Sn∖X)≅H~n−q−1(X)",
+   "其中 H~i(X) 代表空间 X 的 i 维约化同调群，同样，H~i(X) 代表空间 X 的 i 维约化上同调群。"
+  ],
+  "faq": [
+   {
+    "q": "亚历山大对偶是什么？",
+    "a": "在数学中，亚历山大对偶是指由 J.W. Alexander于1915年的研究中所发现一种对偶理论。它在随后由帕维尔·亚历山德罗夫和列夫·庞特里亚金等人做了进一步发展。（本条依据中文维基百科「亚历山大对偶」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "亚历山大对偶有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：对于欧氏空间、球面或其他的某些流形的一个子空间 X，亚历山大对偶可以用于求 Xc 的同调群。亚历山大对偶是Spanier-Whitehead对偶的一种推广。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%E5%AF%B9%E5%81%B6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a0778ac8e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8a0778ac8e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%9A%E5%8E%86%E5%B1%B1%E5%A4%A7%E5%AF%B9%E5%81%B6"
+ }
+}

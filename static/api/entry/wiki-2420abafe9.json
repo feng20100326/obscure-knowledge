@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2420abafe9",
+  "title": "费马小定理",
+  "short_answer": "费马小定理（英語：Fermat's little theorem）是数论中的一个定理。假如a是一个整数，p是一个質数，那么ap−a是p的倍数，可以表示为",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「费马小定理」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E5%B0%8F%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "同余",
+   "数学定理"
+  ],
+  "body": [
+   "费马小定理（英語：Fermat's little theorem）是数论中的一个定理。假如a是一个整数，p是一个質数，那么ap−a是p的倍数，可以表示为",
+   "ap≡a(modp)",
+   "如果a不是p的倍数，這個定理也可以寫成更加常用的一種形式",
+   "ap−1≡1(modp)",
+   "註：如果a是p的倍数，則",
+   "ap−1≡0(modp)"
+  ],
+  "faq": [
+   {
+    "q": "费马小定理是什么？",
+    "a": "费马小定理（英語：Fermat's little theorem）是数论中的一个定理。假如a是一个整数，p是一个質数，那么ap−a是p的倍数，可以表示为（本条依据中文维基百科「费马小定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "费马小定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：ap≡a(modp) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E5%B0%8F%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2420abafe9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2420abafe9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E5%B0%8F%E5%AE%9A%E7%90%86"
+ }
+}

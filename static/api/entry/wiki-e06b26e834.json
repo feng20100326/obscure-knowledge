@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e06b26e834",
+  "title": "音义兼译",
+  "short_answer": "音义兼译（又称音义双译；英語：phono-semantic matching，简称PSM，直译为“音义相配”）是一种翻译方法，就某个原单词选择读音和意义相近的单词或词根，然後再制造新词，比如hacker翻譯成黑客、UFO (unidentified flying object)翻譯成幽浮。这个译法能保留原单词的读音和意义，而新单词有可能會被人逐漸接受。一種類似的譯法是增意音译（英語：semanticized phonetic match",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「音义兼译」",
+   "chapter": "語言接觸",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9F%B3%E4%B9%89%E5%85%BC%E8%AF%91"
+  },
+  "tags": [
+   "構詞學",
+   "社會語言學",
+   "語義學",
+   "語言接觸",
+   "語言純化",
+   "語言類型學"
+  ],
+  "body": [
+   "音义兼译（又称音义双译；英語：phono-semantic matching，简称PSM，直译为“音义相配”）是一种翻译方法，就某个原单词选择读音和意义相近的单词或词根，然後再制造新词，比如hacker翻譯成黑客、UFO (unidentified flying object)翻譯成幽浮。这个译法能保留原单词的读音和意义，而新单词有可能會被人逐漸接受。一種類似的譯法是增意音译（英語：semanticized phonetic matching，简称SPM），其單詞或詞根的含義與原單詞只是間接相關，比如cola翻譯成可樂、mini翻譯成迷你。",
+   "音义兼译与仿译的差别在于，仿译只涉及语义上的翻译，不考虑读音；与音译的差别在于，音译只考虑单词的发音。",
+   "== 历史 ==",
+   "“phono-semantic matching”一词由以色列语言学家诸葛漫创造，因为他质疑埃纳尔·海于根的借词分类。虽然海于根将借词分为替代类和引入类，但PSM则是伪装借词，为“替代类和引入类的混合”。诸葛漫提出另一个多源新词（同时衍生自两个或以上来源的单词）的分类法，包括语音对译、语义化语音对译和音义兼译。",
+   "诸葛漫指出，語文規劃人士（比如希伯来语科学院成员）与平信徒和宗教领袖的民间词源都使用同一种方法。他呼吁辞书学学家和语源学学家了解伪装借词和多源新词广泛出现的现象，不要为多源词项只选择一个来源。",
+   "== 例子 =="
+  ],
+  "faq": [
+   {
+    "q": "音义兼译是什么？",
+    "a": "音义兼译（又称音义双译；英語：phono-semantic matching，简称PSM，直译为“音义相配”）是一种翻译方法，就某个原单词选择读音和意义相近的单词或词根，然後再制造新词，比如hacker翻譯成黑客、UFO (unidentified flying object)翻譯成幽浮。这个译法能保留原单词的读音和意义，而新单词有可能會被人逐漸接受。一種類似的譯法是增意音译（英語：semanticized phonetic match（本条依据中文维基百科「音义兼译」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "音义兼译有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：音义兼译与仿译的差别在于，仿译只涉及语义上的翻译，不考虑读音；与音译的差别在于，音译只考虑单词的发音。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9F%B3%E4%B9%89%E5%85%BC%E8%AF%91"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e06b26e834.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e06b26e834.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%9F%B3%E4%B9%89%E5%85%BC%E8%AF%91"
+ }
+}

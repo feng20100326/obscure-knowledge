@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-1a0433f125",
+  "title": "Strider SMF",
+  "short_answer": "Strider SMF 是美國的Strider Knives為美國海軍陸戰隊專門研發的折疊刀。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Strider SMF」",
+   "chapter": "軍刀",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Strider_SMF"
+  },
+  "tags": [
+   "個人武器",
+   "刀具",
+   "匕首",
+   "戰鬥刀",
+   "美國海軍陸戰隊裝備",
+   "軍刀"
+  ],
+  "body": [
+   "Strider SMF 是美國的Strider Knives為美國海軍陸戰隊專門研發的折疊刀。",
+   "== 歷史 ==",
+   "Strider SMF的研發意在為美國海軍陸戰隊提供專屬的戰鬥刀。",
+   "== 設計 ==",
+   "最初Strider Knives僅生產300把Strider SMF，當中一半為軍人使用，另一半供應給收藏家。民用版的批次有C作辨認，同時沒有Raider的圖案。",
+   "== 使用國 =="
+  ],
+  "faq": [
+   {
+    "q": "Strider SMF是什么？",
+    "a": "Strider SMF 是美國的Strider Knives為美國海軍陸戰隊專門研發的折疊刀。（本条依据中文维基百科「Strider SMF」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Strider SMF有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Strider_SMF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a0433f125.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-1a0433f125.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Strider_SMF"
+ }
+}

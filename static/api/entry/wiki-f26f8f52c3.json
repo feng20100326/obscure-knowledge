@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f26f8f52c3",
+  "title": "惠特尼不等式",
+  "short_answer": "在图论中，惠特尼不等式 (英：Whitney's connectivity inequalities or Whitney's inequalities)，又称为惠特尼连通性不等式，是关于图的连通度的重要不等式，几乎出现于任何一本图论教科书中。该不等式明确地指出了图的点连通度与边连通度以及与图最小度之间的大小关系。但目前关于该定理的提出者是否是哈斯勒·惠特尼还没有统一定论。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「惠特尼不等式」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%83%A0%E7%89%B9%E5%B0%BC%E4%B8%8D%E7%AD%89%E5%BC%8F"
+  },
+  "tags": [
+   "图论",
+   "数学定理",
+   "理论计算机科学",
+   "组合数学"
+  ],
+  "body": [
+   "在图论中，惠特尼不等式 (英：Whitney's connectivity inequalities or Whitney's inequalities)，又称为惠特尼连通性不等式，是关于图的连通度的重要不等式，几乎出现于任何一本图论教科书中。该不等式明确地指出了图的点连通度与边连通度以及与图最小度之间的大小关系。但目前关于该定理的提出者是否是哈斯勒·惠特尼还没有统一定论。",
+   "== 叙述 ==",
+   "对于任何一个非平凡图G，均满足",
+   "κ(G)≤λ(G)≤δ(G)其中κ(G)表示图G的点连通度，λ(G)表示图G的边连通度，δ(G)表示图G的最小度。",
+   "== 证明 ==",
+   "=== 右半边 ==="
+  ],
+  "faq": [
+   {
+    "q": "惠特尼不等式是什么？",
+    "a": "在图论中，惠特尼不等式 (英：Whitney's connectivity inequalities or Whitney's inequalities)，又称为惠特尼连通性不等式，是关于图的连通度的重要不等式，几乎出现于任何一本图论教科书中。该不等式明确地指出了图的点连通度与边连通度以及与图最小度之间的大小关系。但目前关于该定理的提出者是否是哈斯勒·惠特尼还没有统一定论。（本条依据中文维基百科「惠特尼不等式」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "惠特尼不等式有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 叙述 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%83%A0%E7%89%B9%E5%B0%BC%E4%B8%8D%E7%AD%89%E5%BC%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f26f8f52c3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f26f8f52c3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%83%A0%E7%89%B9%E5%B0%BC%E4%B8%8D%E7%AD%89%E5%BC%8F"
+ }
+}

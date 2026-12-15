@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d9ab136032",
+  "title": "最小上界性",
+  "short_answer": "数学中，最小上界性（亦称上确界性，英語：least-upper bound property, LUB） 是实数集和其他一些有序集的基础属性，与实数的完备性等价",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「最小上界性」",
+   "chapter": "数学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9C%80%E5%B0%8F%E4%B8%8A%E7%95%8C%E6%80%A7"
+  },
+  "tags": [
+   "公理",
+   "数学定理",
+   "数学术语"
+  ],
+  "body": [
+   "数学中，最小上界性（亦称上确界性，英語：least-upper bound property, LUB） 是实数集和其他一些有序集的基础属性，与实数的完备性等价",
+   "。  集合X具有最小上界性当且仅当X的任意具有上界的非空子集有最小上界 (上确界)。",
+   "== 性質概述 ==",
+   "=== 實數 ===",
+   "令S為實數集的一個非空子集。",
+   "如果實數x大於或等於所有S中的元素，則x稱為S的上界。"
+  ],
+  "faq": [
+   {
+    "q": "最小上界性是什么？",
+    "a": "数学中，最小上界性（亦称上确界性，英語：least-upper bound property, LUB） 是实数集和其他一些有序集的基础属性，与实数的完备性等价（本条依据中文维基百科「最小上界性」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "最小上界性有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：。  集合X具有最小上界性当且仅当X的任意具有上界的非空子集有最小上界 (上确界)。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9C%80%E5%B0%8F%E4%B8%8A%E7%95%8C%E6%80%A7"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9ab136032.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d9ab136032.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%9C%80%E5%B0%8F%E4%B8%8A%E7%95%8C%E6%80%A7"
+ }
+}

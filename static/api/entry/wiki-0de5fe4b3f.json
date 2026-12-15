@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0de5fe4b3f",
+  "title": "擦音化",
+  "short_answer": "擦音化（Spirantization）是一個輔音弱化（lenition）的過程。在這個過程裡，塞音和破擦音慢慢被弱化成為了擦音。在有些時候，例如塞音的弱化過程中，會產生原來語言沒有的破擦音。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「擦音化」",
+   "chapter": "語言學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%93%A6%E9%9F%B3%E5%8C%96"
+  },
+  "tags": [
+   "語音學",
+   "語言學小作品"
+  ],
+  "body": [
+   "擦音化（Spirantization）是一個輔音弱化（lenition）的過程。在這個過程裡，塞音和破擦音慢慢被弱化成為了擦音。在有些時候，例如塞音的弱化過程中，會產生原來語言沒有的破擦音。",
+   "== 例子 ==",
+   "=== 西班牙語 ===",
+   "在西班牙語，元音間的濁塞音會弱化成擦音：",
+   "鼻音後，以及 d 在流音後除外。",
+   "=== 日語 ==="
+  ],
+  "faq": [
+   {
+    "q": "擦音化是什么？",
+    "a": "擦音化（Spirantization）是一個輔音弱化（lenition）的過程。在這個過程裡，塞音和破擦音慢慢被弱化成為了擦音。在有些時候，例如塞音的弱化過程中，會產生原來語言沒有的破擦音。（本条依据中文维基百科「擦音化」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "擦音化有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 例子 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%93%A6%E9%9F%B3%E5%8C%96"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0de5fe4b3f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0de5fe4b3f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%93%A6%E9%9F%B3%E5%8C%96"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-796afe96d6",
+  "title": "樹莓",
+  "short_answer": "樹莓，又稱樹梅，泛指薔薇科懸鉤子屬多种植物之果實，尤其是空心莓亚属 (subgenus Idaeobatus) 的物种。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「樹莓」",
+   "chapter": "植物俗名",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A8%B9%E8%8E%93"
+  },
+  "tags": [
+   "悬钩子属",
+   "植物俗名",
+   "水果"
+  ],
+  "body": [
+   "樹莓，又稱樹梅，泛指薔薇科懸鉤子屬多种植物之果實，尤其是空心莓亚属 (subgenus Idaeobatus) 的物种。",
+   "英文單詞“raspberry”一般指覆盆子，即學名為Rubus idaeus的物种，但覆盆子只是樹莓的一種；廣義的樹莓包括懸鉤子屬的部分其他物種。",
+   "== 形态 ==",
+   "树莓均为木本多年生植物，果实类型为聚合果，每颗树莓由单朵花中的近100枚心皮联合发育而成，重约3-5克。每个心皮对应一颗成熟树莓中的小核果，成熟时内果皮较硬包裹种子，中果皮多汁，外果皮极薄。",
+   "树莓与同属的黑莓形态、名称类似，不同之处在于树莓的花托并不与果实相连，因此采摘下来的树梅是“空心”的，而黑莓的花托则和多汁的果实部分完全合生，无法分离。",
+   "== 食用 =="
+  ],
+  "faq": [
+   {
+    "q": "樹莓是什么？",
+    "a": "樹莓，又稱樹梅，泛指薔薇科懸鉤子屬多种植物之果實，尤其是空心莓亚属 (subgenus Idaeobatus) 的物种。（本条依据中文维基百科「樹莓」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "樹莓有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：英文單詞“raspberry”一般指覆盆子，即學名為Rubus idaeus的物种，但覆盆子只是樹莓的一種；廣義的樹莓包括懸鉤子屬的部分其他物種。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A8%B9%E8%8E%93"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-796afe96d6.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-796afe96d6.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A8%B9%E8%8E%93"
+ }
+}

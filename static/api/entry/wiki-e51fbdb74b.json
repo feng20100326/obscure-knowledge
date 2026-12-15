@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e51fbdb74b",
+  "title": "柯西中值定理",
+  "short_answer": "柯西中值定理，也叫拓展中值定理，是拉格朗日中值定理的推广，是微分学的基本定理之一。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「柯西中值定理」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9F%AF%E8%A5%BF%E4%B8%AD%E5%80%BC%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "微分学",
+   "数学定理"
+  ],
+  "body": [
+   "柯西中值定理，也叫拓展中值定理，是拉格朗日中值定理的推广，是微分学的基本定理之一。",
+   "== 内容 ==",
+   "如果函数f(x)及g(x)满足",
+   "在闭区间[a,b]上连续；",
+   "在开区间(a,b)内可微分；",
+   "对任意x∈(a,b),g′(x)≠0；"
+  ],
+  "faq": [
+   {
+    "q": "柯西中值定理是什么？",
+    "a": "柯西中值定理，也叫拓展中值定理，是拉格朗日中值定理的推广，是微分学的基本定理之一。（本条依据中文维基百科「柯西中值定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "柯西中值定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 内容 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9F%AF%E8%A5%BF%E4%B8%AD%E5%80%BC%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e51fbdb74b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e51fbdb74b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%9F%AF%E8%A5%BF%E4%B8%AD%E5%80%BC%E5%AE%9A%E7%90%86"
+ }
+}

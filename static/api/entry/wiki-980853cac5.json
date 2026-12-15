@@ -1,0 +1,47 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-980853cac5",
+  "title": "古文字学",
+  "short_answer": "古文字学，也稱古文書學（英語：Paleography） ，為研究古代的文字及手稿，以及書體隨時間變化之学科。古文字学屬於文字學、語言學、歷史或考古的學科。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「古文字学」",
+   "chapter": "語言學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%A4%E6%96%87%E5%AD%97%E5%AD%A6"
+  },
+  "tags": [
+   "书面语",
+   "古文字学",
+   "文本学术",
+   "文本批评",
+   "纸莎草学",
+   "西方書法",
+   "語言學小作品"
+  ],
+  "body": [
+   "古文字学，也稱古文書學（英語：Paleography） ，為研究古代的文字及手稿，以及書體隨時間變化之学科。古文字学屬於文字學、語言學、歷史或考古的學科。",
+   "古文字學主要研究對象：",
+   "古埃及文",
+   "亞述文",
+   "巴比倫文",
+   "甲骨文"
+  ],
+  "faq": [
+   {
+    "q": "古文字学是什么？",
+    "a": "古文字学，也稱古文書學（英語：Paleography） ，為研究古代的文字及手稿，以及書體隨時間變化之学科。古文字学屬於文字學、語言學、歷史或考古的學科。（本条依据中文维基百科「古文字学」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "古文字学有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：古文字學主要研究對象： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%A4%E6%96%87%E5%AD%97%E5%AD%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-980853cac5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-980853cac5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E6%96%87%E5%AD%97%E5%AD%A6"
+ }
+}

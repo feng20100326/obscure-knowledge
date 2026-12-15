@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d8c3422187",
+  "title": "遠海沉積物",
+  "short_answer": "遠海沉積物（Pelagic sediments 或 marine sediments），為那些在深海平原累積的沉積物，屬遠離陸源（陸地來源）的沉積物。陸源沉積物主要由河流繫帶並在大陸棚沉積。遠海沉積物與陸源沉積物混合在一起稱為半遠洋性沉積物（hemipelagic sediment）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「遠海沉積物」",
+   "chapter": "水成岩",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%81%A0%E6%B5%B7%E6%B2%89%E7%A9%8D%E7%89%A9"
+  },
+  "tags": [
+   "水成岩",
+   "海洋地理学术语",
+   "海洋地質學"
+  ],
+  "body": [
+   "遠海沉積物（Pelagic sediments 或 marine sediments），為那些在深海平原累積的沉積物，屬遠離陸源（陸地來源）的沉積物。陸源沉積物主要由河流繫帶並在大陸棚沉積。遠海沉積物與陸源沉積物混合在一起稱為半遠洋性沉積物（hemipelagic sediment）。",
+   "== 主要類別 ==",
+   "遠海沉積物主要分為三大類：",
+   "=== 矽藻軟泥 ===",
+   "矽藻軟泥（Siliceous oozes）由含有二氧化矽的浮游生物的殘骸組成，如矽藻類（diatom）及放射蟲類（radiolaria）。這些軟泥只可以在高生物生產力的地區找到，如兩極海洋及近赤道的上升流（upwelling）地區。此為最少有的遠海沉積物，只佔海床15%的地方。她比鈣質軟泥累積更慢，為每1000年0.2-1厘米。",
+   "=== 鈣質軟泥 ==="
+  ],
+  "faq": [
+   {
+    "q": "遠海沉積物是什么？",
+    "a": "遠海沉積物（Pelagic sediments 或 marine sediments），為那些在深海平原累積的沉積物，屬遠離陸源（陸地來源）的沉積物。陸源沉積物主要由河流繫帶並在大陸棚沉積。遠海沉積物與陸源沉積物混合在一起稱為半遠洋性沉積物（hemipelagic sediment）。（本条依据中文维基百科「遠海沉積物」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "遠海沉積物有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 主要類別 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%81%A0%E6%B5%B7%E6%B2%89%E7%A9%8D%E7%89%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8c3422187.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d8c3422187.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%81%A0%E6%B5%B7%E6%B2%89%E7%A9%8D%E7%89%A9"
+ }
+}

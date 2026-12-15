@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-455cfe21c3",
+  "title": "科爾科匕首",
+  "short_answer": "科爾科匕首（西班牙語：Corvo）是源於智利的刀具。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「科爾科匕首」",
+   "chapter": "軍刀",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A7%91%E7%88%BE%E7%A7%91%E5%8C%95%E9%A6%96"
+  },
+  "tags": [
+   "刀具",
+   "匕首",
+   "小刀",
+   "軍刀"
+  ],
+  "body": [
+   "科爾科匕首（西班牙語：Corvo）是源於智利的刀具。",
+   "== 歷史 ==",
+   "科爾科匕首在智利獨立戰爭和硝石戰爭中被智利士兵大量使用。在奧古斯托·皮諾契特執政期間，科爾科匕首為常見的酷刑及審判工具。",
+   "現時，由FAMAE公司生產的科爾科匕首為智利軍方（包括特種部隊）的制式裝備一部分，同時針對其特性和使用方法，開發相關的武術（西班牙語：Esgrima de corvo）。",
+   "自2025年起，智利軍方在「募兵日」（西班牙語：Día del Soldado Conscripto）的儀式上向新兵授予科爾科匕首。",
+   "== 設計 =="
+  ],
+  "faq": [
+   {
+    "q": "科爾科匕首是什么？",
+    "a": "科爾科匕首（西班牙語：Corvo）是源於智利的刀具。（本条依据中文维基百科「科爾科匕首」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "科爾科匕首有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A7%91%E7%88%BE%E7%A7%91%E5%8C%95%E9%A6%96"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-455cfe21c3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-455cfe21c3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E7%88%BE%E7%A7%91%E5%8C%95%E9%A6%96"
+ }
+}

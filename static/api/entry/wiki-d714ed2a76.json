@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d714ed2a76",
+  "title": "圖運算",
+  "short_answer": "在圖論中，可以藉由圖運算產生一些新的圖。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「圖運算」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9C%96%E9%81%8B%E7%AE%97"
+  },
+  "tags": [
+   "图论",
+   "數學小作品"
+  ],
+  "body": [
+   "在圖論中，可以藉由圖運算產生一些新的圖。",
+   "== 一元運算 ==",
+   "=== 基礎運算 ===",
+   "圖的基礎運算，就是藉由從原先的圖上，經由簡單局部的更動，所產生的新的圖形，例如對頂點或是邊進行增加或是刪減，或是將頂點合併或是分開。",
+   "=== 進階運算 ===",
+   "圖的進階運算，就是藉由從原先的圖上，經由複雜的更動，所產生的新的圖形，例如:"
+  ],
+  "faq": [
+   {
+    "q": "圖運算是什么？",
+    "a": "在圖論中，可以藉由圖運算產生一些新的圖。（本条依据中文维基百科「圖運算」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "圖運算有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 一元運算 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9C%96%E9%81%8B%E7%AE%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d714ed2a76.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d714ed2a76.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9C%96%E9%81%8B%E7%AE%97"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a29860cb08",
+  "title": "薑花",
+  "short_answer": "薑花（學名：Hedychium coronarium，英文名稱：Coronarious Gingerlily 、 Ginger Lily），為薑科薑花屬的多年生植物。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「薑花」",
+   "chapter": "草本花卉",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%96%91%E8%8A%B1"
+  },
+  "tags": [
+   "中药",
+   "姜花属",
+   "草本花卉",
+   "藥用植物"
+  ],
+  "body": [
+   "薑花（學名：Hedychium coronarium，英文名稱：Coronarious Gingerlily 、 Ginger Lily），為薑科薑花屬的多年生植物。",
+   "该物種是古巴的国花。",
+   "== 名稱 ==",
+   "因根莖及葉狀似生薑，因而得名薑花。另有水薑花、野薑花、南薑花、水枸薑、路邊姜、蝴蝶薑、良姜、大良姜、大蘘荷、洋姜野、洋荷、土姜活、土羌活（四川中藥志）、山姜活、山羌活、蝴蝶姜、蝴蝶花、白蝴蝶花、白薑花、白草果、英國花、穗花山奈、夜寒舒及立芨等別名。白色的花卉因外型貌似一長約6－8厘米的白色蝴蝶，於綠草叢中穿梭 ，因而別稱為蝴蝶薑、蝴蝶花及白蝴蝶花。",
+   "== 分佈 ==",
+   "薑花原生於南亚及东南亚，但全球的亚热带地区都有人为引入。自然分布区域从印度、喜馬拉雅山一带向东延伸至缅甸、中国大陆南方（云南、四川、广西、广东）、香港和台湾，南至泰国、越南，北至中国湖南。斯里兰卡、馬來西亞、印尼、朝鲜半岛、澳洲、夏威夷等太平洋岛屿、加勒比地区、南美洲多国、非洲南部及马达加斯加等地区均有人为引入。多生於水邊、溝邊潮濕處、林邊。"
+  ],
+  "faq": [
+   {
+    "q": "薑花是什么？",
+    "a": "薑花（學名：Hedychium coronarium，英文名稱：Coronarious Gingerlily 、 Ginger Lily），為薑科薑花屬的多年生植物。（本条依据中文维基百科「薑花」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "薑花有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：该物種是古巴的国花。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%96%91%E8%8A%B1"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a29860cb08.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a29860cb08.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%96%91%E8%8A%B1"
+ }
+}

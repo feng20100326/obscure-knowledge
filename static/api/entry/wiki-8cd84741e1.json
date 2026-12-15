@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8cd84741e1",
+  "title": "比例論",
+  "short_answer": "在數學中，一個等比關係（proportion）或比例式，指的是兩個比例（proportionality 或 ratio）的相等關係，記為 a:b=c:d ；亦即，ab=cd。比例論（theory of proportion）是研究比例與等比關係的理論。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「比例論」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AF%94%E4%BE%8B%E8%AB%96"
+  },
+  "tags": [
+   "数学定理"
+  ],
+  "body": [
+   "在數學中，一個等比關係（proportion）或比例式，指的是兩個比例（proportionality 或 ratio）的相等關係，記為 a:b=c:d ；亦即，ab=cd。比例論（theory of proportion）是研究比例與等比關係的理論。",
+   "== 歷史 ==",
+   "=== 畢達哥拉斯學派的比例論 ===",
+   "畢達哥拉斯學派發現了不可通約數（無理數）2，這破壞了他們的比例論：",
+   "如果兩個物體的比例是相同的，以數學式來表示，是一個等比關係 a:b=c:d。其中，a,b,c,d 是正整數。而且，存在一個正整數 n 使得 a=nc 與 b=nd。",
+   "無理數的存在，表示物體的比例可能無法以正整數來表示，這破壞了他們以正整數來描述自然規律的哲學。"
+  ],
+  "faq": [
+   {
+    "q": "比例論是什么？",
+    "a": "在數學中，一個等比關係（proportion）或比例式，指的是兩個比例（proportionality 或 ratio）的相等關係，記為 a:b=c:d ；亦即，ab=cd。比例論（theory of proportion）是研究比例與等比關係的理論。（本条依据中文维基百科「比例論」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "比例論有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AF%94%E4%BE%8B%E8%AB%96"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cd84741e1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8cd84741e1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%AF%94%E4%BE%8B%E8%AB%96"
+ }
+}

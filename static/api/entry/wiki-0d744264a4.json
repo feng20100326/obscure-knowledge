@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0d744264a4",
+  "title": "蕨菜",
+  "short_answer": "蕨菜，是可食用蕨類植物嫩卷芽的通稱。當中過溝菜蕨在臺灣話稱為蕨苭（kueh-niau，多俗寫作『過貓』）。蕨菜較少種植，大多為野菜採集。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「蕨菜」",
+   "chapter": "蕨類植物門",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%95%A8%E8%8F%9C"
+  },
+  "tags": [
+   "蕨類植物門"
+  ],
+  "body": [
+   "蕨菜，是可食用蕨類植物嫩卷芽的通稱。當中過溝菜蕨在臺灣話稱為蕨苭（kueh-niau，多俗寫作『過貓』）。蕨菜較少種植，大多為野菜採集。",
+   "== 種類 ==",
+   "常見的蕨菜包括：",
+   "歐洲蕨及其變種：世界各地分佈。",
+   "烏毛蕨",
+   "腎蕨"
+  ],
+  "faq": [
+   {
+    "q": "蕨菜是什么？",
+    "a": "蕨菜，是可食用蕨類植物嫩卷芽的通稱。當中過溝菜蕨在臺灣話稱為蕨苭（kueh-niau，多俗寫作『過貓』）。蕨菜較少種植，大多為野菜採集。（本条依据中文维基百科「蕨菜」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "蕨菜有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 種類 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%95%A8%E8%8F%9C"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d744264a4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0d744264a4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%95%A8%E8%8F%9C"
+ }
+}

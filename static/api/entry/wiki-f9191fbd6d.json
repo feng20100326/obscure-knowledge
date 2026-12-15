@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f9191fbd6d",
+  "title": "康托尔定理",
+  "short_answer": "ZFC集合论中，康托尔定理（英語：Cantor's theorem）斷言對任意集合A，其幂集（所有子集的集合）的势严格大于A自身的势。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「康托尔定理」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%89%98%E5%B0%94%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "基数",
+   "数学定理"
+  ],
+  "body": [
+   "ZFC集合论中，康托尔定理（英語：Cantor's theorem）斷言對任意集合A，其幂集（所有子集的集合）的势严格大于A自身的势。",
+   "对于有限集合該結論是顯然的。對勢為n的有限集合，其冪集的勢為2n，對所有非負整數n，2n>n，因此不存在從原集合到其冪集的滿射。",
+   "但更重要的是對任意无限集合，康托爾定理也成立。這同時證明了，可数无限集合構造的冪集的基數是嚴格大於任何可数无限，以此創造出不可數無限的概念。"
+  ],
+  "faq": [
+   {
+    "q": "康托尔定理是什么？",
+    "a": "ZFC集合论中，康托尔定理（英語：Cantor's theorem）斷言對任意集合A，其幂集（所有子集的集合）的势严格大于A自身的势。（本条依据中文维基百科「康托尔定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "康托尔定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：对于有限集合該結論是顯然的。對勢為n的有限集合，其冪集的勢為2n，對所有非負整數n，2n>n，因此不存在從原集合到其冪集的滿射。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%89%98%E5%B0%94%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9191fbd6d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f9191fbd6d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%BA%B7%E6%89%98%E5%B0%94%E5%AE%9A%E7%90%86"
+ }
+}

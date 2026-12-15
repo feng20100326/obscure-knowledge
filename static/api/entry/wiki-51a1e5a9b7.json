@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-51a1e5a9b7",
+  "title": "∂",
+  "short_answer": "数学符号∂（HTML元素：&#8706; 或 &part;，Unicode: U+2202）或∂是d的一种变体，主要用于表示偏导数，例如 ∂z∂x（读作“z对x的偏导数”）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「∂」",
+   "chapter": "数学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E2%88%82"
+  },
+  "tags": [
+   "数学术语"
+  ],
+  "body": [
+   "数学符号∂（HTML元素：&#8706; 或 &part;，Unicode: U+2202）或∂是d的一种变体，主要用于表示偏导数，例如 ∂z∂x（读作“z对x的偏导数”）。",
+   "== 总览 ==",
+   "这一符号于1786年由勒让德首次引入，但直到1841年雅可比的使用才使得它真正开始流行起来。",
+   "∂ 也被用于表达以下含义：",
+   "雅可比矩阵，∂(x,y,z)∂(u,v,w)",
+   "拓扑学中一个集的边界"
+  ],
+  "faq": [
+   {
+    "q": "∂是什么？",
+    "a": "数学符号∂（HTML元素：&#8706; 或 &part;，Unicode: U+2202）或∂是d的一种变体，主要用于表示偏导数，例如 ∂z∂x（读作“z对x的偏导数”）。（本条依据中文维基百科「∂」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "∂有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 总览 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E2%88%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-51a1e5a9b7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-51a1e5a9b7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E2%88%82"
+ }
+}

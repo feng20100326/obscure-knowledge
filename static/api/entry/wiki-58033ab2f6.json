@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-58033ab2f6",
+  "title": "样格",
+  "short_answer": "样格（Essive case），表示在某一状态、样子、机能、环境等的语法格，只在乌拉尔语中存在。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「样格」",
+   "chapter": "語言學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A0%B7%E6%A0%BC"
+  },
+  "tags": [
+   "其他需要專家關注的頁面",
+   "语法格",
+   "語言學小作品"
+  ],
+  "body": [
+   "样格（Essive case），表示在某一状态、样子、机能、环境等的语法格，只在乌拉尔语中存在。",
+   "例如乌拉尔语的芬兰语中，样格後缀为-na/-nä。例句：",
+   "lapsi，儿童，加样格变为lapsena，义爲作为儿童的、是儿童状态的，或作为儿童的時候、在童年的时候。",
+   "kuuma，热的，加样格变成kuumana，是熱的。",
+   "turisti，遊客，加样格变成turistina，我是在芬兰的遊客＝Olen turistina Suomessa（我）+（芬蘭-內格=在芬蘭）+（是遊客/作為遊客）。",
+   "perjantai，星期五，加样格變成perjantaina，在星期五。"
+  ],
+  "faq": [
+   {
+    "q": "样格是什么？",
+    "a": "样格（Essive case），表示在某一状态、样子、机能、环境等的语法格，只在乌拉尔语中存在。（本条依据中文维基百科「样格」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "样格有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：例如乌拉尔语的芬兰语中，样格後缀为-na/-nä。例句： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A0%B7%E6%A0%BC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-58033ab2f6.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-58033ab2f6.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A0%B7%E6%A0%BC"
+ }
+}

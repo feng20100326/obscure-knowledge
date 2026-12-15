@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6764fbbcb0",
+  "title": "破译",
+  "short_answer": "破譯（Decipher / Decode / Crack）是指透過分析、推導或技術手段，將隱藏、加密或難以理解的資訊、密碼、古文字轉化為清晰易懂內容的過程。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「破译」",
+   "chapter": "應用數學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A0%B4%E8%AF%91"
+  },
+  "tags": [
+   "密码分析",
+   "應用數學",
+   "阿拉伯发明"
+  ],
+  "body": [
+   "破譯（Decipher / Decode / Crack）是指透過分析、推導或技術手段，將隱藏、加密或難以理解的資訊、密碼、古文字轉化為清晰易懂內容的過程。",
+   "== 歷史 ==",
+   "二次大戰期間盟軍破解德軍恩尼格瑪密碼機（Enigma）。",
+   "利用 X 光與 AI 技術虛擬展開碳化的古希臘或羅馬卷軸。",
+   "== 密碼分析 ==",
+   "== 外部連結 =="
+  ],
+  "faq": [
+   {
+    "q": "破译是什么？",
+    "a": "破譯（Decipher / Decode / Crack）是指透過分析、推導或技術手段，將隱藏、加密或難以理解的資訊、密碼、古文字轉化為清晰易懂內容的過程。（本条依据中文维基百科「破译」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "破译有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A0%B4%E8%AF%91"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6764fbbcb0.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6764fbbcb0.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A0%B4%E8%AF%91"
+ }
+}

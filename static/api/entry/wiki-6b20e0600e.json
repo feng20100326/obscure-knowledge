@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6b20e0600e",
+  "title": "山東淮陽巡撫",
+  "short_answer": "山東淮陽巡撫，為明朝初期設立的一個巡撫職位。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「山東淮陽巡撫」",
+   "chapter": "明朝小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%9D%B1%E6%B7%AE%E9%99%BD%E5%B7%A1%E6%92%AB"
+  },
+  "tags": [
+   "明朝巡撫",
+   "明朝小作品"
+  ],
+  "body": [
+   "山東淮陽巡撫，為明朝初期設立的一個巡撫職位。",
+   "== 沿革 ==",
+   "宣德五年，設置，轄區包括山東及南直隸的江北地區。",
+   "正統四年，罷免，后恢復建制，轄區不變。",
+   "正統八年，去除山東。",
+   "正統十年，轄區包括南直隸江北的鳳陽府、淮安府、揚州府、廬州府、滁州。"
+  ],
+  "faq": [
+   {
+    "q": "山東淮陽巡撫是什么？",
+    "a": "山東淮陽巡撫，為明朝初期設立的一個巡撫職位。（本条依据中文维基百科「山東淮陽巡撫」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "山東淮陽巡撫有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 沿革 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%9D%B1%E6%B7%AE%E9%99%BD%E5%B7%A1%E6%92%AB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b20e0600e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6b20e0600e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%9D%B1%E6%B7%AE%E9%99%BD%E5%B7%A1%E6%92%AB"
+ }
+}

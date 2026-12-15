@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6b868c5fa5",
+  "title": "Ye (語言學)",
+  "short_answer": "Ye（ji:）是中古英語詞「thou」的第二人稱複數主格代詞。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Ye (語言學)」",
+   "chapter": "語言學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Ye_(%E8%AA%9E%E8%A8%80%E5%AD%B8)"
+  },
+  "tags": [
+   "英语",
+   "語言學小作品"
+  ],
+  "body": [
+   "Ye（ji:）是中古英語詞「thou」的第二人稱複數主格代詞。",
+   "將另一個單字，定冠詞the，寫成ye藉以顯示古風其實是一個錯誤的拼寫。這來自對如尼字母Þ的失去認識，在現代英語/ð/ 音以th表示，但是古代英語/ð/ 音以Þ表示，因此定冠詞the的真正古代寫法是Þe，如尼字母Þ從英語中淘汰後，排版印刷工人不認識字母Þ，Þe因此錯誤地拼寫成ye。實際上在古代英語，定冠詞是Þe，thou的複數是ye，兩字拼寫不同。在現代為顯示古風，將定冠詞寫成ye，將thou的複數也寫成ye是錯誤的拼寫。"
+  ],
+  "faq": [
+   {
+    "q": "Ye (語言學)是什么？",
+    "a": "Ye（ji:）是中古英語詞「thou」的第二人稱複數主格代詞。（本条依据中文维基百科「Ye (語言學)」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Ye (語言學)有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：將另一個單字，定冠詞the，寫成ye藉以顯示古風其實是一個錯誤的拼寫。這來自對如尼字母Þ的失去認識，在現代英語/ð/ 音以th表示，但是古代英語/ð/ 音以Þ表示，因此定冠詞the的真正古代寫法是Þe，如尼字母Þ從英語中淘汰後，排版印刷工人不認識字母Þ，Þe因此錯誤地拼寫成ye。實際上在古代英語，定冠詞是Þe，thou的複數是ye，兩字拼寫不同。在現代為顯示 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Ye_(%E8%AA%9E%E8%A8%80%E5%AD%B8)"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b868c5fa5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6b868c5fa5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Ye_(%E8%AA%9E%E8%A8%80%E5%AD%B8)"
+ }
+}

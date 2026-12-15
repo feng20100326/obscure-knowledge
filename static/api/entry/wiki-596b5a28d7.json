@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-596b5a28d7",
+  "title": "內格",
+  "short_answer": "內格（英語：Inessive case，ine）是一種方位語法格。這個格基本上帶有「在…內」的含意，例如「在房子裡」可對應到芬蘭語的「talo·ssa」、愛沙尼亞語的「maja·s」、莫克沙語的「куд·са」（kud·sa）、巴斯克語的「etxea·n」、立陶宛語的「nam·e」、拉特加萊語的「sāt·ā」，以及匈牙利語的「ház·ban」。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「內格」",
+   "chapter": "語言學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%A7%E6%A0%BC"
+  },
+  "tags": [
+   "语法格",
+   "語言學小作品"
+  ],
+  "body": [
+   "內格（英語：Inessive case，ine）是一種方位語法格。這個格基本上帶有「在…內」的含意，例如「在房子裡」可對應到芬蘭語的「talo·ssa」、愛沙尼亞語的「maja·s」、莫克沙語的「куд·са」（kud·sa）、巴斯克語的「etxea·n」、立陶宛語的「nam·e」、拉特加萊語的「sāt·ā」，以及匈牙利語的「ház·ban」。",
+   "== 芬蘭語 ==",
+   "在芬蘭語中，內格被認為是六個方位格中的第一個。剩下五個依序是出格、入格、向格、接格和離格。",
+   "芬蘭語中的名詞和形容詞的內格使用後綴-ssa或-ssä表示（依元音和諧律而不同）。內格具有以下用途：",
+   "表達某種「在…內」的靜態",
+   "Asumme Suomessa.（我們住在芬蘭。）"
+  ],
+  "faq": [
+   {
+    "q": "內格是什么？",
+    "a": "內格（英語：Inessive case，ine）是一種方位語法格。這個格基本上帶有「在…內」的含意，例如「在房子裡」可對應到芬蘭語的「talo·ssa」、愛沙尼亞語的「maja·s」、莫克沙語的「куд·са」（kud·sa）、巴斯克語的「etxea·n」、立陶宛語的「nam·e」、拉特加萊語的「sāt·ā」，以及匈牙利語的「ház·ban」。（本条依据中文维基百科「內格」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "內格有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 芬蘭語 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%A7%E6%A0%BC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-596b5a28d7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-596b5a28d7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%A7%E6%A0%BC"
+ }
+}

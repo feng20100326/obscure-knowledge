@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b28d950a62",
+  "title": "斯托克斯定理",
+  "short_answer": "斯托克斯定理（英文：Stokes' theorem），也被称作广义斯托克斯定理、斯托克斯–嘉当定理（Stokes–Cartan theorem）、旋度定理（Curl Theorem）、开尔文-斯托克斯定理（Kelvin-Stokes theorem），是微分几何中关于微分形式的积分的定理，因為維數跟空間的不同而有不同的表現形式，它的一般形式包含了向量分析的几个定理，以乔治·加布里埃尔·斯托克斯爵士命名。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「斯托克斯定理」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%96%AF%E6%89%98%E5%85%8B%E6%96%AF%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "向量分析",
+   "微分几何",
+   "微分形式",
+   "数学公式",
+   "数学定理"
+  ],
+  "body": [
+   "斯托克斯定理（英文：Stokes' theorem），也被称作广义斯托克斯定理、斯托克斯–嘉当定理（Stokes–Cartan theorem）、旋度定理（Curl Theorem）、开尔文-斯托克斯定理（Kelvin-Stokes theorem），是微分几何中关于微分形式的积分的定理，因為維數跟空間的不同而有不同的表現形式，它的一般形式包含了向量分析的几个定理，以乔治·加布里埃尔·斯托克斯爵士命名。",
+   "== ℝ³ 上的斯托克斯公式 ==",
+   "=== 旋度定理 ===",
+   "设S是分片光滑的有向曲面，S的边界为有向闭曲线𝛤，即𝛤=∂S，且𝛤的正向与S的侧符合右手规则：",
+   "函数P(x,y,z)、Q(x,y,z)、R(x,y,z)都是定义在“曲面S连同其边界𝛤”上且都具有一阶连续偏导数的函数，则有：",
+   "∬S(∂R∂y−∂Q∂z)dydz+(∂P∂z−∂R∂x)dzdx+(∂Q∂x−∂P∂y)dxdy"
+  ],
+  "faq": [
+   {
+    "q": "斯托克斯定理是什么？",
+    "a": "斯托克斯定理（英文：Stokes' theorem），也被称作广义斯托克斯定理、斯托克斯–嘉当定理（Stokes–Cartan theorem）、旋度定理（Curl Theorem）、开尔文-斯托克斯定理（Kelvin-Stokes theorem），是微分几何中关于微分形式的积分的定理，因為維數跟空間的不同而有不同的表現形式，它的一般形式包含了向量分析的几个定理，以乔治·加布里埃尔·斯托克斯爵士命名。（本条依据中文维基百科「斯托克斯定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "斯托克斯定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== ℝ³ 上的斯托克斯公式 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%96%AF%E6%89%98%E5%85%8B%E6%96%AF%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b28d950a62.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b28d950a62.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%96%AF%E6%89%98%E5%85%8B%E6%96%AF%E5%AE%9A%E7%90%86"
+ }
+}

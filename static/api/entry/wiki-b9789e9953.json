@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b9789e9953",
+  "title": "波斯纳–罗宾逊定理",
+  "short_answer": "波斯納–羅賓遜定理（英語：Posner–Robinson Theorem）是可计算性理论中关于不可解度的定理。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「波斯纳–罗宾逊定理」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E7%BA%B3%E2%80%93%E7%BD%97%E5%AE%BE%E9%80%8A%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "数学定理",
+   "递归论"
+  ],
+  "body": [
+   "波斯納–羅賓遜定理（英語：Posner–Robinson Theorem）是可计算性理论中关于不可解度的定理。",
+   "== 定理 ==",
+   "设 B⊆ℕ 不可计算，则存在集合 G 令 G⊕B≥TG′。",
+   "== 证明 ==",
+   "这一定理证明如下：令 ΦG⊆ω×{0,1}×2<ω，则 ΦG 可以看作是一个函数 2ω→2ω，具体定义为 a∈ΦG(X) 当且仅当存在 n∈ω 使 (a,1,X|n)∈ΦG。",
+   "然而 ΦG 的每一个元素都可以用自然数编码，因此 ΦG 本身也是 2ω 的元素，因此可以求出其图灵跳跃。显然 ΦG(X) 可以从 ΦG⊕X 计算得出，因此假若存在 ΦG 使得 ΦG(X)=ΦG′，则 ΦG⊕X≥TΦG′。因此证明过程只需给出构造 ΦG 的方法。"
+  ],
+  "faq": [
+   {
+    "q": "波斯纳–罗宾逊定理是什么？",
+    "a": "波斯納–羅賓遜定理（英語：Posner–Robinson Theorem）是可计算性理论中关于不可解度的定理。（本条依据中文维基百科「波斯纳–罗宾逊定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "波斯纳–罗宾逊定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定理 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E7%BA%B3%E2%80%93%E7%BD%97%E5%AE%BE%E9%80%8A%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9789e9953.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b9789e9953.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%B3%A2%E6%96%AF%E7%BA%B3%E2%80%93%E7%BD%97%E5%AE%BE%E9%80%8A%E5%AE%9A%E7%90%86"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2122d7ba46",
+  "title": "MD2",
+  "short_answer": "MD2讯息摘要演算法（英語：MD2 Message-Digest Algorithm）是由Ronald Rivest在1989年设计的密码杂凑函数，该算法针对8位计算机进行了优化。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「MD2」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/MD2"
+  },
+  "tags": [
+   "已攻破的散列函数",
+   "數學小作品"
+  ],
+  "body": [
+   "MD2讯息摘要演算法（英語：MD2 Message-Digest Algorithm）是由Ronald Rivest在1989年设计的密码杂凑函数，该算法针对8位计算机进行了优化。",
+   "== MD2散列 ==",
+   "128位的MD2哈希值通常表示为32位的十六进制数字。以下是一个43位长的仅ASCII字母列的MD2散列：",
+   "MD2(\"The quick brown fox jumps over the lazy dog\") =",
+   "03d85a0d629d2c442e987525319fc471",
+   "即使在原文中作一个小变化（比如用c取代d）其散列也会发生巨大的变化："
+  ],
+  "faq": [
+   {
+    "q": "MD2是什么？",
+    "a": "MD2讯息摘要演算法（英語：MD2 Message-Digest Algorithm）是由Ronald Rivest在1989年设计的密码杂凑函数，该算法针对8位计算机进行了优化。（本条依据中文维基百科「MD2」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "MD2有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== MD2散列 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/MD2"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2122d7ba46.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2122d7ba46.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/MD2"
+ }
+}

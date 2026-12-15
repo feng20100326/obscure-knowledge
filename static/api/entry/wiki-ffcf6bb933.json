@@ -1,0 +1,47 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ffcf6bb933",
+  "title": "怎样解题",
+  "short_answer": "《怎样解题》（英文：How to Solve It）是由匈牙利数学家乔治·波利亚写的一本解題手冊，其中有很多解决问题的方法。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「怎样解题」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%80%8E%E6%A0%B7%E8%A7%A3%E9%A2%98"
+  },
+  "tags": [
+   "1945年書籍",
+   "启发法",
+   "数学教育",
+   "數學書籍",
+   "普林斯頓大學出版社書籍",
+   "缺少封面的圖書",
+   "數學小作品"
+  ],
+  "body": [
+   "《怎样解题》（英文：How to Solve It）是由匈牙利数学家乔治·波利亚写的一本解題手冊，其中有很多解决问题的方法。",
+   "== 四条原则 ==",
+   "这本书建议你解题时遵循这四条原则。",
+   "首先你要理解问题。",
+   "在理解之后要做一个计划。",
+   "执行计划。"
+  ],
+  "faq": [
+   {
+    "q": "怎样解题是什么？",
+    "a": "《怎样解题》（英文：How to Solve It）是由匈牙利数学家乔治·波利亚写的一本解題手冊，其中有很多解决问题的方法。（本条依据中文维基百科「怎样解题」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "怎样解题有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 四条原则 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%80%8E%E6%A0%B7%E8%A7%A3%E9%A2%98"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ffcf6bb933.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ffcf6bb933.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%80%8E%E6%A0%B7%E8%A7%A3%E9%A2%98"
+ }
+}

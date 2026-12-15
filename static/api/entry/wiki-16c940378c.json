@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-16c940378c",
+  "title": "Wz. 92軍刀",
+  "short_answer": "wz. 92軍刀（波蘭語：Nóż wojskowy wz. 92，直译：「92式軍刀」）是波蘭開發及使用的匕首。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Wz. 92軍刀」",
+   "chapter": "軍刀",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Wz._92%E8%BB%8D%E5%88%80"
+  },
+  "tags": [
+   "刀具",
+   "匕首",
+   "軍刀"
+  ],
+  "body": [
+   "wz. 92軍刀（波蘭語：Nóż wojskowy wz. 92，直译：「92式軍刀」）是波蘭開發及使用的匕首。",
+   "== 設計 ==",
+   "wz. 92主要為特種部隊而設計，以取代服役多年的wz. 55軍刀（波蘭語：Nóż wojskowy wz. 55，直译：「55式軍刀」）。除了格鬥外，士兵可以投擲wz. 92，也可以用作求生刀，放置小型物品。",
+   "== 衍生型 ==",
+   "=== wz. 98 ===",
+   "== 使用國 =="
+  ],
+  "faq": [
+   {
+    "q": "Wz. 92軍刀是什么？",
+    "a": "wz. 92軍刀（波蘭語：Nóż wojskowy wz. 92，直译：「92式軍刀」）是波蘭開發及使用的匕首。（本条依据中文维基百科「Wz. 92軍刀」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Wz. 92軍刀有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 設計 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Wz._92%E8%BB%8D%E5%88%80"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-16c940378c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-16c940378c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Wz._92%E8%BB%8D%E5%88%80"
+ }
+}

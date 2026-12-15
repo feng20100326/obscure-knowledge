@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-bf4b13be9e",
+  "title": "一氧化铬",
+  "short_answer": "一氧化铬的化学式为CrO， 又称氧化亚铬或氧化铬(II)。它是一种黑色粉末，有着氯化钠晶型。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「一氧化铬」",
+   "chapter": "还原剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%80%E6%B0%A7%E5%8C%96%E9%93%AC"
+  },
+  "tags": [
+   "二价铬化合物",
+   "有CAS號重定向的物質條目",
+   "氧化物",
+   "还原剂"
+  ],
+  "body": [
+   "一氧化铬的化学式为CrO， 又称氧化亚铬或氧化铬(II)。它是一种黑色粉末，有着氯化钠晶型。",
+   "次磷酸及其盐能将三氧化二铬还原为一氧化铬：",
+   "H3PO2 + 2 Cr2O3 → 4 CrO + H3PO4",
+   "一氧化铬在空气中迅速被氧化。",
+   "一氧化铬也可以通过铬汞齐和硝酸反应制备，得到易潮解的黑色粉末，纯的一氧化铬是棕红色的六方型晶体。",
+   "== 化学性质 =="
+  ],
+  "faq": [
+   {
+    "q": "一氧化铬是什么？",
+    "a": "一氧化铬的化学式为CrO， 又称氧化亚铬或氧化铬(II)。它是一种黑色粉末，有着氯化钠晶型。（本条依据中文维基百科「一氧化铬」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "一氧化铬有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：次磷酸及其盐能将三氧化二铬还原为一氧化铬： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%80%E6%B0%A7%E5%8C%96%E9%93%AC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf4b13be9e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-bf4b13be9e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%80%E6%B0%A7%E5%8C%96%E9%93%AC"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-aa8ddbb3ea",
+  "title": "二阶锥规划",
+  "short_answer": "二阶锥规划（second-order cone program，SOCP）是一种特殊的凸优化问题，它具有如下形式：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「二阶锥规划」",
+   "chapter": "数学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E9%98%B6%E9%94%A5%E8%A7%84%E5%88%92"
+  },
+  "tags": [
+   "数学术语"
+  ],
+  "body": [
+   "二阶锥规划（second-order cone program，SOCP）是一种特殊的凸优化问题，它具有如下形式：",
+   "minimize  fTx",
+   "subject to",
+   "‖Aix+bi‖2≤ciTx+di,i=1,…,m",
+   "Fx=g",
+   "其中，该优化问题的参数包括 f∈ℝn, Ai∈ℝni×n, bi∈ℝni, ci∈ℝn, di∈ℝ, F∈ℝp×n 以及 g∈ℝp。 x∈ℝn是优化变量。"
+  ],
+  "faq": [
+   {
+    "q": "二阶锥规划是什么？",
+    "a": "二阶锥规划（second-order cone program，SOCP）是一种特殊的凸优化问题，它具有如下形式：（本条依据中文维基百科「二阶锥规划」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "二阶锥规划有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：minimize  fTx 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E9%98%B6%E9%94%A5%E8%A7%84%E5%88%92"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa8ddbb3ea.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-aa8ddbb3ea.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E9%98%B6%E9%94%A5%E8%A7%84%E5%88%92"
+ }
+}

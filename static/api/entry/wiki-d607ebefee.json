@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d607ebefee",
+  "title": "三乙基硼氢化锂",
+  "short_answer": "三乙基硼氢化锂是一种有机硼化合物，化学式为LiEt3BH。它有LiTEBH或Superhydride之称，是强还原剂，用于有机金属化学和有机化学。它是无色或白色液体，但通常以四氢呋喃溶液形式销售并使用。有关的还原剂包括三乙基硼氢化钠，可它以以甲苯溶液形式购买。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「三乙基硼氢化锂」",
+   "chapter": "还原剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E4%B9%99%E5%9F%BA%E7%A1%BC%E6%B0%A2%E5%8C%96%E9%94%82"
+  },
+  "tags": [
+   "有机硼烷",
+   "無CAS號重定向的物質條目",
+   "硼氢化物",
+   "还原剂",
+   "锂化合物"
+  ],
+  "body": [
+   "三乙基硼氢化锂是一种有机硼化合物，化学式为LiEt3BH。它有LiTEBH或Superhydride之称，是强还原剂，用于有机金属化学和有机化学。它是无色或白色液体，但通常以四氢呋喃溶液形式销售并使用。有关的还原剂包括三乙基硼氢化钠，可它以以甲苯溶液形式购买。",
+   "LiBHEt3是比硼氢化锂和氢化铝锂强的还原剂。",
+   "== 制备 ==",
+   "氢化锂（LiH）和三乙基硼烷（Et3B）在四氢呋喃裏反应，可以生成LiBHEt3：",
+   "LiH + Et3B → LiEt3BH",
+   "它的四氢呋喃溶液如不遇水分和空气，可以长期保持稳定。"
+  ],
+  "faq": [
+   {
+    "q": "三乙基硼氢化锂是什么？",
+    "a": "三乙基硼氢化锂是一种有机硼化合物，化学式为LiEt3BH。它有LiTEBH或Superhydride之称，是强还原剂，用于有机金属化学和有机化学。它是无色或白色液体，但通常以四氢呋喃溶液形式销售并使用。有关的还原剂包括三乙基硼氢化钠，可它以以甲苯溶液形式购买。（本条依据中文维基百科「三乙基硼氢化锂」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "三乙基硼氢化锂有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：LiBHEt3是比硼氢化锂和氢化铝锂强的还原剂。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E4%B9%99%E5%9F%BA%E7%A1%BC%E6%B0%A2%E5%8C%96%E9%94%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d607ebefee.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d607ebefee.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E4%B9%99%E5%9F%BA%E7%A1%BC%E6%B0%A2%E5%8C%96%E9%94%82"
+ }
+}

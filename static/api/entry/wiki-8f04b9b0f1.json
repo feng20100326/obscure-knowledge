@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8f04b9b0f1",
+  "title": "閉圖像定理",
+  "short_answer": "閉圖像定理是數學中泛函分析的一條定理。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「閉圖像定理」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%96%89%E5%9C%96%E5%83%8F%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "数学定理",
+   "泛函分析"
+  ],
+  "body": [
+   "閉圖像定理是數學中泛函分析的一條定理。",
+   "== 敘述 ==",
+   "設X，Y為巴拿赫空間，T:X→Y為線性算子。定義T的圖像為X×Y的子空間",
+   "Γ(T)={(x,T(x))∈X×Y|x∈X}。",
+   "賦予X×Y範數‖(x,y)‖X×Y=‖x‖X+‖y‖Y，使得X×Y成為巴拿赫空間。那麼，這定理指T是連續的（與有界等價）當且僅當Γ(T)在X×Y內是閉集。",
+   "== 證明 =="
+  ],
+  "faq": [
+   {
+    "q": "閉圖像定理是什么？",
+    "a": "閉圖像定理是數學中泛函分析的一條定理。（本条依据中文维基百科「閉圖像定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "閉圖像定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 敘述 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%96%89%E5%9C%96%E5%83%8F%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f04b9b0f1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8f04b9b0f1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%96%89%E5%9C%96%E5%83%8F%E5%AE%9A%E7%90%86"
+ }
+}

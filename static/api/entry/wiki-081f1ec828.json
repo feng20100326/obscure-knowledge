@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-081f1ec828",
+  "title": "塞梅雷迪正則性引理",
+  "short_answer": "在極值圖論中，塞梅雷迪正則性引理（Szemerédi's regularity lemma）由 Endre Szemerédi 證明，斷言：任意充分大的稠密圖，其頂點集可分割成有界多個部分，使得大部分部分對之間的邊分布「近似隨機」。此引理是現代極值圖論的基石，用於計數子圖、證明艾狄胥－斯通定理及算術組合中的 Roth 定理等。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「塞梅雷迪正則性引理」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%A2%85%E9%9B%B7%E8%BF%AA%E6%AD%A3%E5%89%87%E6%80%A7%E5%BC%95%E7%90%86"
+  },
+  "tags": [
+   "图论",
+   "数学定理"
+  ],
+  "body": [
+   "在極值圖論中，塞梅雷迪正則性引理（Szemerédi's regularity lemma）由 Endre Szemerédi 證明，斷言：任意充分大的稠密圖，其頂點集可分割成有界多個部分，使得大部分部分對之間的邊分布「近似隨機」。此引理是現代極值圖論的基石，用於計數子圖、證明艾狄胥－斯通定理及算術組合中的 Roth 定理等。",
+   "== 邊密度與正則對 ==",
+   "設 G=(V,E)，X,Y⊆V 不相交。邊密度（edge density）定義為",
+   "d(X,Y)=|E(X,Y)||X||Y|,",
+   "其中 E(X,Y) 為一端在 X、一端在 Y 的邊集。",
+   "對 ε>0，不相交頂點集 X,Y 構成 ε-正則對（ε-regular pair），若對所有 A⊆X、B⊆Y 且 |A|≥ε|X|、|B|≥ε|Y|，有"
+  ],
+  "faq": [
+   {
+    "q": "塞梅雷迪正則性引理是什么？",
+    "a": "在極值圖論中，塞梅雷迪正則性引理（Szemerédi's regularity lemma）由 Endre Szemerédi 證明，斷言：任意充分大的稠密圖，其頂點集可分割成有界多個部分，使得大部分部分對之間的邊分布「近似隨機」。此引理是現代極值圖論的基石，用於計數子圖、證明艾狄胥－斯通定理及算術組合中的 Roth 定理等。（本条依据中文维基百科「塞梅雷迪正則性引理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "塞梅雷迪正則性引理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 邊密度與正則對 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%A2%85%E9%9B%B7%E8%BF%AA%E6%AD%A3%E5%89%87%E6%80%A7%E5%BC%95%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-081f1ec828.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-081f1ec828.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A1%9E%E6%A2%85%E9%9B%B7%E8%BF%AA%E6%AD%A3%E5%89%87%E6%80%A7%E5%BC%95%E7%90%86"
+ }
+}

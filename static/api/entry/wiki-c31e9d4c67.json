@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c31e9d4c67",
+  "title": "铬酰氟",
+  "short_answer": "铬酰氟是一种无机化合物，化学式 CrO2F2。它是一种紫红色晶体（也有文献报道为橙色晶体），液态时为红橙色。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「铬酰氟」",
+   "chapter": "氧化剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%93%AC%E9%85%B0%E6%B0%9F"
+  },
+  "tags": [
+   "六价铬化合物",
+   "氟化物",
+   "氟氧化物",
+   "氧化剂",
+   "無CAS號重定向的物質條目",
+   "金属卤化物"
+  ],
+  "body": [
+   "铬酰氟是一种无机化合物，化学式 CrO2F2。它是一种紫红色晶体（也有文献报道为橙色晶体），液态时为红橙色。",
+   "== 结构 ==",
+   "液态和气态的 CrO2F2 都是四面体型的，对称群 C2v，这类似于铬酰氯。铬酰氟在固态下二聚成含有桥接氟的二聚体（O2Cr(μ-F)4CrO2），空间群 P21/c。其中的 Cr=O 键长为 157 pm，Cr–F 键长则为 181.7、186.7和209.4 pm。铬是六配位的，为扭曲八面体型结构。",
+   "== 历史和制备 ==",
+   "纯铬酰氟于 1952年首次分离，由Alfred Engelbrecht和Aristid von Grosse报告。在19世纪早期，加热萤石、铬酸盐和硫酸的混合物时，它首次以红色蒸汽的形式被观察到。这些红色蒸汽最初被认为是CrF6，尽管一些化学家认为这是结构类似 CrO2Cl2的CrO2F2。Fredenhagen 研究氟化氢与碱金属铬酸盐的反应，第一次成功合成铬酰氟。后来，von Wartenberg 通过用氟气处理铬酰氯来制备不纯的 CrO2F2。Wiechert进行了另一次尝试，它在 -40℃下用HF处理重铬酸盐，产生不纯的CrO2F2液体。",
+   "Engelbrecht 和von Grosse的CrO2F2制备方法包括三氧化铬被氟化剂氟化："
+  ],
+  "faq": [
+   {
+    "q": "铬酰氟是什么？",
+    "a": "铬酰氟是一种无机化合物，化学式 CrO2F2。它是一种紫红色晶体（也有文献报道为橙色晶体），液态时为红橙色。（本条依据中文维基百科「铬酰氟」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "铬酰氟有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 结构 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%93%AC%E9%85%B0%E6%B0%9F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c31e9d4c67.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c31e9d4c67.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%93%AC%E9%85%B0%E6%B0%9F"
+ }
+}

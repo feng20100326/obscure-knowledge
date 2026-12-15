@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-39d81349c9",
+  "title": "史丹利虾屬",
+  "short_answer": "史丹利蝦屬（學名：Stanleycaris），又音譯為斯坦利蝦屬，屬於節肢動物門、恐蝦綱、放射齒目、赫德蝦科底下的屬。其底下有兩個物種，耙肢史丹利蝦（學名：Stanleycaris hirpex）和清江史丹利蝦（學名：Stanleycaris qingjiangensis）。該屬分布在美國、加拿大和中國，生存年代跨越寒武紀第三期至乌溜期。其是第一個發現具有三眼的奇蝦，並有結構複雜的耙狀前附肢。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「史丹利虾屬」",
+   "chapter": "化石",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%B2%E4%B8%B9%E5%88%A9%E8%99%BE%E5%B1%AC"
+  },
+  "tags": [
+   "2010年描述的動物",
+   "化石",
+   "寒武紀節肢動物",
+   "恐蝦綱",
+   "放射齒目",
+   "赫德蝦科"
+  ],
+  "body": [
+   "史丹利蝦屬（學名：Stanleycaris），又音譯為斯坦利蝦屬，屬於節肢動物門、恐蝦綱、放射齒目、赫德蝦科底下的屬。其底下有兩個物種，耙肢史丹利蝦（學名：Stanleycaris hirpex）和清江史丹利蝦（學名：Stanleycaris qingjiangensis）。該屬分布在美國、加拿大和中國，生存年代跨越寒武紀第三期至乌溜期。其是第一個發現具有三眼的奇蝦，並有結構複雜的耙狀前附肢。",
+   "== 命名 ==",
+   "史丹利蝦的屬名「Stanleycaris」，「Stanley」是源自史丹利冰河（Stanley Glacier），因為該冰河靠近標本的發現地；「caris」是拉丁語，意思為螃蟹，是恐蝦綱的常用的學名字尾。耙肢史丹利蝦的种小名「hirpex」，意思是耙，因為它们前附肢的背刺与耙子类似，因此译为“耙肢”。清江史丹利蝦的种小名「qingjiangensis」以清江命名的，因其化石在清江發現。",
+   "=== 歷史 ===",
+   "史丹利蝦屬由吉恩-貝爾納·卡隆（Jean-Bernard Caron）等人於2010年發表，他們在線上補充資料裡的原始描述不符合《國際動物命名規約》（International Code of Zoological Nomenclature，縮寫為ICZN）的標準，因為ICZN僅接受2011年或之後發布的線上描述。直到2018年，艾莉森·C·戴利（Allison C. Daley）、史蒂芬·帕茨（Stephen Pates）和哈維爾·奧爾特加-赫南德茲（Javier Ortega-Hernández）三人再一次於線上描述，才將此名化做為實質的學名，因此其在過去都是疑難名。",
+   "== 發現 =="
+  ],
+  "faq": [
+   {
+    "q": "史丹利虾屬是什么？",
+    "a": "史丹利蝦屬（學名：Stanleycaris），又音譯為斯坦利蝦屬，屬於節肢動物門、恐蝦綱、放射齒目、赫德蝦科底下的屬。其底下有兩個物種，耙肢史丹利蝦（學名：Stanleycaris hirpex）和清江史丹利蝦（學名：Stanleycaris qingjiangensis）。該屬分布在美國、加拿大和中國，生存年代跨越寒武紀第三期至乌溜期。其是第一個發現具有三眼的奇蝦，並有結構複雜的耙狀前附肢。（本条依据中文维基百科「史丹利虾屬」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "史丹利虾屬有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 命名 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%B2%E4%B8%B9%E5%88%A9%E8%99%BE%E5%B1%AC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-39d81349c9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-39d81349c9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E4%B8%B9%E5%88%A9%E8%99%BE%E5%B1%AC"
+ }
+}

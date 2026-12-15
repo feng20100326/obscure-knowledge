@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c8ca1e64d0",
+  "title": "古代魚",
+  "short_answer": "古代魚是指發現古生代或中生代的化石，現在又未滅絕的魚類之總稱。「活化石」的一種。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「古代魚」",
+   "chapter": "活化石",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%A4%E4%BB%A3%E9%AD%9A"
+  },
+  "tags": [
+   "活化石",
+   "鱼类"
+  ],
+  "body": [
+   "古代魚是指發現古生代或中生代的化石，現在又未滅絕的魚類之總稱。「活化石」的一種。",
+   "== 一覽 ==",
+   "以下是主要的分類群。",
+   "肉鰭魚綱  w:Sarcopterygii",
+   "腔棘魚目  w:Coelacanthiformes - 腔棘魚",
+   "肺魚亞綱  w:Dipnotetrapodomorpha"
+  ],
+  "faq": [
+   {
+    "q": "古代魚是什么？",
+    "a": "古代魚是指發現古生代或中生代的化石，現在又未滅絕的魚類之總稱。「活化石」的一種。（本条依据中文维基百科「古代魚」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "古代魚有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 一覽 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%A4%E4%BB%A3%E9%AD%9A"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8ca1e64d0.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c8ca1e64d0.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E4%BB%A3%E9%AD%9A"
+ }
+}

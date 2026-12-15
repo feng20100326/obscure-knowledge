@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-387c81a66a",
+  "title": "瓦耳登還原器",
+  "short_answer": "瓦爾登還原器（Walden reductor）是一种銀還原柱，它能將水溶液中的金屬離子還原成較低价的氧化態。例如:將UO22+还原成U4+，此还原柱由喬治.H.瓦爾登（George H. Walden）与他的博士生賽文.M.愛德蒙斯（Sylvan M. Edmonds）於哥倫比亞大學共同研發。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「瓦耳登還原器」",
+   "chapter": "还原剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%93%A6%E8%80%B3%E7%99%BB%E9%82%84%E5%8E%9F%E5%99%A8"
+  },
+  "tags": [
+   "其他需要專家關注的頁面",
+   "分析化学",
+   "无机化学",
+   "还原剂",
+   "银化合物"
+  ],
+  "body": [
+   "瓦爾登還原器（Walden reductor）是一种銀還原柱，它能將水溶液中的金屬離子還原成較低价的氧化態。例如:將UO22+还原成U4+，此还原柱由喬治.H.瓦爾登（George H. Walden）与他的博士生賽文.M.愛德蒙斯（Sylvan M. Edmonds）於哥倫比亞大學共同研發。",
+   "== 製備及使用 ==",
+   "将一段銅線浸在硝酸銀溶液中，金屬銀迅速在銅線上形成樹枝狀結晶析出：",
+   "Cu + 2Ag+ —> Cu2+ + 2Ag",
+   "然后把銀結晶從銅線上取下，并用純水沖洗除去多餘的硝酸銅和硝酸銀後放進一細小的玻璃管柱中。",
+   "这个装置类似柱層析，使用时，將欲還原的金屬离子水溶液从顶端倒入，使其順著管柱自然流下，還原反應隨之進行，溶液到達管柱下端时，還原反應接近100%完成。"
+  ],
+  "faq": [
+   {
+    "q": "瓦耳登還原器是什么？",
+    "a": "瓦爾登還原器（Walden reductor）是一种銀還原柱，它能將水溶液中的金屬離子還原成較低价的氧化態。例如:將UO22+还原成U4+，此还原柱由喬治.H.瓦爾登（George H. Walden）与他的博士生賽文.M.愛德蒙斯（Sylvan M. Edmonds）於哥倫比亞大學共同研發。（本条依据中文维基百科「瓦耳登還原器」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "瓦耳登還原器有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 製備及使用 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%93%A6%E8%80%B3%E7%99%BB%E9%82%84%E5%8E%9F%E5%99%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-387c81a66a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-387c81a66a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%93%A6%E8%80%B3%E7%99%BB%E9%82%84%E5%8E%9F%E5%99%A8"
+ }
+}

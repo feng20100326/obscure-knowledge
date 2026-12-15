@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6469891980",
+  "title": "连二亚硫酸盐",
+  "short_answer": "连二亚硫酸盐 ([S2O4]2−)是一种硫的含氧酸盐。连二亚硫酸盐的例子有连二亚硫酸钠和连二亚硫酸锌。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「连二亚硫酸盐」",
+   "chapter": "还原剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%BF%9E%E4%BA%8C%E4%BA%9A%E7%A1%AB%E9%85%B8%E7%9B%90"
+  },
+  "tags": [
+   "有CAS號重定向的物質條目",
+   "硫含氧酸盐",
+   "腐蚀",
+   "还原剂",
+   "连二亚硫酸盐"
+  ],
+  "body": [
+   "连二亚硫酸盐 ([S2O4]2−)是一种硫的含氧酸盐。连二亚硫酸盐的例子有连二亚硫酸钠和连二亚硫酸锌。",
+   "== 反应 ==",
+   "连二亚硫酸盐是一种还原剂，会氧化成亚硫酸盐：",
+   "S2O2−4  +  2 H2O   →   2 HSO−3  +  2 e− +  2 H+",
+   "连二亚硫酸盐水解歧化成硫代硫酸盐和亚硫酸氢盐：",
+   "2 S2O2−4 + H2O → S2O2−3 + 2 HSO−3"
+  ],
+  "faq": [
+   {
+    "q": "连二亚硫酸盐是什么？",
+    "a": "连二亚硫酸盐 ([S2O4]2−)是一种硫的含氧酸盐。连二亚硫酸盐的例子有连二亚硫酸钠和连二亚硫酸锌。（本条依据中文维基百科「连二亚硫酸盐」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "连二亚硫酸盐有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 反应 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%BF%9E%E4%BA%8C%E4%BA%9A%E7%A1%AB%E9%85%B8%E7%9B%90"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6469891980.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6469891980.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%BF%9E%E4%BA%8C%E4%BA%9A%E7%A1%AB%E9%85%B8%E7%9B%90"
+ }
+}

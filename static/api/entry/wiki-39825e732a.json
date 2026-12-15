@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-39825e732a",
+  "title": "反尾形符",
+  "short_answer": "反尾形符（Ogonek、◌̨）是用于鼻音化的元音。形状为软音符“¸”翻转而成。“Ogonek”這個名稱來自波蘭語，意思為“小尾巴”。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「反尾形符」",
+   "chapter": "語言學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%B0%BE%E5%BD%A2%E7%AC%A6"
+  },
+  "tags": [
+   "標點符號",
+   "附加符号",
+   "語言學小作品"
+  ],
+  "body": [
+   "反尾形符（Ogonek、◌̨）是用于鼻音化的元音。形状为软音符“¸”翻转而成。“Ogonek”這個名稱來自波蘭語，意思為“小尾巴”。",
+   "== 带 Ogonek 的字母 ==",
+   "Ą ą Ę ę Į į Ǫ ǫ Ų ų",
+   "== 立陶宛语使用 ==",
+   "表示长元音。与日韩-琉球语系的长音符号和长短音相同。",
+   "== 参考来源 =="
+  ],
+  "faq": [
+   {
+    "q": "反尾形符是什么？",
+    "a": "反尾形符（Ogonek、◌̨）是用于鼻音化的元音。形状为软音符“¸”翻转而成。“Ogonek”這個名稱來自波蘭語，意思為“小尾巴”。（本条依据中文维基百科「反尾形符」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "反尾形符有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 带 Ogonek 的字母 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%B0%BE%E5%BD%A2%E7%AC%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-39825e732a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-39825e732a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%8D%E5%B0%BE%E5%BD%A2%E7%AC%A6"
+ }
+}

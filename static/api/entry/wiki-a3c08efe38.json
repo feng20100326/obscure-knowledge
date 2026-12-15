@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a3c08efe38",
+  "title": "黑林格-特普利茨定理",
+  "short_answer": "黑林格-特普利茨定理是數學泛函分析的定理，以德國數學家恩斯特·黑林格和奧托·特普利茨命名。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「黑林格-特普利茨定理」",
+   "chapter": "数学定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%BB%91%E6%9E%97%E6%A0%BC-%E7%89%B9%E6%99%AE%E5%88%A9%E8%8C%A8%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "数学定理",
+   "泛函分析"
+  ],
+  "body": [
+   "黑林格-特普利茨定理是數學泛函分析的定理，以德國數學家恩斯特·黑林格和奧托·特普利茨命名。",
+   "== 敘述 ==",
+   "設ℋ為希爾伯特空間，T:ℋ→ℋ是處處定義的對稱線性算子，即對任意x,y∈ℋ都有等式",
+   "⟨Tx,y⟩=⟨x,Ty⟩。",
+   "那麼，T有界（因此也是連續）。",
+   "=== 證明 ==="
+  ],
+  "faq": [
+   {
+    "q": "黑林格-特普利茨定理是什么？",
+    "a": "黑林格-特普利茨定理是數學泛函分析的定理，以德國數學家恩斯特·黑林格和奧托·特普利茨命名。（本条依据中文维基百科「黑林格-特普利茨定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "黑林格-特普利茨定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 敘述 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%BB%91%E6%9E%97%E6%A0%BC-%E7%89%B9%E6%99%AE%E5%88%A9%E8%8C%A8%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3c08efe38.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a3c08efe38.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E6%9E%97%E6%A0%BC-%E7%89%B9%E6%99%AE%E5%88%A9%E8%8C%A8%E5%AE%9A%E7%90%86"
+ }
+}
