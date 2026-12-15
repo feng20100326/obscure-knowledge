@@ -17,6 +17,23 @@ CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 OP = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
+# 12-15 代理兜底：本机到 GitHub 的链路会断（Clash TUN fake-IP），直连全部失败时
+# 自动依次尝试代理端口（7897 优先）。API 与 Pages 都要走。
+_PROXIES = ['127.0.0.1:7897', '127.0.0.1:7890']
+OPENERS = [OP] + [u.build_opener(
+    u.ProxyHandler({'http': f'http://{_p}', 'https': f'http://{_p}'}),
+    u.HTTPSHandler(context=CTX)) for _p in _PROXIES]
+
+
+def open_any(req, timeout=45):
+    """依次尝试直连与各代理端口，返回第一个成功的 response"""
+    last = None
+    for _op in OPENERS:
+        try:
+            return _op.open(req, timeout=timeout)
+        except Exception as e:
+            last = e
+    raise last if last else RuntimeError('no opener')
 
 
 def gh_token():
@@ -34,7 +51,7 @@ def gh(method, path, data=None):
     body = json.dumps(data).encode() if data is not None else None
     req = u.Request(f'https://api.github.com{path}', data=body, headers=h, method=method)
     try:
-        r = OP.open(req, timeout=45)
+        r = open_any(req, timeout=45)
         t = r.read().decode('utf-8', 'ignore')
         return r.status, (json.loads(t) if t.strip() else {})
     except u.HTTPError as e:
@@ -45,8 +62,8 @@ def gh(method, path, data=None):
 
 def live_total():
     try:
-        r = OP.open(u.Request(SITE + '/api/manifest.json',
-                              headers={'User-Agent': 'dsh'}), timeout=30)
+        r = open_any(u.Request(SITE + '/api/manifest.json',
+                               headers={'User-Agent': 'dsh'}), timeout=30)
         return json.load(r).get('total')
     except Exception:
         return None

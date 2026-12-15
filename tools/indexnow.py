@@ -16,6 +16,22 @@ STATIC = ROOT / 'static'
 SITE = 'https://feng20100326.github.io/obscure-knowledge'
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
 OPENER = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
+# 12-15 代理兜底：本机到 GitHub/Bing 的链路会断，直连失败时依次尝试代理端口
+_PROXIES = ['127.0.0.1:7897', '127.0.0.1:7890']
+OPENERS = [OPENER] + [u.build_opener(
+    u.ProxyHandler({'http': f'http://{_p}', 'https': f'http://{_p}'}),
+    u.HTTPSHandler(context=CTX)) for _p in _PROXIES]
+
+
+def open_any(req, timeout=30):
+    """依次尝试直连与各代理端口"""
+    last = None
+    for _op in OPENERS:
+        try:
+            return _op.open(req, timeout=timeout)
+        except Exception as e:
+            last = e
+    raise last if last else RuntimeError('no opener')
 
 ENDPOINTS = [
     'https://api.indexnow.org/indexnow',
@@ -82,7 +98,7 @@ def push(urls, key):
                 req = u.Request(ep, data=body, method='POST',
                                 headers={'Content-Type': 'application/json; charset=utf-8',
                                          'User-Agent': 'IndexNowBot/1.0'})
-                r = OPENER.open(req, timeout=30)
+                r = open_any(req, timeout=30)
                 results.append((ep, r.status, f'ok batch{bi+1}/{len(batches)}'))
             except u.HTTPError as e:
                 results.append((ep, e.code, (e.read().decode('utf-8', 'ignore') or '')[:120]))

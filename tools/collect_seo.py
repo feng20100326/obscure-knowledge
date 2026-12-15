@@ -17,13 +17,37 @@ CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 
+# 12-15 实测：本机到 GitHub 的链路会断（Clash TUN fake-IP 198.18.x.x，github.com 本身也连不上），
+# 此时直连全部失败。7897 端口的链路通常还活着 → 加代理兜底，重试时自动切换。
+PROXY_PORTS = ['127.0.0.1:7897', '127.0.0.1:7890']
+
+
+def _openers():
+    """[直连 opener, 代理 opener(7897), 代理 opener(7890)]"""
+    ops = [u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))]
+    for p in PROXY_PORTS:
+        ops.append(u.build_opener(
+            u.ProxyHandler({'http': f'http://{p}', 'https': f'http://{p}'}),
+            u.HTTPSHandler(context=CTX)))
+    return ops
+
+
+OPENERS = _openers()
+
+
 def get(url, timeout=15):
-    try:
-        req = u.Request(url, headers=UA)
-        r = u.urlopen(req, timeout=timeout, context=CTX)
-        return r.read().decode('utf-8', 'ignore'), r.status
-    except Exception as e:
-        return f'__ERR__{type(e).__name__}: {str(e)[:80]}', 0
+    """直连优先，失败依次尝试代理端口（12-15：链路断时保证仍能采集到数据）"""
+    last = ''
+    for i, op in enumerate(OPENERS):
+        try:
+            req = u.Request(url, headers=UA)
+            r = op.open(req, timeout=timeout)
+            return r.read().decode('utf-8', 'ignore'), r.status
+        except Exception as e:
+            last = f'__ERR__{type(e).__name__}: {str(e)[:80]}'
+            if i == 0:
+                continue
+    return last, 0
 
 def sitemap_url_count():
     """统计站点提交的 URL 总数：sitemap.xml 若为 sitemapindex 需展开所有分片"""
