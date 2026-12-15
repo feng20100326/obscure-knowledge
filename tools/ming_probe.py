@@ -21,12 +21,13 @@ UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
-OP = u.build_opener(u.HTTPSHandler(context=CTX))
-# 代理兜底：直连连续 SSL EOF 时走 127.0.0.1:7890（12-12 实测有效）
-PROXY_OP = u.build_opener(
+OP = u.build_opener(u.ProxyHandler({}), u.HTTPSHandler(context=CTX))
+# 代理兜底：直连失败时切代理。**7897 优先**（12-15 实测 7890 链路已断、7897 正常）。
+PROXY_PORTS = ['127.0.0.1:7897', '127.0.0.1:7890']
+_PROXY_OPS = [u.build_opener(
     u.HTTPSHandler(context=CTX),
-    u.ProxyHandler({'http': 'http://127.0.0.1:7890', 'https': 'http://127.0.0.1:7890'}),
-)
+    u.ProxyHandler({'http': f'http://{p}', 'https': f'http://{p}'}),
+) for p in PROXY_PORTS]
 
 # 重大进展关键词
 KEY_MAJOR = ('量化', 'GGUF', 'int8', 'int4', '4bit', '8bit', 'ONNX', 'ComfyUI', 'comfyui',
@@ -34,21 +35,28 @@ KEY_MAJOR = ('量化', 'GGUF', 'int8', 'int4', '4bit', '8bit', 'ONNX', 'ComfyUI'
 
 
 def get(url, t=40, retries=2):
-    """直连失败时自动切代理（127.0.0.1:7890）重试。
-    12-12 实测：hf-mirror 直连连续 SSL EOF，代理可通。"""
-    for attempt in range(retries + 1):
+    """直连优先，失败依次切代理（7897 → 7890）重试。
+    12-12 实测：hf-mirror 直连连续 SSL EOF，代理可通；12-15 实测 7890 链路已断，7897 正常。"""
+    attempts = [OP] + _PROXY_OPS
+    last = ''
+    for i, op in enumerate(attempts):
         try:
-            op = OP if attempt == 0 else PROXY_OP
             r = op.open(u.Request(url, headers=UA), timeout=t)
             return r.status, r.read().decode('utf-8', 'ignore')
         except u.HTTPError as e:
+            # HTTP 错误（502 等）也算失败，换下一个链路重试
+            last = f'HTTP {e.code}'
+            if i < len(attempts) - 1:
+                time.sleep(1.5)
+                continue
             return e.code, ''
         except Exception as e:
-            if attempt < retries:
-                time.sleep(2)
+            last = f'{type(e).__name__}: {str(e)[:80]}'
+            if i < len(attempts) - 1:
+                time.sleep(1.5)
                 continue
-            return 0, f'{type(e).__name__}: {str(e)[:80]}'
-    return 0, ''
+            return 0, last
+    return 0, last
 
 
 def probe_zhihu():
@@ -74,9 +82,12 @@ def probe_modelscope():
             d = json.loads(full.read_text(encoding='utf-8'))
             ms = d.get('models') or []
             names = [m['repo'] for m in ms if m.get('repo')]
+            dated = {m['repo']: (m.get('date') or '') for m in ms if m.get('repo')}
             if names:
                 return {'status': 'OK', 'models': names, 'text': '',
-                        'total_shown': d.get('total'), 'count': len(names)}
+                        'total_shown': d.get('total'), 'count': len(names),
+                        'dated': dated,
+                        'date_max': max([v for v in dated.values() if v] or [''])}
         except Exception:
             pass
     snap = ROOT / 'tools' / '_ms_snapshot.txt'
@@ -127,8 +138,21 @@ def main():
     if ms['models'] and old_models:
         if len(ms['models']) < len(old_models) * 0.8:
             incomplete = True
+    # **按日期判定新增，不能用集合差集**（12-15 实测的重要修正）：
+    # ModelScope 的列表排序是"综合排序"，不是按日期固定排序 —— 同一批模型在不同时间
+    # 渲染顺序会变。12-15 就把 3 个早已存在的模型（日期 2026.09.25 / 2025.10.01 /
+    # 2026.09.28）误判为新增，导致每天假警报。
+    # 正确判定：模型名不在基线 **且** 其日期 >= 基线日期阈值（昨天/今早记录的日期）。
+    baseline_date = prev.get('modelscope_date_max') or ''
+    dated = ms.get('dated') or {}          # repo -> date
     if ms['models'] and not first_run and not incomplete:
-        new_models = [m for m in ms['models'] if m not in old_models]
+        for m in ms['models']:
+            if m in old_models:
+                continue
+            d = dated.get(m, '')
+            # 日期未知 → 保守不报（宁可漏报不要误报）；日期 >= 基线最大日期 → 算新增
+            if d and (not baseline_date or d >= baseline_date):
+                new_models.append(m)
 
     # 判定重大进展（首轮只建基线，不报增量）
     major = []
@@ -148,6 +172,8 @@ def main():
         'time': now,
         'zhihu': zh,
         'modelscope_models': ms['models'],
+        'modelscope_dated': ms.get('dated') or {},
+        'modelscope_date_max': ms.get('date_max') or '',
         'hf_models': hf['models'],
         'zhihu_text': zh['text'][:600],
     }, ensure_ascii=False, indent=1), encoding='utf-8')
