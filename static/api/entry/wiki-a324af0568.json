@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a324af0568",
+  "title": "算术几何",
+  "short_answer": "在数学中，算术几何（arithmetic geometry）大致是从代数几何到数论问题的技术的应用。算术几何围绕着丟番圖几何，这是代数簇有理点的研究。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「算术几何」",
+   "chapter": "数学分支",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%AE%97%E6%9C%AF%E5%87%A0%E4%BD%95"
+  },
+  "tags": [
+   "数学分支",
+   "算术几何"
+  ],
+  "body": [
+   "在数学中，算术几何（arithmetic geometry）大致是从代数几何到数论问题的技术的应用。算术几何围绕着丟番圖几何，这是代数簇有理点的研究。",
+   "用更抽象的术语来说，算术几何可以定义为对整数环的譜内的有限概形(scheme)方案的研究。",
+   "== 概述 ==",
+   "算术几何主要的研究对象是有理点：即多项式方程组在代数数域、有限域、P進數、或函数域上(即除了实数域以外的非代数闭域)的解集。有理点的特征可以用衡量其算术复杂性的高度函数(height function)来表示。",
+   "随着代数几何的现代抽象发展，当前的主要的研究方向是在非代数闭域上定义的代数簇的结构。在有限域上，平展上同调(Étale cohomology)提供了与代数簇相关的拓扑不变量。霍奇理论提供了工具来检查复数上的上同调性质如何扩展到P進數上。",
+   "== 历史 =="
+  ],
+  "faq": [
+   {
+    "q": "算术几何是什么？",
+    "a": "在数学中，算术几何（arithmetic geometry）大致是从代数几何到数论问题的技术的应用。算术几何围绕着丟番圖几何，这是代数簇有理点的研究。（本条依据中文维基百科「算术几何」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "算术几何有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：用更抽象的术语来说，算术几何可以定义为对整数环的譜内的有限概形(scheme)方案的研究。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%AE%97%E6%9C%AF%E5%87%A0%E4%BD%95"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a324af0568.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a324af0568.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%AE%97%E6%9C%AF%E5%87%A0%E4%BD%95"
+ }
+}

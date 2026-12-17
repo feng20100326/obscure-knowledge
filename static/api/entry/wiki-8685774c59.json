@@ -1,0 +1,47 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8685774c59",
+  "title": "柚子胡椒",
+  "short_answer": "柚子胡椒（日語：柚子胡椒／ゆずこしょう、ゆずごしょう，羅馬化：Yuzukoshō (Yuzugoshō)），是一种日本九州地方的调味料。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「柚子胡椒」",
+   "chapter": "香料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9F%9A%E5%AD%90%E8%83%A1%E6%A4%92"
+  },
+  "tags": [
+   "大分縣飲食文化",
+   "日本調味料",
+   "柑橘製品",
+   "福岡縣飲食文化",
+   "糊状食品",
+   "辣椒酱",
+   "香料"
+  ],
+  "body": [
+   "柚子胡椒（日語：柚子胡椒／ゆずこしょう、ゆずごしょう，羅馬化：Yuzukoshō (Yuzugoshō)），是一种日本九州地方的调味料。",
+   "== 成分 ==",
+   "一般制作的材料包括香橙（又稱羅漢橙，日語稱“柚子”）表皮、青辣椒和盐。九州方言所稱之“胡椒”乃辣椒（學名：Capsicum annuum）。",
+   "== 参见 ==",
+   "柚子茶",
+   "柚子湯"
+  ],
+  "faq": [
+   {
+    "q": "柚子胡椒是什么？",
+    "a": "柚子胡椒（日語：柚子胡椒／ゆずこしょう、ゆずごしょう，羅馬化：Yuzukoshō (Yuzugoshō)），是一种日本九州地方的调味料。（本条依据中文维基百科「柚子胡椒」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "柚子胡椒有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 成分 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9F%9A%E5%AD%90%E8%83%A1%E6%A4%92"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8685774c59.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8685774c59.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%9F%9A%E5%AD%90%E8%83%A1%E6%A4%92"
+ }
+}

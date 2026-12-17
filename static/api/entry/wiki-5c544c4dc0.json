@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5c544c4dc0",
+  "title": "硫铜银矿",
+  "short_answer": "硫铜银矿（英語：Stromeyerite）是一种铜和銀的硫化物矿物，化学式为AgCuS。它是不透明的正交晶系晶体，颜色在蓝灰色至深蓝色之间。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「硫铜银矿」",
+   "chapter": "礦物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%93%9C%E9%93%B6%E7%9F%BF"
+  },
+  "tags": [
+   "含铜矿物",
+   "含银矿物",
+   "正交晶系矿物",
+   "硫化物礦物",
+   "礦物小作品"
+  ],
+  "body": [
+   "硫铜银矿（英語：Stromeyerite）是一种铜和銀的硫化物矿物，化学式为AgCuS。它是不透明的正交晶系晶体，颜色在蓝灰色至深蓝色之间。",
+   "硫铜银矿的模式产地在捷克中波希米亚州普日布拉姆縣的Vrančice。德国化学家弗里德里希·施特罗迈尔最早研究分析了这种矿物。后人为了纪念他的贡献，便将硫铜银矿以施特罗迈尔命名。",
+   "== 参见 ==",
+   "矿物列表",
+   "以人名命名的矿物列表",
+   "== 参考文献 =="
+  ],
+  "faq": [
+   {
+    "q": "硫铜银矿是什么？",
+    "a": "硫铜银矿（英語：Stromeyerite）是一种铜和銀的硫化物矿物，化学式为AgCuS。它是不透明的正交晶系晶体，颜色在蓝灰色至深蓝色之间。（本条依据中文维基百科「硫铜银矿」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "硫铜银矿有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：硫铜银矿的模式产地在捷克中波希米亚州普日布拉姆縣的Vrančice。德国化学家弗里德里希·施特罗迈尔最早研究分析了这种矿物。后人为了纪念他的贡献，便将硫铜银矿以施特罗迈尔命名。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%93%9C%E9%93%B6%E7%9F%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c544c4dc0.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5c544c4dc0.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A1%AB%E9%93%9C%E9%93%B6%E7%9F%BF"
+ }
+}

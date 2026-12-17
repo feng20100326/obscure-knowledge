@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d0aad3e204",
+  "title": "阿托萊",
+  "short_answer": "阿托萊（西班牙語：Atole）亦稱 Atolli、Atol 或 Atol de elote，是一種源自墨西哥的傳統熱飲，以马萨（玉米粉團）為基底製成。阿托萊可加入不同風味，例如香草、肉桂與番石榴。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「阿托萊」",
+   "chapter": "非酒精饮料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%98%BF%E6%89%98%E8%90%8A"
+  },
+  "tags": [
+   "墨西哥飲料",
+   "热饮",
+   "粥",
+   "街頭小吃",
+   "非酒精饮料"
+  ],
+  "body": [
+   "阿托萊（西班牙語：Atole）亦稱 Atolli、Atol 或 Atol de elote，是一種源自墨西哥的傳統熱飲，以马萨（玉米粉團）為基底製成。阿托萊可加入不同風味，例如香草、肉桂與番石榴。",
+   "巧克力口味的阿托萊被稱作Champurrado或簡稱Atole。它通常搭配塔馬利（玉米粽）一起食用，並在亡灵节與拉斯波萨达斯（聖誕節假期）中特別受歡迎。",
+   "== 起源 ==",
+   "Atole一詞可能源於納瓦特爾語的「ātōlli」，也可能源自玛雅语。",
+   "許多古典時期瑪雅彩繪陶器上常見一種稱為「奉献配方」或「主要標準程序」的銘文，其中飲品內容最常提及的兩種成分即為可可與阿托萊。",
+   "== 地區變體 =="
+  ],
+  "faq": [
+   {
+    "q": "阿托萊是什么？",
+    "a": "阿托萊（西班牙語：Atole）亦稱 Atolli、Atol 或 Atol de elote，是一種源自墨西哥的傳統熱飲，以马萨（玉米粉團）為基底製成。阿托萊可加入不同風味，例如香草、肉桂與番石榴。（本条依据中文维基百科「阿托萊」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "阿托萊有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：巧克力口味的阿托萊被稱作Champurrado或簡稱Atole。它通常搭配塔馬利（玉米粽）一起食用，並在亡灵节與拉斯波萨达斯（聖誕節假期）中特別受歡迎。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%98%BF%E6%89%98%E8%90%8A"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0aad3e204.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d0aad3e204.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%89%98%E8%90%8A"
+ }
+}

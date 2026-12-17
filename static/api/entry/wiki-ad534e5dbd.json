@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ad534e5dbd",
+  "title": "豆蔻",
+  "short_answer": "豆蔻（英語：cardamom）指多種薑科植物的果實，是一種常見的香辛料和藥材。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「豆蔻」",
+   "chapter": "香料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B1%86%E8%94%BB"
+  },
+  "tags": [
+   "薑科",
+   "香料"
+  ],
+  "body": [
+   "豆蔻（英語：cardamom）指多種薑科植物的果實，是一種常見的香辛料和藥材。",
+   "== 來源植物 ==",
+   "白豆蔻（學名：Wurfbainia vera），砂仁屬植物，漢文古籍中的豆蔻多指此種。",
+   "爪哇白豆蔻（學名：Wurfbainia compacta），砂仁屬植物。",
+   "褐苞白豆蔻 （學名：Wurfbainia testacea），砂仁屬植物。",
+   "小豆蔻（學名：Elettaria cardamomum），小豆蔻屬植物，印度及西方最常用的一種豆蔻，也叫綠豆蔻。"
+  ],
+  "faq": [
+   {
+    "q": "豆蔻是什么？",
+    "a": "豆蔻（英語：cardamom）指多種薑科植物的果實，是一種常見的香辛料和藥材。（本条依据中文维基百科「豆蔻」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "豆蔻有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 來源植物 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B1%86%E8%94%BB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad534e5dbd.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ad534e5dbd.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B1%86%E8%94%BB"
+ }
+}

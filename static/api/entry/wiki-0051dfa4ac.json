@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0051dfa4ac",
+  "title": "词汇学",
+  "short_answer": "词汇学（英語：lexicology），或稱語彙學，是以语言的词汇为研究对象，研究词汇的起源和发展、词的构造、构成及规范，词汇学分为：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「词汇学」",
+   "chapter": "语言学分支",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%AF%8D%E6%B1%87%E5%AD%A6"
+  },
+  "tags": [
+   "詞彙學",
+   "语言学分支"
+  ],
+  "body": [
+   "词汇学（英語：lexicology），或稱語彙學，是以语言的词汇为研究对象，研究词汇的起源和发展、词的构造、构成及规范，词汇学分为：",
+   "历史词汇学，主要研究词汇的起源和发展，也从属于历史语言学；",
+   "描写词汇学，主要研究某个时期的词汇系统，也从属于共时语言学；",
+   "普通词汇学， 研究语言词汇的一般理论，其中包括比较语言学的研究方法。",
+   "从广义讲，词汇学还包括词源学、语义学和词典学。",
+   "== 参考文献 =="
+  ],
+  "faq": [
+   {
+    "q": "词汇学是什么？",
+    "a": "词汇学（英語：lexicology），或稱語彙學，是以语言的词汇为研究对象，研究词汇的起源和发展、词的构造、构成及规范，词汇学分为：（本条依据中文维基百科「词汇学」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "词汇学有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：历史词汇学，主要研究词汇的起源和发展，也从属于历史语言学； 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%AF%8D%E6%B1%87%E5%AD%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0051dfa4ac.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0051dfa4ac.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%AF%8D%E6%B1%87%E5%AD%A6"
+ }
+}

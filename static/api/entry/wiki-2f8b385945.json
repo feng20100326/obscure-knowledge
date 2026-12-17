@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2f8b385945",
+  "title": "坦桑石",
+  "short_answer": "坦桑石（Tanzanite），又稱丹泉石，藍或藍紫色的多色性寶石，是黝簾石的變種，也是十二月的誕生石之一。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「坦桑石」",
+   "chapter": "矿物亚种",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9D%A6%E6%A1%91%E7%9F%B3"
+  },
+  "tags": [
+   "双硅酸盐矿物",
+   "含钙矿物",
+   "含铝矿物",
+   "宝石",
+   "正交晶系矿物",
+   "矿物亚种"
+  ],
+  "body": [
+   "坦桑石（Tanzanite），又稱丹泉石，藍或藍紫色的多色性寶石，是黝簾石的變種，也是十二月的誕生石之一。",
+   "== 性質 ==",
+   "斜方晶系",
+   "比重：3.35",
+   "折射率：1.688 - 1.70",
+   "莫氏硬度：6 - 7"
+  ],
+  "faq": [
+   {
+    "q": "坦桑石是什么？",
+    "a": "坦桑石（Tanzanite），又稱丹泉石，藍或藍紫色的多色性寶石，是黝簾石的變種，也是十二月的誕生石之一。（本条依据中文维基百科「坦桑石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "坦桑石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 性質 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9D%A6%E6%A1%91%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f8b385945.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2f8b385945.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9D%A6%E6%A1%91%E7%9F%B3"
+ }
+}

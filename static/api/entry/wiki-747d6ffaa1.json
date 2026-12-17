@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-747d6ffaa1",
+  "title": "钩枝藤科",
+  "short_answer": "钩枝藤科（學名：Ancistrocladaceae）是被子植物的一個科，旗下只有",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「钩枝藤科」",
+   "chapter": "植物科名",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%92%A9%E6%9E%9D%E8%97%A4%E7%A7%91"
+  },
+  "tags": [
+   "單屬科植物",
+   "植物科名",
+   "钩枝藤属",
+   "钩枝藤科"
+  ],
+  "body": [
+   "钩枝藤科（學名：Ancistrocladaceae）是被子植物的一個科，旗下只有",
+   "钩枝藤属（學名：Ancistrocladus）這一個藤本植物的属，包括12-20個物种。",
+   "本科物種只見於舊世界。",
+   "== 分類 ==",
+   "本科植物为常绿藤本，枝端有钩，借以攀缘，或依靠枝端缠绕攀缘；单叶互生，有托叶；花两性，辐射对称，花瓣5；果实为坚果。最新发现其中某些种类可提取抗爱滋病的药物。",
+   "由於钩枝藤科與双钩叶科的花粉及葉柄的構造很相似，1981年的《克朗奎斯特分类法》，將本科與双钩叶科同時被置於堇菜目。1998年根据基因亲缘关系分类的APG 分类法认为应该放在石竹目中，2003年经过修订的APG II 分类法维持1998年的原分类。"
+  ],
+  "faq": [
+   {
+    "q": "钩枝藤科是什么？",
+    "a": "钩枝藤科（學名：Ancistrocladaceae）是被子植物的一個科，旗下只有（本条依据中文维基百科「钩枝藤科」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "钩枝藤科有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：钩枝藤属（學名：Ancistrocladus）這一個藤本植物的属，包括12-20個物种。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%92%A9%E6%9E%9D%E8%97%A4%E7%A7%91"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-747d6ffaa1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-747d6ffaa1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%92%A9%E6%9E%9D%E8%97%A4%E7%A7%91"
+ }
+}

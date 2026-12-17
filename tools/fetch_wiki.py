@@ -57,20 +57,30 @@ def _open_any(req, timeout=20):
     """依次尝试直连与各代理端口，返回第一个成功的 response。
     **链路自适应**：若当前首选链路连续失败（直连超时），自动把它降到优先级，
     下次直接走已验证可用的链路 —— 避免每个请求都先浪费 5-15 秒等直连超时。
-    12-15 实测：链路断时直连要 25s 才失败，若每请求都试一遍，抓取会慢 10 倍。"""
+    12-15 实测：链路断时直连要 25s 才失败，若每请求都试一遍，抓取会慢 10 倍。
+
+    **【12-17 修正】按"速度"而非"第一个成功"选链路**：
+    12-17 实测直连从 1.2s 劣化到 4s 且频繁失败 —— 直连"成功"但极慢，
+    旧逻辑认为成功就不切代理，导致 392 分类 × 3 页要跑 26 分钟。
+    现在记录每条链路的耗时，若当前首选明显慢（> 2.5s）就切到更快的链路。
+    """
     last = None
     ops = _opener()
-    # _PREF 是当前首选 opener 的下标（线程无关的全局偏好）
     pref = _PREF[0]
     order = list(range(len(ops)))
     if pref:
         order.remove(pref)
         order.insert(0, pref)
     for idx in order:
+        t0 = time.monotonic()
         try:
             r = ops[idx].open(req, timeout=timeout)
-            if idx != pref:
-                _PREF[0] = idx      # 记住可用的链路
+            dt = time.monotonic() - t0
+            # 记录耗时：当前首选慢 → 降级到直连优先，让下次探测重新选路
+            if idx == pref and dt > 2.5:
+                _PREF[0] = 0
+            elif idx != pref:
+                _PREF[0] = idx      # 记住更快/可用的链路
             return r
         except Exception as e:
             last = e
@@ -159,8 +169,9 @@ def api(params, tries=6):
         try:
             _throttle()
             req = u.Request(url, headers=UA)
-            # 超时收紧到 15s：上游抖动时单个卡死请求会拖垮整个阶段（12-13 实测 30s 超时 × 数百请求）
-            r = _open_any(req, timeout=15)
+            # 超时收紧到 8s：12-17 实测直连劣化到 4s 时，15s 超时会让失败重试代价翻倍
+            # （单次 api() 最坏 6×15+31=121s，3 页 = 363s，一个慢分类就能拖垮阶段）
+            r = _open_any(req, timeout=8)
             time.sleep(0.06)
             return json.loads(r.read().decode())
         except u.HTTPError as e:
@@ -177,10 +188,16 @@ def api(params, tries=6):
     return {}
 
 
-def cat_members(cat, limit=50, pages=4):
-    """翻页拉全分类成员"""
+def cat_members(cat, limit=50, pages=4, max_seconds=45):
+    """翻页拉全分类成员。
+    **单分类总时限（12-17）**：单个分类最坏 3 页 × 6 次重试 × 15s 超时 ≈ 360s，
+    一个慢分类就能拖住整个阶段。超过 max_seconds 直接放弃该分类。"""
     out, cont = [], None
+    t_start = time.time()
     for _ in range(pages):
+        if time.time() - t_start > max_seconds:
+            print(f'   分类 {cat} 超时({max_seconds}s)，放弃', flush=True)
+            break
         p = {'action': 'query', 'format': 'json', 'list': 'categorymembers',
              'cmtitle': cat, 'cmlimit': str(limit), 'cmnamespace': '0',
              'cmtype': 'page', 'formatversion': '2'}
@@ -475,8 +492,14 @@ def fetch_members_parallel(cats, pages=3, workers=3, time_budget=420):
     **实现要点（12-14 修复）**：break 出 for 循环后，`with ThreadPoolExecutor` 退出时会
     调用 shutdown(wait=True) 等所有在途任务跑完 —— 预算形同虚设（实测超预算 51 分钟仍在跑）。
     必须显式 `ex.shutdown(wait=False, cancel_futures=True)` 才能真正中断。
+
+    **【12-17 关键修复】不能用 `ex.map`**：map 的迭代器是**按提交顺序**返回的，
+    若前面某个分类的请求卡住（单个分类最坏 3 页 × 6 次重试 × 15s 超时 ≈ 360s），
+    迭代器会一直阻塞等待它，**循环体里的预算检查永远没机会执行** →
+    实测卡住 28 分钟零产出，而同期维基链路完全正常（1.86s）。
+    改用 `as_completed`（谁先完成谁先返回），预算检查每完成一个就执行一次。
     """
-    from concurrent.futures import ThreadPoolExecutor
+    from concurrent.futures import ThreadPoolExecutor, as_completed
 
     def one(c):
         for attempt in range(3):
@@ -490,11 +513,18 @@ def fetch_members_parallel(cats, pages=3, workers=3, time_budget=420):
     t0 = time.time()
     ex = ThreadPoolExecutor(max_workers=workers)
     try:
-        for i, (c, m) in enumerate(ex.map(one, cats)):
+        futs = {ex.submit(one, c): c for c in cats}
+        done = 0
+        for fut in as_completed(futs, timeout=None):
+            done += 1
+            try:
+                c, m = fut.result()
+            except Exception:
+                c, m = futs[fut], []
             if m:
                 out.append((c, m))
-            if (i + 1) % 50 == 0:
-                print(f'  成员列表 {i+1}/{len(cats)}，有货分类 {len(out)}，'
+            if done % 50 == 0:
+                print(f'  成员列表 {done}/{len(cats)}，有货分类 {len(out)}，'
                       f'已用 {int(time.time()-t0)}s', flush=True)
             if time.time() - t0 > time_budget:
                 print(f'  ! 阶段1 超出时间预算 {time_budget}s，'
@@ -510,8 +540,10 @@ def fetch_details_parallel(titles, workers=3, time_budget=900):
     """并发取条目详情（每次 40 个标题一批）。
     workers 保持较低（3）：经代理访问维基时并发过高会随机返回空 extract。
     **时间预算（12-14 实测必需）**：详情量可达 2000+ 条，上游慢时单个批次可能卡几分钟，
-    没有预算会导致整轮拖到 1 小时以上、产出为零。加预算后到点就用已完成批次继续。"""
-    from concurrent.futures import ThreadPoolExecutor
+    没有预算会导致整轮拖到 1 小时以上、产出为零。加预算后到点就用已完成批次继续。
+    **【12-17 修复】同阶段1**：不能用 ex.map（顺序迭代会阻塞在卡住的那一批上，
+    预算检查永远不执行）→ 改用 as_completed。"""
+    from concurrent.futures import ThreadPoolExecutor, as_completed
     batches = [titles[i:i + 40] for i in range(0, len(titles), 40)]
 
     def one(b):
@@ -529,10 +561,17 @@ def fetch_details_parallel(titles, workers=3, time_budget=900):
     t0 = time.time()
     ex = ThreadPoolExecutor(max_workers=workers)
     try:
-        for i, res in enumerate(ex.map(one, batches)):
+        futs = [ex.submit(one, b) for b in batches]
+        done = 0
+        for fut in as_completed(futs):
+            done += 1
+            try:
+                res = fut.result()
+            except Exception:
+                res = []
             pages.extend(res)
-            if (i + 1) % 10 == 0:
-                print(f'  详情 {i+1}/{len(batches)} 批，已取 {len(pages)} 条，'
+            if done % 10 == 0:
+                print(f'  详情 {done}/{len(batches)} 批，已取 {len(pages)} 条，'
                       f'已用 {int(time.time()-t0)}s', flush=True)
             if time.time() - t0 > time_budget:
                 print(f'  ! 阶段2 超出时间预算 {time_budget}s，'
@@ -571,17 +610,44 @@ def probe_health(n=6):
     """探测维基 API 当前健康度：连打 n 个请求看成功率与平均耗时。
     12-13 实测：上游会间歇性超时/EOF（5 次里 2 次失败，1 次超时 32s），
     这时高并发只会互相拖慢。
-    12-15：用 _open_any（带链路自适应），探测完成后会把可用链路锁定到 _PREF。"""
+    12-15：用 _open_any（带链路自适应），探测完成后会把可用链路锁定到 _PREF。
+
+    **【12-17】先逐条链路测速，选最快的锁定**：
+    直连可能"能用但很慢"（1.2s → 4s 劣化），只测直连会误判。分别测每条链路的
+    成功/耗时，选最快且成功率 ≥50% 的锁定，避免整轮按最慢链路跑 26 分钟。"""
+    p = {'action': 'query', 'format': 'json', 'list': 'categorymembers',
+         'cmtitle': 'Category:矿物', 'cmlimit': '10', 'cmnamespace': '0',
+         'cmtype': 'page', 'formatversion': '2'}
+    url = API + '?' + up.urlencode(p)
+    ops = _opener()
+    best = None
+    for idx in range(len(ops)):
+        ok = 0
+        ts = []
+        for _ in range(3):
+            t0 = time.monotonic()
+            try:
+                ops[idx].open(u.Request(url, headers=UA), timeout=8).read()
+                ok += 1
+                ts.append(time.monotonic() - t0)
+            except Exception:
+                pass
+            time.sleep(0.15)
+        if ok >= 2:
+            med = sorted(ts)[len(ts) // 2]
+            print(f'  链路{idx}: 成功 {ok}/3 中位 {med:.2f}s', flush=True)
+            if best is None or med < best[1]:
+                best = (idx, med)
+    if best:
+        _PREF[0] = best[0]
+        print(f'  → 锁定最快链路 {_PREF[0]}（{best[1]:.2f}s）', flush=True)
+
     ok = 0
     times = []
     for i in range(n):
-        p = {'action': 'query', 'format': 'json', 'list': 'categorymembers',
-             'cmtitle': 'Category:矿物', 'cmlimit': '10', 'cmnamespace': '0',
-             'cmtype': 'page', 'formatversion': '2'}
-        url = API + '?' + up.urlencode(p)
         t0 = time.time()
         try:
-            _open_any(u.Request(url, headers=UA), timeout=12).read()
+            _open_any(u.Request(url, headers=UA), timeout=10).read()
             ok += 1
         except Exception:
             pass

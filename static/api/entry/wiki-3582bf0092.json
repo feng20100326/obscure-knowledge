@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-3582bf0092",
+  "title": "野黑种草",
+  "short_answer": "野黑种草（學名：Nigella arvensis）或称田野黑种草、野茴香花，是毛茛科黑种草属的一个种，原产欧洲。 它是一种小宗作物，在当地被用作家黑种草〔黑孜然〕（Nigella sativa）的替代品。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「野黑种草」",
+   "chapter": "香料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%87%8E%E9%BB%91%E7%A7%8D%E8%8D%89"
+  },
+  "tags": [
+   "1753年描述的植物",
+   "北非植物",
+   "卡尔·林奈命名的植物分类单元",
+   "歐洲植物",
+   "西亞植物",
+   "香料"
+  ],
+  "body": [
+   "野黑种草（學名：Nigella arvensis）或称田野黑种草、野茴香花，是毛茛科黑种草属的一个种，原产欧洲。 它是一种小宗作物，在当地被用作家黑种草〔黑孜然〕（Nigella sativa）的替代品。",
+   "== 亚分类 ==",
+   "The following subtaxa are accepted:",
+   "Nigella arvensis var. anatolica Zohary – Turkey",
+   "Nigella arvensis var. iranica Zohary – Iran",
+   "Nigella arvensis subsp. latilabris (Zohary) Greuter & Burdet – Israel"
+  ],
+  "faq": [
+   {
+    "q": "野黑种草是什么？",
+    "a": "野黑种草（學名：Nigella arvensis）或称田野黑种草、野茴香花，是毛茛科黑种草属的一个种，原产欧洲。 它是一种小宗作物，在当地被用作家黑种草〔黑孜然〕（Nigella sativa）的替代品。（本条依据中文维基百科「野黑种草」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "野黑种草有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 亚分类 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%87%8E%E9%BB%91%E7%A7%8D%E8%8D%89"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-3582bf0092.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-3582bf0092.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%87%8E%E9%BB%91%E7%A7%8D%E8%8D%89"
+ }
+}
