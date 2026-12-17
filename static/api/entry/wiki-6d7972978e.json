@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6d7972978e",
+  "title": "鉤蕨屬",
+  "short_answer": "鈎蕨屬（學名：Hamatophyton）是蕨類植物門之下的一個現已滅絕屬，有分類歸入歧葉目（Hyeniales），亦有分類歸入楔葉目（Sphenophyllales）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「鉤蕨屬」",
+   "chapter": "史前植物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%89%A4%E8%95%A8%E5%B1%AC"
+  },
+  "tags": [
+   "史前植物",
+   "木賊綱"
+  ],
+  "body": [
+   "鈎蕨屬（學名：Hamatophyton）是蕨類植物門之下的一個現已滅絕屬，有分類歸入歧葉目（Hyeniales），亦有分類歸入楔葉目（Sphenophyllales）。",
+   "== 分類 ==",
+   "鈎蕨屬與其他楔葉目物種最獨特的分別，在於其初生木質部的尖端周圍沒有次生木質部。",
+   "== 物種 ==",
+   "本屬現時只有一種植物，就是鈎蕨（Hamatophyton verticillatum），已滅絕。",
+   "== 參考資料 =="
+  ],
+  "faq": [
+   {
+    "q": "鉤蕨屬是什么？",
+    "a": "鈎蕨屬（學名：Hamatophyton）是蕨類植物門之下的一個現已滅絕屬，有分類歸入歧葉目（Hyeniales），亦有分類歸入楔葉目（Sphenophyllales）。（本条依据中文维基百科「鉤蕨屬」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "鉤蕨屬有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 分類 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%89%A4%E8%95%A8%E5%B1%AC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d7972978e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6d7972978e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%89%A4%E8%95%A8%E5%B1%AC"
+ }
+}

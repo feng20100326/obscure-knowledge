@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f7aab3dbca",
+  "title": "峰度",
+  "short_answer": "峰度（英語：Kurtosis），亦稱尖度，在統計學中衡量實數隨機變量概率分布的峰態。峰度高就意味著方差增大是由低頻度的大於或小於平均值的極端差值引起的。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「峰度」",
+   "chapter": "概率论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B3%B0%E5%BA%A6"
+  },
+  "tags": [
+   "概率论",
+   "矩 (数学)"
+  ],
+  "body": [
+   "峰度（英語：Kurtosis），亦稱尖度，在統計學中衡量實數隨機變量概率分布的峰態。峰度高就意味著方差增大是由低頻度的大於或小於平均值的極端差值引起的。",
+   "== 定義 ==",
+   "母體峰態係數定義為：",
+   "μ4σ4,",
+   "即四階標準矩，其中μ4是四階主動差，σ是標準差。",
+   "在更通常的情況下，峰度被定義為四階累積量除以二階累積量的平方，它等於四階中心矩除以概率分布方差的平方再減去3："
+  ],
+  "faq": [
+   {
+    "q": "峰度是什么？",
+    "a": "峰度（英語：Kurtosis），亦稱尖度，在統計學中衡量實數隨機變量概率分布的峰態。峰度高就意味著方差增大是由低頻度的大於或小於平均值的極端差值引起的。（本条依据中文维基百科「峰度」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "峰度有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定義 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B3%B0%E5%BA%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7aab3dbca.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f7aab3dbca.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B3%B0%E5%BA%A6"
+ }
+}

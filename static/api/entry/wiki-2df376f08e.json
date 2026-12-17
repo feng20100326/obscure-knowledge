@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2df376f08e",
+  "title": "边缘分布",
+  "short_answer": "边缘分布（Marginal Distribution）指在概率论和统计学的多维随机变量中，只包含其中部分变量的概率分布。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「边缘分布」",
+   "chapter": "概率论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%BE%B9%E7%BC%98%E5%88%86%E5%B8%83"
+  },
+  "tags": [
+   "其他需要專家關注的頁面",
+   "概率论"
+  ],
+  "body": [
+   "边缘分布（Marginal Distribution）指在概率论和统计学的多维随机变量中，只包含其中部分变量的概率分布。",
+   "== 定义 ==",
+   "假设有一个和两个变量相关的概率分布：",
+   "P(x,y)",
+   "关于其中一个特定变量的边缘分布则为给定其他变量的条件概率分布：",
+   "P(x)=∑yP(x,y)=∑yP(x|y)P(y)"
+  ],
+  "faq": [
+   {
+    "q": "边缘分布是什么？",
+    "a": "边缘分布（Marginal Distribution）指在概率论和统计学的多维随机变量中，只包含其中部分变量的概率分布。（本条依据中文维基百科「边缘分布」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "边缘分布有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定义 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%BE%B9%E7%BC%98%E5%88%86%E5%B8%83"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2df376f08e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2df376f08e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%BE%B9%E7%BC%98%E5%88%86%E5%B8%83"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-53d0bfa2f5",
+  "title": "托勒兹果",
+  "short_answer": "托勒兹果属（Toretzia）是一类已灭绝的银杏类植物，属于乌马托鳞片科（Umaltolepidiaceae），生存于晚三叠世。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「托勒兹果」",
+   "chapter": "史前植物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%89%98%E5%8B%92%E5%85%B9%E6%9E%9C"
+  },
+  "tags": [
+   "1973年描述的分类群",
+   "史前植物",
+   "银杏目"
+  ],
+  "body": [
+   "托勒兹果属（Toretzia）是一类已灭绝的银杏类植物，属于乌马托鳞片科（Umaltolepidiaceae），生存于晚三叠世。",
+   "== 生理特征 ==",
+   "托勒兹果的雌性繁殖器官生长在短枝上，短枝自叶腋伸出，倒转的胚珠独生在柄的顶端。芽和螺旋状排列的带状叶被生长在枝上的鳞片包裹。",
+   "托勒兹果的营养叶呈线状至带状，有两条或四条叶脉。",
+   "== 地质分布 ==",
+   "托勒兹果在乌克兰的晚三叠世地层有发现；另外，可能在中国东北的早白垩世地层也有产出。"
+  ],
+  "faq": [
+   {
+    "q": "托勒兹果是什么？",
+    "a": "托勒兹果属（Toretzia）是一类已灭绝的银杏类植物，属于乌马托鳞片科（Umaltolepidiaceae），生存于晚三叠世。（本条依据中文维基百科「托勒兹果」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "托勒兹果有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 生理特征 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%89%98%E5%8B%92%E5%85%B9%E6%9E%9C"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-53d0bfa2f5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-53d0bfa2f5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%89%98%E5%8B%92%E5%85%B9%E6%9E%9C"
+ }
+}

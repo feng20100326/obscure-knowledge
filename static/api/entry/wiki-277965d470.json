@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-277965d470",
+  "title": "还原染料",
+  "short_answer": "还原染料（英語：Vat dye）是一种旧的染料类别，由于是在大缸中使用，因而又称作瓮染染料。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「还原染料」",
+   "chapter": "染料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%BF%98%E5%8E%9F%E6%9F%93%E6%96%99"
+  },
+  "tags": [
+   "染料"
+  ],
+  "body": [
+   "还原染料（英語：Vat dye）是一种旧的染料类别，由于是在大缸中使用，因而又称作瓮染染料。",
+   "还原染料本身不溶于水，染色前需用还原剂(通常用保险粉)还原、溶解后再进行染色。",
+   "按化学结构分为三类：",
+   "靛和硫靛类",
+   "蒽醌类",
+   "蒽酮类"
+  ],
+  "faq": [
+   {
+    "q": "还原染料是什么？",
+    "a": "还原染料（英語：Vat dye）是一种旧的染料类别，由于是在大缸中使用，因而又称作瓮染染料。（本条依据中文维基百科「还原染料」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "还原染料有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：还原染料本身不溶于水，染色前需用还原剂(通常用保险粉)还原、溶解后再进行染色。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%BF%98%E5%8E%9F%E6%9F%93%E6%96%99"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-277965d470.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-277965d470.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%BF%98%E5%8E%9F%E6%9F%93%E6%96%99"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c270f59a0f",
+  "title": "錳方解石",
+  "short_answer": "錳方解石（英語：Manganoan calcite or manganocalcite） 是一種含錳的方解石，呈粉紅色。 其化學式為(Ca,Mn)CO3。 它最初是從斯洛伐克共和國的 Banská Štiavnica 礦區報導的， 但廣泛分佈於世界各地，特別是在墨西哥奇瓦瓦州以及保加利亞。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「錳方解石」",
+   "chapter": "碳酸鹽礦物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%8C%B3%E6%96%B9%E8%A7%A3%E7%9F%B3"
+  },
+  "tags": [
+   "二价锰矿物",
+   "含钙矿物",
+   "碳酸鹽礦物"
+  ],
+  "body": [
+   "錳方解石（英語：Manganoan calcite or manganocalcite） 是一種含錳的方解石，呈粉紅色。 其化學式為(Ca,Mn)CO3。 它最初是從斯洛伐克共和國的 Banská Štiavnica 礦區報導的， 但廣泛分佈於世界各地，特別是在墨西哥奇瓦瓦州以及保加利亞。",
+   "錳方解石有時會與菱錳礦混淆。 錳方解石含錳量因地而異，該礦物為方解石和菱錳礦之間的固溶體系列之一員，錳含量越高顏色越紅。",
+   "=== 結晶學特征 ===",
+   "大部分方解石的成分均极接近纯CaCO3，不过由于Ca2+和Mn2+可互相取代，因此方解石与菱锰矿(MnCO3)能形成完全的固溶体，至于成份介于两者之间的，即称为锰方解石。",
+   "锰方解石屬六方晶系，多呈菱面体、偏三角面体、柱状、板状块状、粒状、钟乳状、土状、片状、钉头状、犬牙状。",
+   "莫氏硬度 3.0，具玻璃光泽，比重2.6-2.8，具荧光性。"
+  ],
+  "faq": [
+   {
+    "q": "錳方解石是什么？",
+    "a": "錳方解石（英語：Manganoan calcite or manganocalcite） 是一種含錳的方解石，呈粉紅色。 其化學式為(Ca,Mn)CO3。 它最初是從斯洛伐克共和國的 Banská Štiavnica 礦區報導的， 但廣泛分佈於世界各地，特別是在墨西哥奇瓦瓦州以及保加利亞。（本条依据中文维基百科「錳方解石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "錳方解石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：錳方解石有時會與菱錳礦混淆。 錳方解石含錳量因地而異，該礦物為方解石和菱錳礦之間的固溶體系列之一員，錳含量越高顏色越紅。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%8C%B3%E6%96%B9%E8%A7%A3%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c270f59a0f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c270f59a0f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%8C%B3%E6%96%B9%E8%A7%A3%E7%9F%B3"
+ }
+}

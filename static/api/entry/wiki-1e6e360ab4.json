@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-1e6e360ab4",
+  "title": "碳酸鹽礦物",
+  "short_answer": "碳酸盐矿物是一种矿物，含有碳酸根CO2−3。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「碳酸鹽礦物」",
+   "chapter": "碳酸鹽礦物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A2%B3%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9"
+  },
+  "tags": [
+   "碳酸鹽礦物"
+  ],
+  "body": [
+   "碳酸盐矿物是一种矿物，含有碳酸根CO2−3。",
+   "== 碳酸盐分类 ==",
+   "=== 无水碳酸盐 ===",
+   "方解石族：三方晶系",
+   "方解石 CaCO3",
+   "菱镍矿 (Ni,Mg,Fe2+)CO3"
+  ],
+  "faq": [
+   {
+    "q": "碳酸鹽礦物是什么？",
+    "a": "碳酸盐矿物是一种矿物，含有碳酸根CO2−3。（本条依据中文维基百科「碳酸鹽礦物」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "碳酸鹽礦物有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 碳酸盐分类 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A2%B3%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e6e360ab4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-1e6e360ab4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A2%B3%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9"
+ }
+}

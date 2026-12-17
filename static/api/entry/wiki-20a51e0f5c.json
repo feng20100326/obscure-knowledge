@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-20a51e0f5c",
+  "title": "神經經濟學",
+  "short_answer": "神經經濟學（英語：Neuroeconomics），一種跨領域研究，研究人類進行選擇決策時的生理機制。結合了神經科學、認知心理學、社會學、实验经济学與行為經濟學等學科。它同時也結合了數理生物學、計算機科學等。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「神經經濟學」",
+   "chapter": "决策论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%B6%93%E7%B6%93%E6%BF%9F%E5%AD%B8"
+  },
+  "tags": [
+   "决策论",
+   "应用心理学",
+   "神經科學",
+   "行为经济学"
+  ],
+  "body": [
+   "神經經濟學（英語：Neuroeconomics），一種跨領域研究，研究人類進行選擇決策時的生理機制。結合了神經科學、認知心理學、社會學、实验经济学與行為經濟學等學科。它同時也結合了數理生物學、計算機科學等。",
+   "== 概論 ==",
+   "拜現代物理學及醫學的進步，成就了功能性磁振造影 (functional magnetic resonance imaging, fMRI) 技術，實現一般人認為不可能觀察到的神經活動。利用 fMRI 技術偵測大腦微血管中的血氧濃度，讓我們可以觀察決策時腦部有哪些區域產生反應(反應時需要氧，該區域血氧濃度高)。另外，歷年來神經科學、生理學、化學、心理學及生物學累積了大量的生理知識。在科學界對於大腦功能的初步認識下，人類首次有能力讓光線照亮大腦這個黑盒子。",
+   "其中, 有一種稱為多巴胺(dopamine) 的神經傳導物質，當我們做了大腦喜愛的事情(大部分為有利生存或繁衍的事)，大腦會給我們「獎償」，鼓勵我們可以再做。從演化的角度，正確獎償的大腦存活下來。",
+   "神經經濟學利用這些對於人類認知的神經學知識，作為基礎，來解釋人類進行經濟決策的原因。經濟學家希望將多巴胺的釋放量，轉換成一個可測量的標準化「獎償」。因為有助於生存，動物 (包含人類) 皆會以極大化此獎償來指導選擇行為，這可以用來解釋經濟學上的理性假設。",
+   "其中以多巴胺啟動的連鎖反應, 形成大腦許多部位神經元的呼應、編碼及計算, 而形成經濟學中與決策有關的效用值。相關腦區主要包括眼眶額葉皮質 (orbitofrontal cortex, OFC)，後扣帶迴皮質 (posterior cingulate cortex, PCC)，頂側內葉區皮質 (lateral intraparietal cortex, LIP)。 此外，相關研究表明，該值也可能會被編碼在許多其他腦區的神經元，包括背外側前額葉皮層 (dorsolateral prefrontal cortex) (Lee and Wang, 2008)，前運動皮層 (premotor cortex)，基底神經節 (basal ganglia)，杏仁核 (amygdale)，丘腦中央核 (centromedian nucleus of the thalamus)。"
+  ],
+  "faq": [
+   {
+    "q": "神經經濟學是什么？",
+    "a": "神經經濟學（英語：Neuroeconomics），一種跨領域研究，研究人類進行選擇決策時的生理機制。結合了神經科學、認知心理學、社會學、实验经济学與行為經濟學等學科。它同時也結合了數理生物學、計算機科學等。（本条依据中文维基百科「神經經濟學」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "神經經濟學有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 概論 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%B6%93%E7%B6%93%E6%BF%9F%E5%AD%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-20a51e0f5c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-20a51e0f5c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A5%9E%E7%B6%93%E7%B6%93%E6%BF%9F%E5%AD%B8"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f3680de79f",
+  "title": "云杉八齿小蠹",
+  "short_answer": "云杉八齿小蠹（学名：Ips typographus）隶属于鞘翅目象虫科小蠹亚科齿小蠹属，是一种对北方針葉林具有极大破坏性的昆虫。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「云杉八齿小蠹」",
+   "chapter": "害蟲",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%91%E6%9D%89%E5%85%AB%E9%BD%BF%E5%B0%8F%E8%A0%B9"
+  },
+  "tags": [
+   "1758年描述的昆蟲",
+   "卡尔·林奈命名的生物分类",
+   "害蟲",
+   "齿小蠹属"
+  ],
+  "body": [
+   "云杉八齿小蠹（学名：Ips typographus）隶属于鞘翅目象虫科小蠹亚科齿小蠹属，是一种对北方針葉林具有极大破坏性的昆虫。",
+   "== 分布与寄主 ==",
+   "云杉八齿小蠹分布区域包括日本、俄罗斯、朝鲜半岛和欧洲，以及中国大陸的东北、青海、内蒙古、四川和新疆，主要危害的寄主包括红皮云杉（Picea koraiensis）、鱼鳞云杉（Picea jezoensis var. microspermus）和雪岭云杉（Picea schrenkiana）等。",
+   "== 习性 ==",
+   "云杉八齿小蠹的雄虫通过嗅觉信号搜索寄主树木，并释放信息素来吸引其他小蠹群体进行集体攻击。寄主植物对这种昆虫的侵害有多种防御机制，包括合成各种化学物质以防止昆虫侵害，这些化学物质的合成会引发树木的生理和生化反应，从而影响小蠹的生长发育以及牠们遇到天敌时的行为反应。",
+   "== 生态影响 =="
+  ],
+  "faq": [
+   {
+    "q": "云杉八齿小蠹是什么？",
+    "a": "云杉八齿小蠹（学名：Ips typographus）隶属于鞘翅目象虫科小蠹亚科齿小蠹属，是一种对北方針葉林具有极大破坏性的昆虫。（本条依据中文维基百科「云杉八齿小蠹」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "云杉八齿小蠹有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 分布与寄主 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%91%E6%9D%89%E5%85%AB%E9%BD%BF%E5%B0%8F%E8%A0%B9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3680de79f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f3680de79f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%91%E6%9D%89%E5%85%AB%E9%BD%BF%E5%B0%8F%E8%A0%B9"
+ }
+}

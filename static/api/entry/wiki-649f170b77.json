@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-649f170b77",
+  "title": "米蛾",
+  "short_answer": "米蛾（学名：Corcyra cephalonica），也叫稻螟、粉斑螟，螟蛾科的一种。这种小蛾是重要的害虫。牠的幼虫以干燥的植物为食，比如种子，包括大米之类的粮食。其他有记载的食物有面粉和干果。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「米蛾」",
+   "chapter": "害蟲",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B1%B3%E8%9B%BE"
+  },
+  "tags": [
+   "1866年描述的昆虫",
+   "害蟲",
+   "螟蛾科"
+  ],
+  "body": [
+   "米蛾（学名：Corcyra cephalonica），也叫稻螟、粉斑螟，螟蛾科的一种。这种小蛾是重要的害虫。牠的幼虫以干燥的植物为食，比如种子，包括大米之类的粮食。其他有记载的食物有面粉和干果。",
+   "== 形態 ==",
+   "成蟲翅展約18mm。具有棕褐色的複眼。前翅長橢圓形，外緣圓弧狀，灰褐色，翅面有不甚明顯的縱條紋。後翅比前翅寬闊，也是灰黃色。",
+   "== 注释 ==",
+   "== 參考文獻 ==",
+   "Grabe, Albert (1942): Eigenartige Geschmacksrichtungen bei Kleinschmetterlingsraupen [\"Strange tastes among micromoth caterpillars\"]. Zeitschrift des Wiener Entomologen-Vereins 27: 105-109 [in German]. PDF fulltext"
+  ],
+  "faq": [
+   {
+    "q": "米蛾是什么？",
+    "a": "米蛾（学名：Corcyra cephalonica），也叫稻螟、粉斑螟，螟蛾科的一种。这种小蛾是重要的害虫。牠的幼虫以干燥的植物为食，比如种子，包括大米之类的粮食。其他有记载的食物有面粉和干果。（本条依据中文维基百科「米蛾」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "米蛾有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 形態 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B1%B3%E8%9B%BE"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-649f170b77.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-649f170b77.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E8%9B%BE"
+ }
+}

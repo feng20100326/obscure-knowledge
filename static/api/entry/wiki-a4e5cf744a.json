@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a4e5cf744a",
+  "title": "苏丹染料",
+  "short_answer": "苏丹染料（Sudan dyes）与苏丹染色剂（Sudan stains）是一群合成有机化合物，用作各种塑料的染料（塑料着色剂），也用于嗜苏丹（sudanophilic）生物样品的染色，通常是脂类。苏丹II、苏丹III、苏丹IV、油紅O和苏丹黑B是这类化合物的重要成员。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「苏丹染料」",
+   "chapter": "食用色素",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9%E6%9F%93%E6%96%99"
+  },
+  "tags": [
+   "2-萘酚",
+   "偶氮染料",
+   "芳香醚",
+   "蘇丹染料",
+   "食用色素"
+  ],
+  "body": [
+   "苏丹染料（Sudan dyes）与苏丹染色剂（Sudan stains）是一群合成有机化合物，用作各种塑料的染料（塑料着色剂），也用于嗜苏丹（sudanophilic）生物样品的染色，通常是脂类。苏丹II、苏丹III、苏丹IV、油紅O和苏丹黑B是这类化合物的重要成员。",
+   "== 命名 ==",
+   "蘇丹(Sudan®)原為德國跨國化工廠商巴斯夫早年用於偶氮與蒽醌染料產品線的註冊商標，1896年5月28日即在德國註冊。產品線中並不僅止於外觀呈現紅色的染色劑，也有黃色、藍色、黑色及將黃藍混合後成為綠色等。由於巴斯夫曾為染色劑產業的主要廠商及專利持有著，故其產品也被當成為市場上具相當特性之偶氮與蒽醌產品的代稱。2010年巴斯夫將染料與著色劑部門賣給位英國廠商John Hogg Technical Solutions後，Sudan®商標也一併轉移。",
+   "苏丹红（Sudan red）為蘇丹染料之一，包含苏丹I、苏丹II、苏丹III、苏丹IV等，是一种亲脂性偶氮化合物，作为人工合成的红色工业染料，被广泛用于如溶剂、油、蜡、汽油的增色以及鞋、地板等增光方面。",
+   "苏丹红主要包括Ⅰ、Ⅱ、Ⅲ和Ⅳ四种类型。",
+   "苏丹红I（Sudan I）"
+  ],
+  "faq": [
+   {
+    "q": "苏丹染料是什么？",
+    "a": "苏丹染料（Sudan dyes）与苏丹染色剂（Sudan stains）是一群合成有机化合物，用作各种塑料的染料（塑料着色剂），也用于嗜苏丹（sudanophilic）生物样品的染色，通常是脂类。苏丹II、苏丹III、苏丹IV、油紅O和苏丹黑B是这类化合物的重要成员。（本条依据中文维基百科「苏丹染料」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "苏丹染料有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 命名 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9%E6%9F%93%E6%96%99"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4e5cf744a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a4e5cf744a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8B%8F%E4%B8%B9%E6%9F%93%E6%96%99"
+ }
+}

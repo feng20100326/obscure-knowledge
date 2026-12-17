@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f3dc3cbb71",
+  "title": "阿罗-普拉特度量",
+  "short_answer": "阿罗-普拉特度量 是对一个决策者的风险厌恶程度的度量。它由肯尼思·阿罗和约翰·普拉特的名字命名。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「阿罗-普拉特度量」",
+   "chapter": "决策论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%98%BF%E7%BD%97-%E6%99%AE%E6%8B%89%E7%89%B9%E5%BA%A6%E9%87%8F"
+  },
+  "tags": [
+   "决策论"
+  ],
+  "body": [
+   "阿罗-普拉特度量 是对一个决策者的风险厌恶程度的度量。它由肯尼思·阿罗和约翰·普拉特的名字命名。",
+   "== 定义 ==",
+   "设u是一个可微分的效用函数, 那么一个 绝对风险厌恶 的阿罗-普拉特度量被定义为",
+   "ARA(x)=−u″(x)u′(x)。",
+   "相对风险厌恶 的阿罗-普拉特度量则是",
+   "RRA(x)=ARA(x)∗x。"
+  ],
+  "faq": [
+   {
+    "q": "阿罗-普拉特度量是什么？",
+    "a": "阿罗-普拉特度量 是对一个决策者的风险厌恶程度的度量。它由肯尼思·阿罗和约翰·普拉特的名字命名。（本条依据中文维基百科「阿罗-普拉特度量」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "阿罗-普拉特度量有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定义 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%98%BF%E7%BD%97-%E6%99%AE%E6%8B%89%E7%89%B9%E5%BA%A6%E9%87%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3dc3cbb71.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f3dc3cbb71.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E7%BD%97-%E6%99%AE%E6%8B%89%E7%89%B9%E5%BA%A6%E9%87%8F"
+ }
+}

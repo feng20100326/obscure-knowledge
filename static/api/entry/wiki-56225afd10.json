@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-56225afd10",
+  "title": "華英通語",
+  "short_answer": "《華英通語》（英語：Chinese and English Phrase Book）是由中國人編寫的最早的英語教科書，以粵語標音的來學習英文發音，讀者群是住在廣州和香港需與洋人交流和經商的人。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「華英通語」",
+   "chapter": "語言學書籍",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8F%AF%E8%8B%B1%E9%80%9A%E8%AA%9E"
+  },
+  "tags": [
+   "漢語音韻學",
+   "語言學書籍",
+   "雙語辭典"
+  ],
+  "body": [
+   "《華英通語》（英語：Chinese and English Phrase Book）是由中國人編寫的最早的英語教科書，以粵語標音的來學習英文發音，讀者群是住在廣州和香港需與洋人交流和經商的人。",
+   "== 版本 ==",
+   "「阪大本」(1849年)",
+   "「狩野本」(1855年)",
+   "「哈佛本」(1860年)",
+   "「文仕本」(1872年)"
+  ],
+  "faq": [
+   {
+    "q": "華英通語是什么？",
+    "a": "《華英通語》（英語：Chinese and English Phrase Book）是由中國人編寫的最早的英語教科書，以粵語標音的來學習英文發音，讀者群是住在廣州和香港需與洋人交流和經商的人。（本条依据中文维基百科「華英通語」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "華英通語有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 版本 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8F%AF%E8%8B%B1%E9%80%9A%E8%AA%9E"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-56225afd10.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-56225afd10.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8F%AF%E8%8B%B1%E9%80%9A%E8%AA%9E"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7cfac20b9d",
+  "title": "乌马托鳞片属",
+  "short_answer": "乌马托鳞片属（Umaltolepis）是一类已灭绝的银杏类植物，属于乌马托鳞片科（Umaltolepidiaceae）。生存于中侏罗世到早白垩世。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「乌马托鳞片属」",
+   "chapter": "史前植物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%A9%AC%E6%89%98%E9%B3%9E%E7%89%87%E5%B1%9E"
+  },
+  "tags": [
+   "1972年描述的分類群",
+   "史前植物",
+   "银杏目"
+  ],
+  "body": [
+   "乌马托鳞片属（Umaltolepis）是一类已灭绝的银杏类植物，属于乌马托鳞片科（Umaltolepidiaceae）。生存于中侏罗世到早白垩世。",
+   "== 生理特征 ==",
+   "乌马托鳞片属的雌性繁殖器官包括一个苞片和短柄。短柄基部具有鳞片叶。苞片顶生，可能包含两个裂片，胚珠可能生在其腋部。",
+   "乌马托鳞片属营养叶的叶柄不明显，叶形呈线性、长舌形，部分呈假托勒利叶型。叶片中曾发现有树脂。",
+   "== 地质分布 ==",
+   "乌马托鳞片属生存于中侏罗世到早白垩世；在西伯利亚的晚侏罗世和早白垩世地层，中国东北和华北的早白垩世地层，以及中国河南的中侏罗世地层中均有发现。"
+  ],
+  "faq": [
+   {
+    "q": "乌马托鳞片属是什么？",
+    "a": "乌马托鳞片属（Umaltolepis）是一类已灭绝的银杏类植物，属于乌马托鳞片科（Umaltolepidiaceae）。生存于中侏罗世到早白垩世。（本条依据中文维基百科「乌马托鳞片属」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "乌马托鳞片属有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 生理特征 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%A9%AC%E6%89%98%E9%B3%9E%E7%89%87%E5%B1%9E"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7cfac20b9d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7cfac20b9d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%A9%AC%E6%89%98%E9%B3%9E%E7%89%87%E5%B1%9E"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-dbd7675fa6",
+  "title": "鹫类",
+  "short_answer": "鹫类（vultures）是一类以食腐肉為生的大型猛禽，包括秃鹫、兀鹫、神鷲等等，全球现存23种。雖然在欧、亚、非及美洲都有分布，但新大陆鹫與旧大陸鹫在分類上並不相近，其相似性是趋同演化的结果。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「鹫类」",
+   "chapter": "动物俗名",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%B9%AB%E7%B1%BB"
+  },
+  "tags": [
+   "动物俗名",
+   "多系群",
+   "美洲鷲科",
+   "鹰科"
+  ],
+  "body": [
+   "鹫类（vultures）是一类以食腐肉為生的大型猛禽，包括秃鹫、兀鹫、神鷲等等，全球现存23种。雖然在欧、亚、非及美洲都有分布，但新大陆鹫與旧大陸鹫在分類上並不相近，其相似性是趋同演化的结果。",
+   "== 分類 ==",
+   "鹫类可被分為舊大陸鷲类（Old World vultures）和新大陸鷲类（New World vultures）兩大類，兩者為趨同演化。",
+   "=== 舊大陸鷲类 ===",
+   "舊大陸鷲类主要分佈於非洲、亞洲與歐洲，為鷹形目鷹科中的禿鷲亞科與胡兀鷲亞科。",
+   "=== 新大陸鷲类 ==="
+  ],
+  "faq": [
+   {
+    "q": "鹫类是什么？",
+    "a": "鹫类（vultures）是一类以食腐肉為生的大型猛禽，包括秃鹫、兀鹫、神鷲等等，全球现存23种。雖然在欧、亚、非及美洲都有分布，但新大陆鹫與旧大陸鹫在分類上並不相近，其相似性是趋同演化的结果。（本条依据中文维基百科「鹫类」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "鹫类有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 分類 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%B9%AB%E7%B1%BB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbd7675fa6.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-dbd7675fa6.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%B9%AB%E7%B1%BB"
+ }
+}

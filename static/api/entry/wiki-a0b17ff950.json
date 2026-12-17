@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a0b17ff950",
+  "title": "鸢 (鸟类通称)",
+  "short_answer": "鸢是鹰形目鹰科多种猛禽的泛称，主要属于齿鹰亚科、鸢亚科和蜂鹰亚科。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「鸢 (鸟类通称)」",
+   "chapter": "动物俗名",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%B8%A2_(%E9%B8%9F%E7%B1%BB%E9%80%9A%E7%A7%B0)"
+  },
+  "tags": [
+   "动物俗名",
+   "鹰科"
+  ],
+  "body": [
+   "鸢是鹰形目鹰科多种猛禽的泛称，主要属于齿鹰亚科、鸢亚科和蜂鹰亚科。",
+   "== 物种 ==",
+   "鸢亚科 Elaninae",
+   "黑翅鸢属 Elanus",
+   "黑翅鸢 Elanus caeruleus",
+   "黑肩鸢 Elanus axillaris"
+  ],
+  "faq": [
+   {
+    "q": "鸢 (鸟类通称)是什么？",
+    "a": "鸢是鹰形目鹰科多种猛禽的泛称，主要属于齿鹰亚科、鸢亚科和蜂鹰亚科。（本条依据中文维基百科「鸢 (鸟类通称)」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "鸢 (鸟类通称)有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 物种 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%B8%A2_(%E9%B8%9F%E7%B1%BB%E9%80%9A%E7%A7%B0)"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0b17ff950.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a0b17ff950.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%B8%A2_(%E9%B8%9F%E7%B1%BB%E9%80%9A%E7%A7%B0)"
+ }
+}
