@@ -168,12 +168,29 @@ def main():
             if any(k in zh['text'] for k in ('量化', 'GGUF', 'ComfyUI', '工作流', '显存', 'int8', 'int4')):
                 major.append('知乎评论区出现量化/ComfyUI/显存相关讨论')
 
+    # 写 ModelScope 基线：**抓取不完整时必须合并，不能覆盖**（12-17 修复）
+    # 12-16 那次因懒加载只解析到 17/30 个模型，基线被覆盖成残缺集合（丢了 Xylolabs），
+    # 12-17 完整抓取时差集把它误判成「新增」→ 连续两天假警报。
+    # 正确做法：incomplete 时取并集（并集只增不减），dated 与 date_max 同步合并。
+    base_models = list(prev.get('modelscope_models') or [])
+    base_dated = dict(prev.get('modelscope_dated') or {})
+    cur_models = ms['models']
+    cur_dated = ms.get('dated') or {}
+    if incomplete and base_models:
+        base_models = list(dict.fromkeys(base_models + cur_models))
+        base_dated = {**base_dated, **cur_dated}
+    else:
+        base_models = cur_models
+        base_dated = cur_dated
+    date_max = max([v for v in base_dated.values() if v] or
+                   [prev.get('modelscope_date_max') or ''])
+
     STATE.write_text(json.dumps({
         'time': now,
         'zhihu': zh,
-        'modelscope_models': ms['models'],
-        'modelscope_dated': ms.get('dated') or {},
-        'modelscope_date_max': ms.get('date_max') or '',
+        'modelscope_models': base_models,
+        'modelscope_dated': base_dated,
+        'modelscope_date_max': date_max,
         'hf_models': hf['models'],
         'zhihu_text': zh['text'][:600],
     }, ensure_ascii=False, indent=1), encoding='utf-8')
