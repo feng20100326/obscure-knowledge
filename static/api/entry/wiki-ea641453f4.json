@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ea641453f4",
+  "title": "茵陳蒿湯",
+  "short_answer": "茵陈蒿汤，该方出自于《伤寒论》，是清热祛湿的方剂。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「茵陳蒿湯」",
+   "chapter": "方劑",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8C%B5%E9%99%B3%E8%92%BF%E6%B9%AF"
+  },
+  "tags": [
+   "中药",
+   "方劑",
+   "經方"
+  ],
+  "body": [
+   "茵陈蒿汤，该方出自于《伤寒论》，是清热祛湿的方剂。",
+   "== 组成 ==",
+   "茵陈蒿(18g)、栀子(9g)、大黄(6g)",
+   "== 功效 ==",
+   "清热利湿退黄",
+   "== 主治 =="
+  ],
+  "faq": [
+   {
+    "q": "茵陳蒿湯是什么？",
+    "a": "茵陈蒿汤，该方出自于《伤寒论》，是清热祛湿的方剂。（本条依据中文维基百科「茵陳蒿湯」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "茵陳蒿湯有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 组成 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8C%B5%E9%99%B3%E8%92%BF%E6%B9%AF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea641453f4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ea641453f4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8C%B5%E9%99%B3%E8%92%BF%E6%B9%AF"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9c8d028e34",
+  "title": "自变量和因变量",
+  "short_answer": "自變數（英語：independent variable），又稱獨立變數、解釋變數（explanatory variable）、外生變數，是可由研究者选择、控制、研究，且能独立变化而影响或引起其他变量变化的条件或因素（变数、变量、变项）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「自变量和因变量」",
+   "chapter": "獨立 (機率論)",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%87%AA%E5%8F%98%E9%87%8F%E5%92%8C%E5%9B%A0%E5%8F%98%E9%87%8F"
+  },
+  "tags": [
+   "回归分析",
+   "實驗設計",
+   "数学术语",
+   "獨立 (機率論)"
+  ],
+  "body": [
+   "自變數（英語：independent variable），又稱獨立變數、解釋變數（explanatory variable）、外生變數，是可由研究者选择、控制、研究，且能独立变化而影响或引起其他变量变化的条件或因素（变数、变量、变项）。",
+   "與自變數相對者為應變數（英語：dependent variable），又稱应變數、被解釋變數、內生變數、反应变量、响应变量（response variable）、依變數、果變數，亦即要研究的目标变量，其取值可被观测且随自变量的变化而变化。",
+   "此外，另有控制變數（英語：controlled variable），又称额外变量（extraneous variable）、无关变量，是除了实验因素（自变量）以外，所有可能影响实验变化和结果并需要进行控制的潜在条件或因素（变数、变量、变项）。在實驗中，有各種會影響實驗結果的因素，由於各項因素的不確定性與不可預測性，因此需先設定何者為人為可控制之控制變數，何者為實驗主要目標之自變數。其目的是為了釐清哪些因素能使實驗產生不同的結果而形成的概念。",
+   "上述三种变量，主要用於實驗或迴歸式中。",
+   "== 變數 ==",
+   "變數（變量、變項、變因）分為下列三者："
+  ],
+  "faq": [
+   {
+    "q": "自变量和因变量是什么？",
+    "a": "自變數（英語：independent variable），又稱獨立變數、解釋變數（explanatory variable）、外生變數，是可由研究者选择、控制、研究，且能独立变化而影响或引起其他变量变化的条件或因素（变数、变量、变项）。（本条依据中文维基百科「自变量和因变量」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "自变量和因变量有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：與自變數相對者為應變數（英語：dependent variable），又稱应變數、被解釋變數、內生變數、反应变量、响应变量（response variable）、依變數、果變數，亦即要研究的目标变量，其取值可被观测且随自变量的变化而变化。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%87%AA%E5%8F%98%E9%87%8F%E5%92%8C%E5%9B%A0%E5%8F%98%E9%87%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c8d028e34.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9c8d028e34.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%87%AA%E5%8F%98%E9%87%8F%E5%92%8C%E5%9B%A0%E5%8F%98%E9%87%8F"
+ }
+}

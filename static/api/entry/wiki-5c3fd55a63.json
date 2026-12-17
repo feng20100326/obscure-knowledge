@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5c3fd55a63",
+  "title": "四平方和定理",
+  "short_answer": "四平方和定理 （英語：Lagrange's four-square theorem） 說明每个正整数均可表示为4个整数的平方和。它是費馬多邊形數定理和華林問題的特例。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「四平方和定理」",
+   "chapter": "数论定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B9%B3%E6%96%B9%E5%92%8C%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "加性数论",
+   "数论中的平方",
+   "数论定理"
+  ],
+  "body": [
+   "四平方和定理 （英語：Lagrange's four-square theorem） 說明每个正整数均可表示为4个整数的平方和。它是費馬多邊形數定理和華林問題的特例。",
+   "== 历史 ==",
+   "1743年，瑞士数学家欧拉发现了一个以下的恒等式：",
+   "(a2+b2+c2+d2)(x2+y2+z2+w2)=(ax+by+cz+dw)2+(ay−bx+cw−dz)2+(az−bw−cx+dy)2+(aw+bz−cy−dx)2",
+   "根据上述欧拉恒等式或四元數的概念可知如果正整数m和n能表示为4个整数的平方和，则其乘积mn也能表示为4个整数的平方和。于是为证明原命题只需证明每个素数可以表示成4个整数的平方和即可。",
+   "1751年，欧拉又得到了另一个一般的结果。即对任意奇素数 p，同余方程"
+  ],
+  "faq": [
+   {
+    "q": "四平方和定理是什么？",
+    "a": "四平方和定理 （英語：Lagrange's four-square theorem） 說明每个正整数均可表示为4个整数的平方和。它是費馬多邊形數定理和華林問題的特例。（本条依据中文维基百科「四平方和定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "四平方和定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 历史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B9%B3%E6%96%B9%E5%92%8C%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c3fd55a63.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5c3fd55a63.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%B9%B3%E6%96%B9%E5%92%8C%E5%AE%9A%E7%90%86"
+ }
+}

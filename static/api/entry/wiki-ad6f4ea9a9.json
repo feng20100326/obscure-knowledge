@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ad6f4ea9a9",
+  "title": "重图",
+  "short_answer": "在数学中，更具体地为在图论中， 重图，也称多重图（multigraph）或伪图（pseudograph）是一个允许有重边（也称多重边，平行边）的图。重边即两个顶点之间可能存在多条边。 每一对顶点之间至多有两条重边的图叫2-重图（2-multigraph）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「重图」",
+   "chapter": "数学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%87%8D%E5%9B%BE"
+  },
+  "tags": [
+   "数学术语"
+  ],
+  "body": [
+   "在数学中，更具体地为在图论中， 重图，也称多重图（multigraph）或伪图（pseudograph）是一个允许有重边（也称多重边，平行边）的图。重边即两个顶点之间可能存在多条边。 每一对顶点之间至多有两条重边的图叫2-重图（2-multigraph）。",
+   "重边有两种不同的类型:",
+   "边没有身份:边的身份仅由其两端頂點定义。这种情况下，术语“重边”表示同一条边在两个节点间多次出现。",
+   "边有身份:边与节点一样是基本实体。当多条边连接两个节点时，这些边是不同的边。",
+   "重图与超图不同，超图是指一条边可以连接任意数量的节点，而不是两个。",
+   "一些学术文章中，伪图和重图是同义词。另一些则认为伪图是允许有自环的重图。"
+  ],
+  "faq": [
+   {
+    "q": "重图是什么？",
+    "a": "在数学中，更具体地为在图论中， 重图，也称多重图（multigraph）或伪图（pseudograph）是一个允许有重边（也称多重边，平行边）的图。重边即两个顶点之间可能存在多条边。 每一对顶点之间至多有两条重边的图叫2-重图（2-multigraph）。（本条依据中文维基百科「重图」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "重图有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：重边有两种不同的类型: 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%87%8D%E5%9B%BE"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad6f4ea9a9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ad6f4ea9a9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%87%8D%E5%9B%BE"
+ }
+}

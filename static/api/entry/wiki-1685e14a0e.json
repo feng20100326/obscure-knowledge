@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-1685e14a0e",
+  "title": "三甲基叠氮硅烷",
+  "short_answer": "三甲基叠氮硅烷 ((CH3)3SiN3) 是一种有机化合物，是有机化学里的一种试剂。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「三甲基叠氮硅烷」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E7%94%B2%E5%9F%BA%E5%8F%A0%E6%B0%AE%E7%A1%85%E7%83%B7"
+  },
+  "tags": [
+   "三甲基硅基化合物",
+   "叠氮化合物",
+   "有CAS號重定向的物質條目",
+   "有机化学试剂"
+  ],
+  "body": [
+   "三甲基叠氮硅烷 ((CH3)3SiN3) 是一种有机化合物，是有机化学里的一种试剂。",
+   "== 制备 ==",
+   "三甲基叠氮硅烷是可以购买的。 它可以由三甲基氯硅烷和叠氮化钠化合而成：",
+   "TMSCl + NaN3 → TMSN3 + NaCl (TMS = (CH3)3Si)",
+   "== 应用 ==",
+   "在众多反应里，三甲基叠氮硅烷是比叠氮酸更安全的物质。但是，随着时间的流逝，三甲基叠氮硅烷水解会变成叠氮酸，因此必须无水分保存。 它在奥司他韦全合成里被使用。"
+  ],
+  "faq": [
+   {
+    "q": "三甲基叠氮硅烷是什么？",
+    "a": "三甲基叠氮硅烷 ((CH3)3SiN3) 是一种有机化合物，是有机化学里的一种试剂。（本条依据中文维基百科「三甲基叠氮硅烷」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "三甲基叠氮硅烷有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 制备 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E7%94%B2%E5%9F%BA%E5%8F%A0%E6%B0%AE%E7%A1%85%E7%83%B7"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-1685e14a0e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-1685e14a0e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E7%94%B2%E5%9F%BA%E5%8F%A0%E6%B0%AE%E7%A1%85%E7%83%B7"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2f8aabc7f8",
+  "title": "螺线",
+  "short_answer": "螺线又稱渦線、渦卷（英語：spiral）是指一些围着某些定点或轴旋转且不断收缩或扩展的曲线。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「螺线」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%9E%BA%E7%BA%BF"
+  },
+  "tags": [
+   "螺线",
+   "幾何學小作品"
+  ],
+  "body": [
+   "螺线又稱渦線、渦卷（英語：spiral）是指一些围着某些定点或轴旋转且不断收缩或扩展的曲线。",
+   "== 二维螺线 ==",
+   "费马螺线",
+   "等角螺线",
+   "双曲螺线",
+   "圆内螺线"
+  ],
+  "faq": [
+   {
+    "q": "螺线是什么？",
+    "a": "螺线又稱渦線、渦卷（英語：spiral）是指一些围着某些定点或轴旋转且不断收缩或扩展的曲线。（本条依据中文维基百科「螺线」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "螺线有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 二维螺线 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%9E%BA%E7%BA%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f8aabc7f8.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2f8aabc7f8.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%9E%BA%E7%BA%BF"
+ }
+}

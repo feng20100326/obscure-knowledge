@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4105b0d59a",
+  "title": "階冪",
+  "short_answer": "在數學中，正整数的階冪（英語：expofactorial 或 exponential factorial）是所有小於及等於該數的正整數的冪，記作 n$ ，例如：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「階冪」",
+   "chapter": "整数数列",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9A%8E%E5%86%AA"
+  },
+  "tags": [
+   "大整数",
+   "整数数列"
+  ],
+  "body": [
+   "在數學中，正整数的階冪（英語：expofactorial 或 exponential factorial）是所有小於及等於該數的正整數的冪，記作 n$ ，例如：",
+   "4$=4321=262144。",
+   "階冪是階加和階乘在冪運算上的類比。",
+   "前几项的階冪数为",
+   "1 , 2 , 9 , 262144 , ... （OEIS數列A049384）",
+   "階冪的增長率比階乘，甚至過級階乘還要快。到了5的階冪，已經是 5$=5262144≈6.206069878660874×10183230。"
+  ],
+  "faq": [
+   {
+    "q": "階冪是什么？",
+    "a": "在數學中，正整数的階冪（英語：expofactorial 或 exponential factorial）是所有小於及等於該數的正整數的冪，記作 n$ ，例如：（本条依据中文维基百科「階冪」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "階冪有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：4$=4321=262144。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9A%8E%E5%86%AA"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4105b0d59a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4105b0d59a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%9A%8E%E5%86%AA"
+ }
+}

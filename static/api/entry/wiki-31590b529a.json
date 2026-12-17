@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-31590b529a",
+  "title": "杖头线",
+  "short_answer": "杖头线（Kampyle of Eudoxus）是笛卡儿坐标系方程如下的曲線",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「杖头线」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9D%96%E5%A4%B4%E7%BA%BF"
+  },
+  "tags": [
+   "曲線",
+   "幾何學小作品"
+  ],
+  "body": [
+   "杖头线（Kampyle of Eudoxus）是笛卡儿坐标系方程如下的曲線",
+   "x4=a2(x2+y2),",
+   "但不包括x = y = 0的解。",
+   "== 另一種表示法 ==",
+   "在極座標下，杖头线的方程如下",
+   "r=asec2θ."
+  ],
+  "faq": [
+   {
+    "q": "杖头线是什么？",
+    "a": "杖头线（Kampyle of Eudoxus）是笛卡儿坐标系方程如下的曲線（本条依据中文维基百科「杖头线」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "杖头线有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：x4=a2(x2+y2), 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9D%96%E5%A4%B4%E7%BA%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-31590b529a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-31590b529a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%9D%96%E5%A4%B4%E7%BA%BF"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5848c20d58",
+  "title": "科技關鍵元素",
+  "short_answer": "科技關鍵元素（英語：technology-critical element，簡稱：TCE），是一種化學元素，它是現代和新興技術的關鍵原材料，導致其使用量顯著增加。類似的術語包括關鍵元素（critical elements）、關鍵材料（critical materials）、能源關鍵元素（energy-critical elements）和安全元素（elements of security）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「科技關鍵元素」",
+   "chapter": "矿物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A7%91%E6%8A%80%E9%97%9C%E9%8D%B5%E5%85%83%E7%B4%A0"
+  },
+  "tags": [
+   "化学元素集合",
+   "天然材料",
+   "技術史",
+   "矿物",
+   "稀缺性"
+  ],
+  "body": [
+   "科技關鍵元素（英語：technology-critical element，簡稱：TCE），是一種化學元素，它是現代和新興技術的關鍵原材料，導致其使用量顯著增加。類似的術語包括關鍵元素（critical elements）、關鍵材料（critical materials）、能源關鍵元素（energy-critical elements）和安全元素（elements of security）。",
+   "許多先進的工程應用，如清潔能源生產、通訊和計算，都使用了利用多種化學元素的新興技術。這些元素可以用來製作電池、太陽能光伏板、半導體和資料儲存設備等產品。掌控科技關鍵元素的供應，對國家科技的發展至為重要。2013年，美國能源部 (DOE) 成立了關鍵材料研究所來解決這個問題。2015年，欧洲COST Action TD1407创建了TCE科学家网络（NOTICE），从环境角度到潜在人类健康威胁对TCE进行综合研究。一项关于61种金属损失的研究表明，通常稀缺的科技关键金属的使用寿命较短。",
+   "== 科技關鍵元素列表 ==",
+   "科技關鍵元素列表的具體內容會依來源而不同，不過多半包括以下元素：",
+   "17個稀土元素",
+   "6個鉑族金屬元素"
+  ],
+  "faq": [
+   {
+    "q": "科技關鍵元素是什么？",
+    "a": "科技關鍵元素（英語：technology-critical element，簡稱：TCE），是一種化學元素，它是現代和新興技術的關鍵原材料，導致其使用量顯著增加。類似的術語包括關鍵元素（critical elements）、關鍵材料（critical materials）、能源關鍵元素（energy-critical elements）和安全元素（elements of security）。（本条依据中文维基百科「科技關鍵元素」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "科技關鍵元素有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：許多先進的工程應用，如清潔能源生產、通訊和計算，都使用了利用多種化學元素的新興技術。這些元素可以用來製作電池、太陽能光伏板、半導體和資料儲存設備等產品。掌控科技關鍵元素的供應，對國家科技的發展至為重要。2013年，美國能源部 (DOE) 成立了關鍵材料研究所來解決這個問題。2015年，欧洲COST Action TD1407创建了TCE科学家网络（NOTIC 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A7%91%E6%8A%80%E9%97%9C%E9%8D%B5%E5%85%83%E7%B4%A0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5848c20d58.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5848c20d58.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E6%8A%80%E9%97%9C%E9%8D%B5%E5%85%83%E7%B4%A0"
+ }
+}

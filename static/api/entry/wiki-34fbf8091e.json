@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-34fbf8091e",
+  "title": "雙心坐標系",
+  "short_answer": "在數學裏，雙心坐標系（英語：Two-center bipolar coordinates）是一種二維坐標系統。它有兩個固定的心點，C1 與 C2 。任何平面上的一個點與兩個心點之間的距離分別為這個點的兩個坐標。在黑洞的二體碰撞問題裏，採用雙心坐標系，可以很精緻地表達黑洞的軌道。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「雙心坐標系」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9B%99%E5%BF%83%E5%9D%90%E6%A8%99%E7%B3%BB"
+  },
+  "tags": [
+   "坐标系",
+   "幾何學小作品"
+  ],
+  "body": [
+   "在數學裏，雙心坐標系（英語：Two-center bipolar coordinates）是一種二維坐標系統。它有兩個固定的心點，C1 與 C2 。任何平面上的一個點與兩個心點之間的距離分別為這個點的兩個坐標。在黑洞的二體碰撞問題裏，採用雙心坐標系，可以很精緻地表達黑洞的軌道。",
+   "== 直角座標系 ==",
+   "從直角坐標 (x, y) 變換到雙心坐標 (r1, r2) ：",
+   "x=r12−r224a 、",
+   "y=±14a16a2r12−(r12−r22+4a2)2 ；",
+   "其中，雙心坐標系的兩個心點的坐標分別為(−a, 0) 與 (+a, 0) 。"
+  ],
+  "faq": [
+   {
+    "q": "雙心坐標系是什么？",
+    "a": "在數學裏，雙心坐標系（英語：Two-center bipolar coordinates）是一種二維坐標系統。它有兩個固定的心點，C1 與 C2 。任何平面上的一個點與兩個心點之間的距離分別為這個點的兩個坐標。在黑洞的二體碰撞問題裏，採用雙心坐標系，可以很精緻地表達黑洞的軌道。（本条依据中文维基百科「雙心坐標系」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "雙心坐標系有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 直角座標系 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9B%99%E5%BF%83%E5%9D%90%E6%A8%99%E7%B3%BB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-34fbf8091e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-34fbf8091e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%9B%99%E5%BF%83%E5%9D%90%E6%A8%99%E7%B3%BB"
+ }
+}

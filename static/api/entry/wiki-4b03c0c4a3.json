@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4b03c0c4a3",
+  "title": "半群",
+  "short_answer": "在数学中，半群（英語：Semigroup）是闭合于结合性二元运算之下的集合 S 构成的代数结构。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「半群」",
+   "chapter": "数学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%8A%E7%BE%A4"
+  },
+  "tags": [
+   "代数结构",
+   "半群论",
+   "数学术语"
+  ],
+  "body": [
+   "在数学中，半群（英語：Semigroup）是闭合于结合性二元运算之下的集合 S 构成的代数结构。",
+   "半群的运算经常指示为乘号，也就是 x⋅y 或简写为 xy 来指示应用半群运算于有序对 (x, y) 的结果。",
+   "半群的正式研究开始于二十世纪早期。自从1950年代，有限半群的研究在理论计算机科学中变得特别重要，因为在有限半群和有限自动机之间有自然的联系。",
+   "== 定义 ==",
+   "集合S和其上的二元运算·:S×S→S。若·满足结合律，即：∀x,y,z∈S，有(x·y)·z=x·(y·z)，则称有序对(S,·)为半群，运算·称为该半群的乘法。实际使用中，在上下文明确的情况下，可以简略叙述为“半群S”。",
+   "=== 相关概念 ==="
+  ],
+  "faq": [
+   {
+    "q": "半群是什么？",
+    "a": "在数学中，半群（英語：Semigroup）是闭合于结合性二元运算之下的集合 S 构成的代数结构。（本条依据中文维基百科「半群」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "半群有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：半群的运算经常指示为乘号，也就是 x⋅y 或简写为 xy 来指示应用半群运算于有序对 (x, y) 的结果。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%8A%E7%BE%A4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b03c0c4a3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4b03c0c4a3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%8A%E7%BE%A4"
+ }
+}

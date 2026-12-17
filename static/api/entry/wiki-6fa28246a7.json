@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6fa28246a7",
+  "title": "二氯甲基醚",
+  "short_answer": "二氯甲基醚（英語：Bis(chloromethyl) ether）是一个分子式为(CH2Cl)2O的有机化合物。这种物质主要用于在有机合成中在芳香环上引入氯甲基，同时亦曾用作军用毒气和催泪剂等。在工业上二氯甲基醚由氯磺酸与硫酸的混合物与多聚甲醛反应合成。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「二氯甲基醚」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%AF%E7%94%B2%E5%9F%BA%E9%86%9A"
+  },
+  "tags": [
+   "IARC第1类致癌物质",
+   "卤代醚",
+   "有CAS號重定向的物質條目",
+   "有机化学试剂",
+   "氯甲基化合物",
+   "烷基化试剂"
+  ],
+  "body": [
+   "二氯甲基醚（英語：Bis(chloromethyl) ether）是一个分子式为(CH2Cl)2O的有机化合物。这种物质主要用于在有机合成中在芳香环上引入氯甲基，同时亦曾用作军用毒气和催泪剂等。在工业上二氯甲基醚由氯磺酸与硫酸的混合物与多聚甲醛反应合成。",
+   "== 致癌性 ==",
+   "二氯甲基醚是一种极强的致癌物。长期接触会增加患上脑皮质瘤、皮下纤维瘤、小细胞肺癌等癌症的可能性。",
+   "== 参考资料 =="
+  ],
+  "faq": [
+   {
+    "q": "二氯甲基醚是什么？",
+    "a": "二氯甲基醚（英語：Bis(chloromethyl) ether）是一个分子式为(CH2Cl)2O的有机化合物。这种物质主要用于在有机合成中在芳香环上引入氯甲基，同时亦曾用作军用毒气和催泪剂等。在工业上二氯甲基醚由氯磺酸与硫酸的混合物与多聚甲醛反应合成。（本条依据中文维基百科「二氯甲基醚」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "二氯甲基醚有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 致癌性 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%AF%E7%94%B2%E5%9F%BA%E9%86%9A"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6fa28246a7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6fa28246a7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E6%B0%AF%E7%94%B2%E5%9F%BA%E9%86%9A"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-336ad2272b",
+  "title": "黄金矩形",
+  "short_answer": "黄金矩形是長寬比為黄金比φ的矩形。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「黄金矩形」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%BB%84%E9%87%91%E7%9F%A9%E5%BD%A2"
+  },
+  "tags": [
+   "初等几何",
+   "矩形",
+   "黃金比例",
+   "幾何學小作品"
+  ],
+  "body": [
+   "黄金矩形是長寬比為黄金比φ的矩形。",
+   "φ=5+12≈1.6180339887...",
+   "== 特性 ==",
+   "以黄金矩形短邊為邊長畫一正方形，減去正方形即得小黄金矩形：",
+   "設黄金矩形短邊為b，長邊a為φb若以黄金矩形短邊為邊長畫一正方形，則長邊剩下的長度為",
+   "a−b=(φ−1)b=(5+12−1)b=(5−12)b=25+1b=1φb"
+  ],
+  "faq": [
+   {
+    "q": "黄金矩形是什么？",
+    "a": "黄金矩形是長寬比為黄金比φ的矩形。（本条依据中文维基百科「黄金矩形」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "黄金矩形有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：φ=5+12≈1.6180339887... 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%BB%84%E9%87%91%E7%9F%A9%E5%BD%A2"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-336ad2272b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-336ad2272b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E9%87%91%E7%9F%A9%E5%BD%A2"
+ }
+}

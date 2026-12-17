@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7379f263c0",
+  "title": "交替代数",
+  "short_answer": "数学中，交替代数是Z-分次代数，当中xy = (−1)deg(x)deg(y)yx对所有非零齐次元素x、y（即是反交换代数）都成立，且有进一步的性质：对每个次为奇的齐次元素x都有x2 = 0。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「交替代数」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%A4%E6%9B%BF%E4%BB%A3%E6%95%B0"
+  },
+  "tags": [
+   "代数几何",
+   "幾何學小作品"
+  ],
+  "body": [
+   "数学中，交替代数是Z-分次代数，当中xy = (−1)deg(x)deg(y)yx对所有非零齐次元素x、y（即是反交换代数）都成立，且有进一步的性质：对每个次为奇的齐次元素x都有x2 = 0。",
+   "== 例子 ==",
+   "微分流形上的微分形式形成了交替代数。",
+   "外代数是交替代数。",
+   "拓扑空间的上同调环是交替代数。",
+   "== 性质 =="
+  ],
+  "faq": [
+   {
+    "q": "交替代数是什么？",
+    "a": "数学中，交替代数是Z-分次代数，当中xy = (−1)deg(x)deg(y)yx对所有非零齐次元素x、y（即是反交换代数）都成立，且有进一步的性质：对每个次为奇的齐次元素x都有x2 = 0。（本条依据中文维基百科「交替代数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "交替代数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 例子 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%A4%E6%9B%BF%E4%BB%A3%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7379f263c0.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7379f263c0.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%A4%E6%9B%BF%E4%BB%A3%E6%95%B0"
+ }
+}

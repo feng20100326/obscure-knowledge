@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2b202a83a2",
+  "title": "關鍵原材料",
+  "short_answer": "關鍵原材料，意指對國家經濟至關重要的原材料。因為各國的實際情況都不盡相同，所以其定義也隨之改變，但基本上可以包括科技關鍵元素、稀土和戰略物資。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「關鍵原材料」",
+   "chapter": "矿物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%97%9C%E9%8D%B5%E5%8E%9F%E6%9D%90%E6%96%99"
+  },
+  "tags": [
+   "矿物"
+  ],
+  "body": [
+   "關鍵原材料，意指對國家經濟至關重要的原材料。因為各國的實際情況都不盡相同，所以其定義也隨之改變，但基本上可以包括科技關鍵元素、稀土和戰略物資。",
+   "== 參考 ==",
+   "== 伸延閱讀 ==",
+   "S. Erik Offerman (编). Critical materials : underlying causes and sustainable mitigation strategies. World Scientific Publishing Co. Pte. Ltd. 2018. ISBN 9789813271043.",
+   "Dr. Arda Işıldar & Dr. Eric D. van Hullebusch (编). Critical Materials and Sustainability Transition. CRC Press/Balkema. 2024. ISBN 978-1-003-21892-0."
+  ],
+  "faq": [
+   {
+    "q": "關鍵原材料是什么？",
+    "a": "關鍵原材料，意指對國家經濟至關重要的原材料。因為各國的實際情況都不盡相同，所以其定義也隨之改變，但基本上可以包括科技關鍵元素、稀土和戰略物資。（本条依据中文维基百科「關鍵原材料」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "關鍵原材料有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 參考 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%97%9C%E9%8D%B5%E5%8E%9F%E6%9D%90%E6%96%99"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b202a83a2.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2b202a83a2.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%97%9C%E9%8D%B5%E5%8E%9F%E6%9D%90%E6%96%99"
+ }
+}

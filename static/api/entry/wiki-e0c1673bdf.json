@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e0c1673bdf",
+  "title": "黄地蜡",
+  "short_answer": "黃地蠟（英語：Carpathite）是一種非常稀有的有機礦物，由極純的蒄 (C24H12) 組成，它是一種多環芳香烴。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「黄地蜡」",
+   "chapter": "发光矿物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%BB%84%E5%9C%B0%E8%9C%A1"
+  },
+  "tags": [
+   "单斜晶系矿物",
+   "发光矿物",
+   "有机矿物"
+  ],
+  "body": [
+   "黃地蠟（英語：Carpathite）是一種非常稀有的有機礦物，由極純的蒄 (C24H12) 組成，它是一種多環芳香烴。",
+   "== 發現 ==",
+   "該礦物於1955年首次在烏克蘭外喀爾巴阡州發現。它以喀爾巴阡山脈命名。",
+   "== 結構 ==",
+   "黃地蠟具有與純蒄相同的晶體結構。分子是平面的並且位於大致垂直方向的兩組中。同一組中的分子平行且部分偏移，平面相距0.3463nm。這略大於石墨層的層間距離（0.335nm），遠大於分子內的C-C鍵長（約0.14nm）。這種“波紋層”結構對插層具有很強的抵抗力，這顯然解釋了礦物的純度。",
+   "== 產生 =="
+  ],
+  "faq": [
+   {
+    "q": "黄地蜡是什么？",
+    "a": "黃地蠟（英語：Carpathite）是一種非常稀有的有機礦物，由極純的蒄 (C24H12) 組成，它是一種多環芳香烴。（本条依据中文维基百科「黄地蜡」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "黄地蜡有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 發現 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%BB%84%E5%9C%B0%E8%9C%A1"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0c1673bdf.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e0c1673bdf.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E5%9C%B0%E8%9C%A1"
+ }
+}

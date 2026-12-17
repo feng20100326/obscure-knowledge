@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-700206ed1a",
+  "title": "中医执业范围",
+  "short_answer": "中医执业范围是指在中國大陸，中医或中西医结合执业医师的执业范围。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「中医执业范围」",
+   "chapter": "中医",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BB%E6%89%A7%E4%B8%9A%E8%8C%83%E5%9B%B4"
+  },
+  "tags": [
+   "中医"
+  ],
+  "body": [
+   "中医执业范围是指在中國大陸，中医或中西医结合执业医师的执业范围。",
+   "== 法規 ==",
+   "在中国大陆，对中医中医或中西医结合执业医师的执业范围进行过规范的文件为2001年6月20日卫生部和中医药管理局颁布的《关于医师执业注册中执业范围的暂行规定》中，指出中医、民族医、中西医结合等相關医师專業包括如下：",
+   "中医专业",
+   "中西医结合专业",
+   "蒙医专业"
+  ],
+  "faq": [
+   {
+    "q": "中医执业范围是什么？",
+    "a": "中医执业范围是指在中國大陸，中医或中西医结合执业医师的执业范围。（本条依据中文维基百科「中医执业范围」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "中医执业范围有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 法規 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BB%E6%89%A7%E4%B8%9A%E8%8C%83%E5%9B%B4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-700206ed1a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-700206ed1a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8C%BB%E6%89%A7%E4%B8%9A%E8%8C%83%E5%9B%B4"
+ }
+}

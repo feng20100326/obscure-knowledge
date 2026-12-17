@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f3e5025dc9",
+  "title": "欧拉数",
+  "short_answer": "歐拉數En是一個整數數列，由下列泰勒級數展開式定義：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「欧拉数」",
+   "chapter": "整数数列",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%8B%89%E6%95%B0"
+  },
+  "tags": [
+   "整数数列",
+   "莱昂哈德·欧拉"
+  ],
+  "body": [
+   "歐拉數En是一個整數數列，由下列泰勒級數展開式定義：",
+   "2exp⁡(t)+exp⁡(−t)=∑n=0∞Enn!⋅tn",
+   "奇數項的歐拉數皆為零，偶數項的歐拉數正負相間，開首為：",
+   "E0 = 1",
+   "E2 = -1",
+   "E4 = 5"
+  ],
+  "faq": [
+   {
+    "q": "欧拉数是什么？",
+    "a": "歐拉數En是一個整數數列，由下列泰勒級數展開式定義：（本条依据中文维基百科「欧拉数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "欧拉数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：2exp⁡(t)+exp⁡(−t)=∑n=0∞Enn!⋅tn 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%8B%89%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3e5025dc9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f3e5025dc9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%AC%A7%E6%8B%89%E6%95%B0"
+ }
+}

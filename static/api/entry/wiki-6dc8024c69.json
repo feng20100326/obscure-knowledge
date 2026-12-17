@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6dc8024c69",
+  "title": "叉點",
+  "short_answer": "叉點（英語：Crunode）在數學上是指曲線和自身相交叉的點，曲線的二個分支在此位置有不同的切線。叉點也稱為平常二重點。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「叉點」",
+   "chapter": "幾何學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%89%E9%BB%9E"
+  },
+  "tags": [
+   "代數曲線",
+   "曲線",
+   "幾何學小作品"
+  ],
+  "body": [
+   "叉點（英語：Crunode）在數學上是指曲線和自身相交叉的點，曲線的二個分支在此位置有不同的切線。叉點也稱為平常二重點。",
+   "在平面曲線f(x, y) = 0中（f(x, y)為變數x和y的光滑函數，x和y為實數），叉點是函數f的奇點，在此處函數的偏導數∂f∂x和∂f∂y會為零，且二階導數的海森矩阵會有負值的特徵值。",
+   "∂2f∂x2∂2f∂y2−(∂2f∂x ∂y)2<0.",
+   "== 相關條目 ==",
+   "奇点 (几何)",
+   "孤立點"
+  ],
+  "faq": [
+   {
+    "q": "叉點是什么？",
+    "a": "叉點（英語：Crunode）在數學上是指曲線和自身相交叉的點，曲線的二個分支在此位置有不同的切線。叉點也稱為平常二重點。（本条依据中文维基百科「叉點」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "叉點有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：在平面曲線f(x, y) = 0中（f(x, y)為變數x和y的光滑函數，x和y為實數），叉點是函數f的奇點，在此處函數的偏導數∂f∂x和∂f∂y會為零，且二階導數的海森矩阵會有負值的特徵值。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%89%E9%BB%9E"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6dc8024c69.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6dc8024c69.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%89%E9%BB%9E"
+ }
+}
