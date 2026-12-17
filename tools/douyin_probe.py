@@ -5,6 +5,7 @@
 """
 import json
 import subprocess
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -73,13 +74,39 @@ def classify(j):
         return 'AUTH'
     if '28001007' in msg:
         return 'ITEM_UNAVAILABLE'
+    # 网络层瞬时失败（12-17 实测）："connection closed before complete response: EOF"
+    # 是本机到 open.douyin.com 的链路抖动，第 3 次重试即恢复 —— 属网络问题不是接口下线。
+    if 'REQUEST_FAILED' in code.upper() or 'EOF' in msg or 'connection closed' in msg:
+        return 'NETWORK'
     return f'ERR:{code or "?"}'
+
+
+def probe_with_retry(name, args, tries=3):
+    """带重试的探测：网络瞬时失败（NETWORK）与服务端瞬时错误（API_ERROR）都重试。
+    12-17 实测：user favorites / video list 第一次报 EOF、另一次报 API_ERROR，
+    第 3 次即 OK —— 都是本机链路或抖音服务端的抖动，不是接口状态变化。
+    不加重试会把抖动误报成「接口状态变化」，白打扰用户。"""
+    last = 'TIMEOUT'
+    for i in range(tries):
+        r = classify(run(args))
+        last = r
+        if r not in ('NETWORK', 'TIMEOUT', 'ERR:API_ERROR'):
+            return r
+        if i < tries - 1:
+            time.sleep(4)
+    return last
+
+
+# 确定性状态：只有这些才允许写入基线。
+# 其余（NETWORK / TIMEOUT / ERR:*）都是瞬时故障，绝不能污染基线，
+# 否则明天链路恢复时会误报一次「变化」，造成连续两天的假警报。
+STABLE = {'OK', 'REMOVED', 'DOWN', 'AUTH', 'ITEM_UNAVAILABLE'}
 
 
 def main():
     results = {}
     for name, args in PROBES:
-        results[name] = classify(run(args))
+        results[name] = probe_with_retry(name, args)
     st = run(['auth', 'status'])
     auth = {}
     if st:
@@ -98,16 +125,30 @@ def main():
             prev = {}
 
     # 变化检测：昨天不通今天通 = 恢复；昨天通今天不通 = 异常
+    # **瞬时故障状态不算真实变化**（12-17）：NETWORK / TIMEOUT / ERR:* 是链路或服务端抖动，
+    # 不是接口状态变了。若把它们记进 changes 写进基线，明天恢复时会再误报一次。
     changes = []
     for k, v in results.items():
         p = prev.get(k)
         if p and p != v:
+            if v not in STABLE:
+                continue          # 本次是瞬时故障，不算变化
+            if p not in STABLE:
+                changes.append(f'{k}: 上次因瞬时故障未测到 → {v}（需确认是否真实变化）')
+                continue
             changes.append(f'{k}: {p} → {v}')
         if v == 'OK' and k in KNOWN_DOWN:
             changes.append(f'{k}: 官方已下线命令恢复可用（需立即验证）')
 
+    # 写基线：**只有确定性状态才更新**（12-17 修复）
+    # 瞬时故障项保留上一次的有效状态，避免污染基线造成连续两天的假警报。
+    baseline = {}
+    for k, v in results.items():
+        p = prev.get(k)
+        baseline[k] = v if v in STABLE else (p or v)
+
     STATE.write_text(json.dumps({'time': now, 'version': version, 'auth': auth,
-                                 'results': results, 'changes': changes},
+                                 'results': baseline, 'changes': changes},
                                 ensure_ascii=False, indent=1), encoding='utf-8')
     print(json.dumps({'time': now, 'version': version, 'auth': auth,
                       'results': results, 'changes': changes},
