@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-431983a6ae",
+  "title": "四(吡啶)过硫酸银",
+  "short_answer": "四(吡啶)过硫酸银是一种化合物，其中银的氧化态是不常见的+2。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「四(吡啶)过硫酸银」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9B(%E5%90%A1%E5%95%B6)%E8%BF%87%E7%A1%AB%E9%85%B8%E9%93%B6"
+  },
+  "tags": [
+   "吡啶配合物",
+   "有机化学试剂",
+   "無CAS號重定向的物質條目",
+   "过硫酸盐",
+   "银化合物"
+  ],
+  "body": [
+   "四(吡啶)过硫酸银是一种化合物，其中银的氧化态是不常见的+2。",
+   "== 制备 ==",
+   "在吡啶水溶液中用过量的过硫酸钾氧化可溶银盐，可以容易制备这种盐。",
+   "2 AgNO3 + 8 C5H5N + 3 K2S2O8 → 2 [Ag(C5H5N)4]S2O8 + 2 K2SO4 + 2 KNO3",
+   "== 结构 ==",
+   "因为Ag2+离子具有ad9构型，所以这种盐是顺磁性的。"
+  ],
+  "faq": [
+   {
+    "q": "四(吡啶)过硫酸银是什么？",
+    "a": "四(吡啶)过硫酸银是一种化合物，其中银的氧化态是不常见的+2。（本条依据中文维基百科「四(吡啶)过硫酸银」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "四(吡啶)过硫酸银有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 制备 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%9B(%E5%90%A1%E5%95%B6)%E8%BF%87%E7%A1%AB%E9%85%B8%E9%93%B6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-431983a6ae.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-431983a6ae.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9B%9B(%E5%90%A1%E5%95%B6)%E8%BF%87%E7%A1%AB%E9%85%B8%E9%93%B6"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f6f8b2e689",
+  "title": "馬爾可夫方程",
+  "short_answer": "不定方程x12+x22+x32=3x1x2x3稱為馬爾可夫方程（英語：Markov equation或Markoff equation）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「馬爾可夫方程」",
+   "chapter": "丟番圖方程",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%A6%AC%E7%88%BE%E5%8F%AF%E5%A4%AB%E6%96%B9%E7%A8%8B"
+  },
+  "tags": [
+   "丟番圖方程",
+   "丢番图逼近",
+   "斐波那契数"
+  ],
+  "body": [
+   "不定方程x12+x22+x32=3x1x2x3稱為馬爾可夫方程（英語：Markov equation或Markoff equation）。",
+   "求解方法如下：",
+   "先憑觀察找出(x1,x2,x3)=(1,1,1)這組解。",
+   "方程可視為一個x3為未知數的一元二次方程。根據韋達定理，可知(x1,x2,3x1x2−x3)　（留意3x1x2−x3=x12+x22x3）也是一個解。",
+   "這個方程有無限個解。",
+   "事實上，用這個方法由(1,1,1)開始，可以找出這方程的所有正整數數組解。"
+  ],
+  "faq": [
+   {
+    "q": "馬爾可夫方程是什么？",
+    "a": "不定方程x12+x22+x32=3x1x2x3稱為馬爾可夫方程（英語：Markov equation或Markoff equation）。（本条依据中文维基百科「馬爾可夫方程」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "馬爾可夫方程有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：求解方法如下： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%A6%AC%E7%88%BE%E5%8F%AF%E5%A4%AB%E6%96%B9%E7%A8%8B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f6f8b2e689.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f6f8b2e689.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%A6%AC%E7%88%BE%E5%8F%AF%E5%A4%AB%E6%96%B9%E7%A8%8B"
+ }
+}

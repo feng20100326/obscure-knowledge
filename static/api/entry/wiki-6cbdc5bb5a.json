@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6cbdc5bb5a",
+  "title": "希爾伯特第十四問題",
+  "short_answer": "希爾伯特第十四問題是希爾伯特的23個問題之一。它探討某些有理函數域中的子環的有限性問題。令k為一個域，k⊂K⊂k(X1,…,Xn)。令R:=k[X1,…,Xn]∩K，希爾伯特猜想R是有限生成的k-代數。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「希爾伯特第十四問題」",
+   "chapter": "代数几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E4%BC%AF%E7%89%B9%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%95%8F%E9%A1%8C"
+  },
+  "tags": [
+   "交換代數",
+   "代数几何",
+   "希尔伯特问题"
+  ],
+  "body": [
+   "希爾伯特第十四問題是希爾伯特的23個問題之一。它探討某些有理函數域中的子環的有限性問題。令k為一個域，k⊂K⊂k(X1,…,Xn)。令R:=k[X1,…,Xn]∩K，希爾伯特猜想R是有限生成的k-代數。",
+   "== 歷史 ==",
+   "此問題源自不變量理論。具體而言，假設群G作用於n維仿射空間𝔸kn，或者等價地說，作用於多項式環k[X1,…,Xn]。為了研究商空間𝔸kn/G，必須考慮：",
+   "R:=k[X1,…Xn]G={f∈k[X1,…Xn]:∀g∈G,g⋅f=f}",
+   "希爾伯特本人證明了G是某些半單李群的情形，包括GLn。美國猶太人數學家奧斯卡·扎里斯基（Oscar Zariski）在1954年證明了n=1,2的情形。對於一般的狀況，日本數學家永田雅宜（永田 雅宜）藉著考慮某些線性代數群的作用而在1959年造出反例。",
+   "基於美國數學家蒙福德（David Bryant Mumford）提出的假設，可以推出：若k是代數封閉域，且G是定義在k上的可約群，則R是有限生成的。此假設已在1975年由美國數學家威廉·哈伯什（William J. Haboush）證明，並由印度數學家C. S. 瑟哈里（C. S. Seshadri）推廣。"
+  ],
+  "faq": [
+   {
+    "q": "希爾伯特第十四問題是什么？",
+    "a": "希爾伯特第十四問題是希爾伯特的23個問題之一。它探討某些有理函數域中的子環的有限性問題。令k為一個域，k⊂K⊂k(X1,…,Xn)。令R:=k[X1,…,Xn]∩K，希爾伯特猜想R是有限生成的k-代數。（本条依据中文维基百科「希爾伯特第十四問題」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "希爾伯特第十四問題有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E4%BC%AF%E7%89%B9%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%95%8F%E9%A1%8C"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6cbdc5bb5a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6cbdc5bb5a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E4%BC%AF%E7%89%B9%E7%AC%AC%E5%8D%81%E5%9B%9B%E5%95%8F%E9%A1%8C"
+ }
+}

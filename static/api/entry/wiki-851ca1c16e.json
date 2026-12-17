@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-851ca1c16e",
+  "title": "大熊湖怪兽",
+  "short_answer": "大熊湖怪兽（英语：Bear Lake monster）又名贝尔湖怪兽，是一种相传生存于加拿大大熊湖的神秘生物。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「大熊湖怪兽」",
+   "chapter": "神秘生物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%86%8A%E6%B9%96%E6%80%AA%E5%85%BD"
+  },
+  "tags": [
+   "湖棲神秘生物",
+   "神秘生物"
+  ],
+  "body": [
+   "大熊湖怪兽（英语：Bear Lake monster）又名贝尔湖怪兽，是一种相传生存于加拿大大熊湖的神秘生物。",
+   "== 目击 ==",
+   "1868年，大熊湖怪兽被首次报道，文章由约瑟夫·C·里奇（Joseph C. Rich）所撰写。",
+   "1907年，两名男性声称所处营地遭到大熊湖怪兽袭击，一匹马被杀死。",
+   "2002年6月，目击者Brian Hirschi表示看见大熊湖怪兽。",
+   "== 流行文化 =="
+  ],
+  "faq": [
+   {
+    "q": "大熊湖怪兽是什么？",
+    "a": "大熊湖怪兽（英语：Bear Lake monster）又名贝尔湖怪兽，是一种相传生存于加拿大大熊湖的神秘生物。（本条依据中文维基百科「大熊湖怪兽」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "大熊湖怪兽有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 目击 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%86%8A%E6%B9%96%E6%80%AA%E5%85%BD"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-851ca1c16e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-851ca1c16e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E7%86%8A%E6%B9%96%E6%80%AA%E5%85%BD"
+ }
+}

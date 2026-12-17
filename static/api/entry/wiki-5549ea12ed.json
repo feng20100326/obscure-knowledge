@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5549ea12ed",
+  "title": "叠氮磷酸二苯酯",
+  "short_answer": "叠氮磷酸二苯酯，简称DPPA（Diphenylphosphoryl azide），是一种有机合成试剂。无色无爆炸性油状液体。沸点134-136°C；溶于有机溶剂，不溶于水；遇光和接触湿气发生颜色变化和分解。化学性质活泼，作为叠氮化钠的替代物，广泛应用于有机合成当中。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「叠氮磷酸二苯酯」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%A0%E6%B0%AE%E7%A3%B7%E9%85%B8%E4%BA%8C%E8%8B%AF%E9%85%AF"
+  },
+  "tags": [
+   "叠氮化合物",
+   "有CAS號重定向的物質條目",
+   "有机化学试剂",
+   "磷的含氧酸酯",
+   "缺少物质图片的化学品条目",
+   "苯酯"
+  ],
+  "body": [
+   "叠氮磷酸二苯酯，简称DPPA（Diphenylphosphoryl azide），是一种有机合成试剂。无色无爆炸性油状液体。沸点134-136°C；溶于有机溶剂，不溶于水；遇光和接触湿气发生颜色变化和分解。化学性质活泼，作为叠氮化钠的替代物，广泛应用于有机合成当中。",
+   "== 制法 ==",
+   "由氯代磷酸二苯酯与叠氮化钠反应而得。",
+   "== 用途 ==",
+   "用于往有机分子中引入叠氮基团。",
+   "== 参见 =="
+  ],
+  "faq": [
+   {
+    "q": "叠氮磷酸二苯酯是什么？",
+    "a": "叠氮磷酸二苯酯，简称DPPA（Diphenylphosphoryl azide），是一种有机合成试剂。无色无爆炸性油状液体。沸点134-136°C；溶于有机溶剂，不溶于水；遇光和接触湿气发生颜色变化和分解。化学性质活泼，作为叠氮化钠的替代物，广泛应用于有机合成当中。（本条依据中文维基百科「叠氮磷酸二苯酯」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "叠氮磷酸二苯酯有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 制法 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%A0%E6%B0%AE%E7%A3%B7%E9%85%B8%E4%BA%8C%E8%8B%AF%E9%85%AF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5549ea12ed.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5549ea12ed.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%A0%E6%B0%AE%E7%A3%B7%E9%85%B8%E4%BA%8C%E8%8B%AF%E9%85%AF"
+ }
+}

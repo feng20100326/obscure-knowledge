@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-16035649f4",
+  "title": "隐函数",
+  "short_answer": "在數學中，隱式方程（英語：implicit equation）是形同f(x1,x2,⋯,xn)=0的關係，其中f是多元函數。比如單位圓的隱式方程是x2+y2−1=0。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「隐函数」",
+   "chapter": "代数几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9A%90%E5%87%BD%E6%95%B0"
+  },
+  "tags": [
+   "代数几何",
+   "分析定理",
+   "多变量微积分",
+   "微分学",
+   "微分拓扑学"
+  ],
+  "body": [
+   "在數學中，隱式方程（英語：implicit equation）是形同f(x1,x2,⋯,xn)=0的關係，其中f是多元函數。比如單位圓的隱式方程是x2+y2−1=0。",
+   "隱函数（implicit function）是由隱式方程間接定義的函數，比如 y=1−x2 是由 x2+y2−1=0 確定的函數。而可以直接用含自变量的算式表示的函数称为显函数，也就是通常所说的函数，如y=cos⁡(x)。",
+   "隱函數定理說明了隱式方程在什麼情況下會給出定義良好的隱函數。",
+   "== 例子 ==",
+   "=== 反函数 ===",
+   "隐函数的一个常见类型是反函数。若f是一个函数，那么f的反函数记作f−1, 是给出下面方程解的函数"
+  ],
+  "faq": [
+   {
+    "q": "隐函数是什么？",
+    "a": "在數學中，隱式方程（英語：implicit equation）是形同f(x1,x2,⋯,xn)=0的關係，其中f是多元函數。比如單位圓的隱式方程是x2+y2−1=0。（本条依据中文维基百科「隐函数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "隐函数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：隱函数（implicit function）是由隱式方程間接定義的函數，比如 y=1−x2 是由 x2+y2−1=0 確定的函數。而可以直接用含自变量的算式表示的函数称为显函数，也就是通常所说的函数，如y=cos⁡(x)。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9A%90%E5%87%BD%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-16035649f4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-16035649f4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%9A%90%E5%87%BD%E6%95%B0"
+ }
+}

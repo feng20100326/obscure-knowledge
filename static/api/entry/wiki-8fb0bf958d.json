@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8fb0bf958d",
+  "title": "蔡勒公式",
+  "short_answer": "蔡勒公式（德語：Zellers Kongruenz），是一種計算任何一日屬一星期中哪一日的演算法，由十九世紀德國數學家克里斯提安·蔡勒推算出來。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「蔡勒公式」",
+   "chapter": "同余",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%94%A1%E5%8B%92%E5%85%AC%E5%BC%8F"
+  },
+  "tags": [
+   "同余",
+   "数学公式",
+   "曆法"
+  ],
+  "body": [
+   "蔡勒公式（德語：Zellers Kongruenz），是一種計算任何一日屬一星期中哪一日的演算法，由十九世紀德國數學家克里斯提安·蔡勒推算出來。",
+   "== 公式 ==",
+   "w=(y+[y4]+[c4]−2c+[26(m+1)10]+d−1)mod7",
+   "or",
+   "w=(y+[y4]+[c4]−2c+2m+[3(m+1)5]+d+1)mod7",
+   "公式都是基於公曆的置閏規則來考慮。"
+  ],
+  "faq": [
+   {
+    "q": "蔡勒公式是什么？",
+    "a": "蔡勒公式（德語：Zellers Kongruenz），是一種計算任何一日屬一星期中哪一日的演算法，由十九世紀德國數學家克里斯提安·蔡勒推算出來。（本条依据中文维基百科「蔡勒公式」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "蔡勒公式有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 公式 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%94%A1%E5%8B%92%E5%85%AC%E5%BC%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fb0bf958d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8fb0bf958d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%94%A1%E5%8B%92%E5%85%AC%E5%BC%8F"
+ }
+}

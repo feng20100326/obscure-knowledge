@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f54b185e06",
+  "title": "马丁硫烷",
+  "short_answer": "马丁硫烷是一种有机硫化合物，化学式为Ph2S[OC(CF3)2Ph]2（Ph = C6H5），分子中有8个可以自由旋转的化学键，2个氢受体。它是白色固体，可升华，是有机硫化合物中超价分子的一个例子。它有着类似于四氟化硫（SF4）的“跷跷板”结构。它是有机合成试剂，可用于仲醇脱水至烯烃的反应。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「马丁硫烷」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%A9%AC%E4%B8%81%E7%A1%AB%E7%83%B7"
+  },
+  "tags": [
+   "三氟甲基化合物",
+   "有CAS號重定向的物質條目",
+   "有机化学试剂",
+   "氟化剂",
+   "超價分子"
+  ],
+  "body": [
+   "马丁硫烷是一种有机硫化合物，化学式为Ph2S[OC(CF3)2Ph]2（Ph = C6H5），分子中有8个可以自由旋转的化学键，2个氢受体。它是白色固体，可升华，是有机硫化合物中超价分子的一个例子。它有着类似于四氟化硫（SF4）的“跷跷板”结构。它是有机合成试剂，可用于仲醇脱水至烯烃的反应。",
+   "RCH(OH)CH2R'  +  Ph2S[OC(CF3)2Ph]2  →  RCH=CHR'  +  Ph2SO  +  2 HOC(CF3)2Ph",
+   "== 参考文献 =="
+  ],
+  "faq": [
+   {
+    "q": "马丁硫烷是什么？",
+    "a": "马丁硫烷是一种有机硫化合物，化学式为Ph2S[OC(CF3)2Ph]2（Ph = C6H5），分子中有8个可以自由旋转的化学键，2个氢受体。它是白色固体，可升华，是有机硫化合物中超价分子的一个例子。它有着类似于四氟化硫（SF4）的“跷跷板”结构。它是有机合成试剂，可用于仲醇脱水至烯烃的反应。（本条依据中文维基百科「马丁硫烷」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "马丁硫烷有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：RCH(OH)CH2R'  +  Ph2S[OC(CF3)2Ph]2  →  RCH=CHR'  +  Ph2SO  +  2 HOC(CF3)2Ph 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%A9%AC%E4%B8%81%E7%A1%AB%E7%83%B7"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f54b185e06.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f54b185e06.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E4%B8%81%E7%A1%AB%E7%83%B7"
+ }
+}

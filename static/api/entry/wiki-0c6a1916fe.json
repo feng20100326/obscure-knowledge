@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0c6a1916fe",
+  "title": "里贝尔怪兽",
+  "short_answer": "里贝尔怪兽（英语：Beast of Riber）是指一只出没于英国英格兰德比郡马特洛克里贝尔（Riber）的神秘大猫。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「里贝尔怪兽」",
+   "chapter": "神秘生物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%87%8C%E8%B4%9D%E5%B0%94%E6%80%AA%E5%85%BD"
+  },
+  "tags": [
+   "神秘生物",
+   "食肉目神秘生物"
+  ],
+  "body": [
+   "里贝尔怪兽（英语：Beast of Riber）是指一只出没于英国英格兰德比郡马特洛克里贝尔（Riber）的神秘大猫。",
+   "== 理论 ==",
+   "有理论认为里贝尔怪兽是从里贝尔城堡（Riber Castle）动物园逃脱的动物。另一种可能则是一下饲主因1976年的“危险野生动物法”（Dangerous Wild Animals Act）而将饲养的外来大型猫科动物遗弃。",
+   "== 目击 ==",
+   "2001年，马特洛克出现了数起“大猫”的目击，里贝尔城堡附近的山坡有人看见疑似豹的动物。",
+   "2002年，发现的疑似里贝尔怪兽的毛发，据说是一只大猫留下的，但DNA测试的结果为“negative”。"
+  ],
+  "faq": [
+   {
+    "q": "里贝尔怪兽是什么？",
+    "a": "里贝尔怪兽（英语：Beast of Riber）是指一只出没于英国英格兰德比郡马特洛克里贝尔（Riber）的神秘大猫。（本条依据中文维基百科「里贝尔怪兽」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "里贝尔怪兽有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 理论 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%87%8C%E8%B4%9D%E5%B0%94%E6%80%AA%E5%85%BD"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0c6a1916fe.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0c6a1916fe.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%87%8C%E8%B4%9D%E5%B0%94%E6%80%AA%E5%85%BD"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d8d1f5c187",
+  "title": "希爾伯特第十五問題",
+  "short_answer": "希爾伯特第十五問題是希爾伯特的23個問題之一。希爾伯特要求對德國數學家赫曼·舒伯特（Hermann Schubert）的列舉算術賦予嚴格基礎。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「希爾伯特第十五問題」",
+   "chapter": "代数几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E4%BC%AF%E7%89%B9%E7%AC%AC%E5%8D%81%E4%BA%94%E5%95%8F%E9%A1%8C"
+  },
+  "tags": [
+   "代数几何",
+   "希尔伯特问题"
+  ],
+  "body": [
+   "希爾伯特第十五問題是希爾伯特的23個問題之一。希爾伯特要求對德國數學家赫曼·舒伯特（Hermann Schubert）的列舉算術賦予嚴格基礎。",
+   "== 問題 ==",
+   "這個問題可以分成兩部份。第一部份是舒伯特算術，第二部份是列舉幾何。前者已經藉由格拉斯曼簇的拓撲構造與相交理論闡明。後者關係到舒伯特的「數量守恆原理」，這涉及某些相交數在連續變形下的不變性。此原理出現在許多代數幾何的計數問題上，例如：給定空間中四個二次曲面，如何證明恰有666841048個二次曲面與之相切？",
+   "雖然相交理論已有長足進展，量子上同調理論也為列舉幾何帶來部份啟發，此學科的現狀離希爾伯特百年前的夢想仍有差距。",
+   "== 外部連結 ==",
+   "M. Hazewinkel, Hilbert problems, 数学百科全书, EMS Press, 2001 （英语）"
+  ],
+  "faq": [
+   {
+    "q": "希爾伯特第十五問題是什么？",
+    "a": "希爾伯特第十五問題是希爾伯特的23個問題之一。希爾伯特要求對德國數學家赫曼·舒伯特（Hermann Schubert）的列舉算術賦予嚴格基礎。（本条依据中文维基百科「希爾伯特第十五問題」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "希爾伯特第十五問題有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 問題 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E4%BC%AF%E7%89%B9%E7%AC%AC%E5%8D%81%E4%BA%94%E5%95%8F%E9%A1%8C"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8d1f5c187.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d8d1f5c187.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B8%8C%E7%88%BE%E4%BC%AF%E7%89%B9%E7%AC%AC%E5%8D%81%E4%BA%94%E5%95%8F%E9%A1%8C"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0b89f47716",
+  "title": "白河怪物",
+  "short_answer": "白河怪物（英语：White River Monster）是美国阿肯色州民间传说中出没于白河的神秘生物。虽然在报纸上被称之为“怪物”，但据报道，部分当地居民对其相当喜爱，并称白河怪物为“Whitey”。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「白河怪物」",
+   "chapter": "神秘生物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B2%B3%E6%80%AA%E7%89%A9"
+  },
+  "tags": [
+   "湖棲神秘生物",
+   "神秘生物"
+  ],
+  "body": [
+   "白河怪物（英语：White River Monster）是美国阿肯色州民间传说中出没于白河的神秘生物。虽然在报纸上被称之为“怪物”，但据报道，部分当地居民对其相当喜爱，并称白河怪物为“Whitey”。",
+   "== 历史 ==",
+   "1915年7月1日，白河边种植园主Bramlett Bateman看见一只皮肤灰白、像汽车般宽、有3辆汽车长的怪物在河中游动。随着消息的传播，人们试图拉网捕捉这只怪物，但该计划最终因缺乏资金与材料而终止。",
+   "1971年，有目击者报告看见一只前额有角的灰色生物，稍晚些时，有人发现了神秘足迹与植被遭到破坏的痕迹。同年，白河木材公司（White River Lumber Company）员工Cloyce Warren拍下已知唯一一张白河怪物的照片。",
+   "1973年，阿肯色州议员罗伯特·哈维（Robert Harvey）签署保护白河怪物的法案，从Old Grand Glaize至Rosie一带的白河区域将作为白河怪物的避难所，在此范围内伤害白河怪物是违反法律的。",
+   "== 理论 =="
+  ],
+  "faq": [
+   {
+    "q": "白河怪物是什么？",
+    "a": "白河怪物（英语：White River Monster）是美国阿肯色州民间传说中出没于白河的神秘生物。虽然在报纸上被称之为“怪物”，但据报道，部分当地居民对其相当喜爱，并称白河怪物为“Whitey”。（本条依据中文维基百科「白河怪物」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "白河怪物有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 历史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B2%B3%E6%80%AA%E7%89%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b89f47716.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0b89f47716.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B2%B3%E6%80%AA%E7%89%A9"
+ }
+}

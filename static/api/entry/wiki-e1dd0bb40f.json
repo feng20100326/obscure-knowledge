@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e1dd0bb40f",
+  "title": "環狀岩脈",
+  "short_answer": "環狀岩脈，或稱為環狀岩牆（Ring dike或Ring dyke），是地質學上一種侵入火成岩體。它的化學、岩石學、外表狀態和岩脈或岩床相同，但卻是繞著火山活動區域中心呈現同心圓或徑向分布，這代表它是次火山活動形成的。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「環狀岩脈」",
+   "chapter": "岩石学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%92%B0%E7%8B%80%E5%B2%A9%E8%84%88"
+  },
+  "tags": [
+   "岩石学",
+   "火山学"
+  ],
+  "body": [
+   "環狀岩脈，或稱為環狀岩牆（Ring dike或Ring dyke），是地質學上一種侵入火成岩體。它的化學、岩石學、外表狀態和岩脈或岩床相同，但卻是繞著火山活動區域中心呈現同心圓或徑向分布，這代表它是次火山活動形成的。",
+   "== 著名例子 ==",
+   "露頭狀況最明顯，且最被廣泛研究的是位於蘇格蘭馬爾島 Loch Bà 的環狀岩脈",
+   "美國新罕布夏州Pawtuckaway 州立公園和奧西皮山脈的環狀岩脈",
+   "南非西北省匹蘭斯堡禁獵區",
+   "北愛爾蘭阿馬郡 Ring of Gullion"
+  ],
+  "faq": [
+   {
+    "q": "環狀岩脈是什么？",
+    "a": "環狀岩脈，或稱為環狀岩牆（Ring dike或Ring dyke），是地質學上一種侵入火成岩體。它的化學、岩石學、外表狀態和岩脈或岩床相同，但卻是繞著火山活動區域中心呈現同心圓或徑向分布，這代表它是次火山活動形成的。（本条依据中文维基百科「環狀岩脈」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "環狀岩脈有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 著名例子 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%92%B0%E7%8B%80%E5%B2%A9%E8%84%88"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1dd0bb40f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e1dd0bb40f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%92%B0%E7%8B%80%E5%B2%A9%E8%84%88"
+ }
+}

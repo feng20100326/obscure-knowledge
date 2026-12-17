@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b0fc1f16e8",
+  "title": "博德明怪兽",
+  "short_answer": "博德明怪兽（英语：Beast of Bodmin，康沃尔语：Best Goon Brenn）是指出没于英国的神秘猫科生物。通常被描述为3~5英尺（0.9米~1.5米）长的黑色大猫。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「博德明怪兽」",
+   "chapter": "神秘生物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%9A%E5%BE%B7%E6%98%8E%E6%80%AA%E5%85%BD"
+  },
+  "tags": [
+   "神秘生物"
+  ],
+  "body": [
+   "博德明怪兽（英语：Beast of Bodmin，康沃尔语：Best Goon Brenn）是指出没于英国的神秘猫科生物。通常被描述为3~5英尺（0.9米~1.5米）长的黑色大猫。",
+   "== 目击 ==",
+   "1983年，出现第一例博德明怪兽报告。",
+   "2004年，赫尔曼·韦尔奇（Herman Welch）在普利茅斯目击博德明怪兽。",
+   "2012年，约翰·罗伯逊（John Robertson）在康沃尔发现一具身份不明的猫科动物尸体。",
+   "2014年7月，亨利·沃伦（Henry Warren）在康沃尔拍摄到一只身份不明的动物，报导称这可能是博德明怪兽或宠物狗，而当地一位专家则认为可能是狐狸。"
+  ],
+  "faq": [
+   {
+    "q": "博德明怪兽是什么？",
+    "a": "博德明怪兽（英语：Beast of Bodmin，康沃尔语：Best Goon Brenn）是指出没于英国的神秘猫科生物。通常被描述为3~5英尺（0.9米~1.5米）长的黑色大猫。（本条依据中文维基百科「博德明怪兽」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "博德明怪兽有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 目击 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%9A%E5%BE%B7%E6%98%8E%E6%80%AA%E5%85%BD"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0fc1f16e8.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b0fc1f16e8.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E5%BE%B7%E6%98%8E%E6%80%AA%E5%85%BD"
+ }
+}

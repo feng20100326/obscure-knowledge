@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-46caf96313",
+  "title": "偽關係",
+  "short_answer": "偽關係，又稱為虛假關係（英語：Spurious relationship），指在兩個沒有因果關係的事件，可能基於其他未見的干擾因素（英語：confounding factor；或稱潛在變數，英語：lurking variable），顯示出統計學上的相關，让人很容易猜想「兩個事件有所聯繫」，然而這種聯繫並不能通過更加精細的檢驗。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「偽關係」",
+   "chapter": "獨立 (機率論)",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%81%BD%E9%97%9C%E4%BF%82"
+  },
+  "tags": [
+   "獨立 (機率論)",
+   "统计学术语",
+   "非形式謬誤"
+  ],
+  "body": [
+   "偽關係，又稱為虛假關係（英語：Spurious relationship），指在兩個沒有因果關係的事件，可能基於其他未見的干擾因素（英語：confounding factor；或稱潛在變數，英語：lurking variable），顯示出統計學上的相關，让人很容易猜想「兩個事件有所聯繫」，然而這種聯繫並不能通過更加精細的檢驗。",
+   "另外，伪相关现象出现的另一种情形是在变數個數很多但抽样样本量不大时，即使这些变量互相独立，也有很大可能得出變數之間高相關性的偽關係。",
+   "另一個造成偽關係的原因是對對撞因子進行控制，這包括選擇偏誤、倖存者偏差、使用了不當的迴歸模型等情況。"
+  ],
+  "faq": [
+   {
+    "q": "偽關係是什么？",
+    "a": "偽關係，又稱為虛假關係（英語：Spurious relationship），指在兩個沒有因果關係的事件，可能基於其他未見的干擾因素（英語：confounding factor；或稱潛在變數，英語：lurking variable），顯示出統計學上的相關，让人很容易猜想「兩個事件有所聯繫」，然而這種聯繫並不能通過更加精細的檢驗。（本条依据中文维基百科「偽關係」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "偽關係有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：另外，伪相关现象出现的另一种情形是在变數個數很多但抽样样本量不大时，即使这些变量互相独立，也有很大可能得出變數之間高相關性的偽關係。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%81%BD%E9%97%9C%E4%BF%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-46caf96313.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-46caf96313.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%81%BD%E9%97%9C%E4%BF%82"
+ }
+}

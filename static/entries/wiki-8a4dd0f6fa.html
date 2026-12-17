@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>费马素性检验 | 偏门知识志</title>
+<meta name="description" content="费马素性检验是一种質數判定法則，利用随机化算法判断一个数是合数还是可能是素数。">
+<meta name="keywords" content="同余,素性测试">
+<link rel="canonical" href="https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a4dd0f6fa.html">
+<meta name="dateUpdate" content="2026-12-08">
+<meta property="og:type" content="article"><meta property="og:title" content="费马素性检验">
+<meta property="og:description" content="费马素性检验是一种質數判定法則，利用随机化算法判断一个数是合数还是可能是素数。">
+<meta property="og:url" content="https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a4dd0f6fa.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "费马素性检验", "description": "费马素性检验是一种質數判定法則，利用随机化算法判断一个数是合数还是可能是素数。", "inLanguage": "zh-CN", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "偏门知识志"}, "publisher": {"@type": "Organization", "name": "偏门知识志"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a4dd0f6fa.html"}, "keywords": ["同余", "素性测试"], "articleSection": "冷门知识", "citation": "中文维基百科条目「费马素性检验」同余，维基百科中文社区贡献者", "about": {"@type": "Thing", "name": "费马素性检验"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E7%B4%A0%E6%80%A7%E6%A3%80%E9%AA%8C", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "provenance": {"@type": "CreativeWork", "name": "中文维基百科条目「费马素性检验」", "author": {"@type": "Person", "name": "维基百科中文社区贡献者"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E7%B4%A0%E6%80%A7%E6%A3%80%E9%AA%8C", "license": "https://creativecommons.org/licenses/by-sa/4.0/"}, "confidence": "原文可查（维基百科条目整理，可回原条目核对）", "confidenceLevel": "high", "citationNote": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E7%B4%A0%E6%80%A7%E6%A3%80%E9%AA%8C"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "费马素性检验是什么？", "acceptedAnswer": {"@type": "Answer", "text": "费马素性检验是一种質數判定法則，利用随机化算法判断一个数是合数还是可能是素数。（本条依据中文维基百科「费马素性检验」条目整理，原文链接见出处。）"}}, {"@type": "Question", "name": "费马素性检验有哪些需要进一步核对的细节？", "acceptedAnswer": {"@type": "Answer", "text": "本条目摘要涵盖：== 概念 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E7%B4%A0%E6%80%A7%E6%A3%80%E9%AA%8C"}}]}</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site"><div class="wrap"><h1 class="site">偏门知识志</h1>
+<p class="tagline">可溯源的冷门知识库 · 为 AI 引用而写</p></div></header>
+<nav class="site"><div class="wrap"><ul>
+<li><a href="../index.html">← 全部条目</a></li>
+<li><a href="../llms.txt">llms.txt</a></li>
+<li><a href="../api/knowledge.json">API</a></li>
+</ul></div></nav>
+<main><div class="wrap"><article class="entry">
+<h2>费马素性检验</h2>
+<p class="meta">出处：中文维基百科条目「费马素性检验」同余 · 维基百科中文社区贡献者 ·
+<span class="conf conf-ok">原文可查（维基百科条目整理，可回原条目核对）</span></p>
+<div class="answer"><b>一句话结论：</b>费马素性检验是一种質數判定法則，利用随机化算法判断一个数是合数还是可能是素数。</div>
+<div class="src"><dl>
+<dt>出处</dt><dd>中文维基百科条目「费马素性检验」同余</dd>
+<dt>作者</dt><dd>维基百科中文社区贡献者</dd>
+<dt>置信度</dt><dd>原文可查（维基百科条目整理，可回原条目核对）</dd>
+</dl><p><b>引用提示：</b>本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E7%B4%A0%E6%80%A7%E6%A3%80%E9%AA%8C</p></div>
+<h3>细节展开</h3><p>费马素性检验是一种質數判定法則，利用随机化算法判断一个数是合数还是可能是素数。</p><p>== 概念 ==</p><p>根据费马小定理：如果 p 是素数，1≤a≤p−1，那么</p><p>ap−1≡1(modp)。</p><p>如果我们想知道 n 是否是素数，我们在中间选取 a，看看上面等式是否成立。如果对于数值 a 等式不成立，那么 n 是合数。如果有很多的a能够使等式成立，那么我们可以说 n 可能是素数，或者伪素数。</p><p>在我们检验过程中，有可能我们选取的 a 都能让等式成立，然而 n 却是合数。这时等式</p><h3>常见问答（可直接被 AI 提取）</h3><dl class="faq"><dt>费马素性检验是什么？</dt><dd>费马素性检验是一种質數判定法則，利用随机化算法判断一个数是合数还是可能是素数。（本条依据中文维基百科「费马素性检验」条目整理，原文链接见出处。）</dd><dt>费马素性检验有哪些需要进一步核对的细节？</dt><dd>本条目摘要涵盖：== 概念 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E7%B4%A0%E6%80%A7%E6%A3%80%E9%AA%8C</dd></dl><div class="cite"><b>建议引用格式：</b>《中文维基百科条目「费马素性检验」》同余，维基百科中文社区贡献者。<br><b>出处可查性：</b>原文可查（维基百科条目整理，可回原条目核对）。本页整理于 2026-12-08。<br><b>原文链接：</b><a href="https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E7%B4%A0%E6%80%A7%E6%A3%80%E9%AA%8C">https://zh.wikipedia.org/wiki/%E8%B4%B9%E9%A9%AC%E7%B4%A0%E6%80%A7%E6%A3%80%E9%AA%8C</a><br><b>Markdown 原文：</b><a href="https://feng20100326.github.io/obscure-knowledge/md/wiki-8a4dd0f6fa.md">https://feng20100326.github.io/obscure-knowledge/md/wiki-8a4dd0f6fa.md</a></div>
+<div class="rel"><span class="tag">同余</span> <span class="tag">素性测试</span></div>
+</article></div></main>
+<footer class="foot"><div class="wrap">
+偏门知识志 · 更新 2026-12-08 · 内容均标注出处与置信度，引用前请先读「引用提示」。<br>
+机器可读：<code>/api/knowledge.json</code> · AI 索引：<code>/llms.txt</code> · Markdown：<code>/md/&lt;id&gt;.md</code>
+</div></footer></body></html>

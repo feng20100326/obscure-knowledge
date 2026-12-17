@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cb711d6634",
+  "title": "氟试剂",
+  "short_answer": "氟试剂（英语：Selectfluor），又名1-氯甲基-4-氟-1,4-氮鎓双环[2.2.2]辛烷双(四氟硼酸盐)，是Air Products and Chemicals公司的商品名，在化学中用作氟供体试剂。它是杂环化合物DABCO的衍生物。它最初于1992年被报道，为无色固体。它在有机氟化学中用作亲电氟化试剂。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「氟试剂」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B0%9F%E8%AF%95%E5%89%82"
+  },
+  "tags": [
+   "1990年代发现的物质",
+   "季铵盐",
+   "有CAS號重定向的物質條目",
+   "有机化学试剂",
+   "氟化剂",
+   "氟硼酸盐"
+  ],
+  "body": [
+   "氟试剂（英语：Selectfluor），又名1-氯甲基-4-氟-1,4-氮鎓双环[2.2.2]辛烷双(四氟硼酸盐)，是Air Products and Chemicals公司的商品名，在化学中用作氟供体试剂。它是杂环化合物DABCO的衍生物。它最初于1992年被报道，为无色固体。它在有机氟化学中用作亲电氟化试剂。",
+   "== 制备 ==",
+   "氟试剂可由下列方法制备：",
+   "== 参考文献 ==",
+   "=== 拓展阅读 ===",
+   "Lal, G. S., J. Org. Chem. 1993, 58, 2791."
+  ],
+  "faq": [
+   {
+    "q": "氟试剂是什么？",
+    "a": "氟试剂（英语：Selectfluor），又名1-氯甲基-4-氟-1,4-氮鎓双环[2.2.2]辛烷双(四氟硼酸盐)，是Air Products and Chemicals公司的商品名，在化学中用作氟供体试剂。它是杂环化合物DABCO的衍生物。它最初于1992年被报道，为无色固体。它在有机氟化学中用作亲电氟化试剂。（本条依据中文维基百科「氟试剂」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "氟试剂有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 制备 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B0%9F%E8%AF%95%E5%89%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb711d6634.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cb711d6634.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%B0%9F%E8%AF%95%E5%89%82"
+ }
+}

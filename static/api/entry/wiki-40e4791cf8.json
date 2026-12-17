@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-40e4791cf8",
+  "title": "Hakawai",
+  "short_answer": "Hakawai，亦称Hokioi，是指新西兰毛利人传说中的神秘鸟类。毛利人神话中，Hakawai是一种巨鸟，它的声音预示着战争，但鸟类学家对Hakawai是否真实存在保持怀疑态度。鸟类学家科林·密斯凯利博士（Colin Miskelly）认为Hakawai是南岛沙锥求偶时发出的声音，另一些研究者则认为Hakawai是已灭绝的哈斯特鹰的民间记忆。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Hakawai」",
+   "chapter": "神秘生物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Hakawai"
+  },
+  "tags": [
+   "毛利传说中的生物",
+   "神秘生物",
+   "神话传说中的鸟"
+  ],
+  "body": [
+   "Hakawai，亦称Hokioi，是指新西兰毛利人传说中的神秘鸟类。毛利人神话中，Hakawai是一种巨鸟，它的声音预示着战争，但鸟类学家对Hakawai是否真实存在保持怀疑态度。鸟类学家科林·密斯凯利博士（Colin Miskelly）认为Hakawai是南岛沙锥求偶时发出的声音，另一些研究者则认为Hakawai是已灭绝的哈斯特鹰的民间记忆。",
+   "== 另请参见 ==",
+   "Poukai：毛利传说中的巨鸟，会攻击并捕食人类，原型可能是哈斯特鹰。",
+   "== 参考资料 =="
+  ],
+  "faq": [
+   {
+    "q": "Hakawai是什么？",
+    "a": "Hakawai，亦称Hokioi，是指新西兰毛利人传说中的神秘鸟类。毛利人神话中，Hakawai是一种巨鸟，它的声音预示着战争，但鸟类学家对Hakawai是否真实存在保持怀疑态度。鸟类学家科林·密斯凯利博士（Colin Miskelly）认为Hakawai是南岛沙锥求偶时发出的声音，另一些研究者则认为Hakawai是已灭绝的哈斯特鹰的民间记忆。（本条依据中文维基百科「Hakawai」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Hakawai有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 另请参见 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Hakawai"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-40e4791cf8.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-40e4791cf8.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Hakawai"
+ }
+}

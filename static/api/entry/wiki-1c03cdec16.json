@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-1c03cdec16",
+  "title": "捕虏岩",
+  "short_answer": "捕虏岩（英語：Xenolith）又稱捕獲岩或擄獲岩，是指主体岩石（母岩）在形成过程中被包裹并固结在母岩内的岩石碎块。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「捕虏岩」",
+   "chapter": "岩石学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%8D%95%E8%99%8F%E5%B2%A9"
+  },
+  "tags": [
+   "岩石学"
+  ],
+  "body": [
+   "捕虏岩（英語：Xenolith）又稱捕獲岩或擄獲岩，是指主体岩石（母岩）在形成过程中被包裹并固结在母岩内的岩石碎块。",
+   "研究捕虏岩可得知有关地幔组成的資料。玄武岩、金伯利岩、菱镁矿和斑岩等，它们原產于上地幔，通常含有捕虏岩，例如玄武岩中的純橄榄岩（英語：dunite）、橄榄岩（英語：peridotite）和尖晶二辉橄榄岩（英語：spinel lherzolite）的捕虏岩就是代表在原地幔的岩石。",
+   "== 參考文獻 =="
+  ],
+  "faq": [
+   {
+    "q": "捕虏岩是什么？",
+    "a": "捕虏岩（英語：Xenolith）又稱捕獲岩或擄獲岩，是指主体岩石（母岩）在形成过程中被包裹并固结在母岩内的岩石碎块。（本条依据中文维基百科「捕虏岩」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "捕虏岩有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：研究捕虏岩可得知有关地幔组成的資料。玄武岩、金伯利岩、菱镁矿和斑岩等，它们原產于上地幔，通常含有捕虏岩，例如玄武岩中的純橄榄岩（英語：dunite）、橄榄岩（英語：peridotite）和尖晶二辉橄榄岩（英語：spinel lherzolite）的捕虏岩就是代表在原地幔的岩石。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%8D%95%E8%99%8F%E5%B2%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c03cdec16.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-1c03cdec16.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%8D%95%E8%99%8F%E5%B2%A9"
+ }
+}

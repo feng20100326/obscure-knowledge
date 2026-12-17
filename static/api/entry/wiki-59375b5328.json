@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-59375b5328",
+  "title": "歐拉長方體",
+  "short_answer": "歐拉長方體指邊長和面對角線都是整數的長方體。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「歐拉長方體」",
+   "chapter": "丟番圖方程",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AD%90%E6%8B%89%E9%95%B7%E6%96%B9%E9%AB%94"
+  },
+  "tags": [
+   "丟番圖方程",
+   "勾股定理"
+  ],
+  "body": [
+   "歐拉長方體指邊長和面對角線都是整數的長方體。",
+   "這即是求解丟番圖方程：",
+   "a2+b2=d2",
+   "b2+c2=e2",
+   "c2+a2=f2",
+   "最小的歐拉長方體的邊長為240, 117, 44，面對角線為267, 125, 244，是Paul Halcke在1719年發現的。"
+  ],
+  "faq": [
+   {
+    "q": "歐拉長方體是什么？",
+    "a": "歐拉長方體指邊長和面對角線都是整數的長方體。（本条依据中文维基百科「歐拉長方體」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "歐拉長方體有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：這即是求解丟番圖方程： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AD%90%E6%8B%89%E9%95%B7%E6%96%B9%E9%AB%94"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-59375b5328.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-59375b5328.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%AD%90%E6%8B%89%E9%95%B7%E6%96%B9%E9%AB%94"
+ }
+}

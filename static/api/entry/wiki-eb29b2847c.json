@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-eb29b2847c",
+  "title": "双(三氟甲磺酰基)苯胺",
+  "short_answer": "双(三氟甲磺酰基)苯胺（英語：Bis(trifluoromethanesulfonyl)aniline，也称为McMurry试剂）是一种有机化合物，化学式为C6H5N(SO2CF3)2，常温常压下为白色固体。这个化合物可以用来引入三氟甲磺酰基（SO2CF3）。它的性质类似三氟甲磺酸酐，但是比它较为温和。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「双(三氟甲磺酰基)苯胺」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%8C(%E4%B8%89%E6%B0%9F%E7%94%B2%E7%A3%BA%E9%85%B0%E5%9F%BA)%E8%8B%AF%E8%83%BA"
+  },
+  "tags": [
+   "三氟甲磺酰基化合物",
+   "有机化学试剂",
+   "無CAS號重定向的物質條目",
+   "苯基化合物",
+   "酰胺"
+  ],
+  "body": [
+   "双(三氟甲磺酰基)苯胺（英語：Bis(trifluoromethanesulfonyl)aniline，也称为McMurry试剂）是一种有机化合物，化学式为C6H5N(SO2CF3)2，常温常压下为白色固体。这个化合物可以用来引入三氟甲磺酰基（SO2CF3）。它的性质类似三氟甲磺酸酐，但是比它较为温和。",
+   "== 参见 ==",
+   "Comins试剂，一种可以用来合成三氟甲磺酸酯的试剂。",
+   "== 参考文献 =="
+  ],
+  "faq": [
+   {
+    "q": "双(三氟甲磺酰基)苯胺是什么？",
+    "a": "双(三氟甲磺酰基)苯胺（英語：Bis(trifluoromethanesulfonyl)aniline，也称为McMurry试剂）是一种有机化合物，化学式为C6H5N(SO2CF3)2，常温常压下为白色固体。这个化合物可以用来引入三氟甲磺酰基（SO2CF3）。它的性质类似三氟甲磺酸酐，但是比它较为温和。（本条依据中文维基百科「双(三氟甲磺酰基)苯胺」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "双(三氟甲磺酰基)苯胺有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参见 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%8C(%E4%B8%89%E6%B0%9F%E7%94%B2%E7%A3%BA%E9%85%B0%E5%9F%BA)%E8%8B%AF%E8%83%BA"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb29b2847c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-eb29b2847c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%8C(%E4%B8%89%E6%B0%9F%E7%94%B2%E7%A3%BA%E9%85%B0%E5%9F%BA)%E8%8B%AF%E8%83%BA"
+ }
+}

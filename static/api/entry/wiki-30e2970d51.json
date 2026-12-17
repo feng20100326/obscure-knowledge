@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-30e2970d51",
+  "title": "旋角牛",
+  "short_answer": "旋角牛（學名：Pseudonovibos spiralis）是柬埔寨及越南的一種牛科动物，也是旋角牛属的唯一已知物种，由於實証不足，其真實性至今存疑。",
+  "confidence": "存在争议，多种说法并列",
+  "source": {
+   "book": "中文维基百科条目「旋角牛」",
+   "chapter": "神秘生物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%97%8B%E8%A7%92%E7%89%9B"
+  },
+  "tags": [
+   "1994年描述的動物",
+   "亞洲哺乳動物",
+   "牛族",
+   "神秘生物",
+   "越南哺乳動物"
+  ],
+  "body": [
+   "旋角牛（學名：Pseudonovibos spiralis）是柬埔寨及越南的一種牛科动物，也是旋角牛属的唯一已知物种，由於實証不足，其真實性至今存疑。",
+   "== 特徵 ==",
+   "旋角牛最初被認為是像牛的動物，有著一對長約45厘米及扭曲的角，身上有斑點。",
+   "== 名稱 ==",
+   "旋角牛的柬埔寨名字“kting voar”最初被西方譯為「叢林綿羊」，故被誤會是一種與羊有關的動物。這個柬埔寨名字事實上是「角像籐一般的野牛」。由於混淆，越南曾有报告稱牠們在当地的為名字“羚羊”，但其實那是當地人對鬣羚的稱呼。",
+   "旋角牛的學名“Pseudonovibos spiralis”並不有效，因為其完模標本其實是一隻家牛，而此學名的字面意思正好是「有旋角的偽家牛」。"
+  ],
+  "faq": [
+   {
+    "q": "旋角牛是什么？",
+    "a": "旋角牛（學名：Pseudonovibos spiralis）是柬埔寨及越南的一種牛科动物，也是旋角牛属的唯一已知物种，由於實証不足，其真實性至今存疑。（本条依据中文维基百科「旋角牛」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "旋角牛有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 特徵 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%97%8B%E8%A7%92%E7%89%9B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-30e2970d51.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-30e2970d51.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%97%8B%E8%A7%92%E7%89%9B"
+ }
+}

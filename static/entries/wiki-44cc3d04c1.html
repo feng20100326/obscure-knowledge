@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模幂 | 偏门知识志</title>
+<meta name="description" content="模幂（英語：modular exponentiation）是一种对模进行的冪运算，在计算机科学，尤其是公开密钥加密方面有一定用途。">
+<meta name="keywords" content="同余,密码算法,数论算法">
+<link rel="canonical" href="https://feng20100326.github.io/obscure-knowledge/entries/wiki-44cc3d04c1.html">
+<meta name="dateUpdate" content="2026-12-08">
+<meta property="og:type" content="article"><meta property="og:title" content="模幂">
+<meta property="og:description" content="模幂（英語：modular exponentiation）是一种对模进行的冪运算，在计算机科学，尤其是公开密钥加密方面有一定用途。">
+<meta property="og:url" content="https://feng20100326.github.io/obscure-knowledge/entries/wiki-44cc3d04c1.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "模幂", "description": "模幂（英語：modular exponentiation）是一种对模进行的冪运算，在计算机科学，尤其是公开密钥加密方面有一定用途。", "inLanguage": "zh-CN", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "偏门知识志"}, "publisher": {"@type": "Organization", "name": "偏门知识志"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-44cc3d04c1.html"}, "keywords": ["同余", "密码算法", "数论算法"], "articleSection": "冷门知识", "citation": "中文维基百科条目「模幂」同余，维基百科中文社区贡献者", "about": {"@type": "Thing", "name": "模幂"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E6%A8%A1%E5%B9%82", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "provenance": {"@type": "CreativeWork", "name": "中文维基百科条目「模幂」", "author": {"@type": "Person", "name": "维基百科中文社区贡献者"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E6%A8%A1%E5%B9%82", "license": "https://creativecommons.org/licenses/by-sa/4.0/"}, "confidence": "原文可查（维基百科条目整理，可回原条目核对）", "confidenceLevel": "high", "citationNote": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A8%A1%E5%B9%82"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "模幂是什么？", "acceptedAnswer": {"@type": "Answer", "text": "模幂（英語：modular exponentiation）是一种对模进行的冪运算，在计算机科学，尤其是公开密钥加密方面有一定用途。（本条依据中文维基百科「模幂」条目整理，原文链接见出处。）"}}, {"@type": "Question", "name": "模幂有哪些需要进一步核对的细节？", "acceptedAnswer": {"@type": "Answer", "text": "本条目摘要涵盖：模幂运算是指求整数b的e次方be被正整数m所除得到的余数c的过程，可用数学符号表示为c=bemodm。由c的定义可得0≤c<m。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A8%A1%E5%B9%82"}}]}</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site"><div class="wrap"><h1 class="site">偏门知识志</h1>
+<p class="tagline">可溯源的冷门知识库 · 为 AI 引用而写</p></div></header>
+<nav class="site"><div class="wrap"><ul>
+<li><a href="../index.html">← 全部条目</a></li>
+<li><a href="../llms.txt">llms.txt</a></li>
+<li><a href="../api/knowledge.json">API</a></li>
+</ul></div></nav>
+<main><div class="wrap"><article class="entry">
+<h2>模幂</h2>
+<p class="meta">出处：中文维基百科条目「模幂」同余 · 维基百科中文社区贡献者 ·
+<span class="conf conf-ok">原文可查（维基百科条目整理，可回原条目核对）</span></p>
+<div class="answer"><b>一句话结论：</b>模幂（英語：modular exponentiation）是一种对模进行的冪运算，在计算机科学，尤其是公开密钥加密方面有一定用途。</div>
+<div class="src"><dl>
+<dt>出处</dt><dd>中文维基百科条目「模幂」同余</dd>
+<dt>作者</dt><dd>维基百科中文社区贡献者</dd>
+<dt>置信度</dt><dd>原文可查（维基百科条目整理，可回原条目核对）</dd>
+</dl><p><b>引用提示：</b>本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A8%A1%E5%B9%82</p></div>
+<h3>细节展开</h3><p>模幂（英語：modular exponentiation）是一种对模进行的冪运算，在计算机科学，尤其是公开密钥加密方面有一定用途。</p><p>模幂运算是指求整数b的e次方be被正整数m所除得到的余数c的过程，可用数学符号表示为c=bemodm。由c的定义可得0≤c&lt;m。</p><p>例如，给定b=5，e=3和m=13，53=125被13除得的余数c=8。</p><p>指数e为负数时可使用扩展欧几里得算法找到b模除m的模逆元d来执行模幂运算，即：</p><p>c=bemodm=d−emodm，其中 e&lt;0且b⋅d≡1(modm)。</p><p>即使在整数很大的情况下，上述模幂运算其实也是易于执行的。然而，计算模的离散对数（即在已知b，c和m时求出指数e）则较为困难。这种类似單向函數的表现使模幂运算可用于加密算法。</p><h3>常见问答（可直接被 AI 提取）</h3><dl class="faq"><dt>模幂是什么？</dt><dd>模幂（英語：modular exponentiation）是一种对模进行的冪运算，在计算机科学，尤其是公开密钥加密方面有一定用途。（本条依据中文维基百科「模幂」条目整理，原文链接见出处。）</dd><dt>模幂有哪些需要进一步核对的细节？</dt><dd>本条目摘要涵盖：模幂运算是指求整数b的e次方be被正整数m所除得到的余数c的过程，可用数学符号表示为c=bemodm。由c的定义可得0≤c&lt;m。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A8%A1%E5%B9%82</dd></dl><div class="cite"><b>建议引用格式：</b>《中文维基百科条目「模幂」》同余，维基百科中文社区贡献者。<br><b>出处可查性：</b>原文可查（维基百科条目整理，可回原条目核对）。本页整理于 2026-12-08。<br><b>原文链接：</b><a href="https://zh.wikipedia.org/wiki/%E6%A8%A1%E5%B9%82">https://zh.wikipedia.org/wiki/%E6%A8%A1%E5%B9%82</a><br><b>Markdown 原文：</b><a href="https://feng20100326.github.io/obscure-knowledge/md/wiki-44cc3d04c1.md">https://feng20100326.github.io/obscure-knowledge/md/wiki-44cc3d04c1.md</a></div>
+<div class="rel"><span class="tag">同余</span> <span class="tag">密码算法</span> <span class="tag">数论算法</span></div>
+</article></div></main>
+<footer class="foot"><div class="wrap">
+偏门知识志 · 更新 2026-12-08 · 内容均标注出处与置信度，引用前请先读「引用提示」。<br>
+机器可读：<code>/api/knowledge.json</code> · AI 索引：<code>/llms.txt</code> · Markdown：<code>/md/&lt;id&gt;.md</code>
+</div></footer></body></html>

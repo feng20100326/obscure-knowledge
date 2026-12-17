@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c4afd87fb4",
+  "title": "甲基磺酰氯",
+  "short_answer": "甲基磺酰氯是一种含有磺酰氯官能团的化合物，常用于合成甲基磺酸酯。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「甲基磺酰氯」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%94%B2%E5%9F%BA%E7%A3%BA%E9%85%B0%E6%B0%AF"
+  },
+  "tags": [
+   "剧毒化学品",
+   "有CAS號重定向的物質條目",
+   "有机化学试剂",
+   "甲磺酰基化合物",
+   "磺酰氯"
+  ],
+  "body": [
+   "甲基磺酰氯是一种含有磺酰氯官能团的化合物，常用于合成甲基磺酸酯。",
+   "== 制备 ==",
+   "甲基磺酰氯是一种高毒性、易潮解、具有腐蚀性和催泪性的化学品。该化合物需储存在干燥的地方，最好是干燥器中。在工业生产中，它可直接通过甲烷与硫酰氯发生自由基反应（1）制备：",
+   "CH4 (g) + SO2Cl2 (g) → CH3SO2Cl + HCl (g)   (1)",
+   "其他的工业制备法还可将甲基磺酸作为起始原料，而甲基磺酸可通过甲烷与三氧化硫（2）或通过更强烈的甲基硫醇发生氧化反应制备（3）。",
+   "CH4 (g) + SO3 (g) → CH3SO3H (l)    (2)"
+  ],
+  "faq": [
+   {
+    "q": "甲基磺酰氯是什么？",
+    "a": "甲基磺酰氯是一种含有磺酰氯官能团的化合物，常用于合成甲基磺酸酯。（本条依据中文维基百科「甲基磺酰氯」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "甲基磺酰氯有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 制备 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%94%B2%E5%9F%BA%E7%A3%BA%E9%85%B0%E6%B0%AF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4afd87fb4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c4afd87fb4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%94%B2%E5%9F%BA%E7%A3%BA%E9%85%B0%E6%B0%AF"
+ }
+}

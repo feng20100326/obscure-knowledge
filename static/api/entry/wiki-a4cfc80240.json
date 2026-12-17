@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a4cfc80240",
+  "title": "Kawuk",
+  "short_answer": "Kawuk是一种出没于印度尼西亚努沙甘邦岸岛的神秘动物，据报道这是一种类似科摩多巨蜥的爬行动物。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Kawuk」",
+   "chapter": "神秘生物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Kawuk"
+  },
+  "tags": [
+   "活恐龙",
+   "神秘生物"
+  ],
+  "body": [
+   "Kawuk是一种出没于印度尼西亚努沙甘邦岸岛的神秘动物，据报道这是一种类似科摩多巨蜥的爬行动物。",
+   "== 历史 ==",
+   "据当地人描述，Kawuk嗅觉灵敏、能够以双足“站立”、具有侵略性且会主动攻击人类。2014年， 《merdeka.com》报道了一起目击事件，当地居民Heri与朋友目击到数十只Kawuk正在河流中追逐一位Solok Timur村附近死去朋友的尸体。由于努沙甘邦岸岛人迹罕至，媒体甚少来到此处，因此该目击通常被认为是最后一起有报道的目击。现有的理论认为，Kawuk被认为可能是幸存的伶盗龙或某种小型兽脚亚目恐龙，另一理论则认为Kawuk是尚未记录的新种巨蜥。",
+   "== 参考资料 =="
+  ],
+  "faq": [
+   {
+    "q": "Kawuk是什么？",
+    "a": "Kawuk是一种出没于印度尼西亚努沙甘邦岸岛的神秘动物，据报道这是一种类似科摩多巨蜥的爬行动物。（本条依据中文维基百科「Kawuk」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Kawuk有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 历史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Kawuk"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4cfc80240.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a4cfc80240.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Kawuk"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-20e761f9e9",
+  "title": "凯艾穆努",
+  "short_answer": "凯艾穆努（Kaiaimunu）是一种出没于巴布亚新几内亚的神秘动物，它通常被描述为有着长脖子与尾巴、皮肤光滑、体长10-15米、类似镰刀龙的动物。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「凯艾穆努」",
+   "chapter": "神秘生物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%87%AF%E8%89%BE%E7%A9%86%E5%8A%AA"
+  },
+  "tags": [
+   "活恐龙",
+   "神秘生物"
+  ],
+  "body": [
+   "凯艾穆努（Kaiaimunu）是一种出没于巴布亚新几内亚的神秘动物，它通常被描述为有着长脖子与尾巴、皮肤光滑、体长10-15米、类似镰刀龙的动物。",
+   "== 历史 ==",
+   "2005年，三名来自阿克林岛（Awirin Island）的目击者在无人居住的迪利洛岛（Dililo Island）一处海滩看见一只长约20米、皮肤像鳄鱼的神秘动物正在泅水。此次目击距离约20-40米，共持续约20秒。目击者根据恐龙图鉴指出神秘动物类似镰刀龙，但头部并不相同。",
+   "== 参考资料 =="
+  ],
+  "faq": [
+   {
+    "q": "凯艾穆努是什么？",
+    "a": "凯艾穆努（Kaiaimunu）是一种出没于巴布亚新几内亚的神秘动物，它通常被描述为有着长脖子与尾巴、皮肤光滑、体长10-15米、类似镰刀龙的动物。（本条依据中文维基百科「凯艾穆努」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "凯艾穆努有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 历史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%87%AF%E8%89%BE%E7%A9%86%E5%8A%AA"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-20e761f9e9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-20e761f9e9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%87%AF%E8%89%BE%E7%A9%86%E5%8A%AA"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-07d644aff6",
+  "title": "裂谷怪物",
+  "short_answer": "裂谷怪物（英语：Rift Valley Monster）是一种出没于东非大裂谷的神秘生物。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「裂谷怪物」",
+   "chapter": "神秘生物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%A3%82%E8%B0%B7%E6%80%AA%E7%89%A9"
+  },
+  "tags": [
+   "活恐龙",
+   "神秘生物",
+   "肯亞神秘生物",
+   "非洲傳說生物"
+  ],
+  "body": [
+   "裂谷怪物（英语：Rift Valley Monster）是一种出没于东非大裂谷的神秘生物。",
+   "== 样貌 ==",
+   "裂谷怪物通常被描述为长有帆状多刺背鳍、长有鳞片、以四足或双足行走的生物。依据背鳍的描述，一些猜测认为这可能是异齿龙或棘龙。但一些研究者怀疑目击报告的真实性，认为肯尼亚不可能存在这样的生物。",
+   "== 可能的解释 ==",
+   "《动物星球》电视节目《河中巨怪》第二季第六集\"Rift Valley Killers\"曾指出裂谷怪物可能是尼罗河尖吻鲈。",
+   "== 参考 =="
+  ],
+  "faq": [
+   {
+    "q": "裂谷怪物是什么？",
+    "a": "裂谷怪物（英语：Rift Valley Monster）是一种出没于东非大裂谷的神秘生物。（本条依据中文维基百科「裂谷怪物」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "裂谷怪物有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 样貌 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%A3%82%E8%B0%B7%E6%80%AA%E7%89%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-07d644aff6.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-07d644aff6.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%A3%82%E8%B0%B7%E6%80%AA%E7%89%A9"
+ }
+}

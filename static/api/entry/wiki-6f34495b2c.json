@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6f34495b2c",
+  "title": "触手纲",
+  "short_answer": "触手纲（学名：Tentaculata）是栉水母门下的一个纲。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「触手纲」",
+   "chapter": "栉水母动物门",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%A7%A6%E6%89%8B%E7%BA%B2"
+  },
+  "tags": [
+   "栉水母动物门",
+   "触手纲"
+  ],
+  "body": [
+   "触手纲（学名：Tentaculata）是栉水母门下的一个纲。",
+   "== 下属分类 ==",
+   "本纲包括以下目：",
+   "Cambojiida",
+   "Cambojiidae",
+   "带水母目 Cestida"
+  ],
+  "faq": [
+   {
+    "q": "触手纲是什么？",
+    "a": "触手纲（学名：Tentaculata）是栉水母门下的一个纲。（本条依据中文维基百科「触手纲」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "触手纲有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 下属分类 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%A7%A6%E6%89%8B%E7%BA%B2"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f34495b2c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6f34495b2c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%A7%A6%E6%89%8B%E7%BA%B2"
+ }
+}

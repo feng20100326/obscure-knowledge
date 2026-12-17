@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-be17d14197",
+  "title": "局部環",
+  "short_answer": "在數學中，局部環是只有一個極大理想的交換環。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「局部環」",
+   "chapter": "代数几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B1%80%E9%83%A8%E7%92%B0"
+  },
+  "tags": [
+   "交換代數",
+   "代数几何",
+   "環論"
+  ],
+  "body": [
+   "在數學中，局部環是只有一個極大理想的交換環。",
+   "局部環的概念由 Wolfgang Krull 於1938年引入，稱之為 Stellenringe，英譯 local ring 源自扎裡斯基。",
+   "== 定義 ==",
+   "設 R 為交換含幺環。若 R 僅有一個極大理想 𝔪，則稱 R（或 (R,𝔪)）為局部環。域 R/𝔪 稱為 R 的剩餘域。",
+   "若 R 中僅有有限個極大理想，則稱之為半局部環。",
+   "一個局部環 (R,𝔪) 上帶有一個自然的 𝔪-進拓撲，使得 R 成為拓撲環；其開集由 {𝔪i:i≥0} 生成。當 R 為諾特環時，可證明 R 為豪斯多夫空間，且所有理想皆是閉理想。"
+  ],
+  "faq": [
+   {
+    "q": "局部環是什么？",
+    "a": "在數學中，局部環是只有一個極大理想的交換環。（本条依据中文维基百科「局部環」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "局部環有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：局部環的概念由 Wolfgang Krull 於1938年引入，稱之為 Stellenringe，英譯 local ring 源自扎裡斯基。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B1%80%E9%83%A8%E7%92%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-be17d14197.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-be17d14197.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B1%80%E9%83%A8%E7%92%B0"
+ }
+}
