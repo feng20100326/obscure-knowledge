@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2cbc762193",
+  "title": "长石",
+  "short_answer": "长石（英語：feldspar）是长石族矿物的总称，是地壳中最重要的造岩成分，比例达到60%。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「长石」",
+   "chapter": "工业矿物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%95%BF%E7%9F%B3"
+  },
+  "tags": [
+   "三斜晶系矿物",
+   "单斜晶系矿物",
+   "工业矿物",
+   "网硅酸盐矿物",
+   "长石"
+  ],
+  "body": [
+   "长石（英語：feldspar）是长石族矿物的总称，是地壳中最重要的造岩成分，比例达到60%。",
+   "长石属于含钾、钠、钙、钡等元素的铝硅酸盐矿物（KAlSi3O8 - NaAlSi3O8 - CaAl2Si2O8）。",
+   "长石是在侵入火成岩或喷出火成岩中的岩浆的结晶体，形成矿脉；也可存在于多种变质岩中。几乎完全由钙质斜长石形成的岩石称作斜长岩。在多种沉积岩中也发现了长石。另外月球的地壳也由长石组成。",
+   "== 语源 ==",
+   "長石的英文名feldspar是由德文Feld（田地）和Spat（不含矿物的岩石）兩個單字組成的。",
+   "== 成分 =="
+  ],
+  "faq": [
+   {
+    "q": "长石是什么？",
+    "a": "长石（英語：feldspar）是长石族矿物的总称，是地壳中最重要的造岩成分，比例达到60%。（本条依据中文维基百科「长石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "长石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：长石属于含钾、钠、钙、钡等元素的铝硅酸盐矿物（KAlSi3O8 - NaAlSi3O8 - CaAl2Si2O8）。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%95%BF%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cbc762193.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2cbc762193.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E7%9F%B3"
+ }
+}

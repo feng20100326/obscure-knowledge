@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-bbfaaab5d5",
+  "title": "貝爾級數",
+  "short_answer": "貝爾級數是數論上一種研究算術函數的工具。它是形式幂级数。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「貝爾級數」",
+   "chapter": "数论小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B2%9D%E7%88%BE%E7%B4%9A%E6%95%B8"
+  },
+  "tags": [
+   "算術函數",
+   "级数",
+   "数论小作品"
+  ],
+  "body": [
+   "貝爾級數是數論上一種研究算術函數的工具。它是形式幂级数。",
+   "給定算術函數f和質數p，f模p的貝爾級數為 fp(x)=∑i=0∞f(pn)xn",
+   "唯一定理：對於任意質數p，若兩個積性函數模p的貝爾級數都相等，則這兩個函數是相等的。",
+   "對於兩個算術函數的狄利克雷卷積，有(f∗g)p(x)=fp(x)×gp(x)。",
+   "一個完全積性函數的貝爾級數為幾何級數：fp(x)=11−f(p)x。",
+   "== 例子 =="
+  ],
+  "faq": [
+   {
+    "q": "貝爾級數是什么？",
+    "a": "貝爾級數是數論上一種研究算術函數的工具。它是形式幂级数。（本条依据中文维基百科「貝爾級數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "貝爾級數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：給定算術函數f和質數p，f模p的貝爾級數為 fp(x)=∑i=0∞f(pn)xn 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B2%9D%E7%88%BE%E7%B4%9A%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbfaaab5d5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-bbfaaab5d5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B2%9D%E7%88%BE%E7%B4%9A%E6%95%B8"
+ }
+}

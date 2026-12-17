@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b821e1b652",
+  "title": "克拉梅爾猜想",
+  "short_answer": "數學上的克拉梅爾猜想（英語：Cramér's conjecture）是瑞典數學家哈拉尔德·克拉梅尔在1937年提出的關於質數間隙的猜想。該猜想是說：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「克拉梅爾猜想」",
+   "chapter": "解析数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E6%A2%85%E7%88%BE%E7%8C%9C%E6%83%B3"
+  },
+  "tags": [
+   "素数猜想",
+   "解析数论"
+  ],
+  "body": [
+   "數學上的克拉梅爾猜想（英語：Cramér's conjecture）是瑞典數學家哈拉尔德·克拉梅尔在1937年提出的關於質數間隙的猜想。該猜想是說：",
+   "lim supn→∞pn+1−pn(ln⁡pn)2=1，",
+   "這裡pn代表第n個素数。該猜想到現在仍未證出或被否證。",
+   "== 關於質數間隙的條件結果 ==",
+   "克拉梅爾也提出另一個較弱的關於素数間隙的猜想，指出在黎曼猜想成立的狀況下，有",
+   "pn+1−pn=O(pnln⁡pn)。"
+  ],
+  "faq": [
+   {
+    "q": "克拉梅爾猜想是什么？",
+    "a": "數學上的克拉梅爾猜想（英語：Cramér's conjecture）是瑞典數學家哈拉尔德·克拉梅尔在1937年提出的關於質數間隙的猜想。該猜想是說：（本条依据中文维基百科「克拉梅爾猜想」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "克拉梅爾猜想有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：lim supn→∞pn+1−pn(ln⁡pn)2=1， 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E6%A2%85%E7%88%BE%E7%8C%9C%E6%83%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b821e1b652.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b821e1b652.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E6%A2%85%E7%88%BE%E7%8C%9C%E6%83%B3"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cce0a83351",
+  "title": "積性函數",
+  "short_answer": "積性函數在數論中是指一個定義域為正整數ℤ+的算術函數f，滿足：f(1)=1，並且當a和b互質時，",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「積性函數」",
+   "chapter": "积性函数",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A9%8D%E6%80%A7%E5%87%BD%E6%95%B8"
+  },
+  "tags": [
+   "积性函数",
+   "算術函數"
+  ],
+  "body": [
+   "積性函數在數論中是指一個定義域為正整數ℤ+的算術函數f，滿足：f(1)=1，並且當a和b互質時，",
+   "f(ab)=f(a)f(b).",
+   "若函數f對不互質的正整數a和b，也有f(ab)=f(a)f(b)（也就是對任意正整數a和b），則進一步稱此函數為完全積性函數。",
+   "在數論以外的數學領域中，所提及的積性函數通常為完全積性函數。此條目則只討論數論中的積性函數。",
+   "== 示例 ==",
+   "以下為積性函數："
+  ],
+  "faq": [
+   {
+    "q": "積性函數是什么？",
+    "a": "積性函數在數論中是指一個定義域為正整數ℤ+的算術函數f，滿足：f(1)=1，並且當a和b互質時，（本条依据中文维基百科「積性函數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "積性函數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：f(ab)=f(a)f(b). 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A9%8D%E6%80%A7%E5%87%BD%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cce0a83351.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cce0a83351.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A9%8D%E6%80%A7%E5%87%BD%E6%95%B8"
+ }
+}

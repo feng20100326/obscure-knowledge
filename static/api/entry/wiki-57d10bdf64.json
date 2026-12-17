@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-57d10bdf64",
+  "title": "默比乌斯反演公式",
+  "short_answer": "== 定義 ==",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「默比乌斯反演公式」",
+   "chapter": "数论小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%BB%98%E6%AF%94%E4%B9%8C%E6%96%AF%E5%8F%8D%E6%BC%94%E5%85%AC%E5%BC%8F"
+  },
+  "tags": [
+   "数学公式",
+   "算術函數",
+   "数论小作品"
+  ],
+  "body": [
+   "== 定義 ==",
+   "假設對於數論函數 f(n) 和 F(n)，有以下關係式：",
+   "F(n)=∑d|nf(d)",
+   "則將其默比乌斯反轉公式定義為：",
+   "f(n)=∑d|nμ(d)F(nd)",
+   "这里 μ 为默比乌斯函数，定义为："
+  ],
+  "faq": [
+   {
+    "q": "默比乌斯反演公式是什么？",
+    "a": "== 定義 ==（本条依据中文维基百科「默比乌斯反演公式」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "默比乌斯反演公式有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：假設對於數論函數 f(n) 和 F(n)，有以下關係式： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%BB%98%E6%AF%94%E4%B9%8C%E6%96%AF%E5%8F%8D%E6%BC%94%E5%85%AC%E5%BC%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-57d10bdf64.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-57d10bdf64.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%BB%98%E6%AF%94%E4%B9%8C%E6%96%AF%E5%8F%8D%E6%BC%94%E5%85%AC%E5%BC%8F"
+ }
+}

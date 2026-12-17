@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ca795ee79b",
+  "title": "過鹼性岩石",
+  "short_answer": "過鹼性岩石（英語：Peralkaline rock）是指缺乏鋁的火成岩。它們的鈉和鉀的含量超過了形成長石所需的含量。 通常岩石有霓石(aegerine)和铁钠闪石 (riebeckite)就代表過鹼性的地質環境。 例如過鹼性流紋岩、钠闪碱流岩(comendite) 和碱流岩(pantellerite) ，其中 comendite 是含長石質更多（含二氧化矽多）的岩石。 另一個例子是在北大西洋 Rockall 島的高鹼性花崗岩 。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「過鹼性岩石」",
+   "chapter": "火成岩",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%81%8E%E9%B9%BC%E6%80%A7%E5%B2%A9%E7%9F%B3"
+  },
+  "tags": [
+   "火山学",
+   "火成岩",
+   "火成岩學"
+  ],
+  "body": [
+   "過鹼性岩石（英語：Peralkaline rock）是指缺乏鋁的火成岩。它們的鈉和鉀的含量超過了形成長石所需的含量。 通常岩石有霓石(aegerine)和铁钠闪石 (riebeckite)就代表過鹼性的地質環境。 例如過鹼性流紋岩、钠闪碱流岩(comendite) 和碱流岩(pantellerite) ，其中 comendite 是含長石質更多（含二氧化矽多）的岩石。 另一個例子是在北大西洋 Rockall 島的高鹼性花崗岩 。",
+   "過鹼性岩石代表與大陸裂谷相關的火山活動（例如肯尼亞中部東非裂谷的過鹼性流紋岩）以及與大陸和海洋熱點的火山活動（例如澳大利亞東部玻璃屋山和加那利群島的過鹼性流紋岩） 。火山活動在俯衝帶亦有報導過鹼性岩石的實例（例如意大利的撒丁島）。",
+   "當分離結晶去除斜長石，比去除鎂鐵質礦物更多時，可能會形成過鹼性岩漿。",
+   "== 参見 ==",
+   "稀土火成岩",
+   "偏鋁质火成岩"
+  ],
+  "faq": [
+   {
+    "q": "過鹼性岩石是什么？",
+    "a": "過鹼性岩石（英語：Peralkaline rock）是指缺乏鋁的火成岩。它們的鈉和鉀的含量超過了形成長石所需的含量。 通常岩石有霓石(aegerine)和铁钠闪石 (riebeckite)就代表過鹼性的地質環境。 例如過鹼性流紋岩、钠闪碱流岩(comendite) 和碱流岩(pantellerite) ，其中 comendite 是含長石質更多（含二氧化矽多）的岩石。 另一個例子是在北大西洋 Rockall 島的高鹼性花崗岩 。（本条依据中文维基百科「過鹼性岩石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "過鹼性岩石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：過鹼性岩石代表與大陸裂谷相關的火山活動（例如肯尼亞中部東非裂谷的過鹼性流紋岩）以及與大陸和海洋熱點的火山活動（例如澳大利亞東部玻璃屋山和加那利群島的過鹼性流紋岩） 。火山活動在俯衝帶亦有報導過鹼性岩石的實例（例如意大利的撒丁島）。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%81%8E%E9%B9%BC%E6%80%A7%E5%B2%A9%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca795ee79b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ca795ee79b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%81%8E%E9%B9%BC%E6%80%A7%E5%B2%A9%E7%9F%B3"
+ }
+}

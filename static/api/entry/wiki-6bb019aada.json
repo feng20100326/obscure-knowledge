@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6bb019aada",
+  "title": "高斯和",
+  "short_answer": "在數論中，高斯和（英語：Gauss sum）是一種單位根的有限和，可抽象地表為",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「高斯和」",
+   "chapter": "解析数论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%AB%98%E6%96%AF%E5%92%8C"
+  },
+  "tags": [
+   "分圆域",
+   "解析数论"
+  ],
+  "body": [
+   "在數論中，高斯和（英語：Gauss sum）是一種單位根的有限和，可抽象地表為",
+   "G(χ,ψ)=∑r∈Rχ(r)ψ(r)",
+   "其中 R 為有限交換環，ψ:(R,+)→𝕊1 為同態，χ:(R×,∗)→𝕊1 亦為同態，對於 r∉R×，可定義 χ(r)=0。",
+   "這類有限和常見於代數數論與解析數論。此時通常取 R:=ℤ/nℤ，特徵 ψ 必為 ψ(x)=e2πiαx/n 之形式（α∈ℤ），此處的 χ 不外是一個狄利克雷特徵。這類高斯和有時也記為 τα(χ)，出現於狄利克雷L函數的函數方程中。",
+   "高斯和的絕對值可透過抽象調和分析的方法導出，其確切值則較難確定。高斯首先算出了二次高斯和，此時取 R=ℤ/pℤ，其中 p 為素數，並取 χ(x):=(xp) 為勒讓德符號。高斯和遂化為下述指數和：",
+   "τα=∑x=0p−1e2πiαx2/p"
+  ],
+  "faq": [
+   {
+    "q": "高斯和是什么？",
+    "a": "在數論中，高斯和（英語：Gauss sum）是一種單位根的有限和，可抽象地表為（本条依据中文维基百科「高斯和」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "高斯和有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：G(χ,ψ)=∑r∈Rχ(r)ψ(r) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%AB%98%E6%96%AF%E5%92%8C"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6bb019aada.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6bb019aada.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%AB%98%E6%96%AF%E5%92%8C"
+ }
+}

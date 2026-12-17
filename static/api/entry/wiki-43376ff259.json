@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-43376ff259",
+  "title": "可林斯",
+  "short_answer": "可林斯（Collins）是一类鸡尾酒，这种鸡尾酒一般會加入柠檬水，摇盪后装在已放有冰块的可林杯中，再加满冰镇苏打水饮用。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「可林斯」",
+   "chapter": "飲料小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%AF%E6%9E%97%E6%96%AF"
+  },
+  "tags": [
+   "含柠檬汁的鸡尾酒",
+   "飲料小作品"
+  ],
+  "body": [
+   "可林斯（Collins）是一类鸡尾酒，这种鸡尾酒一般會加入柠檬水，摇盪后装在已放有冰块的可林杯中，再加满冰镇苏打水饮用。",
+   "夏日可林斯（Summer Collins）",
+   "兰姆可林斯",
+   "伏特加可林斯（Vodka Collins）",
+   "汤姆可林斯（Tom Collins）",
+   "約翰可林斯"
+  ],
+  "faq": [
+   {
+    "q": "可林斯是什么？",
+    "a": "可林斯（Collins）是一类鸡尾酒，这种鸡尾酒一般會加入柠檬水，摇盪后装在已放有冰块的可林杯中，再加满冰镇苏打水饮用。（本条依据中文维基百科「可林斯」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "可林斯有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：夏日可林斯（Summer Collins） 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%AF%E6%9E%97%E6%96%AF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-43376ff259.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-43376ff259.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%AF%E6%9E%97%E6%96%AF"
+ }
+}

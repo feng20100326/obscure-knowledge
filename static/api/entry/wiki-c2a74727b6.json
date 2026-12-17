@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c2a74727b6",
+  "title": "三甲基硅基甲基锂",
+  "short_answer": "三甲基硅基甲基锂是一种有机锂化合物，也是有机硅化合物，化学式为LiCH2Si(CH3)3，常简写为LiCH2tms。它可以以六角棱柱六聚体[LiCH2tms]6的形式结晶出来，与甲基锂的某些多晶类似。它的很多加合物是已知的，如[Li4(μ3-CH2tms)3)4(Et2O)2]和[Li2(μ-CH2tms)2(tmeda)2]。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「三甲基硅基甲基锂」",
+   "chapter": "有机锂化合物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E7%94%B2%E5%9F%BA%E7%A1%85%E5%9F%BA%E7%94%B2%E5%9F%BA%E9%94%82"
+  },
+  "tags": [
+   "三甲基硅基化合物",
+   "有机锂化合物",
+   "無CAS號重定向的物質條目"
+  ],
+  "body": [
+   "三甲基硅基甲基锂是一种有机锂化合物，也是有机硅化合物，化学式为LiCH2Si(CH3)3，常简写为LiCH2tms。它可以以六角棱柱六聚体[LiCH2tms]6的形式结晶出来，与甲基锂的某些多晶类似。它的很多加合物是已知的，如[Li4(μ3-CH2tms)3)4(Et2O)2]和[Li2(μ-CH2tms)2(tmeda)2]。",
+   "== 制备与性质 ==",
+   "三甲基硅基甲基锂可由四甲基硅烷和丁基锂反应得到：",
+   "Si(CH3)4  +  BuLi  →  (CH3)3SiCH2Li  +  BuH",
+   "三甲基硅基甲基氯化镁与其性质相似。三甲基硅基甲基的性质类似于新戊基，但更易形成。",
+   "== 参考文献 =="
+  ],
+  "faq": [
+   {
+    "q": "三甲基硅基甲基锂是什么？",
+    "a": "三甲基硅基甲基锂是一种有机锂化合物，也是有机硅化合物，化学式为LiCH2Si(CH3)3，常简写为LiCH2tms。它可以以六角棱柱六聚体[LiCH2tms]6的形式结晶出来，与甲基锂的某些多晶类似。它的很多加合物是已知的，如[Li4(μ3-CH2tms)3)4(Et2O)2]和[Li2(μ-CH2tms)2(tmeda)2]。（本条依据中文维基百科「三甲基硅基甲基锂」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "三甲基硅基甲基锂有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 制备与性质 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E7%94%B2%E5%9F%BA%E7%A1%85%E5%9F%BA%E7%94%B2%E5%9F%BA%E9%94%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2a74727b6.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c2a74727b6.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E7%94%B2%E5%9F%BA%E7%A1%85%E5%9F%BA%E7%94%B2%E5%9F%BA%E9%94%82"
+ }
+}

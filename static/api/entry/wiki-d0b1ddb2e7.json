@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d0b1ddb2e7",
+  "title": "告爾多",
+  "short_answer": "告尔多咖啡（西班牙語：Café cortado）是一种西班牙传统饮料，盛行於西班牙及葡萄牙，還有南美洲。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「告爾多」",
+   "chapter": "飲料小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%91%8A%E7%88%BE%E5%A4%9A"
+  },
+  "tags": [
+   "咖啡飲品",
+   "飲料小作品"
+  ],
+  "body": [
+   "告尔多咖啡（西班牙語：Café cortado）是一种西班牙传统饮料，盛行於西班牙及葡萄牙，還有南美洲。",
+   "Cortado在西班牙語的意思是shortened，意思是它不會很大杯，只是小小一杯，比espresso大上一兩倍量。它是由三分之二的意大利浓缩咖啡加上三分之一的热牛奶。在有些地方，牛奶会被炼乳或者奶油代替。 它的作法是將加熱的牛奶倒到espresso上，若是有奶泡的話，可在espresso上面拉出圖案（latte art）。一般盛裝在底部裝飾鐵環，有鐵製手把的小玻璃杯內。"
+  ],
+  "faq": [
+   {
+    "q": "告爾多是什么？",
+    "a": "告尔多咖啡（西班牙語：Café cortado）是一种西班牙传统饮料，盛行於西班牙及葡萄牙，還有南美洲。（本条依据中文维基百科「告爾多」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "告爾多有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：Cortado在西班牙語的意思是shortened，意思是它不會很大杯，只是小小一杯，比espresso大上一兩倍量。它是由三分之二的意大利浓缩咖啡加上三分之一的热牛奶。在有些地方，牛奶会被炼乳或者奶油代替。 它的作法是將加熱的牛奶倒到espresso上，若是有奶泡的話，可在espresso上面拉出圖案（latte art）。一般盛裝在底部裝飾鐵環，有鐵製手 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%91%8A%E7%88%BE%E5%A4%9A"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0b1ddb2e7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d0b1ddb2e7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%91%8A%E7%88%BE%E5%A4%9A"
+ }
+}
