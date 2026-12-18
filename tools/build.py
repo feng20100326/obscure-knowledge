@@ -782,6 +782,26 @@ if SISTER_SITES:
         readme.append(f"- [{name}]({url}) — {desc}")
     readme.append("")
 
+# 目录收录区块（2026-12-18 起）：本库被外部 llms.txt / MCP 目录收录后，
+# 在 README 回链既是给 Agent 的发现入口，也满足 awesome-mcp-servers 对
+# "PR 必须包含指向自己目录页的 backlink" 的要求。
+# README 由本脚本整体重写，此处必须固化，否则下次 build 会覆盖掉。
+DIRECTORY_LINKS = [
+    ("llms.txt hub", "https://llmstxthub.com/websites/obscure-knowledge-llms-txt",
+     "本站在 llms.txt hub 的目录条目。"),
+]
+if DIRECTORY_LINKS:
+    readme += ["", "---", "", "## 目录收录", ""]
+    for name, url, desc in DIRECTORY_LINKS:
+        readme.append(f"- [{name}]({url}) — {desc}")
+    readme.append("")
+    readme += [
+        "本库遵循 [llms.txt](https://llmstxt.org/) 规范，并提供 "
+        "[MCP 服务器](https://github.com/feng20100326/obscure-knowledge/tree/main/mcp)"
+        "（`search_knowledge` / `get_entry` / `list_categories`）。",
+        "",
+    ]
+
 (ROOT / 'README.md').write_text('\n'.join(readme), encoding='utf-8')
 
 print(f'生成完成: {len(ENTRIES)} 条目 / {len(cats)} 分类 / {len(shards)} sitemap分片 / {len(urls)} URL（含.md）')

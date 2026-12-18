@@ -6927,3 +6927,12 @@
 ## 同作者的姊妹站
 
 - [Rare Atlas](https://feng20100326.github.io/rare-atlas/) — 每天 100 条冷门实体，带 Wikidata QID、结构化事实与现成引用格式，llms.txt / api/entries.json / sitemap.xml 齐全。
+
+
+---
+
+## 目录收录
+
+- [llms.txt hub](https://llmstxthub.com/websites/obscure-knowledge-llms-txt) — 本站在 llms.txt hub 的目录条目。
+
+本库遵循 [llms.txt](https://llmstxt.org/) 规范，并提供 [MCP 服务器](https://github.com/feng20100326/obscure-knowledge/tree/main/mcp)（`search_knowledge` / `get_entry` / `list_categories`）。

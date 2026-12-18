@@ -1,0 +1,5 @@
+# /llms.txt directory
+
+llms.txt directory is a collection of websites embracing the llms.txt standard, designed to provide LLM-friendly content and guidance.
+
+[llms.txt directory](https://directory.llmstxt.cloud)
