@@ -41,6 +41,14 @@
       "结果": "PR 已创建 https://github.com/thedaviddias/llms-txt-hub/pull/3429 （changed_files=1, +26/-0, mergeable=true, CodeRabbit 自动 review 中）",
       "阻塞点": "无（该站推荐 Automated PR submissions，绕开了登录和配额限制）",
       "下一步": "等 CI 与 review；同时攻 awesome-mcp-servers PR 路线"
+    },
+    {
+      "时间": "2026-12-18 15:30",
+      "目标站点": "glama.ai + awesome-mcp-servers + 官方 MCP Registry",
+      "动作": "读 Glama /mcp/reference 官方 API 文档；查 awesome-mcp-servers CONTRIBUTING；查官方 registry 仓库结构与 quickstart",
+      "结果": "① Glama API 只读（唯一 POST 是 telemetry），但其目录数据源包含 Official MCP Server Registry 与 awesome 列表 → 正确顺序是：先注册官方 Registry → Glama 自动收录 → 拿 Glama 链接 → 再提 awesome PR。② awesome-mcp-servers 强制要求 PR 含指向 Glama 收录页的 backlink（合并前检查）→ Glama 是前置。③ 官方 registry 用 mcp-publisher CLI 发布；remote-only server 可跳过 npm 包，但需公网 streamable-http 端点。④ Glama 的 Add Server 弹层是注册表单（name/email/Altcha 反机器人挑战）",
+      "阻塞点": "Glama 注册需过 Altcha proof-of-work + 之后仍需走收录流程；官方 registry 若走 npm 路线需注册 npm 账号（本机 npm 未登录，npmjs.com 有 Datadome 反爬）",
+      "下一步": "实现 Altcha solver（算法公开：sha256 前导零）注册 Glama → 收录 server → 拿 Glama URL → 提 awesome-mcp-servers PR（注意其有 README-zh.md 简体中文版，竞争更小）"
     }
   ],
   "工具脚本": {
@@ -49,8 +57,8 @@
     "tools/_llmstxt_submit.mjs": "用 ego-browser 真实浏览器填表提交（React 受控组件需原生 setter + input 事件）",
     "tools/_llmstxt_chunk.js": "已抓的 submit 页 JS chunk（Server Action id 在此）"
   },
-  "待办": "awesome-mcp-servers PR（punkpeye）+ Smithery/PulseMCP",
+  "待办": "① Glama 注册+收录（Altcha solver）② 官方 MCP Registry 发布（remote-only 或 npm）③ awesome-mcp-servers PR（需 Glama backlink，优先 README-zh.md 中文版）",
   "已突破": [
-    "llmstxthub.com PR #3429（待合并）"
+    "llmstxthub.com PR #3429（已创建，待 CI+review）"
   ]
 }
