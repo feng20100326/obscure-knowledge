@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-06ec7d367c",
+  "title": "短柄紅菇",
+  "short_answer": "短柄紅菇（學名：Russula brevipes），俗稱短莖紅菇（short-stemmed russula），是一種擔子菌門真菌，隸屬於俗稱脆褶（Brittlegill）的紅菇屬。這種真菌體形較大，並且是可供食用的。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「短柄紅菇」",
+   "chapter": "食用菌",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%9F%AD%E6%9F%84%E7%B4%85%E8%8F%87"
+  },
+  "tags": [
+   "1890年描述的真菌",
+   "亞洲真菌",
+   "北美洲真菌",
+   "紅菇屬",
+   "食用菌"
+  ],
+  "body": [
+   "短柄紅菇（學名：Russula brevipes），俗稱短莖紅菇（short-stemmed russula），是一種擔子菌門真菌，隸屬於俗稱脆褶（Brittlegill）的紅菇屬。這種真菌體形較大，並且是可供食用的。",
+   "== 分類 ==",
+   "短柄紅菇最早是由美國真菌學家查爾斯·霍頓·佩克於1890年描述的，其學名即現今的學名。其學名中的「fragilis」源自拉丁文詞彙「brevis」和「pes」，兩者的意思分別是「短」和「腳」，指的是其短短的菌柄。",
+   "== 描述 ==",
+   "短柄紅菇的菌蓋直徑約為7–30厘米（3–12英寸），呈白色或暗黃色，並且呈漏斗狀。其菌褶之間的間距不大，且其本身亦很薄。其子實層是自基部沿蕈柄向下生長的，呈白色，但隨著年齡增加會變成黃色至淺黃色。其菌柄高3–8厘米，厚2.5–4厘米，呈白色，但隨著年齡增加會變黃。菌柄表面乾燥，但很光滑。其孢子印呈白色或淺奶油色。其擔孢子的大小為8–11 x 6.5–l0微米。",
+   "== 分佈及生境 =="
+  ],
+  "faq": [
+   {
+    "q": "短柄紅菇是什么？",
+    "a": "短柄紅菇（學名：Russula brevipes），俗稱短莖紅菇（short-stemmed russula），是一種擔子菌門真菌，隸屬於俗稱脆褶（Brittlegill）的紅菇屬。這種真菌體形較大，並且是可供食用的。（本条依据中文维基百科「短柄紅菇」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "短柄紅菇有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 分類 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%9F%AD%E6%9F%84%E7%B4%85%E8%8F%87"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-06ec7d367c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-06ec7d367c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%9F%AD%E6%9F%84%E7%B4%85%E8%8F%87"
+ }
+}

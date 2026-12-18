@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5edd22e110",
+  "title": "短笛",
+  "short_answer": "短笛（piccolo），是長笛家族的一種變種樂器，名稱源自意大利文“flauto piccolo”，長度為普通長笛的一半。音域則比長笛高1個八度，所以部份意大利作曲家亦會以“ottavino”稱呼短笛。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「短笛」",
+   "chapter": "移調樂器",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%9F%AD%E7%AC%9B"
+  },
+  "tags": [
+   "移調樂器",
+   "長笛"
+  ],
+  "body": [
+   "短笛（piccolo），是長笛家族的一種變種樂器，名稱源自意大利文“flauto piccolo”，長度為普通長笛的一半。音域則比長笛高1個八度，所以部份意大利作曲家亦會以“ottavino”稱呼短笛。",
+   "== 構造和定調 ==",
+   "和長笛相反，短笛的吹管通常成圓管型，而管身則略帶微錐。最初的短笛是以木製，現時則大都改以塑膠、樹脂、鎳合銀、銀或是天然的木材所製造，或者混合了其中兩種材料，木短笛的音色比金屬短笛的較為圓潤。",
+   "現時的短笛幾乎都採用C調，但亦曾出現以D♭定調的短笛，主要用於軍樂團。其中美國作曲家蘇沙的著名進行曲《星條旗頌》（The Stars and Stripes Forever）原譜就是用上了D♭調短笛。",
+   "== 音域 ==",
+   "一般短笛能吹奏3個八度，由D5至C8（個別型號更可以吹奏D8）。但短笛缺乏長笛的最低音C鍵（個別型號具有低音C鍵），而且短笛的低音區域較暗且不明顯，較少使用。"
+  ],
+  "faq": [
+   {
+    "q": "短笛是什么？",
+    "a": "短笛（piccolo），是長笛家族的一種變種樂器，名稱源自意大利文“flauto piccolo”，長度為普通長笛的一半。音域則比長笛高1個八度，所以部份意大利作曲家亦會以“ottavino”稱呼短笛。（本条依据中文维基百科「短笛」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "短笛有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 構造和定調 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%9F%AD%E7%AC%9B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5edd22e110.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5edd22e110.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%9F%AD%E7%AC%9B"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-72d71ed930",
+  "title": "肝衰竭",
+  "short_answer": "肝衰竭（Liver failure或Hepatic insufficiency）是一種肝臟未能正常執行其蛋白合成以及代謝功能的情況。肝衰竭分成急性與慢性兩種。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「肝衰竭」",
+   "chapter": "器官衰竭",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%82%9D%E8%A1%B0%E7%AB%AD"
+  },
+  "tags": [
+   "器官衰竭",
+   "孤立的子导航框",
+   "肝臟疾病"
+  ],
+  "body": [
+   "肝衰竭（Liver failure或Hepatic insufficiency）是一種肝臟未能正常執行其蛋白合成以及代謝功能的情況。肝衰竭分成急性與慢性兩種。",
+   "近來也發現第三種型式--慢性肝衰竭急性發作（acute-on-chronic liver failure，ACLF）。",
+   "== 急性 ==",
+   "急性肝衰竭定義為「病人在沒有以往肝臟病史的情形下，肝細胞功能障礙的迅速惡化，尤其是凝血病及精神狀態的變化（肝性脑病）。」:1557",
+   "急性肝衰竭的診斷會以病理學檢查、實驗室的分析、病患的病史、以前的就醫記錄判斷，診斷基準包括精神狀態變化、凝血病、快速發生以及以前沒有肝臟疾病病史:1557。",
+   "上述定義中，有關「迅速」的定義有時會產生疑問，依第一次肝病症狀到出現肝性脑病之間的時間長短，會分為不同的子分類。有一種分法會定義急性肝衰竭是「第一次肝病症狀後的26週內出現肝性脑病」，又可以細分為8週內出現肝性脑病的「暴發性肝衰竭」（fulminant hepatic failure）以及「亞暴發性肝衰竭」（subfulminant hepatic failure），時間是在8週到26週之間。另一種分法會定義「超急性肝衰竭」（hyperacute hepatic failure）是兩種症狀間隔七天之內，「急性肝衰竭」（acute hepatic failure）是兩種症狀間隔七天到二十八天之內，「亞急性肝衰竭」（subacute hepatic failure）是兩種症狀間隔二十八天到二十四週之間:1557。"
+  ],
+  "faq": [
+   {
+    "q": "肝衰竭是什么？",
+    "a": "肝衰竭（Liver failure或Hepatic insufficiency）是一種肝臟未能正常執行其蛋白合成以及代謝功能的情況。肝衰竭分成急性與慢性兩種。（本条依据中文维基百科「肝衰竭」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "肝衰竭有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：近來也發現第三種型式--慢性肝衰竭急性發作（acute-on-chronic liver failure，ACLF）。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%82%9D%E8%A1%B0%E7%AB%AD"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-72d71ed930.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-72d71ed930.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%82%9D%E8%A1%B0%E7%AB%AD"
+ }
+}

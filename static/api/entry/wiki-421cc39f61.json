@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-421cc39f61",
+  "title": "ICD-10 第八章：耳和乳突疾病",
+  "short_answer": "ICD-10 第八章：耳和乳突疾病，为世界卫生组织创建的ICD-10中涉及耳与乳突的疾病分类。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「ICD-10 第八章：耳和乳突疾病」",
+   "chapter": "疾病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/ICD-10_%E7%AC%AC%E5%85%AB%E7%AB%A0%EF%BC%9A%E8%80%B3%E5%92%8C%E4%B9%B3%E7%AA%81%E7%96%BE%E7%97%85"
+  },
+  "tags": [
+   "受控医学词表",
+   "受控词表",
+   "疾病"
+  ],
+  "body": [
+   "ICD-10 第八章：耳和乳突疾病，为世界卫生组织创建的ICD-10中涉及耳与乳突的疾病分类。",
+   "== 受控词表 ==",
+   "=== 外耳疾病 ===",
+   "外耳疾病（H60-H62）",
+   "(H60) 外耳炎",
+   "(H61) 外耳的其他疾患"
+  ],
+  "faq": [
+   {
+    "q": "ICD-10 第八章：耳和乳突疾病是什么？",
+    "a": "ICD-10 第八章：耳和乳突疾病，为世界卫生组织创建的ICD-10中涉及耳与乳突的疾病分类。（本条依据中文维基百科「ICD-10 第八章：耳和乳突疾病」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "ICD-10 第八章：耳和乳突疾病有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 受控词表 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/ICD-10_%E7%AC%AC%E5%85%AB%E7%AB%A0%EF%BC%9A%E8%80%B3%E5%92%8C%E4%B9%B3%E7%AA%81%E7%96%BE%E7%97%85"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-421cc39f61.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-421cc39f61.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/ICD-10_%E7%AC%AC%E5%85%AB%E7%AB%A0%EF%BC%9A%E8%80%B3%E5%92%8C%E4%B9%B3%E7%AA%81%E7%96%BE%E7%97%85"
+ }
+}

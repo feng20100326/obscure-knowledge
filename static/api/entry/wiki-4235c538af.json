@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4235c538af",
+  "title": "機率積分轉換",
+  "short_answer": "在概率論中，機率積分轉換又稱萬流歸宗 (Probability integral transform；Universality of the Uniform) 說明若任意一個連續的隨機变量 (c.r.v)，當已知其累積分布函數 (cdf)為Fx(x)，可透過隨機变量轉換令Y=Fx(X)，則可轉換為一 Y～U(0,1) 的均勻分佈。換句話說，若設 Y 是 X 的一個隨機变量轉換，而恰好在給定 Y 是其累積分布函數 (cdf) Fx(X) ",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「機率積分轉換」",
+   "chapter": "概率论",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A9%9F%E7%8E%87%E7%A9%8D%E5%88%86%E8%BD%89%E6%8F%9B"
+  },
+  "tags": [
+   "概率论"
+  ],
+  "body": [
+   "在概率論中，機率積分轉換又稱萬流歸宗 (Probability integral transform；Universality of the Uniform) 說明若任意一個連續的隨機变量 (c.r.v)，當已知其累積分布函數 (cdf)為Fx(x)，可透過隨機变量轉換令Y=Fx(X)，則可轉換為一 Y～U(0,1) 的均勻分佈。換句話說，若設 Y 是 X 的一個隨機变量轉換，而恰好在給定 Y 是其累積分布函數 (cdf) Fx(X) 本身時，可以將此隨機变量轉化為一均勻 (0,1) 分佈。",
+   "== 應用 ==",
+   "在統計數據分析中，機率積分轉換可用於確認一組觀察結果是否能給定特定的分佈合理地模型化。具體地來說，此定理能構成一個等值的集合，並進行測試是否成均勻分佈以構建數據集。這方面的例子有P-P plot和K-S檢定。",
+   "第二個用途是耦合(關聯結構)，耦合是处理统计中的随机变量相关性问题的一种方法，由一组随机变量的邊際分佈来确定它们的联合分布。通过关联结构来确定一个联合分布的方法是基于如下的思想，透過此定理可以分别将每个边缘分布都转换为均勻分布的转换组成。这样，一个关联结构（dependence structure）就可以表达为一个基于上述所得平均分布之上的联合分布，而关联结构（copula）即是边缘均匀随机变數之上的一个联合分布。在实际应用中，上述的转换可能被设置为每个边缘变量的初始化步骤，或者上述转换的参数可能根据具体关联结构的对应参数设置。",
+   "第三種用途是透過此定理從均勻分佈轉換為特定分佈：這被稱為逆轉換抽樣(inverse transform sampling)。",
+   "== 範例 =="
+  ],
+  "faq": [
+   {
+    "q": "機率積分轉換是什么？",
+    "a": "在概率論中，機率積分轉換又稱萬流歸宗 (Probability integral transform；Universality of the Uniform) 說明若任意一個連續的隨機变量 (c.r.v)，當已知其累積分布函數 (cdf)為Fx(x)，可透過隨機变量轉換令Y=Fx(X)，則可轉換為一 Y～U(0,1) 的均勻分佈。換句話說，若設 Y 是 X 的一個隨機变量轉換，而恰好在給定 Y 是其累積分布函數 (cdf) Fx(X) （本条依据中文维基百科「機率積分轉換」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "機率積分轉換有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 應用 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A9%9F%E7%8E%87%E7%A9%8D%E5%88%86%E8%BD%89%E6%8F%9B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4235c538af.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4235c538af.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A9%9F%E7%8E%87%E7%A9%8D%E5%88%86%E8%BD%89%E6%8F%9B"
+ }
+}

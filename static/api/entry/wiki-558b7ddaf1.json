@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-558b7ddaf1",
+  "title": "毛霉目",
+  "short_answer": "毛霉目（学名：Mucorales），是毛霉门下的一个目。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「毛霉目」",
+   "chapter": "毛霉门",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AF%9B%E9%9C%89%E7%9B%AE"
+  },
+  "tags": [
+   "1829年描述的分類群",
+   "毛霉目",
+   "毛霉门"
+  ],
+  "body": [
+   "毛霉目（学名：Mucorales），是毛霉门下的一个目。",
+   "== 下级分类 ==",
+   "本目包括以下科：",
+   "巴克斯霉科 Backusellaceae K. Voigt & P.M. Kirk 2012",
+   "巴克斯霉属 Backusella Hesseltine & Ellis",
+   "笄霉菌科 Choanephoraceae J. Schröt. 1897，笄霉科"
+  ],
+  "faq": [
+   {
+    "q": "毛霉目是什么？",
+    "a": "毛霉目（学名：Mucorales），是毛霉门下的一个目。（本条依据中文维基百科「毛霉目」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "毛霉目有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 下级分类 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AF%9B%E9%9C%89%E7%9B%AE"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-558b7ddaf1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-558b7ddaf1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%AF%9B%E9%9C%89%E7%9B%AE"
+ }
+}

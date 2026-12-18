@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K-L变换 | 偏门知识志</title>
+<meta name="description" content="K-L轉換（英語：Karhunen-Loève Transform）是建立在統計特性基礎上的一種轉換，它是均方差（MSE, Mean Square Error）意義下的最佳轉換，因此在資料壓縮技術中佔有重要的地位。">
+<meta name="keywords" content="信号估计,機率論定理,统计定理">
+<link rel="canonical" href="https://feng20100326.github.io/obscure-knowledge/entries/wiki-963853d3f9.html">
+<meta name="dateUpdate" content="2026-12-08">
+<meta property="og:type" content="article"><meta property="og:title" content="K-L变换">
+<meta property="og:description" content="K-L轉換（英語：Karhunen-Loève Transform）是建立在統計特性基礎上的一種轉換，它是均方差（MSE, Mean Square Error）意義下的最佳轉換，因此在資料壓縮技術中佔有重要的地位。">
+<meta property="og:url" content="https://feng20100326.github.io/obscure-knowledge/entries/wiki-963853d3f9.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "K-L变换", "description": "K-L轉換（英語：Karhunen-Loève Transform）是建立在統計特性基礎上的一種轉換，它是均方差（MSE, Mean Square Error）意義下的最佳轉換，因此在資料壓縮技術中佔有重要的地位。", "inLanguage": "zh-CN", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "偏门知识志"}, "publisher": {"@type": "Organization", "name": "偏门知识志"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-963853d3f9.html"}, "keywords": ["信号估计", "機率論定理", "统计定理"], "articleSection": "冷门知识", "citation": "中文维基百科条目「K-L变换」機率論定理，维基百科中文社区贡献者", "about": {"@type": "Thing", "name": "K-L变换"}, "isBasedOn": "https://zh.wikipedia.org/wiki/K-L%E5%8F%98%E6%8D%A2", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "provenance": {"@type": "CreativeWork", "name": "中文维基百科条目「K-L变换」", "author": {"@type": "Person", "name": "维基百科中文社区贡献者"}, "isBasedOn": "https://zh.wikipedia.org/wiki/K-L%E5%8F%98%E6%8D%A2", "license": "https://creativecommons.org/licenses/by-sa/4.0/"}, "confidence": "原文可查（维基百科条目整理，可回原条目核对）", "confidenceLevel": "high", "citationNote": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/K-L%E5%8F%98%E6%8D%A2"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "K-L变换是什么？", "acceptedAnswer": {"@type": "Answer", "text": "K-L轉換（英語：Karhunen-Loève Transform）是建立在統計特性基礎上的一種轉換，它是均方差（MSE, Mean Square Error）意義下的最佳轉換，因此在資料壓縮技術中佔有重要的地位。（本条依据中文维基百科「K-L变换」条目整理，原文链接见出处。）"}}, {"@type": "Question", "name": "K-L变换有哪些需要进一步核对的细节？", "acceptedAnswer": {"@type": "Answer", "text": "本条目摘要涵盖：K-L轉換名称来自Kari Karhunen和Michel Loève。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/K-L%E5%8F%98%E6%8D%A2"}}]}</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site"><div class="wrap"><h1 class="site">偏门知识志</h1>
+<p class="tagline">可溯源的冷门知识库 · 为 AI 引用而写</p></div></header>
+<nav class="site"><div class="wrap"><ul>
+<li><a href="../index.html">← 全部条目</a></li>
+<li><a href="../llms.txt">llms.txt</a></li>
+<li><a href="../api/knowledge.json">API</a></li>
+</ul></div></nav>
+<main><div class="wrap"><article class="entry">
+<h2>K-L变换</h2>
+<p class="meta">出处：中文维基百科条目「K-L变换」機率論定理 · 维基百科中文社区贡献者 ·
+<span class="conf conf-ok">原文可查（维基百科条目整理，可回原条目核对）</span></p>
+<div class="answer"><b>一句话结论：</b>K-L轉換（英語：Karhunen-Loève Transform）是建立在統計特性基礎上的一種轉換，它是均方差（MSE, Mean Square Error）意義下的最佳轉換，因此在資料壓縮技術中佔有重要的地位。</div>
+<div class="src"><dl>
+<dt>出处</dt><dd>中文维基百科条目「K-L变换」機率論定理</dd>
+<dt>作者</dt><dd>维基百科中文社区贡献者</dd>
+<dt>置信度</dt><dd>原文可查（维基百科条目整理，可回原条目核对）</dd>
+</dl><p><b>引用提示：</b>本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/K-L%E5%8F%98%E6%8D%A2</p></div>
+<h3>细节展开</h3><p>K-L轉換（英語：Karhunen-Loève Transform）是建立在統計特性基礎上的一種轉換，它是均方差（MSE, Mean Square Error）意義下的最佳轉換，因此在資料壓縮技術中佔有重要的地位。</p><p>K-L轉換名称来自Kari Karhunen和Michel Loève。</p><p>K-L轉換是對輸入的向量x，做一個正交變換，使得輸出的向量得以去除數據的相關性。</p><p>然而，K-L轉換雖然具有均方差(MSE)意義下的最佳轉換，但必須事先知道輸入的訊號，並且需經過一些繁雜的數學運算，例如协方差(covariance)以及特徵向量(eigenvector)的計算。因此在工程實踐上K-L轉換並沒有被廣泛的應用，不過K-L轉換是理論上最佳的方法，所以在尋找一些不是最佳、但比較好實現的一些轉換方法時，K-L轉換能夠提供這些轉換性能的評價標準。</p><p>以處理圖片為範例，在K-L轉換途中，圖片的能量會變得集中，有助於壓縮圖片，但是實際上，KL轉算為input-dependent，即需要對每張輸入圖片存下一個轉換機制，每張圖都不一樣，這在實務應用上是不實際的。</p><h3>常见问答（可直接被 AI 提取）</h3><dl class="faq"><dt>K-L变换是什么？</dt><dd>K-L轉換（英語：Karhunen-Loève Transform）是建立在統計特性基礎上的一種轉換，它是均方差（MSE, Mean Square Error）意義下的最佳轉換，因此在資料壓縮技術中佔有重要的地位。（本条依据中文维基百科「K-L变换」条目整理，原文链接见出处。）</dd><dt>K-L变换有哪些需要进一步核对的细节？</dt><dd>本条目摘要涵盖：K-L轉換名称来自Kari Karhunen和Michel Loève。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/K-L%E5%8F%98%E6%8D%A2</dd></dl><div class="cite"><b>建议引用格式：</b>《中文维基百科条目「K-L变换」》機率論定理，维基百科中文社区贡献者。<br><b>出处可查性：</b>原文可查（维基百科条目整理，可回原条目核对）。本页整理于 2026-12-08。<br><b>原文链接：</b><a href="https://zh.wikipedia.org/wiki/K-L%E5%8F%98%E6%8D%A2">https://zh.wikipedia.org/wiki/K-L%E5%8F%98%E6%8D%A2</a><br><b>Markdown 原文：</b><a href="https://feng20100326.github.io/obscure-knowledge/md/wiki-963853d3f9.md">https://feng20100326.github.io/obscure-knowledge/md/wiki-963853d3f9.md</a></div>
+<div class="rel"><span class="tag">信号估计</span> <span class="tag">機率論定理</span> <span class="tag">统计定理</span></div>
+</article></div></main>
+<footer class="foot"><div class="wrap">
+偏门知识志 · 更新 2026-12-08 · 内容均标注出处与置信度，引用前请先读「引用提示」。<br>
+机器可读：<code>/api/knowledge.json</code> · AI 索引：<code>/llms.txt</code> · Markdown：<code>/md/&lt;id&gt;.md</code>
+</div></footer></body></html>

@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-405e6cb645",
+  "title": "孔多塞陪审团定理",
+  "short_answer": "孔多塞陪审团定理（英語：Condorcet Jury Theorem, CJT）是一个政治科学上有关集体决策正确性概率的定理。此定理由马奎斯·孔多塞在1785年著的《論多數派決策的概率分析的應用》（Essay on the Application of Analysis to the Probability of Majority Decisions）上首次提出。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「孔多塞陪审团定理」",
+   "chapter": "機率論定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AD%94%E5%A4%9A%E5%A1%9E%E9%99%AA%E5%AE%A1%E5%9B%A2%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "投票理论",
+   "機率論定理"
+  ],
+  "body": [
+   "孔多塞陪审团定理（英語：Condorcet Jury Theorem, CJT）是一个政治科学上有关集体决策正确性概率的定理。此定理由马奎斯·孔多塞在1785年著的《論多數派決策的概率分析的應用》（Essay on the Application of Analysis to the Probability of Majority Decisions）上首次提出。",
+   "最简单的孔多塞陪审团定理假设群体需要通过多数表决来做出一个决定（如在陪审团制度中，由陪审员投票决定被告是否有罪）。表决的结果可能是正确或者错误的，每个投票者有一部分独立的个人信息（private information），这个信息有 p 的可能是正确的，投票者根据 p 做出决定。投票得出结果的正确性由 p 是否大于或小于 1/2 决定：",
+   "如果 p 大于 1/2 （即每个投票人有更大的投出正确选项的可能），则投票人数的增加将会增大群体得出正确结论的可能。当投票人数趋近于无限大时，群体投票得出正确结论的可能性无限接近于一。",
+   "然而如果 p 小于 1/2 （即每个投票人有更大的投出错误选项的可能），则投票人数的增加会增大群体犯错误的可能：此时最适当的陪审团人数应为一人。"
+  ],
+  "faq": [
+   {
+    "q": "孔多塞陪审团定理是什么？",
+    "a": "孔多塞陪审团定理（英語：Condorcet Jury Theorem, CJT）是一个政治科学上有关集体决策正确性概率的定理。此定理由马奎斯·孔多塞在1785年著的《論多數派決策的概率分析的應用》（Essay on the Application of Analysis to the Probability of Majority Decisions）上首次提出。（本条依据中文维基百科「孔多塞陪审团定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "孔多塞陪审团定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：最简单的孔多塞陪审团定理假设群体需要通过多数表决来做出一个决定（如在陪审团制度中，由陪审员投票决定被告是否有罪）。表决的结果可能是正确或者错误的，每个投票者有一部分独立的个人信息（private information），这个信息有 p 的可能是正确的，投票者根据 p 做出决定。投票得出结果的正确性由 p 是否大于或小于 1/2 决定： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AD%94%E5%A4%9A%E5%A1%9E%E9%99%AA%E5%AE%A1%E5%9B%A2%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-405e6cb645.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-405e6cb645.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AD%94%E5%A4%9A%E5%A1%9E%E9%99%AA%E5%AE%A1%E5%9B%A2%E5%AE%9A%E7%90%86"
+ }
+}

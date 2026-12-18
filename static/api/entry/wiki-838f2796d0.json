@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-838f2796d0",
+  "title": "四孢蘑菇",
+  "short_answer": "四孢蘑菇（学名：Agaricus campestris）又稱為野蘑菇，是一種可食菌類，分布於全世界，與俗稱洋菇的雙孢蘑菇（Agaricus bisporus）為近缘種。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「四孢蘑菇」",
+   "chapter": "真菌類小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%AD%A2%E8%98%91%E8%8F%87"
+  },
+  "tags": [
+   "1753年描述的真菌",
+   "亞洲真菌",
+   "伞菌属",
+   "北美洲真菌",
+   "新西兰真菌",
+   "欧洲真菌",
+   "真菌類小作品"
+  ],
+  "body": [
+   "四孢蘑菇（学名：Agaricus campestris）又稱為野蘑菇，是一種可食菌類，分布於全世界，與俗稱洋菇的雙孢蘑菇（Agaricus bisporus）為近缘種。",
+   "== 特徵 ==",
+   "菌傘為白色，直徑約5~10公分。菌褶一開始為粉紅色，後來會逐漸變為紅褐色，最後成熟時則變為暗褐色。",
+   "通常可在夏季雨後的田野或草地發現，被廣泛的採集和食用。需要注意的是，本种與另一種有毒的近缘物种黃斑蘑菇（Agaricus xanthodermus）相似；沒有經驗的採集者不被建議採集此種菇類。",
+   "== 参考文献 =="
+  ],
+  "faq": [
+   {
+    "q": "四孢蘑菇是什么？",
+    "a": "四孢蘑菇（学名：Agaricus campestris）又稱為野蘑菇，是一種可食菌類，分布於全世界，與俗稱洋菇的雙孢蘑菇（Agaricus bisporus）為近缘種。（本条依据中文维基百科「四孢蘑菇」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "四孢蘑菇有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 特徵 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%AD%A2%E8%98%91%E8%8F%87"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-838f2796d0.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-838f2796d0.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E5%AD%A2%E8%98%91%E8%8F%87"
+ }
+}

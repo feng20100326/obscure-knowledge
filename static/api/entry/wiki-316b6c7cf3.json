@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-316b6c7cf3",
+  "title": "ER随机图",
+  "short_answer": "在图论中，ER随机图（Erdős–Rényi random graph）是一种网络，以概率p连接N个节点中的每一对节点。ER随机图以埃尔德什·帕尔和阿尔弗雷德·雷尼（Alfréd Rényi）的名字命名。他们在1959年发明了这种模型。同年，Edward Gilbert独立提出了另外一个模型。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「ER随机图」",
+   "chapter": "随机矩阵",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/ER%E9%9A%8F%E6%9C%BA%E5%9B%BE"
+  },
+  "tags": [
+   "随机矩阵",
+   "隨機圖"
+  ],
+  "body": [
+   "在图论中，ER随机图（Erdős–Rényi random graph）是一种网络，以概率p连接N个节点中的每一对节点。ER随机图以埃尔德什·帕尔和阿尔弗雷德·雷尼（Alfréd Rényi）的名字命名。他们在1959年发明了这种模型。同年，Edward Gilbert独立提出了另外一个模型。",
+   "在Erdős-Rényi模型中，在顶点集数目相同时，具有固定边数的所有图均具有同等的概率出现。在吉尔伯特（Gilbert）引入的模型中，每个边都有固定的出现概率，并且独立于其他边的概率。这些模型可用于概率方法中，以证明满足各种属性的图的存在，或者对几乎所有图具有属性的含义提供严格的定义。"
+  ],
+  "faq": [
+   {
+    "q": "ER随机图是什么？",
+    "a": "在图论中，ER随机图（Erdős–Rényi random graph）是一种网络，以概率p连接N个节点中的每一对节点。ER随机图以埃尔德什·帕尔和阿尔弗雷德·雷尼（Alfréd Rényi）的名字命名。他们在1959年发明了这种模型。同年，Edward Gilbert独立提出了另外一个模型。（本条依据中文维基百科「ER随机图」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "ER随机图有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：在Erdős-Rényi模型中，在顶点集数目相同时，具有固定边数的所有图均具有同等的概率出现。在吉尔伯特（Gilbert）引入的模型中，每个边都有固定的出现概率，并且独立于其他边的概率。这些模型可用于概率方法中，以证明满足各种属性的图的存在，或者对几乎所有图具有属性的含义提供严格的定义。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/ER%E9%9A%8F%E6%9C%BA%E5%9B%BE"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-316b6c7cf3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-316b6c7cf3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/ER%E9%9A%8F%E6%9C%BA%E5%9B%BE"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-26594af454",
+  "title": "东方白鹳",
+  "short_answer": "东方白鹳（学名：Ciconia boyciana）是一种大型涉禽，属于鹳科鹳属。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「东方白鹳」",
+   "chapter": "候鸟",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%99%BD%E9%B9%B3"
+  },
+  "tags": [
+   "1873年描述的鸟类",
+   "IUCN紅色名錄瀕危物種",
+   "中国国家一级保护动物",
+   "中國鳥類",
+   "候鸟",
+   "台灣鳥類"
+  ],
+  "body": [
+   "东方白鹳（学名：Ciconia boyciana）是一种大型涉禽，属于鹳科鹳属。",
+   "== 分類 ==",
+   "這個物種由羅伯特·斯文豪於1873年物種描述。它與歐洲白鸛（C. ciconia）關係密切，外觀相似，過去常被認為是白鸛的一個亞種。",
+   "== 命名 ==",
+   "1873年英国驻上海总领事馆工作的博伊斯（R.H.Boyce）把来自日本横滨的一对东方白鹳送给了郇和。郇和认为这是一个新种，为纪念博伊斯，将它命名为boyciana，英文名为“Boyce's Stork”。此后东方白鹳被视为白鹳（也叫欧洲白鹳，Ciconia ciconia）的亚种，直到1960年代后，通过对东方白鹳生态、行为等方面的研究，认为这是两个不同的物种，1980年代后，这种分类观点被普遍接受。",
+   "== 描述 =="
+  ],
+  "faq": [
+   {
+    "q": "东方白鹳是什么？",
+    "a": "东方白鹳（学名：Ciconia boyciana）是一种大型涉禽，属于鹳科鹳属。（本条依据中文维基百科「东方白鹳」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "东方白鹳有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 分類 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%99%BD%E9%B9%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-26594af454.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-26594af454.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E6%96%B9%E7%99%BD%E9%B9%B3"
+ }
+}
