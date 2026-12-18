@@ -1,4 +1,4 @@
-﻿# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 """部署守护：推 main 后确认 GitHub Pages 部署成功且线上数据已更新；失败则重跑工作流并重试。
 用法：python tools/deploy_guard.py [期望线上条目数]
 """
@@ -92,10 +92,12 @@ def main():
             if st == 'completed' and concl == 'success' and ok_live:
                 print('DEPLOY_OK', json.dumps({'run': run['id'], 'total': lt}, ensure_ascii=False))
                 return 0
-            # **failure 和 cancelled 都要触发重跑**（12-15 实测）：
+            # **failure / cancelled / startup_failure 都要触发重跑**（12-15、12-19 实测）：
             # run 49551073604 是 completed/cancelled，守护只判 failure → 没重跑 → 部署超时。
-            # GitHub Pages 的 workflow_run 被 cancelled 通常是 concurrency 组冲突或并发上限。
-            if st == 'completed' and concl in ('failure', 'cancelled') and rerun_count < MAX_RERUN:
+            # run 50388601935 是 completed/startup_failure（workflow 在启动阶段就挂了，
+            # 通常是 runner 分配/计费问题，不是代码问题）→ 同样必须重跑。
+            # GitHub Pages 的 workflow_run 被取消通常是 concurrency 组冲突或并发上限。
+            if st == 'completed' and concl in ('failure', 'cancelled', 'startup_failure') and rerun_count < MAX_RERUN:
                 print(f'  → 部署 {concl}，触发重跑')
                 gh('POST', f'/repos/{REPO}/actions/runs/{run["id"]}/rerun')
                 rerun_count += 1
