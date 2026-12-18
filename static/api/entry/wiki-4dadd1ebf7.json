@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4dadd1ebf7",
+  "title": "薏苡",
+  "short_answer": "薏苡（学名：Coix lacryma-jobi），别名𧆐、𦼮、草黍子、六谷子、菩提珠、草珠子、薏米、薏仁米、薏仁、沟子米。属禾本科薏苡属。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「薏苡」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%96%8F%E8%8B%A1"
+  },
+  "tags": [
+   "中药",
+   "卡尔·林奈命名的生物分类",
+   "薏苡",
+   "薏苡属"
+  ],
+  "body": [
+   "薏苡（学名：Coix lacryma-jobi），别名𧆐、𦼮、草黍子、六谷子、菩提珠、草珠子、薏米、薏仁米、薏仁、沟子米。属禾本科薏苡属。",
+   "== 形态 ==",
+   "原產於熱帶亞洲，一年生草本。茎直立丛生，多分枝，基部节上生根；扁平细长披针形叶片互生，质地硬，先端尖，基部成鞘状，无毛，叶缘粗糙；夏秋间开花，为总状花序腋生；成熟时为暗紫色穎果。",
+   "== 分布 ==",
+   "印度、泰國、柬埔寨及越南，中國大陸分布较广，日本亦产。台灣於台中大雅、彰化、嘉義有零星栽培，惟九成消費量仍由泰國進口。",
+   "== 用途 =="
+  ],
+  "faq": [
+   {
+    "q": "薏苡是什么？",
+    "a": "薏苡（学名：Coix lacryma-jobi），别名𧆐、𦼮、草黍子、六谷子、菩提珠、草珠子、薏米、薏仁米、薏仁、沟子米。属禾本科薏苡属。（本条依据中文维基百科「薏苡」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "薏苡有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 形态 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%96%8F%E8%8B%A1"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4dadd1ebf7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4dadd1ebf7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%96%8F%E8%8B%A1"
+ }
+}

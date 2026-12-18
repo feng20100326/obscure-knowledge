@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-19f1da3538",
+  "title": "侧翼 (建筑)",
+  "short_answer": "侧翼，又称翼楼，是主楼的附属部分。各个侧翼可以直接与主楼相邻，也可以单独建造，然后通过列柱或凉棚等连接结构与主楼相连。新建筑可以始建时就包含侧翼，也可以在之后的扩建或改建中加入侧翼。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「侧翼 (建筑)」",
+   "chapter": "建築構件",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BE%A7%E7%BF%BC_(%E5%BB%BA%E7%AD%91)"
+  },
+  "tags": [
+   "建築構件"
+  ],
+  "body": [
+   "侧翼，又称翼楼，是主楼的附属部分。各个侧翼可以直接与主楼相邻，也可以单独建造，然后通过列柱或凉棚等连接结构与主楼相连。新建筑可以始建时就包含侧翼，也可以在之后的扩建或改建中加入侧翼。",
+   "== 参考文献 ==",
+   "== 书目 ==",
+   "Pevsner, Honour, Fleming: Lexikon der Weltarchitektur, 2nd edn., 1987, Prestel-Verlag, ISBN 3-7913-0652-9."
+  ],
+  "faq": [
+   {
+    "q": "侧翼 (建筑)是什么？",
+    "a": "侧翼，又称翼楼，是主楼的附属部分。各个侧翼可以直接与主楼相邻，也可以单独建造，然后通过列柱或凉棚等连接结构与主楼相连。新建筑可以始建时就包含侧翼，也可以在之后的扩建或改建中加入侧翼。（本条依据中文维基百科「侧翼 (建筑)」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "侧翼 (建筑)有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参考文献 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BE%A7%E7%BF%BC_(%E5%BB%BA%E7%AD%91)"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-19f1da3538.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-19f1da3538.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BE%A7%E7%BF%BC_(%E5%BB%BA%E7%AD%91)"
+ }
+}

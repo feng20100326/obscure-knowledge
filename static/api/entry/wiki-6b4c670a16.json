@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6b4c670a16",
+  "title": "火焰茸",
+  "short_answer": "火焰茸 (學名 Trichoderma cornu-damae，舊分類為 Podostroma cornu-damae)，又稱「鹿角肉座殼菌」，在中國亦稱「叢生肉棒菌」。為肉座菌目肉座菌科木黴菌屬的腐生性子囊菌真菌，是目前已知毒性最強的毒蕈。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「火焰茸」",
+   "chapter": "毒蕈",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%81%AB%E7%84%B0%E8%8C%B8"
+  },
+  "tags": [
+   "毒蕈",
+   "肉座菌科",
+   "肉棒菌屬"
+  ],
+  "body": [
+   "火焰茸 (學名 Trichoderma cornu-damae，舊分類為 Podostroma cornu-damae)，又稱「鹿角肉座殼菌」，在中國亦稱「叢生肉棒菌」。為肉座菌目肉座菌科木黴菌屬的腐生性子囊菌真菌，是目前已知毒性最強的毒蕈。",
+   "== 特徵 ==",
+   "在日本、中國、澳洲、爪哇都有發現，在中美洲的哥斯大黎加也有發現亞種。梅雨季節開始到夏季秋季之間，在山毛櫸林地內單生至群生。子實體紅色、內部白色，外型像是棒狀、手指狀、火焰放射狀，因而以「火焰」稱之。外表看起來像是辣椒，成熟時會散播黃褐色的孢子粉。",
+   "由於一般人對於其顏色與外型具有警戒，不會特地摘取食用；但有多起中毒案例是將其誤認為可食用的紅珊瑚菌 (Clavulinopsis miyabeana)、冬蟲夏草而引起。紅珊瑚菌為細棒狀、肉質柔軟無味；火焰茸為肉質堅硬、內部白色、味苦。",
+   "日本近年在北陸地區、關西地區郊山大量出現；推測是因災害長小蠹 (Platypus quercivorus) 繁殖數量大增使樹木大量枯萎，因而產生適合火焰茸生長的環境。",
+   "== 毒性 =="
+  ],
+  "faq": [
+   {
+    "q": "火焰茸是什么？",
+    "a": "火焰茸 (學名 Trichoderma cornu-damae，舊分類為 Podostroma cornu-damae)，又稱「鹿角肉座殼菌」，在中國亦稱「叢生肉棒菌」。為肉座菌目肉座菌科木黴菌屬的腐生性子囊菌真菌，是目前已知毒性最強的毒蕈。（本条依据中文维基百科「火焰茸」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "火焰茸有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 特徵 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%81%AB%E7%84%B0%E8%8C%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b4c670a16.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6b4c670a16.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%81%AB%E7%84%B0%E8%8C%B8"
+ }
+}

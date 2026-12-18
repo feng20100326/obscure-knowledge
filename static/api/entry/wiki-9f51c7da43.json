@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9f51c7da43",
+  "title": "Emporis地產資料庫",
+  "short_answer": "Emporis地產資料庫，簡稱Emporis，是一個互聯網上的房地產資料庫，其內容包括全球主要城市的建築項目及街道的超連結資料，如建築物英文名稱、樓高、建築落成年份、地產發展商及建築師名字等，附帶圖片。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Emporis地產資料庫」",
+   "chapter": "建筑业",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Emporis%E5%9C%B0%E7%94%A2%E8%B3%87%E6%96%99%E5%BA%AB"
+  },
+  "tags": [
+   "建筑业",
+   "德國網站",
+   "漢堡公司",
+   "網路搜尋引擎"
+  ],
+  "body": [
+   "Emporis地產資料庫，簡稱Emporis，是一個互聯網上的房地產資料庫，其內容包括全球主要城市的建築項目及街道的超連結資料，如建築物英文名稱、樓高、建築落成年份、地產發展商及建築師名字等，附帶圖片。",
+   "== 安波利斯摩天大楼奖 ==",
+   "2000年由公司创建的一个建筑奖项，旨在奖励在该年完工的高度100米以上的摩天大楼建筑。",
+   "== 外部參考 ==",
+   "官方网站（页面存档备份，存于互联网档案馆）"
+  ],
+  "faq": [
+   {
+    "q": "Emporis地產資料庫是什么？",
+    "a": "Emporis地產資料庫，簡稱Emporis，是一個互聯網上的房地產資料庫，其內容包括全球主要城市的建築項目及街道的超連結資料，如建築物英文名稱、樓高、建築落成年份、地產發展商及建築師名字等，附帶圖片。（本条依据中文维基百科「Emporis地產資料庫」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Emporis地產資料庫有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 安波利斯摩天大楼奖 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Emporis%E5%9C%B0%E7%94%A2%E8%B3%87%E6%96%99%E5%BA%AB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f51c7da43.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9f51c7da43.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Emporis%E5%9C%B0%E7%94%A2%E8%B3%87%E6%96%99%E5%BA%AB"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-14f31cf467",
+  "title": "布魯氏菌病",
+  "short_answer": "布魯氏菌病（brucellosis）又称布氏桿菌病、布氏菌病，早期以症狀称地中海弛張熱（Mediterranean remittent fever）、馬耳他熱（Malta fever）、波狀熱（undulant fever），是一種人畜共通傳染病，由布魯氏菌引致，疾病特点为长期波动幅度大的发热、多汗、关节痛及肝脾肿大等。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「布魯氏菌病」",
+   "chapter": "職業病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B8%83%E9%AD%AF%E6%B0%8F%E8%8F%8C%E7%97%85"
+  },
+  "tags": [
+   "动物细菌性疾病",
+   "職業病"
+  ],
+  "body": [
+   "布魯氏菌病（brucellosis）又称布氏桿菌病、布氏菌病，早期以症狀称地中海弛張熱（Mediterranean remittent fever）、馬耳他熱（Malta fever）、波狀熱（undulant fever），是一種人畜共通傳染病，由布魯氏菌引致，疾病特点为长期波动幅度大的发热、多汗、关节痛及肝脾肿大等。",
+   "== 宿主 ==",
+   "這種細菌可寄宿綿羊、山羊、豬和牛等動物，在自然生態環境中適應力較強。患者通常透過接觸受感染動物的分泌物，或進食受污染的肉類或奶品而受感染，而在牧場或屠房等地方工作的人士，受感染風險會較高。人與人接觸的傳播較罕見。其病徵與流行性感冒相似。馬有被牛傳染的可能性，貓在實驗室裡證實了可以受到感染，但沒有病徵。",
+   "== 症狀 ==",
+   "布魯氏菌入侵人體後，會使人體體溫上升至40℃以上，並引現發燒、流汗、頭痛、流鼻水、咳嗽等流行性感冒呼吸道感染等症狀 ，或伴隨肌肉酸痛、疲勞、食慾不振和身體抽搐。",
+   "而依嚴重程度可能造成心血管系統、運動神經系統、生殖系統、腦神經系統等病變。定期對家畜做檢疫，做好家畜飼養地消毒可一定程度上預防此病。"
+  ],
+  "faq": [
+   {
+    "q": "布魯氏菌病是什么？",
+    "a": "布魯氏菌病（brucellosis）又称布氏桿菌病、布氏菌病，早期以症狀称地中海弛張熱（Mediterranean remittent fever）、馬耳他熱（Malta fever）、波狀熱（undulant fever），是一種人畜共通傳染病，由布魯氏菌引致，疾病特点为长期波动幅度大的发热、多汗、关节痛及肝脾肿大等。（本条依据中文维基百科「布魯氏菌病」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "布魯氏菌病有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 宿主 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B8%83%E9%AD%AF%E6%B0%8F%E8%8F%8C%E7%97%85"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-14f31cf467.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-14f31cf467.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E9%AD%AF%E6%B0%8F%E8%8F%8C%E7%97%85"
+ }
+}

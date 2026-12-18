@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b49464e3c5",
+  "title": "磷顎症",
+  "short_answer": "磷顎症（英語：Phossy jaw），正式名稱為磷性顎骨壞死（英語：phosphorus necrosis of the jaw），是一種發生在接觸白磷（亦稱「黃磷」）且缺乏適當防護工人的職業病。此疾病最常見於19世紀與20世紀初的火柴製造業工人。白磷蒸氣會破壞顎骨組織。現代職業衛生措施已消除此疾病發生的工作環境。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「磷顎症」",
+   "chapter": "職業病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A3%B7%E9%A1%8E%E7%97%87"
+  },
+  "tags": [
+   "磷",
+   "職業病"
+  ],
+  "body": [
+   "磷顎症（英語：Phossy jaw），正式名稱為磷性顎骨壞死（英語：phosphorus necrosis of the jaw），是一種發生在接觸白磷（亦稱「黃磷」）且缺乏適當防護工人的職業病。此疾病最常見於19世紀與20世紀初的火柴製造業工人。白磷蒸氣會破壞顎骨組織。現代職業衛生措施已消除此疾病發生的工作環境。",
+   "== 參見 ==",
+   "職業傷害",
+   "顎骨壞死",
+   "镭毒颌炎",
+   "鐳女郎"
+  ],
+  "faq": [
+   {
+    "q": "磷顎症是什么？",
+    "a": "磷顎症（英語：Phossy jaw），正式名稱為磷性顎骨壞死（英語：phosphorus necrosis of the jaw），是一種發生在接觸白磷（亦稱「黃磷」）且缺乏適當防護工人的職業病。此疾病最常見於19世紀與20世紀初的火柴製造業工人。白磷蒸氣會破壞顎骨組織。現代職業衛生措施已消除此疾病發生的工作環境。（本条依据中文维基百科「磷顎症」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "磷顎症有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 參見 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A3%B7%E9%A1%8E%E7%97%87"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b49464e3c5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b49464e3c5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A3%B7%E9%A1%8E%E7%97%87"
+ }
+}

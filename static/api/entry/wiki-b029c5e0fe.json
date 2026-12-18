@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b029c5e0fe",
+  "title": "簇生黄韧伞",
+  "short_answer": "簇生黄韧伞（学名：Hypholoma fasciculare）是一种常见的林地蘑菇，属球盖菇科韧伞属。这种真菌往往成簇生长在树桩、死根或阔叶树腐烂的树干上。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「簇生黄韧伞」",
+   "chapter": "毒蕈",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B0%87%E7%94%9F%E9%BB%84%E9%9F%A7%E4%BC%9E"
+  },
+  "tags": [
+   "毒蕈",
+   "韧伞属"
+  ],
+  "body": [
+   "簇生黄韧伞（学名：Hypholoma fasciculare）是一种常见的林地蘑菇，属球盖菇科韧伞属。这种真菌往往成簇生长在树桩、死根或阔叶树腐烂的树干上。",
+   "其外觀和野生的金針菇類似，但这种蘑菇是苦的且有毒，食用后可引起呕吐，腹泻和痉挛。主要有毒成分已被命名fasciculol E和fasciculol F。",
+   "== 分类与命名 ==",
+   "其种加词来自拉丁语fascicularis，意为簇生，指这种蘑菇喜好成簇生长。其名称在日语为“苦栗茸”。",
+   "== 描述 ==",
+   "簇生黄韧伞的半球形菌盖直径可以达到6厘米。它表面平滑，主要为硫磺色，中心为橙褐色，边缘发白。菌褶最初为黄色，随着孢子的成熟，慢慢变为颜色鲜明的暗绿色。它有一个紫褐色孢印。菌柄高度可达10厘米，直径1厘米，为浅黄色，根部为橙棕色。味道非常苦，煮熟后不苦，但仍然有毒。"
+  ],
+  "faq": [
+   {
+    "q": "簇生黄韧伞是什么？",
+    "a": "簇生黄韧伞（学名：Hypholoma fasciculare）是一种常见的林地蘑菇，属球盖菇科韧伞属。这种真菌往往成簇生长在树桩、死根或阔叶树腐烂的树干上。（本条依据中文维基百科「簇生黄韧伞」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "簇生黄韧伞有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：其外觀和野生的金針菇類似，但这种蘑菇是苦的且有毒，食用后可引起呕吐，腹泻和痉挛。主要有毒成分已被命名fasciculol E和fasciculol F。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B0%87%E7%94%9F%E9%BB%84%E9%9F%A7%E4%BC%9E"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b029c5e0fe.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b029c5e0fe.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%B0%87%E7%94%9F%E9%BB%84%E9%9F%A7%E4%BC%9E"
+ }
+}

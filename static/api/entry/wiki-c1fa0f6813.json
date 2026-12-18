@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c1fa0f6813",
+  "title": "認知缺陷",
+  "short_answer": "认知缺陷（英語：cognitive deficit）是一个包容性术语，用于描述人們在认知过程中出現任何障碍的特徵，有别于认知障碍疾患（cognitive disorder）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「認知缺陷」",
+   "chapter": "疾病小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%AA%8D%E7%9F%A5%E7%BC%BA%E9%99%B7"
+  },
+  "tags": [
+   "儿科",
+   "发育障碍",
+   "神经认知障碍",
+   "认知",
+   "疾病小作品"
+  ],
+  "body": [
+   "认知缺陷（英語：cognitive deficit）是一个包容性术语，用于描述人們在认知过程中出現任何障碍的特徵，有别于认知障碍疾患（cognitive disorder）。",
+   "其范围广泛，涵盖了：",
+   "整体智力缺陷（如智能障礙）",
+   "某部分認知能力出現問題（如失讀症等學習障礙）",
+   "神经心理缺陷（如注意力、工作记忆或管控功能障礙）",
+   "药物（如酒精、糖皮质激素和苯二氮䓬类药物 引起的认知和记忆障碍）"
+  ],
+  "faq": [
+   {
+    "q": "認知缺陷是什么？",
+    "a": "认知缺陷（英語：cognitive deficit）是一个包容性术语，用于描述人們在认知过程中出現任何障碍的特徵，有别于认知障碍疾患（cognitive disorder）。（本条依据中文维基百科「認知缺陷」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "認知缺陷有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：其范围广泛，涵盖了： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%AA%8D%E7%9F%A5%E7%BC%BA%E9%99%B7"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1fa0f6813.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c1fa0f6813.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%AA%8D%E7%9F%A5%E7%BC%BA%E9%99%B7"
+ }
+}

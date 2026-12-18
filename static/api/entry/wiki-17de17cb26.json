@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-17de17cb26",
+  "title": "多序岩黄芪",
+  "short_answer": "多序岩黄芪（学名：Hedysarum polybotrys）是一种豆科植物。其干燥根为中药红芪，有增强免疫、抗肿瘤、抗衰老、抗炎等功效。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「多序岩黄芪」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%BA%8F%E5%B2%A9%E9%BB%84%E8%8A%AA"
+  },
+  "tags": [
+   "中药",
+   "岩黄蓍属"
+  ],
+  "body": [
+   "多序岩黄芪（学名：Hedysarum polybotrys）是一种豆科植物。其干燥根为中药红芪，有增强免疫、抗肿瘤、抗衰老、抗炎等功效。",
+   "== 参考文献 ==",
+   "== 外部連結 ==",
+   "紅芪 中藥材圖像數據庫  (香港浸會大學中醫藥學院) （中文）（英文）",
+   "紅芪 Hong Qi （页面存档备份，存于互联网档案馆） 中藥標本數據庫 (香港浸會大學中醫藥學院) （繁體中文）（英文）",
+   "多序岩黃耆 （页面存档备份，存于互联网档案馆） 藥用植物圖像數據庫 (香港浸會大學中醫藥學院) （中文）（英文）"
+  ],
+  "faq": [
+   {
+    "q": "多序岩黄芪是什么？",
+    "a": "多序岩黄芪（学名：Hedysarum polybotrys）是一种豆科植物。其干燥根为中药红芪，有增强免疫、抗肿瘤、抗衰老、抗炎等功效。（本条依据中文维基百科「多序岩黄芪」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "多序岩黄芪有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参考文献 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%BA%8F%E5%B2%A9%E9%BB%84%E8%8A%AA"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-17de17cb26.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-17de17cb26.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A4%9A%E5%BA%8F%E5%B2%A9%E9%BB%84%E8%8A%AA"
+ }
+}

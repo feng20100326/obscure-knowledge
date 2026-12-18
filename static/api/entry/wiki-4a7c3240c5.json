@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-4a7c3240c5",
+  "title": "瑞士建築博物館",
+  "short_answer": "瑞士建築博物館（德語：Schweizerisches Architekturmuseum）是位於瑞士城市巴塞爾的一座博物館。博物館同時也有出版書籍並舉辦和建築相關的論壇。瑞士建築博物館位於巴塞爾美術館之內。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「瑞士建築博物館」",
+   "chapter": "建筑博物馆",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%91%9E%E5%A3%AB%E5%BB%BA%E7%AF%89%E5%8D%9A%E7%89%A9%E9%A4%A8"
+  },
+  "tags": [
+   "1984年建立的博物館",
+   "1984年瑞士建立",
+   "巴塞尔博物馆",
+   "建筑博物馆",
+   "有地图的页面"
+  ],
+  "body": [
+   "瑞士建築博物館（德語：Schweizerisches Architekturmuseum）是位於瑞士城市巴塞爾的一座博物館。博物館同時也有出版書籍並舉辦和建築相關的論壇。瑞士建築博物館位於巴塞爾美術館之內。",
+   "== 外部連結 ==",
+   "Swiss Architecture Museum website （页面存档备份，存于互联网档案馆）",
+   "Basel Museums Website （页面存档备份，存于互联网档案馆）"
+  ],
+  "faq": [
+   {
+    "q": "瑞士建築博物館是什么？",
+    "a": "瑞士建築博物館（德語：Schweizerisches Architekturmuseum）是位於瑞士城市巴塞爾的一座博物館。博物館同時也有出版書籍並舉辦和建築相關的論壇。瑞士建築博物館位於巴塞爾美術館之內。（本条依据中文维基百科「瑞士建築博物館」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "瑞士建築博物館有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 外部連結 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%91%9E%E5%A3%AB%E5%BB%BA%E7%AF%89%E5%8D%9A%E7%89%A9%E9%A4%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a7c3240c5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-4a7c3240c5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%91%9E%E5%A3%AB%E5%BB%BA%E7%AF%89%E5%8D%9A%E7%89%A9%E9%A4%A8"
+ }
+}

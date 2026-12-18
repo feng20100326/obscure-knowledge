@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d1981d52d0",
+  "title": "茶裏王",
+  "short_answer": "茶裏王（英語：Chai Li Won）是統一企業於2002年所推出的常溫茶飲料品牌，主要競爭對手為維他露食品所出品的御茶園。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「茶裏王」",
+   "chapter": "茶飲料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8C%B6%E8%A3%8F%E7%8E%8B"
+  },
+  "tags": [
+   "統一企業集團",
+   "茶飲料"
+  ],
+  "body": [
+   "茶裏王（英語：Chai Li Won）是統一企業於2002年所推出的常溫茶飲料品牌，主要競爭對手為維他露食品所出品的御茶園。",
+   "== 產品種類 ==",
+   "台式綠茶",
+   "英式紅茶",
+   "青心烏龍茶（無糖）",
+   "白毫烏龍茶"
+  ],
+  "faq": [
+   {
+    "q": "茶裏王是什么？",
+    "a": "茶裏王（英語：Chai Li Won）是統一企業於2002年所推出的常溫茶飲料品牌，主要競爭對手為維他露食品所出品的御茶園。（本条依据中文维基百科「茶裏王」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "茶裏王有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 產品種類 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8C%B6%E8%A3%8F%E7%8E%8B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d1981d52d0.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d1981d52d0.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8C%B6%E8%A3%8F%E7%8E%8B"
+ }
+}

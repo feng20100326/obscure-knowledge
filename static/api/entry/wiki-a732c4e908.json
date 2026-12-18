@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a732c4e908",
+  "title": "電子樂器",
+  "short_answer": "電子樂器（英語：Electronic musical instrument），为可以演奏出各种樂器相似聲音和音乐的电子仪器。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「電子樂器」",
+   "chapter": "电子乐器",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E6%A8%82%E5%99%A8"
+  },
+  "tags": [
+   "电子乐器"
+  ],
+  "body": [
+   "電子樂器（英語：Electronic musical instrument），为可以演奏出各种樂器相似聲音和音乐的电子仪器。",
+   "== 概述 ==",
+   "一部錄音用電腦主要的系統架構包括一台強效的電腦主機，單個或多個顯示器、多軌錄音界面、用來輸入外部樂器或人聲訊號、Midi介面、用來輸入midi數位樂器訊號、操作介面(操作對應螢幕相關功能的滑條或按鈕、監聽系統(由錄音介面輸出聲音信號至音響系統)、麥克風及各種樂器的聲音訊號輸入。",
+   "== 演奏延遲 ==",
+   "數位樂器的動作到發聲延遲可以由輸入事件至音訊輸出的時間差量得。McPherson 等人以電訊號標記輸入時刻，並偵測音訊輸出的起點，以量測多種音樂互動系統的延遲。",
+   "個別處理階段的時間可以另行量測。例如 GestureSynth 的回放在等間隔處理的條件下，以每秒 30 幀得到 100 毫秒的和弦確認時間，以每秒 15 幀得到 200 毫秒。計時從首個相符的分類結果開始，止於第四個相符結果，不計入攝影、辨識推論或音訊輸出。"
+  ],
+  "faq": [
+   {
+    "q": "電子樂器是什么？",
+    "a": "電子樂器（英語：Electronic musical instrument），为可以演奏出各种樂器相似聲音和音乐的电子仪器。（本条依据中文维基百科「電子樂器」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "電子樂器有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 概述 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E6%A8%82%E5%99%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a732c4e908.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a732c4e908.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E5%AD%90%E6%A8%82%E5%99%A8"
+ }
+}

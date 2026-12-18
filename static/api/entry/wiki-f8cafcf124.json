@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f8cafcf124",
+  "title": "黄连",
+  "short_answer": "黄连（学名：Coptis chinensis），多年生草本植物，喜冷凉、湿润之处，属毛莨科黄连属。黄连也是一种常用中药，最早在《神农本草经》中便有记载，因其根茎呈连珠状而色黄，所以称之为“黄连”。其味入口极苦，有俗语云“哑巴吃黄连，有苦说不出”，即道出了其中滋味。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「黄连」",
+   "chapter": "中药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%BB%84%E8%BF%9E"
+  },
+  "tags": [
+   "中药",
+   "黄连属"
+  ],
+  "body": [
+   "黄连（学名：Coptis chinensis），多年生草本植物，喜冷凉、湿润之处，属毛莨科黄连属。黄连也是一种常用中药，最早在《神农本草经》中便有记载，因其根茎呈连珠状而色黄，所以称之为“黄连”。其味入口极苦，有俗语云“哑巴吃黄连，有苦说不出”，即道出了其中滋味。",
+   "== 来源 ==",
+   "别名王连、支连。为毛莨科植物黄连（Coptis chinensis Franch）.、三角叶黄连（Coptis deltoidea C. Y. Cheng et Hsiao）和雲南黃連 （Coptis teeta Wall.）的干燥根茎。分别习称“味连”、“雅连”、“云连”。其他替代品种还有峨眉黄连（Coptis omeiensis　(Chen) C. Y. Cheng）、五裂黃連（Coptis quinquesecta）等。",
+   "== 生长习性 ==",
+   "黄连一般分布在1200～1800m的高山区，需要温度低、空气湿度大的自然环境。怕高温和干旱。不能经受强烈的阳光，喜弱光，因此需要遮荫。根浅，分布于5～10cm的土层，适宜表土疏松肥沃，有丰富的腐殖质，土层深厚的土壤，pH約5.5～6.5，为微酸性。",
+   "== 性状 =="
+  ],
+  "faq": [
+   {
+    "q": "黄连是什么？",
+    "a": "黄连（学名：Coptis chinensis），多年生草本植物，喜冷凉、湿润之处，属毛莨科黄连属。黄连也是一种常用中药，最早在《神农本草经》中便有记载，因其根茎呈连珠状而色黄，所以称之为“黄连”。其味入口极苦，有俗语云“哑巴吃黄连，有苦说不出”，即道出了其中滋味。（本条依据中文维基百科「黄连」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "黄连有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 来源 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%BB%84%E8%BF%9E"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8cafcf124.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f8cafcf124.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E8%BF%9E"
+ }
+}

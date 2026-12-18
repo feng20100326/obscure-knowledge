@@ -1,0 +1,39 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-03ca8374f9",
+  "title": "Keytar",
+  "short_answer": "Keytar是一種背在肩上演奏的鍵盤樂器，屬合成器的一種，又稱肩背式合成器鍵盤、背式鋼琴、键盘吉他、偍他、鍵他等，它的名稱是由鍵盤（Keyboard）的『Key』加上吉他（Guitar）的『tar』而來。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Keytar」",
+   "chapter": "鍵盤樂器",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Keytar"
+  },
+  "tags": [
+   "电子乐器",
+   "鍵盤樂器"
+  ],
+  "body": [
+   "Keytar是一種背在肩上演奏的鍵盤樂器，屬合成器的一種，又稱肩背式合成器鍵盤、背式鋼琴、键盘吉他、偍他、鍵他等，它的名稱是由鍵盤（Keyboard）的『Key』加上吉他（Guitar）的『tar』而來。",
+   "== 外部連結 ==",
+   "About keytars (ショルダーキーボード). Hatena::Keyword.   [2015-07-17]. （原始内容存档于2019-10-18） （日语）."
+  ],
+  "faq": [
+   {
+    "q": "Keytar是什么？",
+    "a": "Keytar是一種背在肩上演奏的鍵盤樂器，屬合成器的一種，又稱肩背式合成器鍵盤、背式鋼琴、键盘吉他、偍他、鍵他等，它的名稱是由鍵盤（Keyboard）的『Key』加上吉他（Guitar）的『tar』而來。（本条依据中文维基百科「Keytar」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Keytar有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 外部連結 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Keytar"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-03ca8374f9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-03ca8374f9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Keytar"
+ }
+}
