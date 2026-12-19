@@ -89,7 +89,25 @@ def build_body(data):
     return '\n'.join(lines)
 
 
+def _try_smtp(host, port, use_ssl, msg, timeout=30):
+    ctx = ssl.create_default_context()
+    if use_ssl:
+        with smtplib.SMTP_SSL(host, port, context=ctx, timeout=timeout) as s:
+            s.login(MAIL_FROM, AUTH)
+            s.send_message(msg)
+    else:
+        with smtplib.SMTP(host, port, timeout=timeout) as s:
+            s.ehlo()
+            s.starttls(context=ctx)
+            s.ehlo()
+            s.login(MAIL_FROM, AUTH)
+            s.send_message(msg)
+
+
 def send(subject, body):
+    """发邮件。12-19 实测：465 端口会被中间链路 SSL EOF 中断 → 加重试 + 587 备用。
+    发送顺序：465 重试 3 次（每次间隔递增）→ 仍失败则 587 STARTTLS。
+    """
     if not AUTH:
         return {'ok': False, 'error': '缺少环境变量 DY_MAIL_AUTH（授权码未设置）'}
     msg = EmailMessage()
@@ -97,14 +115,24 @@ def send(subject, body):
     msg['From'] = formataddr(('运营CEO', MAIL_FROM))
     msg['To'] = MAIL_TO
     msg.set_content(body)
+
+    last = ''
+    # ① 465 + SSL，重试 3 次
+    for attempt in range(3):
+        try:
+            _try_smtp(SMTP_HOST, 465, True, msg)
+            return {'ok': True, 'to': MAIL_TO, 'subject': subject, 'via': '465'}
+        except Exception as e:
+            last = f'{type(e).__name__}: {str(e)[:120]}'
+            if attempt < 2:
+                time.sleep(3 * (attempt + 1))
+    # ② 587 + STARTTLS 备用通道
     try:
-        ctx = ssl.create_default_context()
-        with smtplib.SMTP_SSL(SMTP_HOST, SMTP_PORT, context=ctx, timeout=30) as s:
-            s.login(MAIL_FROM, AUTH)
-            s.send_message(msg)
-        return {'ok': True, 'to': MAIL_TO, 'subject': subject}
+        _try_smtp(SMTP_HOST, 587, False, msg)
+        return {'ok': True, 'to': MAIL_TO, 'subject': subject, 'via': '587'}
     except Exception as e:
-        return {'ok': False, 'error': f'{type(e).__name__}: {str(e)[:120]}'}
+        last = f'{type(e).__name__}: {str(e)[:120]}'
+    return {'ok': False, 'error': last}
 
 
 def main():
