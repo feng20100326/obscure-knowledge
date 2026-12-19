@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2c49a0a096",
+  "title": "羅倫佐的油",
+  "short_answer": "羅倫佐的油（Lorenzo's oil）是三油酸甘油酯（glycerol trioleate）與三芥酸甘油酯（glycerol trierucate）的4:1比例的混合物，兩種脂質分別是油酸（oleic acid）與芥酸（erucic acid）的三酸甘油酯結合型。此混合物用在腎上腺腦白質失養症（adrenoleukodystrophy, ALD）的預防性治療上。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「羅倫佐的油」",
+   "chapter": "罕用药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%BE%85%E5%80%AB%E4%BD%90%E7%9A%84%E6%B2%B9"
+  },
+  "tags": [
+   "罕用药",
+   "脂類"
+  ],
+  "body": [
+   "羅倫佐的油（Lorenzo's oil）是三油酸甘油酯（glycerol trioleate）與三芥酸甘油酯（glycerol trierucate）的4:1比例的混合物，兩種脂質分別是油酸（oleic acid）與芥酸（erucic acid）的三酸甘油酯結合型。此混合物用在腎上腺腦白質失養症（adrenoleukodystrophy, ALD）的預防性治療上。",
+   "此脂質藥劑是由義大利裔夫婦奧古斯都·奧登（Augusto Odone）與米凱拉·奧登（Michaela Odone）所合成，起因是他們的兒子羅倫佐·奧登（Lorenzo Odone）於1984年被診斷患有ALD病症，時年五歲。",
+   "奧古斯都·奧登取得此油劑在美國的專利，編號5,331,009號。專利權所得用來支付髓鞘再生研究計劃（The Myelin Project），此計劃目標在研究ALD與相似病症的治療方法。奧登家族以及他們的發明因為1992年電影《羅倫佐的油》（Lorenzo's oil）的拍攝而聲名大噪。羅倫佐奧登於2008年5月30日離世，較醫師預估的壽命多活22年。",
+   "== 價格與保險給付 ==",
+   "在美國，羅倫佐的油價格仍相當高，一個月療程花費約美金440元。多數保險公司不給付此項花費，因為其被美國食品與藥物管理局（Food and Drug Administration, FDA）認為是實驗性治療。",
+   "== 作用機制 =="
+  ],
+  "faq": [
+   {
+    "q": "羅倫佐的油是什么？",
+    "a": "羅倫佐的油（Lorenzo's oil）是三油酸甘油酯（glycerol trioleate）與三芥酸甘油酯（glycerol trierucate）的4:1比例的混合物，兩種脂質分別是油酸（oleic acid）與芥酸（erucic acid）的三酸甘油酯結合型。此混合物用在腎上腺腦白質失養症（adrenoleukodystrophy, ALD）的預防性治療上。（本条依据中文维基百科「羅倫佐的油」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "羅倫佐的油有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：此脂質藥劑是由義大利裔夫婦奧古斯都·奧登（Augusto Odone）與米凱拉·奧登（Michaela Odone）所合成，起因是他們的兒子羅倫佐·奧登（Lorenzo Odone）於1984年被診斷患有ALD病症，時年五歲。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%BE%85%E5%80%AB%E4%BD%90%E7%9A%84%E6%B2%B9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c49a0a096.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2c49a0a096.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%80%AB%E4%BD%90%E7%9A%84%E6%B2%B9"
+ }
+}

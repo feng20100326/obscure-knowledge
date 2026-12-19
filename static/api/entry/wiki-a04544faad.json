@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a04544faad",
+  "title": "六甲蜜胺",
+  "short_answer": "六甲蜜胺（英語：Altretamine）是一种化疗药物，属三聚氰胺（蜜胺）的衍生物。它在1990年由美国食品药品监督管理局（FDA）批准以Hexalen的商品名上市。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「六甲蜜胺」",
+   "chapter": "罕用药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E7%94%B2%E8%9C%9C%E8%83%BA"
+  },
+  "tags": [
+   "DNA复制抑制剂",
+   "三嗪",
+   "带有非标准子页面的Template:drugs.com链接",
+   "有CAS號重定向的物質條目",
+   "没有InChI来源的条目",
+   "罕用药"
+  ],
+  "body": [
+   "六甲蜜胺（英語：Altretamine）是一种化疗药物，属三聚氰胺（蜜胺）的衍生物。它在1990年由美国食品药品监督管理局（FDA）批准以Hexalen的商品名上市。",
+   "== 用途 ==",
+   "六甲蜜胺主要用于治疗卵巢癌。它不属于一线药物，但其低毒性使其常用于顺铂或其他烷化剂治疗后仍反复发作或对治疗无应答的卵巢癌，尤其是晚期癌症的姑息疗法。",
+   "六甲蜜胺也可用于治疗其他癌症（一般与其他化疗药物合用），如支气管肺癌、乳腺癌、恶性淋巴瘤、子宫内膜癌、慢性粒细胞白血病等。",
+   "== 作用机理 ==",
+   "六甲蜜胺的具体作用机理仍不是特别清楚——一般来说将它列为烷化剂，如MeSH的分类；ATC则将其列为“其它抗肿瘤药”。"
+  ],
+  "faq": [
+   {
+    "q": "六甲蜜胺是什么？",
+    "a": "六甲蜜胺（英語：Altretamine）是一种化疗药物，属三聚氰胺（蜜胺）的衍生物。它在1990年由美国食品药品监督管理局（FDA）批准以Hexalen的商品名上市。（本条依据中文维基百科「六甲蜜胺」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "六甲蜜胺有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 用途 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%AD%E7%94%B2%E8%9C%9C%E8%83%BA"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a04544faad.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a04544faad.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%AD%E7%94%B2%E8%9C%9C%E8%83%BA"
+ }
+}

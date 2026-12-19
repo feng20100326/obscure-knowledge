@@ -1,0 +1,37 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-dbae242424",
+  "title": "卡拉西珠單抗",
+  "short_answer": "卡拉西珠單抗（INN：英語：Caplacizumab）是一種治療血栓性血小板減少性紫癜的單株抗體。 它是針對血管性血友病因子（英語：von Willebrand factor, vWF）的抗體片段。 先經靜脈注射給藥，之後可以皮下注射。 卡拉西珠單抗由 Ablynx NV 開發。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「卡拉西珠單抗」",
+   "chapter": "罕用药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%8B%89%E8%A5%BF%E7%8F%A0%E5%96%AE%E6%8A%97"
+  },
+  "tags": [
+   "罕用药"
+  ],
+  "body": [
+   "卡拉西珠單抗（INN：英語：Caplacizumab）是一種治療血栓性血小板減少性紫癜的單株抗體。 它是針對血管性血友病因子（英語：von Willebrand factor, vWF）的抗體片段。 先經靜脈注射給藥，之後可以皮下注射。 卡拉西珠單抗由 Ablynx NV 開發。",
+   "卡拉西珠單抗於2018年8月取得歐盟的醫療使用許可， 並於2019年2月獲美國核准用於醫療用途。 美國食品藥品監督管理局將它歸類於同類首創藥物。"
+  ],
+  "faq": [
+   {
+    "q": "卡拉西珠單抗是什么？",
+    "a": "卡拉西珠單抗（INN：英語：Caplacizumab）是一種治療血栓性血小板減少性紫癜的單株抗體。 它是針對血管性血友病因子（英語：von Willebrand factor, vWF）的抗體片段。 先經靜脈注射給藥，之後可以皮下注射。 卡拉西珠單抗由 Ablynx NV 開發。（本条依据中文维基百科「卡拉西珠單抗」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "卡拉西珠單抗有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：卡拉西珠單抗於2018年8月取得歐盟的醫療使用許可， 並於2019年2月獲美國核准用於醫療用途。 美國食品藥品監督管理局將它歸類於同類首創藥物。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%8B%89%E8%A5%BF%E7%8F%A0%E5%96%AE%E6%8A%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbae242424.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-dbae242424.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%A1%E6%8B%89%E8%A5%BF%E7%8F%A0%E5%96%AE%E6%8A%97"
+ }
+}

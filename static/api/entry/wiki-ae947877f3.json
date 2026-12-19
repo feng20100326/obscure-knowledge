@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ae947877f3",
+  "title": "次氟酸三氟甲酯",
+  "short_answer": "次氟酸三氟甲酯是一种有机氟化合物，化学式 CF3OF。它是一种无色气体，有剧毒。它是一种次氟酸酯（含有 C−O−F 键的化合物）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「次氟酸三氟甲酯」",
+   "chapter": "氟化剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%AC%A1%E6%B0%9F%E9%85%B8%E4%B8%89%E6%B0%9F%E7%94%B2%E9%85%AF"
+  },
+  "tags": [
+   "三氟甲氧基化合物",
+   "有CAS號重定向的物質條目",
+   "次氟酸盐",
+   "氟化剂"
+  ],
+  "body": [
+   "次氟酸三氟甲酯是一种有机氟化合物，化学式 CF3OF。它是一种无色气体，有剧毒。它是一种次氟酸酯（含有 C−O−F 键的化合物）。",
+   "== 制备 ==",
+   "次氟酸三氟甲酯可以由碳酰氟和氟气在 −78 °C 的金属氟化物下反应而成。",
+   "F2CO+F2⟶F3COF",
+   "甲醇和一氧化碳可以取代反应中的碳酰氟。",
+   "== 性质 =="
+  ],
+  "faq": [
+   {
+    "q": "次氟酸三氟甲酯是什么？",
+    "a": "次氟酸三氟甲酯是一种有机氟化合物，化学式 CF3OF。它是一种无色气体，有剧毒。它是一种次氟酸酯（含有 C−O−F 键的化合物）。（本条依据中文维基百科「次氟酸三氟甲酯」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "次氟酸三氟甲酯有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 制备 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%AC%A1%E6%B0%9F%E9%85%B8%E4%B8%89%E6%B0%9F%E7%94%B2%E9%85%AF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae947877f3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ae947877f3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%AC%A1%E6%B0%9F%E9%85%B8%E4%B8%89%E6%B0%9F%E7%94%B2%E9%85%AF"
+ }
+}

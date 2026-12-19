@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ea41c89911",
+  "title": "奥加吉妥珠单抗",
+  "short_answer": "奥加吉妥珠單抗（INN：gemtuzumab ozogamicin），也译吉妥珠单抗奥佐米星，用於治疗急性骨髓性白血病。特別是針對CD33阳性的患者。与道諾黴素和阿糖胞苷併用。讚静脉緩慢注射給藥。化学式为C6450H9962O2032N1706S42(C73H95O24IN6S3)n",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「奥加吉妥珠单抗」",
+   "chapter": "罕用药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8A%A0%E5%90%89%E5%A6%A5%E7%8F%A0%E5%8D%95%E6%8A%97"
+  },
+  "tags": [
+   "Drugs with non-standard legal status",
+   "带有非标准子页面的Template:drugs.com链接",
+   "抗體藥物複合物",
+   "撤回药物",
+   "有脚本错误的页面",
+   "没有ChemSpiderID的化合物",
+   "罕用药"
+  ],
+  "body": [
+   "奥加吉妥珠單抗（INN：gemtuzumab ozogamicin），也译吉妥珠单抗奥佐米星，用於治疗急性骨髓性白血病。特別是針對CD33阳性的患者。与道諾黴素和阿糖胞苷併用。讚静脉緩慢注射給藥。化学式为C6450H9962O2032N1706S42(C73H95O24IN6S3)n",
+   "常见的副作用包括感染和出血。其他副作用包括可能有肝脏问题、 長QT綜合症、不孕和腫瘤溶解症候群 。孕期使用可能對婴儿有害。它是一种与细胞毒素结合的单克隆抗生素也就是抗體-藥物複合體。抗体會与 CD33 结合，細胞毒性为卡奇霉素。",
+   "吉妥單抗于 2017 年及2018年在美国及歐洲取得医疗使用許可 。"
+  ],
+  "faq": [
+   {
+    "q": "奥加吉妥珠单抗是什么？",
+    "a": "奥加吉妥珠單抗（INN：gemtuzumab ozogamicin），也译吉妥珠单抗奥佐米星，用於治疗急性骨髓性白血病。特別是針對CD33阳性的患者。与道諾黴素和阿糖胞苷併用。讚静脉緩慢注射給藥。化学式为C6450H9962O2032N1706S42(C73H95O24IN6S3)n（本条依据中文维基百科「奥加吉妥珠单抗」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "奥加吉妥珠单抗有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：常见的副作用包括感染和出血。其他副作用包括可能有肝脏问题、 長QT綜合症、不孕和腫瘤溶解症候群 。孕期使用可能對婴儿有害。它是一种与细胞毒素结合的单克隆抗生素也就是抗體-藥物複合體。抗体會与 CD33 结合，細胞毒性为卡奇霉素。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8A%A0%E5%90%89%E5%A6%A5%E7%8F%A0%E5%8D%95%E6%8A%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea41c89911.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ea41c89911.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A5%A5%E5%8A%A0%E5%90%89%E5%A6%A5%E7%8F%A0%E5%8D%95%E6%8A%97"
+ }
+}

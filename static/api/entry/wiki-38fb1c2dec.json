@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-38fb1c2dec",
+  "title": "拉那魯單抗",
+  "short_answer": "拉那魯單抗（INN：英語：Lanadelumab）是一種人類單株抗體（IgG1κ 亞型），針對血漿激肽釋放酶（plasma kallikrein，pKal），用於預防遺傳性血管性水腫患者發生血管性水腫。 拉那魯單抗在美國獲准為首個用於預防遺傳性血管性水腫發作的單株抗體。 此外，它也是首個利用實驗室培養細胞製造，而非由人類血漿製備、用於預防遺傳性血管性水腫的治療藥物。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「拉那魯單抗」",
+   "chapter": "罕用药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%8B%89%E9%82%A3%E9%AD%AF%E5%96%AE%E6%8A%97"
+  },
+  "tags": [
+   "Drugs with non-standard legal status",
+   "单克隆抗体类",
+   "带有非标准子页面的Template:drugs.com链接",
+   "有脚本错误的页面",
+   "没有ChemSpiderID的化合物",
+   "没有EBI来源的条目",
+   "罕用药"
+  ],
+  "body": [
+   "拉那魯單抗（INN：英語：Lanadelumab）是一種人類單株抗體（IgG1κ 亞型），針對血漿激肽釋放酶（plasma kallikrein，pKal），用於預防遺傳性血管性水腫患者發生血管性水腫。 拉那魯單抗在美國獲准為首個用於預防遺傳性血管性水腫發作的單株抗體。 此外，它也是首個利用實驗室培養細胞製造，而非由人類血漿製備、用於預防遺傳性血管性水腫的治療藥物。",
+   "常見副作用包括注射部位反應引起的注射部位疼痛、注射部位瘀青、上呼吸道感染、頭痛、皮疹、肌肉痛、頭暈及腹瀉。",
+   "美國食品藥物管理局於2018年8月核准拉那魯單抗用於12歲以上，預防患有第一型或第二型遺傳性血管水腫的疾病發作。",
+   "== 参考文獻 =="
+  ],
+  "faq": [
+   {
+    "q": "拉那魯單抗是什么？",
+    "a": "拉那魯單抗（INN：英語：Lanadelumab）是一種人類單株抗體（IgG1κ 亞型），針對血漿激肽釋放酶（plasma kallikrein，pKal），用於預防遺傳性血管性水腫患者發生血管性水腫。 拉那魯單抗在美國獲准為首個用於預防遺傳性血管性水腫發作的單株抗體。 此外，它也是首個利用實驗室培養細胞製造，而非由人類血漿製備、用於預防遺傳性血管性水腫的治療藥物。（本条依据中文维基百科「拉那魯單抗」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "拉那魯單抗有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：常見副作用包括注射部位反應引起的注射部位疼痛、注射部位瘀青、上呼吸道感染、頭痛、皮疹、肌肉痛、頭暈及腹瀉。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%8B%89%E9%82%A3%E9%AD%AF%E5%96%AE%E6%8A%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-38fb1c2dec.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-38fb1c2dec.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%8B%89%E9%82%A3%E9%AD%AF%E5%96%AE%E6%8A%97"
+ }
+}

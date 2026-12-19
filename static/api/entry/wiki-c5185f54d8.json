@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c5185f54d8",
+  "title": "奧妥珠單抗",
+  "short_answer": "奧妥珠單抗（INN：Obinutuzumab），過去曾名為阿福妥珠單抗（INN：afutuzumab）用于治疗慢性淋巴细胞白血病和濾泡性淋巴癌 。当氟達拉濱无法使用时，可用它来治疗慢性淋巴细胞白血病。由静脉緩慢注射給藥。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「奧妥珠單抗」",
+   "chapter": "罕用药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A5%A7%E5%A6%A5%E7%8F%A0%E5%96%AE%E6%8A%97"
+  },
+  "tags": [
+   "CAS不正確標誌的條目",
+   "Drugs with non-standard legal status",
+   "带有非标准子页面的Template:drugs.com链接",
+   "没有ChemSpiderID的化合物",
+   "没有EBI来源的条目",
+   "没有InChI来源的条目",
+   "罕用药"
+  ],
+  "body": [
+   "奧妥珠單抗（INN：Obinutuzumab），過去曾名為阿福妥珠單抗（INN：afutuzumab）用于治疗慢性淋巴细胞白血病和濾泡性淋巴癌 。当氟達拉濱无法使用时，可用它来治疗慢性淋巴细胞白血病。由静脉緩慢注射給藥。",
+   "常见副作用包括上呼吸道感染、肺炎、泌尿道感染、带状疱疹、腹泻、疼痛、睡眠困难、脱发、发烧、血小板減少症、白血球减少症。其他副作用包括可能發生进行性多灶性白质脑病和乙型肝炎复发。它是一种单克隆抗体，可与CD20结合，毒殺帶有CD20的B細胞，調節免疫系统而发挥作用。",
+   "奧妥珠單抗于2013年及2014年在美国及欧洲取得医疗使用許可 。"
+  ],
+  "faq": [
+   {
+    "q": "奧妥珠單抗是什么？",
+    "a": "奧妥珠單抗（INN：Obinutuzumab），過去曾名為阿福妥珠單抗（INN：afutuzumab）用于治疗慢性淋巴细胞白血病和濾泡性淋巴癌 。当氟達拉濱无法使用时，可用它来治疗慢性淋巴细胞白血病。由静脉緩慢注射給藥。（本条依据中文维基百科「奧妥珠單抗」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "奧妥珠單抗有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：常见副作用包括上呼吸道感染、肺炎、泌尿道感染、带状疱疹、腹泻、疼痛、睡眠困难、脱发、发烧、血小板減少症、白血球减少症。其他副作用包括可能發生进行性多灶性白质脑病和乙型肝炎复发。它是一种单克隆抗体，可与CD20结合，毒殺帶有CD20的B細胞，調節免疫系统而发挥作用。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A5%A7%E5%A6%A5%E7%8F%A0%E5%96%AE%E6%8A%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5185f54d8.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c5185f54d8.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A5%A7%E5%A6%A5%E7%8F%A0%E5%96%AE%E6%8A%97"
+ }
+}

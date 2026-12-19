@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-eabf6773aa",
+  "title": "1-碘丁烷",
+  "short_answer": "1-碘丁烷是一种有机化合物，化学式为C4H9I，它是丁烷的甲基氢被碘取代的产物。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「1-碘丁烷」",
+   "chapter": "烷基化试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/1-%E7%A2%98%E4%B8%81%E7%83%B7"
+  },
+  "tags": [
+   "一卤丁烷",
+   "有CAS號重定向的物質條目",
+   "正丁基化合物",
+   "烷基化试剂",
+   "碘代烷烃"
+  ],
+  "body": [
+   "1-碘丁烷是一种有机化合物，化学式为C4H9I，它是丁烷的甲基氢被碘取代的产物。",
+   "== 制备 ==",
+   "1-碘丁烷可由1-溴丁烷和碘化钠反应得到。",
+   "NaI+C4H9Br⟶C4H9I+NaBr",
+   "1-丁醇和红磷、碘反应，或和其它碘化试剂（如氢碘酸、三苯基膦-碘、亚磷酸三苯酯-碘、1-碘-N,N,2-三甲基丙烯胺）反应，都可以得到1-碘丁烷。",
+   "== 反应 =="
+  ],
+  "faq": [
+   {
+    "q": "1-碘丁烷是什么？",
+    "a": "1-碘丁烷是一种有机化合物，化学式为C4H9I，它是丁烷的甲基氢被碘取代的产物。（本条依据中文维基百科「1-碘丁烷」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "1-碘丁烷有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 制备 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/1-%E7%A2%98%E4%B8%81%E7%83%B7"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-eabf6773aa.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-eabf6773aa.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/1-%E7%A2%98%E4%B8%81%E7%83%B7"
+ }
+}

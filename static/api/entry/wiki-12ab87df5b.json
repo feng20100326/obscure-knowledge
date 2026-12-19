@@ -1,0 +1,47 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-12ab87df5b",
+  "title": "布格替尼",
+  "short_answer": "布格替尼（Brigatinib，商品名为安伯瑞）是一种ALK酪氨酸激酶抑制剂，用于治疗于间变性淋巴瘤激酶（ALK）阳性的局部晚期或转移性的非小细胞肺癌 （NSCLC）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「布格替尼」",
+   "chapter": "罕用药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B8%83%E6%A0%BC%E6%9B%BF%E5%B0%BC"
+  },
+  "tags": [
+   "Drugs with non-standard legal status",
+   "受体酪氨酸激酶抑制剂",
+   "哌啶",
+   "带有非标准子页面的Template:drugs.com链接",
+   "有机膦氧化物",
+   "氨基嘧啶",
+   "罕用药"
+  ],
+  "body": [
+   "布格替尼（Brigatinib，商品名为安伯瑞）是一种ALK酪氨酸激酶抑制剂，用于治疗于间变性淋巴瘤激酶（ALK）阳性的局部晚期或转移性的非小细胞肺癌 （NSCLC）。",
+   "如果与西妥昔单抗或帕尼单抗等抗EGFR抗体联合使用，布格替尼可以克服EGFR C797S突变对奥希替尼的耐药性。",
+   "== 作用机制 ==",
+   "布格替尼为酪氨酸激酶抑制剂，在临床可达到的浓度下对包括ALK、ROS1、胰岛素样生长因子-1 受体（IGF-1R）、FLT-3以及EGFR缺失和点突变等多种激酶具有体外抑制作用。在体外和体内试验中，布格替尼可抑制ALK的自身磷酸化和ALK介导的下游信号蛋白STAT3、AKT、ERK1/2和S6的磷酸化。布格替尼还可抑制表达EML4-ALK和NPM-ALK融合蛋白细胞株的体外增殖，剂量依赖性的抑制 EML4-ALK阳性的非小细胞肺癌小鼠异种移植瘤的生长。",
+   "== 不良反应 ==",
+   "布格替尼最常见不良反应（发生率大于25%）：腹泻、恶心、呕吐、皮疹、咳嗽、呼吸困难、高血压、疲劳、肌肉疼痛、头痛。"
+  ],
+  "faq": [
+   {
+    "q": "布格替尼是什么？",
+    "a": "布格替尼（Brigatinib，商品名为安伯瑞）是一种ALK酪氨酸激酶抑制剂，用于治疗于间变性淋巴瘤激酶（ALK）阳性的局部晚期或转移性的非小细胞肺癌 （NSCLC）。（本条依据中文维基百科「布格替尼」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "布格替尼有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：如果与西妥昔单抗或帕尼单抗等抗EGFR抗体联合使用，布格替尼可以克服EGFR C797S突变对奥希替尼的耐药性。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B8%83%E6%A0%BC%E6%9B%BF%E5%B0%BC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-12ab87df5b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-12ab87df5b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B8%83%E6%A0%BC%E6%9B%BF%E5%B0%BC"
+ }
+}
