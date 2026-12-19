@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9cf8ae45ec",
+  "title": "PAS染色法",
+  "short_answer": "PAS染色法（Periodic Acid-Schiff stain）在組織學上，主要用來檢測組織中的醣類，過碘酸把醣類相鄰兩個碳上的羥基氧化成醛基，再用Schiff試劑和醛基反應使呈現紫紅色。通常用於黴菌病檢體組織切片染色的方法。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「PAS染色法」",
+   "chapter": "染色着色剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/PAS%E6%9F%93%E8%89%B2%E6%B3%95"
+  },
+  "tags": [
+   "染色着色剂",
+   "生物化学检测方法",
+   "糖化学"
+  ],
+  "body": [
+   "PAS染色法（Periodic Acid-Schiff stain）在組織學上，主要用來檢測組織中的醣類，過碘酸把醣類相鄰兩個碳上的羥基氧化成醛基，再用Schiff試劑和醛基反應使呈現紫紅色。通常用於黴菌病檢體組織切片染色的方法。",
+   "== 配製 ==",
+   "=== 固定液 ===",
+   "可使用Carnoy液（純酒精24mL+冰醋酸4mL+氯仿12mL）",
+   "=== 染色液 ===",
+   "==== 配製過碘酸酒精溶液 ===="
+  ],
+  "faq": [
+   {
+    "q": "PAS染色法是什么？",
+    "a": "PAS染色法（Periodic Acid-Schiff stain）在組織學上，主要用來檢測組織中的醣類，過碘酸把醣類相鄰兩個碳上的羥基氧化成醛基，再用Schiff試劑和醛基反應使呈現紫紅色。通常用於黴菌病檢體組織切片染色的方法。（本条依据中文维基百科「PAS染色法」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "PAS染色法有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 配製 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/PAS%E6%9F%93%E8%89%B2%E6%B3%95"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cf8ae45ec.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9cf8ae45ec.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/PAS%E6%9F%93%E8%89%B2%E6%B3%95"
+ }
+}

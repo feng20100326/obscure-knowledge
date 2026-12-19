@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ea507e60f4",
+  "title": "Structurae",
+  "short_answer": "Structurae是一个在线数据库，提供各种土木工程和建筑工程的数据，例如桥梁、高层建筑、塔楼、水坝等，此外亦包含相关公司和人员（工程师、建筑师、建筑商）的资料。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Structurae」",
+   "chapter": "建築小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Structurae"
+  },
+  "tags": [
+   "建筑数据库",
+   "建筑网站",
+   "德国数据库",
+   "德國網站",
+   "線上資料庫",
+   "建築小作品"
+  ],
+  "body": [
+   "Structurae是一个在线数据库，提供各种土木工程和建筑工程的数据，例如桥梁、高层建筑、塔楼、水坝等，此外亦包含相关公司和人员（工程师、建筑师、建筑商）的资料。",
+   "== 名称 ==",
+   "“Structurae”是拉丁语“Structura”（结构）一词的主格复数形式。",
+   "== 历史 ==",
+   "Structurae由法德土木工程師尼古拉·扬贝格（Nicolas Janberg）于1998年创立。他此前是普林斯顿大学土木工程系的助教，在那里他为该校设计了一个类似的项目。",
+   "Structurae提供德、英、法三语版本，资金来自广告、赞助等。该网站包含超过100,000个页面，各页面由ColdFusion开发，而内容存储在MySQL数据库中。在结构和数据架构方面，Structurae基于archINFORM。"
+  ],
+  "faq": [
+   {
+    "q": "Structurae是什么？",
+    "a": "Structurae是一个在线数据库，提供各种土木工程和建筑工程的数据，例如桥梁、高层建筑、塔楼、水坝等，此外亦包含相关公司和人员（工程师、建筑师、建筑商）的资料。（本条依据中文维基百科「Structurae」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Structurae有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 名称 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Structurae"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea507e60f4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ea507e60f4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Structurae"
+ }
+}

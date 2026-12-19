@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-371874639c",
+  "title": "川党参",
+  "short_answer": "川党参（Codonopsis tangshen）为桔梗科党参属的一种植物，有时也被视为黨參的亚种（学名：Codonopsis pilosula subsp. tangshen），为中国所特有植物，是一味中草药。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「川党参」",
+   "chapter": "中草藥",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%B7%9D%E5%85%9A%E5%8F%82"
+  },
+  "tags": [
+   "中草藥",
+   "党参属"
+  ],
+  "body": [
+   "川党参（Codonopsis tangshen）为桔梗科党参属的一种植物，有时也被视为黨參的亚种（学名：Codonopsis pilosula subsp. tangshen），为中国所特有植物，是一味中草药。",
+   "== 分布 ==",
+   "现主要分布于中国大陆重庆东部、湖北西部、陕西南部和贵州北部等地，生长于海拔1400米至1,700米、年均降水量1,400毫米至1,900毫米的地区，喜欢酸性的砂质土壤。",
+   "== 参考文献 ==",
+   "昆明植物研究所. 川党参. 《中国高等植物数据库全库》. 中国科学院微生物研究所.   [2009-02-24]. （原始内容存档于2016-03-05）."
+  ],
+  "faq": [
+   {
+    "q": "川党参是什么？",
+    "a": "川党参（Codonopsis tangshen）为桔梗科党参属的一种植物，有时也被视为黨參的亚种（学名：Codonopsis pilosula subsp. tangshen），为中国所特有植物，是一味中草药。（本条依据中文维基百科「川党参」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "川党参有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 分布 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%B7%9D%E5%85%9A%E5%8F%82"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-371874639c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-371874639c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%B7%9D%E5%85%9A%E5%8F%82"
+ }
+}

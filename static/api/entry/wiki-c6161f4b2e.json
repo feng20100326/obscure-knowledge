@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c6161f4b2e",
+  "title": "凸窗",
+  "short_answer": "凸窗又稱飄窗，是一種窗户空间，它從建築物主牆向外凸出，房間內因此會形成一个窗台。凸窗是維多利亞時代建築的代表，於1870年代開始流行。美國的凸窗文化主要是源自歐洲的城市花園文化。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「凸窗」",
+   "chapter": "建築小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%87%B8%E7%AA%97"
+  },
+  "tags": [
+   "窗",
+   "建築小作品"
+  ],
+  "body": [
+   "凸窗又稱飄窗，是一種窗户空间，它從建築物主牆向外凸出，房間內因此會形成一个窗台。凸窗是維多利亞時代建築的代表，於1870年代開始流行。美國的凸窗文化主要是源自歐洲的城市花園文化。",
+   "== 相集 ==",
+   "== 參考資料 ==",
+   "== 外部連結 ==",
+   "A San Francisco Chronicle article discussing bay windows.（页面存档备份，存于互联网档案馆）"
+  ],
+  "faq": [
+   {
+    "q": "凸窗是什么？",
+    "a": "凸窗又稱飄窗，是一種窗户空间，它從建築物主牆向外凸出，房間內因此會形成一个窗台。凸窗是維多利亞時代建築的代表，於1870年代開始流行。美國的凸窗文化主要是源自歐洲的城市花園文化。（本条依据中文维基百科「凸窗」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "凸窗有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 相集 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%87%B8%E7%AA%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6161f4b2e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c6161f4b2e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%87%B8%E7%AA%97"
+ }
+}

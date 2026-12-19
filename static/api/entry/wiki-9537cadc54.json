@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9537cadc54",
+  "title": "三氯化磷",
+  "short_answer": "三氯化磷，分子式：PCl3。一种无色透明液体，沸点76℃，在潮湿空气中能水解成亚磷酸和氯化氢，发生白烟而变质，须密封贮藏。反應式如下：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「三氯化磷」",
+   "chapter": "有机化学试剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E6%B0%AF%E5%8C%96%E7%A3%B7"
+  },
+  "tags": [
+   "三价磷化合物",
+   "卤化磷",
+   "有CAS號重定向的物質條目",
+   "有机化学试剂",
+   "氯化物",
+   "监控化学品"
+  ],
+  "body": [
+   "三氯化磷，分子式：PCl3。一种无色透明液体，沸点76℃，在潮湿空气中能水解成亚磷酸和氯化氢，发生白烟而变质，须密封贮藏。反應式如下：",
+   "PCl3 + 3H2O → H3PO3 + 3 HCl",
+   "== 製備 ==",
+   "在工業上，三氯化磷由磷和氯氣的反應製備而成。爲了避免五氯化磷的生成，人們要移除剛製成的三氯化磷。",
+   "PA4+6ClA2⟶4PClA3",
+   "== 反應 =="
+  ],
+  "faq": [
+   {
+    "q": "三氯化磷是什么？",
+    "a": "三氯化磷，分子式：PCl3。一种无色透明液体，沸点76℃，在潮湿空气中能水解成亚磷酸和氯化氢，发生白烟而变质，须密封贮藏。反應式如下：（本条依据中文维基百科「三氯化磷」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "三氯化磷有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：PCl3 + 3H2O → H3PO3 + 3 HCl 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E6%B0%AF%E5%8C%96%E7%A3%B7"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9537cadc54.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9537cadc54.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%B0%AF%E5%8C%96%E7%A3%B7"
+ }
+}

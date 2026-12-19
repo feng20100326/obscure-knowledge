@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c5486353a3",
+  "title": "蘇丹三號",
+  "short_answer": "蘇丹三號（Sudan III）是一種脂肪偶氮染色劑，常用於凍結切片的甘油三酯的染色。正常狀況下是紅褐色結晶。蘇丹一號、三號和四號被國際癌癥研究機構認定為3級致癌物質。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「蘇丹三號」",
+   "chapter": "偶氮染料",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%98%87%E4%B8%B9%E4%B8%89%E8%99%9F"
+  },
+  "tags": [
+   "2-萘酚",
+   "IARC第3类致癌物质",
+   "偶氮染料",
+   "有CAS號重定向的物質條目",
+   "染色着色剂",
+   "蘇丹染料"
+  ],
+  "body": [
+   "蘇丹三號（Sudan III）是一種脂肪偶氮染色劑，常用於凍結切片的甘油三酯的染色。正常狀況下是紅褐色結晶。蘇丹一號、三號和四號被國際癌癥研究機構認定為3級致癌物質。",
+   "其他名稱還有 Sudan Red BK、Fat Ponceau G、Cerasin Red、C.I. 26100、Solvent Red 23、Sudan Red、Sudan Red III、Sudan V、Sudan Red B、Sudan G、Scarlet B和Tony Red。",
+   "工業上常用於油、蠟等非極性物質的染色。",
+   "== 參考文獻 ==",
+   "R. D. Lillie. Conn's Biological Stains. Williams & Wilkins, Baltimore, MD., U.S.A.",
+   "Aldrich chemical catalogue, 1992. Aldrich Chemical Company, Milwaukee, WI, USA."
+  ],
+  "faq": [
+   {
+    "q": "蘇丹三號是什么？",
+    "a": "蘇丹三號（Sudan III）是一種脂肪偶氮染色劑，常用於凍結切片的甘油三酯的染色。正常狀況下是紅褐色結晶。蘇丹一號、三號和四號被國際癌癥研究機構認定為3級致癌物質。（本条依据中文维基百科「蘇丹三號」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "蘇丹三號有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：其他名稱還有 Sudan Red BK、Fat Ponceau G、Cerasin Red、C.I. 26100、Solvent Red 23、Sudan Red、Sudan Red III、Sudan V、Sudan Red B、Sudan G、Scarlet B和Tony Red。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%98%87%E4%B8%B9%E4%B8%89%E8%99%9F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5486353a3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c5486353a3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%98%87%E4%B8%B9%E4%B8%89%E8%99%9F"
+ }
+}

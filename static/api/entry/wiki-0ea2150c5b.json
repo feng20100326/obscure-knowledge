@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0ea2150c5b",
+  "title": "燒酒雞",
+  "short_answer": "燒酒雞是台灣常見的冬令進補食品。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「燒酒雞」",
+   "chapter": "食療",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%87%92%E9%85%92%E9%9B%9E"
+  },
+  "tags": [
+   "臺灣火鍋",
+   "雞肉菜餚",
+   "食療"
+  ],
+  "body": [
+   "燒酒雞是台灣常見的冬令進補食品。",
+   "== 材料 ==",
+   "當歸、枸杞、川芎、黨蔘、甘草、雞、高麗菜、米酒和砂糖。",
+   "== 作法 ==",
+   "將藥膳料放入鍋內，用米酒浸泡分鐘，雞切成小塊狀放入鍋內，用武火將雞煮沸之後，加入調味料，再用文火慢煮即可。燒酒雞配上一碗蒜拌麵線，對手腳冰冷或血虛的人很有幫助。",
+   "== 交通問題 =="
+  ],
+  "faq": [
+   {
+    "q": "燒酒雞是什么？",
+    "a": "燒酒雞是台灣常見的冬令進補食品。（本条依据中文维基百科「燒酒雞」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "燒酒雞有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 材料 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%87%92%E9%85%92%E9%9B%9E"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ea2150c5b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0ea2150c5b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%87%92%E9%85%92%E9%9B%9E"
+ }
+}

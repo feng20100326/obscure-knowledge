@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b3ecae3694",
+  "title": "竹蔗茅根水",
+  "short_answer": "又稱茅根竹蔗水。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「竹蔗茅根水」",
+   "chapter": "食療",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%AB%B9%E8%94%97%E8%8C%85%E6%A0%B9%E6%B0%B4"
+  },
+  "tags": [
+   "中国饮料",
+   "涼茶",
+   "食療"
+  ],
+  "body": [
+   "又稱茅根竹蔗水。",
+   "== 材料 ==",
+   "材料主要是竹蔗、茅根煲水煮成，並可選擇性加入冰糖或砂糖調味。如果在烹調竹蔗茅根水時，加入紅蘿蔔及馬蹄(別名：荸荠)等材料，便會成為一道夏季的消暑湯水。",
+   "== 效用 ==",
+   "竹蔗、茅根和馬蹄等等食材，一般認為具有清熱下火、生津止渴的功效，但並不適合所有人的體質。",
+   "== 衍生產品 =="
+  ],
+  "faq": [
+   {
+    "q": "竹蔗茅根水是什么？",
+    "a": "又稱茅根竹蔗水。（本条依据中文维基百科「竹蔗茅根水」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "竹蔗茅根水有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 材料 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%AB%B9%E8%94%97%E8%8C%85%E6%A0%B9%E6%B0%B4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3ecae3694.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b3ecae3694.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%AB%B9%E8%94%97%E8%8C%85%E6%A0%B9%E6%B0%B4"
+ }
+}

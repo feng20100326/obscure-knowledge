@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2d91dc9ab5",
+  "title": "美猴王",
+  "short_answer": "美猴王可以指：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「美猴王」",
+   "chapter": "西游记",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%BE%8E%E7%8C%B4%E7%8E%8B"
+  },
+  "tags": [
+   "西游记"
+  ],
+  "body": [
+   "美猴王可以指：",
+   "== 人物 ==",
+   "孙悟空，中国著名神话人物。",
+   "孙悟空 (漫威超级英雄)，美国漫威漫画旗下超级英雄。",
+   "孙小美 (300英雄)，游戏《300英雄》中登场的人物，称号美猴王。",
+   "美猴王 (成龙历险记)，美国动漫作品《成龙历险记》中登场的人物。"
+  ],
+  "faq": [
+   {
+    "q": "美猴王是什么？",
+    "a": "美猴王可以指：（本条依据中文维基百科「美猴王」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "美猴王有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 人物 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%BE%8E%E7%8C%B4%E7%8E%8B"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d91dc9ab5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2d91dc9ab5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E7%8C%B4%E7%8E%8B"
+ }
+}

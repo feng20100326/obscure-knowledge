@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2b91fbfe3a",
+  "title": "吖啶黄G",
+  "short_answer": "吖啶黄G（英語：acridine yellow G，化学名：3,6-二氨基-2,7-二甲基吖啶，3,6-diamino-2,7-dimethylacridine）是一种有机化合物，分子式C15H15N3，属于吖啶衍生物，可发出蓝绿色荧光，可用于荧光染色。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「吖啶黄G」",
+   "chapter": "染色着色剂",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%90%96%E5%95%B6%E9%BB%84G"
+  },
+  "tags": [
+   "吖啶",
+   "抗菌防腐药",
+   "有CAS號重定向的物質條目",
+   "染色着色剂"
+  ],
+  "body": [
+   "吖啶黄G（英語：acridine yellow G，化学名：3,6-二氨基-2,7-二甲基吖啶，3,6-diamino-2,7-dimethylacridine）是一种有机化合物，分子式C15H15N3，属于吖啶衍生物，可发出蓝绿色荧光，可用于荧光染色。",
+   "== 参考文献 ==",
+   "== 外部链接 ==",
+   "Acridine yellow absorption and emission spectra （页面存档备份，存于互联网档案馆）"
+  ],
+  "faq": [
+   {
+    "q": "吖啶黄G是什么？",
+    "a": "吖啶黄G（英語：acridine yellow G，化学名：3,6-二氨基-2,7-二甲基吖啶，3,6-diamino-2,7-dimethylacridine）是一种有机化合物，分子式C15H15N3，属于吖啶衍生物，可发出蓝绿色荧光，可用于荧光染色。（本条依据中文维基百科「吖啶黄G」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "吖啶黄G有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参考文献 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%90%96%E5%95%B6%E9%BB%84G"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b91fbfe3a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2b91fbfe3a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%90%96%E5%95%B6%E9%BB%84G"
+ }
+}
