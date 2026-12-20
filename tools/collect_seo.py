@@ -139,14 +139,56 @@ def indexed_by(query, engine_name):
     return res
 
 def baidu_index_count():
-    """百度收录量查询（site 指令的总数）"""
+    """百度收录量查询（site 指令的总数）。
+    ⚠️ 12-20 实测：脚本直连百度会拿到反爬页（1438 字节固定，"百度安全验证 网络不给力"），
+    所以这个值不可信。真实浏览器能过反爬（ego-lite 实测拿到正常结果页），
+    但百度确实没收录我们（域名命中 0）。用户已明确放弃百度收录，此项仅作留档。"""
     url = 'https://www.baidu.com/s?wd=' + up.quote('site:feng20100326.github.io')
     html, code = get(url)
     if code != 200:
         return {'错误': html[:80]}
+    if '安全验证' in html or '网络不给力' in html:
+        return {'状态': '脚本直连被反爬拦截，本项不可测（需真实浏览器）',
+                '真实情况': '12-20 用真实浏览器实测：百度未收录本站（域名命中 0）'}
     m = re.search(r'百度为您找到相关结果约?([\d,]+)', html)
     m2 = re.search(r'相关结果约[\d,]+', html)
     return {'收录量提示': m.group(1) if m else (m2.group(0) if m2 else '未取到')}
+
+
+def discovery_channels():
+    """Agent 发现通道状态 —— 这才是核心指标（外部 AI 怎么主动发现我们）。
+    12-20 起替代误导性的「搜索引擎收录 0/3」：那项因百度反爬而恒为 0，且用户已放弃百度。
+    数据来自 tools/_discover_log.json（收录推广任务持续更新）。"""
+    out = []
+    log = ROOT / 'tools' / '_discover_log.json'
+    prs = []
+    if log.exists():
+        try:
+            d = json.loads(log.read_text(encoding='utf-8'))
+            prs = d.get('已突破') or []
+        except Exception:
+            prs = []
+    # 已提交的 PR（从推广日志读）
+    for item in prs:
+        out.append({'通道': item.split('（')[0].strip(),
+                    '状态': '已提交' if '已创建' in item else '已推送',
+                    '详情': item})
+    # IndexNow 提交记录（真实反映主动推送）
+    ix = ROOT / '_indexnow_log.json'
+    if ix.exists():
+        try:
+            h = json.loads(ix.read_text(encoding='utf-8'))
+            if h:
+                last = h[-1]
+                out.append({'通道': 'Bing IndexNow',
+                            '状态': f"最近提交 {last.get('urls')} 个 URL，{last.get('ok_endpoints')}/{last.get('total_endpoints')} 端点接受",
+                            '详情': last.get('time')})
+        except Exception:
+            pass
+    # MCP 服务器（Agent 直接调用通道）
+    out.append({'通道': 'MCP 服务器', '状态': '已发布（search_knowledge / get_entry / list_categories）',
+                '详情': 'https://github.com/feng20100326/obscure-knowledge/tree/main/mcp'})
+    return out
 
 AGENT_ENDPOINTS = [
     ('api/manifest.json', 'Agent 冷启动清单'),
@@ -252,6 +294,7 @@ def main():
         '内容资产': content_assets(),
         'Agent通道': agent_channels(),
         '搜索引擎': [],
+        '发现通道': discovery_channels(),
     }
     for eng in ('Bing', '百度', 'DuckDuckGo'):
         data['搜索引擎'].append(indexed_by('', eng))

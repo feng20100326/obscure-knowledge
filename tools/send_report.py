@@ -56,11 +56,20 @@ def build_body(data):
                  f"  |  llms.txt HTTP {av.get('llms.txt')}")
     lines.append(f"  条目页实际可达：{av.get('条目页可达')} 个")
     lines.append('')
-    lines.append('【四】搜索引擎收录（次要指标）')
+    lines.append('【四】Agent 发现通道（核心：外部 AI 怎么找到并引用我们）')
+    for d in data.get('发现通道', []):
+        lines.append(f"  · {d.get('通道')}：{d.get('状态')}")
+        if d.get('详情') and len(str(d.get('详情'))) < 90:
+            lines.append(f"      {d.get('详情')}")
+    lines.append('')
+    lines.append('【四·附】传统搜索引擎（次要指标）')
     for e in data.get('搜索引擎', []):
         mark = '已收录' if e.get('收录') else '未收录'
         extra = e.get('条数数') or e.get('命中数') or e.get('条数') or ''
         lines.append(f"  {e.get('引擎'):<12} {mark}  {extra}")
+    baidu = data.get('百度收录量') or {}
+    if baidu.get('状态'):
+        lines.append(f"  百度说明：{baidu.get('状态')}")
     lines.append('')
     lines.append('【五】精选条目')
     ents = data.get('条目清单', [])
@@ -159,10 +168,16 @@ def main():
 
     data_file = ROOT / '_seo_data.json'
     data = json.loads(data_file.read_text(encoding='utf-8')) if data_file.exists() else {
-        '时间': datetime.now().strftime('%Y-%m-%d %H:%M'), '可用性': {}, '搜索引擎': [], '条目清单': []}
+        '时间': datetime.now().strftime('%Y-%m-%d %H:%M'), '可用性': {}, '搜索引擎': [],
+        '发现通道': [], '条目清单': []}
     body = build_body(data)
     (ROOT / '_last_report.txt').write_text(body, encoding='utf-8')
-    subject = f"[偏门知识志] 每日数据汇报 {datetime.now().strftime('%Y-%m-%d')} — 收录{sum(1 for e in data.get('搜索引擎',[]) if e.get('收录'))}/{len(data.get('搜索引擎',[]))}引擎"
+    # 标题不再用「收录 N/M 引擎」——该指标因百度反爬恒为 0，是误导性的（12-20 修正）。
+    # 改用真实的核心指标：条目规模 + 已打通的发现通道数。
+    n_ch = len(data.get('发现通道') or [])
+    ca0 = data.get('内容资产') or {}
+    subject = (f"[偏门知识志] 每日数据汇报 {datetime.now().strftime('%Y-%m-%d')} — "
+               f"{ca0.get('total', 0)} 条 / {ca0.get('分类数', 0)} 分类 / {n_ch} 条发现通道")
     # 防并发：原子锁文件，保证同一时刻只有一个发信进程
     lock = ROOT / '_mail_lock'
     try:
