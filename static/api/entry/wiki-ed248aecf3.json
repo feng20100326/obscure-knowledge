@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ed248aecf3",
+  "title": "酵母菌綱",
+  "short_answer": "酵母菌綱（學名：Saccharomycetes）是在真菌界的子囊菌门以下的綱，是酵母亞門以下唯一的綱。酵母菌綱中只有一個目，是酵母菌目（Saccharomycetales）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「酵母菌綱」",
+   "chapter": "酵母",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%85%B5%E6%AF%8D%E8%8F%8C%E7%B6%B1"
+  },
+  "tags": [
+   "酵母",
+   "酵母菌纲"
+  ],
+  "body": [
+   "酵母菌綱（學名：Saccharomycetes）是在真菌界的子囊菌门以下的綱，是酵母亞門以下唯一的綱。酵母菌綱中只有一個目，是酵母菌目（Saccharomycetales）。",
+   "一般提到的酵母，是包含子囊菌、擔子菌等幾科單細胞真菌的通稱，其中也包括了酵母菌綱的真菌。",
+   "酵母菌綱之下包括有近千個已知物種，均來自單一譜系。這些酵母以分解其他物質為食，包括有枯死及腐爛的木材、樹葉、垃圾和其他有機物質。依照Suh 2006年的論文所述：「酵母和許多重要的工業及生物科技製程有關，包括烘焙、製酒及重組蛋白質。」，酵母菌綱是研究的模式生物。主要來源在亞洲。",
+   "== 參考文獻 ==",
+   "== 外部連結 ==",
+   "Tree of Life: Saccharomycetales （页面存档备份，存于互联网档案馆）"
+  ],
+  "faq": [
+   {
+    "q": "酵母菌綱是什么？",
+    "a": "酵母菌綱（學名：Saccharomycetes）是在真菌界的子囊菌门以下的綱，是酵母亞門以下唯一的綱。酵母菌綱中只有一個目，是酵母菌目（Saccharomycetales）。（本条依据中文维基百科「酵母菌綱」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "酵母菌綱有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：一般提到的酵母，是包含子囊菌、擔子菌等幾科單細胞真菌的通稱，其中也包括了酵母菌綱的真菌。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%85%B5%E6%AF%8D%E8%8F%8C%E7%B6%B1"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed248aecf3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ed248aecf3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%85%B5%E6%AF%8D%E8%8F%8C%E7%B6%B1"
+ }
+}

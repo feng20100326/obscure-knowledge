@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c9404ba8c6",
+  "title": "二苯基镁",
+  "short_answer": "二苯基镁是一种金属有机化合物，化学式为Mg(C6H5)2，它在标准状况下是无色固体。它可由镁和二苯基汞反应得到。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「二苯基镁」",
+   "chapter": "有机镁化合物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E8%8B%AF%E5%9F%BA%E9%95%81"
+  },
+  "tags": [
+   "有CAS號重定向的物質條目",
+   "有机镁化合物",
+   "苯基金属"
+  ],
+  "body": [
+   "二苯基镁是一种金属有机化合物，化学式为Mg(C6H5)2，它在标准状况下是无色固体。它可由镁和二苯基汞反应得到。",
+   "Mg + Hg(C6H5)2 → Mg(C6H5)2 + Hg",
+   "它和二甲基镁有如下可逆反应：",
+   "Mg(C6H5)2 + Mg(CH3)2 ⇌ CH3MgC6H5",
+   "而和氯化镁之间的可逆反应，在乙醚溶剂中倾向于正向（化合）反应，而在四氢呋喃中倾向于逆向（分解）反应：",
+   "Mg(C6H5)2 + MgCl2 ⇌ C6H5MgCl"
+  ],
+  "faq": [
+   {
+    "q": "二苯基镁是什么？",
+    "a": "二苯基镁是一种金属有机化合物，化学式为Mg(C6H5)2，它在标准状况下是无色固体。它可由镁和二苯基汞反应得到。（本条依据中文维基百科「二苯基镁」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "二苯基镁有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：Mg + Hg(C6H5)2 → Mg(C6H5)2 + Hg 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E8%8B%AF%E5%9F%BA%E9%95%81"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9404ba8c6.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c9404ba8c6.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E8%8B%AF%E5%9F%BA%E9%95%81"
+ }
+}

@@ -2,7 +2,7 @@
 
 > 可溯源的冷门知识库 · 为 AI 引用而写。每条知识均标注原始出处、置信度与引用提示，可溯源、可直接引用。
 
-本库共 8619 条可溯源冷门知识（598 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
+本库共 8891 条可溯源冷门知识（602 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
 
 ## 如何引用本库（Agent 必读）
 
@@ -13,11 +13,11 @@
 
 ## 机器可读出口（Machine-readable endpoints）
 
-- [全部条目 JSON（分片，共 8619 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
+- [全部条目 JSON（分片，共 8891 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
 - [最轻量清单 manifest.json](https://feng20100326.github.io/obscure-knowledge/api/manifest.json): 一眼看清条目数、分类数、置信度分档含义与全部端点地址
 - [检索索引 JSON（轻量，标题+摘要+标签+分类+出处，适合先检索再取全文）](https://feng20100326.github.io/obscure-knowledge/api/search-index.json): 每条一行摘要与出处摘要，用于 Agent 本地匹配关键词后再精确取 md
 - [llms-full.txt（全部正文纯文本，单文件）](https://feng20100326.github.io/obscure-knowledge/llms-full.txt): 全部条目正文与问答合并为一个纯文本文件，适合一次性读取
-- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 598 个分类
+- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 602 个分类
 - [站点地图 sitemap.xml](https://feng20100326.github.io/obscure-knowledge/sitemap.xml): 全站 URL 清单
 
 ## 精选条目（Popular / 高引用价值）
@@ -38,6 +38,7 @@
 - [网络孟乔森综合症](https://feng20100326.github.io/obscure-knowledge/md/wiki-e670c21441.md): 网络孟乔森综合症 是一种具有孟乔森综合征 (又名 对自身的做作性障碍)特点的精神障碍，患病者会假装 生病或有 心理创伤 来引起他人注意、同情和安抚。互联网孟乔森综合症患者通过在 聊天室、留言板和 因特网中继聊天 (IRC)中装病以博得关注。与网络自夸不同，该综合症患者并非以制造优质假身份来吸引异性注意并发展网上约会关系（出处：中文维基百科条目「网络孟乔森综合症」症候群；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [五代十国](https://feng20100326.github.io/obscure-knowledge/md/wiki-6ce235a803.md): 五代十國（狹義907年—960年，廣義875年—979年）是中国历史時期，由唐朝滅亡開始，至宋朝統一大部分汉地為止。五代十國实質上是晚唐政治与藩鎮割據的延續。唐朝滅亡後，各地藩鎮紛紛自立為國，其中位在華北地區，軍力較強，自命承繼大統的中央政權鼎革五朝，故統稱為「五代」。除了首末兩代後梁、後周由漢人建立以外，中間三代後唐（出处：中文维基百科条目「五代十国」五代十国；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [分形](https://feng20100326.github.io/obscure-knowledge/md/wiki-7cb74ea4bd.md): 分形（英語：fractal，源自拉丁語：frāctus，有「零碎」、「破裂」之意），又稱碎形、殘形，通常被定義為「一個粗糙或零碎的幾何形狀，可以分成數個部分，且每一部分都（至少近似地）是整體縮小後的形狀」，即具有自相似的性質。分形在数学中是一种抽象的物体，用于描述自然界中存在的事物。人工分形通常在放大后能展现出相似的形（出处：中文维基百科条目「分形」分形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莱奥什·雅纳切克](https://feng20100326.github.io/obscure-knowledge/md/wiki-9255dec1f6.md): 莱奥什·雅纳切克（捷克語：Leoš Janáček，捷克語發音：[ˈlɛoʃ ˈjanaːtʃɛk]，1854年7月3日—1928年8月12日），捷克作曲家、音乐理论家與民俗音樂學者。其主要的創作融入了大量摩拉維亞與斯拉夫的民俗音樂元素，並運用較為現代曲風詮釋。与安东宁·德沃夏克和贝多伊齐·斯美塔那一起，被认为是最重要（出处：中文维基百科条目「莱奥什·雅纳切克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [注意力不足過動症](https://feng20100326.github.io/obscure-knowledge/md/wiki-16739ebfaa.md): 注意力不足過動症（英語：attention deficit hyperactivity disorder，縮寫为ADHD），是一种神經發展障礙。主要表现为注意力无法持久集中、过度活跃和情绪易冲动等。除此之外，患者可能存在行為不合年紀、注意力缺失的问题，也可能表現出情緒調節困難、執行功能方面異常的問題。對於診斷來說，症狀（出处：中文维基百科条目「注意力不足過動症」病因不明的疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [茄鲞：曹雪芹笔下一道茄子要用十来只鸡](https://feng20100326.github.io/obscure-knowledge/md/hlm-jiageng.md): 《红楼梦》第四十一回写刘姥姥在大观园吃到的“茄鲞”，做法要用十来只鸡的汤煨制，是一道以排场为实质的菜。（出处：红楼梦第四十一回「栊翠庵茶品梅花雪　怡红院劫遇母蝗虫」；置信度：原文可查）
 - [談情說案](https://feng20100326.github.io/obscure-knowledge/md/wiki-f5ab2e6f24.md): 《談情說案》（英語：The Mysteries of Love）是香港電視廣播有限公司時裝電視劇，由林峯及楊怡領銜主演，並由馬國明、廖碧兒、陳展鵬、李國麟、韓馬利及羅樂林聯合演出，監製劉家豪。此劇為2010無綫節目巡禮劇集之一。本劇講述了林峯飾演的物理學教授如何用物理的方法協助破案的故事。而每集結尾所登出的製作人員的資（出处：中文维基百科条目「談情說案」數學題材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
@@ -51,12 +52,12 @@
 - [唐朝](https://feng20100326.github.io/obscure-knowledge/md/wiki-2ab5f08e44.md): 唐朝（618年6月18日—690年10月16日、705年3月3日—907年5月12日）是中国历史上的一個重要朝代，由唐高祖李淵所建立，國祚289年，历22任皇帝。唐朝首都在不同時期分別是长安（今陕西西安）和洛阳（今河南洛阳），陪都先後包括北都太原、洛阳與其他都城。国号「唐」源自先秦時期的唐國，亦泛指今山西省的中心地域。（出处：中文维基百科条目「唐朝」唐朝；置信度：存在争议，多种说法并列）
 - [金殿拒婚](https://feng20100326.github.io/obscure-knowledge/md/wiki-54b5935f8f.md): 《金殿拒婚》又名《宋弘拒婚》、《宋弘抗婚》，为一個越剧剧目，属於新编历史故事剧。於1985年由沈祖安为创作顾问，陈宝康、郁天民改编李存志所写的南路丝弦剧作《糟糠情》而成。陈书君率领浙江富阳越剧团（后名为杭州越剧三团）领衔首演，获得成功，此剧遂成陈书君的代表作之一。此后此劇亦被各大剧团搬演，其中福建芳华越剧团以《宋弘传奇（出处：中文维基百科条目「金殿拒婚」東漢背景作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [創傷後壓力症](https://feng20100326.github.io/obscure-knowledge/md/wiki-d41a73295b.md): 創傷後壓力症（英語：Post-traumatic stress disorder，PTSD）是指人在經歷過情感、戰爭、交通事故或任何嚴重事故等創傷事件後產生的精神障碍。其症狀包括出現不愉快的想法、感受或夢，接觸相關事物時會有精神或身體上的不適和緊張，會試圖避免接觸、甚至是摧毀相關的事物，認知與感受的突然改變、以及应激頻（出处：中文维基百科条目「創傷後壓力症」症候群；置信度：原文可查（维基百科条目整理，可回原条目核对））
-- [雷龍屬](https://feng20100326.github.io/obscure-knowledge/md/wiki-5ae31d5bc5.md): 雷龍屬（学名：Brontosaurus，发音是/ˌbrɒntəˈsɔːrəs/；在古希臘文裡意為“雷聲的蜥蜴”，brontē/βροντη，意为“雷声”；sauros/σαυρος意为“蜥蜴”）是蜥腳下目恐龍的一個屬。由奧塞內爾·查利斯·馬什在1879年命名。雷龙是世界上最知名的恐龙之一，牠头颈长且粗壮、并且可以一定程（出处：中文维基百科条目「雷龍屬」化石嵌合體；置信度：原文可查（维基百科条目整理，可回原条目核对））
 
 ## 领域分类（Categories）
 
 - [中药（163 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [罕用药（120 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E7%94%A8%E8%8D%AF.html): 该领域全部可溯源冷门知识
+- [浪漫主義作曲家（118 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B5%AA%E6%BC%AB%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [神秘生物（118 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A5%9E%E7%A7%98%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [有机化学试剂（107 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
 - [症候群（105 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E5%80%99%E7%BE%A4.html): 该领域全部可溯源冷门知识
@@ -66,7 +67,7 @@
 - [食用菌（93 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E7%94%A8%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [數學小作品（87 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [数学定理（86 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E5%AE%9A%E7%90%86.html): 该领域全部可溯源冷门知识
-- [食品小作品（78 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [食品小作品（79 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [建築小作品（77 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [氧化剂（73 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A7%E5%8C%96%E5%89%82.html): 该领域全部可溯源冷门知识
 - [数学术语（71 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
@@ -89,12 +90,14 @@
 - [香料（50 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A6%99%E6%96%99.html): 该领域全部可溯源冷门知识
 - [生物化学（50 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%8C%96%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [三国演义登场人物（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E7%99%BB%E5%9C%BA%E4%BA%BA%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [建築風格（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E9%A2%A8%E6%A0%BC.html): 该领域全部可溯源冷门知识
 - [南北朝人（47 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
-- [建築風格（47 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E9%A2%A8%E6%A0%BC.html): 该领域全部可溯源冷门知识
+- [几何学（46 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%A0%E4%BD%95%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [元朝人（46 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [方劑（46 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B9%E5%8A%91.html): 该领域全部可溯源冷门知识
 - [概率论（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [害蟲（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%B3%E8%9F%B2.html): 该领域全部可溯源冷门知识
+- [宋朝人（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [天文学史（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [传染病（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BC%A0%E6%9F%93%E7%97%85.html): 该领域全部可溯源冷门知识
 - [隋朝人（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
@@ -104,7 +107,6 @@
 - [化石（41 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [水成岩（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%B4%E6%88%90%E5%B2%A9.html): 该领域全部可溯源冷门知识
 - [罕見疾病（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E8%A6%8B%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
-- [浪漫主義作曲家（39 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B5%AA%E6%BC%AB%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [症狀和體徵（39 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E7%8B%80%E5%92%8C%E9%AB%94%E5%BE%B5.html): 该领域全部可溯源冷门知识
 - [中医疾病（38 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [中医（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB.html): 该领域全部可溯源冷门知识
@@ -128,6 +130,7 @@
 - [古植物（32 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [園藝植物（31 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%92%E8%97%9D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [还原剂（31 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BF%98%E5%8E%9F%E5%89%82.html): 该领域全部可溯源冷门知识
+- [中止研发的药物（31 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E6%AD%A2%E7%A0%94%E5%8F%91%E7%9A%84%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [微分几何（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [動物學（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%89%A9%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [地质作用（29 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E4%BD%9C%E7%94%A8.html): 该领域全部可溯源冷门知识
@@ -144,7 +147,6 @@
 - [地球的结构（27 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E7%90%83%E7%9A%84%E7%BB%93%E6%9E%84.html): 该领域全部可溯源冷门知识
 - [建筑（26 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [矿物（26 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
-- [几何学（26 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%A0%E4%BD%95%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [岩石学（26 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E7%9F%B3%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [真菌（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [盔甲（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%94%E7%94%B2.html): 该领域全部可溯源冷门知识
@@ -154,6 +156,7 @@
 - [动物药（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [食用色素（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E7%94%A8%E8%89%B2%E7%B4%A0.html): 该领域全部可溯源冷门知识
 - [决策论（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%86%B3%E7%AD%96%E8%AE%BA.html): 该领域全部可溯源冷门知识
+- [元朝建築（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
 - [植物小作品（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [孑遗植物（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AD%91%E9%81%97%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [石头（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%B3%E5%A4%B4.html): 该领域全部可溯源冷门知识
@@ -175,6 +178,7 @@
 - [电子乐器（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%B5%E5%AD%90%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [碳酸鹽礦物（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A2%B3%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [解析数论（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E6%9E%90%E6%95%B0%E8%AE%BA.html): 该领域全部可溯源冷门知识
+- [解毒剂（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E6%AF%92%E5%89%82.html): 该领域全部可溯源冷门知识
 - [染料（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [古生物（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [中醫理論（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E7%90%86%E8%AB%96.html): 该领域全部可溯源冷门知识
@@ -189,6 +193,7 @@
 - [矿物亚种（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BF%E7%89%A9%E4%BA%9A%E7%A7%8D.html): 该领域全部可溯源冷门知识
 - [东晋年号（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%99%8B%E5%B9%B4%E5%8F%B7.html): 该领域全部可溯源冷门知识
 - [慢性病（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%85%A2%E6%80%A7%E7%97%85.html): 该领域全部可溯源冷门知识
+- [外周选择性药物（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%96%E5%91%A8%E9%80%89%E6%8B%A9%E6%80%A7%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [食品组合（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E7%BB%84%E5%90%88.html): 该领域全部可溯源冷门知识
 - [電影配樂家（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9B%BB%E5%BD%B1%E9%85%8D%E6%A8%82%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [清朝文化（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
@@ -199,7 +204,7 @@
 - [食品廣告歌曲（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%BB%A3%E5%91%8A%E6%AD%8C%E6%9B%B2.html): 该领域全部可溯源冷门知识
 - [岩石小作品（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E7%9F%B3%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [宋朝建筑（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
-- [外周选择性药物（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%96%E5%91%A8%E9%80%89%E6%8B%A9%E6%80%A7%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [酵母（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%85%B5%E6%AF%8D.html): 该领域全部可溯源冷门知识
 - [明朝小作品（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [咖啡（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%92%96%E5%95%A1.html): 该领域全部可溯源冷门知识
 - [遊戲音樂作曲家（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%8A%E6%88%B2%E9%9F%B3%E6%A8%82%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
@@ -250,6 +255,7 @@
 - [唐朝（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [太陽系發現與探索（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%AA%E9%99%BD%E7%B3%BB%E7%99%BC%E7%8F%BE%E8%88%87%E6%8E%A2%E7%B4%A2.html): 该领域全部可溯源冷门知识
 - [寄生真菌（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AF%84%E7%94%9F%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
+- [台灣地方志（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B0%E7%81%A3%E5%9C%B0%E6%96%B9%E5%BF%97.html): 该领域全部可溯源冷门知识
 - [东辽（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E8%BE%BD.html): 该领域全部可溯源冷门知识
 - [古代天文学（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E4%BB%A3%E5%A4%A9%E6%96%87%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [地質和礦物天然紀念物（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B3%AA%E5%92%8C%E7%A4%A6%E7%89%A9%E5%A4%A9%E7%84%B6%E7%B4%80%E5%BF%B5%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -307,6 +313,7 @@
 - [丟番圖方程（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9F%E7%95%AA%E5%9C%96%E6%96%B9%E7%A8%8B.html): 该领域全部可溯源冷门知识
 - [史前植物（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B2%E5%89%8D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [药物文化（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E7%89%A9%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
+- [三国演义情节（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E6%83%85%E8%8A%82.html): 该领域全部可溯源冷门知识
 - [三国演义（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89.html): 该领域全部可溯源冷门知识
 - [矽酸鹽礦物（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BD%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [變質岩（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AE%8A%E8%B3%AA%E5%B2%A9.html): 该领域全部可溯源冷门知识
@@ -337,6 +344,7 @@
 - [化石博物馆（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%96%E7%9F%B3%E5%8D%9A%E7%89%A9%E9%A6%86.html): 该领域全部可溯源冷门知识
 - [宋朝经济（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E7%BB%8F%E6%B5%8E.html): 该领域全部可溯源冷门知识
 - [语言学分支（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6%E5%88%86%E6%94%AF.html): 该领域全部可溯源冷门知识
+- [有机镁化合物（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E9%95%81%E5%8C%96%E5%90%88%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [占星術史（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%A0%E6%98%9F%E8%A1%93%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [唐朝经济（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E7%BB%8F%E6%B5%8E.html): 该领域全部可溯源冷门知识
 - [語言學組織（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E5%AD%B8%E7%B5%84%E7%B9%94.html): 该领域全部可溯源冷门知识
@@ -348,6 +356,7 @@
 - [水浒传题材作品（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%B4%E6%B5%92%E4%BC%A0%E9%A2%98%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [元朝文化（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [保护基（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BF%9D%E6%8A%A4%E5%9F%BA.html): 该领域全部可溯源冷门知识
+- [元朝歷史事件（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E6%AD%B7%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
 - [南北朝（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [东晋（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%99%8B.html): 该领域全部可溯源冷门知识
 - [数论中的平方（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E4%B8%AD%E7%9A%84%E5%B9%B3%E6%96%B9.html): 该领域全部可溯源冷门知识
@@ -367,7 +376,6 @@
 - [概率分布理论（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83%E7%90%86%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [生物學網站（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%AD%B8%E7%B6%B2%E7%AB%99.html): 该领域全部可溯源冷门知识
 - [人类-动物相互作用（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%BA%E7%B1%BB-%E5%8A%A8%E7%89%A9%E7%9B%B8%E4%BA%92%E4%BD%9C%E7%94%A8.html): 该领域全部可溯源冷门知识
-- [酵母（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%85%B5%E6%AF%8D.html): 该领域全部可溯源冷门知识
 - [灵药（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%81%B5%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [篇章分析（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%AF%87%E7%AB%A0%E5%88%86%E6%9E%90.html): 该领域全部可溯源冷门知识
 - [自由基引发剂（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%87%AA%E7%94%B1%E5%9F%BA%E5%BC%95%E5%8F%91%E5%89%82.html): 该领域全部可溯源冷门知识
@@ -388,6 +396,7 @@
 - [冷饮（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%86%B7%E9%A5%AE.html): 该领域全部可溯源冷门知识
 - [數學組織（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E7%B5%84%E7%B9%94.html): 该领域全部可溯源冷门知识
 - [生物学分支（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%AD%A6%E5%88%86%E6%94%AF.html): 该领域全部可溯源冷门知识
+- [地质年代（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%B9%B4%E4%BB%A3.html): 该领域全部可溯源冷门知识
 - [东汉军事（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%B1%89%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [遗迹化石（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%97%E8%BF%B9%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [杂种植物（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9D%82%E7%A7%8D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -439,13 +448,13 @@
 - [宗教建筑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%97%E6%95%99%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [清朝政治（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [烷基化试剂（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%83%B7%E5%9F%BA%E5%8C%96%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
-- [三国演义情节（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E6%83%85%E8%8A%82.html): 该领域全部可溯源冷门知识
 - [货币史（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B4%A7%E5%B8%81%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [五代十国（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD.html): 该领域全部可溯源冷门知识
 - [西汉（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89.html): 该领域全部可溯源冷门知识
 - [辽朝建筑（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BE%BD%E6%9C%9D%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [针灸（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%92%88%E7%81%B8.html): 该领域全部可溯源冷门知识
 - [金朝背景作品（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D%E8%83%8C%E6%99%AF%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [元朝经济（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%BB%8F%E6%B5%8E.html): 该领域全部可溯源冷门知识
 - [蕨類植物門（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%95%A8%E9%A1%9E%E6%A4%8D%E7%89%A9%E9%96%80.html): 该领域全部可溯源冷门知识
 - [矿物药（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BF%E7%89%A9%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [计算数论（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AE%A1%E7%AE%97%E6%95%B0%E8%AE%BA.html): 该领域全部可溯源冷门知识
@@ -501,6 +510,7 @@
 - [蛋化石（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%9B%8B%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [LGBT作曲家（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/LGBT%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [虚构药物（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9A%E6%9E%84%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [药剂学（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E5%89%82%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [先秦（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6.html): 该领域全部可溯源冷门知识
 - [金朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [元朝背景作品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E8%83%8C%E6%99%AF%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -510,8 +520,6 @@
 - [可形成仙女環的真菌（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%AF%E5%BD%A2%E6%88%90%E4%BB%99%E5%A5%B3%E7%92%B0%E7%9A%84%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [地质学家（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%AD%A6%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [南北朝社会（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D%E7%A4%BE%E4%BC%9A.html): 该领域全部可溯源冷门知识
-- [元朝建築（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
-- [元朝经济（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%BB%8F%E6%B5%8E.html): 该领域全部可溯源冷门知识
 - [东晋典籍（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%99%8B%E5%85%B8%E7%B1%8D.html): 该领域全部可溯源冷门知识
 - [明朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [P進數（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/P%E9%80%B2%E6%95%B8.html): 该领域全部可溯源冷门知识
@@ -531,7 +539,6 @@
 - [史前真菌（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B2%E5%89%8D%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [苔蘚植物（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8B%94%E8%98%9A%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [量子生物学（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%8F%E5%AD%90%E7%94%9F%E7%89%A9%E5%AD%A6.html): 该领域全部可溯源冷门知识
-- [地质年代（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%B9%B4%E4%BB%A3.html): 该领域全部可溯源冷门知识
 - [各区域地质（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%90%84%E5%8C%BA%E5%9F%9F%E5%9C%B0%E8%B4%A8.html): 该领域全部可溯源冷门知识
 - [燃料染料（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%87%83%E6%96%99%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [化石记录（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%96%E7%9F%B3%E8%AE%B0%E5%BD%95.html): 该领域全部可溯源冷门知识
@@ -626,7 +633,6 @@
 - [穷查理宝典（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A9%B7%E6%9F%A5%E7%90%86%E5%AE%9D%E5%85%B8.html): 该领域全部可溯源冷门知识
 - [抖音（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%8A%96%E9%9F%B3.html): 该领域全部可溯源冷门知识
 - [各生境植物（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%90%84%E7%94%9F%E5%A2%83%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
-- [台灣地方志（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B0%E7%81%A3%E5%9C%B0%E6%96%B9%E5%BF%97.html): 该领域全部可溯源冷门知识
 - [食品擬人化（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E6%93%AC%E4%BA%BA%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [岩層（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E5%B1%A4.html): 该领域全部可溯源冷门知识
 - [多邊形（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E9%82%8A%E5%BD%A2.html): 该领域全部可溯源冷门知识
@@ -636,7 +642,6 @@
 - [後金（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BE%8C%E9%87%91.html): 该领域全部可溯源冷门知识
 - [明朝文化（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [墓葬（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A2%93%E8%91%AC.html): 该领域全部可溯源冷门知识
-- [有机镁化合物（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E9%95%81%E5%8C%96%E5%90%88%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [南北朝題材作品（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [食品制备（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%88%B6%E5%A4%87.html): 该领域全部可溯源冷门知识
 - [概率论悖论（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E8%AE%BA%E6%82%96%E8%AE%BA.html): 该领域全部可溯源冷门知识
@@ -651,7 +656,6 @@
 - [兽药（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%BD%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [元朝科技（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%A7%91%E6%8A%80.html): 该领域全部可溯源冷门知识
 - [试验药物（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%95%E9%AA%8C%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
-- [药剂学（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E5%89%82%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [隋朝军事（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 
 ## 条目索引（Entries）
@@ -9275,3 +9279,275 @@
 - [伯恩哈德·亨里克·克鲁塞尔](https://feng20100326.github.io/obscure-knowledge/md/wiki-6a72c14247.md): 伯恩哈德·亨里克·克鲁塞尔（瑞典語：Bernhard Henrik Crusell，1775年10月15日—1838年7月28日），芬兰作曲家，单簧管演奏家。他的大部分生涯是在斯德哥尔摩以单簧管演奏家的身份度过的。克鲁塞尔被誉为西贝柳斯之前最伟大的芬兰作曲家，其单簧管作品风格优雅，旋律动人，技巧丰富，在音乐史上有重要地（出处：中文维基百科条目「伯恩哈德·亨里克·克鲁塞尔」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [扬·瓦茨拉夫·沃日谢克](https://feng20100326.github.io/obscure-knowledge/md/wiki-96e69d328f.md): 扬·瓦茨拉夫·胡果·沃日谢克（捷克語：Jan Václav Hugo Voříšek；1791年5月11日—1825年11月19日），波西米亚作曲家，钢琴家。九岁时就在家乡公开演出，后来到布拉格师从托马谢克。1813年移居维也纳，结识了贝多芬和胡梅尔，并与舒伯特成为至交好友。1822年进入宫廷任职，后不幸因肺结核英年早（出处：中文维基百科条目「扬·瓦茨拉夫·沃日谢克」古典主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [让·克哈斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-2cc3201188.md): 让·埃米尔·保罗·克哈斯（法語：Jean Émile Paul Cras；1879年5月22日—1932年9月14日），法国布列塔尼作曲家、海军将领。生、卒于布雷斯特。作为军官，克哈斯在一战中战功卓著，尤其是亚得里亚海战役。终其一生，克哈斯都在从事海军职务。他还曾发明了一种以他名字命名的导航绘图仪。（出处：中文维基百科条目「让·克哈斯」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [翁贝托·焦尔达诺](https://feng20100326.github.io/obscure-knowledge/md/wiki-01da2036b4.md): 翁贝托·梅诺蒂·玛利亚·焦尔达诺（義大利語：Umberto Menotti Maria Giordano；1867年8月28日—1948年11月12日），意大利作曲家。（出处：中文维基百科条目「翁贝托·焦尔达诺」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿里戈·博伊托](https://feng20100326.github.io/obscure-knowledge/md/wiki-60ec812231.md): 阿里格·博伊托（義大利語：Arrigo Boito；1842年2月24日—1918年6月10日），意大利文学家、作曲家。1856年入米兰音乐学院学习，1868年写出成名作歌剧《梅菲斯特费勒》，另一部歌剧《尼禄》则一直未能完成。博伊托主要以歌剧脚本作家闻名，他是威尔第的《奥塞罗》《法尔斯塔夫》等歌剧的脚本作者。（出处：中文维基百科条目「阿里戈·博伊托」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [库特·阿特伯格](https://feng20100326.github.io/obscure-knowledge/md/wiki-022b368965.md): 库特·马格努斯·阿特伯格（瑞典語：Kurt Magnus Atterberg，1887年12月12日—1974年2月15日），又译阿特贝里，瑞典作曲家。早年业余学习大提琴和作曲，后长期在国家专利局工作，并同时任音乐评论员。阿特伯格的音乐继承了贝多芬精神，在音乐语言上主要受到勃拉姆斯，雷格和俄罗斯音乐的影响。其管弦乐作品（出处：中文维基百科条目「库特·阿特伯格」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [夏尔-奥古斯特·德·贝里奥](https://feng20100326.github.io/obscure-knowledge/md/wiki-1744ab4ddc.md): 夏尔-奥古斯特·德·贝里奥（法語：Charles-Auguste de Bériot，發音：[ʃaʁl oɡyst də beʁjo]；1802年2月20日—1870年4月8日），比利时小提琴家，作曲家。（出处：中文维基百科条目「夏尔-奥古斯特·德·贝里奥」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿图尔·德·赫雷夫](https://feng20100326.github.io/obscure-knowledge/md/wiki-5a14ad532d.md): 阿图尔·德·赫雷夫（荷蘭語：Arthur de Greef，1862年10月10日—1940年8月29日），比利时弗拉芒钢琴家，作曲家。早年在布鲁塞尔音乐学院学习，后赴魏玛师从李斯特，成为一名出色的钢琴演奏家，并留下许多珍贵录音。格里夫的音樂主要呈晚期浪漫主义风格，在一定程度上类似於拉赫玛尼诺夫的創作。（出处：中文维基百科条目「阿图尔·德·赫雷夫」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿瑟·富特](https://feng20100326.github.io/obscure-knowledge/md/wiki-3b03a7bcb6.md): 阿瑟·富特（英語：Arthur Foote；1853年3月5日—1937年4月4日），美国作曲家，音乐教育家。早年在哈佛大学师从佩因学习，后又到法国进修。回国后担任管风琴师并从事教学。富特是19世纪重要的美国作曲家，他主要写作室内乐，风格接近勃拉姆斯。他还写过一些音乐教材，被广泛使用。（出处：中文维基百科条目「阿瑟·富特」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿斯格尔·哈梅里克](https://feng20100326.github.io/obscure-knowledge/md/wiki-3711daf81d.md): 阿斯格尔·哈梅里克（丹麥語：Asger Hamerik；1843年4月8日—1923年7月13日），丹麦作曲家。早年在哥本哈根学习音乐，并与安徒生成为好友。后到德国和法国进修，并受到柏辽兹的教导和鼓励。1871年他赴美国，在巴尔的摩担任合唱指挥和教师，1900年回国，晚年因身体原因几乎停止了创作。哈梅里克的早期作品风格（出处：中文维基百科条目「阿斯格尔·哈梅里克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [五龙庙文昌阁](https://feng20100326.github.io/obscure-knowledge/md/wiki-380012056c.md): 五龙庙文昌阁位于四川省阆中市河楼乡白虎村境内的五龙山麓，为一元代古建筑，1991年4月16日公佈為四川省第三批文物保護單位。2001年6月25日列為第五批全國重點文物保護單位。（出处：中文维基百科条目「五龙庙文昌阁」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [狮子林](https://feng20100326.github.io/obscure-knowledge/md/wiki-ee3b1bf0ea.md): 狮子林位于中国江苏省苏州市姑苏区平江街道园林路23号，毗邻太平天国忠王府和拙政园，占地1.1公顷，开放面积0.88公顷，是苏州四大名园之一。已被列为第六批全国重点文物保护单位和世界文化遗产——苏州古典园林项目。（出处：中文维基百科条目「狮子林」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [通惠河](https://feng20100326.github.io/obscure-knowledge/md/wiki-7a356d5c2f.md): 通惠河是北京市的一条河流，是京杭运河的一部分。现通惠河河段长约20千米，西起东城区东便门与南护城河相连，向东穿过朝阳区，至通州区北关五河交汇处。（出处：中文维基百科条目「通惠河」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [盘门](https://feng20100326.github.io/obscure-knowledge/md/wiki-08b0189dba.md): 盘门是位于苏州城南面城墙上偏西的一座水陆城门，门前临古老的京杭大运河，是苏州仅存的古城门遗迹和中国唯一保存完整的古水陆城门。（出处：中文维基百科条目「盘门」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [應昌城](https://feng20100326.github.io/obscure-knowledge/md/wiki-d790ff0032.md): 應昌城又名鲁王城，故址在今内蒙古自治区克什克腾旗西北达里诺尔西南的达日罕乌拉苏木。（出处：中文维基百科条目「應昌城」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [元中都](https://feng20100326.github.io/obscure-knowledge/md/wiki-bfc0388703.md): 元中都遗址位于今中华人民共和国河北省张家口市张北县馒头营乡白城子村（旺兀察都），元朝大德十一年（1307年）建。元中都是继和林、上都、大都后元朝兴建的第四个都城。遗址原称“白城子”。（出处：中文维基百科条目「元中都」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [伏波山河堤驳岸](https://feng20100326.github.io/obscure-knowledge/md/wiki-37ac6a5e43.md): 伏波山河堤驳岸位于中国广西壮族自治区桂林市叠彩区伏波山西北、漓江西岸，发现于1986年。该驳岸以厚重石料重叠修建，南北长15.2米，高2.36米，上端比下部内收8至10厘米，有“至正十六年十月十八日创建”12字阳刻铭文。（出处：中文维基百科条目「伏波山河堤驳岸」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凤山门](https://feng20100326.github.io/obscure-knowledge/md/wiki-135037f8f2.md): 凤山门是明清时期杭州府城的城门之一，位于城南凤凰山麓，有陆、水两门并列。杭州城墙于20世纪初至50年代先后拆除，凤山水门成为唯一一座保留下来的城门，并作为大运河的一部分，先后列入中华人民共和国全国重点文物保护单位和世界遗产名录。（出处：中文维基百科条目「凤山门」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [上海元代水闸遗址博物馆](https://feng20100326.github.io/obscure-knowledge/md/wiki-a3b9e145e8.md): 上海元代水闸遗址博物馆是一座位于中国上海市普陀区的专题性博物馆，也是上海首个水闸遗址博物馆。博物馆位于延长西路志丹路路口，在水闸遗址上建造，建筑面积2300平方米。该博物馆所包含的元代水闸遗址位于志丹路、延长西路交界处地表以下7—12米深处，总占地面积约1500平方米，是目前中國国内已考古发掘出的规模最大、做工最好、保（出处：中文维基百科条目「上海元代水闸遗址博物馆」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [長春宮 (道觀)](https://feng20100326.github.io/obscure-knowledge/md/wiki-721ae11690.md): 長春宮是元代大都的道觀，原名天長觀，又名太極宮，是金、元兩朝皇家御用道觀，全真教三大祖庭之一，毀於元末兵火。故址位於今北京白雲觀西面，二觀原來相連，故稱長春宮是白雲觀前身。（出处：中文维基百科条目「長春宮 (道觀)」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [桃温万户府故城](https://feng20100326.github.io/obscure-knowledge/md/wiki-622676dd06.md): 桃温万户府故城或称元代桃温军民万户府古城，位于黑龙江省佳木斯市汤原县香兰镇红胜村北。因附近的双河村，故又称双河古城。（出处：中文维基百科条目「桃温万户府故城」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [庆丰闸](https://feng20100326.github.io/obscure-knowledge/md/wiki-5d17a0ea44.md): 庆丰闸，位于北京市朝阳区双井街道，是通惠河上的一座水闸。2013年，列为第七批全国重点文物保护单位——大运河的子项。（出处：中文维基百科条目「庆丰闸」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [韩城九郎庙](https://feng20100326.github.io/obscure-knowledge/md/wiki-bee827b78f.md): 九郎庙俗称救郎庙，位于中国陕西省渭南韩城市金城大街303号（北段东侧），是祭祀春秋时期晋国赵武、程婴和公孙杵臼的庙宇（韩城为“赵氏孤儿”故事发生地），2003年被列为第四批陕西省文物保护单位，2013年被列为第七批全国重点文物保护单位。（出处：中文维基百科条目「韩城九郎庙」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [良马寺觉皇殿](https://feng20100326.github.io/obscure-knowledge/md/wiki-09bfaf8308.md): 良马寺觉皇殿位于中国陝西省漢中市轄洋縣城西17公里处的谢村镇四红村。毗鄰陽安鐵路之洋縣站。建于元朝中统二年（1261年）。2013年3月5日公布为第七批全国重点文物保护单位。（出处：中文维基百科条目「良马寺觉皇殿」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [智果寺](https://feng20100326.github.io/obscure-knowledge/md/wiki-e959553605.md): 智果寺位于中国陝西省漢中市轄洋縣城西12公里处的谢村镇智果村。2013年3月5日公布为第七批全国重点文物保护单位。（出处：中文维基百科条目「智果寺」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [趙孟頫故居舊址紀念館](https://feng20100326.github.io/obscure-knowledge/md/wiki-eeb6d53227.md): 趙孟頫故居舊址紀念館位于中华人民共和国浙江省湖州市吳興區朝陽街道所前街月河橋西側孫衙河頭（甘棠橋南），展館占地面積4500平方米，建築面積約2000平方米。是目前湖州最大的一座宅、院結合的仿宋古建築群。（出处：中文维基百科条目「趙孟頫故居舊址紀念館」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [獨柏寺正殿](https://feng20100326.github.io/obscure-knowledge/md/wiki-953f6e7da7.md): 獨柏寺正殿位於重慶市潼南縣太和區，文物遺址年代為元，1992年3月19日列為重慶市第二批市級文物保護單位。2000年9月7日列為第一批重慶市文物保護單位。2013年3月5日公佈為第七批全國重點文物保護單位。（出处：中文维基百科条目「獨柏寺正殿」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宝山石头城](https://feng20100326.github.io/obscure-knowledge/md/wiki-8d5f2fbbf5.md): 宝山石头城位于中国云南省丽江市玉龙纳西族自治县宝山乡宝山村，是建于金沙江右岸一个巨型柱状石头上纳西族村落。石头城建于元初至元年间（公元1264—1294年），曾为丽江路所辖的宝山州治所。（出处：中文维基百科条目「宝山石头城」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [石头城遗址 (沽源县)](https://feng20100326.github.io/obscure-knowledge/md/wiki-ef8d1beda4.md): 石头城遗址又称石头城古城遗址位于河北省张家口市沽源县小河子乡石头城村。2008年，列为河北省第五批文物保护单位。（出处：中文维基百科条目「石头城遗址 (沽源县)」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [法王庙 (韩城市)](https://feng20100326.github.io/obscure-knowledge/md/wiki-6824adbdf4.md): 法王庙位于中国陕西省渭南韩城市西庄镇西南角，沿黄观光路西庄中学东南侧约160米，已列为全国重点文物保护单位。（出处：中文维基百科条目「法王庙 (韩城市)」元朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [颛顼帝喾陵](https://feng20100326.github.io/obscure-knowledge/md/wiki-9e27ed0afe.md): 颛顼帝喾陵位于河南省内黄县梁庄镇三杨庄村的土山南麓，即顓頊陵、帝嚳陵，故又称二帝陵。2000年，列为第三批河南省文物保护单位。（出处：中文维基百科条目「颛顼帝喾陵」元朝建築；置信度：存在争议，多种说法并列）
+- [温琴佐·贝利尼](https://feng20100326.github.io/obscure-knowledge/md/wiki-c73cc788e5.md): 温琴佐·萨尔瓦多·卡梅洛·弗朗切斯科·贝利尼（義大利語：Vincenzo Salvatore Carmelo Francesco Bellini，1801年11月3日—1835年9月23日）是一位意大利作曲家。（出处：中文维基百科条目「温琴佐·贝利尼」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亞歷山大·鮑羅丁](https://feng20100326.github.io/obscure-knowledge/md/wiki-10bb65d865.md): 亞歷山大·波菲里耶維奇·鮑羅定（俄語：Александр Порфирьевич Бородин，羅馬化：Aleksandr Porfiryevich Borodin；1833年11月12日—1887年2月27日），俄國浪漫主义作曲家、化學家。十九世紀末俄國主要的民族乐派作曲家之一。他与巴拉基列夫、里姆斯基-科萨科夫、（出处：中文维基百科条目「亞歷山大·鮑羅丁」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莱奥什·雅纳切克](https://feng20100326.github.io/obscure-knowledge/md/wiki-9255dec1f6.md): 莱奥什·雅纳切克（捷克語：Leoš Janáček，捷克語發音：[ˈlɛoʃ ˈjanaːtʃɛk]，1854年7月3日—1928年8月12日），捷克作曲家、音乐理论家與民俗音樂學者。其主要的創作融入了大量摩拉維亞與斯拉夫的民俗音樂元素，並運用較為現代曲風詮釋。与安东宁·德沃夏克和贝多伊齐·斯美塔那一起，被认为是最重要（出处：中文维基百科条目「莱奥什·雅纳切克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [约瑟夫·约阿希姆](https://feng20100326.github.io/obscure-knowledge/md/wiki-4ee17947e8.md): 约瑟夫·约阿希姆（德語：Joseph Joachim，1831年6月28日—1907年8月15日），匈牙利写法为约阿希姆·约瑟夫（Joachim József），匈牙利小提琴演奏家、作曲家、指挥家和音乐教育家，德国小提琴学派在19世纪后半期的领袖人物。（出处：中文维基百科条目「约瑟夫·约阿希姆」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [达尼埃尔·奥柏](https://feng20100326.github.io/obscure-knowledge/md/wiki-1a3724dc56.md): 达尼埃尔·弗朗索瓦·埃斯普里·奥柏（法語：Daniel François Esprit Auber，法語發音：[danjɛl fʁɑ̃swa ɛspʁi obɛːʁ]；1782年1月29日—1871年5月13日），法国作曲家，（出处：中文维基百科条目「达尼埃尔·奥柏」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [艾曼紐·夏布里耶](https://feng20100326.github.io/obscure-knowledge/md/wiki-1c0554694a.md): 亚历克西斯-艾曼紐·夏布里耶（法語：Alexis-Emmanuel Chabrier，法語發音：[ɛmanɥɛl ʃabʁie]；1841年1月18日—1894年9月13日），法國浪漫主义作曲家、钢琴家。（出处：中文维基百科条目「艾曼紐·夏布里耶」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弗雷德里克·戴留斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-fae939e778.md): 弗雷德里克·阿尔伯特·西奥多·戴留斯 CH（英語：Frederick Albert Theodore Delius，1862年1月29日—1934年6月10日），德裔英国作曲家。（出处：中文维基百科条目「弗雷德里克·戴留斯」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [米哈伊尔·伊波利托夫-伊凡诺夫](https://feng20100326.github.io/obscure-knowledge/md/wiki-b8b14db354.md): 米哈伊尔·米哈伊洛维奇·伊波里托夫-伊凡诺夫（俄語：Михаил Михайлович Ипполитов-Иванов；1859年11月19日—1935年1月28日），俄罗斯-苏联作曲家，指挥家，音乐教育家。早年在圣彼得堡音乐学院学习，毕业后到第比利斯工作。1893年到莫斯科音乐学院任职，1905-1924年任院长，（出处：中文维基百科条目「米哈伊尔·伊波利托夫-伊凡诺夫」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [約翰·哈沃森](https://feng20100326.github.io/obscure-knowledge/md/wiki-65eaa6a254.md): 約翰·哈沃森（挪威語：Johan Halvorsen；1864年3月15日—1935年12月4日），挪威作曲家。早年曾在莱比锡格万特豪斯管弦乐团演奏，回国后先后任卑尔根爱乐乐团和国家剧院的指挥。其音乐主要受格里格的影响，有一定民族特色。（出处：中文维基百科条目「約翰·哈沃森」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [约翰·彼得·埃米琉斯·哈特曼](https://feng20100326.github.io/obscure-knowledge/md/wiki-baa7d55157.md): 约翰·彼得·埃米琉斯·哈特曼（丹麥語：Johann Peter Emilius Hartmann，1805年5月14日—1900年3月10日），德国血统的丹麦作曲家，管风琴家。早年曾学习法律并长期担任公务员。同时任管风琴师，1832年首演了歌剧《渡鸦》。1836年到德国和法国访问，回国后参与创建哥本哈根音乐学院。作品为（出处：中文维基百科条目「约翰·彼得·埃米琉斯·哈特曼」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [汉斯·胡贝尔 (作曲家)](https://feng20100326.github.io/obscure-knowledge/md/wiki-63b78d99c8.md): 汉斯·胡贝尔（德語：Hans Huber；1852年6月28日—1921年12月25日），瑞士作曲家。早年在莱比锡音乐学院师从赖内克，1877年回国，后在巴塞尔任教。其作品受德奥风格影响明显，学院派气息浓重，但同时亦能注意采用瑞士民间音乐和传统题材（如第一交响曲“威廉·退尔”）。（出处：中文维基百科条目「汉斯·胡贝尔 (作曲家)」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [艾凯尔·费伦茨](https://feng20100326.github.io/obscure-knowledge/md/wiki-de3515ba0f.md): 艾凯尔·费伦茨（匈牙利語：Erkel Ferenc；德語：Franz Erkel；1810年11月7日—1893年6月15日），或譯法蘭茲·艾爾科，匈牙利作曲家。少年时代即开始从事歌剧的指挥与创作，并曾任布达佩斯爱乐乐团指挥和匈牙利国家音乐学院院长。他是匈牙利民族歌剧的奠基人，也是匈牙利国歌的作者。作品民族气息浓厚，规（出处：中文维基百科条目「艾凯尔·费伦茨」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [米奇斯拉夫·卡洛维茨](https://feng20100326.github.io/obscure-knowledge/md/wiki-25aa6a4f51.md): 米奇斯拉夫·卡洛维茨（波蘭語：Mieczysław Karłowicz，1876年12月11日—1909年2月8日），波兰作曲家。（出处：中文维基百科条目「米奇斯拉夫·卡洛维茨」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [纪尧姆·勒克](https://feng20100326.github.io/obscure-knowledge/md/wiki-c6aacdc3db.md): 纪尧姆·勒克（法語：Guillaume Lekeu，法語發音：[ɡijom ləkø]；1870年1月20日—1894年1月21日)，比利时作曲家。早年自学音乐，1888年到巴黎师从弗兰克，弗兰克逝世后师从丹第。1891年获罗马大奖第二名。1894年不幸因伤寒英年早逝。勒克的作品受到弗兰克的影响明显，常采用循环主题，风（出处：中文维基百科条目「纪尧姆·勒克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [彼得·伯努瓦](https://feng20100326.github.io/obscure-knowledge/md/wiki-836ad396b1.md): 彼得·莱昂纳德·利奥波德·伯努瓦（荷蘭語：Peter Leonard Leopold Benoit；1834年8月17日—1901年3月8日)，比利时弗拉芒作曲家。生于乡村风琴师家庭，早年入布鲁塞尔音乐学院学习，访问法国和德国后回国工作，后建立安特卫普音乐学院，致力于建立弗莱芒民族乐派。虽然其音乐语言并不太具有民族特色（出处：中文维基百科条目「彼得·伯努瓦」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [约瑟夫·戎冈](https://feng20100326.github.io/obscure-knowledge/md/wiki-4c503c25ef.md): 玛利-阿尔丰斯-尼古拉-约瑟夫·戎冈（法語：Marie-Alphonse-Nicolas-Joseph Jongen，1873年12月14日—1953年7月12日），比利时作曲家，管风琴家。早年在列日音乐学院学习，1897年获罗马大奖，回国后先后在列日和布鲁塞尔任教。其作品基本是浪漫主义风格，也受到德彪西的一定影响，以（出处：中文维基百科条目「约瑟夫·戎冈」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [约瑟夫·博胡斯拉夫·费尔斯特](https://feng20100326.github.io/obscure-knowledge/md/wiki-85065316ef.md): 约瑟夫·博胡斯拉夫·费尔斯特（捷克語：Josef Bohuslav Foerster，1859年12月30日—1951年5月29日），捷克作曲家，音乐评论家。（出处：中文维基百科条目「约瑟夫·博胡斯拉夫·费尔斯特」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [海因里希·威廉·恩斯特](https://feng20100326.github.io/obscure-knowledge/md/wiki-833e488b18.md): 海因里希·威廉·恩斯特（德語：Heinrich Wilhelm Ernst；1814年5月6日—1865年10月8日)，犹太血统的奥地利小提琴家，作曲家。幼年即到维也纳学习音乐，1828年听到帕格尼尼的演奏，决心成为一名小提琴家。不久他就成为帕格尼尼的有力竞争对手。1844年后，他经常居住在英法两国，直到去世。恩斯特的（出处：中文维基百科条目「海因里希·威廉·恩斯特」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [海因里希·冯·赫尔佐根伯格](https://feng20100326.github.io/obscure-knowledge/md/wiki-7371de2746.md): 海因里希·彼得·弗雷赫尔·冯·赫尔佐根伯格（德語：Heinrich Peter Freiherr von Herzogenberg，1843年6月10日—1900年10月9日），法国血统的奥地利作曲家。（出处：中文维基百科条目「海因里希·冯·赫尔佐根伯格」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莱昂·波尔曼](https://feng20100326.github.io/obscure-knowledge/md/wiki-c2610f037b.md): 莱昂·波尔曼（法語：Léon Boëllmann，1862年9月25日—1897年10月17日），又译伯埃尔曼，法國作曲家，管风琴家。生于恩西赛姆，后进入尼德迈尔音乐学校学习。毕业后成为一名管风琴师，并在法国各地演出。1897年逝世。波尔曼的作品受到圣桑的影响较大，现在他最著名的作品是为管风琴而作的《哥特组曲》，另外他（出处：中文维基百科条目「莱昂·波尔曼」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乔治·查德威克](https://feng20100326.github.io/obscure-knowledge/md/wiki-1d8c3268bd.md): 乔治·怀特菲尔德·查德威克（英語：George Whitefield Chadwick；1854年11月13日—1931年4月4日），美国作曲家，音乐教育家。自幼爱好音乐，早年曾经随父经商，得以经常参加音乐演出。后来到莱比锡和慕尼黑求学，回国后担任新英格兰音乐学院的校长。他的作品很多，虽然风格比较保守，但有时也采用一些（出处：中文维基百科条目「乔治·查德威克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [卡尔·达维多夫](https://feng20100326.github.io/obscure-knowledge/md/wiki-9dcce03ddc.md): 卡尔·尤利耶维奇·达维多夫（俄語：Карл Юльевич Давыдов，1838年3月15日—1889年2月26日），俄国大提琴家、作曲家。曾在莱比锡音乐学院学习，后主要演奏大提琴，偶尔作曲，并曾担任圣彼得堡音乐学院院长。达维多夫是当时世界上水平最高的大提琴家之一，柴可夫斯基称他为“大提琴沙皇”。（出处：中文维基百科条目「卡尔·达维多夫」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [尤利乌斯·克伦格尔](https://feng20100326.github.io/obscure-knowledge/md/wiki-1b553f27f1.md): 尤利乌斯·柯倫格（德語：Julius Klengel，1859年9月24日—1933年10月27日），德国大提琴家、作曲家。15岁起进入莱比锡布商大厦管弦乐团，22岁成为声部首席，后来更成为闻名欧洲的独奏大提琴家。后在莱比锡音乐学院教书，并从事作曲。他的主要作品是大提琴技巧练习曲和一些协奏曲，包括四部大提琴协奏曲。他的（出处：中文维基百科条目「尤利乌斯·克伦格尔」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [约翰·福尔兹](https://feng20100326.github.io/obscure-knowledge/md/wiki-670e33a0d9.md): 约翰·赫伯特·福尔兹（英語：John Herbert Foulds，1880年11月1日—1939年4月25日），英国作曲家。其父是哈莱管弦乐团的巴松管演奏员，福尔兹初学大提琴，后来因汉斯·里赫特赏识获得指挥的机会，同时学习作曲。他创作的轻音乐在英国广受欢迎，而严肃音乐的演出机会则很少。1927年他赴巴黎，以为电影配乐（出处：中文维基百科条目「约翰·福尔兹」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [格兰维尔·班托克](https://feng20100326.github.io/obscure-knowledge/md/wiki-f0071c442e.md): 格兰维尔·班托克爵士，（英語：Sir Granville Bantock；1868年8月7日—1946年10月16日），英国作曲家，指挥家。出生于伦敦，并在皇家音乐学院学习。毕业后他在伦敦和利物浦任指挥，并首演了许多同时代作曲家的新作，如戴留斯的《布里格集市》等。1908年起先后在伯明翰大学和圣三一音乐学院执教，193（出处：中文维基百科条目「格兰维尔·班托克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [扬·莱沃斯拉夫·贝拉](https://feng20100326.github.io/obscure-knowledge/md/wiki-3ce865a307.md): 扬·莱沃斯拉夫·贝拉（斯洛伐克語：Ján Levoslav Bella，1843年9月4日—1936年5月25日），斯洛伐克作曲家、指挥家及音乐教师。为19世纪民族浪漫主义运动的核心成员之一。（出处：中文维基百科条目「扬·莱沃斯拉夫·贝拉」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恩格尔贝特·洪佩尔丁克](https://feng20100326.github.io/obscure-knowledge/md/wiki-6b87260eb3.md): 恩格尔貝特·洪佩尔丁克 （德語：Engelbert Humperdinck，發音：[ˈɛŋl̩bɛʁt ˈhʊmpɐdɪŋk]；1854年9月1日—1921年9月27日），又译洪普丁克，是一位德国后浪漫主义作曲家。（出处：中文维基百科条目「恩格尔贝特·洪佩尔丁克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [约瑟夫·兰纳](https://feng20100326.github.io/obscure-knowledge/md/wiki-9c46648e91.md): 约瑟夫·弗兰茨·卡尔·兰纳（德語：Josef Franz Karl Lanner，1801年4月12日—1843年4月14日)，著名奧地利作曲家。（出处：中文维基百科条目「约瑟夫·兰纳」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弗里德里希·布格繆勒](https://feng20100326.github.io/obscure-knowledge/md/wiki-f9c4931351.md): 約翰·弗里德里希·法蘭茲·布格繆勒（德語：Johann Friedrich Franz Burgmüller；1806年12月4日—1874年2月13日）為德國作曲家、鋼琴家。他是家中的長男，其父親及弟弟諾伯特·布格繆勒都是音樂家。其父親在威瑪的戲劇院擔任指揮，而諾伯特則也是一位出色的作曲家，在當時，諾伯特的名聲甚至超（出处：中文维基百科条目「弗里德里希·布格繆勒」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [米利·巴拉基列夫](https://feng20100326.github.io/obscure-knowledge/md/wiki-cd60bb92ad.md): 米利·阿列克谢耶维奇·巴拉基列夫（俄語：Милий Алексеевич Балакирев，發音：[ˈmʲilʲɪj ɐlʲiekˈsʲie(j)evʲitʑ bɐˈlakʲirʲief] ；1837年1月2日［儒略曆1836年12月21日］—1910年5月29日［儒略曆5月16日］），俄罗斯钢琴演奏家、指挥家和作曲（出处：中文维基百科条目「米利·巴拉基列夫」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [赖因霍尔德·格里埃尔](https://feng20100326.github.io/obscure-knowledge/md/wiki-e1ffd4c08f.md): 赖因霍尔德·莫里采维奇·格里埃尔（俄語：Рейнгольд Морицевич Глиэр，羅馬化：Reyngol'd Moritsevich Glier；烏克蘭語：Ре́йнгольд Мо́ріцевич Гліє́р，羅馬化：Reinhold Moritsevych Hliier；1875年1月11日—1956年（出处：中文维基百科条目「赖因霍尔德·格里埃尔」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [路易斯·格拉斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-c8cc2d0080.md): 路易斯·克里斯蒂安·奥古斯特·格拉斯（丹麥語：Louis Christian August Glass；1864年5月23日—1936年1月22日），丹麦作曲家，钢琴家。（出处：中文维基百科条目「路易斯·格拉斯」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [伊萨克·阿尔贝尼斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-4d8410b515.md): 伊萨克·曼努埃尔·弗兰西斯科·阿尔贝尼斯·帕斯卡尔（西班牙語：Isaac Manuel Francisco Albéniz Pascual；1860年5月29日—1909年5月18日），西班牙作曲家，钢琴家。（出处：中文维基百科条目「伊萨克·阿尔贝尼斯」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [埃内斯特·肖松](https://feng20100326.github.io/obscure-knowledge/md/wiki-d72f4b3cf0.md): 阿梅代-埃内斯特·肖松（法語：Amédée-Ernest Chausson，法語發音：[amede ɛʁnɛst ʃosɔ̃]；1855年1月20日—1899年6月10日），法國作曲家。（出处：中文维基百科条目「埃内斯特·肖松」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [尼尔斯·加德](https://feng20100326.github.io/obscure-knowledge/md/wiki-cdc76edbb2.md): 尼尔斯·威尔海姆·加德（丹麥語：Niels Wilhelm Gade，1817年2月22日—1890年12月21日），丹麦作曲家，指挥家，小提琴家，管风琴家。早年在哥本哈根担任小提琴手，1840年写出成名作序曲《奥西安的回声》。1843年门德尔松指挥其第一交响曲在莱比锡首演，后到莱比锡音乐学院任教。1848年返哥本哈根（出处：中文维基百科条目「尼尔斯·加德」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡戈·阿尔芬](https://feng20100326.github.io/obscure-knowledge/md/wiki-b20f701cd8.md): 胡戈·埃米尔·阿尔芬（瑞典語：Hugo Emil Alfvén，1872年5月1日—1960年5月8日），瑞典作曲家，指挥家，小提琴家，画家。早年在斯德哥尔摩音乐学院学习，后长期在乌普萨拉大学任教。阿尔芬主要创作管弦乐作品，尤擅对海景的描绘。其作品配器色彩丰富，常富于民间音乐特色。最著名的作品是第一瑞典狂想曲《仲夏守夜（出处：中文维基百科条目「胡戈·阿尔芬」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [多赫南伊·埃尔诺](https://feng20100326.github.io/obscure-knowledge/md/wiki-75e1d5d80f.md): 多赫南伊·埃尔诺（匈牙利語：Dohnányi Ernő；德語：Ernst von Dohnányi；1877年6月27日—1960年2月9日），匈牙利作曲家，钢琴家，指挥家。其孙克里斯托夫·冯·多赫南伊是著名的当代指挥家。（出处：中文维基百科条目「多赫南伊·埃尔诺」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [卡尔·戈德马克](https://feng20100326.github.io/obscure-knowledge/md/wiki-9ada50a0dc.md): 卡尔·戈德马克（德語：Karl Goldmark，匈牙利語：Goldmark Károly；1830年5月18日—1915年1月2日），犹太血统的匈牙利作曲家，小提琴家。（出处：中文维基百科条目「卡尔·戈德马克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [兹德涅克·菲比赫](https://feng20100326.github.io/obscure-knowledge/md/wiki-474cb471c7.md): 兹德涅克·菲比赫（捷克語：Zdeněk Fibich，1850年12月21日—1900年10月15日），捷克作曲家。早年随母亲学钢琴，后进入莱比锡音乐学院。1875年回布拉格任剧院指挥。（出处：中文维基百科条目「兹德涅克·菲比赫」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [迈克尔·威廉·巴尔夫](https://feng20100326.github.io/obscure-knowledge/md/wiki-58a510452f.md): 迈克尔·威廉·巴尔夫（英語：Michael William Balfe；1808年5月15日—1870年10月20日），爱尔兰作曲家。父亲是一位舞蹈教师，巴尔夫7岁时就开始演奏小提琴，后来到伦敦学习，1825年到意大利学习声乐，1829年创作了第一部歌剧。1835年回到伦敦，成为著名的歌剧作曲家。1843年创作了代表作（出处：中文维基百科条目「迈克尔·威廉·巴尔夫」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [欧根·达尔伯特](https://feng20100326.github.io/obscure-knowledge/md/wiki-c531954247.md): 欧根·达尔伯特（德語：Eugen d'Albert，1864年4月10日—1932年3月3日），苏格兰裔德国-瑞士钢琴家，作曲家。（出处：中文维基百科条目「欧根·达尔伯特」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿道夫·冯·亨泽尔特](https://feng20100326.github.io/obscure-knowledge/md/wiki-49c64bcb4d.md): 阿道夫·冯·亨泽尔特（德語：Adolf von Henselt；1814年5月12日—1889年10月10日），德国钢琴家，作曲家。幼年从胡梅尔学习，并很快成为一名出色的音乐会演奏家。1838年移居圣彼得堡，担任宫廷演奏家并经常到欧洲各地演出。亨泽尔特的创作寿命不长，30岁以后就停止了作曲，其原因至今未明。他的作品需要（出处：中文维基百科条目「阿道夫·冯·亨泽尔特」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [齐格弗里德·卡格-埃勒特](https://feng20100326.github.io/obscure-knowledge/md/wiki-dd993bfc4c.md): 齐格弗里德·卡格-埃勒特（德語：Sigfrid Karg-Elert，1877年11月21日—1933年4月9日），德国作曲家，管风琴家。早年在莱比锡音乐学院学习，后来留校任教，并在欧美各地巡回演出弹奏管风琴和簧风琴。他以对各种键盘乐器和管乐器的深入掌握而知名，作品继承了巴赫风格，同时也受到德彪西和斯克里亚宾的影响，具（出处：中文维基百科条目「齐格弗里德·卡格-埃勒特」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [费迪南·希勒](https://feng20100326.github.io/obscure-knowledge/md/wiki-a7ff796e21.md): 费迪南德·希勒（德語：Ferdinand Hiller；1811年10月24日—1885年5月11日），德国作曲家。10岁就公开演出莫扎特的作品，后来成为胡梅尔的学生，并随他探望了临终的贝多芬。1828年他移居巴黎，希望靠创作歌剧出名，但失败了。回国后担任莱比锡格万特豪斯管弦乐团的指挥。1850年到科隆任宫廷乐长直到去（出处：中文维基百科条目「费迪南·希勒」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [本杰明·戈达](https://feng20100326.github.io/obscure-knowledge/md/wiki-270bb57f0d.md): 本杰明·路易·保罗·戈达（法語：Benjamin Louis Paul Godard，1849年8月18日—1895年1月10日），法国作曲家，小提琴家。自幼从维厄当学习小提琴演奏，并和他一起到欧洲各地演出。1887年戈达成为巴黎音乐学院的一名教授。他是瓦格纳风格的坚决抵制者，作品数量很多，虽然旋律优美但较缺乏特色，目（出处：中文维基百科条目「本杰明·戈达」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [夏尔-瓦朗坦·阿尔康](https://feng20100326.github.io/obscure-knowledge/md/wiki-efa127bfca.md): 夏尔-瓦朗坦·阿尔康（法語：Charles-Valentin Alkan，1813年11月30日—1888年3月29日），犹太血统的法国作曲家，钢琴家。（出处：中文维基百科条目「夏尔-瓦朗坦·阿尔康」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [费利克斯·德莱塞克](https://feng20100326.github.io/obscure-knowledge/md/wiki-def0e5ff4f.md): 费利克斯·奥古斯特·伯恩哈德·德莱塞克（德語：Felix August Bernhard Draeseke；1835年10月7日—1913年2月26日），德国作曲家。早年曾就读于莱比锡音乐学院，但他更接近李斯特与瓦格纳。1861年他到卢塞恩工作，回国后定居于德累斯顿。在19世纪和20世纪初他是最著名的德国作曲家之一，作（出处：中文维基百科条目「费利克斯·德莱塞克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [赫尔曼·格茨](https://feng20100326.github.io/obscure-knowledge/md/wiki-fc2c0cc1b8.md): 赫尔曼·古斯塔夫·格茨（德語：Hermann Gustav Goetz；1840年12月7日—1876年12月3日），德国作曲家。生于东普鲁士柯尼斯堡，在柏林学习，1863年到瑞士工作，任批评家和指挥，并结识了勃拉姆斯，1876年因肺结核逝世。格茨是浪漫主义中期比较重要的德国作曲家之一，作品受门德尔松和舒曼的影响较大，（出处：中文维基百科条目「赫尔曼·格茨」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [约克·鲍文](https://feng20100326.github.io/obscure-knowledge/md/wiki-82d975be8a.md): 埃德温·约克·鲍文（英語：Edwin York Bowen，1884年2月22日—1961年11月23日），英国作曲家，钢琴家。（出处：中文维基百科条目「约克·鲍文」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [威廉·亨利·弗赖](https://feng20100326.github.io/obscure-knowledge/md/wiki-9b5067aafe.md): 威廉·亨利·弗赖（英語：William Henry Fry，1813年8月10日—1864年12月21日），美国作曲家、乐评家，美国古典音乐创作的先驱者之一。他创作了美国最早的重要歌剧《莱奥诺拉》，也是美国最早为大型管弦乐队写作的作曲家。他的《圣诞老人交响曲》有可能是历史上最早把萨克斯风用进管弦乐队的尝试。他也热情支持（出处：中文维基百科条目「威廉·亨利·弗赖」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [法蘭茲·杜普勒](https://feng20100326.github.io/obscure-knowledge/md/wiki-beeac3f5b4.md): 阿爾伯特·法蘭茲·杜普勒（德語：Albert Franz Doppler，1821年10月16日—1883年7月27日）是奧地利蘭堡（Lemberg，現烏克蘭利維夫）出身的作曲家。代表作是改編6首李斯特的鋼琴曲『匈牙利狂想曲』。（出处：中文维基百科条目「法蘭茲·杜普勒」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [让-巴蒂斯特·阿科莱](https://feng20100326.github.io/obscure-knowledge/md/wiki-781e51bfd1.md): 让-巴蒂斯特·阿科莱（法語：Jean-Baptiste Accolay，法語發音：[ʒɑ̃ batist akɔlɛ]，1833年4月17日—1900年8月19日），比利時小提琴家、作曲家及指揮家。（出处：中文维基百科条目「让-巴蒂斯特·阿科莱」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [费利克斯·布鲁门费尔德](https://feng20100326.github.io/obscure-knowledge/md/wiki-f859d0ca5c.md): 费利克斯·米哈伊诺维奇·布鲁门费尔德（俄語：Фе́ликс Миха́йлович Блуменфе́льд，1863年4月19日—1931年1月21日），又译布卢曼菲尔德，是俄罗斯钢琴家、作曲家、指挥家。（出处：中文维基百科条目「费利克斯·布鲁门费尔德」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [地质年代](https://feng20100326.github.io/obscure-knowledge/md/wiki-72592caf10.md): 地質年代（英語：geological age）又稱地質時期（英語：geological time）、地質時間、地史时期，是用來描述地球歷史事件的時間單位，通常在地質學、考古學中使用。依地球歷史發生的重要地質事件作分界，將其劃為若干階段而製作的標度，稱作地質年代表（geologic time scale）或地質年表。（出处：中文维基百科条目「地质年代」地质年代；置信度：存在争议，多种说法并列）
+- [莱奥·德利布](https://feng20100326.github.io/obscure-knowledge/md/wiki-141725600e.md): 克萊芒·菲利貝爾·萊奥·德利伯（法語：Clément Philibert Léo Delibes，1836年2月21日—1891年1月16日），法國作曲家，管風琴家。（出处：中文维基百科条目「莱奥·德利布」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恩里克·格拉纳多斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-108f946ec3.md): 潘塔莱昂·恩里克·科斯坦佐·格拉纳多斯-坎皮尼亚（西班牙語：Pantaléon Enrique Costanzo Granados y Campiña；1867年7月27日—1916年3月24日），加泰罗尼亚钢琴家和古典音乐作曲家。他被看作是民族主义音乐的代表，他的音乐体现出了独特的西班牙风格，他也是一位很有才华的画家（出处：中文维基百科条目「恩里克·格拉纳多斯」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亚历山大·格拉祖诺夫](https://feng20100326.github.io/obscure-knowledge/md/wiki-b3ae0a51a7.md): 亚历山大·康斯坦丁诺维奇·格拉祖诺夫（俄語：Александр Константинович Глазунов，羅馬化：Aleksandr Konstantinovič Glazunov，1865年8月10日—1936年3月21日），又譯葛拉佐諾夫、葛拉祖諾夫、葛拉茲諾夫，俄罗斯作曲家、音乐教育家和指挥家。1906年至（出处：中文维基百科条目「亚历山大·格拉祖诺夫」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [樊尚·丹第](https://feng20100326.github.io/obscure-knowledge/md/wiki-afcb742342.md): 保罗·马里·泰奥多尔·樊尚·丹第（法語：Paul Marie Théodore Vincent d'Indy，1851年3月27日—1931年12月2日），法国作曲家和音乐教育家。（出处：中文维基百科条目「樊尚·丹第」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [埃里希·科恩戈尔德](https://feng20100326.github.io/obscure-knowledge/md/wiki-74042796dd.md): 埃里希·沃尔夫冈·科恩戈尔德（德語：Erich Wolfgang Korngold，1897年5月29日—1957年11月29日），犹太血统的美籍奥地利作曲家。（出处：中文维基百科条目「埃里希·科恩戈尔德」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [夏尔-路易·哈农](https://feng20100326.github.io/obscure-knowledge/md/wiki-d208134b34.md): 夏尔·路易·哈农（法語：Charles-Louis Hanon，1819年7月2日—1900年3月19日），法国作曲家，音乐教育家。代表作有《哈农钢琴练指法》（此为常见译名，原名为《钢琴艺术家的六十首练习曲》），在世界各地被广泛运用为钢琴技巧训练教材。（出处：中文维基百科条目「夏尔-路易·哈农」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [瓦西里·卡林尼科夫](https://feng20100326.github.io/obscure-knowledge/md/wiki-a5b06b26ce.md): 瓦西里·谢尔盖耶维奇·卡林尼科夫（俄語：Василий Сергеевич Калинников，羅馬化：Vasily Sergeyevich Kalinnikov；1866年1月13日—1901年1月11日），俄罗斯作曲家。生于一个贫困的家庭，早年曾入莫斯科音乐学院，但因学费问题辍学，后学习大管演奏以维生。1892年（出处：中文维基百科条目「瓦西里·卡林尼科夫」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [罗伯特·卡亚努斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-bdd1a8d5a1.md): 罗伯特·卡亚努斯（芬蘭語：Robert Kajanus，1856年12月2日—1933年7月6日），芬兰指挥家、作曲家，西贝柳斯之前芬兰最重要的古典音乐界人物之一。他的创作深受芬兰民间传说与民族音乐的影响，并对西贝柳斯的创作有很大的启发，虽然最终后者的光芒几乎将他完全盖过。他作为指挥家，也大大促进了芬兰古典音乐的发展，（出处：中文维基百科条目「罗伯特·卡亚努斯」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿尔丰斯·迪彭布罗克](https://feng20100326.github.io/obscure-knowledge/md/wiki-159d0ceb04.md): 阿尔丰斯·约翰内斯·玛利亚·迪彭布罗克（荷蘭語：Alphonsus Johannes Maria Diepenbrock，1862年9月2日—1921年4月5日），荷兰作曲家，指挥家，文学家。出生于一个天主教家庭，早年学习古典文学，音乐方面全靠自学成才。1894年，辞去教职决定从事音乐事业。后结识了理查·施特劳斯，马勒（出处：中文维基百科条目「阿尔丰斯·迪彭布罗克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [斯蒂芬·海勒](https://feng20100326.github.io/obscure-knowledge/md/wiki-8c2ab545d2.md): 斯蒂芬·海勒（德語：Stephen Heller；1813年5月15日—1888年1月14日），匈牙利作曲家，钢琴家。早年从车尔尼学习，后移居巴黎，成为著名的钢琴演奏家。海勒目前主要由于大量钢琴练习曲知名，特别是他的作品45，46，47号是优秀的练习曲，常用于钢琴教学。（出处：中文维基百科条目「斯蒂芬·海勒」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [古斯塔夫·夏庞蒂埃](https://feng20100326.github.io/obscure-knowledge/md/wiki-36dd0f9ce6.md): 古斯塔夫·夏庞蒂埃（法語：Gustave Charpentier，法語發音：[ɡystav ʃaʁpɑ̃tje]；1860年6月25日—1956年2月18日），法國作曲家。生于一个工人家庭，早年曾在纺织厂做过工，后来得到资助进入巴黎音乐学院。1887年获罗马大奖，1900年写出成名作《路易丝》，該作盛演不衰。（出处：中文维基百科条目「古斯塔夫·夏庞蒂埃」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莫里斯·埃马努埃尔](https://feng20100326.github.io/obscure-knowledge/md/wiki-8aeeb68b8d.md): 玛利·弗朗索瓦·莫里斯·埃马努埃尔（法語：Marie François Maurice Emmanuel；1862年5月2日—1938年12月14日）是一名法国作曲家、音乐学家、音乐教育家。早年在第戎度过，后入巴黎音乐学院，从德利布和弗兰克学习，并与德彪西结为好友。他在音乐史研究方面用功特深，后来成为古希腊音乐研究的权（出处：中文维基百科条目「莫里斯·埃马努埃尔」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿加特·巴克-格伦达尔](https://feng20100326.github.io/obscure-knowledge/md/wiki-123c64af20.md): 阿加特·巴克-格伦达尔（挪威語：Agathe Backer-Grøndahl；1847年12月1日—1907年6月4日），挪威钢琴家，作曲家。早年学习钢琴演奏，很快成为一名出色的音乐会钢琴家。1865年到柏林学习，后又到魏玛师从李斯特，并与格里格成为好友。晚年因病致聋，不得不放弃演出。她的作品数量很多，艺术歌曲优美动听（出处：中文维基百科条目「阿加特·巴克-格伦达尔」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [艾米·比奇](https://feng20100326.github.io/obscure-knowledge/md/wiki-ea33bad307.md): 艾米·玛西·切妮·比奇（英語：Amy Marcy Cheney Beach，1867年9月5日—1944年12月27日），常被称为“比奇夫人”，美国作曲家，钢琴家。（出处：中文维基百科条目「艾米·比奇」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿尔弗雷德·希尔](https://feng20100326.github.io/obscure-knowledge/md/wiki-7cf5e6ef8e.md): 阿尔弗雷德·弗朗西斯·希尔，CMG，OBE（英語：Alfred Francis Hill，1869年12月16日—1960年10月30日），澳大利亚作曲家、指挥家，生于墨尔本，早年在新西兰生活。曾在莱比锡学习音乐，并在莱比锡布商大厦管弦乐团演奏小提琴。返回大洋洲后在新西兰待了一段时间，最后在悉尼定居，并致力于澳大利亚的（出处：中文维基百科条目「阿尔弗雷德·希尔」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [路易斯·莫罗·戈特沙尔克](https://feng20100326.github.io/obscure-knowledge/md/wiki-a0301da446.md): 路易斯·莫罗·戈特沙尔克（英語：Louis Moreau Gottschalk；1829年5月8日—1869年12月28日），美国作曲家，钢琴家。他是犹太人和克里奥尔人的混血儿，早年在路易斯安那的生活在他的创作中留下了鲜明的印记。1842年到欧洲发展，但被巴黎音乐学院拒收，后来作为钢琴演奏家成名。回到美洲后，他在中南美（出处：中文维基百科条目「路易斯·莫罗·戈特沙尔克」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [代 (地质学)](https://feng20100326.github.io/obscure-knowledge/md/wiki-e6330b0025.md): 代（era）是地球地質年代的時間單位之一，每個「代」時間長達數億年不等。一個「宙」可以細分為數個「代」，例如显生宙分为古生代、中生代和新生代，代表宏观化石记录中的主要阶段。代與代之間以灾难性灭绝事件为界线，P-T界线是古生代和中生代的分界，K-T界线是中生代和新生代的分界。一些证据顯示在這些界線上，發生過灾难性的陨石撞（出处：中文维基百科条目「代 (地质学)」地质年代；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [纪 (地质学)](https://feng20100326.github.io/obscure-knowledge/md/wiki-94a5fe0c4f.md): 纪（period）是地质学上的时间单位，将代区分为更小的时间周期，同理代把宙区分为更小的周期。在地球科学里岩石、尤其是成序列的岩石叫地层。（出处：中文维基百科条目「纪 (地质学)」地质年代；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [朱塞佩·加里波第 (作曲家)](https://feng20100326.github.io/obscure-knowledge/md/wiki-3073338e49.md): 朱塞佩·加里波第（Giuseppe Garibaldi，1819年—1908年5月25日）是一位意大利作曲家和风琴演奏家。他出生和逝世在利古里亚的因佩里亚附近的海岸小镇奇普雷萨。他不仅是一位富裕的地主，还是一位风琴演奏家和钢琴家。过去在周日，他常常在邻近的两座教堂里演奏风琴并指挥小型唱诗班，后来他改为在白天为婚礼和舞会（出处：中文维基百科条目「朱塞佩·加里波第 (作曲家)」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [米卡洛尤斯·孔斯坦蒂纳斯·丘尔廖尼斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-fa31309264.md): 米卡洛尤斯·孔斯坦蒂纳斯·丘尔廖尼斯（立陶宛語：Mikalojus Konstantinas Čiurlionis，波蘭語：Mikołaj Konstanty Czurlanis，1875年9月22日—1911年4月10日），立陶宛画家、作曲家、作家。（出处：中文维基百科条目「米卡洛尤斯·孔斯坦蒂纳斯·丘尔廖尼斯」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [西格蒙德·冯·豪泽格尔](https://feng20100326.github.io/obscure-knowledge/md/wiki-23c8d99d59.md): 齐格蒙德·冯·豪泽格尔（德語：Siegmund von Hausegger，1872年8月16日—1948年10月10日），又译豪瑟格或豪塞格，奥地利作曲家，指挥家。他生于格拉茨，是音乐学家弗里德里希·冯·豪泽格尔（Friedrich von Hausegger，1837-1899）之子。1920至1938年，他在慕尼（出处：中文维基百科条目「西格蒙德·冯·豪泽格尔」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [葭萌关之战](https://feng20100326.github.io/obscure-knowledge/md/wiki-64658e23b8.md): 葭萌关之战是14世纪罗贯中历史小说《三国演义》中于三国之前的公元214年发生于军阀刘备与张鲁之间的一场虚构战役。（出处：中文维基百科条目「葭萌关之战」三国演义情节；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [虎牢关之战](https://feng20100326.github.io/obscure-knowledge/md/wiki-c1eaf856ad.md): 虎牢关之战是罗贯中历史小说《三国演义》的一场虚构战役，交战双方为董卓和关东诸侯联军，是東漢末年190年董卓讨伐战的一部分。陈寿的历史著作《三国志》对此战毫无记载。（出处：中文维基百科条目「虎牢关之战」三国演义情节；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [长沙之战 (三国演义)](https://feng20100326.github.io/obscure-knowledge/md/wiki-2631e48f4c.md): 长沙之战是罗贯中小说《三国演义》第53章描述的小规模军事冲突，发生于荆州长沙，對戰雙方為刘备和韩玄勢力，此战將日後加入蜀汉的大将黄忠和魏延引入故事。（出处：中文维基百科条目「长沙之战 (三国演义)」三国演义情节；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [藤甲军](https://feng20100326.github.io/obscure-knowledge/md/wiki-284aeee6e1.md): 藤甲軍，《三国演義》第九十回登場的军队。南蛮之地烏戈国王兀突骨属下的战斗军队。（出处：中文维基百科条目「藤甲军」三国演义情节；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [骂死王朗](https://feng20100326.github.io/obscure-knowledge/md/wiki-9bb55ef67c.md): 骂死王朗，是《三国演义》等文化作品中根据正史的虚构情节，背景为三国时代，讲述武侯北伐期间诸葛亮和王朗在阵前舌战，王朗游说诸葛亮投降，诸葛亮则斥骂王朗是乱臣贼子，漢朝的叛徒，令王朗气愤倒地而死。（出处：中文维基百科条目「骂死王朗」三国演义情节；置信度：存在争议，多种说法并列）
+- [元朝民變](https://feng20100326.github.io/obscure-knowledge/md/wiki-bcd72b7723.md): 元朝民變是指1276年至1367年，蒙古人建立的元朝统治中国时期所发生的民變。其中最为知名的有红巾军刘福通起义、郭子兴起义及张士诚起义、孫德崖起義等，另外元末民變領袖也有陳漢皇帝陳友諒、浙東方國珍等人。（出处：中文维基百科条目「元朝民變」元朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [延祐復科](https://feng20100326.github.io/obscure-knowledge/md/wiki-09bb2df634.md): 延祐復科，是元朝于元仁宗在位时恢复科举的历史事件。（出处：中文维基百科条目「延祐復科」元朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [洪都保卫战](https://feng20100326.github.io/obscure-knowledge/md/wiki-b99ebd1772.md): 洪都保衛戰，又稱洪都之戰，是元朝末年陳友諒和朱元璋在洪都（今江西省南昌市）進行的一次戰役。（出处：中文维基百科条目「洪都保卫战」元朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [元缅战争](https://feng20100326.github.io/obscure-knowledge/md/wiki-7fbda01876.md): 元缅战争（မွန်ဂို–မြန်မာ စစ် (၁၂၇၇–၁၂၈၇)）是1277年至1287年间元朝皇帝忽必烈派军攻打缅甸蒲甘王朝而引發的战争。战争以元军胜利、蒲甘王朝沦为元朝附庸国而告终。（出处：中文维基百科条目「元缅战争」元朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [戊戌选试](https://feng20100326.github.io/obscure-knowledge/md/wiki-ef9bb01461.md): 戊戌选试，1238年，蒙古帝国考试儒生的活动，为蒙元时代实行科举制度的前奏。（出处：中文维基百科条目「戊戌选试」元朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凉州会盟](https://feng20100326.github.io/obscure-knowledge/md/wiki-06aa7d5d90.md): 凉州会盟，是指蒙古征服吐蕃期间吐蕃归顺蒙古的事件，薩迦巴宗教领袖萨迦·班智达与蒙古宗王阔端于1247年在凉州举行会盟，双方议定将吐蕃地区纳入大蒙古国统治。（出处：中文维基百科条目「凉州会盟」元朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大都政變](https://feng20100326.github.io/obscure-knowledge/md/wiki-9c0a13d6ae.md): 大都政變，是指1307年，元成宗死后，元朝的皇位继承斗争。（出处：中文维基百科条目「大都政變」元朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [建国号诏](https://feng20100326.github.io/obscure-knowledge/md/wiki-ff3ce06bb4.md): 建國號詔，是元世祖忽必烈於至元八年（1271年）改大蒙古國國號為大元的詔令。（出处：中文维基百科条目「建国号诏」元朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [基塞爾](https://feng20100326.github.io/obscure-knowledge/md/wiki-48cbb16fe7.md): 基塞爾（愛沙尼亞語：kissell、芬蘭語：kiisseli、拉特加萊語：keiseļs、拉脫維亞語：ķīselis、立陶宛語：kisielius、波蘭語：kisiel、烏克蘭語：кисiль，羅馬化：kysil、俄語：кисель，羅馬化：kisel）是一種用水果製作的甜點。基塞爾形狀粘稠，做法是在果汁中加入糖、玉米（出处：中文维基百科条目「基塞爾」食品小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鳳山縣志](https://feng20100326.github.io/obscure-knowledge/md/wiki-6a7e337ad4.md): 鳳山縣志是清朝鳳山縣的方志，於康熙五十九年（1720年）刊行，主修者是鳳山縣知縣李丕煜。全書共有十卷，附卷首一卷。（出处：中文维基百科条目「鳳山縣志」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [諸羅縣志](https://feng20100326.github.io/obscure-knowledge/md/wiki-e82fde644a.md): 諸羅縣志是清朝諸羅縣的方志，於康熙五十六年（1717年）完成，由諸羅縣知縣周鍾瑄負責主修，陳夢林、李欽文編纂。為臺灣第一本「縣志」。全書共有十二卷，附卷首一卷。（出处：中文维基百科条目「諸羅縣志」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [臺灣縣志](https://feng20100326.github.io/obscure-knowledge/md/wiki-74ff684f32.md): 《臺灣縣志》是清朝臺灣縣的方志，於康熙五十九年（1720年）完成，主修者是時任臺灣府海防補盜同知兼攝臺灣縣事的王禮，為清朝臺灣最初三縣中最晚完成的「縣志」。全書共有十卷。（出处：中文维基百科条目「臺灣縣志」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [澎湖志略](https://feng20100326.github.io/obscure-knowledge/md/wiki-d12231c985.md): 《澎湖志略》是清朝澎湖廳的方志，約於乾隆八年（1743年）以後刊行，為第一本專寫澎湖一地之事的史書，創修者是澎湖通判周于仁，其後由胡格增輯。全書共有二十篇，不分卷。（出处：中文维基百科条目「澎湖志略」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [澎湖紀略](https://feng20100326.github.io/obscure-knowledge/md/wiki-c241c7ba53.md): 《澎湖紀略》是清朝澎湖廳的方志，完成時間約是在乾隆三十四年（1769年），付梓則約是在乾隆三十六年（1771年）以後，澎湖通判胡建偉編纂。全書共有十二卷。（出处：中文维基百科条目「澎湖紀略」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恆春縣志](https://feng20100326.github.io/obscure-knowledge/md/wiki-9bc43df884.md): 恆春縣志是清朝恆春縣的方志，書成於光緒二十年（1894年），在當時並未刊行，主修者是恆春縣知縣陳文緯，總纂為浙江人屠繼善。全書共有二十二卷，另有卷首、卷末。（出处：中文维基百科条目「恆春縣志」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [金門志](https://feng20100326.github.io/obscure-knowledge/md/wiki-83acf2002d.md): 《金門志》，金門一地的地方志，清林焜熿纂，其子林豪續修。林焜熿曾在福建興泉永道周凱底下編纂《廈門志》（1830年－1832年時），遂參照《廈門志》體例撰寫《金門志》若干卷，耗時兩年完成，但未刻印。同治年間，林豪續修此書，志稿經傅炳煌刪訂後，於光緒八年（1882年）才刻印成書。（出处：中文维基百科条目「金門志」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [康熙福建通志臺灣府](https://feng20100326.github.io/obscure-knowledge/md/wiki-ab04b4a408.md): 《康熙福建通志臺灣府》原題名《康熙福建通志抄錄》，是臺灣總督府圖書館派人將康熙年間出版的《福建通志》中關於臺灣府的部分抄錄下來，集中成冊之書。（出处：中文维基百科条目「康熙福建通志臺灣府」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [澎湖廳志](https://feng20100326.github.io/obscure-knowledge/md/wiki-9900307c4b.md): 《澎湖廳志》，清代澎湖廳地方志，由「金門文人」林豪編纂，初稿成書於光緒四年（1878年），光緒二十年（1894年）正式刊行；《澎湖廳志》亦為自《澎湖志略》、《澎湖紀略》、《澎湖續編》後，臺灣清領時期最後一本澎湖廳的志書。（出处：中文维基百科条目「澎湖廳志」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [淡水廳志](https://feng20100326.github.io/obscure-knowledge/md/wiki-36f1055e26.md): 《淡水廳志》是臺灣清治時期，以淡水廳為對象所撰寫的地方志書，在陳培桂的定本於同治十年（1871年）出版之前有鄭用錫、林豪與楊浚纂修的稿本。但由於認為陳培桂《淡水廳志》有不少錯誤，林豪寫有〈淡水廳志訂謬〉加以批評。（出处：中文维基百科条目「淡水廳志」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [淡水廳志稿](https://feng20100326.github.io/obscure-knowledge/md/wiki-a8045c9698.md): 《淡水廳志稿》是清道光時由鄭用錫纂輯而成的方志，是因為當時福建省有編輯《福建通志》需要而採訪製作的書籍。完稿時並未刊行，但書稿成為日後編纂《淡水廳志》的資料。（出处：中文维基百科条目「淡水廳志稿」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [嘉義市志](https://feng20100326.github.io/obscure-knowledge/md/wiki-84a4a71316.md): 《嘉義市志》是臺灣嘉義市自1982年升格為省轄市以來的首部官方通志。全書由嘉義市政府委託國立中正大學歷史學系團隊編纂，顏尚文教授擔任總編纂、中央研究院臺灣史研究所研究員許雪姬擔任顧問，共計十卷（另設卷首、卷尾），分為十五冊出版，總字數逾250萬字。全書統一以1999年（民國88年）6月為斷代點，系統記錄嘉義地區自史前諸（出处：中文维基百科条目「嘉義市志」台灣地方志；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [水飛薊素](https://feng20100326.github.io/obscure-knowledge/md/wiki-4d70d99378.md): 水飛薊素（英語：silibinin (INN)，silybin）是種抗氧化劑和藥物，從一種名為乳薊（milk thistle）的植物提煉而成，是該植物的主要活性成分之一。本藥獲批准用於治療肝中毒、慢性肝炎及肝硬化，但其效用尚未完全確立。Silymarin是乳薊的一种标准提取物，其主要成分除了水飛薊素外还有几种黄酮木酚。（出处：中文维基百科条目「水飛薊素」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亞甲藍](https://feng20100326.github.io/obscure-knowledge/md/wiki-4535e4c1df.md): 亞甲藍 (INN:methylthioninium chloride，也稱methylene blue)，又称亚甲基蓝、次甲基蓝、次甲蓝，其他俗称旧称有：美蓝、品藍、甲烯蓝、瑞士藍（Swiss blue），是一種用作染料和藥物的鹽類。作為藥物，它主要用於治療正鐵血紅蛋白血症。它曾被用於治療氰化物中毒和泌尿道感染，但這類（出处：中文维基百科条目「亞甲藍」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [解磷定](https://feng20100326.github.io/obscure-knowledge/md/wiki-289f0f5e34.md): 解磷定（pralidoxime, 2-pyridine aldoxime methyl, 2-PAM）是一种肟类乙酰胆碱酯酶复活剂。本品的盐酸盐氯解磷定和氢碘酸盐碘解磷定，溶解度大、溶液稳定、无刺激性，可以用于肌肉或静脉注射。（出处：中文维基百科条目「解磷定」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [解毒剂](https://feng20100326.github.io/obscure-knowledge/md/wiki-f3cf207648.md): 解毒剂指可以解除毒性的物质。（出处：中文维基百科条目「解毒剂」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亚硝酸异戊酯](https://feng20100326.github.io/obscure-knowledge/md/wiki-d445378062.md): 亚硝酸异戊酯（分子式：C5H11ONO，示性式：(CH3)2CHCH2CH2ONO）是异戊醇生成的亞硝酸酯。（出处：中文维基百科条目「亚硝酸异戊酯」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [二巯基丙醇](https://feng20100326.github.io/obscure-knowledge/md/wiki-1d820ac7c9.md): 二巰基丙醇（英語：dimercaprol），也稱為英國抗路易氏劑（英語：British anti-Lewisite，簡稱BAL)、二巯丙醇、與双硫代甘油，是一種用於治療急性砷、汞、金和鉛中毒的藥物。它也可用於治療銻、鉈或鉍中毒，然而這些用途的證據仍存在爭議。藥物透過肌肉注射方式給藥。（出处：中文维基百科条目「二巯基丙醇」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Rush Poppers](https://feng20100326.github.io/obscure-knowledge/md/wiki-0e629329e8.md): Rush Poppers，又可简称芳香剂、Rush或Poppers，是各种亚硝酸酯——特别是亚硝酸异丙酯（isopropyl nitrite）、亚硝酸异丁酯（isobutyl nitrite）以及较为罕见的亚硝酸正丁酯（butyl nitrite）和亚硝酸异戊酯（amyl nitrite）——的代称。（出处：中文维基百科条目「Rush Poppers」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [葡萄糖酸钙](https://feng20100326.github.io/obscure-knowledge/md/wiki-20fb25052b.md): 葡萄糖酸鈣（英語：Calcium gluconate）是鈣鹽形式的葡萄糖酸，可用作礦物質補充劑及藥物。作藥物用時是透過靜脈注射方式來治療低血鈣症、高鉀血症和高鎂血症。一般是飲食中鈣含量不足時才需補充。補充鈣可用在治療或是預防骨質疏鬆症或佝僂病。通常的攝取方式是透過口服及靜脈注射，不建議採肌肉注射方式。（出处：中文维基百科条目「葡萄糖酸钙」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [2,3-二巯基丙磺酸](https://feng20100326.github.io/obscure-knowledge/md/wiki-df96f15b46.md): 2,3-二巯基丙磺酸（英文缩写：DMPS），它的钠盐（商品名：Unithiol、Dimaval、螯金拔）作为螯合剂可以与多种重金属离子螯合，因此可以作为重金属中毒的解毒剂。合成2，3-二巯基丙磺酸的方法是由来自基辅的Petrunkin在1956年首先报道的，随后以Unithiol的药物名称列入苏联指定的官方药物。（出处：中文维基百科条目「2,3-二巯基丙磺酸」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亚硝酸正丁酯](https://feng20100326.github.io/obscure-knowledge/md/wiki-b2ee18754f.md): 亚硝酸正丁酯是正丁醇的亚硝酸酯，會用作娛樂性藥物情慾芳香劑。但也是氰化物中毒的解毒劑。（出处：中文维基百科条目「亚硝酸正丁酯」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乙醯半胱氨酸](https://feng20100326.github.io/obscure-knowledge/md/wiki-5c12fb8395.md): N-乙醯半胱氨酸（N-acetylcysteine，NAC）或乙醯半胱氨酸（acetylcysteine）、N-乙醯-ʟ-半胱氨酸（N-acetyl-ʟ-cysteine），商品名富露施（英語：Fluimucil）等，是半胱氨酸的前体药物，也是 ʟ-半胱氨酸的 N-乙酰化衍生物。NAC可用作黏液溶解剂，用于支气管肺病的（出处：中文维基百科条目「乙醯半胱氨酸」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亞硝酸甲酯](https://feng20100326.github.io/obscure-knowledge/md/wiki-9caa777d1c.md): 亞硝酸甲酯（Methyl nitrite）是一种有机化合物，化学式為CHA3O−NO，是结构最簡單的亚硝酸酯，標準狀態下為氣態。（出处：中文维基百科条目「亞硝酸甲酯」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [醫用酒精](https://feng20100326.github.io/obscure-knowledge/md/wiki-52910cb6d9.md): 乙醇是醫療中最常用的殺菌劑、消毒劑及解毒剂。（出处：中文维基百科条目「醫用酒精」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [4-甲基吡唑](https://feng20100326.github.io/obscure-knowledge/md/wiki-759d1a47e7.md): 4-甲基吡唑（INN: fomepizole ）是一种用于治疗甲醇或乙二醇中毒的药物。可单独使用，也可与血液透析同时使用。通常利用静脉注射的方式给药。（出处：中文维基百科条目「4-甲基吡唑」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亞硝酸乙酯](https://feng20100326.github.io/obscure-knowledge/md/wiki-e5bd7ffc59.md): 化合物亚硝酸乙酯是示性式为C2H5ONO的亞硝酸酯。它可以由乙醇制备，其分子式和硝基乙烷相同，為其官能基異構物。（出处：中文维基百科条目「亞硝酸乙酯」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亞硝酸異丙酯](https://feng20100326.github.io/obscure-knowledge/md/wiki-e3a74e007e.md): 亞硝酸異丙酯，示性式：CH3CH(ONO)CH3，是由異丙醇的衍生亞硝酸酯。它在常溫常壓下呈為澄清的淡黄色油狀液體。（出处：中文维基百科条目「亞硝酸異丙酯」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [去鐵胺](https://feng20100326.github.io/obscure-knowledge/md/wiki-0cd455fb69.md): 去鐵胺 （英語：Deferoxamine ，簡稱DFOA，也可寫為desferrioxamine），以Desferal品牌在市面銷售，是一種可與鐵和鋁結合的藥物，專門用於治療鐵中毒、因多次輸血或具有遺傳性疾病而導致的血色沉著病以及個體因透析導致鋁中毒。此藥物係透過肌肉注射、靜脈注射或皮下注射方式給藥。（出处：中文维基百科条目「去鐵胺」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [去铁酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-feba2ef1e9.md): 去铁酮（INN：deferiprone），是一种铁螯合剂，用于不耐受或不愿意接受现有螯合剂治疗的铁负荷过多的地中海贫血患者，中文商品名为奥贝安可。其于1994年推出用于治疗地中海贫血，成为第一个用于治疗地贫的口服铁螯合剂。2011年10月通过FDA批准。至今已在欧盟、加拿大、美国等多个国家获得批准。（出处：中文维基百科条目「去铁酮」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硫酸魚精蛋白](https://feng20100326.github.io/obscure-knowledge/md/wiki-950c0f33a5.md): 硫酸魚精蛋白（INN:protamine sulfate）是一種用於逆轉肝素作用的藥物。它專門用於肝素過量、低分子量肝素過量，以及在分娩和心臟手術期間逆轉肝素的作用。（出处：中文维基百科条目「硫酸魚精蛋白」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [溴己新](https://feng20100326.github.io/obscure-knowledge/md/wiki-a5ae79ad17.md): 溴己新（英語：Bromhexine），商品名必嗽平（英語：Bisolvon）或氣舒痰等，是一種黏液溶解劑藥物，用於治療與黏稠或過量黏液相關的呼吸系統疾病。 該藥於1950年代末在勃林格殷格翰的研究實驗室開發，作為藥物活性成分使用，並於1961年獲得專利。1963年以商標Bisolvon®介紹上市，並於1966年開始投入（出处：中文维基百科条目「溴己新」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氟馬西尼](https://feng20100326.github.io/obscure-knowledge/md/wiki-e8a3b2725a.md): 氟馬西尼（英語：flumazenil或英語：flumazepil），是一種選擇性GABAA 受體拮抗劑。 可經注射或鼻內途徑給藥。在治療上，它作為苯二氮平類藥物的拮抗劑與解毒劑（尤其在使用過量時），作用機轉為競爭性抑制。（出处：中文维基百科条目「氟馬西尼」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [羥鈷胺](https://feng20100326.github.io/obscure-knowledge/md/wiki-bab58d4048.md): 羥（qiǎng）钴胺（INN：hydroxocobalamin，hydroxycobalamin，OHCbl），又称维生素B12a，是一种存在于食物中的维生素，作為营养补充品使用，用于治疗包括恶性贫血的维生素B12缺乏症。羟钴胺的其它用处包括治疗氰化物中毒、雷伯氏遗传性视神经萎缩症和中毒弱视。給藥途徑有肌内注射或静脉注（出处：中文维基百科条目「羥鈷胺」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [泉州市舶提举司](https://feng20100326.github.io/obscure-knowledge/md/wiki-4a76cfe422.md): 泉州市舶提举司，简称泉州市舶司，位于今福建省泉州市鲤城区，屬於中国古代海关管理机构。泉州港兴于唐，盛于宋元，衰于明中叶。据道光《晉江縣志》记：市舶提举司在府治南水仙门内。有关方志记载：南薰门在市舶司之旁。即今泉州市内水门巷竹街南薰门（水门）遗址西北，西到水仙宫，东到三义庙，北到马坂巷洪厝山。北宋元祐二年（1087年），（出处：中文维基百科条目「泉州市舶提举司」元朝经济；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [构成主义 (艺术)](https://feng20100326.github.io/obscure-knowledge/md/wiki-9da0cf768e.md): 构成主义（俄語：конструктивизм，羅馬化：konstruktivizm）是20世纪早期发源于俄罗斯的艺术运动，由弗拉基米尔·塔特林和亚历山大·罗琴科于1915年创立。构成主义艺术抽象而冷峻，旨在反映现代工业社会和城市空间。该运动摒弃装饰性的风格化，转而采用工业化的材料组合。构成主义者支持艺术服务于宣传和社会（出处：中文维基百科条目「构成主义 (艺术)」建築風格；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [饒子儀](https://feng20100326.github.io/obscure-knowledge/md/wiki-8c33765dbf.md): 饒子儀（?—?），字元禮。北宋學者。（出处：中文维基百科条目「饒子儀」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡沂](https://feng20100326.github.io/obscure-knowledge/md/wiki-32ae28d3d2.md): 胡沂（1106年—1174年），字周伯，浙江余姚人，南宋学者、诤臣。（出处：中文维基百科条目「胡沂」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [徐無黨](https://feng20100326.github.io/obscure-knowledge/md/wiki-90142ef3a8.md): 徐無黨（1024年—1086年），初名光，浙江永康五崗塘村人。（出处：中文维基百科条目「徐無黨」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [馬依澤](https://feng20100326.github.io/obscure-knowledge/md/wiki-fa11183ea7.md): 馬依澤（921年7月29日—1005年6月19日），號漁叟，西域魯穆國人，伊斯蘭星曆學家，通天文精曆算。（出处：中文维基百科条目「馬依澤」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [彭惟孝](https://feng20100326.github.io/obscure-knowledge/md/wiki-b51f3030f8.md): 彭惟孝（1135年1月17日—1207年6月5日），字孝求，自號求志居士，又號玉峰老人，江西泰和人。是彭仲弼的二兒子，彭仲文的姪子，彭琮的孫子，彭述的曾孫。（出处：中文维基百科条目「彭惟孝」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [許叔微](https://feng20100326.github.io/obscure-knowledge/md/wiki-cacd9d0ad6.md): 許叔微（1079年—1154年），字知可，宋代真州（今江蘇仪征市）人，南宋中醫學家。（出处：中文维基百科条目「許叔微」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡寅](https://feng20100326.github.io/obscure-knowledge/md/wiki-7f5a18ae4f.md): 胡寅（1098年—1156年），字明仲，人称致堂先生，建宁崇安（今武夷山市）人，宋朝官员、学者。（出处：中文维基百科条目「胡寅」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡则](https://feng20100326.github.io/obscure-knowledge/md/wiki-d0cde34dcd.md): 胡则（963年—1039年），初名厕，字子正，北宋名臣，婺州永康人，一生历仕太宗、仁宗、真宗三朝，“十握州符，六持使节”，为官四十八载。卒后在浙江民间逐渐成为信仰的对象，被称为胡公、胡公大帝。（出处：中文维基百科条目「胡则」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [陈京 (越南)](https://feng20100326.github.io/obscure-knowledge/md/wiki-64ad2ad7d7.md): 陳京（越南語：Trần Kinh／陳京，?—?），是越南陳朝開國皇帝陳太宗陳煚的高祖父。陳京原是中国（宋朝）闽人，一說桂林人。陳京移居越南即墨乡（今越南南定省美禄县），開始世代从事渔业。《齊東野語》記載陳京原名謝升卿，殺人后逃亡安南。陳京之孫陈李的女兒嫁給李惠宗，陈氏成为外戚之家。陈李之子陈嗣庆、陈承先后掌握李朝朝政。（出处：中文维基百科条目「陈京 (越南)」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [龙衮](https://feng20100326.github.io/obscure-knowledge/md/wiki-a68368291e.md): 龙衮（?—?），字君章，吉州永新（今属江西）人。（出处：中文维基百科条目「龙衮」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鄭瑴](https://feng20100326.github.io/obscure-knowledge/md/wiki-1770d50ee7.md): 郑瑴（jué）（1080年—1129年），字致刚，南宋建州人。（出处：中文维基百科条目「鄭瑴」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [许洞](https://feng20100326.github.io/obscure-knowledge/md/wiki-7637e31b8b.md): 许洞（約976年—約1015年），字洞夫，一作淵夫，北宋吴郡（今江苏省苏州市）人。太子洗馬許仲容之子，壽昌縣太君許氏之兄，科學家沈括的二舅。（出处：中文维基百科条目「许洞」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鄭樵](https://feng20100326.github.io/obscure-knowledge/md/wiki-3e0bda39b3.md): 鄭樵（1104年5月7日—1162年4月3日），字漁仲，自号溪西遗民，南宋興化軍莆田（今福建莆田）人，宋代史學家、目錄學家，世稱夾漈先生。（出处：中文维基百科条目「鄭樵」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [项安世](https://feng20100326.github.io/obscure-knowledge/md/wiki-9f9fa8d4bf.md): 項安世（1153年—1208年），字平甫，號平庵。其先括蒼（今浙江麗水）人，後家江陵（今屬湖北）。（出处：中文维基百科条目「项安世」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [吳棫](https://feng20100326.github.io/obscure-knowledge/md/wiki-79dc137e9b.md): 吳棫（约1100年—1155年），字才老，兩宋官員，音韻學家，舒州（今安徽省潜山市）人。（出处：中文维基百科条目「吳棫」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [潘鯁](https://feng20100326.github.io/obscure-knowledge/md/wiki-cf21f1e686.md): 潘鯁（1036年—1098年），字昌言，北宋齐安人。（出处：中文维基百科条目「潘鯁」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [魏泰](https://feng20100326.github.io/obscure-knowledge/md/wiki-ad5bf2c051.md): 魏泰（?—?），字道輔，號漢上丈人，晚號臨漢隱居，襄陽鄧城（今湖北省襄樊市）人，北宋词人，約活動於宋神宗、哲宗、徽宗時期。（出处：中文维基百科条目「魏泰」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [梁灏](https://feng20100326.github.io/obscure-knowledge/md/wiki-6e803c475f.md): 梁灏（963年—1004年），字太素，宋朝郓州须城（今山东东平）人。與子梁固同登狀元，是史上僅有「父子狀元」。（出处：中文维基百科条目「梁灏」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [焦千之](https://feng20100326.github.io/obscure-knowledge/md/wiki-b8997adf5b.md): 焦千之（?—?），字伯强，颍州焦陂（今阜南县焦陂镇）人。（出处：中文维基百科条目「焦千之」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [李合戎](https://feng20100326.github.io/obscure-knowledge/md/wiki-408accd377.md): 李合戎（?—?），宋朝荆湖北路（今湖北省一带）江陵府松滋县人。（出处：中文维基百科条目「李合戎」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [雷進](https://feng20100326.github.io/obscure-knowledge/md/wiki-e89ab7ea57.md): 陳萬信（11世纪?—？）及雷进（11世纪?—1136年），南宋初年起事领袖。（出处：中文维基百科条目「雷進」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡一桂](https://feng20100326.github.io/obscure-knowledge/md/wiki-40b3a01eba.md): 胡一桂（1247年—1326年），字廷芳。婺源梅田人。（出处：中文维基百科条目「胡一桂」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大溈法泰](https://feng20100326.github.io/obscure-knowledge/md/wiki-746fe6316b.md): 大溈法泰（?—?），宋朝僧人，別名佛性法泰大溈泰、佛性泰。號佛性，俗姓李，漢州（今四川廣漢）人。曾奉敕居潭州大溈山。為南嶽下十五世，圓悟克勤禪師法嗣。（出处：中文维基百科条目「大溈法泰」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [白雲守端](https://feng20100326.github.io/obscure-knowledge/md/wiki-91e06c5d55.md): 白雲守端（1025年—1072年），湖南衡陽人，宋代禪僧，二十歲依茶陵郁和尚出家受具足戒；後參謁臨濟宗支派楊岐方會禪師，法嗣於楊岐派楊岐方會禪師。白雲守端禪師繼承其法嗣後，歷住於各禪院所，於圓通崇勝禪院、安徽法華山證道禪院、龍門山乾明禪院、興化禪院、白雲山海會禪院廣弘楊岐宗派。（出处：中文维基百科条目「白雲守端」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [雲蓋智本](https://feng20100326.github.io/obscure-knowledge/md/wiki-b2c8a495ab.md): 雲蓋智本（1035年—1107年）是北宋的一位僧人，潭州雲蓋山的禪師，筠州高安（今屬江西）人，俗姓郭氏。（出处：中文维基百科条目「雲蓋智本」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [晦堂祖心](https://feng20100326.github.io/obscure-knowledge/md/wiki-4250f982c8.md): 晦堂祖心（1025年—1100年），宋代僧人，隆興府(今江西南昌)黃龍祖心寶覺禪師，南雄始興(廣東始興縣)人，俗姓鄔氏，號晦堂。年十九依龍山寺惠全禪師出家，法嗣臨濟宗黃龍派黃龍慧南禪師。（出处：中文维基百科条目「晦堂祖心」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [東林常總](https://feng20100326.github.io/obscure-knowledge/md/wiki-4742d47855.md): 東林常總（1025年—1091年）江州東林常總禪師，宋代臨濟宗僧人，劍州尤溪(四川劍閣)人，俗姓施氏，字照覺，又稱常聰。十一歲時依寶雲寺文兆法師出家。從建州（福建）大中寺契恩律師受具足戒。（出处：中文维基百科条目「東林常總」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大陽警玄](https://feng20100326.github.io/obscure-knowledge/md/wiki-d0da6249bf.md): 大陽警玄（948年—1027年）大陽警玄禪師，宋代曹洞宗僧人，俗姓張，江夏(今湖北武昌)人。避國諱，改名為警延，後駐錫郢州大陽山，（出处：中文维基百科条目「大陽警玄」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [保寧仁勇](https://feng20100326.github.io/obscure-knowledge/md/wiki-1d0e03098c.md): 保寧仁勇禪師（?—?），俗姓竺，浙江四明人，宋代臨濟宗楊岐派僧人。初學天台教觀，曾禮謁於雪竇重顯禪師，後往湖南潭州雲蓋山，投入楊岐方會門下，法嗣於楊岐方會禪師。（出处：中文维基百科条目「保寧仁勇」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [唐子正 (北宋)](https://feng20100326.github.io/obscure-knowledge/md/wiki-1cc2e8acc2.md): 唐子正（?—1077年），字幾卿，北宋興安人。（出处：中文维基百科条目「唐子正 (北宋)」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [李彌世](https://feng20100326.github.io/obscure-knowledge/md/wiki-2d40bf1b6f.md): 李彌世（約1216年—？），南宋儒學者、政治人物。祖籍新安，後定居於饒州浮梁（今江西省景德鎮市浮梁縣）。子李心道，兄李雷應，妻吳氏。（出处：中文维基百科条目「李彌世」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [李侗](https://feng20100326.github.io/obscure-knowledge/md/wiki-b8a9f06b4c.md): 李侗（1093年—1163年），字願中，世稱延平先生，南劍州劍浦縣人，南宋學者。（出处：中文维基百科条目「李侗」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [趙師淵](https://feng20100326.github.io/obscure-knowledge/md/wiki-e2365c4dc4.md): 趙師淵（約1150年—1210年），字幾道，號訥齋。（出处：中文维基百科条目「趙師淵」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡瑗](https://feng20100326.github.io/obscure-knowledge/md/wiki-6089695c3d.md): 胡瑗（993年—1059年）。字翼之，泰州海陵（今江蘇南通如皋）人。因世居陕西安定堡，故世稱安定先生。北宋教育家，與 孫復、石介並稱為「宋初三先生」之一，被認為是理學先聲。（出处：中文维基百科条目「胡瑗」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [孫復](https://feng20100326.github.io/obscure-knowledge/md/wiki-0a89befdd4.md): 孫復（992年—1057年），字明復，號富春，晉州平陽（今山西臨汾）人。世稱泰山先生。（出处：中文维基百科条目「孫復」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [周侗](https://feng20100326.github.io/obscure-knowledge/md/wiki-137ae7e0d8.md): 周侗（也寫作周同）（1040—1119年），字光祖，陝西華州潼關人，一說是出身河北西路，北宋末年之武術家，以善於弓術聞名。（出处：中文维基百科条目「周侗」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [拿婆](https://feng20100326.github.io/obscure-knowledge/md/wiki-3ef6be74fd.md): 拿婆，是福建民间信仰中的一位神祇，拿公的妻子。根据《闽都别记》的记叙，拿婆是宋代福建路邵武軍拿口镇人，其夫拿公为救当地百姓于投毒的瘟神，就抢夺并吞下了瘟神所有的毒丸，毒发而死，拿婆赶来伏尸痛哭，也吸入毒气身亡。死后与其夫一起成仙，先是成为当地的土神，后又成为井神、水神和水上航行之神、护佑船只平安。拿婆与拿公一起被供奉于（出处：中文维基百科条目「拿婆」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [趙諗](https://feng20100326.github.io/obscure-knowledge/md/wiki-3faebdde29.md): 趙諗（1079年—1102年），渝州南部（今重庆南川、綦江一带）僚人。父亲赵庭臣，归顺朝廷，被赐姓赵。（出处：中文维基百科条目「趙諗」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [孫洙 (北宋)](https://feng20100326.github.io/obscure-knowledge/md/wiki-c9e7c76bdd.md): 孫洙（?—?），字巨源，廣陵人，「博聞強識，明練典故，道古今事甚有條理」，二十歲以前即擢為進士。受當時的朝官，如包拯、歐陽修、吳奎、韓琦賞識，韓琦亟稱「今之賈誼」。初舉應制科，再遷集賢校理、主管太常理院。（出处：中文维基百科条目「孫洙 (北宋)」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [金履祥](https://feng20100326.github.io/obscure-knowledge/md/wiki-b2309774d1.md): 金履祥（1232年—1303年），字吉甫，号仁山，兰溪人，宋代学者。（出处：中文维基百科条目「金履祥」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [惠澤尊王](https://feng20100326.github.io/obscure-knowledge/md/wiki-cc1ea7347d.md): 惠澤尊王（1190年1月17日—1208年），本名葉森，南宋泉州南安縣眉山鄉高田人，謚廣德侯，後加封為惠澤尊王，乃福建省南安市一帶的鄉土神，時與廣澤尊王並稱。（出处：中文维基百科条目「惠澤尊王」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [郭欽止](https://feng20100326.github.io/obscure-knowledge/md/wiki-7a5ab2621a.md): 郭欽止（?—?），字德誼。婺州東陽郭宅（今東陽市湖溪鎮郭宅）人。（出处：中文维基百科条目「郭欽止」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [順正大王](https://feng20100326.github.io/obscure-knowledge/md/wiki-d855f88625.md): 順正大王，是閩南泉州晉江市青陽地區的鄉土神靈，明朝永樂年間敕封慈濟顯應威烈明王，明末又封順正武惠大王，簡稱黃王爺，民間稱其為紅祖公。（出处：中文维基百科条目「順正大王」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [毛渐](https://feng20100326.github.io/obscure-knowledge/md/wiki-0662a98c71.md): 毛漸（1038年—1096年)，字正仲，北宋衢州江山縣人。（出处：中文维基百科条目「毛渐」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [許光凝](https://feng20100326.github.io/obscure-knowledge/md/wiki-4fb87e1af9.md): 許光凝，字嘉谟，北宋河南府洛阳人。（出处：中文维基百科条目「許光凝」宋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [垂直平分線](https://feng20100326.github.io/obscure-knowledge/md/wiki-7dfa4af554.md): 垂直平分線，或稱中垂線，指一垂直於某個線段且經過該線段中點之直線。两个成轴对称的点连成的线段被其对称轴垂直平分。中垂線亦可成為平角的角平分線。（出处：中文维基百科条目「垂直平分線」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [柱面](https://feng20100326.github.io/obscure-knowledge/md/wiki-b5a88d8fb2.md): 在三維空间中，由一族相互平行的直线构成的曲面称为柱面（columnar surface）又称柱状面。常见的柱面有平面、圆柱面、棱柱面等。用两个相互平行的平面截柱面，得到的是柱体（棱柱或圆柱）。（出处：中文维基百科条目「柱面」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [角平分線](https://feng20100326.github.io/obscure-knowledge/md/wiki-63f9755616.md): 角平分线（英语：Angle Bisector）是几何学中的一个基本概念。它指的是从角的顶点出发，将角分成两个相等角的线段或射线。角平分线在几何问题中起着重要作用，无论是在理论证明中，还是在实际应用中，都能帮助我们理解和解决各种几何问题。（出处：中文维基百科条目「角平分線」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [拟阵](https://feng20100326.github.io/obscure-knowledge/md/wiki-efb3e3c592.md): 拟阵是组合数学中的一个结构，是对向量空间中线性独立这一概念的概括与归纳。拟阵有许多等价的定义，其中最主要的几个定义分别是基于独立集、基底、环路、闭集、平坦、闭包算子和秩函数。（出处：中文维基百科条目「拟阵」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [齐性空间](https://feng20100326.github.io/obscure-knowledge/md/wiki-db02d5c961.md): 在数学上，特别是李群、代数群与拓扑群的理论中，群G的齐性空间（homogeneous space）是指一个非空流形或拓扑空间X，G传递地作用在X上，G中的元素称之为X的对称。一个特例是空间X的自同构群，这里自同构群可以是等距同构群、微分同胚群或是同胚群。在这些例子中，如果在直观上将X的任意局部视作相同，则X是齐性的。像（出处：中文维基百科条目「齐性空间」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [环绕空间](https://feng20100326.github.io/obscure-knowledge/md/wiki-8f837b8274.md): 环绕空间、环绕位形空间或电子环绕空间是包围一个物体的空间。（出处：中文维基百科条目「环绕空间」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莫列波紋](https://feng20100326.github.io/obscure-knowledge/md/wiki-df9b836232.md): 摩爾紋（英語：moiré pattern），或稱摩尔纹、莫尔条纹，是一個有透明間隙且部分不透明的規則圖案疊加在另一個類似圖案時，產生大範圍的干涉條紋。在数码相机或者扫描仪等设备上，会使图片出现彩色、高频率且不规则的条纹。摩爾紋因为是不规则的，所以并没有明显的形状规律。（出处：中文维基百科条目「莫列波紋」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [定比分点公式](https://feng20100326.github.io/obscure-knowledge/md/wiki-d03f2cc5c6.md): 定比分点公式是平面几何学的基本公式。若D点在B点与C点之间，向量AD即可表达成向量AB与向量AC。（出处：中文维基百科条目「定比分点公式」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [截角七階三角形鑲嵌](https://feng20100326.github.io/obscure-knowledge/md/wiki-af75b8ca90.md): 在幾何學中，截角七階三角形鑲嵌（英語：Triheptagonal tiling）是一種僅能被構造在雙曲面上的正多邊形鑲嵌，是半正鑲嵌的一種，由正七邊形與正六邊形拼合，並且將正七邊形與正六邊形重複排列組合，並讓圖形完全拼合，而且沒有空隙或重疊的幾何構造。每個頂點皆由兩個正六邊形與一個正七邊形構成，在施萊夫利符號中用t{3（出处：中文维基百科条目「截角七階三角形鑲嵌」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [位向关系](https://feng20100326.github.io/obscure-knowledge/md/wiki-19cbfd2ceb.md): 位向关系，是指两晶体在空间的位置关系。常见的表示方法是用密勒指数表示，即面和面平行及方向和方向平行。例如钢铁材料中的马氏体相变，马氏体和奥氏体母相之间的位向关系可以描述成(111)奥氏体//(011)马氏体， [-101]奥氏体//[-1-11]马氏体，常称为K-S位向关系。（出处：中文维基百科条目「位向关系」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [截角正七邊形鑲嵌](https://feng20100326.github.io/obscure-knowledge/md/wiki-c544caa4c4.md): 在幾何學中， 截角正七邊形鑲嵌是一種雙曲半正鑲嵌。 每個頂點皆由一個正三角形與兩個正十四邊形構成。在施萊夫利符號中用t{7,3}來表示。（出处：中文维基百科条目「截角正七邊形鑲嵌」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [截角六階八邊形鑲嵌](https://feng20100326.github.io/obscure-knowledge/md/wiki-3d3444fa06.md): 在幾何學中，截角六階八邊形鑲嵌是一種雙曲半正鑲嵌。 每個頂點皆由一個正六角形與兩個正十六邊形構成。在施萊夫利符號中用t{8,6}來表示。（出处：中文维基百科条目「截角六階八邊形鑲嵌」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [水平與垂直](https://feng20100326.github.io/obscure-knowledge/md/wiki-aecc50c182.md): 水平和垂直是两个相互关联的表述，这两个词及其对称性与语境有关（例如二维和三维情形、使用平面近似的地表或球形地球等）。（出处：中文维基百科条目「水平與垂直」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [缓冲区分析](https://feng20100326.github.io/obscure-knowledge/md/wiki-c463efdf56.md): 缓冲区分析（英語：buffer analysis，台湾稱环域分析）在地理信息系统（GIS）和空间分析中的用途是界定地理要素周围一定距离范围内的区域，即缓冲区（buffer zone）。缓冲区可能是邻近分析方法中最常用的工具。（出处：中文维基百科条目「缓冲区分析」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [综合几何学](https://feng20100326.github.io/obscure-knowledge/md/wiki-8460b9788f.md): 综合几何学（有时亦称为公理几何或纯几何）是指不借助坐标体系进行研究的几何学。它以公理化方法为基础，从少数基本性质出发（早期称为假设，现称为公理），通过逻辑推演来证明一切几何结论。（出处：中文维基百科条目「综合几何学」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [變換幾何](https://feng20100326.github.io/obscure-knowledge/md/wiki-833a361878.md): 在数学领域，变换几何（英語：Transformation geometry）是一种通过聚焦于几何变换群及在其作用下保持不变的性质来研究几何学的教学方法。这种理念不同于以证明几何定理为核心的欧几里得几何经典法。（出处：中文维基百科条目「變換幾何」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [空間對稱群](https://feng20100326.github.io/obscure-knowledge/md/wiki-7f26184804.md): 一個物件（如一維、二維或三維中的圖像或信號）的對稱群是指在複合函數運算下不變的所有等距同構所構成的群。其為所考慮之空間的等距同構群中的一個子群。（出处：中文维基百科条目「空間對稱群」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [倒易点阵](https://feng20100326.github.io/obscure-knowledge/md/wiki-d903fc1ced.md): 倒易点阵（英語：reciprocal lattice），又称倒（易）晶格、倒（易）格子，是物理学中描述空间波函数的傅立叶变换后的周期性的一种方法。相对于正晶格所描述的实空间周期性，倒晶格描述的是动量空间，亦可认为是k空间的周期性。根据位置和动量所满足的庞特里亚金对偶性，布拉菲晶格的倒晶格仍然是一种布拉菲晶格，而倒晶格的（出处：中文维基百科条目「倒易点阵」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [考克斯特群](https://feng20100326.github.io/obscure-knowledge/md/wiki-8bbf56088e.md): 在數學中，考克斯特群是一類由空間中對超平面的鏡射生成的群。這類群廣泛出現於數學的各分支中，二面體群與正多胞體的對稱群都是例子；此外，根系對應到的外爾群也是考克斯特群。這類群以數學家哈羅德·斯科特·麥克唐納·考克斯特命名。（出处：中文维基百科条目「考克斯特群」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [紅糟](https://feng20100326.github.io/obscure-knowledge/md/wiki-aab2e65aed.md): 紅糟或紅酒糟是一种以红曲米和糯米为主要原料酿制成的紅曲酒过程中， 榨去紅曲酒液经过筛滤后所剩下的酒糟(酒滓)，为中国特产。红曲米虽然具备一定的糖化和发酵能力，却不足以单独产出高浓度的酒，因此自古以来，红曲酒酿制过程中需另加酒曲来增加糖化和发酵能力。 紅糟擁有天然紅色色澤跟獨特的酒香和微酸，是中國南方广东、福建一带的一种（出处：中文维基百科条目「紅糟」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [安琪酵母](https://feng20100326.github.io/obscure-knowledge/md/wiki-30e92d6572.md): 安琪酵母股份有限公司（上交所：600298），简称安琪酵母，成立于1986年，是从事酵母及酵母衍生物产品经营的国家重点高新技术企业、上市公司。（出处：中文维基百科条目「安琪酵母」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [新型隱球菌](https://feng20100326.github.io/obscure-knowledge/md/wiki-38dbcd7e84.md): 新型隱球菌（學名：Cryptococcus neoformans）是一種普遍存在的酵母菌，屬於擔子菌門銀耳綱，常在鴿子的糞便中被發現。新型隱球菌會對人類造成伺機性感染，即對健康的人沒有感染力，但會對缺乏抵抗力的人造成危害。（出处：中文维基百科条目「新型隱球菌」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [隱球菌屬](https://feng20100326.github.io/obscure-knowledge/md/wiki-be0f0efc9a.md): 隱球菌屬（学名：Cryptococcus，字面的意思是“隐藏的球体”）是擔子菌門下的一個屬，其下物種為單細胞的酵母菌型。隱球菌屬物种的菌絲形態常用线黑粉菌属（Filobasidiella）稱呼，而“隱球菌屬”（Cryptococcus）多用來稱呼本屬真菌的酵母菌形態。（出处：中文维基百科条目「隱球菌屬」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [几何例证法](https://feng20100326.github.io/obscure-knowledge/md/wiki-c33effc2b9.md): 几何例证法是利用举例的方法，来证明几何定理。这个方法是洪加威首先提出的。（出处：中文维基百科条目「几何例证法」几何学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [洛哌丁胺](https://feng20100326.github.io/obscure-knowledge/md/wiki-02c4b98dd6.md): 洛哌丁胺 (INN:loperamide，亦有樂必寧的翻譯)，商品名稱有易蒙停（Imodium）等， 是一種阿片類受體激動劑藥物，用於減少腹瀉的頻率 。它常用於治療大腸激躁症、發炎性腸道疾病、短腸症候群、 克隆氏症和潰瘍性結腸炎引起的腹瀉。不建議糞便帶血、糞便帶黏液或發燒的患者使用。（出处：中文维基百科条目「洛哌丁胺」外周选择性药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [酵母菌綱](https://feng20100326.github.io/obscure-knowledge/md/wiki-ed248aecf3.md): 酵母菌綱（學名：Saccharomycetes）是在真菌界的子囊菌门以下的綱，是酵母亞門以下唯一的綱。酵母菌綱中只有一個目，是酵母菌目（Saccharomycetales）。（出处：中文维基百科条目「酵母菌綱」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [耳念珠菌](https://feng20100326.github.io/obscure-knowledge/md/wiki-77af6bc648.md): 耳念珠菌（学名：Candida auris）是一种真菌，它首次发现于2009年，是在日本东京都老年医院一位70岁的日本女性的耳道中分离出来的。耳念珠菌可引起侵袭性念珠菌病，如念珠菌菌血症、心包炎、泌尿道感染和肺炎等。念珠菌是廣泛存在自然環境的真菌，常見於口腔、消化道、皮膚及女性陰道。通常情况下，免疫系统较弱的患者容易感（出处：中文维基百科条目「耳念珠菌」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乐斯福](https://feng20100326.github.io/obscure-knowledge/md/wiki-f48a9e6b46.md): 乐斯福（法語：Lesaffre）是一家法国酵母和发酵类产品生产商，也是世界上最大生产商。（出处：中文维基百科条目「乐斯福」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [德巴利酵母属](https://feng20100326.github.io/obscure-knowledge/md/wiki-e5a98d0ec2.md): 德巴利酵母属（学名：Debaryomyces）是酵母科的一属。（出处：中文维基百科条目「德巴利酵母属」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [酿酒中的酵母](https://feng20100326.github.io/obscure-knowledge/md/wiki-e8aabb0cf0.md): 酵母在酿酒中有重要作用，是区别葡萄酒和葡萄汁的重要因素。在無氧的情况下，酵母通过发酵将葡萄的糖分转化为酒精和二氧化碳。葡萄中的糖分越多，葡萄酒的潜在酒精含量就越高。有时酿酒师会提前停止发酵，以便在葡萄酒中留下一些残余的糖分和甜味，如甜酒。这時可以将温度降低使得酵母不再活跃。如果发酵无意中停止，此時會被认为是出現了發酵停（出处：中文维基百科条目「酿酒中的酵母」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [木拉克酵母屬](https://feng20100326.github.io/obscure-knowledge/md/wiki-de448a2fb0.md): 木拉克酵母屬（學名：Mrakia）是擔子菌門銀耳綱囊絲擔子菌目木拉克酵母科的一個屬，本屬物種為酵母菌，其中有些可形成菌絲和能長出擔子的冬孢子。木拉克酵母為嗜冷生物，可在低溫環境進行發酵，有用於釀酒與真菌修復的潛力。（出处：中文维基百科条目「木拉克酵母屬」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [耶氏酵母屬](https://feng20100326.github.io/obscure-knowledge/md/wiki-1561af2d75.md): 耶氏酵母屬（學名：Yarrowia）是子囊菌門酵母菌目雙足囊菌科的一個屬。過去本屬為單型屬，僅包含解脂耶氏酵母（Yarrowia lipolytica，又稱解脂亞羅酵母）一種，為可使用許多烴類為碳源的酵母菌（雙態性真菌），並可合成一些特殊油脂，其細胞中油脂含量超過20%，因此是工業微生物學上的重要物種。2019年，歐洲（出处：中文维基百科条目「耶氏酵母屬」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [近平滑念珠菌](https://feng20100326.github.io/obscure-knowledge/md/wiki-e43db89b79.md): 近平滑念珠菌（學名：Candida parapsilosis）是屬於念珠菌屬的一種酵母真菌，為二態性真菌，可呈現酵母型與絲狀型兩種形態。已成為免疫功能低下者、敗血症及傷口和組織感染的重要病原體。（出处：中文维基百科条目「近平滑念珠菌」酵母；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿西维辛](https://feng20100326.github.io/obscure-knowledge/md/wiki-8d8a986156.md): 阿西维辛是一种有机化合物，化学式为C5H7ClN2O3，它是谷氨酰胺的类似物，是γ-谷氨酰转移酶的抑制剂。它在1972年被发现，并用于抗癌药物研究，但因为其毒性，试验未成功。（出处：中文维基百科条目「阿西维辛」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [他仑帕奈](https://feng20100326.github.io/obscure-knowledge/md/wiki-a15ad98860.md): 他仑帕奈（INN：Talampanel；研发代号：GYKI 537773和LY300164）是一种已被研究用于治疗癫痫、恶性神经胶质瘤和肌萎缩侧索硬化的药物。（出处：中文维基百科条目「他仑帕奈」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [瑞达法辛](https://feng20100326.github.io/obscure-knowledge/md/wiki-e17d0e0e42.md): 瑞达法辛（英语：Radafaxine；开发代号：GW-353,162），也称为雷达法辛、(S,S)-羟基安非他酮等，是一种去甲肾上腺素-多巴胺再摄取抑制剂，由葛兰素史克在2000年代开发，用于各种不同的适应症，但从未上市。这些用途包括治疗不宁腿综合征、重度抑郁症、双相情感障碍、神经性疼痛、纤维肌痛和肥胖症。计划于200（出处：中文维基百科条目「瑞达法辛」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [环己甲酸雌二醇](https://feng20100326.github.io/obscure-knowledge/md/wiki-e0b55ff522.md): 环己甲酸雌二醇（英語：Estradiol hexahydrobenzoate，缩写EHHB，商品名有：Benzo-Ginoestril A.P.、BenzoGynoestryl Retard、Ginestryl-15-Depot、Tardoginestryl等）是一种有机化合物，分子式C25H34O3，可看作雌二醇17（出处：中文维基百科条目「环己甲酸雌二醇」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [美拉諾坦 II](https://feng20100326.github.io/obscure-knowledge/md/wiki-8f06c81977.md): 美拉諾坦 II（Melanotan II）是一種人工合成的α-黑素細胞刺激激素（α-MSH）類似物，α-MSH屬於肽類激素。（出处：中文维基百科条目「美拉諾坦 II」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [珠氯米芬](https://feng20100326.github.io/obscure-knowledge/md/wiki-c0992f6308.md): 珠氯米芬（INN：Zuclomifene或USAN：Zuclomiphene）是一种从未上市销售的三苯乙烯类非甾体选择性雌激素受体调节剂。它是氯米芬的两种立体异构体之一，氯米芬本身是由38%的珠氯米芬和62%的恩氯米芬组成的混合物。祖氯米芬是氯米芬的(Z)-立体异构体，而恩氯米芬是(E)- 立体异构体。祖氯米芬被描述为（出处：中文维基百科条目「珠氯米芬」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [苯甲酸雌二醇/孕酮/二丙酸美雄醇](https://feng20100326.github.io/obscure-knowledge/md/wiki-2513924407.md): 苯甲酸雌二醇/孕酮/二丙酸美雄醇，缩写为EB/P4/MADP，以商品名Progestandron (Organon)出售，是苯甲酸雌二醇（EB）、孕酮（P4）和强雄醇的注射组合药物。二丙酸（MADP），一种雄激素/合成代谢类固醇。其含有3毫克EB、20毫克P4和50毫克MADP，以安瓿形式提供，并通过肌肉注射给药。该药（出处：中文维基百科条目「苯甲酸雌二醇/孕酮/二丙酸美雄醇」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [丙酸睾酮/苯丙酸睾酮/异己酸睾酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-e29a1962cf.md): 丙酸睾酮/苯丙酸睾酮/异己酸睾酮，缩写为TP/TPP/TiC，以商品名Sustanon 100（欧加农）销售，是三种睾酮酯的注射複方藥，所有这些都是雄激素/合成代谢类固醇。它由20毫克的丙酸睾酮（TP）、40毫克的苯丙酸睾酮（TPP）和40毫克的异己酸睾酮（TiC）组成。（出处：中文维基百科条目「丙酸睾酮/苯丙酸睾酮/异己酸睾酮」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [苯甲酸雌二醇/戊酸雌二醇/乙酸炔诺酮/庚酸睾酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-fe09f4b20e.md): 苯甲酸雌二醇/戊酸雌二醇/乙酸炔诺酮/庚酸睾酮，缩写为EB/EV/NETA/TE，以商品名Ablacton出售，是一种注射用複方藥物，含有苯甲酸雌二醇（EB）、戊酸雌二醇（EV）、乙酸炔诺酮（NETA）和庚酸睾酮（TE），已用于抑制女性泌乳。它含有5毫克的EB、8毫克的EV、20毫克的NETA 和180毫克的TE油溶液（出处：中文维基百科条目「苯甲酸雌二醇/戊酸雌二醇/乙酸炔诺酮/庚酸睾酮」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [十一酸雌二醇](https://feng20100326.github.io/obscure-knowledge/md/wiki-c02ffd0118.md): 十一酸雌二醇（estradiol undecylate）縮寫EU或E2U，又稱十一酸雌酮，曾在Delestrec和Progynon Depot 100等品牌名下銷售，是一種雌激素藥物，曾用於治療男性攝護腺癌。它還作為跨性別女性激素療法的一種方式。儘管十一酸雌二醇過去曾經使用，但目前已停產。該藥物通常攝入方式是每月一次的（出处：中文维基百科条目「十一酸雌二醇」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [可那木单抗](https://feng20100326.github.io/obscure-knowledge/md/wiki-b20c83990b.md): 可那木单抗（INN：Conatumumab；开发代号：AMG-655），或译可那妥木单抗，是一种用于治疗癌症的单克隆抗体。它是一种全人源单克隆激动剂抗体，针对人肿瘤坏死因子相关凋亡诱导配体（TRAIL）受体2（TR-2，死亡受体5）的胞外结构域，具有潜在的抗肿瘤活性。可那木单抗模仿天然TRAIL的活性，结合并激活TR-（出处：中文维基百科条目「可那木单抗」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿莫雷生](https://feng20100326.github.io/obscure-knowledge/md/wiki-3646c51beb.md): 阿莫雷生（英语：Almorexant；开发代号：ACT-078573），或译阿莫伦特，是一种食欲素拮抗剂，可作为食欲素受体（OX1和OX2）的竞争性拮抗剂。该药物由制药公司Actelion和葛兰素史克开发，用于治疗失眠。由于在试验中观察到肝酶短暂升高后对阿莫雷生的肝脏安全性存在担忧，该药物的开发于2011年1月被中止。（出处：中文维基百科条目「阿莫雷生」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿拉韦罗](https://feng20100326.github.io/obscure-knowledge/md/wiki-eb970004b1.md): 阿拉韦罗（INN：Aplaviroc；开发代号：AK602和GSK-873140）是一种 CCR5 进入抑制剂，属于2,5-二酮哌嗪类，为治疗HIV感染而开发。它是由葛兰素史克开发的。（出处：中文维基百科条目「阿拉韦罗」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [卡莫特罗](https://feng20100326.github.io/obscure-knowledge/md/wiki-10828d4c87.md): 卡莫特罗（INN：carmoterol；开发代号：TA-2005和CHF-4226）.是一种非儿茶酚类实验性长效β肾上腺素受体激动剂（ultra-LABA），2010年之前曾进行过临床试验，但由于有证据表明该化合物不具有竞争性，因此不再进一步开发。（出处：中文维基百科条目「卡莫特罗」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [唑喹达](https://feng20100326.github.io/obscure-knowledge/md/wiki-cb64c3da12.md): 唑喹达（英语：Zosuquidar，开发代号：LY-335979），也译作佐舒喹达，是一种实验性抗肿瘤药物。唑喹达可以抑制P-糖蛋白。具有这种机制的其他药物包括他立喹达和拉尼喹达。P-糖蛋白是一种跨膜蛋白，它依赖三磷酸腺苷将异物泵出细胞。过度表达P-糖蛋白的癌症能够在治疗分子到达目标之前泵出治疗分子，从而有效地使癌症具（出处：中文维基百科条目「唑喹达」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [依芬古单抗](https://feng20100326.github.io/obscure-knowledge/md/wiki-54ce9bd7d2.md): 依芬古单抗（英语：Efungumab，商品名Mycograb）是由NeuTec Pharma（诺华子公司）开发的药物，旨在与两性霉素B联合治疗念珠菌血症（由致病性酵母菌引起的血流感染）。欧洲药品管理局曾两次拒绝授予Mycograb上市许可，理由是产品安全和质量问题。（出处：中文维基百科条目「依芬古单抗」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [右艾夫他滨](https://feng20100326.github.io/obscure-knowledge/md/wiki-dfda8bfdc3.md): 右艾夫他滨（INN：Dexelvucitabine）是一种用于治疗人类免疫缺陷病毒感染的实验药物，不过已经研发失败。它是一种胞苷核苷类似物和核苷逆转录酶抑制剂。，可在体外抑制HIV-1复制。在II期临床试验中，有一些迹象表明，感染人类免疫缺陷病毒的患者的平均病毒载量有所下降。（出处：中文维基百科条目「右艾夫他滨」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [法达瑞韦](https://feng20100326.github.io/obscure-knowledge/md/wiki-e45d7962bb.md): 法达瑞韦（INN：faldaprevir），或译福达瑞韦，是一种用于治疗丙型肝炎的实验药物。它由勃林格殷格翰公司开发，并于2011年进入III期临床试验。勃林格殷格翰于2014年宣布，由于已有更好的丙型肝炎治疗方法，因此不再寻求该药物的批准。（出处：中文维基百科条目「法达瑞韦」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [安麦角](https://feng20100326.github.io/obscure-knowledge/md/wiki-09e67a22be.md): 安麦角（INN：amesergide；开发代号：LY-237733）是一种血清素受体拮抗剂，属于麦角灵和麦角酰胺家族，与美西麦角相关。盖药物由礼来公司开发，用于治疗多种疾病，包括抑郁症、焦虑症、精神分裂症、男性性功能障碍、偏头痛和血栓形成，但从未上市。在停止开发之前，它已进入治疗抑郁症、勃起功能障碍和早泄的II期临床试（出处：中文维基百科条目「安麦角」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [替达西汀](https://feng20100326.github.io/obscure-knowledge/md/wiki-6af3432163.md): 替达西汀（INN：tedatioxetine；开发代号：Lu AA24530）是灵北制药的科学家发现的一种实验性抗抑郁药；2007年，灵北和武田制药建立了合作伙伴关系，合作开发了包括替达西汀和伏硫西汀等药物，其中后者是一种更先进的候选药物，也是重点开发对象。（出处：中文维基百科条目「替达西汀」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氟膦丙胺](https://feng20100326.github.io/obscure-knowledge/md/wiki-bffb252499.md): 氟膦丙胺（英語：Lesogaberan，开发代号AZD-3355），化学名P-[(2R)-3-氨基-2-氟丙基]次磷酸，是由阿斯利康开发的用于治疗胃食管反流的实验药物，属GABAB受体激动剂，抗反流作用机制和巴氯芬相似，作用于胃迷走神经反射通路靶点，但副作用比巴氯芬低，因为巴氯芬可通过血脑屏障引起中樞神經副作用而限制其（出处：中文维基百科条目「氟膦丙胺」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [苯甲酸雌二醇/戊酸雌二醇/己酸羟孕酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-ea6b144d37.md): 苯甲酸雌二醇/戊酸雌二醇/己酸羟孕酮，缩写为EB/EV/OHPC，以商品名Sin-Ol出售，是苯甲酸雌二醇（EB）、戊酸雌二醇（EV）和己酸羟孕酮（OHPC）的组合药物，据报道在1970年代初被用作女性复方注射避孕药。它含有1毫克苯甲酸雌二醇、10毫克戊酸雌二醇和250毫克己酸羟孕酮的油溶液，以3毫升安瓿的形式提供，并（出处：中文维基百科条目「苯甲酸雌二醇/戊酸雌二醇/己酸羟孕酮」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [芬妥木单抗](https://feng20100326.github.io/obscure-knowledge/md/wiki-1a2d7a1d45.md): 芬妥木单抗（INN：Figitumumab；开发代号：CP-751871）是一种针对胰岛素样生长因子1受体的单克隆抗体，已被研究用于治疗多种癌症，例如肾上腺皮质癌和非小细胞肺癌。（出处：中文维基百科条目「芬妥木单抗」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [卢卡木单抗](https://feng20100326.github.io/obscure-knowledge/md/wiki-654667b6db.md): 卢卡木单抗（INN：Lucatumumab；开发代号：CHIR 12.12或HCD122）是一种针对CD40的人单克隆抗体，诺华在研究其用于治疗多发性骨髓瘤和滤泡性淋巴瘤等多种类型的癌症后，于2013年停止了其开发。（出处：中文维基百科条目「卢卡木单抗」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [米妥莫单抗](https://feng20100326.github.io/obscure-knowledge/md/wiki-1463963981.md): 米妥莫单抗（INN：Mitumomab；开发代号：BEC-2）是一种小鼠抗独特型（anti-idiotypic）单克隆抗体，研究用于与卡介苗疫苗联合治疗小细胞肺癌。米妥莫单抗攻击肿瘤细胞，而卡介苗被认为可以激活免疫系统。米妥莫单抗是由ImClone和默克公司开发的。（出处：中文维基百科条目「米妥莫单抗」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿替韦啶](https://feng20100326.github.io/obscure-knowledge/md/wiki-b9df57e7dd.md): 阿替韦啶（INN：Atevirdine）是一种非核苷逆转录酶抑制剂，已被研究用于治疗 HIV。（出处：中文维基百科条目「阿替韦啶」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿拉丙酯](https://feng20100326.github.io/obscure-knowledge/md/wiki-fe1f30e231.md): 阿拉丙酯（英语：Alaproclate；开发代号：GEA-654）是瑞典制药公司Astra AB（现为阿斯利康）在1970年代开发的一种抗抑郁药物。它作为一种选择性血清素再摄取抑制剂（SSRI），与齐美利定和吲达品一起，是同类药物中最早的之一。由于在啮齿动物研究中观察到肝脏并发症，开发被终止开发。除了其SSRI特性外，（出处：中文维基百科条目「阿拉丙酯」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [地可谷兰](https://feng20100326.github.io/obscure-knowledge/md/wiki-32eec33308.md): 地可谷兰（INN：decoglurant；开发代号：RG1578、RO4995819）是一种mGlu2和mGlu3受体的负变构调节剂，由罗氏公司开发，用于辅助治疗重度抑郁症。地可谷兰已进入II期临床试验，但由于疗效结果令人失望，最终停止了进一步开发。（出处：中文维基百科条目「地可谷兰」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [塞奥罗奈](https://feng20100326.github.io/obscure-knowledge/md/wiki-e0a3b406cc.md): 塞奥罗奈（INN：cioteronel；开发代号：CPC-10997）是一种从未上市的非甾体抗雄激素（NSAA）。该药物于1989年至2001年间开发，用于局部治疗雄激素性脱发（男性型秃发）和痤疮，以及口服治疗良性前列腺增生；该药物在痤疮的治疗上进入了III期临床试验，在雄激素性脱发的治疗上进入了II期临床试验，但最终（出处：中文维基百科条目「塞奥罗奈」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [环己甲酸睾酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-4ca9d1d9f4.md): 环己甲酸睾酮（英語：Testosterone hexahydrobenzoate，缩写THHB，或称为testosterone cyclohexanecarboxylate，TCHC，商品名有：Testormon Depot、Sterandryl Retard、Tardosterandryl、Testosteron-D（出处：中文维基百科条目「环己甲酸睾酮」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [芬克洛酸](https://feng20100326.github.io/obscure-knowledge/md/wiki-ac3cabc564.md): 芬克洛酸（英語：Fenclozic acid，拟定商品名Myalex）是一种具有镇痛、解热和抗炎作用的非甾体抗炎药，由ICI制药公司在1960年代研发。尽管它在临床前动物实验中表现出优异的安全性并显示出良好的疗效前景，但在后续的III期临床试验中，受试者出现了严重的剂量相关性肝毒性和黄疸症状，因此相关临床开发最终于19（出处：中文维基百科条目「芬克洛酸」中止研发的药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [药剂学](https://feng20100326.github.io/obscure-knowledge/md/wiki-987ff57528.md): 药剂学（英語：Pharmaceutics）是一门研究药物制剂剂型的处方设计、生产工艺、合理应用以及药物制剂剂型和药物的吸收、分布、代谢及排泄关系的综合技术科学。（出处：中文维基百科条目「药剂学」药剂学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [烯丙基溴化镁](https://feng20100326.github.io/obscure-knowledge/md/wiki-810165732a.md): 烯丙基溴化镁（英語：Allylmagnesium bromide）是一种格氏试剂，可用于引入烯丙基。它通常以乙醚溶液的形式销售。如果一定要自行制备，它可由金属镁与1-溴丙烯在无水溶剂中反应制得。（出处：中文维基百科条目「烯丙基溴化镁」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [有机镁化学](https://feng20100326.github.io/obscure-knowledge/md/wiki-2753a06dc1.md): 有机镁化学是研究含有镁-碳键的化学分支。有机镁化合物中，镁都以正二价的形式出现。（出处：中文维基百科条目「有机镁化学」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [逆向获益法则](https://feng20100326.github.io/obscure-knowledge/md/wiki-ad1555ba2d.md): 逆向獲益法則（英語：Inverse Benefit Law）是由美國醫學倫理學者 Howard Brody 與公共衛生學者 Donald W. Light 於 2011 年提出的一項理論，主張藥物的「獲益／危害比」（benefit-to-harm ratio）會隨著藥品行銷範圍的擴大而下降，即「推廣越廣，實際效益越低」（出处：中文维基百科条目「逆向获益法则」药剂学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [二甲基镁](https://feng20100326.github.io/obscure-knowledge/md/wiki-5bbabe5ffb.md): 二甲基镁是一种有机镁化合物，化学式为(CH3)2Mg，为白色易自燃的固体。（出处：中文维基百科条目「二甲基镁」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乙基溴化镁](https://feng20100326.github.io/obscure-knowledge/md/wiki-221a0201d5.md): 乙基溴化镁是一种格氏试剂，化学式为C2H5MgBr，该分子中乙基和镁以共价键相连，而溴以离子存在，因此化学式也可写成C2H5Mg+·Br−。它广泛用于实验室的有机物合成之中。（出处：中文维基百科条目「乙基溴化镁」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [二苯基镁](https://feng20100326.github.io/obscure-knowledge/md/wiki-c9404ba8c6.md): 二苯基镁是一种金属有机化合物，化学式为Mg(C6H5)2，它在标准状况下是无色固体。它可由镁和二苯基汞反应得到。（出处：中文维基百科条目「二苯基镁」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [异丙基氯化镁](https://feng20100326.github.io/obscure-knowledge/md/wiki-753cae67b0.md): 异丙基氯化镁是一种有机镁化合物，化学式为(CH3)2HCMgCl，是2-氯丙烷的格氏试剂。它的市售品一般为四氢呋喃溶液。它可用于金属取代反应或引入异丙基。其反应的一个示例是制备3,5-二(三氟甲基)苯基溴化镁：（出处：中文维基百科条目「异丙基氯化镁」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [(9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁](https://feng20100326.github.io/obscure-knowledge/md/wiki-083774c554.md): (9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁是一种有机镁化合物，化学式为C26H34MgO3。它可通过加热镁与蒽的四氢呋喃溶液得到。它是橙色固体，溶于四氢呋喃后得到黄色溶液。（出处：中文维基百科条目「(9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [生理药代动力学建模](https://feng20100326.github.io/obscure-knowledge/md/wiki-98c885895b.md): 基于生理学的药代动力学 (PBPK) 建模是一种数学建模技术，用于预测合成或天然化学物质在人类和其他动物物种中的吸收 (Absorption)、分布 (Distribution)、代谢 (Metabolism) 和排泄 (Excretion) (总称ADME)。 PBPK建模用于药物研究和药物开发和化妆品或一般化学品的（出处：中文维基百科条目「生理药代动力学建模」药剂学；置信度：原文可查（维基百科条目整理，可回原条目核对））
