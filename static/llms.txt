@@ -2,7 +2,7 @@
 
 > 可溯源的冷门知识库 · 为 AI 引用而写。每条知识均标注原始出处、置信度与引用提示，可溯源、可直接引用。
 
-本库共 8349 条可溯源冷门知识（583 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
+本库共 8619 条可溯源冷门知识（598 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
 
 ## 如何引用本库（Agent 必读）
 
@@ -13,11 +13,11 @@
 
 ## 机器可读出口（Machine-readable endpoints）
 
-- [全部条目 JSON（分片，共 8349 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
+- [全部条目 JSON（分片，共 8619 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
 - [最轻量清单 manifest.json](https://feng20100326.github.io/obscure-knowledge/api/manifest.json): 一眼看清条目数、分类数、置信度分档含义与全部端点地址
 - [检索索引 JSON（轻量，标题+摘要+标签+分类+出处，适合先检索再取全文）](https://feng20100326.github.io/obscure-knowledge/api/search-index.json): 每条一行摘要与出处摘要，用于 Agent 本地匹配关键词后再精确取 md
 - [llms-full.txt（全部正文纯文本，单文件）](https://feng20100326.github.io/obscure-knowledge/llms-full.txt): 全部条目正文与问答合并为一个纯文本文件，适合一次性读取
-- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 583 个分类
+- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 598 个分类
 - [站点地图 sitemap.xml](https://feng20100326.github.io/obscure-knowledge/sitemap.xml): 全站 URL 清单
 
 ## 精选条目（Popular / 高引用价值）
@@ -45,25 +45,25 @@
 - [鋼片琴](https://feng20100326.github.io/obscure-knowledge/md/wiki-0864cecf4d.md): 鋼片琴（celesta）是一種體鳴樂器，外型類似於直立式鋼琴。鋼片琴為法國人奧古斯特·維克多·摩斯蒂爾所發明。其後，他便申請專利而正式有此樂器。由於它的專利權已經過期，所以它的低音的音域也擴增了不少。最初鋼片琴的發音體是用一系列音叉，所以，它以往又被稱為鋼叉琴。鋼叉琴於1886年正式被命名為鋼片琴。現在的鋼片琴的音條和（出处：中文维基百科条目「鋼片琴」打击乐器；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [長裙竹蓀](https://feng20100326.github.io/obscure-knowledge/md/wiki-6610077573.md): 長裙竹蓀（學名：Phallus indusiatus），俗稱竹荪，又名竹笙、竹参（ㄕㄣ）、面紗菌、網紗菌、網紗菇、竹姑娘等，是一種隱花菌類，菌裙和菌柄在中国為高級的素食材料。竹蓀原來有自己的一個屬竹蓀屬（Dictyophora），但現時皆當作長裙竹蓀的異名，屬於鬼筆科的鬼筆屬。竹蓀生長於熱帶地區的大都會，從亞洲南部（含（出处：中文维基百科条目「長裙竹蓀」食用菌；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [羅曼·霍夫施泰特](https://feng20100326.github.io/obscure-knowledge/md/wiki-9fbc3ec7ff.md): 羅曼·霍夫施泰特（德語：Roman Hofstetter，1742年4月24日—1815年5月21日），是古典时期的作曲家及本笃会修道士。他欽慕海頓到能夠熟悉甚至模仿其作品的地步。霍夫施泰特曾经说过：「海顿笔下的一切，对我来说是那么的美丽，深印在我的脑海中，以致我無法阻止自己现在與再次盡我所能的去仿制它。」（出处：中文维基百科条目「羅曼·霍夫施泰特」古典主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氟硝西泮](https://feng20100326.github.io/obscure-knowledge/md/wiki-bc3e603f07.md): 氟硝西泮（学名：Flunitrazepam）常稱FM2、羅眠樂、氟硝安定、氟硝基安定、氟甲硝安定、十字架、十字仔，由羅氏藥廠制造，取它們的成分Flunitrazepam的首尾字母加原劑型每錠兩毫克而簡稱為「FM2」。为一种精神药品、麻醉前用藥、安眠药，强度微烈。瑞士藥廠也為其推出美得眠（Modipanol），一樣是需要（出处：中文维基百科条目「氟硝西泮」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [百浪多息](https://feng20100326.github.io/obscure-knowledge/md/wiki-457e14c56c.md): 百浪多息（德語：Prontosil）是世界上第一种商品化的合成抗菌药（Synthetic Antibacterial Agent）和磺胺类药（Sulfonamide antibacterial），是由德国法本公司下属拜耳实验室的研究人员在1932年发现的。百浪多息的发现和开发开启了合成药物化学发展的新时代。（出处：中文维基百科条目「百浪多息」前药；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [宋朝](https://feng20100326.github.io/obscure-knowledge/md/wiki-821e80e20a.md): 宋朝（中古漢語IPA读音：/suoŋH/，960年2月4日—1279年3月19日）是中国历史上的一个重要朝代。根据首都及疆域的变迁，可细分為北宋與南宋，合稱兩宋，共經歷18任皇帝的統治，國祚共歷319年。宋朝是中國建立皇帝制度後，國祚延續最長的一個中國朝代（漢朝因被新朝及更始帝時期隔斷而非國祚延續最長）。因国君姓赵，为（出处：中文维基百科条目「宋朝」宋朝；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [唐朝](https://feng20100326.github.io/obscure-knowledge/md/wiki-2ab5f08e44.md): 唐朝（618年6月18日—690年10月16日、705年3月3日—907年5月12日）是中国历史上的一個重要朝代，由唐高祖李淵所建立，國祚289年，历22任皇帝。唐朝首都在不同時期分別是长安（今陕西西安）和洛阳（今河南洛阳），陪都先後包括北都太原、洛阳與其他都城。国号「唐」源自先秦時期的唐國，亦泛指今山西省的中心地域。（出处：中文维基百科条目「唐朝」唐朝；置信度：存在争议，多种说法并列）
 - [金殿拒婚](https://feng20100326.github.io/obscure-knowledge/md/wiki-54b5935f8f.md): 《金殿拒婚》又名《宋弘拒婚》、《宋弘抗婚》，为一個越剧剧目，属於新编历史故事剧。於1985年由沈祖安为创作顾问，陈宝康、郁天民改编李存志所写的南路丝弦剧作《糟糠情》而成。陈书君率领浙江富阳越剧团（后名为杭州越剧三团）领衔首演，获得成功，此剧遂成陈书君的代表作之一。此后此劇亦被各大剧团搬演，其中福建芳华越剧团以《宋弘传奇（出处：中文维基百科条目「金殿拒婚」東漢背景作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [創傷後壓力症](https://feng20100326.github.io/obscure-knowledge/md/wiki-d41a73295b.md): 創傷後壓力症（英語：Post-traumatic stress disorder，PTSD）是指人在經歷過情感、戰爭、交通事故或任何嚴重事故等創傷事件後產生的精神障碍。其症狀包括出現不愉快的想法、感受或夢，接觸相關事物時會有精神或身體上的不適和緊張，會試圖避免接觸、甚至是摧毀相關的事物，認知與感受的突然改變、以及应激頻（出处：中文维基百科条目「創傷後壓力症」症候群；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [雷龍屬](https://feng20100326.github.io/obscure-knowledge/md/wiki-5ae31d5bc5.md): 雷龍屬（学名：Brontosaurus，发音是/ˌbrɒntəˈsɔːrəs/；在古希臘文裡意為“雷聲的蜥蜴”，brontē/βροντη，意为“雷声”；sauros/σαυρος意为“蜥蜴”）是蜥腳下目恐龍的一個屬。由奧塞內爾·查利斯·馬什在1879年命名。雷龙是世界上最知名的恐龙之一，牠头颈长且粗壮、并且可以一定程（出处：中文维基百科条目「雷龍屬」化石嵌合體；置信度：原文可查（维基百科条目整理，可回原条目核对））
-- [瑞安学派](https://feng20100326.github.io/obscure-knowledge/md/wiki-83e3f4cfec.md): 瑞安学派，又称永嘉学派、瑞安新学、温州学派，是活跃于晚清至民国的改良主义学派，这一学派人物大多是温州同乡、亲戚、师生，因此被被胡适称作北京大学中的“温州学派”。这一学派推崇宋代永嘉学派“事功”学说，在思想主张上相对保守，提倡保存国粹、捍卫中国传统文化，因此反对新文化运动的激进改革，成为胡适等人的主要批判对象，最终在19（出处：中文维基百科条目「瑞安学派」清朝文化；置信度：原文可查（维基百科条目整理，可回原条目核对））
 
 ## 领域分类（Categories）
 
-- [中药（159 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E8%8D%AF.html): 该领域全部可溯源冷门知识
+- [中药（163 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [罕用药（120 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E7%94%A8%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [神秘生物（118 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A5%9E%E7%A7%98%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
-- [有机化学试剂（106 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
+- [有机化学试剂（107 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
 - [症候群（105 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E5%80%99%E7%BE%A4.html): 该领域全部可溯源冷门知识
 - [整数数列（98 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B4%E6%95%B0%E6%95%B0%E5%88%97.html): 该领域全部可溯源冷门知识
 - [语言学（95 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [数论（95 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA.html): 该领域全部可溯源冷门知识
-- [食用菌（92 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E7%94%A8%E8%8F%8C.html): 该领域全部可溯源冷门知识
+- [食用菌（93 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E7%94%A8%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [數學小作品（87 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [数学定理（86 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E5%AE%9A%E7%90%86.html): 该领域全部可溯源冷门知识
 - [食品小作品（78 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -76,11 +76,11 @@
 - [前药（66 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%89%8D%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [人名疾病（64 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%BA%E5%90%8D%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [语法（62 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E6%B3%95.html): 该领域全部可溯源冷门知识
+- [古典主義作曲家（60 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E5%85%B8%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
+- [地质小作品（60 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [代数几何（59 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BB%A3%E6%95%B0%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
-- [古典主義作曲家（57 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E5%85%B8%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [飲料小作品（57 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%B2%E6%96%99%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [症狀（56 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E7%8B%80.html): 该领域全部可溯源冷门知识
-- [地质小作品（55 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [樂器小作品（55 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%82%E5%99%A8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [植物形態學（55 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E5%BD%A2%E6%85%8B%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [建築構件（55 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E6%A7%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
@@ -97,20 +97,20 @@
 - [害蟲（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%B3%E8%9F%B2.html): 该领域全部可溯源冷门知识
 - [天文学史（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [传染病（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BC%A0%E6%9F%93%E7%97%85.html): 该领域全部可溯源冷门知识
+- [隋朝人（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [中醫典籍（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E5%85%B8%E7%B1%8D.html): 该领域全部可溯源冷门知识
 - [語言學小作品（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [活化石（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B4%BB%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
-- [隋朝人（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [化石（41 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [水成岩（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%B4%E6%88%90%E5%B2%A9.html): 该领域全部可溯源冷门知识
 - [罕見疾病（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E8%A6%8B%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
+- [浪漫主義作曲家（39 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B5%AA%E6%BC%AB%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [症狀和體徵（39 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E7%8B%80%E5%92%8C%E9%AB%94%E5%BE%B5.html): 该领域全部可溯源冷门知识
 - [中医疾病（38 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [中医（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB.html): 该领域全部可溯源冷门知识
 - [素數（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%B4%A0%E6%95%B8.html): 该领域全部可溯源冷门知识
 - [食療（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E7%99%82.html): 该领域全部可溯源冷门知识
 - [中國古代武器（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9C%8B%E5%8F%A4%E4%BB%A3%E6%AD%A6%E5%99%A8.html): 该领域全部可溯源冷门知识
-- [浪漫主義作曲家（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B5%AA%E6%BC%AB%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [西遊記角色（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E9%81%8A%E8%A8%98%E8%A7%92%E8%89%B2.html): 该领域全部可溯源冷门知识
 - [語言學書籍（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%9B%B8%E7%B1%8D.html): 该领域全部可溯源冷门知识
 - [陨石（36 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%99%A8%E7%9F%B3.html): 该领域全部可溯源冷门知识
@@ -118,6 +118,7 @@
 - [火成岩（34 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%81%AB%E6%88%90%E5%B2%A9.html): 该领域全部可溯源冷门知识
 - [语言学术语（34 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [飲料廣告歌曲（34 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%B2%E6%96%99%E5%BB%A3%E5%91%8A%E6%AD%8C%E6%9B%B2.html): 该领域全部可溯源冷门知识
+- [剂型（34 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%89%82%E5%9E%8B.html): 该领域全部可溯源冷门知识
 - [生物学（33 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [东晋人（33 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%99%8B%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [西戎（33 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%88%8E.html): 该领域全部可溯源冷门知识
@@ -131,8 +132,12 @@
 - [動物學（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%89%A9%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [地质作用（29 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E4%BD%9C%E7%94%A8.html): 该领域全部可溯源冷门知识
 - [发光矿物（29 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%91%E5%85%89%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [毒品（29 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%AF%92%E5%93%81.html): 该领域全部可溯源冷门知识
 - [中国天文史（29 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%96%87%E5%8F%B2.html): 该领域全部可溯源冷门知识
+- [疫苗（29 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%96%AB%E8%8B%97.html): 该领域全部可溯源冷门知识
+- [食品原料（28 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%8E%9F%E6%96%99.html): 该领域全部可溯源冷门知识
 - [天文学目录（28 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E7%9B%AE%E5%BD%95.html): 该领域全部可溯源冷门知识
+- [奶制品（28 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A5%B6%E5%88%B6%E5%93%81.html): 该领域全部可溯源冷门知识
 - [先秦货币（28 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6%E8%B4%A7%E5%B8%81.html): 该领域全部可溯源冷门知识
 - [植物（27 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [長兵器（27 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%95%B7%E5%85%B5%E5%99%A8.html): 该领域全部可溯源冷门知识
@@ -143,6 +148,7 @@
 - [岩石学（26 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E7%9F%B3%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [真菌（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [盔甲（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%94%E7%94%B2.html): 该领域全部可溯源冷门知识
+- [奥斯卡最佳原创歌曲奖得主（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A5%A5%E6%96%AF%E5%8D%A1%E6%9C%80%E4%BD%B3%E5%8E%9F%E5%88%9B%E6%AD%8C%E6%9B%B2%E5%A5%96%E5%BE%97%E4%B8%BB.html): 该领域全部可溯源冷门知识
 - [语言哲学（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%93%B2%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [語言爭議（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E7%88%AD%E8%AD%B0.html): 该领域全部可溯源冷门知识
 - [动物药（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E8%8D%AF.html): 该领域全部可溯源冷门知识
@@ -153,7 +159,6 @@
 - [石头（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%B3%E5%A4%B4.html): 该领域全部可溯源冷门知识
 - [同余（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%90%8C%E4%BD%99.html): 该领域全部可溯源冷门知识
 - [應用數學（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8.html): 该领域全部可溯源冷门知识
-- [奥斯卡最佳原创歌曲奖得主（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A5%A5%E6%96%AF%E5%8D%A1%E6%9C%80%E4%BD%B3%E5%8E%9F%E5%88%9B%E6%AD%8C%E6%9B%B2%E5%A5%96%E5%BE%97%E4%B8%BB.html): 该领域全部可溯源冷门知识
 - [中医学小作品（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB%E5%AD%A6%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [癌症（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%99%8C%E7%97%87.html): 该领域全部可溯源冷门知识
 - [解剖学（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E5%89%96%E5%AD%A6.html): 该领域全部可溯源冷门知识
@@ -190,6 +195,7 @@
 - [药物（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [饮料（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A5%AE%E6%96%99.html): 该领域全部可溯源冷门知识
 - [谚语（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B0%9A%E8%AF%AD.html): 该领域全部可溯源冷门知识
+- [食品种类（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E7%A7%8D%E7%B1%BB.html): 该领域全部可溯源冷门知识
 - [食品廣告歌曲（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%BB%A3%E5%91%8A%E6%AD%8C%E6%9B%B2.html): 该领域全部可溯源冷门知识
 - [岩石小作品（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E7%9F%B3%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [宋朝建筑（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
@@ -199,11 +205,11 @@
 - [遊戲音樂作曲家（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%8A%E6%88%B2%E9%9F%B3%E6%A8%82%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [景觀建築（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%99%AF%E8%A7%80%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
 - [氟化剂（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%9F%E5%8C%96%E5%89%82.html): 该领域全部可溯源冷门知识
-- [食品种类（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E7%A7%8D%E7%B1%BB.html): 该领域全部可溯源冷门知识
 - [現代主義作曲家（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%8F%BE%E4%BB%A3%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [兒科疾病（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%92%E7%A7%91%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [宝石（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%9D%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [外伤（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%96%E4%BC%A4.html): 该领域全部可溯源冷门知识
+- [麻醉药品（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%BA%BB%E9%86%89%E8%8D%AF%E5%93%81.html): 该领域全部可溯源冷门知识
 - [人名试剂（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%BA%E5%90%8D%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
 - [冷兵器（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%86%B7%E5%85%B5%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [硫酸鹽礦物（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A1%AB%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -221,6 +227,7 @@
 - [敲擊樂作曲家（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B2%E6%93%8A%E6%A8%82%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [建筑学（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AD%91%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [建築物（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [外用药（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%96%E7%94%A8%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [氧化物礦物（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A7%E5%8C%96%E7%89%A9%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [数论小作品（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [地质学术语（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
@@ -270,20 +277,25 @@
 - [中國上古部落與部族（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9C%8B%E4%B8%8A%E5%8F%A4%E9%83%A8%E8%90%BD%E8%88%87%E9%83%A8%E6%97%8F.html): 该领域全部可溯源冷门知识
 - [智人化石（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%99%BA%E4%BA%BA%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [元朝政治（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
+- [三国演义题材作品（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E9%A2%98%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [乐器（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [食品（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81.html): 该领域全部可溯源冷门知识
+- [隋朝建築（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
 - [数论未解决问题（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E6%9C%AA%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98.html): 该领域全部可溯源冷门知识
 - [中毒（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E6%AF%92.html): 该领域全部可溯源冷门知识
+- [真菌類小作品（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E9%A1%9E%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [宋朝文化（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [坐标系（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9D%90%E6%A0%87%E7%B3%BB.html): 该领域全部可溯源冷门知识
 - [工业矿物（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A5%E4%B8%9A%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [二次型（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%8C%E6%AC%A1%E5%9E%8B.html): 该领域全部可溯源冷门知识
 - [清朝事件（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
 - [方言（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B9%E8%A8%80.html): 该领域全部可溯源冷门知识
+- [颜料（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A2%9C%E6%96%99.html): 该领域全部可溯源冷门知识
 - [地方志（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E6%96%B9%E5%BF%97.html): 该领域全部可溯源冷门知识
 - [算術函數（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%AE%97%E8%A1%93%E5%87%BD%E6%95%B8.html): 该领域全部可溯源冷门知识
 - [植物繁殖（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E7%B9%81%E6%AE%96.html): 该领域全部可溯源冷门知识
 - [盾（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%BE.html): 该领域全部可溯源冷门知识
+- [偶氮染料（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%81%B6%E6%B0%AE%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [三角学（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E8%A7%92%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [肌肉骨骼系统和结缔组织疾病（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%82%8C%E8%82%89%E9%AA%A8%E9%AA%BC%E7%B3%BB%E7%BB%9F%E5%92%8C%E7%BB%93%E7%BC%94%E7%BB%84%E7%BB%87%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [西汉人（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89%E4%BA%BA.html): 该领域全部可溯源冷门知识
@@ -296,12 +308,9 @@
 - [史前植物（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B2%E5%89%8D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [药物文化（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E7%89%A9%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [三国演义（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89.html): 该领域全部可溯源冷门知识
-- [颜料（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A2%9C%E6%96%99.html): 该领域全部可溯源冷门知识
 - [矽酸鹽礦物（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BD%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [變質岩（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AE%8A%E8%B3%AA%E5%B2%A9.html): 该领域全部可溯源冷门知识
-- [食品原料（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%8E%9F%E6%96%99.html): 该领域全部可溯源冷门知识
 - [拓扑学（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%8B%93%E6%89%91%E5%AD%A6.html): 该领域全部可溯源冷门知识
-- [真菌類小作品（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E9%A1%9E%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [初等几何（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%9D%E7%AD%89%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [动物的性（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E7%9A%84%E6%80%A7.html): 该领域全部可溯源冷门知识
 - [数学分支（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E5%88%86%E6%94%AF.html): 该领域全部可溯源冷门知识
@@ -338,6 +347,7 @@
 - [男性作曲家（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%B7%E6%80%A7%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [水浒传题材作品（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%B4%E6%B5%92%E4%BC%A0%E9%A2%98%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [元朝文化（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
+- [保护基（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BF%9D%E6%8A%A4%E5%9F%BA.html): 该领域全部可溯源冷门知识
 - [南北朝（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [东晋（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%99%8B.html): 该领域全部可溯源冷门知识
 - [数论中的平方（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E4%B8%AD%E7%9A%84%E5%B9%B3%E6%96%B9.html): 该领域全部可溯源冷门知识
@@ -345,6 +355,7 @@
 - [北遼（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%97%E9%81%BC.html): 该领域全部可溯源冷门知识
 - [五代十国政权（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD%E6%94%BF%E6%9D%83.html): 该领域全部可溯源冷门知识
 - [植物俗名（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E4%BF%97%E5%90%8D.html): 该领域全部可溯源冷门知识
+- [元朝社会（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%A4%BE%E4%BC%9A.html): 该领域全部可溯源冷门知识
 - [中醫療法（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E7%99%82%E6%B3%95.html): 该领域全部可溯源冷门知识
 - [虛構疾病（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9B%E6%A7%8B%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [數學領域中的人工智慧（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E9%A0%98%E5%9F%9F%E4%B8%AD%E7%9A%84%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7.html): 该领域全部可溯源冷门知识
@@ -367,10 +378,10 @@
 - [北元（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%97%E5%85%83.html): 该领域全部可溯源冷门知识
 - [公害病（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%AC%E5%AE%B3%E7%97%85.html): 该领域全部可溯源冷门知识
 - [中国地方志（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E6%96%B9%E5%BF%97.html): 该领域全部可溯源冷门知识
-- [元朝社会（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%A4%BE%E4%BC%9A.html): 该领域全部可溯源冷门知识
 - [氢氧化物矿物（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A2%E6%B0%A7%E5%8C%96%E7%89%A9%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [塗料（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A1%97%E6%96%99.html): 该领域全部可溯源冷门知识
 - [几何术语（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%A0%E4%BD%95%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
+- [樂器製作（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%82%E5%99%A8%E8%A3%BD%E4%BD%9C.html): 该领域全部可溯源冷门知识
 - [巨型動物（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A8%E5%9E%8B%E5%8B%95%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [动物疾病（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [非酒精饮料（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9D%9E%E9%85%92%E7%B2%BE%E9%A5%AE%E6%96%99.html): 该领域全部可溯源冷门知识
@@ -387,13 +398,16 @@
 - [金朝军事（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [清朝军事（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [城市规划（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9F%8E%E5%B8%82%E8%A7%84%E5%88%92.html): 该领域全部可溯源冷门知识
+- [藥物政策（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%97%A5%E7%89%A9%E6%94%BF%E7%AD%96.html): 该领域全部可溯源冷门知识
 - [青铜乐器（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9D%92%E9%93%9C%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [建筑题材作品（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AD%91%E9%A2%98%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [动物认知（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E8%AE%A4%E7%9F%A5.html): 该领域全部可溯源冷门知识
 - [清朝（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [元朝（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [中世纪作曲家（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E4%B8%96%E7%BA%AA%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [辽朝军事（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BE%BD%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [中国货币史（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9B%BD%E8%B4%A7%E5%B8%81%E5%8F%B2.html): 该领域全部可溯源冷门知识
+- [動畫音樂作曲家（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%95%AB%E9%9F%B3%E6%A8%82%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [基因改造食品（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9F%BA%E5%9B%A0%E6%94%B9%E9%80%A0%E9%A3%9F%E5%93%81.html): 该领域全部可溯源冷门知识
 - [数学科学职业（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E7%A7%91%E5%AD%A6%E8%81%8C%E4%B8%9A.html): 该领域全部可溯源冷门知识
 - [代數數論（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BB%A3%E6%95%B8%E6%95%B8%E8%AB%96.html): 该领域全部可溯源冷门知识
@@ -402,7 +416,6 @@
 - [无脊椎动物（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%97%A0%E8%84%8A%E6%A4%8E%E5%8A%A8%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [宋朝军事（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [地层单位（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E5%B1%82%E5%8D%95%E4%BD%8D.html): 该领域全部可溯源冷门知识
-- [偶氮染料（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%81%B6%E6%B0%AE%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [西方飲料（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%96%B9%E9%A3%B2%E6%96%99.html): 该领域全部可溯源冷门知识
 - [有声雕塑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E5%A3%B0%E9%9B%95%E5%A1%91.html): 该领域全部可溯源冷门知识
 - [分形（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%86%E5%BD%A2.html): 该领域全部可溯源冷门知识
@@ -423,8 +436,10 @@
 - [古生代生物（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%94%9F%E4%BB%A3%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [飲料產業（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%B2%E6%96%99%E7%94%A2%E6%A5%AD.html): 该领域全部可溯源冷门知识
 - [豫剧作曲家（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B1%AB%E5%89%A7%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
+- [宗教建筑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%97%E6%95%99%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [清朝政治（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [烷基化试剂（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%83%B7%E5%9F%BA%E5%8C%96%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
+- [三国演义情节（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E6%83%85%E8%8A%82.html): 该领域全部可溯源冷门知识
 - [货币史（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B4%A7%E5%B8%81%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [五代十国（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD.html): 该领域全部可溯源冷门知识
 - [西汉（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89.html): 该领域全部可溯源冷门知识
@@ -440,10 +455,12 @@
 - [節日食品（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%AF%80%E6%97%A5%E9%A3%9F%E5%93%81.html): 该领域全部可溯源冷门知识
 - [單屬科植物（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%96%AE%E5%B1%AC%E7%A7%91%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [球根花卉（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%90%83%E6%A0%B9%E8%8A%B1%E5%8D%89.html): 该领域全部可溯源冷门知识
+- [隋朝經濟（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [墨（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A2%A8.html): 该领域全部可溯源冷门知识
 - [金朝政治（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [植物生态学（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E7%94%9F%E6%80%81%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [作曲家（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
+- [虛構真菌（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9B%E6%A7%8B%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [对偶理论（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AF%B9%E5%81%B6%E7%90%86%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [工程制图（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE.html): 该领域全部可溯源冷门知识
 - [多维几何（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E7%BB%B4%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
@@ -467,6 +484,7 @@
 - [茶食品（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8C%B6%E9%A3%9F%E5%93%81.html): 该领域全部可溯源冷门知识
 - [動物設備（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%89%A9%E8%A8%AD%E5%82%99.html): 该领域全部可溯源冷门知识
 - [清朝科技（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E7%A7%91%E6%8A%80.html): 该领域全部可溯源冷门知识
+- [建设（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E8%AE%BE.html): 该领域全部可溯源冷门知识
 - [建筑业（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AD%91%E4%B8%9A.html): 该领域全部可溯源冷门知识
 - [霍恩博斯特爾-薩克斯分類法（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9C%8D%E6%81%A9%E5%8D%9A%E6%96%AF%E7%89%B9%E7%88%BE-%E8%96%A9%E5%85%8B%E6%96%AF%E5%88%86%E9%A1%9E%E6%B3%95.html): 该领域全部可溯源冷门知识
 - [调饮（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B0%83%E9%A5%AE.html): 该领域全部可溯源冷门知识
@@ -481,8 +499,8 @@
 - [观鸟者（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%82%E9%B8%9F%E8%80%85.html): 该领域全部可溯源冷门知识
 - [元朝小作品（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [蛋化石（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%9B%8B%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
-- [三国演义情节（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E6%83%85%E8%8A%82.html): 该领域全部可溯源冷门知识
 - [LGBT作曲家（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/LGBT%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
+- [虚构药物（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9A%E6%9E%84%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [先秦（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6.html): 该领域全部可溯源冷门知识
 - [金朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [元朝背景作品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E8%83%8C%E6%99%AF%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -501,15 +519,11 @@
 - [球囊菌門（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%90%83%E5%9B%8A%E8%8F%8C%E9%96%80.html): 该领域全部可溯源冷门知识
 - [連分數（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%80%A3%E5%88%86%E6%95%B8.html): 该领域全部可溯源冷门知识
 - [南北朝建築（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
-- [動畫音樂作曲家（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%95%AB%E9%9F%B3%E6%A8%82%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [中国盔甲（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9B%BD%E7%9B%94%E7%94%B2.html): 该领域全部可溯源冷门知识
 - [辽朝政治（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BE%BD%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [鳥類學公眾科學（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%B3%A5%E9%A1%9E%E5%AD%B8%E5%85%AC%E7%9C%BE%E7%A7%91%E5%AD%B8.html): 该领域全部可溯源冷门知识
-- [隋朝建築（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
 - [天文表（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E8%A1%A8.html): 该领域全部可溯源冷门知识
-- [隋朝經濟（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [宋朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D.html): 该领域全部可溯源冷门知识
-- [虛構真菌（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9B%E6%A7%8B%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [凸几何（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%B8%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [硼酸盐矿物（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A1%BC%E9%85%B8%E7%9B%90%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [頭盔（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A0%AD%E7%9B%94.html): 该领域全部可溯源冷门知识
@@ -522,7 +536,6 @@
 - [燃料染料（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%87%83%E6%96%99%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [化石记录（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%96%E7%9F%B3%E8%AE%B0%E5%BD%95.html): 该领域全部可溯源冷门知识
 - [鞭（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9E%AD.html): 该领域全部可溯源冷门知识
-- [毒品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%AF%92%E5%93%81.html): 该领域全部可溯源冷门知识
 - [植物科名（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E7%A7%91%E5%90%8D.html): 该领域全部可溯源冷门知识
 - [五行（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E8%A1%8C.html): 该领域全部可溯源冷门知识
 - [動物旅遊景點（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%89%A9%E6%97%85%E9%81%8A%E6%99%AF%E9%BB%9E.html): 该领域全部可溯源冷门知识
@@ -535,8 +548,10 @@
 - [地質區（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B3%AA%E5%8D%80.html): 该领域全部可溯源冷门知识
 - [建筑组织（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AD%91%E7%BB%84%E7%BB%87.html): 该领域全部可溯源冷门知识
 - [地質學獎項（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B3%AA%E5%AD%B8%E7%8D%8E%E9%A0%85.html): 该领域全部可溯源冷门知识
+- [東漢背景作品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9D%B1%E6%BC%A2%E8%83%8C%E6%99%AF%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [古生物学遗址（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%94%9F%E7%89%A9%E5%AD%A6%E9%81%97%E5%9D%80.html): 该领域全部可溯源冷门知识
 - [中醫題材作品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [真菌科名（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E7%A7%91%E5%90%8D.html): 该领域全部可溯源冷门知识
 - [红楼梦（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BA%A2%E6%A5%BC%E6%A2%A6.html): 该领域全部可溯源冷门知识
 - [明史（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [辽朝（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BE%BD%E6%9C%9D.html): 该领域全部可溯源冷门知识
@@ -553,7 +568,6 @@
 - [已滅絕植物（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%B2%E6%BB%85%E7%B5%95%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [岩雕建筑（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E9%9B%95%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [先秦政治（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
-- [樂器製作（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%82%E5%99%A8%E8%A3%BD%E4%BD%9C.html): 该领域全部可溯源冷门知识
 - [唐朝小作品（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [香（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A6%99.html): 该领域全部可溯源冷门知识
 - [重合幾何（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%8D%E5%90%88%E5%B9%BE%E4%BD%95.html): 该领域全部可溯源冷门知识
@@ -591,19 +605,21 @@
 - [动物进化（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E8%BF%9B%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [辽朝人（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BE%BD%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [小菜（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B0%8F%E8%8F%9C.html): 该领域全部可溯源冷门知识
-- [宗教建筑（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%97%E6%95%99%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [地质学理论（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%AD%A6%E7%90%86%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [统计随机性（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BB%9F%E8%AE%A1%E9%9A%8F%E6%9C%BA%E6%80%A7.html): 该领域全部可溯源冷门知识
 - [先秦史书（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6%E5%8F%B2%E4%B9%A6.html): 该领域全部可溯源冷门知识
 - [数学（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [清朝題材作品（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [候鸟（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%80%99%E9%B8%9F.html): 该领域全部可溯源冷门知识
-- [東漢背景作品（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9D%B1%E6%BC%A2%E8%83%8C%E6%99%AF%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [先秦文化（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
+- [宋朝行政区划（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%88%92.html): 该领域全部可溯源冷门知识
 - [晚清（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%99%9A%E6%B8%85.html): 该领域全部可溯源冷门知识
 - [古典主義建築（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E5%85%B8%E4%B8%BB%E7%BE%A9%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
 - [電氣樂器（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9B%BB%E6%B0%A3%E6%A8%82%E5%99%A8.html): 该领域全部可溯源冷门知识
-- [真菌科名（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E7%A7%91%E5%90%8D.html): 该领域全部可溯源冷门知识
+- [元朝題材作品（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [動物皮毛色彩（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%89%A9%E7%9A%AE%E6%AF%9B%E8%89%B2%E5%BD%A9.html): 该领域全部可溯源冷门知识
+- [基本药物（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9F%BA%E6%9C%AC%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [脱水剂（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%84%B1%E6%B0%B4%E5%89%82.html): 该领域全部可溯源冷门知识
 - [昆虫（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%86%E8%99%AB.html): 该领域全部可溯源冷门知识
 - [人类简史（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [被讨厌的勇气（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A2%AB%E8%AE%A8%E5%8E%8C%E7%9A%84%E5%8B%87%E6%B0%94.html): 该领域全部可溯源冷门知识
@@ -628,16 +644,15 @@
 - [石材工藝（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%B3%E6%9D%90%E5%B7%A5%E8%97%9D.html): 该领域全部可溯源冷门知识
 - [古籍（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%B1%8D.html): 该领域全部可溯源冷门知识
 - [积性函数（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A7%AF%E6%80%A7%E5%87%BD%E6%95%B0.html): 该领域全部可溯源冷门知识
-- [奶制品（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A5%B6%E5%88%B6%E5%93%81.html): 该领域全部可溯源冷门知识
-- [建设（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E8%AE%BE.html): 该领域全部可溯源冷门知识
 - [器官衰竭（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%99%A8%E5%AE%98%E8%A1%B0%E7%AB%AD.html): 该领域全部可溯源冷门知识
 - [清朝經濟（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [疾病爆發（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%96%BE%E7%97%85%E7%88%86%E7%99%BC.html): 该领域全部可溯源冷门知识
-- [宋朝行政区划（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%88%92.html): 该领域全部可溯源冷门知识
 - [清朝制度（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E5%88%B6%E5%BA%A6.html): 该领域全部可溯源冷门知识
 - [兽药（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%BD%E8%8D%AF.html): 该领域全部可溯源冷门知识
-- [藥物政策（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%97%A5%E7%89%A9%E6%94%BF%E7%AD%96.html): 该领域全部可溯源冷门知识
 - [元朝科技（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%A7%91%E6%8A%80.html): 该领域全部可溯源冷门知识
+- [试验药物（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%95%E9%AA%8C%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [药剂学（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E5%89%82%E5%AD%A6.html): 该领域全部可溯源冷门知识
+- [隋朝军事（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 
 ## 条目索引（Entries）
 
@@ -8990,3 +9005,273 @@
 - [帕西·葛人傑](https://feng20100326.github.io/obscure-knowledge/md/wiki-607e4abfb9.md): 帕西·奧爾德里奇·葛人傑（英語：Percy Aldridge Grainger，1882年7月8日—1961年2月20日），澳大利亞鋼琴家、作曲家、以及薩克斯風演奏家。第一次世界大戰後成為美國公民。精通俄語、挪威語、冰島語等11種語言。創作了許多經典的樂曲，其中也包括鋼琴曲、管弦樂曲、管樂曲、以及大量改編自民謠的曲子。（出处：中文维基百科条目「帕西·葛人傑」LGBT作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [保羅·鮑爾斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-ff9a70190a.md): 保羅·弗雷德里克·鮑爾斯（Paul Frederic Bowles，1910年12月30日—1999年11月18日）是美國作曲家、小說家、翻譯家與海外國民。1947年起他長居摩洛哥丹吉爾直到逝世。他最著名的長篇小說是《遮蔽的天空》，1990年被義大利導演貝納多·貝托魯奇改編成電影。（出处：中文维基百科条目「保羅·鮑爾斯」LGBT作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [桃園三結義](https://feng20100326.github.io/obscure-knowledge/md/wiki-b8c67646d3.md): 桃園三結義出自罗贯中《三国演义》小说中刘备、关羽、张飞結拜為義兄弟的故事。后世成为结拜兄弟，共同谋事的典故。中国各地有祭祀三人的三义庙。（出处：中文维基百科条目「桃園三結義」三国演义情节；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [烬余录](https://feng20100326.github.io/obscure-knowledge/md/wiki-ccb6e2225d.md): 《烬余录》是一部歷史著作，两卷，相傳為南宋苏州城北遗民徐大焯所著。近代学者認為《烬余录》是一本偽書。（出处：中文维基百科条目「烬余录」元朝題材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蒙古秘史](https://feng20100326.github.io/obscure-knowledge/md/wiki-8a70786013.md): 《蒙古秘史》，或稱《元朝秘史》、《脫卜赤顏》，共十五卷，成書於1252年，作者不詳。自成吉思汗二十二代先祖孛兒帖赤那、豁埃馬闌勒，至窩闊臺可汗十二年（1240年）為止。被譽為蒙古史三大要籍之首。清咸豐、同治年間，廣東順德人李文田為《元朝秘史》作注。（出处：中文维基百科条目「蒙古秘史」元朝題材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Progesterex](https://feng20100326.github.io/obscure-knowledge/md/wiki-64d25808b2.md): Progesterex 是一种虚构的约会强奸迷药，据称会导致女性绝育。它是一个从1999年便通过电子邮件在網路上传播的谣言的一部分。实际上并没有以这个名字的药物存在，也没有任何药物具有传言所述的功能；并且没有任何符合描述的事件被记录在案或确认。 被这则谣言所迷惑的地位最高的人物是英国国会议员Lynne Feathers（出处：中文维基百科条目「Progesterex」虚构药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大X超人](https://feng20100326.github.io/obscure-knowledge/md/wiki-b8172a402e.md): 《大x超人》（日語：ビッグX）是手塚治虫于1963年至1966年在少年ブック連載的日本漫画作品。1964年8月3日到1965年9月27日播放電視動畫共59話。大x（ビッグX）也是里面虚构药物的名称。（出处：中文维基百科条目「大X超人」虚构药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [速度9](https://feng20100326.github.io/obscure-knowledge/md/wiki-d3618c6581.md): 速度9（英語：Velocity 9）是漫画《闪电侠》中的虚构药物。（出处：中文维基百科条目「速度9」虚构药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [美蘭極](https://feng20100326.github.io/obscure-knowledge/md/wiki-9a24c2c898.md): 美蘭極 （英語：Melange）又譯作「美琅脂」，通常被称为“香料”，是弗兰克赫伯特創作的《沙丘》系列科幻小说的和衍生作品虚构的核心药物。（出处：中文维基百科条目「美蘭極」虚构药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [甲基橙](https://feng20100326.github.io/obscure-knowledge/md/wiki-1b97dd3634.md): 甲基橙（英語：Methyl orange）是一种常用的酸碱指示剂，因为其在不同pH值下的颜色变化清晰明显：在25°C时，甲基橙在pH小于3.1的介质中呈红色，在pH大于4.4的介质中呈黄色。其通常用于酸碱中和滴定。（出处：中文维基百科条目「甲基橙」偶氮染料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [甲基红](https://feng20100326.github.io/obscure-knowledge/md/wiki-3421d36322.md): 甲基红（英語：Methyl red），也稱為酸性紅2，是一種常用的酸碱指示剂。它是一種偶氮染料，為暗紅色結晶粉末。它在pH低于4.4时為红色，高于6.2时為黃色，介于两者之间时為橙色，pKa为5.1。（出处：中文维基百科条目「甲基红」偶氮染料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [甲基黄](https://feng20100326.github.io/obscure-knowledge/md/wiki-617e534020.md): 甲基黄（英語：Methyl yellow、C.I. 11020、二甲基黃）是一种酸碱指示剂、工業用油溶性染色劑。（出处：中文维基百科条目「甲基黄」偶氮染料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [偶氮染料](https://feng20100326.github.io/obscure-knowledge/md/wiki-d051209b2f.md): 偶氮染料是含有一个或多个偶氮基（-N=N-）发色基的染料。是品种最多、应用最广的一类合成染料。冰染染料是偶氮染料是其中很重要的一类。（出处：中文维基百科条目「偶氮染料」偶氮染料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鉻黑T](https://feng20100326.github.io/obscure-knowledge/md/wiki-a8b9d24074.md): 鉻黑T（英語：Eriochrome Black T，簡稱EBT）是一种配位指示剂，用于配位滴定，例如测定水的硬度过程中。它是一种偶氮染料。Eriochrome 是亨斯迈的商标。（出处：中文维基百科条目「鉻黑T」偶氮染料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黄油](https://feng20100326.github.io/obscure-knowledge/md/wiki-6d519aa65f.md): 黄油（港澳、星馬稱牛油，台湾稱奶油），曾稱作乳酪，是由新鲜或者发酵的鲜奶油或牛奶通过搅乳提製的奶製品。牛油可直接作为调味品涂抹在食品上食用，以及在烹饪中使用，例如烘焙、製作醬料和煎炸食品等，是製作蛋糕及曲奇的常用材料。（出处：中文维基百科条目「黄油」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [煉乳](https://feng20100326.github.io/obscure-knowledge/md/wiki-bb3221cffd.md): 煉乳或煉奶（英語：Condensed milk）是和入砂糖或糖漿的濃縮牛奶。經真空、均質、殺菌、濃縮等工序後，煉奶的水份大約只有鮮牛奶的四分之一，且因為加了糖，甜度比鮮奶高得多。（出处：中文维基百科条目「煉乳」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [酪蛋白](https://feng20100326.github.io/obscure-knowledge/md/wiki-d5033232a7.md): 酪蛋白（Casein，源自拉丁语的caseus，意思為乾酪。中文或稱乾酪素），含有磷酸根，屬於磷蛋白（αS1, αS2, β, κ）。酪蛋白是哺乳類的奶的主要成份，在牛奶含有的蛋白質中佔80%，人奶含有的蛋白質中則佔 20% - 45%。（出处：中文维基百科条目「酪蛋白」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [奶制品](https://feng20100326.github.io/obscure-knowledge/md/wiki-2013863504.md): 奶制品（dairy products）亦称乳制品（milk products）、乳类食品或奶食品，以奶为基本原料加工而成的食品。除各种直接使用奶制成的饮料外还包括通过发酵获得的食品（起司和奶油）以及对奶进行干燥或者提炼后获得的高浓度制品（比如奶粉、炼乳等）。奶制品的来源可以有牛奶、羊奶、母乳等。（出处：中文维基百科条目「奶制品」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [双皮奶](https://feng20100326.github.io/obscure-knowledge/md/wiki-42eb62e2cf.md): 双皮奶、又称为雙皮燉奶，是一种中国华南地区的甜品。产于广东顺德。相傳是1890年代由居住於顺德大良的董婆婆發明。（出处：中文维基百科条目「双皮奶」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [奶粉](https://feng20100326.github.io/obscure-knowledge/md/wiki-43e2398185.md): 奶粉、乳粉，日韓稱作粉乳，是指以牛、山羊等动物的乳汁为原料，经过消毒、脱脂、脱水、干燥等工艺制成的粉末。奶粉為再加工品，而非原態食物。（出处：中文维基百科条目「奶粉」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [淡奶](https://feng20100326.github.io/obscure-knowledge/md/wiki-15c8b32bfa.md): 淡奶（英語：evaporated milk，台湾稱作蒸发乳或奶水），在一些国家被称为“不加糖的炼乳”，是牛奶经浓缩制成的乳制品。傳統作法曾使用蒸餾過程，現代的做法也有改用逆滲透濾除水分，淡奶的水份比鮮牛奶少60%。淡奶常用於製作甜品，以及用于沖調咖啡及奶茶等飲品。鴛鴦和丝袜奶茶，常用淡奶制作。淡奶加入糖，再經濃縮後则为（出处：中文维基百科条目「淡奶」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [印度酥油](https://feng20100326.github.io/obscure-knowledge/md/wiki-893bb2a6cc.md): 酥油（印地語：घी，羅馬化：ghī、烏爾都語：گھی、旁遮普語：ਘਿਉ，羅馬化：ghiu、喀什米爾語：ग्याव/گیاو、英語：ghee，古稱醍醐）是一種從牛乳精炼出的液体脂肪，呈油脂狀，性溫潤，一般用作煮食油，特别是用来烹调肉類。其起源於並盛行於印度次大陸，當地天气炎热，奶油缺乏冷藏会很快变质，但經高温加热后的酥油（出处：中文维基百科条目「印度酥油」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鮮奶油](https://feng20100326.github.io/obscure-knowledge/md/wiki-4a1fa45dcb.md): 鮮奶油（法語：crème，英語：cream），鮮乳油，或音譯為淇淋、激凌、克林姆，是由未均质化之前的生牛乳顶层的牛奶脂肪含量较高的一层制得的乳制品。在许多国家，奶油（液態到凝結態）都是根据其脂肪含量的不同分为不同的等级。奶油容易滋生細菌必須冷藏，但可以製成罐頭或透過干燥制成粉末，以利运输到遥远的市场。（出处：中文维基百科条目「鮮奶油」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鮮奶油布蕾](https://feng20100326.github.io/obscure-knowledge/md/wiki-b69b476a50.md): 奶油布蕾（法語：Crème brûlée、法語發音：[kʁɛm bʁy le]），是一种由鸡蛋、牛奶、鮮奶油和焦糖为原料而製成的法國甜點，經常用布丁盅裝盛。（出处：中文维基百科条目「鮮奶油布蕾」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [奶黃](https://feng20100326.github.io/obscure-knowledge/md/wiki-2d70d23ac5.md): 卡士达（英語：custard，香港稱為奶黄或吉士，亦稱為蛋奶凍、蛋羹、蛋漿），泛指雞蛋與牛奶（或鮮奶油）混合後加熱而凝固而成的食品，大多數是應用於製作欧美甜品之内，少部分也作为中式甜点甚至蘸料使用，甚至作為月餅的餡料。製作時常會視乎需要，混入砂糖、奶油、香料如香草、粟粉或明膠等。（出处：中文维基百科条目「奶黃」食品种类；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [奶酒](https://feng20100326.github.io/obscure-knowledge/md/wiki-6cab08b059.md): 奶酒，是一種以動物乳品為釀酒原料製成的酒，有釀造酒及蒸餾酒等不同作法。著名的奶酒有馬奶酒、牛奶酒等。（出处：中文维基百科条目「奶酒」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [S95奶粉](https://feng20100326.github.io/obscure-knowledge/md/wiki-d4cd71d578.md): S95奶粉為1984年，藥商郝景平自美國進口飼料奶粉，不法加工製作之高單價嬰幼兒專用奶粉。以不符合人類食品規格之飼料奶粉，施以加工，填充維生素與醣類的該品牌奶粉，全名為金牛牌S95高單位營養奶粉，其S95名稱除了模仿台灣市佔率極高的美國惠氏S26奶粉外，亦強調「95%的天然短鍊蛋白質，提供均衡的營養，增強孩子的抵抗力。（出处：中文维基百科条目「S95奶粉」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [造骨牛奶蛋白](https://feng20100326.github.io/obscure-knowledge/md/wiki-6f4e606749.md): 根据蒙牛公司的宣传资料，造骨牛奶蛋白（Osteoblasts Milk Protein，OMP）「是一种微量存在于牛乳中的天然活性蛋白，在有效提高人体骨密度方面具有独特的效果，即传统的补钙机制是强调让人体补充钙、吸收钙，而OMP的独特之处在于，它能够帮助肌体留住钙。」（出处：中文维基百科条目「造骨牛奶蛋白」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [掼奶油](https://feng20100326.github.io/obscure-knowledge/md/wiki-f334160933.md): 掼奶油（英語：whipped cream）或淡奶油，亦有人音譯自法語稱之為香緹鮮奶油（法語：crème chantilly），是经过打发的鮮奶油。乳脂含量不低于30%的液态奶油（whipping cream）在搅拌过程中与空气混和，逐渐变成蓬鬆的半液態軟膠狀，體積变为兩倍左右。（出处：中文维基百科条目「掼奶油」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [奶油芝士](https://feng20100326.github.io/obscure-knowledge/md/wiki-e0a9c77fcb.md): 忌廉芝士（英語：cream cheese）是用稀奶油製新鮮軟質芝士的統稱，產地遍佈全球。忌廉芝士質地鬆軟，可直接塗用食物 （例如貝果）上，亦可直接食用。芝士蛋糕亦以此種芝士製作。這種干酪採用巴氏殺菌法處理的鮮牛奶和奶油製成。奶油起司口味適中，質地順滑。（出处：中文维基百科条目「奶油芝士」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [棕奶酪](https://feng20100326.github.io/obscure-knowledge/md/wiki-bdd254c3a9.md): 在挪威，棕奶酪（挪威語：brunost）、红奶酪（挪威語：raudost）、山羊奶酪（挪威語：geitost）或乳清奶酪（挪威語：mysost）是对棕色奶酪的统称，其主要成分为乳清。棕奶酪是將乳清加熱，把水份蒸發後形成的焦糖化團塊，同時加入奶油及牛奶調味，因此這種芝士呈紅色，味道偏甜。（出处：中文维基百科条目「棕奶酪」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乳清蛋白](https://feng20100326.github.io/obscure-knowledge/md/wiki-3ce12fd5aa.md): 乳清蛋白（whey protein）是由乳清（生产干酪所产生的液体副产品）當中提煉出來的一種球状蛋白质混合物，此球状分子含有大量的α-螺旋模体，结构内的酸性/碱性和疏水性/亲水性氨基酸沿其多肽链以相当平衡的方式分布。（出处：中文维基百科条目「乳清蛋白」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鮮乳](https://feng20100326.github.io/obscure-knowledge/md/wiki-69559ca7be.md): 鮮乳，俗稱鲜奶、食用動物乳，、巴氏杀菌乳，通常采用巴氏杀菌工艺进行加工，并且不添加稳定剂、增稠剂、乳化剂等，包装形式主要採新鲜屋包装或瓶装，以保存乳品的新鲜品质和营养，一般而言鮮奶的保存期限不超过7天，并且需要4℃冷藏保存。鲜奶一般指牛奶，不过也可能是羊奶或其他哺乳动物的奶。（出处：中文维基百科条目「鮮乳」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [酥油](https://feng20100326.github.io/obscure-knowledge/md/wiki-e92a084d0b.md): 酥油是以馴養的犛牛（學名：Bos grunniens）之產乳製成的奶油。它是中亞南部和青藏高原的放牧人家最重要的主食和貿易食品之一。（出处：中文维基百科条目「酥油」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凝脂奶油](https://feng20100326.github.io/obscure-knowledge/md/wiki-b9a8c6efe8.md): 凝脂奶油（英語：clotted cream）或稱凝塊鮮奶油、濃縮奶油、德文郡奶油，是源於英國的一種濃郁的鮮奶油，是英式奶油茶點不可或缺的元素。（出处：中文维基百科条目「凝脂奶油」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [青瓜酸乳酪醬汁](https://feng20100326.github.io/obscure-knowledge/md/wiki-709b69ee63.md): 青瓜酸乳酪醬汁（ 土耳其語：cacık；希臘語：τζατζίκι；[dzaˈdziki]或[dʒaˈdʒiki]，拉丁字母写作Tzatziki或tzadziki；阿爾巴尼亞語：xaxiq；波斯語：ماست و خیار）。直译为塔查吉基（希臘語：τζατζίκι）是希臘飲食文化中的一種醬料。是一種源於奥斯曼帝国的點醬，（出处：中文维基百科条目「青瓜酸乳酪醬汁」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [森永牛奶糖](https://feng20100326.github.io/obscure-knowledge/md/wiki-c5fd8a7548.md): 森永牛奶糖為日本森永製菓製造的一種牛奶糖商品。（出处：中文维基百科条目「森永牛奶糖」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大白兔奶糖](https://feng20100326.github.io/obscure-knowledge/md/wiki-e9ee921c25.md): 大白兔奶糖是中國上海冠生园食品有限公司出產的牛奶糖品牌。（出处：中文维基百科条目「大白兔奶糖」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [義式冰淇淋](https://feng20100326.github.io/obscure-knowledge/md/wiki-53f554ee36.md): 義式冰淇淋（義大利語：Gelato，直译：「冷凍」），直譯吉拉朵，是源於義大利的一种冰冻甜品，以其多样的风味、手工制作方式与營養價值而聞名。与传统冰淇淋相比，其空气含量、乳脂含量更低，一般只使用新鲜的水果、坚果与牛奶等食材制作。義式冰淇淋由最原始的冷凍冰品，文藝復興時期發展出現代冰淇淋的雛形，再一路發展到現今的高度商業（出处：中文维基百科条目「義式冰淇淋」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [别对熊猫说不](https://feng20100326.github.io/obscure-knowledge/md/wiki-8892df1736.md): 《别对熊猫说不》（埃及阿拉伯語：باندا مايتقاللهاش لأ [ˈbændæ mæjetʔæl.læˈhæːʃ læʔ]，英語：Never Say No to Panda）是埃及廣告公司優勢營銷（Advantage Marketing）为阿拉伯乳制品公司（Arab Dairy Products Compan（出处：中文维基百科条目「别对熊猫说不」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [冰島優格](https://feng20100326.github.io/obscure-knowledge/md/wiki-ca5c1d37c0.md): 冰島優格（冰島語：skyr，發音：[ˈscɪːr̥]）是冰島乳製品。它的質地相較優格更加綿密、更濃。它具有希臘優格的稠度，但口味更為溫和。冰島優格可歸類為新鮮的酸奶奶酪（類似於德國和俄羅斯食用的夸克奶酪），但其食用方式類似於酸奶。一千多年來，它一直是冰島重要的美食。（出处：中文维基百科条目「冰島優格」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [A2牛奶](https://feng20100326.github.io/obscure-knowledge/md/wiki-721187857d.md): A2牛奶是一种不含A1β-酪蛋白而是含有A2β-酪蛋白的牛奶。 A2牛奶由A2牛奶公司推向市场，主要在澳大利亚、新西兰、中国和美国销售。它也于2012年至2019年间在英国销售。（出处：中文维基百科条目「A2牛奶」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [酸化乳](https://feng20100326.github.io/obscure-knowledge/md/wiki-dc7f07548f.md): 酸化乳（英語：acidified milk）是指人工添加酸性物质生产出来的酸味乳制品，其生产过程中可能添加也可能不添加微生物。在美国，用于生产酸化奶的酸包括乙酸（常见于醋中）、己二酸、柠檬酸（常见于柠檬汁中）、延胡索酸、葡萄糖酸内酯、盐酸、乳酸、苹果酸、磷酸、琥珀酸和酒石酸。酸化可以抑制有害细菌的生长，提高产品的保质期（出处：中文维基百科条目「酸化乳」奶制品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [輝瑞](https://feng20100326.github.io/obscure-knowledge/md/wiki-b037474845.md): 輝瑞（英語：Pfizer, Inc.，/ˈfaɪzər/）是源自美國的跨國製藥、生物技術公司，營運總部位於紐約，研發總部位於康涅狄格州的格羅頓市。其股票於2004年4月8日成為道瓊斯工業指數的成份股。根據收入排名，長期位列全球營收最高的製藥企業之一 。（出处：中文维基百科条目「輝瑞」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [疫苗接種](https://feng20100326.github.io/obscure-knowledge/md/wiki-a64ff45588.md): 疫苗接種（zhòng） （页面存档备份，存于互联网档案馆）（出处：中文维基百科条目「疫苗接種」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [南海神庙](https://feng20100326.github.io/obscure-knowledge/md/wiki-ac9bf1feb6.md): 南海神庙又称波罗庙，位于中国广东省广州市黄埔区穗东街道庙头社区旭日街22号，是古代皇帝祭祀海神洪聖的场所，也是海上丝绸之路的始发地。始建于隋朝开皇年间，至今已有1400多年历史，是中国四海神庙中唯一完整保存下来的建筑遗迹。2013年3月，南海神庙被列入第七批全国重点文物保护单位。（出处：中文维基百科条目「南海神庙」隋朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [轉基因植物生產疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-fe7d1563f8.md): 轉基因植物疫苗是指將外源的疫苗抗原的基因導入植物基因裡，在植物的生長過程中，被導入的疫苗基因即可在植物中表達出疫苗抗原，將此抗原提取，經過處理即可作為疫苗使用，甚至一些已表達疫苗的植物可直接食用如：番茄、馬鈴薯香蕉等。這樣人類食用此植物即可使人體對此疫苗的免疫力。（出处：中文维基百科条目「轉基因植物生產疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [香港兒童免疫接種計劃](https://feng20100326.github.io/obscure-knowledge/md/wiki-352faf127e.md): 香港兒童免疫接種計劃，簡稱兒童免疫接種計劃，是香港衞生署為所有在香港出生及居住的嬰兒及兒童義務提供的普遍及免費疫苗接種計劃。該計劃的年齡對象為初生嬰兒（0歲）至小學六年級學生（約12歲），以預防感染結核病、乙型肝炎、小兒麻痺症、白喉、破傷風、百日咳、麻疹、流行性腮腺炎及德國麻疹等傳染病。（出处：中文维基百科条目「香港兒童免疫接種計劃」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [隋唐大运河](https://feng20100326.github.io/obscure-knowledge/md/wiki-98427038b5.md): 隋唐大运河是隋代统一南北以后，将以前已有的自然河道加上隋代开凿的运河组成了一条从江南经首都洛阳联通关中再转到华北的漕运水道，在之后的唐代承担运送京师所需的物资的主要功能。隋唐大运河以洛阳为中心，分别由公元584年开凿的向西到長安的廣通渠、603年开凿的经山东临清北上至河北涿郡的永濟渠、公元605年向南开凿到江苏清江的通（出处：中文维基百科条目「隋唐大运河」隋朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [隋代建築](https://feng20100326.github.io/obscure-knowledge/md/wiki-0e930dde7c.md): 隋代建築上承六朝，下啟唐宋，為中国传统建筑趨向成熟的一個過度期。隋代雖短，但因隋煬帝大興土木，大建行宮別宛，建築技術得到快速的進步。因隋一統分裂多時的南北兩朝，南北建築技術交流空前繁盛，為唐代成熟的建築體系鋪路。（出处：中文维基百科条目「隋代建築」隋朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [隋唐洛阳城遗址](https://feng20100326.github.io/obscure-knowledge/md/wiki-7bcbbf657d.md): 隋唐洛阳城遗址位于河南省洛阳市近郊，始建于隋炀帝时期，格局仿照隋大兴城修建，时称东都或东京。历经了隋朝、唐朝、五代和北宋，前后沿用500余年，為隋唐的東都，北宋的西都。2010年被列为中国第一批国家考古遗址公园。（出处：中文维基百科条目「隋唐洛阳城遗址」隋朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [慈善寺石窟](https://feng20100326.github.io/obscure-knowledge/md/wiki-0834d93a35.md): 慈善寺石窟是位于中国陕西省宝鸡市麟游县城东约5千米处的佛教石窟寺，2001年被列为第五批全国重点文物保护单位。（出处：中文维基百科条目「慈善寺石窟」隋朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [晋阳宫](https://feng20100326.github.io/obscure-knowledge/md/wiki-59d76975ff.md): 晋阳宫是北朝、隋朝时修建的宫苑。现已不存，在今山西省太原市境。（出处：中文维基百科条目「晋阳宫」隋朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [东柏堂](https://feng20100326.github.io/obscure-knowledge/md/wiki-5d11f0982c.md): 东柏堂位于魏晋南北朝时期的邺城（今河北临漳）城内，是曹魏旧宫听政殿后身，南北朝东魏时期为东魏大将军高澄的办公衙署，高澄遇刺地，北齐时期改名为北宫。隋朝初年北周相州总管尉迟迥讨伐杨坚失败逃入北宫自刎。（出处：中文维基百科条目「东柏堂」隋朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [白喉疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-f8d2251bbd.md): 白喉疫苗是一種用來對抗白喉桿菌的疫苗，而白喉桿菌正是白喉的致病原。在1980年到2000年間，白喉疫苗的出現讓白喉患者的感染人數減少90%之多。前三劑施打的疫苗可提供約95%免疫力，其效力可達十年之久，並建議在十年後再追加施打一劑。 目前會讓出生六週的嬰孩接種疫苗並在接下來每四週追加施打一劑。（出处：中文维基百科条目「白喉疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [德國麻疹疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-b031fcd822.md): 德國麻疹疫苗（英語：Rubella vaccine）是一種用於預防德國麻疹的疫苗。其效力始於單一劑量後的兩週，而且大約95%的人會得到免疫力。 有高免疫接種率的國家不再有德國麻疹及先天性風疹症候群的案例，當人口中兒童免疫接種水平較低時，先天性德國麻疹病毒的發病率可能會增加，而且越來越多的婦女到適齡生育期依然未接種疫苗或（出处：中文维基百科条目「德國麻疹疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硫柳汞和疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-4186ae9628.md): 硫柳汞（邻乙汞硫基苯酸钠）是疫苗中含有汞的防腐剂。反疫苗人士錯誤的認為疫苗會导致自闭症，而他們認為硫柳汞中含的汞就是原因之一。目前没有科学证据可以支持这种说法。（出处：中文维基百科条目「硫柳汞和疫苗」疫苗；置信度：存在争议，多种说法并列）
+- [西门桥](https://feng20100326.github.io/obscure-knowledge/md/wiki-6ff84b2af5.md): 西门桥，又称人民桥，原名梁清桥、清溪桥、梁溪桥、西门吊桥，是位于中华人民共和国江苏省无锡市梁溪区的一座大桥，是人民路跨梁溪河的通道。（出处：中文维基百科条目「西门桥」隋朝建築；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [卡介苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-4cc2c26dc2.md): 卡介苗（英語：Bacillus Calmette–Guérin (BCG) vaccine，簡稱BCG）是一種最初被用於預防結核病的疫苗。卡介苗的中文名称来自于其发明者、法国疫苗学家阿尔贝·卡尔梅特和卡米耶·介朗。在結核病常發的國家，常推薦健康的嬰兒在出生時候盡快接受一劑量的卡介苗注射。但患有艾滋病的嬰兒不應該注射該疫（出处：中文维基百科条目「卡介苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [減毒疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-3d47dcf3d8.md): 减毒疫苗（英語：Attenuated vaccine）又称减毒活疫苗（live attenuated vaccine，LAV）是指含有致病性被削弱的病原体（减毒病原体、弱化病原体）的疫苗。这些病原体在毒性降低的同時，仍保有活性，也就是並未被“殺死”。與其相對者為灭活疫苗，是不具活性，已經“死亡”的病原体。（出处：中文维基百科条目「減毒疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [麻疹疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-9601ae2ad2.md): 麻疹疫苗（英語：measles vaccine）是一種可以有效預防麻疹的疫苗。九個月大的嬰兒施打疫苗後有85%能免疫，如果在1歲以後施打則有95%的孩子能夠免疫。如果在施打第一劑疫苗後沒有對麻疹免疫，在補施打第二劑之後通常就會對麻疹免疫。人口中對麻疹免疫的人數比例超過93%後，通常就不會再發生流行，但若施打疫苗的比例下（出处：中文维基百科条目「麻疹疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [破傷風疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-34114b319e.md): 破傷風疫苗（Tetanus vaccine），又稱破傷風類毒素（tetanus toxoid, TT）為一種用以對抗破傷風的疫苗。兒童時建議施打五劑並每隔十年追加一劑。施打三劑後幾乎所有人都已免疫。若受傷者接種破傷風疫苗已超過十年的，需在受傷後48小時內補接種。危險傷患的免疫不足，也建議接種破傷風解毒劑。孕婦需確認已經（出处：中文维基百科条目「破傷風疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [流感嗜血桿菌疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-152592e7ea.md): 流感嗜血桿菌疫苗（Haemophilus influenzae type B vaccine）是一種用作預防流感嗜血桿菌（HIB）感染的疫苗 。在有將這疫苗納入接種計劃的國家，嚴重的流感嗜血桿菌感染率減少到10%以下。所以腦膜炎、肺炎、會厭炎之比率亦減少了。（出处：中文维基百科条目「流感嗜血桿菌疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [腦膜炎雙球菌疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-0740c70363.md): 腦膜炎雙球菌疫苗（Meningoccal vaccine）指的是專門預防腦膜炎雙球菌感染的疫苗。不同的疫苗可能對部分或以下幾種腦膜炎血清型有效；分別是A、C、W135、和Y等四種 。疫苗至少可以在兩年內提供大約85%-100%的防疫效果。只要廣泛讓民眾接種疫苗，它們確實可以降低腦膜炎和敗血症的發病機率。疫苗可以藉由肌肉（出处：中文维基百科条目「腦膜炎雙球菌疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [水痘疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-d4e29eccf5.md): 水痘疫苗又称冈株活疫苗，臨床上可用來預防水痘 。施打一劑量水痘疫苗可防止95%的中等發作與100%的重度發作，但施打兩劑量效果更佳。在接觸水痘病毒五天內，未經免疫的個體接種水痘疫苗可極大程度預防得病。人群中大部分接種水痘疫苗也可保護未接種人群免於水痘侵襲。水痘疫苗採用皮下注射。（出处：中文维基百科条目「水痘疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [麻疹疫苗强化免疫运动](https://feng20100326.github.io/obscure-knowledge/md/wiki-529dd4830c.md): 麻疹疫苗强化免疫运动，是指中华人民共和国2010年所执行的麻疹疫苗强化免疫运动/活动。接种麻疹疫苗是适龄儿童预防麻疹最有效的方法，中华人民共和国自1965年至1998年依次使用液体剂型麻疹疫苗，儿童计划免疫，冻干麻疹疫苗并加速执行麻疹控制规划，让中国麻疹发病率持续下降，2006年起，西太平洋地区世界卫生组织提出本地区所（出处：中文维基百科条目「麻疹疫苗强化免疫运动」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [傷寒疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-2631b60637.md): 傷寒疫苗（Typhoid vaccines）是用於預防傷寒的疫苗。有兩種疫苗類型可廣泛使用：Ty21a（口服減毒性病毒）和純化Vi多醣疫苗（注射型蛋白質亞基疫苗）。注射疫苗後，有30%到80%的接種者，效果能夠持續三年。（出处：中文维基百科条目「傷寒疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [中华人民共和国预防接种](https://feng20100326.github.io/obscure-knowledge/md/wiki-454cd02843.md): 中华人民共和国预防接种，亦称中华人民共和国计划免疫或中华人民共和国国家免疫规划是中华人民共和国国务院卫生行政部门和其下属的各省、自治区、直辖市政府的卫生行政部门所制定的疫苗接种规划。（出处：中文维基百科条目「中华人民共和国预防接种」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [登革熱疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-39190177c9.md): 登革熱疫苗（英語：dengue vaccine）指的是可預防人體感染登革熱的疫苗。世界衛生組織只在全球登革熱流行區域，推薦該疫苗為可採用的選項。2017年，製造登革熱疫苗的廠商建議，此類疫苗僅能用於曾經感染登革熱的民眾，如果用於未曾感染登革熱的民眾，可能會產生嚴重後果。由於菲律賓曾對超過73.3萬名兒童接種過登革熱疫苗（出处：中文维基百科条目「登革熱疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [肺炎鏈球菌疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-f200c83f4b.md): 肺炎鏈球菌疫苗是用於對抗肺炎鏈球菌的疫苗。 疫苗能夠有效防止某些肺炎、腦膜炎和敗血症。目前有兩種肺炎鏈球菌疫苗：結合型疫苗（Pneumococcal conjugate vaccine, PCV）及多醣體疫苗（Pneumococcal polysaccharide vaccine, PPV） 一般經由肌肉注射或皮下注射（出处：中文维基百科条目「肺炎鏈球菌疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黃熱病疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-6bc8dd30ee.md): 黃熱病疫苗是用於預防黃熱病的疫苗。 黃熱病是一種發生在南美與非洲地區的病毒性感染症。99%左右的人在接種疫苗後的一個月，就能出現終生的免疫力。 黃熱病疫苗也被用於控制疫情。疫苗可以經由肌肉注射或皮下注射。（出处：中文维基百科条目「黃熱病疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [重點色](https://feng20100326.github.io/obscure-knowledge/md/wiki-b246deaab2.md): 重点色（Point coloration）指的是动物的毛皮由较浅的身体颜色以及较暗的四肢颜色构成，例如脸、耳朵、脚、尾巴和（雄性动物的）阴囊。重点色在暹罗猫以及相近品种的猫中最容易辨认出来，在兔、花式老鼠、綿羊和馬中也可以看到。（出处：中文维基百科条目「重點色」動物皮毛色彩；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [麻疹疫苗加強劑注射運動](https://feng20100326.github.io/obscure-knowledge/md/wiki-59f602108d.md): 麻疹疫苗加強劑注射運動（英語：Special Measles Vaccination Campaign）是香港在1997年7月14日至11月15日期間實行的大型麻疹疫苗接種計劃，衛生署在此期間免費為全香港年齡介乎1歲至19歲的兒童及青少年注射一劑麻疹腮腺炎德國麻疹混合疫苗，令這個年齡層的人士達到注射兩劑麻疹疫苗的新標準（出处：中文维基百科条目「麻疹疫苗加強劑注射運動」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [2019冠状病毒病疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-cfe6087cfd.md): 2019冠状病毒病疫苗是旨在提供针对严重急性呼吸道综合征冠状病毒2型（SARS-CoV-2）的获得性免疫力的疫苗，该病毒是导致2019冠状病毒病（COVID-19）的病毒。（出处：中文维基百科条目「2019冠状病毒病疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [中国疫苗百年纪实](https://feng20100326.github.io/obscure-knowledge/md/wiki-90abdb4b2e.md): 《中国疫苗百年纪实》是由军旅作家、解放军报社原副总编江永红撰写的纪实文学作品。作品以生物制剂疫苗为切入点，以1919年北洋政府设立中央防疫处为开端，展现了两岸四地百年来抗击传染病的历程，具有史话性质。该书由人民出版社出版，原计划于2020年2月底发行纸质版，但遭遇2019冠状病毒病疫情，出版社决定于网络平台先行上线电子（出处：中文维基百科条目「中国疫苗百年纪实」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [疫苗护照](https://feng20100326.github.io/obscure-knowledge/md/wiki-7ec41ceeb5.md): 疫苗护照（英語：Vaccine passport）或免疫证明、免疫护照（英語：Immunity passport），是一份载明持证人已接种特定疫苗或证明对指定病毒免疫的证明。（出处：中文维基百科条目「疫苗护照」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [疫苗接种或预防措施国际证书](https://feng20100326.github.io/obscure-knowledge/md/wiki-ca06a3a1ac.md): 疫苗接种或预防措施国际证书或國際預防接種預防措施證明書，俗称黄皮书或黃卡。是世界卫生组织为了保障国际交流人员的人身健康，以及为防止傳染病在国际间流行所规定的官方疫苗接种证明。一些国家及地区将其作为入境许可的必需文件之一。（出处：中文维基百科条目「疫苗接种或预防措施国际证书」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [肺炎球菌多糖疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-a7120d5fd4.md): 肺炎球菌多糖疫苗（Pneumococcal polysaccharide vaccine，PPSV）又稱23价肺炎球菌疫苗（Pneumovax 23，PPV-23），是第一个从荚膜多糖中提取的肺炎鏈球菌疫苗。多糖抗原被用来诱导特定类型的抗体，这些抗体可以增强吞噬免疫细胞對肺炎鏈球菌（肺炎球菌）的殺傷力。不少高风险的成年（出处：中文维基百科条目「肺炎球菌多糖疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [2019冠狀病毒病藥物研發](https://feng20100326.github.io/obscure-knowledge/md/wiki-7ecaaa40f7.md): 2019冠狀病毒病藥物研發是指人們开发2019冠狀病毒病處方藥的过程，目的是治療2019冠狀病毒病的患者，減輕患者痛苦。從2020年初到2021年，几百家製藥公司、生物技術公司、大學研究小組、和衛生組織在臨床前或臨床研究的各個階段開發COVID-19疾病的候選治療藥物（2021年4月共有506個候選藥物），截至2021（出处：中文维基百科条目「2019冠狀病毒病藥物研發」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鼠疫疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-a99a8c9c62.md): 鼠疫疫苗是针对鼠疫耶尔森菌，用于预防鼠疫的疫苗。自1890年以来，鼠疫疫苗通常为灭活疫苗，但该种疫苗对肺鼠疫的效果较差，因此已有减毒疫苗和重组蛋白疫苗。（出处：中文维基百科条目「鼠疫疫苗」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [狗的被毛](https://feng20100326.github.io/obscure-knowledge/md/wiki-7b89380d52.md): 狗的被毛是指覆蓋其身體的毛髮。不同品種的狗展示了各種各樣的毛色、花紋、質地和長度。（出处：中文维基百科条目「狗的被毛」動物皮毛色彩；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [逆疫苗](https://feng20100326.github.io/obscure-knowledge/md/wiki-405037ee87.md): 逆疫苗（英語：inverse vaccine或reverse vaccine），即反向疫苗或逆向疫苗，是一种设想中的疫苗使用方法，旨在训练免疫系统不对某些物质产生免疫反应。在实验室条件下，逆疫苗已被证明可以对抗自身免疫性疾病。自身免疫性疾病会攻击人体自身的细胞和物质，逆疫苗的作用机制正是对抗这种攻击。目前对抗自身免疫性（出处：中文维基百科条目「逆疫苗」试验药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [免疫原](https://feng20100326.github.io/obscure-knowledge/md/wiki-80d9363c7f.md): 免疫原（英語：immunogen）是指任何能够诱导宿主B细胞（体液免疫/抗体）和/或T细胞（细胞免疫）产生适应性免疫应答的物质。能够诱导抗体产生的免疫原被称为抗原。（出处：中文维基百科条目「免疫原」疫苗；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氯胺酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-502b150e0d.md): 氯胺酮（INN：ketamine）音譯凯他明、愷他命、克他明，俗稱“K他命”、“K仔”、“K粉”等等，是一种具有镇痛作用的解離性麻醉药，属于非阿片类、非巴比妥类静脉全身麻醉药。（出处：中文维基百科条目「氯胺酮」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [毒品](https://feng20100326.github.io/obscure-knowledge/md/wiki-5eee6d08fb.md): 毒品（英語：illegal drug）指可以出于娱乐用途等非醫療目的，使人产生依赖性、反复使用、成瘾的精神活性药物或麻醉药物。毒品是一个在中文语境中特有的词汇，其他语言如英文称为禁药（英語：prohibited drug）。砒霜、二氯松、氰化物、忽得等剧毒物质属于毒物，而非毒品。（出处：中文维基百科条目「毒品」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [可卡因](https://feng20100326.github.io/obscure-knowledge/md/wiki-165dd4a1a7.md): 可卡因（英語：cocaine，C₆H₅COOC₇(COOCH₃)H₁₀N(CH₃)，其中-COOCH₃位于莨菪烷官能团C₇H₁₀N的2位），又譯為古柯碱，学名苯甲酰芽子碱甲酯，是古柯含有的多种芽子碱衍生生物碱之一。芽子碱衍生物属于莨菪烷類生物鹼與興奮劑，在世界各地均属管制藥（毒品）。可能造成思覺失調、欣快感或者精神激動（出处：中文维基百科条目「可卡因」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [哌替啶](https://feng20100326.github.io/obscure-knowledge/md/wiki-6c8525b031.md): 配西汀（英語：pethidine；USAN：meperidine），又名配西汀、美吡利啶、唛啶等；商品名包括杜冷丁／度冷丁（英語：Dolantin，亦为常见别名）及地美露（英語：Demerol）。哌替啶为一种合成类鸦片止痛剂，属成瘾性麻醉药品，可用于疼痛治疗。（出处：中文维基百科条目「哌替啶」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [毒枭](https://feng20100326.github.io/obscure-knowledge/md/wiki-a0e4f7aa8c.md): 毒梟（drug lord、drug baron、kingpin、lord of drugs）或毒王是贩毒集团的犯罪头目。（出处：中文维基百科条目「毒枭」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [霹雳可卡因](https://feng20100326.github.io/obscure-knowledge/md/wiki-cb4ce68bb2.md): 霹雳可卡因（英語：Crack cocaine），又称快客可卡因、快克古柯碱 ，克拉克可卡因，是可卡因的游离碱形式，也是吸食可卡因时的一种常见形式。它是由可卡因盐酸盐用碱如碳酸氢钠、氨或氢氧化钠处理、再将水蒸发而得，纯品为泛白色、带有锯齿状边缘的块状固体，密度比烛蜡略高。市售固体通常还会掺入其他的各类成分，以降低成本。（出处：中文维基百科条目「霹雳可卡因」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [煙館](https://feng20100326.github.io/obscure-knowledge/md/wiki-2e79f5983c.md): 烟馆，是提供吸食鸦片烟服务的场所。最初出现在中国沿海开放城市，如广州、上海。在清朝雍正时期，就有关于烟馆的记载。（出处：中文维基百科条目「煙館」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [福尔可定](https://feng20100326.github.io/obscure-knowledge/md/wiki-3a5a9d761f.md): 福尔可定，英文名Pholcodine，别名吗啉吗啡、福可定。是一种中枢性镇咳药，有中枢性镇咳作用，亦有镇静和镇痛的作用。（出处：中文维基百科条目「福尔可定」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [老鼠樂園](https://feng20100326.github.io/obscure-knowledge/md/wiki-748eef2632.md): 老鼠樂園（Rat Park）是1970年由加拿大西門菲莎大學心理學教授布魯斯·K·亞歷山大及其同事針對藥物成癮現象進行的動物實驗，其成果於1980年發表。（出处：中文维基百科条目「老鼠樂園」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [合成大麻素](https://feng20100326.github.io/obscure-knowledge/md/wiki-bc527778e4.md): 合成大麻素（英語：Synthetic cannabinoids），是多種非大麻植物製作的合成化學毒品。该化学物質與在大麻植物中發現的大麻素不同，但也可與大麻素受體結合。它們是策劃藥，通常灑在植物性產品上用以吸食，但自2016年以來在美國和英國也發現能以濃縮液體形式食用。其名稱有時依成份或其他理由被稱為K2、Spice（（出处：中文维基百科条目「合成大麻素」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [濫用精神藥物者輔導中心](https://feng20100326.github.io/obscure-knowledge/md/wiki-05098de304.md): 濫用精神藥物者輔導中心（英文：Counselling Centre for Psychotropic Substance Abusers，CCPSA），旨在為間歇/慣性吸食危害精神毒品人士和邊緣青少年提供輔導、協助及相關資訊，並適時給予輔導、戒毒治療和康復服務，讓他們戒除服用危害精神毒品。為了讓需要基本治療的吸毒者盡早（出处：中文维基百科条目「濫用精神藥物者輔導中心」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [1-甲基-4-苯基-4-哌啶丙酸酯](https://feng20100326.github.io/obscure-knowledge/md/wiki-3f1f7e8076.md): 1-甲基-4-苯基-4-哌啶丙酸酯（MPPP）是一种在1940年代由罗氏的研发人员研制出来的阿片类止痛药。 MPPP后来在医学上并没有被使用，不过却被作为一种毒品而非法生产。它是一种哌替啶的类似物，但由于在医学上没有用途，美国缉毒局的受控物质法案将其列为了I类管制药物。实际上MPPP是哌替啶酯的羧酸部分与醇部分调转的同（出处：中文维基百科条目「1-甲基-4-苯基-4-哌啶丙酸酯」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硝甲西泮](https://feng20100326.github.io/obscure-knowledge/md/wiki-0d1fad00a8.md): 硝甲西泮（Nimetazepam），又译硝甲氮平，其作用為中樞神經抑制劑。俗称一粒眠（Erimine），属中华民国三級管制性藥品，又稱「紅豆」、「五仔」、「K它命5號」、「Give me Five」。（出处：中文维基百科条目「硝甲西泮」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [藥物戒斷](https://feng20100326.github.io/obscure-knowledge/md/wiki-d3aac4c4ed.md): 藥物戒斷（英語：Drug withdrawal，也稱為藥物戒斷症候群（drug withdrawal syndrome），或是物質戒斷症候群（substance withdrawal syndrome） 是在突然停止或是減少攝取治療用藥品或是娛樂性藥物時所出現的一組醫學徵象。（出处：中文维基百科条目「藥物戒斷」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [策划药](https://feng20100326.github.io/obscure-knowledge/md/wiki-f5bdc5d09b.md): 策劃藥（英語：designer drug）又稱合成毒品、新型毒品，舊稱狡诈药，是指利用化学修饰现有管制药物或管制物質分子结构，以得到的一系列与原来的药物结构不同，效果却差不多甚至更强的药物。策劃藥的發展，可以被視為是藥物設計下的一個特定領域。（出处：中文维基百科条目「策划药」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [雙獅地球牌](https://feng20100326.github.io/obscure-knowledge/md/wiki-2bc1401801.md): 雙獅地球牌或雙獅地球標，又称双狮踏地球、双狮抱地球、双狮地球等，诞生于1960年代末期，為東南亞金三角地區的一個毒品品牌，产品为高纯度的四號海洛因。其為方便運輸則均壓製成長方體磚狀。其商標為紅色圓形剪紙狀圖案，不同時代略有變化；商標中間為兩隻獅子左右合抱著地球，上方書有漢字「提防假冒」，下面則書「純淨100%」。外圍圓（出处：中文维基百科条目「雙獅地球牌」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Happy粉](https://feng20100326.github.io/obscure-knowledge/md/wiki-bd6572cd3a.md): Happy粉（英語：Happy powder）是一種新型的毒品，最早見於2013年。主要成份為氯胺酮及簡稱PMMA的对甲氧基甲基安非他命，混有水果味，一般用於在約會時迷姦受害者。由於這些毒品的乾燥形態如同砂糖，所以受害者難以察覺。服食後身體會出現興奮、心跳加速、全身發熱等情況，類似「迷姦水」作用；一旦服食過量，有機會對（出处：中文维基百科条目「Happy粉」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [毒品貿易](https://feng20100326.github.io/obscure-knowledge/md/wiki-df1e1e7ef8.md): 毒品貿易，又稱作毒品販運，是一個全球性的黑市，專門種植、製造、分銷和銷售受禁止的毒品。除了在有許可證的情况下，大多数司法管辖区通过禁止毒品的法律禁止许多种类的毒品交易。（出处：中文维基百科条目「毒品貿易」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [強迫吸毒](https://feng20100326.github.io/obscure-knowledge/md/wiki-e1aeb99e2c.md): 強迫吸毒，是在違反個人意志下，使用強制方式（如暴力、恐嚇、威脅、非法禁錮、或其他強制手段），強迫他人吸毒。（出处：中文维基百科条目「強迫吸毒」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [芬太尼类物质](https://feng20100326.github.io/obscure-knowledge/md/wiki-59844b11ab.md): 芬太尼类物质（fentanyl analogs，fentalogs）是指芬太尼的类似物，满足以下条件之一：（出处：中文维基百科条目「芬太尼类物质」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [联邦麻醉品局](https://feng20100326.github.io/obscure-knowledge/md/wiki-439035909b.md): 联邦麻醉品局（Federal Bureau of Narcotics，FBN）是美国财政部的一个机构，具有追查与持有、分销和贩运所列麻醉品（包括大麻、鸦片、可卡因及其衍生物）有关的犯罪的法定权力。  FBN 总部位于华盛顿特区，在世界各地开展行动和任务。 该局自 1930年成立一直存在，直到 1968年解散。 FBN （出处：中文维基百科条目「联邦麻醉品局」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [咔哇潮飲](https://feng20100326.github.io/obscure-knowledge/md/wiki-7437096ac6.md): 咔哇潮飲是一種曾在中華人民共和國娛樂場所流行的一款飲料，由四川省拾藏实业有限公司研發，廣東省佛山市南海區維爾樂飲料品有限公司生產，該產品宣稱其不含酒精，因此在中國的KTV，酒吧流行，但後來經公安機關檢測，該飲料含有γ-羥基丁酸和γ-丁內酯成分，因此被国家食药监总局禁售。（出处：中文维基百科条目「咔哇潮飲」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [搖頭丸](https://feng20100326.github.io/obscure-knowledge/md/wiki-a754040bc7.md): 摇头丸（ecstasy tablets）是一种毒品，属于致幻型苯丙胺类中枢神经兴奋剂，因吸食后容易出现随音乐剧烈摆动头部无法自控的现象而得名。（出处：中文维基百科条目「搖頭丸」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [花露水](https://feng20100326.github.io/obscure-knowledge/md/wiki-e6265d7364.md): 花露水是一種由香精和酒精配製而成、或由各种花（如桔子花、玫瑰花）经蒸馏所得的產品，主要在中国大陆、香港流行，功能类似于香水。但是目前在中国大陸使用的花露水为夏季产品，有驱蚊止痒的功效。（出处：中文维基百科条目「花露水」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [金新月](https://feng20100326.github.io/obscure-knowledge/md/wiki-6ce1e109e3.md): 金新月（英語：Golden Crescent），世界三大毒品产地之一，其地域位于西南亚，从土耳其东部，经伊朗、阿富汗一直延伸到巴基斯坦一带，金新月的毒品最大产地是阿富汗。因其形状好像一弯新月，故称“金新月”。金新月和金三角、银三角等地并称为世界三大毒品产地，此三地為世界三大毒品植物產地，號稱「毒販的麥加」（必須去原產地（出处：中文维基百科条目「金新月」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [虎标万金油](https://feng20100326.github.io/obscure-knowledge/md/wiki-807d1f46a8.md): 万金油，又名虎标万金油，是一個由新加坡虎豹企業有限公司持有的藥油（清涼油）品牌兼註冊商標。（出处：中文维基百科条目「虎标万金油」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [清涼油](https://feng20100326.github.io/obscure-knowledge/md/wiki-965880a4ee.md): 清凉油，是一种膏状药物。万金油最早由著名商人胡文虎与其弟胡文豹创制，並註冊為專利名稱，後又称为“虎标万金油”。（出处：中文维基百科条目「清涼油」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [云南白药](https://feng20100326.github.io/obscure-knowledge/md/wiki-11ce9e3a98.md): 云南白药是一种專治跌打损伤及创伤出血的科學中藥，其生產及商標持有者為云南白药集团股份有限公司。1992年中国颁布《中药品种保护条例》以来，云南白药是国家一级保护中仅有的4个品种之一（都是于1994年被批准并公布，另外3个品种是阿胶、龙牡壮骨冲剂、片仔癀）。（出处：中文维基百科条目「云南白药」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [愛膚堅](https://feng20100326.github.io/obscure-knowledge/md/wiki-98c44ef1bb.md): 愛膚堅是一種專門醫治香港腳的外用成藥，由香港華仁行化工廠出品，使用方法是噴到患處，有止癢的功用。愛膚堅在1970年代初至今仍在香港無綫電視及亞洲電視的非繁忙時間播出廣告，廣告內容二十多年長期不變。其中兩個最廣為人知的版本有：（出处：中文维基百科条目「愛膚堅」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大麻](https://feng20100326.github.io/obscure-knowledge/md/wiki-39812bf17c.md): 大麻（英語：Cannabis、Marijuana、Hemp）（出处：中文维基百科条目「大麻」麻醉药品；置信度：存在争议，多种说法并列）
+- [明星花露水](https://feng20100326.github.io/obscure-knowledge/md/wiki-98e3e6cd95.md): 明星花露水是清朝上海藥商周邦俊所研發調製的花露水品牌，現由中華民國新北市的明星化工生產。當時市面上主流兩種牌子，來自上海「林文烟」與香港「雙妹牌」都是易著色的黃色花露水，兩者成為周的研發動機，製作出一款即便沾染在白色衣服上還能輕鬆洗淨的淡綠色花露水，也就是後來廣受歡迎的明星花露水。（出处：中文维基百科条目「明星花露水」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [白花油](https://feng20100326.github.io/obscure-knowledge/md/wiki-fbc68ee2d9.md): 和興白花油藥廠有限公司（港交所：239）是一家著名老牌藥廠，由顏玉瑩於1925年於馬來西亞檳城創立，1935年於新加坡成立第二家藥廠，其後來在1950年於香港成立第三家以及1960年於台灣成立第四家，致力於生產、推廣及分銷「和興」、「萬應」品牌產品至全球各地。在台灣由顏玉瑩另一脈子系設立和興白花油廠股份有限公司、白花油（出处：中文维基百科条目「白花油」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [安那蘇](https://feng20100326.github.io/obscure-knowledge/md/wiki-17673daf60.md): 安那蘇（粵音譯、英：Anusol或AnuSol）是一種用以治療痔疮或其他肛門直腸症狀所引起的不適、痕癢及痛楚的藥品品牌。安那蘇以藥膏或藥塞的形式發售：藥膏狀適合治療外痔；藥塞狀則用以治療內痔。在北美洲，安那蘇現時採用另一個品牌名稱：Tucks，但有效成份及用途不變[1]。在部分地區，安那蘇是處方藥物，但在美國、加拿大及（出处：中文维基百科条目「安那蘇」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [紫雲膏](https://feng20100326.github.io/obscure-knowledge/md/wiki-0ab555ac05.md): 紫雲膏是明朝醫師陳實功所著作的醫書《外科正宗》裏的配方，是一種帶有深紫紅色的中醫外用藥膏。《外科正宗》：「乃外科收斂藥中之神藥。」，原方子稱「潤肌膏」，也稱為「生肌玉紅膏」。後流傳至日本，在江戶時代，由華岡青洲配製漢方軟膏，拿來治療外科、乳癰傷口，並調整命名為「紫雲膏」。主要有效成分包含紫草、當歸、麻油。（出处：中文维基百科条目「紫雲膏」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [曼秀雷敦](https://feng20100326.github.io/obscure-knowledge/md/wiki-5803aa3a4d.md): 曼秀雷敦（英語：Mentholatum）是一家美國非處方保健品製造商，其著名的產品即與公司同名的軟膏，最初作为感冒外用制剂问世，后来广泛用于治療蚊蟲咬傷。現在的產品包括許多日常藥劑。（出处：中文维基百科条目「曼秀雷敦」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凡士林](https://feng20100326.github.io/obscure-knowledge/md/wiki-c65f150a1f.md): 凡士林（英語：Vaseline，香港作花士苓）是一種石蠟產品（石油中所提煉的）通用商標，同時亦為聯合利華所生產的個人清潔用品、除臭用品、體香劑、潤膚霜與潤滑劑品牌。（出处：中文维基百科条目「凡士林」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [麻古](https://feng20100326.github.io/obscure-knowledge/md/wiki-97357508f1.md): 麻古也称麻谷、谷子、麻果，缅甸等地区也称雅巴、疯药、马药，是毒品的一种，属于冰毒的加工品。名称来自该毒品的泰语音译。其主要成分为甲基苯丙胺（冰毒）、咖啡因等。多为药片状，添加色素香料程不同颜色和香味。麻谷是用制造冰毒的废料制作，因此其毒性逊于冰毒。（出处：中文维基百科条目「麻古」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氟硝西泮](https://feng20100326.github.io/obscure-knowledge/md/wiki-bc3e603f07.md): 氟硝西泮（学名：Flunitrazepam）常稱FM2、羅眠樂、氟硝安定、氟硝基安定、氟甲硝安定、十字架、十字仔，由羅氏藥廠制造，取它們的成分Flunitrazepam的首尾字母加原劑型每錠兩毫克而簡稱為「FM2」。为一种精神药品、麻醉前用藥、安眠药，强度微烈。瑞士藥廠也為其推出美得眠（Modipanol），一樣是需要（出处：中文维基百科条目「氟硝西泮」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [無毒世界基金會](https://feng20100326.github.io/obscure-knowledge/md/wiki-1dd1e8464b.md): 無毒世界基金會（Foundation for a Drug-Free World），也稱無毒世界協會（Drug-Free World Organization）是由山達基教會於2006年設立並贊助的一個反毒宣傳組織，總部位於美國加州洛杉磯。（出处：中文维基百科条目「無毒世界基金會」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [桐君阁](https://feng20100326.github.io/obscure-knowledge/md/wiki-3ed9f32244.md): 重庆桐君阁股份有限公司 （深交所：000591，CHONGQING TONG JUN GE CO.,LTD.）是中国深圳证券交易所的一家上市公司，大股东为太极集团，主营业务范围为医药制造业。（出处：中文维基百科条目「桐君阁」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乙未籍户](https://feng20100326.github.io/obscure-knowledge/md/wiki-b348df4a8f.md): 乙未籍户，是1235年（乙未年）元朝太宗窝阔台在位期间对汉地（华北地区）进行的一次大规模户籍清理。（出处：中文维基百科条目「乙未籍户」元朝社会；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [百雀羚](https://feng20100326.github.io/obscure-knowledge/md/wiki-bfb3f1f62b.md): 百雀羚（英語：Pechoin）是上海百雀羚日用化学有限公司（英語：Shanghai Pehchaolin Daily Chemical Co.,ltd）旗下的护肤品品牌，该公司总部位于上海，主要生产护肤品、香水等产品。百雀羚1931年创立于上海，是中国最早的国产护肤品品牌，也是中国最大且最知名的化妆品品牌之一。2013（出处：中文维基百科条目「百雀羚」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [妇炎洁](https://feng20100326.github.io/obscure-knowledge/md/wiki-52c0b5dff7.md): 妇炎洁是一种在中国大陆销售的女性清洗液，由仁和药业生产，廠家聲稱該產品可用于改善霉菌性、滴虫性、非特异性阴道炎引起的带下及阴痒。（出处：中文维基百科条目「妇炎洁」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鬼臼毒素](https://feng20100326.github.io/obscure-knowledge/md/wiki-e4a332716c.md): 鬼臼毒素，也称普达非洛，是一种非生物碱类木脂素类毒素，提取自鬼臼的根茎。其乙醇溶液和软膏的商品名分别为慷定来和化疣敵，可作为外用药物，用于治疗由人类乳头瘤病毒引起的尖锐湿疣。鬼臼毒素及其合成衍生物（如依托泊苷和替尼泊苷等）在抗病毒和抗肿瘤制剂等医疗应用上显示出广泛选择性。其抗癌活性已充分研究；在肺癌，淋巴瘤和生殖肿瘤的（出处：中文维基百科条目「鬼臼毒素」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [基本藥物](https://feng20100326.github.io/obscure-knowledge/md/wiki-f86b459843.md): 基本藥物（essential medicines）简称基药，根據世界衛生組織（WHO）的定義，是“有效安全地满足人们的重点医疗保健需求”的药物。這些藥物在人们必需时應可獲得充足供應，價格應設定在一般人可承受的水準。世卫组织会根据：公共卫生相关性、有关益处和危害的证据，并考虑成本、负担能力，和其他相关因素来选择基本药物。（出处：中文维基百科条目「基本藥物」基本药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [磺胺醋酰](https://feng20100326.github.io/obscure-knowledge/md/wiki-aeb895f780.md): 磺胺醋酰（Sulfacetamide），是一种磺胺类人工合成抗菌药，主要通过局部用药治疗局部感染，也可以口服用于治疗泌尿道感染。（出处：中文维基百科条目「磺胺醋酰」外用药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [依托咪酯](https://feng20100326.github.io/obscure-knowledge/md/wiki-4a43e2b775.md): 依托咪酯（英語：etomidate；别名乙苄咪唑、甲苄（biàn​）咪酯）是一种麻醉药品，在一些国家和地区被列為毒品，醫療上則用于诱导全身麻醉。（出处：中文维基百科条目「依托咪酯」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [赛拉嗪](https://feng20100326.github.io/obscure-knowledge/md/wiki-2b880d1b0c.md): 赛拉嗪（INN：xylazine）又称二甲苯胺噻嗪、甲苄噻嗪、甲苯噻嗪，是一种常见的兽用镇静药或麻醉药，其药理属于α2-肾上腺素受体激动剂，具有镇痛、镇静、肌肉松弛和抗惊厥作用。（出处：中文维基百科条目「赛拉嗪」毒品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [世界衛生組織察覺抗生素手冊](https://feng20100326.github.io/obscure-knowledge/md/wiki-28bf267c97.md): 《世界衛生組織察覺（廣泛使用、謹慎使用、保留使用）抗生素手冊》（2022）（英語：The WHO AWaRe (Access, Watch, Reserve) antibiotic book）是世界衛生組織關於是否使用、何時使用以及如何選擇抗生素的指南。內容涵蓋基層醫療和醫院環境中兒童和成人的常見感染。 還包括如何使用（出处：中文维基百科条目「世界衛生組織察覺抗生素手冊」基本药物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [皱盖囊皮菌](https://feng20100326.github.io/obscure-knowledge/md/wiki-52c1b15d04.md): 皱盖囊皮菌（學名：Cystoderma amianthinum），俗稱藏紅花陽傘（saffron parasol）、藏紅花粉蓋（saffron powder-cap）或土狀粉蓋（earthy powder-cap），是一種擔子菌門真菌，隸屬於囊皮菌屬。這種真菌是一種細小的橙赭色或黃褐色蘑菇，並且通常在潮濕的苔蘚草地、針（出处：中文维基百科条目「皱盖囊皮菌」食用菌；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大索貌閱](https://feng20100326.github.io/obscure-knowledge/md/wiki-a80e83a949.md): 大索貌阅是隋朝的一種戶籍制度，防範層出不窮的不實人口，也是為加強輸籍法和析籍令的配套措施，以便隋朝政府確實掌握人口。（出处：中文维基百科条目「大索貌閱」隋朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [桑托期](https://feng20100326.github.io/obscure-knowledge/md/wiki-868762ee93.md): 桑托期（英語：Santonian）是晚白垩世的第四個時期，年代大约位于86.3–83.6百万年前。（出处：中文维基百科条目「桑托期」地质小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [肉色曲霉](https://feng20100326.github.io/obscure-knowledge/md/wiki-c522c942b6.md): 肉色曲霉（学名：Aspergillus carneus）是一種快速生長的絲狀真菌，在世界各地的碎屑和肥沃土壤中都有發現。它的特徵是黃色、厚壁的菌絲和雙列的小梗。  此真菌產生橘霉素和5種獨特的縮肽，即橘霉素A-E。（出处：中文维基百科条目「肉色曲霉」真菌類小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [日本曲霉](https://feng20100326.github.io/obscure-knowledge/md/wiki-eee923484e.md): 日本曲霉（学名：Aspergillus japonicus var. japonicus）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、霉腐物、牛粪、羊粪、白蚁等基物上。该种分布于中国、日本、巴西、哥斯达黎加、加纳、印度、巴拿马、巴基斯坦、塞拉里昂、南非、泰国等地。（出处：中文维基百科条目「日本曲霉」真菌類小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [木耳科](https://feng20100326.github.io/obscure-knowledge/md/wiki-948bbe8a76.md): 木耳科(学名：Auriculariales)是伞菌纲木耳目下的一个科。子实体呈胶质、蜡质、肉质，干燥时呈革质。子实层通常单面生，在子实体的腹面。以产生被横隔分为4个细胞的担子为特征。子实体形态多样，从简单的菌丝层到发育良好的、有菌盖和菌柄或珊瑚状的子实体。腐生或寄生于维管植物或苔藓植物上，有些寄生在昆虫上或显花植物的茎（出处：中文维基百科条目「木耳科」真菌科名；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [坎帕期](https://feng20100326.github.io/obscure-knowledge/md/wiki-d900e0b01a.md): 坎帕期（英語：Campanian）是晚白垩世的第五個時期，年代大约位于83.6–72.1百万年前。（出处：中文维基百科条目「坎帕期」地质小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [古新世](https://feng20100326.github.io/obscure-knowledge/md/wiki-d45fb38e09.md): 古新世（英語：Paleocene）是地質時代中古近紀（英語：Paleogene）的第一個主要時期，大約開始於6550萬年前，終於5600萬年前，介於中生代白堊紀的马斯特里赫特階（Maastrichtian）與始新世（Eocene）之間。古新世來自希臘文的“παλαιός”（palaios，古）與“καινός”（kai（出处：中文维基百科条目「古新世」地质小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [冰舌](https://feng20100326.github.io/obscure-knowledge/md/wiki-53ea63963b.md): 冰舌（英語：Ice tongue）是指冰川外沿探入海水的長窄條狀冰，一般由冰川上的冰沿着地表或冰面向雪线以下「缓慢」移动而形成。儘管冰舌的移動速度可能很「缓慢」，但相對於其周邊冰塊，其移動速已算是快速。冰舌作為冰河或山谷冰川的延伸部分，常常会伸入海洋或者湖泊中。（出处：中文维基百科条目「冰舌」地质小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [山邑村组](https://feng20100326.github.io/obscure-knowledge/md/wiki-4ac254862b.md): 山邑村组是分布于滇东地区的岩石地层单位，系卢衍豪1941年命名的龙王庙组更名而来，层型剖面位于昆明西山龙门下滇池西岸的山邑村龙王庙附近。岩性主要为一套粉晶白云岩夹少量页岩及粉砂岩，底部以一层鲕状粉晶白云岩与乌龙箐组分界，上覆陡坡寺组，时间上属寒武纪第二世第四阶。本组由西向东，页岩增多，厚度增大，一般厚为100~150m（出处：中文维基百科条目「山邑村组」地质小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [国际单位](https://feng20100326.github.io/obscure-knowledge/md/wiki-5c0e7f362f.md): 国际单位（英語：international unit，IU）是用生物活性或生物效价来表示某些维生素、激素、某些药物如抗生素、疫苗、血液制剂、及类似的生物活性物质的药理计量单位。药理学中使用的国际单位不属于国际单位制（SI）。（出处：中文维基百科条目「国际单位」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [溶液](https://feng20100326.github.io/obscure-knowledge/md/wiki-4aee9280a9.md): 溶液（英語：Solution），又稱為單一相均勻混合物（英語：Homogeneous Mixture），是将一种純物质以分子或离子的状态均相、稳定的分布在另一种纯物质得到的分散体系；可能是固態、液態或是氣態甚至是其組合；可能導電也可能不導電；可能是固體、膠體或具流動性。溶液不是純物質，不具有一定的組成及一定的性質。但是（出处：中文维基百科条目「溶液」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [脂质体](https://feng20100326.github.io/obscure-knowledge/md/wiki-6530390e3c.md): 脂质体（英語：liposome）是特指由人工制备的脂质双分子层球状微囊。其制备是借助超声处理、旋涡振荡或逆向蒸发等方法，使复合脂质分子在水相悬浮液中膨胀，形成由连续的小单层、大单层、双层或多层复合脂质组成的人工小微囊。（出处：中文维基百科条目「脂质体」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [栓剂](https://feng20100326.github.io/obscure-knowledge/md/wiki-50de0ba7e9.md): 栓剂（英語：suppository）是由药物和基质组成的，专供用于人体腔道发挥局部或全身治疗作用的固体剂型，常用的有肛门栓和阴道栓两种。（出处：中文维基百科条目「栓剂」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乳浊液](https://feng20100326.github.io/obscure-knowledge/md/wiki-5fb3e662f3.md): 乳濁液（英語：emulsion）也称为“乳液”、“乳剂”、“乳狀液”或“乳化液”，是指一相液体以微小液滴状态分散于另一相液体中形成的非均相液体分散体系。由油和水混合组成的乳浊液根据连续相和分散相不同，分成油包水型乳剂和水包油型乳剂，前者连续相为油脂，分散相为水溶液，后者连续相为水溶液，分散相为油脂；除了上述这两类乳剂之（出处：中文维基百科条目「乳浊液」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [滴丸剂](https://feng20100326.github.io/obscure-knowledge/md/wiki-35bfa55ed4.md): 滴丸剂（英語：dripping pill）是固体分散体制剂的一种，系指将固体或液体药物与基质混匀加热融化後，滴入不相溶的冷却剂中，收缩冷凝成丸的一种速效制剂。（出处：中文维基百科条目「滴丸剂」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [悬浊液](https://feng20100326.github.io/obscure-knowledge/md/wiki-24577ad7ae.md): 悬浊液（英語：suspension）也称悬浮液、懸液或悬胶（suspensoid），在化学中指含有大到可以沉降的颗粒的非均相流体混合物，常见的包括血液、泥水、汤汁等。虽然“悬浊液”一词通常专指固体颗粒（溶胶）在液体中的混合，但广义上其实也包括固体或液体在气体中的非均相混合，因此飘浮着气溶胶（液体颗粒）和粉尘（固体颗粒）（出处：中文维基百科条目「悬浊液」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [高吸水性聚合物](https://feng20100326.github.io/obscure-knowledge/md/wiki-5fe9e65251.md): 高吸水性聚合物（英語：Superabsorbent polymers，简称SAP，也称高吸水性树脂），是一种能够吸收并保留相对于其本身质量要大得很多的液体的新型功能高分子材料。（出处：中文维基百科条目「高吸水性聚合物」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [固体分散物](https://feng20100326.github.io/obscure-knowledge/md/wiki-3915b677ba.md): 固体分散体（英語：solid dispersion）系指难溶性药物以分子、胶体状态、微晶或无定型状态分散在另一种水溶性材料中，或分散在难溶性、肠溶性材料中呈固体状态。（出处：中文维基百科条目「固体分散物」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [溶膠凝膠](https://feng20100326.github.io/obscure-knowledge/md/wiki-ae3b4a2e5d.md): 溶膠凝膠技术是指金属有机或无机化合物经过溶膠-凝膠化和热处理形成氧化物或其它固体化合物的方法。溶膠是一種膠狀懸浮液，可藉由膠化作用得到固體，而凝膠則是介於固體與液體之間的狀態。其產生的多孔性凝膠可藉由化學方法的純化以及高溫火燒，得到高純度的氧化物。藉由添加一些摻雜，該凝膠也可用來製造特殊的玻璃。在製陶工業中，它被拿來當（出处：中文维基百科条目「溶膠凝膠」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [膠體](https://feng20100326.github.io/obscure-knowledge/md/wiki-d9cb646742.md): 在化學中，膠體（英語：colloid）或胶体系统（colloidal system），又稱膠態分散體（colloidal dispersion），是一種非均相的均勻混合物，含有兩種不同相態的物質，被分散的物质称为分散相（分散质），另一种连续分布的物质称为分散介质（分散剂、分散媒）。（出处：中文维基百科条目「膠體」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [外用藥物](https://feng20100326.github.io/obscure-knowledge/md/wiki-2c43efab5e.md): 外用藥物（英語：Topical medication），是醫療上使用于身体表面的藥物，例如塗抹於皮肤或黏膜的表面，像是阴道，阴茎，眼睛和耳朵等。外用藥物通常要避免接觸口部，也不可進食。（出处：中文维基百科条目「外用藥物」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硬脊膜外麻醉](https://feng20100326.github.io/obscure-knowledge/md/wiki-8ccea04a3c.md): 硬脊膜外麻醉（英語：epidura、epidural analgesia/epidural anaesthesia），是局部麻醉的一種。透過導管，將藥物注射在硬脊膜外間隙。注射藥物阻隔附近脊髓神經傳送訊息，從而可以使到失去感覺（麻醉），或只達至失去痛楚（止痛）。人體的「硬脊膜外間隙」是脊椎的一部分。硬脊膜外間隙位置在骨（出处：中文维基百科条目「硬脊膜外麻醉」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [潤唇膏](https://feng20100326.github.io/obscure-knowledge/md/wiki-ed872344d1.md): 潤唇膏（英語：lip balm），又稱護唇膏，是一種蠟狀個人護理用品，主要塗抹於嘴唇，目的是在唇面提供一層封閉層，鎖住水分，用以滋潤、防止乾燥、乾裂或脫皮。（出处：中文维基百科条目「潤唇膏」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [眼藥水](https://feng20100326.github.io/obscure-knowledge/md/wiki-e074c909ac.md): 眼藥水（eye drops，eyedrops）又称滴眼剂、點眼劑，是治療眼睛疾病使用的水性或油性澄明溶液、混悬液或乳剂。其成份依作用的不同有許多種類，例如類固醇、抗生素、抗組織胺藥、 β阻滯劑、非類固醇消炎止痛藥等。一般眼藥水為了長期保存而添加了微量的防腐劑，在正常使用下不會對人體造成影響。但有小部分人对防腐劑过敏。（出处：中文维基百科条目「眼藥水」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [酏劑](https://feng20100326.github.io/obscure-knowledge/md/wiki-1a5e142356.md): 酏劑（英語：elixir、阿拉伯語：الإكسير、希臘語：ξήριον）是一类口服的、澄清的、具有甜味的液體，用於醫療用途，治療不适症狀。當成製劑使用時，至少含有一种有效成分內服。（出处：中文维基百科条目「酏劑」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凝胶](https://feng20100326.github.io/obscure-knowledge/md/wiki-ce497ecf49.md): 凝胶（英語：gel，来自拉丁语 gelu—寒冷、冰，或 gelatus—冻结、不可动）是一种固体的、类似果冻的材料。它可以很柔软，也可以很坚硬。凝胶是一种充分稀释的交联系统，在稳定状态下没有流动性。以重量计算，凝胶的主要成分是液体，但由于液体中的三维交联网络，凝胶在很多方面有着与固体相近的特性。（出处：中文维基百科条目「凝胶」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [洗剂](https://feng20100326.github.io/obscure-knowledge/md/wiki-1adabf462e.md): 洗剂，也称为柔滲、身體乳，是一種低黏度到中黏度的外用制剂，用於未破的皮膚，常为水粉混合物。與其對比的是霜和凝膠，它們具有高黏度。（出处：中文维基百科条目「洗剂」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鞘内注射](https://feng20100326.github.io/obscure-knowledge/md/wiki-a5809a6948.md): 鞘内注射（intrathecal injection，IT，ITI）或鞘内给药（intrathecal administration），是通过腰椎穿刺等方法，将特定药物直接注射入椎管或蛛网膜下腔（又称鞘内腔）的给药方法，也是使藥物到達腦脊液（CSF）的給藥途徑，用于需要药物主要作用于中枢神经系统时，如脊髓麻醉、颅内肿瘤（出处：中文维基百科条目「鞘内注射」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [肌肉注射](https://feng20100326.github.io/obscure-knowledge/md/wiki-03a38f179d.md): 肌肉注射（intramuscular injection，IM），又称肌內注射，简称肌注，是将物质直接注射至肌肉之中的注射方式，为医学上的给药途径之一。肌组织中的血管往往比皮下组织更多、更大，使其吸收速率高于皮下注射、皮内注射。相较于口服给药，肌肉注射不会产生首过效应。（出处：中文维基百科条目「肌肉注射」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [清洗 (醫學)](https://feng20100326.github.io/obscure-knowledge/md/wiki-14453da297.md): 清洗（英語：Douche）是一種由於醫療或衛生因素而將水引入體內的操作。清洗通常用於陰道上的清潔，但也能用于其它體腔。陰道的清洗液可能包括水、與醋混合的水，甚至是抗菌化學物。該行為被謠傳成有許多假設但未經證實的益處，包括能清除陰道原有氣味之外的味道，以及女性能在月經期進行性交而避免經血沾染到性伴侶的陰莖。用於此操作的器（出处：中文维基百科条目「清洗 (醫學)」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [陰道環](https://feng20100326.github.io/obscure-knowledge/md/wiki-9a9adb64cd.md): 陰道環（英語：Vaginal rings）是可撓聚合物材質的給藥裝置，可置入陰道中，持續阴道内给药一段時間。有些陰道環也可以提供避孕效果（陰道避孕環）。陰道環不會因使用的婦女而區分不同的尺寸。（出处：中文维基百科条目「陰道環」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [吸入器](https://feng20100326.github.io/obscure-knowledge/md/wiki-5c170d3a01.md): 吸入器（inhaler）是协助气溶胶制剂经呼吸道（口腔或鼻腔）给药时所需要的专用器具或装置。吸入剂（inhalant）即上述气溶胶制剂，主要用来治疗哮喘和慢性阻塞性肺病。比如，用于治疗流感的扎那米韦就必须通过吸入器来给药。为了减少药品在口腔、咽喉的停留，并让吸入和装置的运转能够同步进行，医生有时会使用定量吸入器并配上储（出处：中文维基百科条目「吸入器」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [皮下注射](https://feng20100326.github.io/obscure-knowledge/md/wiki-63bfe5a92e.md): 皮下注射（英語：Subcutaneous administration）是指透過注射或是輸注的方式，將藥物送入皮膚之下的給藥途徑。（出处：中文维基百科条目「皮下注射」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [子宮托](https://feng20100326.github.io/obscure-knowledge/md/wiki-a1618f7577.md): 子宮托（英語：Pessary）是放置在阴道内提供结构支撑的装置 。最常用于治疗压力性尿失禁和盆腔器官脫垂。约 85% 的女性可以適合自己形状的装置。某些类型的裝置不會影響性交。此术语也可能是指阴道栓剂和隔膜 。（出处：中文维基百科条目「子宮托」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [微粒](https://feng20100326.github.io/obscure-knowledge/md/wiki-a771e90e80.md): 微粒是指尺寸在0.1至100 μm之间的颗粒。市售微粒有多种材料可供选择，包括陶瓷、玻璃、聚合物和金属。日常生活中遇到的微粒包括花粉、沙子、灰尘、面粉和糖粉。对微粒的研究被称为微粉学，尽管这个术语并不常见。（出处：中文维基百科条目「微粒」药剂学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [芝麻酱](https://feng20100326.github.io/obscure-knowledge/md/wiki-a29953f731.md): 芝麻酱，简称麻酱，也称麻汁，是一种把芝麻磨成粉末并调制的酱料，通常和香油同时产出。根据采用的芝麻材料颜色，可分为白芝麻酱和黑芝麻酱。也分为生芝麻酱（芝麻磨粉前不炒熟）和熟芝麻酱（芝麻磨粉前炒熟）。是较为黏稠的半固体，上面往往覆盖一层香油，也使得芝麻酱不易变质。芝麻酱开封后应該冷藏。超高温会使芝麻酱變較不好吃。（出处：中文维基百科条目「芝麻酱」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [食用冰塊](https://feng20100326.github.io/obscure-knowledge/md/wiki-1141ff87b2.md): 食用冰塊是一種小型、大約像正方體的冰塊。通常是用來放在飲料裡，讓飲料冰冷，制成冰饮料。比容易溶解的沙冰要來的廣泛運用。在調酒裡，冰塊是影響調酒味道的必備之物，在英語中有俗稱要加冰塊的調酒為「on the rocks」。（出处：中文维基百科条目「食用冰塊」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [可可豆](https://feng20100326.github.io/obscure-knowledge/md/wiki-6ba98101a6.md): 可可豆，又稱可可亞豆，是指可可樹長出果實裡的種子。果實成熟期為4到6個月，每年成熟兩次，主要收穫期為10月到12月。（出处：中文维基百科条目「可可豆」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蝦膏](https://feng20100326.github.io/obscure-knowledge/md/wiki-2ff1b5b39d.md): 蝦膏（英文：Shrimp paste / Prawn paste，闽南语、粤语地区亦称虾糕；东南亚同类制品称峇拉煎、Petis udang）是膏狀的原料食材，其成份單純，就是蝦子和鹽巴，做法也很簡單，是用小蝦漬以鹽巴，曝曬發酵，磨成黏稠狀，再做成膏狀或片狀，是香港、韓國及東南亞地區常見的調味料。（出处：中文维基百科条目「蝦膏」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [高湯](https://feng20100326.github.io/obscure-knowledge/md/wiki-3eb5b38c22.md): 高汤（英語：stock）、汤底（soup base）是用作烹調的湯。一般用肉类，加入适量调味料（中国菜加葱、薑、料酒；西餐加香叶、胡椒、香芹、百里香等）、蔬菜等，在水中小火慢炖几个小时，撇去泡沫和表面油脂而成。粵菜中會把上湯的剩肉加水再煮，得出來的叫二湯，也可作高湯之用。欧洲烹饪有加入鸡蛋蛋白澄化清汤的。（出处：中文维基百科条目「高湯」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鰾](https://feng20100326.github.io/obscure-knowledge/md/wiki-da2b8c3975.md): 鰾或鱼鳔是大部份硬骨鱼类体内的一个内充气体的囊状器官，其生理作用是通过改变体积来调节鱼体在水中的比重和排水量，从而调节浮力帮助垂直沉浮。一些鱼（如鲂𫚒和石首鱼）的鳔还具有发声能力可以让鱼群进行长距离交流，有些淡水鱼类（如纵带泥鳅）的鳔与内耳相连能用来测量水压和提高听觉灵敏性。（出处：中文维基百科条目「鰾」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [芋泥](https://feng20100326.github.io/obscure-knowledge/md/wiki-9f81b2cdb2.md): 芋泥，也叫芋蓉，是福州菜、闽南菜和潮州菜的一道传统甜食。通常以芋头煮熟捣烂加红枣、樱桃、瓜子仁、冬瓜糖、白糖、桂花和熟猪油等辅料制成。福建东部沿海和广东潮州地区都有做芋泥的习俗。在福州，芋泥常作为宴席上的压轴甜点推出。（出处：中文维基百科条目「芋泥」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [椰絲](https://feng20100326.github.io/obscure-knowledge/md/wiki-344108de8c.md): 椰絲是椰子的果肉製作的細絲，常用作甜點的辅助食材。把新鮮的椰子打開，倒出椰汁，便可把椰子肉刨成細絲，將椰絲乾燥後，便可作為食材使用，常見於麵包及糕點。（出处：中文维基百科条目「椰絲」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [喉片](https://feng20100326.github.io/obscure-knowledge/md/wiki-71e96e8118.md): 喉片（喉糖、喉嚨含片、潤喉糖、止咳片）是一種小型，通常含有藥性的片劑，使用在在口中使它緩慢溶解，暫時緩解因來自普通感冒或流感所產生的咳嗽，並且潤滑和舒緩喉嚨受刺激的組織（通常使用原因為喉嚨痛）。喉片可以在口中殺菌，達到消除口臭的效果。另外如果用咬的話，效果就不會那麼好。（出处：中文维基百科条目「喉片」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [番茄糊](https://feng20100326.github.io/obscure-knowledge/md/wiki-6067827799.md): 番茄糊（英語：tomato paste，香港稱為番茄膏或茄膏），是西方菜式常用的醬料，以煮熟以致脱水的番茄作為主要材料。「番茄糊」與「番茄汁」或「番茄醬」是不同的食材。在中国大陆，番茄酱罐头一般指本品。（出处：中文维基百科条目「番茄糊」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [被忽视和未被充分利用作物](https://feng20100326.github.io/obscure-knowledge/md/wiki-c6b3e014c2.md): 被忽视和未充分利用作物（Neglected and Underutilized Crops）指的是传统上用于食品、纤维、饲料、油料或药材的植物。它们具备保证食品安全、营养、健康以及增收的潜能，并可能能够提供环境服务。但是它们却经常被科学研究和开发所忽视。（出处：中文维基百科条目「被忽视和未被充分利用作物」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [椰子核](https://feng20100326.github.io/obscure-knowledge/md/wiki-e05825fa6d.md): 椰子核，一般商品名亦作印度椰子，是指椰子去了外果皮後留下的內果皮及種子部份，內部包含椰子肉（胚乳），通常經過曬乾或烘乾後再運輸出去，可用於提煉出椰子油。（出处：中文维基百科条目「椰子核」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [金箔](https://feng20100326.github.io/obscure-knowledge/md/wiki-59d484af7e.md): 金箔，又稱為金葉，是一种黄金製的裝飾技法，通过锤打黄金使其变为极為纖薄的薄片，再把金箔貼在想要裝飾的物品之上，已經裝飾金箔的物品甚至可以經營二次加工，成為其他物品的裝飾物。（出处：中文维基百科条目「金箔」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乳霜](https://feng20100326.github.io/obscure-knowledge/md/wiki-20b7152dc1.md): 乳霜是一种通常用于皮肤的外用制剂。也有用于其他粘膜如直肠或阴道的霜。乳霜通常被认为是一种药剂产品，因为即使是用作化妆品的護膚霜也同样基于药学开发的技术，并且不作为药物使用的乳霜也可能需要用于各种不同的皮肤条件。指尖单位概念可以指导使用者确定在覆盖不同地方的皮肤时需要使用多少乳霜。（出处：中文维基百科条目「乳霜」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿拉伯膠](https://feng20100326.github.io/obscure-knowledge/md/wiki-f5ccb85b00.md): 阿拉伯膠（英語：gum arabic；阿拉伯語：صمغ عربي，羅馬化：ṣamgh ʿarabiyy）是出產於北非以及萨赫勒地區的一類树胶，為塞内加尔、马里、乍得、苏丹、埃及、索马里等非洲國家的重要經濟來源。阿拉伯膠主要提取自兩種豆科乔木：阿拉伯膠樹（學名：Senegalia senegal）和狭果金合欢（學名：Va（出处：中文维基百科条目「阿拉伯膠」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [五仁](https://feng20100326.github.io/obscure-knowledge/md/wiki-f4ebbffff2.md): 五仁，又寫作伍仁，是一種餡料，普遍認為是用芝麻仁、核桃仁、杏仁、瓜子仁、松子仁5種料炒熟後去皮壓成碎丁，最後加入白糖調製而成，呈綠色黏稠狀。中国国家标准规定广式五仁月饼中的五仁馅指由核桃仁、杏仁、欖仁（此欖仁与橄欖不同）、瓜子仁、芝麻仁五种果仁为主要原料，且果仁总体含量不低于20%的馅料。取名五仁，有圓滿和諧的寓意。以（出处：中文维基百科条目「五仁」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [清汤](https://feng20100326.github.io/obscure-knowledge/md/wiki-159bd19209.md): 清汤，是最简单的汤，成品清澈，总体呈水溶液样而非乳浊液样。清汤多被用于进一步烹调其他汤或菜肴，也可以直接食用。（出处：中文维基百科条目「清汤」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [泡腾片](https://feng20100326.github.io/obscure-knowledge/md/wiki-688603faab.md): 泡腾片（英語：effervescent tablet，台湾作发泡锭），也称水溶片，是一种药片类型，当它接触水或其他液体的时候就会分散溶解成为溶液，并在此过程中释放二氧化碳。快速的分散往往导致药片溶于液体成为溶液，并产生泡沫。这种药片一般用于承载药物，或生物酶洗剂等清洁用品。（出处：中文维基百科条目「泡腾片」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [肉凍](https://feng20100326.github.io/obscure-knowledge/md/wiki-f9d0366091.md): 肉凍 (aspic) 是一種菜餚，做法是將清湯加工為類似果凍的形狀，並在其中鑲入肉塊、蔬菜、水果等食物。肉凍和中餐水晶餚肉的做法相似。肉凍的詳細配方在中世紀時就已經出現。20世紀初期，肉凍開始在美國流行。（出处：中文维基百科条目「肉凍」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [橙花水](https://feng20100326.github.io/obscure-knowledge/md/wiki-289f922988.md): 橙花水（英語：orange flower water）是苦橙花的馏出物。它用于中东和北非的烹饪。新鲜的苦橙花精油的蒸馏副产品也是清香的。（出处：中文维基百科条目「橙花水」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [粉末](https://feng20100326.github.io/obscure-knowledge/md/wiki-0894bc93fe.md): 粉末是一种非常细小的颗粒，可以在摇晃或倾斜时自由流动。大小在于颗粒之下，颗粒通常不会结成团，但粉末比较容易结成团。（出处：中文维基百科条目「粉末」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [样本瓶](https://feng20100326.github.io/obscure-knowledge/md/wiki-8ec5cfd711.md): 样本瓶又稱小瓶，是一种小型玻璃瓶以及塑料容器，通常用于储存液体、粉末狀药物以及胶囊。它们也可以用來儲存科研样品。小瓶状玻璃容器的歷史可以追溯到古典时代。而現今許多样本瓶通常由聚丙烯等塑料制成。（出处：中文维基百科条目「样本瓶」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [輸液泵](https://feng20100326.github.io/obscure-knowledge/md/wiki-1f7e98940c.md): 輸液泵（infusion pump）可以滴注液體、藥品或营养到病患的循环系统。多半是用靜脈注射的方式進行，不過有時也會使用皮下、动脉或是硬脊膜外注射。（出处：中文维基百科条目「輸液泵」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [巧克力豆](https://feng20100326.github.io/obscure-knowledge/md/wiki-404f820f68.md): 巧克力豆（Chocolate chips）是小塊有甜味的巧克力顆粒，常作為許多甜點（最著名的有巧克力豆餅乾和玛芬）和什锦果仁的原料，有時也出現在早餐食物中（例如熱香餅）。巧克力豆常作成水滴的外形，其底部則是圓形的平面，也有些作成三角形或方形的棱柱。巧克力豆有很多種大小，一般其直徑小於3⁄8英寸（10 mm）。（出处：中文维基百科条目「巧克力豆」食品原料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [修飾釋放劑型](https://feng20100326.github.io/obscure-knowledge/md/wiki-b3e4c30c25.md): 修飾釋放劑型（英語：modified-release dosage）是一種與常規速釋劑型相對的給藥機制。這種劑型能在給藥之後延遲藥物的釋放（遲釋劑型）、甚至是延長藥物在體內釋放的時間（緩釋劑型 [有ER、XR、XL的簡稱，請參考本文中下表]），或者是將藥物精準傳遞至體內的特定目標部位（標靶給藥劑型）。（出处：中文维基百科条目「修飾釋放劑型」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [薄膜給藥](https://feng20100326.github.io/obscure-knowledge/md/wiki-e00280de34.md): 薄膜給藥（英語：thin-film drug delivery）使用溶解性薄膜（或稱口溶膜），透過口腔（頰部或是舌下）給藥，部分亦可經由吞嚥後於小腸（經腸道途徑）吸收。此類薄膜是利用親水性聚合物製備，會在舌頭或頰腔上迅速溶解，其中所含的藥物被遞送至體循環中。（出处：中文维基百科条目「薄膜給藥」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [長效注射劑](https://feng20100326.github.io/obscure-knowledge/md/wiki-bbe152bce3.md): 長效注射劑（英語：depot injection，亦稱為long-acting injectable（LAI））是一種修飾釋放劑型，注射後能隨時間緩慢釋放藥物、而得以降低給藥的頻率。這類劑型能提高患者依從性以長期維持療效，特別適用於經常會忘記用藥的患者。長效注射劑可透過化學修飾藥物分子本身（例如製成前藥），或是調整劑型（出处：中文维基百科条目「長效注射劑」剂型；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [花窗玻璃](https://feng20100326.github.io/obscure-knowledge/md/wiki-830fe19fb3.md): 彩繪玻璃（英語：Stained glass），又譯教堂玻璃、鑲嵌玻璃，指的是一種專門用於窗的特殊裝飾，利用帶顏色的玻璃製品進行二次加工，常見於西方建築，尤其在主教教堂之中。（出处：中文维基百科条目「花窗玻璃」宗教建筑；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [約翰·包威爾](https://feng20100326.github.io/obscure-knowledge/md/wiki-11ebe1943e.md): 約翰·包威爾（英語：John Powell，1963年9月18日—）是一名英國的電影配樂作曲家、指挥家、音乐制作人，現居住在美國洛杉磯。（出处：中文维基百科条目「約翰·包威爾」動畫音樂作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [神庙](https://feng20100326.github.io/obscure-knowledge/md/wiki-0248e77e28.md): 神廟，或称为寺庙、圣殿、神殿、寺院、神院（英語：Temple），是指供奉神明或宗教人物的建築，以供信士進行祭祀、祈禱、禮拜等宗教儀式，不同宗教有不同的神廟，很多邪教也将会所称为神殿。（出处：中文维基百科条目「神庙」宗教建筑；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [王仁则](https://feng20100326.github.io/obscure-knowledge/md/wiki-946aa79200.md): 王仁则（？—？），隋末唐初郑国皇帝王世充的哥哥齐王王世恽的儿子，619年，被王世充封为唐王。王世恽劝说王世充杀死隋朝的皇泰主杨侗，王世充派王仁则、家奴梁百年毒死杨侗。杨侗临终前说道：“愿从今以后，不再生在帝王家！”620年，唐朝秦王李世民攻打洛阳，王仁则驻守辕州，少林寺13武僧生擒王仁则，李世民派上柱国李安远到少林寺奉（出处：中文维基百科条目「王仁则」隋朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [驍果](https://feng20100326.github.io/obscure-knowledge/md/wiki-df2b2bb810.md): 驍果，是隋朝隋文帝成立的御林軍，驍衛軍與果毅軍的合稱。驍果軍隸屬朝廷的左右備身府，有著宿衛與出征兩項重要功能。人數在高峰期時曾達到逾十萬人。驍果兩軍在歷史上的影響力見於與隋末兵變將領合力夜闖江都殺死隋煬帝。（出处：中文维基百科条目「驍果」隋朝军事；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [王巍 (导演)](https://feng20100326.github.io/obscure-knowledge/md/wiki-ea7b7453a3.md): 王巍（1973年3月19日—），广东广州人，中国文化产业人物，广州蓝弧文化传播有限公司创始人、编剧、导演。毕业于中山大学，获国际企业管理专业学士学位，2003年创建蓝弧文化，现任蓝弧文化董事兼经理。王巍以跨界艺术家著称，早年曾从事音乐制作工作，导演过多部广为流传的MTV，后长期从事动画制作工作，身兼导演、编剧、编曲、配（出处：中文维基百科条目「王巍 (导演)」動畫音樂作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [講台](https://feng20100326.github.io/obscure-knowledge/md/wiki-8aeb1ce248.md): 講台（英語：Bema）是一种供演说家使用的高台。该词亦可被用于指代圣所中特定的凸起平台。例如在犹太会堂中，礼拜期间用于诵读《妥拉》的講台被称为“ bima”或“bimah”。（出处：中文维基百科条目「講台」宗教建筑；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [基础设施](https://feng20100326.github.io/obscure-knowledge/md/wiki-1801d7de40.md): 基礎設施（英語：infrastructure）亦称基盤設施、公共设施或公共建設，是為國家、城市或地區提供服務的基礎建設體或系統，並包含使經濟運作的設施與服務，也包括社会生产和居民生活提供公共服务的物质工程设施。制造和推广基础设施的行为称作基础建设，简称“基建”。（出处：中文维基百科条目「基础设施」建设；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [材料護照](https://feng20100326.github.io/obscure-knowledge/md/wiki-124c393142.md): 所謂材料護照（英語：Material passport）是種文件，把各項產品或是建築結構中所包含的材料予以詳列。內容包含材料相關特徵的數據，讓這些材料將來具有資源回收、循環利用、和重複使用的價值。（出处：中文维基百科条目「材料護照」建设；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氧化鈣](https://feng20100326.github.io/obscure-knowledge/md/wiki-b86ca97f5b.md): 氧化鈣，俗稱生石灰或石灰，化学式CaO，是常見的无机化合物。（出处：中文维基百科条目「氧化鈣」脱水剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [保护基](https://feng20100326.github.io/obscure-knowledge/md/wiki-eeada320b4.md): 保护基（英語：protecting group，或protective group）是有机合成的一种策略，在多步骤有机合成中起重要作用。保护基将部分其它官能团可逆地转化为惰性基团，以抑制副反应发生，且不大干扰目标官能团发生特定反应。常需要保护的官能团包括羟基、氨基、羰基等。（出处：中文维基百科条目「保护基」保护基；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [五氧化二磷](https://feng20100326.github.io/obscure-knowledge/md/wiki-6becd4a156.md): 五氧化二磷（化学式：P4O10），磷在空气中燃烧生成的磷氧化物。它吸水性强、并有极强的脱水性，甚至可以将浓硫酸脱水，生成三氧化硫。极易潮解，是一种强力干燥剂。它与冷水生成偏磷酸，与热水主要生成正磷酸。（出处：中文维基百科条目「五氧化二磷」脱水剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [叔丁基二甲基硅基](https://feng20100326.github.io/obscure-knowledge/md/wiki-b0d07cc409.md): 叔丁基二甲基硅基是常用的硅醚保护基之一，用于羟基的保护。中文全称为叔丁基二甲基硅基，通常都直接称呼英文缩写TBS。（出处：中文维基百科条目「叔丁基二甲基硅基」保护基；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [缩醛](https://feng20100326.github.io/obscure-knowledge/md/wiki-58204cf418.md): 缩醛（Acetal）是一类同一碳上连有两个烷氧基和一个氢的有机化合物。缩醛可由半缩醛继续与醇反应得到，而半缩醛可以由醛和醇反应得到。（出处：中文维基百科条目「缩醛」保护基；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [缩酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-8e8f53a44c.md): 缩酮是一类同一碳与两个烷氧基和两个烃基相连的有机化合物。缩酮可由半缩酮与醇在酸催化下继续反应制得，而半缩酮可由酮与醇反应得到。原甲酸酯与酮反应也可以得到缩酮。（出处：中文维基百科条目「缩酮」保护基；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [苄基](https://feng20100326.github.io/obscure-knowledge/md/wiki-0c0405ca9c.md): 苄（biàn）基（英語：benzyl，benzyl group）又稱苯甲基，是有机化学中具有 R–CH2–C6H5 结构的取代基或分子片段，即甲苯的甲基上的氢被去掉后形成的基团。苄基具有一个连接亚甲基（–CH2–）的苯环（C6H6）。有机合成中，苄基缩写为Bn。（出处：中文维基百科条目「苄基」保护基；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [二氢吡喃](https://feng20100326.github.io/obscure-knowledge/md/wiki-a2310f59c3.md): 2,3-二氢吡喃，分子式 C5H8O。（出处：中文维基百科条目「二氢吡喃」保护基；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [四氢吡喃](https://feng20100326.github.io/obscure-knowledge/md/wiki-6776527648.md): 四氢吡喃，又称氧杂环己烷，六元含氧的饱和杂环，分子式C5H10O。（出处：中文维基百科条目「四氢吡喃」保护基；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [丹青](https://feng20100326.github.io/obscure-knowledge/md/wiki-7f49aeb003.md): 丹青，指中國傳統繪畫所用的顏料。（出处：中文维基百科条目「丹青」颜料；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硅醚](https://feng20100326.github.io/obscure-knowledge/md/wiki-fd318a500c.md): 硅醚是含有硅原子与烷氧基以共价键键合的一类化合物。其通式为：R1R2R3Si−O−R4，其中R4为烷基取代基或芳基取代基。硅醚在有机合成当中常用于醇的保护基。R1R2R3基团可以是不同的烃基基团，因此可组合成多样的硅醚。硅醚化合物在保护基化学当中有非常广泛的应用，常用的硅醚有：三甲基硅基 （TMS），叔丁基二苯基硅基（（出处：中文维基百科条目「硅醚」保护基；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [最後生還者](https://feng20100326.github.io/obscure-knowledge/md/wiki-9e55425693.md): 《最後生還者》（英文版名：The Last of Us）是由頑皮狗工作室開發，索尼電腦娛樂發行的动作冒险生存恐怖游戏，於2013年發行。游戏以被真菌感染者为題材。遊戲設定在末日之後的美國，玩家将操控喬爾，护送少女艾莉横跨美国，他們在旅程中相扶持作戰以求存活。《最後生還者》以第三人称视角进行。玩家可使用枪支和简易武器，并（出处：中文维基百科条目「最後生還者」虛構真菌；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [丙泊酚](https://feng20100326.github.io/obscure-knowledge/md/wiki-9dfe38fe21.md): 丙泊酚 （INN：propofol）旧称（双）异丙酚（disoprofol），是一种烷基酚类的快速短效静脉注射麻醉药，用于全身麻醉的诱导和维持以及危重患者镇静；具有麻醉诱导起效快、苏醒迅速、恢复较为舒适，以及副作用（例如：嗜睡、苏醒后噁心 、嘔吐）发生率低等优点。（出处：中文维基百科条目「丙泊酚」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [侵蝕控制](https://feng20100326.github.io/obscure-knowledge/md/wiki-e55eea7cf9.md): 侵蝕控制是防止或控制農業、土地開發、沿海地區、河岸的建設。有效侵蝕控制處理地表徑流，是防止水污染、土壤流失、野生動物棲息地喪失和人類財產損失的重要技術。（出处：中文维基百科条目「侵蝕控制」建设；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [利多卡因](https://feng20100326.github.io/obscure-knowledge/md/wiki-c221ea43da.md): 利多卡因 （INN:lidocaine)，又稱里格卡因 (lignocaine)，並以品牌名稱Xylocaine等於市面上銷售，是一種胺和醯胺類（由胺和醯胺基團組成）局部麻醉劑。它也用於治療心室性心搏過速和心室顫動。當利多卡因用於局部麻醉或神經阻斷時，通常可在幾分鐘內開始作用，效果可持續半小時到三小時。摻有利多卡因的混（出处：中文维基百科条目「利多卡因」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [麻醉药品](https://feng20100326.github.io/obscure-knowledge/md/wiki-2cd119c439.md): 麻醉药品（narcotic）或麻醉药物，又称成瘾麻药、瘾麻药、毒麻药，以区别麻醉藥（anesthetic），是对中枢神经有麻醉作用，连续使用后易产生身体依赖性、能形成瘾癖的药物或药品。麻醉药品并不全等义于毒品，包括阿片类、可卡因类、大麻类、合成麻醉药类，和药用原植物及其制剂等。（出处：中文维基百科条目「麻醉药品」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [肌肉鬆弛劑](https://feng20100326.github.io/obscure-knowledge/md/wiki-c55ae955fb.md): 肌肉鬆弛劑（muscle relaxant）乃可以降低肌肉強度的藥物之總稱，在外科手術中搭配麻醉藥品使用。也可能用於減輕痙攣、疼痛、過度反射等症狀。肌肉鬆弛劑可依治療分類為神經肌肉阻斷劑和解痙劑。神經肌肉鬆弛劑透過干擾神經肌肉末端的神經傳導。解痙劑用於減緩骨骼肌疼痛、痙攣症狀。雖然這兩類藥物皆被歸類為肌肉鬆弛劑，但這個（出处：中文维基百科条目「肌肉鬆弛劑」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [麻醉藥](https://feng20100326.github.io/obscure-knowledge/md/wiki-a51d307963.md): 麻醉藥（美國英語：anesthetic，英國英語：anaesthetic）又称麻醉剂，简称麻药，是一种麻醉學所用的药物，能使整个机体或机体局部暂时性、可逆性丧失知觉或主要丧失痛觉。（出处：中文维基百科条目「麻醉藥」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [石胡荽](https://feng20100326.github.io/obscure-knowledge/md/wiki-effee9b670.md): 石胡荽（学名：Centipeda minima），英文名稱：Small Centipeda,Spreading Sneezeweed），別稱鵝不食草、雞腸草、沙飛草、 球子草、 散星草、杜網草、 白珠子草、砂藥草、翳子草、蚊子草、小龍牙草、吐金草(台灣)、豬屎草、豬屎潺、霧水沙、貓沙、食胡荽、野園荽、野芫荽、地芫荽、地（出处：中文维基百科条目「石胡荽」中药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [布比卡因](https://feng20100326.github.io/obscure-knowledge/md/wiki-f98421e2ef.md): 布比卡因（INN：bupivacaine）商品名Marcaine，是一種强效和长效的酰胺类局部麻醉药，可降低人體特定小區域知覺。适用于神经阻滞、硬膜外阻滞（硬脊膜外麻醉）和蛛网膜下隙阻滞。（出处：中文维基百科条目「布比卡因」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天仙子 (植物)](https://feng20100326.github.io/obscure-knowledge/md/wiki-00d23839d0.md): 天仙子（學名：Hyoscyamus niger）又名莨菪，旧称菲沃斯，为茄科植物。其种加词“niger”意为“黑色的”。（出处：中文维基百科条目「天仙子 (植物)」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [琥珀胆碱](https://feng20100326.github.io/obscure-knowledge/md/wiki-9c7c21c944.md): 氯化琥珀膽鹼（INN:suxamethonium chloride），商品名稱有Scoline與Sucostrin等，亦稱為琥珀膽鹼（美國藥典名稱:Suxamethonium，或是Succinylcholine），常使用的醫學簡稱為"sux" ，是一種在全身麻醉過程中用於產生短期麻痺效果的藥物。其目的在於輔助氣管插管或（出处：中文维基百科条目「琥珀胆碱」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [普鲁卡因](https://feng20100326.github.io/obscure-knowledge/md/wiki-dbbfefd5cb.md): 普鲁卡因（英文：Procaine），它的商品名为奴佛卡因（英文：Novocaine），一种局部麻醉药。最初用于缓解肌肉注射青霉素引起的疼痛，也用于牙科手术。作用主要是钠离子通道阻滞剂。（出处：中文维基百科条目「普鲁卡因」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [立健亭](https://feng20100326.github.io/obscure-knowledge/md/wiki-45d8525fe2.md): 立健亭（Compound Codeine Phosphate Solution），止咳药水的一种，是黄色、蓝色或绿色的澄清粘稠液体，有清香，口服或肌内注射。一般都为瓶装，需要在10-30度的室温下遮光密封保存。立健亭属于中枢性镇咳药，止咳效果非常好，也是部分麻醉药的组成成分。（出处：中文维基百科条目「立健亭」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [七氟烷](https://feng20100326.github.io/obscure-knowledge/md/wiki-3e37d1b716.md): 七氟烷（INN:sevoflurane），以"Sevorane" 等品牌名稱於市場中銷售，非正式簡稱為 "sevo"，是一種具甜味、不可燃且高度氟化的甲基異丙基醚，是一種吸入性麻醉劑，用作全身麻醉誘導與維持。七氟烷在所有揮發性麻醉劑中的作用速度僅次於地氟烷。七氟烷在少數情況下的停藥甦醒速度可能比地氟烷以外的藥劑更快，但（出处：中文维基百科条目「七氟烷」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [罗哌卡因](https://feng20100326.github.io/obscure-knowledge/md/wiki-7e2a77f9be.md): 罗哌卡因（INN：Ropivacaine）是一个氨基酰胺基局部麻药。“罗哌卡因”包括外消旋体和市售的S-对映体。罗哌卡因盐酸盐通常由阿斯利康 以“Naropin”的商品名销售。（出处：中文维基百科条目「罗哌卡因」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [瑞芬太尼](https://feng20100326.github.io/obscure-knowledge/md/wiki-56ad219e28.md): 瑞芬太尼（英語：remifentanil）是一種強效、短效的合成阿片類鎮痛藥。它在手術期間給予患者以減輕疼痛并作為麻醉劑的輔助手段。瑞芬太尼用於鎮靜以及與其他藥物聯合用於全身麻醉。由於瑞芬太尼與多種安眠藥和揮發性麻醉藥之間的協同作用，瑞芬太尼的使用使得大劑量阿片類藥物和小劑量催眠麻醉的使用成為可能。（出处：中文维基百科条目「瑞芬太尼」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [維庫溴銨](https://feng20100326.github.io/obscure-knowledge/md/wiki-9996d5b884.md): 維庫溴銨（INN:vecuronium bromide），以Norcuron等商品名稱於市場上販售，是一種在進行全身麻醉過程中使用的藥物，用於外科手術或是機械換氣期間，讓骨骼肌鬆弛。 此藥物也用於協助氣管插管。然而，若需快速進行插管，通常首選的是琥珀膽鹼或是羅庫溴銨等藥物。（出处：中文维基百科条目「維庫溴銨」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [叶下珠](https://feng20100326.github.io/obscure-knowledge/md/wiki-1a0712ab5a.md): 叶下珠（学名：Phyllanthus urinaria），又名阴阳草、假油树（本草纲目拾遗）、珍珠草（广西）、珠仔草（台湾）、蓖萁草（湖北）、小蜜柑草、班珠草，是叶下珠科叶下珠属的植物，分布於印度、斯里兰卡、中南半岛、日本关东地方以西各地、韓國、马来西亚、印度尼西亚、美国（佛罗里达州、佐治亚州、阿拉巴马州、南卡罗来纳州（出处：中文维基百科条目「叶下珠」中药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [常山 (植物)](https://feng20100326.github.io/obscure-knowledge/md/wiki-bad2f39c7e.md): 常山（學名：Dichroa febrifuga），別稱白常山、黃常山、雞骨常山、狗骨常山、 茗葉常山、南常山、土常山、大常山、恆山、大金刀、鴨屎草、雞屎草、雞尿草、雞骨風、雞骨黃山、雞骨木、風骨木、 擺子藥、翻天印、黃常見、樹盤根、果拜扭、野蘭子、一枝蘭、一枝藍、互草、蜀漆、甜茶、 窩逼逼裡、過擺留及俄比比尼等，為繡球（出处：中文维基百科条目「常山 (植物)」中药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [對葉薯蕷](https://feng20100326.github.io/obscure-knowledge/md/wiki-c5951d6225.md): 對葉薯蕷（学名：Dioscorea oppositifolia），是薯蓣科薯蓣属的一种植物。 對葉薯蕷的塊莖也被稱為山藥、印度山藥，原產於緬甸、印度次大陸（印度、斯里蘭卡、孟加拉）。以前被稱為 Dioscorea opposita 的植物，現在被認為與對葉薯蕷（Dioscorea oppositifolia）是指同一個（出处：中文维基百科条目「對葉薯蕷」中药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [叔丁基亚磺酰胺](https://feng20100326.github.io/obscure-knowledge/md/wiki-46a0ecf148.md): 叔丁基亚磺酰胺（英語：tert-Butanesulfinamide），学名2-甲基-2-丙烷亚磺酰胺，俗称埃尔曼亚磺酰胺（英語：Ellman's sulfinamide），是一种含硫有机化合物，属亚磺酸酰胺类化合物。它在室温以上不稳定，在氯代溶剂中可以发生重排，形成更稳定的N-叔丁硫基叔丁基磺酰胺。它的两种对应异构体均（出处：中文维基百科条目「叔丁基亚磺酰胺」有机化学试剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [龍狼傳](https://feng20100326.github.io/obscure-knowledge/md/wiki-627bb88da6.md): 《龍狼傳》（日語：龍狼伝）是由山原義人創作，於日本講談社《月刊少年Magazine》和台灣東立《少年漫畫》雜誌連載的漫畫作品，自1993年連載至今。平成9年度（第21回）講談社漫畫賞少年部門得獎作品。（出处：中文维基百科条目「龍狼傳」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [三國志 (木偶戲)](https://feng20100326.github.io/obscure-knowledge/md/wiki-7db9e9bec4.md): 《人形劇 三國志》（日語：人形劇 三国志、にんぎょうげき さんごくし）是日本NHK製作的木偶劇，於1982年秋至1984年春天播出，系列總計有68集。（出处：中文维基百科条目「三國志 (木偶戲)」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [失空斩](https://feng20100326.github.io/obscure-knowledge/md/wiki-81b5ddc4f5.md): 《失·空·斩》，是中国京剧传统剧目《失街亭》《空城计》《斩马谡》的合称，这三出戏故事前后衔接，但也可只单演《空城计》。取材于古典小说《三国演义》第九十五回“马谡拒谏失街亭 武侯弹琴退仲达”、第九十六回“孔明挥泪斩马谡 周鲂断发赚曹休”，讲述三国时期，诸葛亮率军北伐的故事。其中《斩马谡》与《斩黄袍》《辕门斩子》《碰碑》合（出处：中文维基百科条目「失空斩」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [反三国演义](https://feng20100326.github.io/obscure-knowledge/md/wiki-1b9e36468f.md): 《反三国演义》又名《反三国志》，为中华民国文人周大荒所撰写的白话文章回小說。（出处：中文维基百科条目「反三国演义」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [三国演义 (动画)](https://feng20100326.github.io/obscure-knowledge/md/wiki-c4a26650ab.md): 《三国演义》是2008年由北京辉煌动画公司与日本未来行星株式会社联合拍摄的52集大型数字高清动画系列片。这部TV动画片是以罗贯中所著作的古典名著小说《三国演义》改编而成，剧情基本忠实原著。每集25分钟左右，于2008年10月份在中国中央电视台少儿频道首期试播，2009年8月在中国中央电视台电视剧频道以电视剧形式播出（被（出处：中文维基百科条目「三国演义 (动画)」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [定军山 (戏剧)](https://feng20100326.github.io/obscure-knowledge/md/wiki-63d0ffc91a.md): 定军山是中国的一出传统剧目，题材取自《三国演义》讲述东汉末期曹操与刘备之间展开的定军山之战。事见《三国演义》第七十、七十一回，情节不尽同，一名《取东川》，又名《一战成功》，京剧、汉剧、川剧、滇剧、徽剧、秦腔、晋剧、同州梆子、粤剧均有此剧，河北梆子剧名《葭萌关》。有时与《阳平关》连演。（出处：中文维基百科条目「定军山 (戏剧)」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [諸葛亮 (中國大陸電視劇)](https://feng20100326.github.io/obscure-knowledge/md/wiki-39de0dba0f.md): 諸葛亮是一個描述三國時代名相諸葛亮的電視劇，是以羅貫中所著的歷史小說三國演義的記載為基礎。諸葛亮電影劇是由湖北電視台在1985年首播。（出处：中文维基百科条目「諸葛亮 (中國大陸電視劇)」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [吞食天地 (漫画)](https://feng20100326.github.io/obscure-knowledge/md/wiki-67ee332927.md): 《吞食天地》（日語：天地を喰らう）是日本漫画家本宫宏志的三国题材漫画作品。于1983年至1984年间在《週刊少年Jump》上连载。漫画主线内容同《三国演义》前期情节，并融入了天界、魔界、地狱界等奇幻设定。（出处：中文维基百科条目「吞食天地 (漫画)」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [捉放曹](https://feng20100326.github.io/obscure-knowledge/md/wiki-c48ad604fa.md): 捉放曹，中国古典文学《三国演义》中的一个故事，见该书的第四回《废汉帝陈留践位 谋董贼孟德献刀》。基于该故事的同名京剧传统剧目是余派的经典剧目，而由此衍生的同名相声段子是相声柳活段子的代表节目。（出处：中文维基百科条目「捉放曹」三国演义情节；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [關公 (電視劇)](https://feng20100326.github.io/obscure-knowledge/md/wiki-a3d8a60078.md): 《關公》 ，1996年中華電視公司八點檔古裝劇，製作人謝迺彪，播出前原定名為《三國英雄傳》，1995年關公誕辰開鏡，1996年於華視主頻首播。2008年被中国大陆引进，并删减了剧中部分涉及神话传说的故事情节，更名为《三國英雄傳之关公》。於南方卫视、辽宁电视台首播。2019年9月6日在緯來電影台重播，10月8日播到第23（出处：中文维基百科条目「關公 (電視劇)」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [关公 (1993年电视剧)](https://feng20100326.github.io/obscure-knowledge/md/wiki-7b7285b319.md): 《关公》，中国于1993年播出的根据《三国演义》改编的电视剧，由演员张山扮演关羽一角，他同时在中国中央电视台制作的《三国演义》中扮演赵云一角。本片敘述关公一生，《三国演义》中没有涉及关羽的情节如赤壁之战等被一笔带过。（出处：中文维基百科条目「关公 (1993年电视剧)」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亡蜀鉴](https://feng20100326.github.io/obscure-knowledge/md/wiki-e03aea4b21.md): 《亡蜀鉴》，川剧、京剧剧目，又名《江油关》、《李氏殉节》，改编自《三国演义》第一百一十七回“邓士载偷度阴平 诸葛瞻战死绵竹”中邓艾攻取江油的情节。（出处：中文维基百科条目「亡蜀鉴」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [龙凤呈祥 (京剧)](https://feng20100326.github.io/obscure-knowledge/md/wiki-22cb4c91e8.md): 《龙凤呈祥》是京剧传统剧目，取材于《三国演义》第五十四回“吴国太佛寺看新郎 刘皇叔洞房续佳偶”和第五十五回“玄德智激孙夫人 孔明二气周公瑾”，包括《甘露寺》和《回荆州》两出相对独立的剧目，也可以分开演出。因为剧中有刘备与孙尚香成亲的情节，且虽然有多次刀光剑影，却无一人伤亡，故常用于逢年过节的吉祥戏，合称《龙凤呈祥》。该（出处：中文维基百科条目「龙凤呈祥 (京剧)」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [麻醉品单一公约](https://feng20100326.github.io/obscure-knowledge/md/wiki-eebdc79398.md): 《麻醉品单一公约》（英語：Single Convention on Narcotic Drugs）是反对违法麻醉药物制造和走私的国际条约，它形成全球药品控制制度的基础。以前的条约只控制鸦片、古柯和衍生物（如海洛因和可卡因）。1961年采用的这一单一公约拓宽了范围（比如加入了以前不包括在内的大麻，成为世界上第一个禁止大麻（出处：中文维基百科条目「麻醉品单一公约」藥物政策；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [精神药物公约](https://feng20100326.github.io/obscure-knowledge/md/wiki-979f3e01bb.md): 《精神药物公约》（下简称《公约》）是一项控制苯丙胺、LSD等精神药物的联合国公约，1971年2月21日于奧地利维也纳签署通过。1961年制定的《麻醉品单一公约》（下简称《单一公约》）无法禁止新出现的精神类药物，它所禁止的只有有限的古柯、大麻及鴉片衍生物。（出处：中文维基百科条目「精神药物公约」藥物政策；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [音孔](https://feng20100326.github.io/obscure-knowledge/md/wiki-39e60616f1.md): 音孔（英語：sound hole）又称声孔，是指弦乐器共鳴箱上的开口，而笛、巴乌等吹管樂器的吹孔和按孔也称为音孔。（出处：中文维基百科条目「音孔」樂器製作；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乐器木材](https://feng20100326.github.io/obscure-knowledge/md/wiki-756cfe6176.md): 乐器木材通常指在制作乐器时使用的木质材料，不同材质的乐器具有不同声学特质。（出处：中文维基百科条目「乐器木材」樂器製作；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [聯合國毒品和犯罪問題辦公室](https://feng20100326.github.io/obscure-knowledge/md/wiki-68ea731ed6.md): 聯合國毒品和犯罪問題辦公室（简称毒罪办，英語：United Nations Office on Drugs and Crime，簡稱UNODC），位於聯合國維也納辦事處，成立於1997年。由聯合國藥物管制規劃署與國際預防犯罪中心合併而成。（出处：中文维基百科条目「聯合國毒品和犯罪問題辦公室」藥物政策；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [特赦箱](https://feng20100326.github.io/obscure-knowledge/md/wiki-5bce7b01b6.md): 特赦箱（英語：Amnesty bin），或特赦盒（英語：Amnesty box）、自弃箱等，是一個容器，物主可以將物品投入其中而不會產生持有這些物品相關的法律後果。特赦箱被用於投放各種物品，包括毒品、武器、水果、入侵物種和動物。亞馬遜公司倉庫還使用一種特赦箱的變體來存放損壞的物品。（出处：中文维基百科条目「特赦箱」藥物政策；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [減害策略](https://feng20100326.github.io/obscure-knowledge/md/wiki-4893efa1e7.md): 減害（英語：Harm reduction）是一種公共衛生策略，旨在減少或降低各種人類行為（無論合法或非法）相關的社會影響或身體後果，所以也被稱為降低傷害、減低傷害。此策略的核心重點並非在於讓所有人完全戒除或消除特定行為，而是旨在於降低這些行為可能帶來的相關傷害與風險，以及減少和預防這類有害的行為的有害程度擴大和上升。（出处：中文维基百科条目「減害策略」藥物政策；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [观察学习](https://feng20100326.github.io/obscure-knowledge/md/wiki-22106c5fea.md): 观察学习（Observational learning），又称为“替代学习”（vicarious learning），是指由于观察他人行为，而发生的行为或态度学习。对观察学习的研究主要归功于美国心理学家阿尔波特·班杜拉。进一步的研究已经开始，显示观察学习与经典条件反射和操作条件反射之间的关系。（出处：中文维基百科条目「观察学习」动物认知；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [味觉厌恶](https://feng20100326.github.io/obscure-knowledge/md/wiki-49e90e32d2.md): 味觉厌恶（英文：Taste aversion），也称加萨效应、加西亚效应（Garcia effect），为心理学的古典制約作用的一种典型现象，该经典反射行为通过味觉（应激源）和潜在结果一次匹配即可形成。（出处：中文维基百科条目「味觉厌恶」动物认知；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [本能](https://feng20100326.github.io/obscure-knowledge/md/wiki-bebcd0f792.md): 本能或称先天行为，是指一个生物体趨向于某一特定行为的内在倾向。本能的最简单例子就是钥匙刺激（FAP），指的是对于一种可清晰界定的刺激，生物体会回应以一系列固定的动作，时间长度由很短到中等。（出处：中文维基百科条目「本能」动物认知；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [认知动物行为学](https://feng20100326.github.io/obscure-knowledge/md/wiki-78eafbc26b.md): 认知动物行为学是动物行为学的一个分支，研究意识和意图对动物行为的影响。 美国的动物学教授纳德·格里芬（Donald Griffin）建立了在栖息地中研究动物对认知性认识的研究基础。（出处：中文维基百科条目「认知动物行为学」动物认知；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [動物意識](https://feng20100326.github.io/obscure-knowledge/md/wiki-af04c4526d.md): 動物意識這一話題充滿了許多挑戰，特別是在心智問題上顯現出明顯的困難。由於其他動物缺乏使用人類語言的能力，無法以我們能夠精確理解的方式陳述其感知經歷，因此對動物意識的理解變得複雜。此外，對這個問題的客觀推理同樣困難，因為否認動物擁有意識通常意味著它們沒有感覺，其生命也不具價值，傷害它們在道德上似乎並不錯。例如，17世紀的（出处：中文维基百科条目「動物意識」动物认知；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [脑体质量比](https://feng20100326.github.io/obscure-knowledge/md/wiki-0ed76d44b1.md): 腦體質量比（英語：Brain–body mass ratio）是腦質量與體重的比率，這是對動物智力的粗略估計，儘管在許多情況下相當不準確。因此科學家發明了一種更複雜的測量方法，即腦化指數，腦化指數考慮了多個動物類群中不同體型的異速生長效應。然而，原始腦與身體質量比更容易獲得，並且仍然是比較物種內或有相當密切關連的物種之（出处：中文维基百科条目「脑体质量比」动物认知；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [偏差音](https://feng20100326.github.io/obscure-knowledge/md/wiki-426f6f134d.md): 音樂上的偏差音（inharmonicity）是樂器的本性，代表樂器發出的泛音頻率偏離其基本頻率整數倍的特性。（出处：中文维基百科条目「偏差音」樂器製作；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [克雷莫纳传统小提琴制作工艺](https://feng20100326.github.io/obscure-knowledge/md/wiki-a13cd99fee.md): 克雷莫纳传统小提琴制作工艺是意大利克雷莫納的古代手工藝品，自16世紀以来，製作了小提琴，中提琴，大提琴和低音提琴等弓弦乐器。（出处：中文维基百科条目「克雷莫纳传统小提琴制作工艺」樂器製作；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [A·R·拉赫曼](https://feng20100326.github.io/obscure-knowledge/md/wiki-b918fd710c.md): 阿拉·拉卡·拉赫曼（坦米爾語：அல்லா ரக்கா ரஹ்மான்，1966年1月6日—）是印度一位音乐家。他于20世纪90年代开始从事电影配乐，曾获得过14次印度电影观众奖、2次奥斯卡金像奖、2次格莱美奖、1次英国电影学院奖、1次金球奖。（出处：中文维基百科条目「A·R·拉赫曼」奥斯卡最佳原创歌曲奖得主；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [米歇尔·勒格朗](https://feng20100326.github.io/obscure-knowledge/md/wiki-4af95c0ac7.md): 米歇尔·勒格朗（法語：Michel Legrand，法語發音：[miʃɛl ʒɑ̃ ləɡʁɑ̃]，1932年2月24日—2019年1月26日），法国作曲家、编曲家、指挥家和爵士乐钢琴师。职业生涯共为200多部影视作品创作配乐和歌曲，作品包括法国新浪潮导演雅克·德米的《秋水伊人》（1964年）和《柳媚花娇》（1967年（出处：中文维基百科条目「米歇尔·勒格朗」奥斯卡最佳原创歌曲奖得主；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [潛藩升府](https://feng20100326.github.io/obscure-knowledge/md/wiki-4e6caefcca.md): 潛藩升府指宋朝皇帝即位之後，将潜藩、潜邸所在州升为府的行政区划制度。“潜藩”是皇帝即位前所受封的爵位（包括王爵和公爵）的命名地，「潛邸」是皇帝即位前遙領的州和地方官職（大多為某軍節度使）的駐地，皇帝即位後多將其升格為府，把單字州名改為二字府名。也有極少數州升為軍而非府。现代研究者统计南宋时新置的府有25个，除因建都升为（出处：中文维基百科条目「潛藩升府」宋朝行政区划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [春闺梦](https://feng20100326.github.io/obscure-knowledge/md/wiki-8a21b85c87.md): 《春闺梦》是中华民国大陆时期由京剧名家程砚秋和俞振飛所创作的京剧剧本，吸收了不少崑劇《牡丹亭》的身段，由程、俞二人首演。具体创作时间未考，但因其初次上演在1931年8月下旬中和戏院，因此推测可能创作于为1930年至1931年之间。本剧共十二场，故事通过汉末时期河北两大军阀公孙瓒与刘虞为争权而发动内战，借此引出一对新婚夫（出处：中文维基百科条目「春闺梦」東漢背景作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弗朗索瓦-安德烈·丹尼根·菲利多尔](https://feng20100326.github.io/obscure-knowledge/md/wiki-b1157369a1.md): 弗朗索瓦-安德烈·丹尼根·菲利多尔（法語：François-André Danican Philidor，1726年9月7日—1795年8月31日），18世紀中叶法國国际象棋大師，作曲家。他重视“兵”在棋局内的地位。他试图把棋艺理论建立在科学的基础上，被認为是第一個對國際象棋作出系統分析的棋艺理论家。主要著作有《国际象（出处：中文维基百科条目「弗朗索瓦-安德烈·丹尼根·菲利多尔」古典主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [德米特里·博尔特尼扬斯基](https://feng20100326.github.io/obscure-knowledge/md/wiki-c945b9f3ba.md): 德米特里·斯捷潘诺维奇·博尔特尼扬斯基（烏克蘭語：Дмитро Степанович Бортнянський；俄語：Дмитрий Степанович Бортнянский；1751年10月28日—1825年10月10日)，又译波特年斯基，乌克兰作曲家。早年进入帝国宫廷合唱团，后受叶卡捷琳娜二世委派到意大利师从作（出处：中文维基百科条目「德米特里·博尔特尼扬斯基」古典主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [伯恩哈德·亨里克·克鲁塞尔](https://feng20100326.github.io/obscure-knowledge/md/wiki-6a72c14247.md): 伯恩哈德·亨里克·克鲁塞尔（瑞典語：Bernhard Henrik Crusell，1775年10月15日—1838年7月28日），芬兰作曲家，单簧管演奏家。他的大部分生涯是在斯德哥尔摩以单簧管演奏家的身份度过的。克鲁塞尔被誉为西贝柳斯之前最伟大的芬兰作曲家，其单簧管作品风格优雅，旋律动人，技巧丰富，在音乐史上有重要地（出处：中文维基百科条目「伯恩哈德·亨里克·克鲁塞尔」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [扬·瓦茨拉夫·沃日谢克](https://feng20100326.github.io/obscure-knowledge/md/wiki-96e69d328f.md): 扬·瓦茨拉夫·胡果·沃日谢克（捷克語：Jan Václav Hugo Voříšek；1791年5月11日—1825年11月19日），波西米亚作曲家，钢琴家。九岁时就在家乡公开演出，后来到布拉格师从托马谢克。1813年移居维也纳，结识了贝多芬和胡梅尔，并与舒伯特成为至交好友。1822年进入宫廷任职，后不幸因肺结核英年早（出处：中文维基百科条目「扬·瓦茨拉夫·沃日谢克」古典主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [让·克哈斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-2cc3201188.md): 让·埃米尔·保罗·克哈斯（法語：Jean Émile Paul Cras；1879年5月22日—1932年9月14日），法国布列塔尼作曲家、海军将领。生、卒于布雷斯特。作为军官，克哈斯在一战中战功卓著，尤其是亚得里亚海战役。终其一生，克哈斯都在从事海军职务。他还曾发明了一种以他名字命名的导航绘图仪。（出处：中文维基百科条目「让·克哈斯」浪漫主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））

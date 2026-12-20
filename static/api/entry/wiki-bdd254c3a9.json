@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-bdd254c3a9",
+  "title": "棕奶酪",
+  "short_answer": "在挪威，棕奶酪（挪威語：brunost）、红奶酪（挪威語：raudost）、山羊奶酪（挪威語：geitost）或乳清奶酪（挪威語：mysost）是对棕色奶酪的统称，其主要成分为乳清。棕奶酪是將乳清加熱，把水份蒸發後形成的焦糖化團塊，同時加入奶油及牛奶調味，因此這種芝士呈紅色，味道偏甜。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「棕奶酪」",
+   "chapter": "奶制品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A3%95%E5%A5%B6%E9%85%AA"
+  },
+  "tags": [
+   "乳清奶酪",
+   "奶制品",
+   "山羊奶酪",
+   "抹醬",
+   "挪威奶酪",
+   "挪威飲食"
+  ],
+  "body": [
+   "在挪威，棕奶酪（挪威語：brunost）、红奶酪（挪威語：raudost）、山羊奶酪（挪威語：geitost）或乳清奶酪（挪威語：mysost）是对棕色奶酪的统称，其主要成分为乳清。棕奶酪是將乳清加熱，把水份蒸發後形成的焦糖化團塊，同時加入奶油及牛奶調味，因此這種芝士呈紅色，味道偏甜。",
+   "== 參考文獻 ==",
+   "Judy Ridgway (1999). The Cheese Companion. London: Quintet Publishing Ltd."
+  ],
+  "faq": [
+   {
+    "q": "棕奶酪是什么？",
+    "a": "在挪威，棕奶酪（挪威語：brunost）、红奶酪（挪威語：raudost）、山羊奶酪（挪威語：geitost）或乳清奶酪（挪威語：mysost）是对棕色奶酪的统称，其主要成分为乳清。棕奶酪是將乳清加熱，把水份蒸發後形成的焦糖化團塊，同時加入奶油及牛奶調味，因此這種芝士呈紅色，味道偏甜。（本条依据中文维基百科「棕奶酪」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "棕奶酪有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 參考文獻 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A3%95%E5%A5%B6%E9%85%AA"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdd254c3a9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-bdd254c3a9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A3%95%E5%A5%B6%E9%85%AA"
+ }
+}

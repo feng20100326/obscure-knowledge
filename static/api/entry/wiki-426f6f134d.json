@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-426f6f134d",
+  "title": "偏差音",
+  "short_answer": "音樂上的偏差音（inharmonicity）是樂器的本性，代表樂器發出的泛音頻率偏離其基本頻率整數倍的特性。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「偏差音」",
+   "chapter": "樂器製作",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%81%8F%E5%B7%AE%E9%9F%B3"
+  },
+  "tags": [
+   "樂器製作"
+  ],
+  "body": [
+   "音樂上的偏差音（inharmonicity）是樂器的本性，代表樂器發出的泛音頻率偏離其基本頻率整數倍的特性。",
+   "== 鋼琴 ==",
+   "鋼琴調音（調律）中，所有平均律都需要微調，因為琴弦的剛性（stiffness）會產生偏差音。",
+   "1943年，Schuck和Young兩位科學家首次測得鋼琴的偏差音。相對於平均律的鋼琴偏差音見Railsback曲線圖。圖中顯示偏差音向鋼琴左右兩端擴大，偏離平均律的最大值約±30音分，差不多是一個半音的1/3。理論物理學家費曼在1961年的書信中描述金屬線的剛性與琴弦頻率偏移之間的關係如下式。真實的頻率等於",
+   "f(1+π2EA2μT2f2)",
+   "其中f是基頻；T是弦的張力；A是弦的截面積；E是鋼的楊式模數；μ是單位長度鋼的質量7.8 g/cm乘以單位截面積（單位是cm²）。這說明琴弦天生具有泛音偏高的本性。偏高的泛音導致鋼琴調音師調高了高音域的音高，同時調低了低音域的音高，而不按平均律。"
+  ],
+  "faq": [
+   {
+    "q": "偏差音是什么？",
+    "a": "音樂上的偏差音（inharmonicity）是樂器的本性，代表樂器發出的泛音頻率偏離其基本頻率整數倍的特性。（本条依据中文维基百科「偏差音」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "偏差音有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 鋼琴 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%81%8F%E5%B7%AE%E9%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-426f6f134d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-426f6f134d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%81%8F%E5%B7%AE%E9%9F%B3"
+ }
+}

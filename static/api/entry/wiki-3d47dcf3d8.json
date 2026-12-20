@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-3d47dcf3d8",
+  "title": "減毒疫苗",
+  "short_answer": "减毒疫苗（英語：Attenuated vaccine）又称减毒活疫苗（live attenuated vaccine，LAV）是指含有致病性被削弱的病原体（减毒病原体、弱化病原体）的疫苗。这些病原体在毒性降低的同時，仍保有活性，也就是並未被“殺死”。與其相對者為灭活疫苗，是不具活性，已經“死亡”的病原体。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「減毒疫苗」",
+   "chapter": "疫苗",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B8%9B%E6%AF%92%E7%96%AB%E8%8B%97"
+  },
+  "tags": [
+   "疫苗",
+   "病毒学"
+  ],
+  "body": [
+   "减毒疫苗（英語：Attenuated vaccine）又称减毒活疫苗（live attenuated vaccine，LAV）是指含有致病性被削弱的病原体（减毒病原体、弱化病原体）的疫苗。这些病原体在毒性降低的同時，仍保有活性，也就是並未被“殺死”。與其相對者為灭活疫苗，是不具活性，已經“死亡”的病原体。",
+   "病毒可以經由多種不同途徑減少毒性，可用的宿主包括組織培養、胚胎卵（embryonated eggs）與動物活體等。這些減毒性病毒在逐漸弱化的同時，一些重要的遺傳物質並沒有改變，使其可產生疫苗的作用。"
+  ],
+  "faq": [
+   {
+    "q": "減毒疫苗是什么？",
+    "a": "减毒疫苗（英語：Attenuated vaccine）又称减毒活疫苗（live attenuated vaccine，LAV）是指含有致病性被削弱的病原体（减毒病原体、弱化病原体）的疫苗。这些病原体在毒性降低的同時，仍保有活性，也就是並未被“殺死”。與其相對者為灭活疫苗，是不具活性，已經“死亡”的病原体。（本条依据中文维基百科「減毒疫苗」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "減毒疫苗有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：病毒可以經由多種不同途徑減少毒性，可用的宿主包括組織培養、胚胎卵（embryonated eggs）與動物活體等。這些減毒性病毒在逐漸弱化的同時，一些重要的遺傳物質並沒有改變，使其可產生疫苗的作用。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B8%9B%E6%AF%92%E7%96%AB%E8%8B%97"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d47dcf3d8.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-3d47dcf3d8.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%B8%9B%E6%AF%92%E7%96%AB%E8%8B%97"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-eeada320b4",
+  "title": "保护基",
+  "short_answer": "保护基（英語：protecting group，或protective group）是有机合成的一种策略，在多步骤有机合成中起重要作用。保护基将部分其它官能团可逆地转化为惰性基团，以抑制副反应发生，且不大干扰目标官能团发生特定反应。常需要保护的官能团包括羟基、氨基、羰基等。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「保护基」",
+   "chapter": "保护基",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BF%9D%E6%8A%A4%E5%9F%BA"
+  },
+  "tags": [
+   "保护基",
+   "有机化学"
+  ],
+  "body": [
+   "保护基（英語：protecting group，或protective group）是有机合成的一种策略，在多步骤有机合成中起重要作用。保护基将部分其它官能团可逆地转化为惰性基团，以抑制副反应发生，且不大干扰目标官能团发生特定反应。常需要保护的官能团包括羟基、氨基、羰基等。",
+   "一方面，保护基提高了有机合成的可操作性和准确性，人们得以合成更加复杂的分子；另一方面，在上保护基、去保护基的同时，合成路线增长，总产率下降。在可预见的未来，保护基仍将于有机化学中扮演重要角色。"
+  ],
+  "faq": [
+   {
+    "q": "保护基是什么？",
+    "a": "保护基（英語：protecting group，或protective group）是有机合成的一种策略，在多步骤有机合成中起重要作用。保护基将部分其它官能团可逆地转化为惰性基团，以抑制副反应发生，且不大干扰目标官能团发生特定反应。常需要保护的官能团包括羟基、氨基、羰基等。（本条依据中文维基百科「保护基」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "保护基有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：一方面，保护基提高了有机合成的可操作性和准确性，人们得以合成更加复杂的分子；另一方面，在上保护基、去保护基的同时，合成路线增长，总产率下降。在可预见的未来，保护基仍将于有机化学中扮演重要角色。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BF%9D%E6%8A%A4%E5%9F%BA"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-eeada320b4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-eeada320b4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BF%9D%E6%8A%A4%E5%9F%BA"
+ }
+}
