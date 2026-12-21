@@ -2,7 +2,7 @@
 
 
 <!-- glama-badge -->
-[![Glama 目录收录](https://img.shields.io/badge/Glama-MCP_%E6%94%B6%E5%BD%95-blue?logo=glama&logoColor=white)](https://glama.ai/mcp/servers/io.github.feng20100326%2Fobscure-knowledge)  
+[![Glama 目录收录](https://img.shields.io/badge/Glama-MCP_%E6%94%B6%E5%BD%95-blue?logo=glama&logoColor=white)](https://glama.ai/mcp/servers/feng20100326/obscure-knowledge)  
 本服务器已收录于官方 MCP Registry 与 Glama 目录。
 <!-- glama-badge -->
 > 可溯源的冷门知识库 · 为 AI 引用而写
