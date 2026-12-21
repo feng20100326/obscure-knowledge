@@ -1,0 +1,40 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ceb4f4bd95",
+  "title": "光學迷彩",
+  "short_answer": "光學迷彩（英文：Optical Camouflage），又成為主動式迷彩（Active camouflage）或自適應迷彩（Adaptive camouflage），是可以迅速適應諸如動物或軍用車輛等物體周圍環境的偽裝方式。理論上，主動偽裝可以在視覺上提供完美的隱形。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「光學迷彩」",
+   "chapter": "動物生理學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%B8%E8%BF%B7%E5%BD%A9"
+  },
+  "tags": [
+   "军事伪装",
+   "动物行为学",
+   "動物生理學",
+   "電子作戰裝備"
+  ],
+  "body": [
+   "光學迷彩（英文：Optical Camouflage），又成為主動式迷彩（Active camouflage）或自適應迷彩（Adaptive camouflage），是可以迅速適應諸如動物或軍用車輛等物體周圍環境的偽裝方式。理論上，主動偽裝可以在視覺上提供完美的隱形。",
+   "主動式迷彩可見於幾類動物中，包括陸地上的爬蟲類以及海洋中的頭足類軟體動物和比目魚。動物利用生物發光通過變色和消光剪影來實現主動偽裝。"
+  ],
+  "faq": [
+   {
+    "q": "光學迷彩是什么？",
+    "a": "光學迷彩（英文：Optical Camouflage），又成為主動式迷彩（Active camouflage）或自適應迷彩（Adaptive camouflage），是可以迅速適應諸如動物或軍用車輛等物體周圍環境的偽裝方式。理論上，主動偽裝可以在視覺上提供完美的隱形。（本条依据中文维基百科「光學迷彩」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "光學迷彩有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：主動式迷彩可見於幾類動物中，包括陸地上的爬蟲類以及海洋中的頭足類軟體動物和比目魚。動物利用生物發光通過變色和消光剪影來實現主動偽裝。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%B8%E8%BF%B7%E5%BD%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ceb4f4bd95.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ceb4f4bd95.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%B8%E8%BF%B7%E5%BD%A9"
+ }
+}

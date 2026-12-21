@@ -1,15 +1,10 @@
 # 偏门知识志
 
-
-<!-- glama-badge -->
-[![Glama 目录收录](https://img.shields.io/badge/Glama-MCP_%E6%94%B6%E5%BD%95-blue?logo=glama&logoColor=white)](https://glama.ai/mcp/servers/feng20100326/obscure-knowledge)  
-本服务器已收录于官方 MCP Registry 与 Glama 目录。
-<!-- glama-badge -->
 > 可溯源的冷门知识库 · 为 AI 引用而写
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **8891** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **9079** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -134,6 +129,58 @@
 - [武特里西蘭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96968ce263.html) — 武特里西蘭（INN：英語：vutrisiran）是一種治療多發性神經病變的藥品，特別是成人遺傳性轉甲狀腺素蛋白類澱粉沉積症（英語：hereditary transthyretin-
 - [盧馬西蘭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-161951b8da.html) — 盧馬西蘭（INN：英語：lumasiran）是一種治療第1型原發性高草酸尿症（英語：primary hyperoxaluria type 1, PH1）的藥品。
 
+### 神秘生物（119 条）
+- [食人樹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c7996b318.html) — 食人樹指不同傳說中的大型食肉植物，其體型龐大得能夠殺死甚至吞噬一個人類或其它大型動物。縱使有著各種不能肯定的有關報告記載，目前為止沒有此類植物的具體存在證據。
+- [两趾的汤姆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ddc2129b0b.html) — 两趾的汤姆（英语：Two-Toed Tom）是美国南部一只传说中的鳄鱼，它的存在威胁了亚拉巴马州-佛罗里达州沿线的居民。它的名字来源于一个事实，它的两个脚趾被捕兽夹抓到了。它袭击居
+- [德卢瓦猿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9af36f6d46.html) — 德卢瓦猿（英語：De Loys' Ape，旧译：德洛巨猿）是指地质学家弗朗索瓦·德·卢瓦于1920年在哥伦比亚与委内瑞拉边境塔拉河发现的神秘灵长类动物。目前关于德卢瓦猿普遍认为是蜘
+- [菲律宾大型神秘海洋生物尸体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32a73b979a.html) — 菲律宾大型神秘海洋生物尸体（英語：Philippine Globster）是指2017年2月于菲律宾迪纳加特群岛卡迪纳欧海滩发现的一具约20英尺长（6米）、4000磅重（1814公
+- [大熊湖怪兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-851ca1c16e.html) — 大熊湖怪兽（英语：Bear Lake monster）又名贝尔湖怪兽，是一种相传生存于加拿大大熊湖的神秘生物。
+- [巴拿马怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bbf356760.html) — 巴拿马怪物（英语：Panama Creature）是指2009年9月14日在巴拿马蓝山发现的不明生物尸体，根据后续鉴定确认这是一只褐喉树懒。
+- [埃尔门多夫野兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b3399a297.html) — 埃尔门多夫野兽（英语：Elmendorf Beast）是指美国德克萨斯州埃尔门多夫多次袭击牲畜的郊狼名称。关于这种生物有着许多猜测：包括因疾病而改变外观的墨西哥无毛犬，一只卓柏卡布
+- [莫拉格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1507a192a.html) — 莫拉格（蘇格蘭蓋爾語：Mòrag，英文：Morag）是一種傳聞出沒于蘇格蘭莫拉湖的水棲神秘生物。莫拉格的第一次目擊可追溯至1887年，在1948年，有9人在莫拉湖目擊到一隻約20英
+- [麦克法兰熊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6bf558f3b3.html) — 麦克法兰熊（英语：MacFarlane's bear）是一种发现于加拿大西北地区被认为已经灭绝的熊类。1864年，因纽特猎人猎杀了一只巨型黄色熊，并将毛皮和骨头交给了位于哈德逊湾公
+- [古巴翼龙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1fa379416.html) — 古巴翼龙（英语：Cuban Pterosaur）或关塔那摩鸟（Gitmo Bird）是一种出没于古巴的神秘飞行生物，通常被认为可能是幸存翼龙或疑似灭绝的象牙喙啄木鸟。古巴翼龙的形象
+- [科罗拉多河蜥蜴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ff7e4c886.html) — 科罗拉多河蜥蜴（英语：Colorado River Lizards）又称河恐龙（River Dinos）、河蜥蜴（River Lizards)、草原恶魔（Prairie Devil
+- [纳米比亚怪兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5dbf486e5a.html) — 纳米比亚怪兽（英语：Namibian Monster）是一种出没于纳米比亚的神秘生物。纳米比亚怪兽通常被描述为有着狗的头部、野猪的身体、站立高4英尺、重150-200磅、具有侵略性
+- [乌托邦湖怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d058ecb63f.html) — 乌托邦湖怪物（英文：Lake Utopia Monster）是指出没于加拿大新不伦瑞克省夏洛特县乌托邦湖的神秘动物。据神秘动物学家洛伦·科尔曼的记述，乌托邦湖怪物是一种类似鲸鱼的动
+- [Kawuk](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4cfc80240.html) — Kawuk是一种出没于印度尼西亚努沙甘邦岸岛的神秘动物，据报道这是一种类似科摩多巨蜥的爬行动物。
+- [Amarok (狼)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a417ab8a20.html) — Amarok又称amaroq是因纽特神话中的巨狼，它以捕食那些在夜晚出行愚蠢家伙而闻名。与群体捕猎的狼不同，Amarok独自捕食猎物。根据丹麦地质学家Hinrich Johanne
+- [巴兹夸奇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34bac6f674.html) — 巴兹夸奇（英文：Batsquatch）是指出没于美国华盛顿州斯卡梅尼亚县圣海伦火山的神秘动物，其被描述巨型半猿、半蝙蝠的怪物，有着狼的吻部、鸟类的脚、蝙蝠翅膀、蓝色毛皮与尖锐牙齿。
+- [皮查·佩里](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c05b717f58.html) — 皮查·佩里 (印地語：पिछल पेरी, 烏爾都語：پچھل‌ پيری‬ "reverse-footed")或churel/churail (印地語：चुड़ैल, 烏爾都語：
+- [蒙古死亡蠕蟲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1889f0628c.html) — 蒙古死亡蠕蟲（英語：Mongolian Death Worm；蒙古語：олгой-хорхой，羅馬化：olghoy-khorkhoy，直译：「大肠虫」）被描述為一種常出沒於沙漠中
+- [尚普](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8afcdbb33b.html) — 尚普（Champ、Champy、Champie、Champtanystropheus americanus） 是一種傳聞中生活在北美洲尚普蘭湖的湖怪，目前並無任何科學證據支持牠的存
+- [神秘植物學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ceb631eaa.html) — 神秘植物學（英語：Cryptobotany），又稱傳說植物學，是一種專門研究未知或傳聞植物的植物學，為神秘生物學之一支（另一為神秘動物學），主要包含兩個領域：
+- [大型神秘海洋生物屍體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cdf093105.html) — 大型神秘海洋生物尸体，或译“格罗布斯特”（Globster），又称布罗布（Blob），是指遭受大量海水冲刷、而形成“身分不明”的海洋生物遗骸。
+- [未確認動物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a9216521f.html) — 未確認動物（Cryptid、Unidentified Mysterious Animal）是傳說中可能存在，但是，生物學上尚未確認的未知動物。
+- [拉夫兰蛙人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0afc7d6ed8.html) — 拉夫兰青蛙人（英语：Loveland frog），又名拉夫兰蜥蜴（英语：Loveland Lizard )，是一种据称出没于美国俄亥俄州拉夫兰的约4英尺（1.2米）高类人形不明生物
+- [蒙托克怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f2412ab4a.html) — 蒙托克怪物（英语：Montauk Monster）是指2008年7月13日在美国纽约长岛蒙托克地区海滩发现的不明生物尸体，目前普遍认为这是一具浣熊的尸体。
+- [欧让巴提](https://feng20100326.github.io/obscure-knowledge/entries/wiki-402c7ae088.html) — 欧让巴提（印尼語：Orang bati）是一种据传出没于印度尼西亚斯兰岛的神秘生物。根据当地民间传说，这种生物会袭击儿童，将受害者吃掉。一些研究者认为，欧让巴提可能是一种巨型蝙蝠。
+- [奥尔塔马霍-哈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df1bdd0002.html) — 奥尔塔马霍-哈（英語：Altamaha-ha，又名：Altie）是乔治亚州的民间传说中的神秘生物，据说其栖息于美国乔治亚州奥尔塔马霍河一带，在麦金托什县达里恩有着较多的目击。奥尔塔
+- [聖奧古斯丁怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e3c8497a7.html) — 聖奧古斯丁怪物（英文：St. Augustine Monster），又稱佛羅里達怪物（Florida Monster）、聖奧古斯丁巨型章魚（St. Augustine Giant 
+- [新几内亚禽龙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee9ad25c14.html) — 新几内亚禽龙（英语：New Guinea Iguanodon），又称巴布亚禽龙（英语：Papuan Iguanodon）是指出没于新几内亚疑似禽龙的神秘生物。在1999年12月11
+- [特里尼蒂阿爾卑斯巨螈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d93105957d.html) — 特里尼蒂阿爾卑斯巨螈(英文：Trinity Alps giant salamander）是一種據傳生存于特里尼蒂阿爾卑斯山一帶的神秘生物。一些早期探險家們曾目擊過這種動物，在他們的
+- [过山黄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-406c81351f.html) — 过山黄，亦称烂草黄或老巴子，是一种出没于中国神农架与鄂西北一带的神秘生物，在一些地区的方言中，“烂草黄”亦指华南虎。过山黄被描述为一种长3-5米，重约100-500千克，毛皮呈白色
+- [塔霍泰西](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df701c0482.html) — 塔霍泰西（英语：Tahoe Tessie）是一种据传出没于美国塔霍湖中的身长10~80英尺（3~24米）、有着光滑皮肤却与蛇类似的动物。塔霍泰西的历史可以追溯至19世纪中期Wash
+- [白河怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b89f47716.html) — 白河怪物（英语：White River Monster）是美国阿肯色州民间传说中出没于白河的神秘生物。虽然在报纸上被称之为“怪物”，但据报道，部分当地居民对其相当喜爱，并称白河怪物
+- [切西](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f300a12cc9.html) — 切西（英语：Chessie）是指出没于美国切萨皮克湾的海怪，它通常被描述为长25英尺（7.6米）-40英尺（12米）的蛇形生物。关于切西有着许多理论，一些目击者认为切西是蛇颈龙或大
+- [布伦乔尔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b45b8296f.html) — 布伦乔尔（Burrunjor）是据传生存于澳大利亚疑似兽脚类恐龙的神秘动物，尤其是类似特暴龙。在澳大利亚原住民的传说中也有着布伦乔尔的身影。
+- [恩古马-摩内内](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8877ad8f5.html) — 恩古马-摩内内（Nguma-monene）是一种出没于刚果共和国的神秘生物，又稱摸內內。在林加拉语中，Nguma-monene意为“巨蟒”。恩古马-摩内内通常被描述为背部长有特殊骨
+- [紫松鼠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-951048f9f7.html) — 紫松鼠（英文：Purple squirrel）是指毛皮呈紫色的松鼠，目前關於這種罕見毛皮顔色的原因尚未确定。
+- [皮特湖蜥蜴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-408c408378.html) — 皮特湖蜥蜴（英语：Pitt Lake Lizard）又名加拿大短吻鳄（Canadian Alligator）是一种据传出没于加拿大不列颠哥伦比亚的神秘生物，它通常被描述为6-12英
+- [阿卢拉鲸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af940b55b4.html) — 阿卢拉鲸（英文：Alula whale）又称Alula Killer或Orcinus mörzer-bruynsus，是一种尚未被科学承认的鲸鱼。阿卢拉鲸最初的书面记载来自1971
+- [吉廖利鲸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a45381d360.html) — 吉廖利鲸（英文：Giglioli's Whale）是由意大利动物学与人类学家恩里科·希利尔·吉廖利观察到的一种鲸鱼，它的特点为有着两个背鳍。尽管被命名了科学名称Amphiptera
+- [威尔士飞蛇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40cd127116.html) — 威尔士飞蛇（英文：Welsh Flying Serpent）是英国威尔士格拉摩根民间传说中的一种有翼“飞蛇”。据记载，这种动物只在19世纪有目击，目前据信已经灭绝。
+- [布拉斯诺克山野兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e30a86e398.html) — 布拉斯诺克山野兽（英文：Beast of Brassknocker Hill）是指出没于英国英格兰萨默塞特郡巴斯布拉斯诺克山一带的一只神秘生物。据目击者描述，布拉斯诺克山野兽类似一
+- [刚果巨型蜘蛛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba0182033f.html) — 刚果巨型蜘蛛（英语：Congolese giant spider）又称jba fofi或j'ba fofi，是一种出没于刚果盆地的巨型蜘蛛。刚果巨型蜘蛛知名于旨在寻找神秘动物的美国
+- [凱西 (神秘動物)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-447257fa74.html) — 凱西（英語：Cassie）是美國緬因州卡斯科灣發現的一隻大海蛇名稱。它通常被描述爲一隻60-150英尺（18.2-45.7米）長的、皮膚呈深綠色、深棕色或黑色的巨型蛇形動物。
+- [Ngoima](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eeeedfc2e5.html) — Ngoima是一种出没于非洲刚果共和国的神秘动物，其通常被描述为翼展9-13英尺，颜色呈深棕色与黑色，有着强壮且锋利的爪子，在树木顶端筑巢，以猴子和小山羊为食。据记载，Ngoima
+- [塞爾瑪湖怪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5da7767d2b.html) — 塞爾瑪湖怪（Selma）是傳說中棲息在挪威泰勒马克郡賽爾尤爾市鎮賽爾尤爾湖的蛇形湖怪，最早出現於18世紀。
+- [恩菲爾德怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-368122ca47.html) — 恩菲爾德怪物是指 1973 年 4 月在美國伊利諾州恩菲爾德附近發現的一種未知的生物。當時的媒體對此進行了報道，有些人認為這可能是野生猿猴或逃脫的袋鼠造成的。
+- [真猛獁象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d06692c6c7.html) — 真猛獁象（学名：Mammuthus primigenius）是已滅絕的猛獁象。在北美洲及歐亞大陸北部發現有牠們的骨頭及冷藏的屍體，而保存最完好的是在西伯利亞。已知最古老（15萬年前
+- [多佛惡魔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed1bd991b7.html) — 多佛惡魔（英語：Dover Demon）是出現於美國馬薩諸塞州多佛的類人形神秘生物。懷疑論者認為多佛惡魔其實是一個鹿或牛的幼崽，當地警察則傾向於是個騙局。
+- [塔特尔博顿斯怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3610d044db.html) — 塔特尔博顿斯怪物（英语：Tuttle Bottoms Monster）是一种神秘生物，据称生存于美国伊利诺伊州哈里斯堡北部的萨林河流域的沼泽地区。通常被描述为多毛、猿猴状，有像食蚁
+- [植物羊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97299e1118.html) — 植物羊是一种传说中的植形动物，在欧洲典籍出現。這種植物的果實是一隻羊，羊和植物以臍帶相連，並以周圍的草為食，當羊吃完所有可觸及的草，羊和植物會一起死亡。
+
 ### 浪漫主義作曲家（118 条）
 - [小约翰·施特劳斯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-75bdf833b8.html) — 约翰·巴普蒂斯特·施特劳斯二世（德語：Johann Baptist Strauß Ⅱ，1825年10月25日—1899年6月3日），因与其父同名，故通常称为小约翰·施特劳斯，奥地利
 - [威廉·富特文格勒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb2fdd8521.html) — 威廉·富特文格勒（德語：Wilhelm Furtwängler，發音：[ˈvɪlhɛlm ˈfʊɐ̯tvɛŋlɐ] ；1886年1月25日—1954年11月30日），德国指挥家，作
@@ -185,58 +232,6 @@
 - [亞歷山大·鮑羅丁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10bb65d865.html) — 亞歷山大·波菲里耶維奇·鮑羅定（俄語：Александр Порфирьевич Бородин，羅馬化：Aleksandr Porfiryevich Borodin；1833年1
 - [莱奥什·雅纳切克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9255dec1f6.html) — 莱奥什·雅纳切克（捷克語：Leoš Janáček，捷克語發音：[ˈlɛoʃ ˈjanaːtʃɛk]，1854年7月3日—1928年8月12日），捷克作曲家、音乐理论家與民俗音樂學
 - [约瑟夫·约阿希姆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ee17947e8.html) — 约瑟夫·约阿希姆（德語：Joseph Joachim，1831年6月28日—1907年8月15日），匈牙利写法为约阿希姆·约瑟夫（Joachim József），匈牙利小提琴演奏家
-
-### 神秘生物（118 条）
-- [食人樹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c7996b318.html) — 食人樹指不同傳說中的大型食肉植物，其體型龐大得能夠殺死甚至吞噬一個人類或其它大型動物。縱使有著各種不能肯定的有關報告記載，目前為止沒有此類植物的具體存在證據。
-- [两趾的汤姆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ddc2129b0b.html) — 两趾的汤姆（英语：Two-Toed Tom）是美国南部一只传说中的鳄鱼，它的存在威胁了亚拉巴马州-佛罗里达州沿线的居民。它的名字来源于一个事实，它的两个脚趾被捕兽夹抓到了。它袭击居
-- [德卢瓦猿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9af36f6d46.html) — 德卢瓦猿（英語：De Loys' Ape，旧译：德洛巨猿）是指地质学家弗朗索瓦·德·卢瓦于1920年在哥伦比亚与委内瑞拉边境塔拉河发现的神秘灵长类动物。目前关于德卢瓦猿普遍认为是蜘
-- [菲律宾大型神秘海洋生物尸体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32a73b979a.html) — 菲律宾大型神秘海洋生物尸体（英語：Philippine Globster）是指2017年2月于菲律宾迪纳加特群岛卡迪纳欧海滩发现的一具约20英尺长（6米）、4000磅重（1814公
-- [大熊湖怪兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-851ca1c16e.html) — 大熊湖怪兽（英语：Bear Lake monster）又名贝尔湖怪兽，是一种相传生存于加拿大大熊湖的神秘生物。
-- [巴拿马怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bbf356760.html) — 巴拿马怪物（英语：Panama Creature）是指2009年9月14日在巴拿马蓝山发现的不明生物尸体，根据后续鉴定确认这是一只褐喉树懒。
-- [埃尔门多夫野兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b3399a297.html) — 埃尔门多夫野兽（英语：Elmendorf Beast）是指美国德克萨斯州埃尔门多夫多次袭击牲畜的郊狼名称。关于这种生物有着许多猜测：包括因疾病而改变外观的墨西哥无毛犬，一只卓柏卡布
-- [莫拉格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1507a192a.html) — 莫拉格（蘇格蘭蓋爾語：Mòrag，英文：Morag）是一種傳聞出沒于蘇格蘭莫拉湖的水棲神秘生物。莫拉格的第一次目擊可追溯至1887年，在1948年，有9人在莫拉湖目擊到一隻約20英
-- [麦克法兰熊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6bf558f3b3.html) — 麦克法兰熊（英语：MacFarlane's bear）是一种发现于加拿大西北地区被认为已经灭绝的熊类。1864年，因纽特猎人猎杀了一只巨型黄色熊，并将毛皮和骨头交给了位于哈德逊湾公
-- [古巴翼龙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1fa379416.html) — 古巴翼龙（英语：Cuban Pterosaur）或关塔那摩鸟（Gitmo Bird）是一种出没于古巴的神秘飞行生物，通常被认为可能是幸存翼龙或疑似灭绝的象牙喙啄木鸟。古巴翼龙的形象
-- [科罗拉多河蜥蜴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ff7e4c886.html) — 科罗拉多河蜥蜴（英语：Colorado River Lizards）又称河恐龙（River Dinos）、河蜥蜴（River Lizards)、草原恶魔（Prairie Devil
-- [纳米比亚怪兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5dbf486e5a.html) — 纳米比亚怪兽（英语：Namibian Monster）是一种出没于纳米比亚的神秘生物。纳米比亚怪兽通常被描述为有着狗的头部、野猪的身体、站立高4英尺、重150-200磅、具有侵略性
-- [乌托邦湖怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d058ecb63f.html) — 乌托邦湖怪物（英文：Lake Utopia Monster）是指出没于加拿大新不伦瑞克省夏洛特县乌托邦湖的神秘动物。据神秘动物学家洛伦·科尔曼的记述，乌托邦湖怪物是一种类似鲸鱼的动
-- [Kawuk](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4cfc80240.html) — Kawuk是一种出没于印度尼西亚努沙甘邦岸岛的神秘动物，据报道这是一种类似科摩多巨蜥的爬行动物。
-- [Amarok (狼)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a417ab8a20.html) — Amarok又称amaroq是因纽特神话中的巨狼，它以捕食那些在夜晚出行愚蠢家伙而闻名。与群体捕猎的狼不同，Amarok独自捕食猎物。根据丹麦地质学家Hinrich Johanne
-- [巴兹夸奇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34bac6f674.html) — 巴兹夸奇（英文：Batsquatch）是指出没于美国华盛顿州斯卡梅尼亚县圣海伦火山的神秘动物，其被描述巨型半猿、半蝙蝠的怪物，有着狼的吻部、鸟类的脚、蝙蝠翅膀、蓝色毛皮与尖锐牙齿。
-- [皮查·佩里](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c05b717f58.html) — 皮查·佩里 (印地語：पिछल पेरी, 烏爾都語：پچھل‌ پيری‬ "reverse-footed")或churel/churail (印地語：चुड़ैल, 烏爾都語：
-- [蒙古死亡蠕蟲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1889f0628c.html) — 蒙古死亡蠕蟲（英語：Mongolian Death Worm；蒙古語：олгой-хорхой，羅馬化：olghoy-khorkhoy，直译：「大肠虫」）被描述為一種常出沒於沙漠中
-- [尚普](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8afcdbb33b.html) — 尚普（Champ、Champy、Champie、Champtanystropheus americanus） 是一種傳聞中生活在北美洲尚普蘭湖的湖怪，目前並無任何科學證據支持牠的存
-- [神秘植物學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ceb631eaa.html) — 神秘植物學（英語：Cryptobotany），又稱傳說植物學，是一種專門研究未知或傳聞植物的植物學，為神秘生物學之一支（另一為神秘動物學），主要包含兩個領域：
-- [大型神秘海洋生物屍體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cdf093105.html) — 大型神秘海洋生物尸体，或译“格罗布斯特”（Globster），又称布罗布（Blob），是指遭受大量海水冲刷、而形成“身分不明”的海洋生物遗骸。
-- [未確認動物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a9216521f.html) — 未確認動物（Cryptid、Unidentified Mysterious Animal）是傳說中可能存在，但是，生物學上尚未確認的未知動物。
-- [拉夫兰蛙人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0afc7d6ed8.html) — 拉夫兰青蛙人（英语：Loveland frog），又名拉夫兰蜥蜴（英语：Loveland Lizard )，是一种据称出没于美国俄亥俄州拉夫兰的约4英尺（1.2米）高类人形不明生物
-- [蒙托克怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f2412ab4a.html) — 蒙托克怪物（英语：Montauk Monster）是指2008年7月13日在美国纽约长岛蒙托克地区海滩发现的不明生物尸体，目前普遍认为这是一具浣熊的尸体。
-- [欧让巴提](https://feng20100326.github.io/obscure-knowledge/entries/wiki-402c7ae088.html) — 欧让巴提（印尼語：Orang bati）是一种据传出没于印度尼西亚斯兰岛的神秘生物。根据当地民间传说，这种生物会袭击儿童，将受害者吃掉。一些研究者认为，欧让巴提可能是一种巨型蝙蝠。
-- [奥尔塔马霍-哈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df1bdd0002.html) — 奥尔塔马霍-哈（英語：Altamaha-ha，又名：Altie）是乔治亚州的民间传说中的神秘生物，据说其栖息于美国乔治亚州奥尔塔马霍河一带，在麦金托什县达里恩有着较多的目击。奥尔塔
-- [聖奧古斯丁怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e3c8497a7.html) — 聖奧古斯丁怪物（英文：St. Augustine Monster），又稱佛羅里達怪物（Florida Monster）、聖奧古斯丁巨型章魚（St. Augustine Giant 
-- [新几内亚禽龙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee9ad25c14.html) — 新几内亚禽龙（英语：New Guinea Iguanodon），又称巴布亚禽龙（英语：Papuan Iguanodon）是指出没于新几内亚疑似禽龙的神秘生物。在1999年12月11
-- [特里尼蒂阿爾卑斯巨螈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d93105957d.html) — 特里尼蒂阿爾卑斯巨螈(英文：Trinity Alps giant salamander）是一種據傳生存于特里尼蒂阿爾卑斯山一帶的神秘生物。一些早期探險家們曾目擊過這種動物，在他們的
-- [过山黄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-406c81351f.html) — 过山黄，亦称烂草黄或老巴子，是一种出没于中国神农架与鄂西北一带的神秘生物，在一些地区的方言中，“烂草黄”亦指华南虎。过山黄被描述为一种长3-5米，重约100-500千克，毛皮呈白色
-- [塔霍泰西](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df701c0482.html) — 塔霍泰西（英语：Tahoe Tessie）是一种据传出没于美国塔霍湖中的身长10~80英尺（3~24米）、有着光滑皮肤却与蛇类似的动物。塔霍泰西的历史可以追溯至19世纪中期Wash
-- [白河怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b89f47716.html) — 白河怪物（英语：White River Monster）是美国阿肯色州民间传说中出没于白河的神秘生物。虽然在报纸上被称之为“怪物”，但据报道，部分当地居民对其相当喜爱，并称白河怪物
-- [切西](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f300a12cc9.html) — 切西（英语：Chessie）是指出没于美国切萨皮克湾的海怪，它通常被描述为长25英尺（7.6米）-40英尺（12米）的蛇形生物。关于切西有着许多理论，一些目击者认为切西是蛇颈龙或大
-- [布伦乔尔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b45b8296f.html) — 布伦乔尔（Burrunjor）是据传生存于澳大利亚疑似兽脚类恐龙的神秘动物，尤其是类似特暴龙。在澳大利亚原住民的传说中也有着布伦乔尔的身影。
-- [恩古马-摩内内](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8877ad8f5.html) — 恩古马-摩内内（Nguma-monene）是一种出没于刚果共和国的神秘生物，又稱摸內內。在林加拉语中，Nguma-monene意为“巨蟒”。恩古马-摩内内通常被描述为背部长有特殊骨
-- [紫松鼠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-951048f9f7.html) — 紫松鼠（英文：Purple squirrel）是指毛皮呈紫色的松鼠，目前關於這種罕見毛皮顔色的原因尚未确定。
-- [皮特湖蜥蜴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-408c408378.html) — 皮特湖蜥蜴（英语：Pitt Lake Lizard）又名加拿大短吻鳄（Canadian Alligator）是一种据传出没于加拿大不列颠哥伦比亚的神秘生物，它通常被描述为6-12英
-- [阿卢拉鲸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af940b55b4.html) — 阿卢拉鲸（英文：Alula whale）又称Alula Killer或Orcinus mörzer-bruynsus，是一种尚未被科学承认的鲸鱼。阿卢拉鲸最初的书面记载来自1971
-- [吉廖利鲸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a45381d360.html) — 吉廖利鲸（英文：Giglioli's Whale）是由意大利动物学与人类学家恩里科·希利尔·吉廖利观察到的一种鲸鱼，它的特点为有着两个背鳍。尽管被命名了科学名称Amphiptera
-- [威尔士飞蛇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40cd127116.html) — 威尔士飞蛇（英文：Welsh Flying Serpent）是英国威尔士格拉摩根民间传说中的一种有翼“飞蛇”。据记载，这种动物只在19世纪有目击，目前据信已经灭绝。
-- [布拉斯诺克山野兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e30a86e398.html) — 布拉斯诺克山野兽（英文：Beast of Brassknocker Hill）是指出没于英国英格兰萨默塞特郡巴斯布拉斯诺克山一带的一只神秘生物。据目击者描述，布拉斯诺克山野兽类似一
-- [刚果巨型蜘蛛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba0182033f.html) — 刚果巨型蜘蛛（英语：Congolese giant spider）又称jba fofi或j'ba fofi，是一种出没于刚果盆地的巨型蜘蛛。刚果巨型蜘蛛知名于旨在寻找神秘动物的美国
-- [凱西 (神秘動物)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-447257fa74.html) — 凱西（英語：Cassie）是美國緬因州卡斯科灣發現的一隻大海蛇名稱。它通常被描述爲一隻60-150英尺（18.2-45.7米）長的、皮膚呈深綠色、深棕色或黑色的巨型蛇形動物。
-- [Ngoima](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eeeedfc2e5.html) — Ngoima是一种出没于非洲刚果共和国的神秘动物，其通常被描述为翼展9-13英尺，颜色呈深棕色与黑色，有着强壮且锋利的爪子，在树木顶端筑巢，以猴子和小山羊为食。据记载，Ngoima
-- [塞爾瑪湖怪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5da7767d2b.html) — 塞爾瑪湖怪（Selma）是傳說中棲息在挪威泰勒马克郡賽爾尤爾市鎮賽爾尤爾湖的蛇形湖怪，最早出現於18世紀。
-- [恩菲爾德怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-368122ca47.html) — 恩菲爾德怪物是指 1973 年 4 月在美國伊利諾州恩菲爾德附近發現的一種未知的生物。當時的媒體對此進行了報道，有些人認為這可能是野生猿猴或逃脫的袋鼠造成的。
-- [真猛獁象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d06692c6c7.html) — 真猛獁象（学名：Mammuthus primigenius）是已滅絕的猛獁象。在北美洲及歐亞大陸北部發現有牠們的骨頭及冷藏的屍體，而保存最完好的是在西伯利亞。已知最古老（15萬年前
-- [多佛惡魔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed1bd991b7.html) — 多佛惡魔（英語：Dover Demon）是出現於美國馬薩諸塞州多佛的類人形神秘生物。懷疑論者認為多佛惡魔其實是一個鹿或牛的幼崽，當地警察則傾向於是個騙局。
-- [塔特尔博顿斯怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3610d044db.html) — 塔特尔博顿斯怪物（英语：Tuttle Bottoms Monster）是一种神秘生物，据称生存于美国伊利诺伊州哈里斯堡北部的萨林河流域的沼泽地区。通常被描述为多毛、猿猴状，有像食蚁
-- [植物羊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97299e1118.html) — 植物羊是一种传说中的植形动物，在欧洲典籍出現。這種植物的果實是一隻羊，羊和植物以臍帶相連，並以周圍的草為食，當羊吃完所有可觸及的草，羊和植物會一起死亡。
 
 ### 有机化学试剂（107 条）
 - [AD-混合物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65cfad91e2.html) — AD-混合物（英語：AD-mix）在有机化学中指一种市售的混合试剂，主要用途是作为不对称催化剂，如烯烃的Sharpless不对称双羟基化反应。字母AD代表不对称二羟基化（asymm
@@ -394,7 +389,7 @@
 - [准完全数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9b58ee355.html) — 准完全数（英語：quasi-perfect number），又稱准完美數或准完備數，是一些特殊的自然数：它所有的非平凡因子（即除了1和自身以外的约数）的和，恰好等於它本身。准完全数
 - [希尔伯特数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff19d95d93.html) — 在數論中，希尔伯特数（Hilbert number）是指滿足4n + 1的正整數，希尔伯特数是因數學家大卫·希尔伯特而得名。希尔伯特数形成的整數數列為1, 5, 9, 13, 17
 
-### 语言学（95 条）
+### 语言学（96 条）
 - [句讀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81c219b4cb.html) — 句讀（dòu），也作句逗，是古代中文書寫時用以標記休止和停顿处的記號。
 - [新洪堡特學說](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1754a68fe4.html) — 新洪堡特学说或新洪堡特主义是关于语言学的一种学说，持这种观点的人称为新洪堡特学派。
 - [国际化与本地化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-844ceece78.html) — 在信息技术领域，国际化与在地化（英語：internationalization and localization）是指修改軟體使之能适应目标市场的语言、地区差异以及技术需要。
@@ -1382,6 +1377,58 @@
 - [异蛇酒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ff467e6ce.html) — 异蛇酒是湖南省永州市零陵区出产的一种以白酒为基酒的药酒，为新兴的地方酒种，但其历史却可上溯至1900年当地人蒋明泰成立的“裕顺和药店”所制“异蛇饮片”；1944年因日寇入侵当地而损
 - [无极白酒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3e596d938.html) — 无极白酒是河北无极县出产的白酒，源于当地民间已有逾百年历史的原自酿自饮之酒。改革开放后县民除自酿自饮外，也有市售。无极白酒为纯粮为原料，以入选市级非物质文化遗产的传统工艺酿造而成，
 
+### 星座（57 条）
+- [双子座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bf21b931d.html) — 雙子座（英語：Gemini，拉丁語：Gemini，天文符号：♊）黄道带星座之一，面积513.76平方度，占全天面积的1.245%，在全天88个星座中，面积排行第三十位。双子座中亮于
+- [天琴座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb1ac5ddbe.html) — 天琴座是北天银河中最灿烂的星座之一，因形状犹如古希腊的竖琴而命名。它是古希腊天文學家托勒密列出的48个星座之一，也是国际天文学联合会所定的88個現代星座之一。雖然天琴座面積不大，但
+- [狮子座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-007c83ee5a.html) — 狮子座（英語：Leo，拉丁語：Leo，天文符号：♌）為黃道帶星座之一，面积946.96平方度，占全天面积的2.296%，在全天88个星座中，面积排行第十二位。狮子座中亮于5.5等的
+- [室女座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91c25158de.html) — 室女座（英語：Virgo，拉丁語：Virgo，天文符號：♍）是最大的黄道帶星座，面积1294.43平方度，占全天面积的3.318%，在全天88个星座中，面积排行第二位，仅次于長蛇座
+- [寶瓶座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66e8d75288.html) — 寶瓶座（英語：Aquarius，拉丁語：Aquarius，天文符号：♒），又稱水瓶座，是黃道帶星座之一，面积為979.85平方度，占全天面积的2.375%，在全天88个星座中排行第
+- [唧筒座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-731ebb72a6.html) — 唧筒座（英語：Antlia）是南天星座之一。拉丁語義“泵”；代表氣泵。星座於18世紀經尼古拉·路易·拉卡伊創立，原名為“Antlia Pneumatica”，後由約翰·赫歇爾縮減成
+- [大熊座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eca3a31e4f.html) — 大熊座（拉丁語：Ursa Major，意为大熊）是北天星座，托勒密48星座之一。该星座在北半球的大部分常年可见，南半球部分可见。大熊座及其包含的星群对世界众多文化都具有重要意义，通
+- [绘架座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ff89ebfde.html) — 繪架座（英語：Pictor）是一個位於南半天球的星座，在老人星和大麥哲倫星系之間。星座名稱拉丁語“Pictor”意為“畫家”，是以前拉丁語名“Equuleus Pictoris”（
+- [显微镜座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-164bfa6fea.html) — 显微镜座（英語：Microscopium）是南天半球中的一个星座，由法国天文学家尼可拉·路易·拉卡伊于18世纪确立，是拉卡伊星座家族中以科学仪器命名的12个星座之一。显微镜座的英文
+- [网罟座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6ac12ea0f.html) — 網罟座（Reticulum）是南方天空中一個小而微弱的星座。
+- [狐狸座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0268c60f9b.html) — 狐狸座（Vulpecula）是一個位於北天球銀河中的模糊星座，在天鵝座南方。17世紀末波蘭天文學家赫維留命名為「狐狸與鵝」。
+- [蛇夫座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f65765fbb.html) — 蛇夫座（/ˌɒfiˈjuːkəs/）是一個橫跨天赤道的大星座。它的名字來自古希臘語ὀφιοῦχος（ophioûkhos），意思是「攜帶蛇的人」，通常被表示為一個抓住蛇的人。 蛇由
+- [小熊座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5687ac551.html) — 小熊座（拉丁語：Ursa Minor）是北天星座之一。與大熊座一樣，小熊座的尾巴也酷似斗（或勺）的手柄，因此有“小北斗”之稱：七顆星中的四顆星組成斗上的瓢，像北斗七星那樣。公元2世
+- [武仙座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-879fd74e31.html) — 武仙座（拉丁语名称为Hercules）是依據羅馬神話的英雄海格力斯命名的一個星座，而其源頭是希臘神話的英雄赫拉克勒斯。武仙座是二世紀天文學家托勒密列出的48星座之一，它今天仍然是8
+- [牧夫座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bc81b391f.html) — 牧夫座（拉丁语：Boötes/boʊˈoʊtiːz/）是北天的一個星座，在天球上的位置跨越赤緯0°至+60°，赤經13時至16時。名稱源自希臘Βοώτης，Boōtēs，意思是牧羊
+- [鲸鱼座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52c2d50f1f.html) — 鯨魚座是位於南天的一個星座，其名取於希臘神話中的海怪刻托（Cetus）。其鄰近的星座有寶瓶座、雙魚座和波江座 。
+- [船帆座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0726ce486b.html) — 船帆座（Vela），于十八世纪由南船座拆分得来。南船座原是南天星座之一，后被拆分为三个单独的星座，分别是船帆座、船底座和船尾座。
+- [南魚座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-99a9494e5d.html) — 南鱼座是88个现代星座中的一员。拉丁名Piscis Austrinus或者Piscis Australis（拉丁语南方的鱼）。它是48个托勒密星座中的一员。首要并且是唯一的亮星是南
+- [天猫座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c78710c1e9.html) — 天猫座是北天星座，約翰·赫維留17世纪后期率先指定，拉丁语原名“Lynx”意指山猫。天猫座较为黯淡，比较亮的几颗恒星组成锯齿状线条，其中又以橙巨星軒轅四最亮，半規則變星天猫座Y是业
+- [猎犬座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f2e9c712d.html) — 猎犬座是北天的一个小星座，17世纪由波兰天文学家波兰天学家約翰·赫維留（Johannes Hevelius）创立，代表牧夫座牵的两条狗Chara和Asterion（中文称作常陈四）
+- [巨爵座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20c3f5395a.html) — 巨爵座是南天小星座，拉丁语原名“Crater”源自希腊语“krater”，指用来倒葡萄酒的杯子。巨爵座隶属二世纪天文学家克劳狄乌斯·托勒密排列的48星座，代表的杯子与天神阿波罗有关
+- [孔雀座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d7aa016f9.html) — 孔雀座是位於南半天球的一個星座，人們用拉丁語的“孔雀”（Pavo）為這個星座命名。 它是由彼得勒斯·普朗修斯从荷兰人彼得·德克斯宗·凱澤和弗雷德里克·德·豪特曼的1595-1597
+- [后发座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31ed40a6ce.html) — 后发座（拉丁语名称Coma Berenices），北天星座，面积386.47平方度，占全天面积的0.937%，在全天88个星座中，面积排行第四十二位。后发座中亮于5.5等的恒星有2
+- [南冕座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ebd8ab139.html) — 南冕座是南天小星座，拉丁语原名“Corona Australis”意为“南边的皇冠”，与北天的北冕座（“北边的皇冠”）对应。南冕座属公元二世纪天文学家克劳狄乌斯·托勒密划分的48个
+- [乌鸦座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0fe055f80.html) — 乌鸦座是南天小星座，属公元二世纪天文学家克劳狄乌斯·托勒密划定的48个星座，拉丁语原名“Corvus”意指乌鸦。希腊神话中乌鸦座的传说都与天神阿波罗有关。乌鸦座最亮的四颗恒星分别是
+- [蝎虎座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67300361d6.html) — 蝎虎座（拉丁文Lacerta，意思是蜥蜴）是现代的88星座之一。在1687年为波蘭天文学家赫维留创立。
+- [小狮座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4bc56e2982.html) — 小狮座是北天暗淡小星座，名称对应狮子座。星座北面是规模更大且更易识别的大熊座，南面是狮子座。古典天文学家未将小狮座划为独立星座，直至1687年約翰·赫維留指定。
+- [豺狼座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0d8e44b11.html) — 豺狼座，是现代88星座之一，也是托勒密的48星座之一。此星座是南天星座之一，位於天秤座正南，天蠍座西南，也就是在南天亮星心宿二和南門雙星之間，可惜，它在赤緯－40°附近，北半球不大
+- [南极座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9469c3f6e1.html) — 南极座（拉丁语：Octans，八分儀），本作八分儀座，是由法國天文學家拉卡伊（Nicolas Louis de Lacaille）命名的南天星座，象徵航海儀器八分儀。此星座缺乏亮星
+- [天箭座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d76a0113f9.html) — 天箭座是昏暗但独特的北天星座，原名“Sagitta”是拉丁语，意为箭。天箭座属于二世纪天文学家克劳狄乌斯·托勒密所列48个星座，也属國際天文聯會定义的88个现代星座。天箭座历史久远
+- [海豚座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0bddf7164b.html) — 海豚座(拉丁语名称Delphinus)，是北天星空中一个比较小的星座，面积188.54平方度，占全天面积的0.457%，在全天88个星座中，面积排行第69位。海豚座中亮于5.5等的
+- [星座家族](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3df3a3a755.html) — 星座家族是天球上在相同區域內星座集合組成的團體，這些星座家族分別以集團中最重要的星座、黃道、神話區域、天上的水族、和創造南天星座的天文學家約翰·拜耳、尼古拉斯·拉卡伊命名。總共有8
+- [天蝎座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b9839bd9e.html) — 天蠍座（英語：Scorpio，拉丁語：Scorpius，天文符号：♏）是南天球的黄道带星座之一，面积496.78平方度，占全天面积的1.204%，在全天88个星座中，面积排行第三十
+- [獵戶座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a7afb9ed3.html) — 獵戶座（Orion）是一個非常顯著的星座，其星等是一般人肉眼能看見的。全世界的人都能看到它那些分佈在天赤道上耀眼的星，也是各地人都認得的星座，最适合观赏的季节是冬季，也因此獵戶座一
+- [金牛座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e9741b91c.html) — 金牛座（英語：Taurus，拉丁語：Taurus，天文符号：♉）黃道帶星座之一，面积797.25平方度，占全天面积的1.933%，在全天88个星座中，面积排行第十七。金牛座中亮于5
+- [仙后座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed610fd2b8.html) — 仙后座，北天星座，北半球一整年都可以看到它，不过最佳观测季节是秋季（10月-11月）。它代表著埃塞俄比亞皇后卡西歐佩亞（Cassiopeia）。仙后座是國際天文學聯合會88個現代星
+- [飞马座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-704d727ea5.html) — 飛馬座是位於北方天空的一個星座，名稱來自希臘神話中有翼的馬：天馬。它是2世紀的天文學家托勒密列出的48個星座之一，也是現今IAU認可的88個星座之一。
+- [北冕座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f1f8a679b.html) — 北冕座是北天小星座，属公元二世纪天文学家克劳狄乌斯·托勒密划分的48个星座，也属国际天文联会承认的88个现代星座。星座拉丁语原名“Corona Borealis”意为“北边的皇冠”
+- [双鱼座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54f54e013f.html) — 雙魚座（英語：Pisces，拉丁語：Pisces，天文符号：♓）是黄道星座之一，面积889.42平方度，占全天面积的2.156%，在全天88星座中，面积排行第十四。双鱼座每年9月2
+- [天秤座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f123470a5e.html) — 天秤座（英語：Libra，
+- [仙王座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b8c731f3a.html) — 仙王座（Cepheus）是北方天空中的一個星座，以希臘神話中埃塞俄比亞國王克甫斯來命名。仙王座是二世紀天文學家托勒密列出的48個星座之一，現代仍然是88個星座之一。
+- [船尾座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-87c9a4a065.html) — 船尾座（Puppis），于十八世纪由南船座拆分得来。南船座原是南天星座之一，后被拆分为三个单独的星座，分别是船帆座、船底座和船尾座。
+- [天龙座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eeec55bbcf.html) — 天龍座是在北天的一個星座，它的名稱源自拉丁文的 draco（龍）。對許多北半球的觀測者而言，天龍座是個永遠不會沒入地平線下的拱極星座。它是天文學家托勒密在西元二世紀就已經設置的星座
+- [天鹅座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41646a2c56.html) — 天鵝座，是銀河平面上的一個北天星座，其名稱來源於拉丁化希臘單詞的swan。天鹅座是北方夏秋最容易辨認的星座之一，它有一個突出的別名，被稱為北十字（與南十字相對）。天鹅座是2世紀天文
+- [小马座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-551bab76eb.html) — 小马座（拉丁语名称Equuleus），北天星座，面积71.64平方度，占全天面积的0.174%，在全天88个星座中，面积排行第八十七位，仅比南十字座大。小马座中亮于5.5等的恒星有
+- [三角座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-451d8f3f69.html) — 三角座是北天小星座，原名“Triangulum”源自拉丁语，意为“三角形”，指星座中最亮的三颗星组成狭长三角形。三角座为古巴比伦人和希腊人熟知，是公元二世纪天文学家克劳狄乌斯·托勒
+- [小犬座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a388d2b88f.html) — 小犬座是北天小星座，属公元二世纪克劳狄乌斯·托勒密划分的48个星座，面积在88个现代星座排71位。拉丁语原名“Canis Minor”意为“小犬”，与代表“大犬”的大犬座对应，两犬
+- [六分仪座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8ebb19157.html) — 六分仪座是17世纪由波兰天文学家約翰·赫維留创立的一个星座。位于天球赤道上，在狮子座的南方。其最亮的星为六分仪座α，亮度星等4.5等。代表测量仪器“六分仪”。本身包含好几对双星系统
+- [天兔座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-325f7ec1b2.html) — 天兔座（拉丁語：Lepus，英語發音：/ˈliːpəs/）是在天球赤道以南的一個星座。它的拉丁語名字是 Lepus，意思是兔子。它位於獵戶座（獵人）的正南方，有時被表示為被獵人和他
+- [盾牌座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fb346f6af.html) — 盾牌座，Scutum，（拉丁文"盾"）是现代88星座中的一个小星座。它被幾個大星座包圍，包括天鷹座、人馬座及巨蛇座。盾牌座包含中国星官：天弁。
+
 ### 症狀（56 条）
 - [暈厥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a596e3d013.html) — 晕厥（syncope）也作昏厥，俗称昏倒（fainting），中醫稱厥证，是速发、暫時且自限（可自行恢復）的意識及肌張力喪失，其发生机制在於全脑短時間內血流灌注不足，多发生于直立性
 - [心電靜止](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67bb3af2d4.html) — 心电静止（asystole）或称心脏停搏、無心律，是心室肌没有能测到的心电活动（cardiac flatline），因此心室处于完全静止状态，并丧失收缩舒张功能；而心房或可有电活动
@@ -2184,6 +2231,53 @@
 - [線蟲科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5efb32fbab.html) — 線蟲科（学名：Nemasomatidae）是馬陸的一個科，是姬馬陸目之下的一個分類元。它是Nemasomatoidea總科 Bollman, 1893的成員。
 - [瘿螨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0fdbe34c1.html) — 瘿螨（英語：gall mites，學名：Eriophyidae），是一个由200多个螨属组成的科, 是植物寄生虫，往往会在植物组织上產生瘿或其他傷害，故稱瘿螨。該科已描述了约360
 - [云杉八齿小蠹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3680de79f.html) — 云杉八齿小蠹（学名：Ips typographus）隶属于鞘翅目象虫科小蠹亚科齿小蠹属，是一种对北方針葉林具有极大破坏性的昆虫。
+
+### 礦物小作品（45 条）
+- [安山岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4850b85d18.html) — 安山岩（英語：andesite）密度約為2.5 - 2.8g/cm3，是一种中性火山喷出岩，是造山带最普通的火山岩，其中含有斑晶，斑晶是中性斜长石，深色矿物有辉石、角闪石，基质为隐
+- [合紋石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dee6e5f612.html) — 合紋石是在八面體隕鐵的鐵隕石內發現的由鎳紋石和錐紋石混合的細小顆粒狀礦物，它經常出現在較大的錐紋石和鎳紋石構成的魏德曼花紋的空隙中。
+- [脆硫锑铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-142fe8f097.html) — 脆硫锑铅矿（英語：Jamesonite）是一种含铅，铁，锑的硫盐矿物，化学组成为Pb4FeSb6S14。如果有锰部分替换了铁，则称脆硫锰铅矿（benavidesite）。有灰黑色金
+- [红锑镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee1cb8e8cb.html) — 红锑镍是镍锑矿物之一，其化学式为NiSb。红锑镍是一个铜红色且不透明的金属，它以六方 - 双六方双锥体晶系的。它通常以巨型肾形形成，但被观察为片状晶体。它的摩氏硬度为3.5-4，其
+- [硬柱石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34cb2b8862.html) — 硬柱石（英語：lawsonite）是一種礦物，化學式為CaAl2Si2O7(OH)2•H2O.，屬正交晶系。硬度8，比重3.09。
+- [沸石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e8a0f8fa1.html) — 沸石相（英語：zeolite facies）是一種在低度變質作用下的礦物組合。通常被認為是沈積物的成岩過程與葡萄石-绿纤石相之間的過渡相。後者這是中洋脊擴張中心周圍洋殼海底變質的標
+- [硅铈石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7523bb7021.html) — 硅铈石（英語：Cerite）是一种含铈的复杂硅酸盐矿物族，化学式为(Ce,La,Ca)9(Mg,Fe3+)(SiO4)6(SiO3OH)(OH)3.铈和镧的含量随富铈品种（铈硅铈石
+- [硼酸鹽礦物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4520442e3.html) — 硼酸鹽礦物是含有硼酸根陰離子團的礦物。硼酸鹽（BO3）單元可以聚合，類似於矽酸鹽礦物類的SiO4單元。這會產生B2O5、B3O6、B2O4陰離子以及更複雜的結構，包括氫氧根或鹵素陰
+- [白硒铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca81a7306c.html) — 白硒鐵礦（英語：Ferroselite）又稱斜方鐵硒礦為一種硒化物礦物，是等軸晶系Dzharkenite的同質異形體，化學式同為FeSe2。白硒鐵礦於1955年在西伯利亞圖瓦Ust
+- [白鈹石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2cf14ac99.html) — 白鈹石（英語：Leucophanite）是一種鏈矽酸鹽礦物，化學式為(Na,Ca)2BeSi2(O.OH.F)7。 其中可能會有可取代鈣的鈰。
+- [輝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ded91d311.html) — 輝銅礦（Chalcocite）是一種黑色到灰色的礦物，分子式為Cu2S，通常可以在沉積岩中發現。輝銅礦是煉銅主要的礦砂，因為銅佔它的成分比例很高(在輝銅礦礦裡有67%的原子是銅原子
+- [靛铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22f4f5146.html) — 靛銅礦（英語：Covellite）是一種稀有的含銅硫化物礦物，化學式為CuS。這種靛藍色礦物通常是一種含量有限的次生礦物，雖然本身並不是重要的銅礦石，但它為礦物收藏家所知。
+- [黝锡矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13b06bcece.html) — 黝锡矿（又称黄锡矿）是一種含硫、銅、鐵、錫的礦物，分子式為Cu2FeSnS4。它的要用途是用來煉錫和銅。黝錫礦中，錫佔了所有重量的28%，鐵13%，銅30% ，硫30%。它存在于热
+- [砷黃鐵礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-691d33b467.html) — 砷黄铁矿（英語：Arsenopyrite），也称毒砂，是一种复合硫化物矿物，属于毒砂亚族。它的化学式为Fe(AsS)，高温形成的毒砂富含砷，低温形成的富含硫。通常毒砂为锡白色至钢灰
+- [硫铜银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c544c4dc0.html) — 硫铜银矿（英語：Stromeyerite）是一种铜和銀的硫化物矿物，化学式为AgCuS。它是不透明的正交晶系晶体，颜色在蓝灰色至深蓝色之间。
+- [孔賽石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-009140ba00.html) — 孔賽石（英語：Kunzite）屬鋰輝石的變種，由地質學家George Frederick Kunz最先鑑別出，因此以他的姓氏Kunz作為孔賽石的名稱Kunzite。
+- [紫铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-649b2b2d05.html) — 紫铁矾（英語：Quenstedtite）是一种少见的硫酸铁矿物，化学式为Fe2(SO4)3·11H2O。它是白色或紫色的三斜晶系晶体。在富含黄铁矿的矿体氧化带中发现，特别是在干旱气
+- [水锌矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f65ff1196.html) — 水锌矾（英語：Gunningite）是水镁矾族的一种矿物，化学式为(Zn,Mn)SO4·H2O，其名称來自加拿大地质调查局暨不列颠哥伦比亚大学的教授亨利·塞西尔·冈宁（1901—1
+- [铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a09fb35e1a.html) — 铁矾（英語：Siderotil）是一种水合硫酸亚铁矿物，化学式为FeSO4·5H2O，由水绿矾风化失水形成。铜通常代替结构中的铁。它通常以纤维状或粉状结壳的形式出现，但也可能以针状
+- [草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9fd4a2c0d.html) — 草酸鈣石（英語：Weddellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·2H2O。因在南極洲附近的威德爾海底部沉積物中發現的毫米大小的晶體而得名。有時，草酸鈣石會部分脫
+- [水草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4b92bf88.html) — 水草酸鈣石（英語：Whewellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·H2O。由於其有機成分，它被認為具有間接的生物來源，這一假設在煤和沈積岩結核中的存在而得到支持
+- [黝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5924a024b4.html) — 黝銅礦是一種銅、銻的硫盐礦物，分子式為(Cu,Fe)12Sb4S13，通常與銅、銀、鉛和鋅的礦物共生，雖然黝銅礦的主要成分是銅，但有的時候會被銀、鋅、汞、鐵等物質置換，例如如銀黝銅
+- [珍珠石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a25b8f818b.html) — 珍珠石（英語：Nacrite）是一種頁矽酸鹽礦物，屬於黏土礦物的一種，其化學是為Al2(Si2O5)(OH)4，與高嶺石、禾樂石、狄克石為同質異形體。屬於單斜晶系，需要透過X射线衍
+- [马氏体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ab4abaa8e.html) — 麻田散鐵 (英語：Martensite)，若母相元素為鐵，則可稱為麻田散鐵。其為纯金属或合金从某一固相转变成另一固相时的产物；在转变过程中，原子不扩散，化学成分不改变，但晶格发生变
+- [橄榄铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07a923d7fc.html) — 橄榄铜矿（英語：Olivenite）是一種砷酸銅礦物，化學式為Cu2(AsO4)(OH)，結晶型態屬於單斜晶系（假斜方晶系），為熱液銅礦床氧化帶中很常見的次生砷酸銅礦物。
+- [淡红银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be8578c830.html) — 淡红银矿（英語：Proustite）是一种含银、砷的硫盐矿物，组成为Ag3AsS3，是一种重要的银矿石。与浓红银矿类质同晶但罕见共生。
+- [砷铁镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6a19c835d.html) — 砷铁镍（英語：Oregonite），分子式为Ni2FeAs2，此名称是由美国俄勒冈州的Josephine Creek对包含镍+铁+砷化物矿物的矿物的第一次描述。
+- [藩市杂岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ecb050b7a1.html) — 藩市杂岩（英語：Franciscan complex）
+- [蓝闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c96dfce96.html) — 蓝闪石（英語：Glaucophane）是一種雙鏈矽酸鹽礦物，属于角闪石族的单斜角闪石亚族，化學式為 □Na2(Mg3Al2)Si8O22(OH)2，屬單斜晶系。硬度6~6.5，比重
+- [硫砷铊铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-182999b909.html) — 硫砷铊铅矿（英語：Hutchinsonite），也稱紅鉈鉛礦，是一種含砷、铊和鉛的硫代酸鹽礦物，化学式為(Tl,Pb)2As5S9。硫砷铊铅矿是一種稀有的熱液礦物。
+- [鎳華](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fa75e7025.html) — 鎳華（英語：Annabergite）是一種含鎳砷酸鹽礦物，化學式為Ni3(AsO4)2·8H2O，與藍鐵礦和鈷華同構。晶體通常很微小且呈現毛細管狀，不過非常罕見，多數以軟土塊和結殼
+- [鉻鉀礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d63f209b92.html) — 鉻鉀礦（英語：Lópezite）是重鉻酸鉀的礦物形式，化學式為K2Cr2O7。它以三斜晶系結晶。
+- [异剥辉石橄榄岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7c68b665f.html) — 异剥辉石橄榄岩（英語：Wehrlite） 是一種超基性岩石，是橄欖石和單斜輝石的混合物。 它是橄欖岩的一種， 含
+- [塊矽鎂石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e712940e6.html) — 塊矽鎂石（英語：Norbergite）是一種岛硅酸盐礦物，分子式為 Mg3(SiO4)(F,OH)2。 它是矽鎂石組的成員。
+- [鎂菱鐵閃石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d22d5e4d72.html) — 鎂菱鐵閃石（英語：Magnesiocummingtonite）是角閃石礦物系列的菱鐵閃石-鐵閃石固溶系列的富含鎂的終礦物，具成分為：(Mg)7Si8O22(OH)2。
+- [铁云母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e2c8029e8.html) — 鐵雲母（英語：Annite）又稱羥鐵雲母為頁矽酸鹽礦物雲母族中的一種礦物，化學式為KFe2+3(AlSi3O10)(OH)2。作為黑雲母固溶體系列鐵的端元礦物，相對於富含鎂的金雲母
+- [鎂膨潤石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0986814ee.html) — 鎂膨潤石（英語：Saponite）又稱皂石，是一種頁矽酸鹽礦物，也是黏土礦物的一種。該礦物於1840年首次被瑞典化學家Lars Fredrik Svanberg描述。由於表面油脂光
+- [硫钌矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf4915d1b3.html) — 硫钌矿（英語：Laurite）是一种黑色不透明矿物，为金属钌的硫化物矿物，化学式为RuS2，晶体属立方晶系黄铁矿族结构。在世界各地均有分布，但十分稀少。
+- [車輪礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a9af62778.html) — 車輪礦（英語：Bournonite）是一种硫代酸盐矿物，是铅和铜的三硫代锑酸盐，化学式为PbCuSbS3。
+- [碲银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adfdf89de7.html) — 碲银矿（Hessite）是一种柔软的灰色矿物，化学组成是碲化银（Ag2Te），结构上属单斜晶系。其学名以化学家杰迈因·亨利·盖斯(1802–1850)命名，因他本人研究过这种矿物。
+- [銀星石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-567b9e5b08.html) — 銀星石（英語：Wavellite），是一種磷酸鹽礦物，是由磷灰石所變化而成的二次礦石。切面有放射形和球形等多種形態，橫切面會顯示放射性的光亮色彩。
+- [葡萄石-绿纤石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff94f58d95.html) — 葡萄石-绿纤石相（英語：prehnite-pumpellyite facies）是海洋地殼在中洋脊擴張中心周圍的變質岩相。它是介於沸石相和綠片岩相之間的過渡變質產物，溫度範圍為 2
+- [砷鈷鎂鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-694f5ec28f.html) — 砷鈷鎂鈣石（英語：Wendwilsonite）又稱水砷鎂鈣石，為一種砷酸鹽礦物，其化學式為Ca2Mg(AsO4)2 · 2H2O，與砷鎂鈣石為同質異形體，其中鎂的部分常常被鈷取代，
+- [鈉紅沸石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f9b185ae7.html) — 鈉紅沸石（英語：Barrerite）是一種網矽酸鹽礦物沸石族的一種礦物，也是稀有的沸石之一。其化學是為Na2(Si7Al2)O18 · 6H2O，通常不會很純，其中部分的鈉容易被鉀
+- [块砷镍矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4c94bd316.html) — 块砷镍矿（英语：Aerugite）是一种罕见的复杂砷酸镍矿物，分子式为Ni9(AsO4)2AsO6。它形成绿色至深蓝绿色的三方晶体。莫氏硬度为4，比重为5.85至5.95。
 
 ### 宋朝人（45 条）
 - [饒子儀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c33765dbf.html) — 饒子儀（?—?），字元禮。北宋學者。
@@ -4433,6 +4527,31 @@
 - [骨腫瘤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-928555c013.html) — 骨腫瘤是指骨骼组织出現异常生长，骨腫瘤可以分为良性和恶性。  恶性骨肿瘤通常源自身体其他部位的癌症，例如肺癌、乳腺癌、甲狀腺癌、腎癌和前列腺癌。  骨肿瘤可能会导致患者出現病理性骨
 - [腫瘤異質性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cf6754f03.html) — 腫瘤異質性（Tumor heterogeneity）是一个描述不同腫瘤細胞之間，表現不同型態與特性的生物現象，例如基因表達、代謝、運動、增殖與轉移潛能的差異。這種現象存在於腫瘤之間
 
+### 宝石（23 条）
+- [奥长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9c796a923.html) — 奥长石（英語：Oligoclase），又称更长石，旧称钠钙长石，是一种属于斜长石的造岩矿物，其化学成分、晶体和物理特征方面介于钠长石（NaAlSi3O8）和钙长石（CaAl2Si2
+- [倍长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77f3245d26.html) — 倍长石（英語：Bytownite）是斜长石固溶体系列中一种富含钙的长石矿物，其成分介于钙长石和富拉玄武岩之间。通常将其定义为含有70%至90%的钙长石（化学式：(Ca0.7-0.9
+- [珊瑚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8f637e682.html) — 珊瑚，在生物分類學上被泛指为屬於刺絲胞動物門（學名：Cnidaria）珊瑚纲（學名：Anthozoa）的一類海生無脊椎動物，其涵蓋现代的海葵、石珊瑚、红珊瑚以及已灭绝的四射珊瑚、横
+- [璧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e056c6b7ea.html) — 璧是中国古代用于祭祀的玉质环状物，凡半径是空半径的三倍的环状玉器称为璧。《尔雅》云：“肉倍好谓之璧，好倍肉谓之瑗，肉好若一谓之环。”，所谓肉是指边，好是指孔。实际上这一比例仅仅是理
+- [柯巴脂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c0b0c8b57.html) — 柯巴脂是一种天然树脂，僅採集自bursera屬部分品種植物汁液。这个术语特指前哥伦布时期中部美洲文化中用于美洲薩滿文化仪式烧香和其他用途的芳香类树脂。其樹脂中含有芳香劑及自然抗生素
+- [中長石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db31fe7183.html) — 中長石（英語：Andesine）
+- [斜硅镁石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e7f828d039.html) — 斜硅镁石（英語：Clinohumite）是矽鎂石組中少見的成員，根據化學式(Mg, Fe)9(SiO4)4(F,OH)2，是矽酸鎂的一種。該分子式可以認為是四顆橄欖石Mg2SiO4
+- [琥珀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ed0cd46de.html) — 琥珀是松科松屬植物的樹脂化石，其狀態透明似水晶，色澤如瑪瑙。不透明的琥珀又稱蜜蠟，蠟狀的光澤和質感為其特色。自新石器時代開始，它的美就被人們讚譽。琥珀能製成各種各樣裝飾品，是從古至
+- [氟磷灰石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0713292b0.html) — 氟磷灰石（英語：Fluorapatite）是一種磷酸鹽礦物，化學式為Ca5(PO4)3F。氟磷灰石是一種硬性無色的六方晶體，但個別出土礦物樣本可因雜質而呈其他顏色。氟磷灰石為最常見
+- [寶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ddf4b0578.html) — 寶石是被切割、打磨、抛光的礦物、石料、土化物體，為收集品、收藏品或穿著裝飾之用。
+- [天珠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd9b99bc2d.html) — 天珠，藏语称思（藏語：གཟི།，威利转写：dzi），是一種鑲蝕瑪瑙珠飾。目前詳細產地及出處不明。有些說法稱它們原本产自印度。
+- [和阗玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f58ee0505.html) — 和闐（tián）玉，又稱和田玉，古名崑崙玉，原產西域莎車國、于闐國（今中国新疆维吾尔自治区和田地区），是一種軟玉石品種，已有一千多年歷史，《史記·大宛列傳》：“漢使窮河源，河源出于
+- [樞要寶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dac8f92111.html) — 樞要寶石（英語：cardinal gems）指的是西方傳統上認為最重要的五種寶石。樞要寶石的稱呼由來已久可追溯至古代，指的都是古時候罕見或有宗教儀式用途的寶石。 在古代，這五種寶石
+- [磷灰石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95d0772cc2.html) — 磷灰石是一类含钙的磷酸盐矿物总称，其化学成分为Ca5(PO4)3(F,Cl,OH)，其中含CaO为55.38%，含P2O5为42.06%，含F为1.25%，含Cl为2.33%，含H
+- [珍珠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62a921dd17.html) — 珍珠，或稱真珠，是软体动物（例如牡蛎）產物，硬而圆滑。一般用於首飾、珍宝等行业。
+- [孔雀石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cec14e0792.html) — 孔雀石（英語：Malachite），又称石绿，是一種碱式碳酸盐矿物，化学式为Cu2(OH)2CO3。这种不透明的绿色带状矿物以单斜晶系结晶，最常见的是在裂缝和深层地下空间中形成葡萄
+- [蓝铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a03a270f0.html) — 蓝铜矿（英語：Azurite），又称石青，是一种柔软的深蓝色含铜矿物，由铜矿床风化而成。它是一种碱式碳酸盐，化学式为Cu3(CO3)2(OH)2，自古以来就为人所知。在老普林尼的博
+- [菱錳礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-26656798a4.html) — 菱錳礦（英語：Rhodochrosite）是一種含錳碳酸鹽礦物，化學式為MnCO3。在其稀有的纯净形式中，它通常是玫瑰红色，但不纯的标本可以是粉红色到浅棕色的色调。它的条痕呈白色，
+- [绿玻陨石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a7482fd0a.html) — 绿玻陨石(英語：Moldavite，捷克語：Vltavín)，又称为捷克陨石，是一种橄榄绿色或暗绿色的玻璃陨石，可能由德国南部的陨石撞击形成，形成时间约为1500万年前。
+- [假蓝宝石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97b0335e43.html) — 假蓝宝石（英語：Sapphirine），又称似蓝宝石，是一种稀有矿物。它是一种镁和铝的硅酸盐，化学式为(Mg,Al)8(Al,Si)6O20（以铁为主要杂质）。假蓝宝石因其类似蓝宝
+- [硅钙铀钍矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98e7620842.html) — 硅钙铀钍矿（英語：Ekanite）是一种稀有的硅酸盐矿物，化学式为Ca2ThSi8O20或(Ca,Fe,Pb)2(Th,U)Si8O20。它是斯硅钾钍钙石族的成员。它是少数具有天然
+- [韭闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-160b3db5b6.html) — 韭闪石（英語：Pargasite）是一種角闪石族中的复杂链硅酸盐矿物，其化学式为NaCa2(Mg4Al)(Si6Al2)O22(OH)2。該礦物首次於1814年在芬兰帕爾加斯被發現
+- [铝硼锆钙石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6df377c5f8.html) — 铝硼锆钙石（英語：Painite）是一种非常稀有的硼酸盐矿物，化学式为CaZrAl9O15BO3。它最初是由英国矿物学家和宝石商Arthur CD Pain在缅甸发现，他曾将其误认
+
 ### 解剖学（23 条）
 - [喙突](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0074abc3a6.html) — 喙突（coracoid process）或肩胛骨喙突（coracoid process of scapula），属肩胛骨的一部分，是从肩胛骨关节盂上侧向上向前外侧突出的钩状骨结构，
 - [牙齒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7849651276.html) — 牙齒存在於很多脊椎動物(鳥類，龟鳖类除外)的頭部（或口部）內、功能用於咀嚼食物的鈣化組織。肉食性動物尤其倚賴牙齒進行獵食或搏鬥、禦敵。牙齒的構成成份不是骨骼，而是由動物體內不同密度
@@ -4558,6 +4677,31 @@
 - [功能障碍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5f1d9c5f5.html) — 功能障碍（英語：functional disorder）又称为功能性障碍、功能缺陷，是一种医学病症，会损害身体的正常运作过程，在检查、解剖甚至显微镜下基本上无法检测到。在外观上，没
 - [低血糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d507f0460.html) — 低血糖（英語：Hypoglycemia, Low Blood Sugar）是指血液中——特別是血漿中——的葡萄糖浓度（血糖）低于正常水平的现象，一般是治疗糖尿病时的并发症，也可能由
 
+### 解毒剂（23 条）
+- [水飛薊素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d70d99378.html) — 水飛薊素（英語：silibinin (INN)，silybin）是種抗氧化劑和藥物，從一種名為乳薊（milk thistle）的植物提煉而成，是該植物的主要活性成分之一。本藥獲批准
+- [亞甲藍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4535e4c1df.html) — 亞甲藍 (INN:methylthioninium chloride，也稱methylene blue)，又称亚甲基蓝、次甲基蓝、次甲蓝，其他俗称旧称有：美蓝、品藍、甲烯蓝、瑞士藍
+- [解磷定](https://feng20100326.github.io/obscure-knowledge/entries/wiki-289f0f5e34.html) — 解磷定（pralidoxime, 2-pyridine aldoxime methyl, 2-PAM）是一种肟类乙酰胆碱酯酶复活剂。本品的盐酸盐氯解磷定和氢碘酸盐碘解磷定，溶解度大
+- [解毒剂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3cf207648.html) — 解毒剂指可以解除毒性的物质。
+- [亚硝酸异戊酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d445378062.html) — 亚硝酸异戊酯（分子式：C5H11ONO，示性式：(CH3)2CHCH2CH2ONO）是异戊醇生成的亞硝酸酯。
+- [二巯基丙醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d820ac7c9.html) — 二巰基丙醇（英語：dimercaprol），也稱為英國抗路易氏劑（英語：British anti-Lewisite，簡稱BAL)、二巯丙醇、與双硫代甘油，是一種用於治療急性砷、汞、
+- [Rush Poppers](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e629329e8.html) — Rush Poppers，又可简称芳香剂、Rush或Poppers，是各种亚硝酸酯——特别是亚硝酸异丙酯（isopropyl nitrite）、亚硝酸异丁酯（isobutyl ni
+- [葡萄糖酸钙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20fb25052b.html) — 葡萄糖酸鈣（英語：Calcium gluconate）是鈣鹽形式的葡萄糖酸，可用作礦物質補充劑及藥物。作藥物用時是透過靜脈注射方式來治療低血鈣症、高鉀血症和高鎂血症。一般是飲食中鈣
+- [2,3-二巯基丙磺酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df96f15b46.html) — 2,3-二巯基丙磺酸（英文缩写：DMPS），它的钠盐（商品名：Unithiol、Dimaval、螯金拔）作为螯合剂可以与多种重金属离子螯合，因此可以作为重金属中毒的解毒剂。合成2，
+- [亚硝酸正丁酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2ee18754f.html) — 亚硝酸正丁酯是正丁醇的亚硝酸酯，會用作娛樂性藥物情慾芳香劑。但也是氰化物中毒的解毒劑。
+- [乙醯半胱氨酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c12fb8395.html) — N-乙醯半胱氨酸（N-acetylcysteine，NAC）或乙醯半胱氨酸（acetylcysteine）、N-乙醯-ʟ-半胱氨酸（N-acetyl-ʟ-cysteine），商品名
+- [亞硝酸甲酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9caa777d1c.html) — 亞硝酸甲酯（Methyl nitrite）是一种有机化合物，化学式為CHA3O−NO，是结构最簡單的亚硝酸酯，標準狀態下為氣態。
+- [醫用酒精](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52910cb6d9.html) — 乙醇是醫療中最常用的殺菌劑、消毒劑及解毒剂。
+- [4-甲基吡唑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-759d1a47e7.html) — 4-甲基吡唑（INN: fomepizole ）是一种用于治疗甲醇或乙二醇中毒的药物。可单独使用，也可与血液透析同时使用。通常利用静脉注射的方式给药。
+- [亞硝酸乙酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5bd7ffc59.html) — 化合物亚硝酸乙酯是示性式为C2H5ONO的亞硝酸酯。它可以由乙醇制备，其分子式和硝基乙烷相同，為其官能基異構物。
+- [亞硝酸異丙酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3a74e007e.html) — 亞硝酸異丙酯，示性式：CH3CH(ONO)CH3，是由異丙醇的衍生亞硝酸酯。它在常溫常壓下呈為澄清的淡黄色油狀液體。
+- [去鐵胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0cd455fb69.html) — 去鐵胺 （英語：Deferoxamine ，簡稱DFOA，也可寫為desferrioxamine），以Desferal品牌在市面銷售，是一種可與鐵和鋁結合的藥物，專門用於治療鐵中毒
+- [去铁酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-feba2ef1e9.html) — 去铁酮（INN：deferiprone），是一种铁螯合剂，用于不耐受或不愿意接受现有螯合剂治疗的铁负荷过多的地中海贫血患者，中文商品名为奥贝安可。其于1994年推出用于治疗地中海贫
+- [硫酸魚精蛋白](https://feng20100326.github.io/obscure-knowledge/entries/wiki-950c0f33a5.html) — 硫酸魚精蛋白（INN:protamine sulfate）是一種用於逆轉肝素作用的藥物。它專門用於肝素過量、低分子量肝素過量，以及在分娩和心臟手術期間逆轉肝素的作用。
+- [溴己新](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5ae79ad17.html) — 溴己新（英語：Bromhexine），商品名必嗽平（英語：Bisolvon）或氣舒痰等，是一種黏液溶解劑藥物，用於治療與黏稠或過量黏液相關的呼吸系統疾病。 該藥於1950年代末在勃
+- [氟馬西尼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8a3b2725a.html) — 氟馬西尼（英語：flumazenil或英語：flumazepil），是一種選擇性GABAA 受體拮抗劑。 可經注射或鼻內途徑給藥。在治療上，它作為苯二氮平類藥物的拮抗劑與解毒劑（尤
+- [羥鈷胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bab58d4048.html) — 羥（qiǎng）钴胺（INN：hydroxocobalamin，hydroxycobalamin，OHCbl），又称维生素B12a，是一种存在于食物中的维生素，作為营养补充品使用，
+- [喹硫平](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a04fa65861.html) — 喹硫平（INN:quetiapine，/kwɪˈtaɪ.əpiːn/ kwi-TY-ə-peen)），以Seroquel（思樂康）等品牌名稱於市場上銷售，是一種非典型抗精神病藥物，
+
 ### 动物（22 条）
 - [社会性动物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-798bb154ce.html) — 社会性動物也稱為群居動物，例如狗、猴子、大猩猩、蜜蜂、狮子、蚂蚁。它们群族中，可能由一个到多个家庭组成。每个家庭成员各自有比较明显的地位。
 - [無腔動物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52137f328e.html) — 无腔动物亚门（學名：Acoelomorpha）是異無腔動物門下的一個亚门，擁有浮浪幼虫样动物的特徵。無腔動物差不多完全是水生的，除了兩種淡水物種外，全為海洋動物。牠們棲息在沉積物中
@@ -4653,6 +4797,30 @@
 - [脂肪鈣化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c4f45a01e.html) — 脂肪鈣化是脂肪細胞壞死的一種結果。當脂肪細胞被消化酶破壞，令細胞質內的血鈣流出，然後會令剩下的脂肪細胞組織鈣化。
 - [甲状腺炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7013ea4a07.html) — 甲状腺炎（Thyroiditis）是發生在甲状腺的炎症，包括甲状腺功能亢进症或甲狀腺機能低下症，是內分泌學疾病的一種。
 - [認知缺陷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1fa0f6813.html) — 认知缺陷（英語：cognitive deficit）是一个包容性术语，用于描述人們在认知过程中出現任何障碍的特徵，有别于认知障碍疾患（cognitive disorder）。
+
+### 氧化物礦物（22 条）
+- [剛玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dbb703eb2.html) — 剛玉（英語：corundum）是一種由氧化鋁（Al2O3）的結晶形成的成岩矿物。刚玉常含有少量的铁、钛、钒和铬离子。纯氧化铝结晶是无色的，但因为所含杂质不同，刚玉呈现不同的颜色。
+- [方铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36303bb9c8.html) — 方铁矿 （Fe1-xO）是一种以氧化亚铁为主的矿物，常见于陨石和天然铁矿中。 其色泽灰暗，不透明，常带绿色金属光泽。 方铁矿为立方晶体，莫氏硬度为5-5.5，比重大约为5.7到6.
+- [氧化物矿物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d06bc00c3d.html) — 氧化物矿物包括其中氧离子(O2−)与一种或多种金属合金结合的矿物。氢氧化物矿物通常包括在氧化物类中。硅酸盐、硫酸盐、碳酸盐和磷酸盐等具有复杂阴离子基团的矿物单独分类。
+- [红锌矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a15dd49f23.html) — 红锌矿（英語：Zincite）是氧化鋅的礦物形式。它的晶體形式在自然界中非常稀有，除新澤西州Franklin Furnace和Sterling Hill礦區以外，該地區也以其許多熒
+- [褐錳礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d18a79790c.html) — 褐錳礦 （英語：Braunite）是一種含有二價和三價錳的矽酸鹽礦物，化學式為：Mn2+Mn3+6[O8|SiO4，所含雜質包括鐵、鈣、硼、鋇、鈦、鋁和鎂。褐錳礦呈灰色或黑色的四方
+- [硬锰矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-79b6cdf698.html) — 硬錳礦（英語：Hollandite）（化學式：Ba(Mn4+6Mn3+2)O16）是一種氧化物礦物。 它是锰铅矿族的含鋇錳 (三價) 終端礦物。
+- [氧钼矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f46e46b5cb.html) — 氧钼矿（英语：Tugarinovite），又译作秋格瑞诺夫矿，是一种稀有的氧化钼矿物，分子式为MoO2。它作为与缺硫还原环境中的交代作用相关的主要矿物相出现。在模式产地，它与晶质铀
+- [塔菲石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c8cc5eba7.html) — 塔菲石（英語：Taaffeite）又称铍镁晶石，是一种氧化物矿物，其化学式为Mg3BeAl8O16。
+- [鎂鐵鈦礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2151dc1d9.html) — 鎂鐵鈦礦（Armalcolite）是一种鈦氧化物礦物，由阿波罗11号成员1969年在月球表面的静海基地发现。原文的英文是以阿波罗11号的3位宇航员命名：阿姆斯特朗（Armstron
+- [铬铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64e45022c6.html) — 铬铁矿是一种矿物，主要成分为铁、镁和铬的氧化物：(Fe, Mg)Cr2O4，是尖晶石的一种。它是唯一可开采的铬矿石，矿物成分较复杂，镁的含量不定，有时也含铝和铁元素。自然界含铬矿物
+- [Yogo蓝宝石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b209a88463.html) — Yogo蓝宝石（约戈蓝宝石、优戈蓝宝石）是只有在曾经Piegan黑脚族居住的美国蒙大拿州朱迪斯盆地县的Yogo峡谷才能找到的一种刚玉。Yogo蓝宝石通常呈矢车菊蓝色，这是因为其中含
+- [铁方镁石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4070d58b5.html) — 铁方镁石（英語：Ferropericlase）
+- [方鐵錳礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ff62c13fa.html) — 方鐵錳礦（英語：Bixbyite）是一種錳鐵氧化物礦物，化學式為：(Mn,Fe)2O3。 鐵/錳比變化很大，許多樣品幾乎不含鐵。 它是一種深黑金屬色，莫氏硬度為 6.0 - 6.5
+- [镁钛矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d812afc3bb.html) — 镁钛矿是一种镁钛氧化物矿物，化学式为MgTiO3。為钛铁矿族的成员。晶體屬於三方晶系，通常不透明，顏色呈黑色至红黑色。
+- [赤銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f6d207d40f.html) — 赤銅礦（英語：Cuprite），是一種由氧化亞銅（Cu2O）组成的氧化物礦物，是铜的次要矿石。
+- [锑华](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2dd7b593b5.html) — 锑华（英語：Valentinite）是一种含锑氧化物矿物，化学式为Sb2O3。锑华以正交晶系结晶，通常形成辐射状的自面体晶体簇或纤维团。它呈无色至白色，偶尔带有黄色和红色的阴影或色
+- [赤铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e3132e881.html) — 赤铁矿（英語：Hematite）是一种常见的氧化铁化合物，分子式为Fe2O3，广泛存在于岩石和土壤中。赤铁矿晶体属于三方晶系，被称为Fe2O3的α多型体。它具有与刚玉（Al2O3）
+- [锐钛矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86a8e51f39.html) — 锐钛矿（英语：Anatase）是二氧化钛自然界中五种矿物形式之一，另外四種已知的二氧化钛礦物有金紅石、板鈦礦、赤荻石及另外一種稱為「TiO2 II」高壓相形式。在常溫常壓下金紅石最
+- [铅丹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8100dbfcb2.html) — 铅丹（英語：Minium），也被称为红丹，是四氧化三铅的天然形式。铅丹是从浅到鲜红色的，可能有棕到黄色的色调。它通常以鳞片状至土状团块形成。它以四方晶系结晶。铅丹很少见，它存在于经
+- [密陀僧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e93d61c2b.html) — 密陀僧（英語：Litharge）是一氧化铅（PbO）一種天然矿物形式，是次生矿物，由方铅矿氧化形成。它形成有内部四方晶系结构的覆盖层和结壳。与斜方晶系的黄丹是同质异形体。会形成柔软
+- [金红石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d18dd6c9c.html) — 金红石（英語：rutile）是一种主要成分为二氧化钛的矿物，在矿物学上属于金红石族。属于四方晶系，是二氧化钛最稳定的型態。此外，二氧化钛的同质多象变体还有板钛矿、锐钛矿和赤荻石等。
+- [镍磁铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95ee4591b1.html) — 镍磁铁矿（英語：Trevorite）是一种稀有的镍铁氧化物矿物，属于尖晶石族。它的化学式为NiFe3+2O4。它是一种黑色矿物，具有典型的尖晶石特征立方晶系结晶，有黑色条纹，不溶于
 
 ### 職業病（22 条）
 - [沾黏性肩關節囊炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ad8155c7e.html) — 沾黏性肩關節囊炎（adhesive capsulitis of the shoulder）又名肩关节周围炎（scapulohumeral periarthritis），简称肩周炎，
@@ -4774,30 +4942,6 @@
 - [抽象解析数论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2705aec28.html) — 抽象解析数论（abstract analytic number theory）是数学的一个分支，把传统的解析数论的观点和方法应用于各种不同的数学领域中。以经典的素数定理为原型，重点
 - [邁爾矩陣法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be0f321349.html) — 邁爾矩陣法（Maier's matrix method）是一種由Helmut Maier開發出來的解析數論技巧，這技巧可用以證明說質數分布具有特定性質的自然數區間的存在性。特別地，
 
-### 解毒剂（22 条）
-- [水飛薊素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d70d99378.html) — 水飛薊素（英語：silibinin (INN)，silybin）是種抗氧化劑和藥物，從一種名為乳薊（milk thistle）的植物提煉而成，是該植物的主要活性成分之一。本藥獲批准
-- [亞甲藍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4535e4c1df.html) — 亞甲藍 (INN:methylthioninium chloride，也稱methylene blue)，又称亚甲基蓝、次甲基蓝、次甲蓝，其他俗称旧称有：美蓝、品藍、甲烯蓝、瑞士藍
-- [解磷定](https://feng20100326.github.io/obscure-knowledge/entries/wiki-289f0f5e34.html) — 解磷定（pralidoxime, 2-pyridine aldoxime methyl, 2-PAM）是一种肟类乙酰胆碱酯酶复活剂。本品的盐酸盐氯解磷定和氢碘酸盐碘解磷定，溶解度大
-- [解毒剂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3cf207648.html) — 解毒剂指可以解除毒性的物质。
-- [亚硝酸异戊酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d445378062.html) — 亚硝酸异戊酯（分子式：C5H11ONO，示性式：(CH3)2CHCH2CH2ONO）是异戊醇生成的亞硝酸酯。
-- [二巯基丙醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d820ac7c9.html) — 二巰基丙醇（英語：dimercaprol），也稱為英國抗路易氏劑（英語：British anti-Lewisite，簡稱BAL)、二巯丙醇、與双硫代甘油，是一種用於治療急性砷、汞、
-- [Rush Poppers](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e629329e8.html) — Rush Poppers，又可简称芳香剂、Rush或Poppers，是各种亚硝酸酯——特别是亚硝酸异丙酯（isopropyl nitrite）、亚硝酸异丁酯（isobutyl ni
-- [葡萄糖酸钙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20fb25052b.html) — 葡萄糖酸鈣（英語：Calcium gluconate）是鈣鹽形式的葡萄糖酸，可用作礦物質補充劑及藥物。作藥物用時是透過靜脈注射方式來治療低血鈣症、高鉀血症和高鎂血症。一般是飲食中鈣
-- [2,3-二巯基丙磺酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df96f15b46.html) — 2,3-二巯基丙磺酸（英文缩写：DMPS），它的钠盐（商品名：Unithiol、Dimaval、螯金拔）作为螯合剂可以与多种重金属离子螯合，因此可以作为重金属中毒的解毒剂。合成2，
-- [亚硝酸正丁酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2ee18754f.html) — 亚硝酸正丁酯是正丁醇的亚硝酸酯，會用作娛樂性藥物情慾芳香劑。但也是氰化物中毒的解毒劑。
-- [乙醯半胱氨酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c12fb8395.html) — N-乙醯半胱氨酸（N-acetylcysteine，NAC）或乙醯半胱氨酸（acetylcysteine）、N-乙醯-ʟ-半胱氨酸（N-acetyl-ʟ-cysteine），商品名
-- [亞硝酸甲酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9caa777d1c.html) — 亞硝酸甲酯（Methyl nitrite）是一种有机化合物，化学式為CHA3O−NO，是结构最簡單的亚硝酸酯，標準狀態下為氣態。
-- [醫用酒精](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52910cb6d9.html) — 乙醇是醫療中最常用的殺菌劑、消毒劑及解毒剂。
-- [4-甲基吡唑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-759d1a47e7.html) — 4-甲基吡唑（INN: fomepizole ）是一种用于治疗甲醇或乙二醇中毒的药物。可单独使用，也可与血液透析同时使用。通常利用静脉注射的方式给药。
-- [亞硝酸乙酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5bd7ffc59.html) — 化合物亚硝酸乙酯是示性式为C2H5ONO的亞硝酸酯。它可以由乙醇制备，其分子式和硝基乙烷相同，為其官能基異構物。
-- [亞硝酸異丙酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3a74e007e.html) — 亞硝酸異丙酯，示性式：CH3CH(ONO)CH3，是由異丙醇的衍生亞硝酸酯。它在常溫常壓下呈為澄清的淡黄色油狀液體。
-- [去鐵胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0cd455fb69.html) — 去鐵胺 （英語：Deferoxamine ，簡稱DFOA，也可寫為desferrioxamine），以Desferal品牌在市面銷售，是一種可與鐵和鋁結合的藥物，專門用於治療鐵中毒
-- [去铁酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-feba2ef1e9.html) — 去铁酮（INN：deferiprone），是一种铁螯合剂，用于不耐受或不愿意接受现有螯合剂治疗的铁负荷过多的地中海贫血患者，中文商品名为奥贝安可。其于1994年推出用于治疗地中海贫
-- [硫酸魚精蛋白](https://feng20100326.github.io/obscure-knowledge/entries/wiki-950c0f33a5.html) — 硫酸魚精蛋白（INN:protamine sulfate）是一種用於逆轉肝素作用的藥物。它專門用於肝素過量、低分子量肝素過量，以及在分娩和心臟手術期間逆轉肝素的作用。
-- [溴己新](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5ae79ad17.html) — 溴己新（英語：Bromhexine），商品名必嗽平（英語：Bisolvon）或氣舒痰等，是一種黏液溶解劑藥物，用於治療與黏稠或過量黏液相關的呼吸系統疾病。 該藥於1950年代末在勃
-- [氟馬西尼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8a3b2725a.html) — 氟馬西尼（英語：flumazenil或英語：flumazepil），是一種選擇性GABAA 受體拮抗劑。 可經注射或鼻內途徑給藥。在治療上，它作為苯二氮平類藥物的拮抗劑與解毒劑（尤
-- [羥鈷胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bab58d4048.html) — 羥（qiǎng）钴胺（INN：hydroxocobalamin，hydroxycobalamin，OHCbl），又称维生素B12a，是一种存在于食物中的维生素，作為营养补充品使用，
-
 ### 染料（21 条）
 - [煌綠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f60739191a.html) — 煌綠（英語：Ethyl Green 或Brilliant Green）也稱為乙基綠，分子式C27H35N3ClBr，是具有金属光泽的绿色微结晶或亮绿色粉末。溶于水，显蓝绿色。稍溶于
 - [DyLight Fluor](https://feng20100326.github.io/obscure-knowledge/entries/wiki-afd0947255.html) — DyLight Fluor是由Dyomics和赛默飞世尔科技（英語：Thermo Fisher Scientific）合作开发的系列荧光染料。该类染料具有光谱覆盖范围广、荧光强度高
@@ -4912,29 +5056,6 @@
 - [川党参](https://feng20100326.github.io/obscure-knowledge/entries/wiki-371874639c.html) — 川党参（Codonopsis tangshen）为桔梗科党参属的一种植物，有时也被视为黨參的亚种（学名：Codonopsis pilosula subsp. tangshen），为
 - [翼齒六棱菊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92696162b3.html) — 翼齿六棱菊（学名：Laggera crispata）是菊科六棱菊属多年生草本植物。全草高1米左右，有强烈臭气。分布于非洲、中南半岛、印度以及中国大陆的贵州、云南、四川、广西、湖北等
 - [女菀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-008d455ffb.html) — 女菀（学名：Turczaninowia fastigiata），又稱菀、织女菀、女肠、羊须草、茆，为菊科女菀属下的一种多年生草本植物，也是該屬唯一一種，洗喜好生長在潮濕處，高30至
-
-### 礦物小作品（21 条）
-- [安山岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4850b85d18.html) — 安山岩（英語：andesite）密度約為2.5 - 2.8g/cm3，是一种中性火山喷出岩，是造山带最普通的火山岩，其中含有斑晶，斑晶是中性斜长石，深色矿物有辉石、角闪石，基质为隐
-- [合紋石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dee6e5f612.html) — 合紋石是在八面體隕鐵的鐵隕石內發現的由鎳紋石和錐紋石混合的細小顆粒狀礦物，它經常出現在較大的錐紋石和鎳紋石構成的魏德曼花紋的空隙中。
-- [脆硫锑铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-142fe8f097.html) — 脆硫锑铅矿（英語：Jamesonite）是一种含铅，铁，锑的硫盐矿物，化学组成为Pb4FeSb6S14。如果有锰部分替换了铁，则称脆硫锰铅矿（benavidesite）。有灰黑色金
-- [红锑镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee1cb8e8cb.html) — 红锑镍是镍锑矿物之一，其化学式为NiSb。红锑镍是一个铜红色且不透明的金属，它以六方 - 双六方双锥体晶系的。它通常以巨型肾形形成，但被观察为片状晶体。它的摩氏硬度为3.5-4，其
-- [硬柱石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34cb2b8862.html) — 硬柱石（英語：lawsonite）是一種礦物，化學式為CaAl2Si2O7(OH)2•H2O.，屬正交晶系。硬度8，比重3.09。
-- [沸石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e8a0f8fa1.html) — 沸石相（英語：zeolite facies）是一種在低度變質作用下的礦物組合。通常被認為是沈積物的成岩過程與葡萄石-绿纤石相之間的過渡相。後者這是中洋脊擴張中心周圍洋殼海底變質的標
-- [硅铈石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7523bb7021.html) — 硅铈石（英語：Cerite）是一种含铈的复杂硅酸盐矿物族，化学式为(Ce,La,Ca)9(Mg,Fe3+)(SiO4)6(SiO3OH)(OH)3.铈和镧的含量随富铈品种（铈硅铈石
-- [硼酸鹽礦物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4520442e3.html) — 硼酸鹽礦物是含有硼酸根陰離子團的礦物。硼酸鹽（BO3）單元可以聚合，類似於矽酸鹽礦物類的SiO4單元。這會產生B2O5、B3O6、B2O4陰離子以及更複雜的結構，包括氫氧根或鹵素陰
-- [白硒铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca81a7306c.html) — 白硒鐵礦（英語：Ferroselite）又稱斜方鐵硒礦為一種硒化物礦物，是等軸晶系Dzharkenite的同質異形體，化學式同為FeSe2。白硒鐵礦於1955年在西伯利亞圖瓦Ust
-- [白鈹石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2cf14ac99.html) — 白鈹石（英語：Leucophanite）是一種鏈矽酸鹽礦物，化學式為(Na,Ca)2BeSi2(O.OH.F)7。 其中可能會有可取代鈣的鈰。
-- [輝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ded91d311.html) — 輝銅礦（Chalcocite）是一種黑色到灰色的礦物，分子式為Cu2S，通常可以在沉積岩中發現。輝銅礦是煉銅主要的礦砂，因為銅佔它的成分比例很高(在輝銅礦礦裡有67%的原子是銅原子
-- [靛铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22f4f5146.html) — 靛銅礦（英語：Covellite）是一種稀有的含銅硫化物礦物，化學式為CuS。這種靛藍色礦物通常是一種含量有限的次生礦物，雖然本身並不是重要的銅礦石，但它為礦物收藏家所知。
-- [黝锡矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13b06bcece.html) — 黝锡矿（又称黄锡矿）是一種含硫、銅、鐵、錫的礦物，分子式為Cu2FeSnS4。它的要用途是用來煉錫和銅。黝錫礦中，錫佔了所有重量的28%，鐵13%，銅30% ，硫30%。它存在于热
-- [砷黃鐵礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-691d33b467.html) — 砷黄铁矿（英語：Arsenopyrite），也称毒砂，是一种复合硫化物矿物，属于毒砂亚族。它的化学式为Fe(AsS)，高温形成的毒砂富含砷，低温形成的富含硫。通常毒砂为锡白色至钢灰
-- [硫铜银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c544c4dc0.html) — 硫铜银矿（英語：Stromeyerite）是一种铜和銀的硫化物矿物，化学式为AgCuS。它是不透明的正交晶系晶体，颜色在蓝灰色至深蓝色之间。
-- [孔賽石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-009140ba00.html) — 孔賽石（英語：Kunzite）屬鋰輝石的變種，由地質學家George Frederick Kunz最先鑑別出，因此以他的姓氏Kunz作為孔賽石的名稱Kunzite。
-- [紫铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-649b2b2d05.html) — 紫铁矾（英語：Quenstedtite）是一种少见的硫酸铁矿物，化学式为Fe2(SO4)3·11H2O。它是白色或紫色的三斜晶系晶体。在富含黄铁矿的矿体氧化带中发现，特别是在干旱气
-- [水锌矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f65ff1196.html) — 水锌矾（英語：Gunningite）是水镁矾族的一种矿物，化学式为(Zn,Mn)SO4·H2O，其名称來自加拿大地质调查局暨不列颠哥伦比亚大学的教授亨利·塞西尔·冈宁（1901—1
-- [铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a09fb35e1a.html) — 铁矾（英語：Siderotil）是一种水合硫酸亚铁矿物，化学式为FeSO4·5H2O，由水绿矾风化失水形成。铜通常代替结构中的铁。它通常以纤维状或粉状结壳的形式出现，但也可能以针状
-- [草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9fd4a2c0d.html) — 草酸鈣石（英語：Weddellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·2H2O。因在南極洲附近的威德爾海底部沉積物中發現的毫米大小的晶體而得名。有時，草酸鈣石會部分脫
-- [水草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4b92bf88.html) — 水草酸鈣石（英語：Whewellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·H2O。由於其有機成分，它被認為具有間接的生物來源，這一假設在煤和沈積岩結核中的存在而得到支持
 
 ### 西游记（20 条）
 - [火焰山](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df5bc6b0ef.html) — 火焰山（维吾尔老文字：قىزىل تاغ/يالقۇنتاغ，拉丁维吾尔文：Qizil tagh/Yalquntagh）是位于中华人民共和国新疆维吾尔自治区吐鲁番市的单面山，是博格
@@ -5199,6 +5320,28 @@
 - [师夷长技以制夷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10aaae26da.html) — 「師夷長技以制夷」是由晚清思想家魏源提出的指導思想，首见于其著作《海国图志》，后成为洋务运动的基础方針。
 - [唐音](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b6db1bddca.html) — 唐音是日本漢字音（音讀）的一類。狹義的唐音指江戶時代經由禪僧、長崎通事及貿易商等傳入日本的明代至清初漢字音。廣義的唐音又稱唐宋音，也包括江戶時代以前傳入的宋音。
 - [新清史學派](https://feng20100326.github.io/obscure-knowledge/entries/wiki-834c061860.html) — 新清史學派（英語：New Qing History）是1990年代在美國漢學及歷史學學界兴起的一股鬆散学术流派，其特色为比傳統清史更注重及宣扬清朝的满洲特性。其興起令学者意识到满文
+
+### 動物生理學（20 条）
+- [變溫動物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-821e289417.html) — 變溫動物（poikilotherm）俗稱冷血动物、涼血動物、冷體動物，是指没有体内调温系统的動物。变温动物一般体温不穩定，它們要依靠外界来调节体温。如蛇、鳄鱼等较大的變溫动物早上需
+- [血腦屏障](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56ed984d35.html) — 血腦障壁（blood–brain barrier，BBB），亦稱腦血管障壁、血腦屏障，簡稱血腦障，是指在血管和腦之間有一種選擇性地阻止某些物質由血液進入大腦的「障壁」。
+- [成骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-717c290fbc.html) — 成骨（ossification）又称骨化、骨发生（osteogenesis）、骨矿化（bone mineralization），指硬骨的组织形成（bone tissue forma
+- [血睾屏障](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f99d9329d9.html) — 血睾屏障（英語：Blood–testis barrier），或稱血睪障壁，是动物睾丸中血管和细精管之间的物理屏障，其作用為防止细胞毒性物质（对细胞有毒的个体或物质）进入细精管。
+- [毒液](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4981ddd644.html) — 毒液（英語：Venom）或称动物毒素（英語：zootoxin），是一种由动物分泌出来的毒素，目的是对其他动物造成伤害。不同毒液造成的伤害也会不同；那些会致死的毒液通常会用半數致死量
+- [蟄伏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-413a94dc1b.html) — 蟄伏 （拉丁文：Torpor）是動物體內生理活動降低的一種狀態，通常是由於體溫和代謝率降低而引起的。蟄伏使動物能夠在食物供應匱乏的時期生存下去。術語“蟄伏”可以指休眠者在低體溫和代
+- [尿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af13525c9b.html) — 尿，又称尿液，俗称小便，是由脊椎动物肾脏排出的液体。尿液的形成是由血液经肾小球过滤，肾小管和集合管的重吸收及排泌而产生，属于终末代谢产物。
+- [炎症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb093bf93f.html) — 炎症（inflammation）又稱发炎、炎症反應、炎性反應，是一种涉及免疫细胞、血管和分子介质的保护性反应，属身体组织对有害刺激（如病原、受损细胞、刺激物）的复杂生物反应的一部分
+- [糞便](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9eb45f9510.html) — 糞便，又称屎、大便、便便，部分地区俗称㞎（bǎ）㞎，是動物经肛门或者泄殖腔从消化系统中排出的廢棄物。
+- [恒温性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78d667c3bd.html) — 恒温性（homeothermy，homothermy，homoiothermy）是一种体温调节机制，能使生物体内温度保持稳定，不受外界环境影响。这种体内温度通常高于周围环境温度，但
+- [温血性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21a9140250.html) — 温血性（warm-bloodedness），尽管此术语科学界已不再使用，原指某些动物无论环境温度如何，都能保持相对恒定的内部温度（哺乳动物约为37°C，鸟类约为40°C）。
+- [反射 (生理学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-72a60e2ad6.html) — 反射是神经活动的最基本方式，是指有机体的中枢神经对外界刺激所做出的有规律的应答。也是一切心理与行为的生物学基础。完成反射的结构基础是反射弧。
+- [體溫調節](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e53a208e54.html) — 體溫調節（英語：thermoregulation），指溫度感受器接受體內和外在環境溫度的刺激，通過體溫調節中樞的活動，引起內分泌腺、骨骼肌、皮膚血管和汗腺等組織和器官活动的改变使人
+- [腋臭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b04699d30e.html) — 腋臭，亦稱狐臭、胡臭、體臭，主要指腋窩部位排出的汗水與微生物作用之後的產物所散發出的特殊味道（體味）。腋臭在天熱多汗時較為明顯，多在淺色衣物上留下淡黄色痕跡，因其臭味特殊，很容易與
+- [內溫動物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c44774588d.html) — 內溫動物（endotherm）是一種能夠透過內部生理功能釋放熱能，而維持身體在代謝有利溫度的生物。术语 endotherm 源自古希腊语 ἔνδον endon “内” 、θέρμ
+- [哺乳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1aafa1a285.html) — 哺乳（lactation）又称授乳、泌乳，是雌性动物通过特化的外分泌腺（乳腺）分泌出生物利用度较高的营养液（乳汁）给尚无法正常进食并消化固体食物的新生幼体后代喂食的行为，在人类中此
+- [剝製](https://feng20100326.github.io/obscure-knowledge/entries/wiki-678dec8fda.html) — 剝製（Taxidermy；源於古希臘語，意思是「皮膚的排列」）是一種將已死亡的動物（特別是脊椎動物） 透過泡製、剝皮、填充及上架等步驟來保存並展覽的標本製作技術。剝製一般是为了造出
+- [光學迷彩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ceb4f4bd95.html) — 光學迷彩（英文：Optical Camouflage），又成為主動式迷彩（Active camouflage）或自適應迷彩（Adaptive camouflage），是可以迅速適應
+- [外溫動物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-634bdde117.html) — 外溫動物（ectotherm）常俗稱冷血動物，是一種內部生理熱源（例如血液）在控制體溫方面相對較小或可以忽略不計的動物。這些生物（例如青蛙）依賴環境熱源，使它們能夠以非常經濟的代謝
+- [中温动物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0471f1c879.html) — 中温动物是一种具有介于外温动物和內溫動物之间的动物。
 
 ### 药物（19 条）
 - [牽機藥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df0104de16.html) — 牵机药是流传的一种毒药，成分主要为马钱子。服用后，馬錢子鹼帶有的中樞神經毒性會使人體肌肉開始抽搐，最後因為肌肉僵直的關係身軀呈現向後彎曲，頭部可能快與腳部相接的情況，醫學上稱這種因
@@ -5513,25 +5656,25 @@
 - [非典型畸胎橫紋肌樣瘤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ec30fd4d3.html) — 非典型畸胎瘤样/横纹肌样瘤（AT/RT）是一種很罕見的惡性腫瘤，通常在患者的童年時診斷發現。患者以一至七歲兒童為主，但亦偶有病人至成年時才發現。雖然通常是腦腫瘤 ，AT/RT可以發
 - [知慧热](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c941bbf729.html) — 知慧热（日語：知恵熱/ちえねつ）是出生后半年到一年之间的时候幼儿有发生的发热现象。经常与小儿急疹并发。
 
-### 宝石（18 条）
-- [奥长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9c796a923.html) — 奥长石（英語：Oligoclase），又称更长石，旧称钠钙长石，是一种属于斜长石的造岩矿物，其化学成分、晶体和物理特征方面介于钠长石（NaAlSi3O8）和钙长石（CaAl2Si2
-- [倍长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77f3245d26.html) — 倍长石（英語：Bytownite）是斜长石固溶体系列中一种富含钙的长石矿物，其成分介于钙长石和富拉玄武岩之间。通常将其定义为含有70%至90%的钙长石（化学式：(Ca0.7-0.9
-- [珊瑚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8f637e682.html) — 珊瑚，在生物分類學上被泛指为屬於刺絲胞動物門（學名：Cnidaria）珊瑚纲（學名：Anthozoa）的一類海生無脊椎動物，其涵蓋现代的海葵、石珊瑚、红珊瑚以及已灭绝的四射珊瑚、横
-- [璧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e056c6b7ea.html) — 璧是中国古代用于祭祀的玉质环状物，凡半径是空半径的三倍的环状玉器称为璧。《尔雅》云：“肉倍好谓之璧，好倍肉谓之瑗，肉好若一谓之环。”，所谓肉是指边，好是指孔。实际上这一比例仅仅是理
-- [柯巴脂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c0b0c8b57.html) — 柯巴脂是一种天然树脂，僅採集自bursera屬部分品種植物汁液。这个术语特指前哥伦布时期中部美洲文化中用于美洲薩滿文化仪式烧香和其他用途的芳香类树脂。其樹脂中含有芳香劑及自然抗生素
-- [中長石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db31fe7183.html) — 中長石（英語：Andesine）
-- [斜硅镁石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e7f828d039.html) — 斜硅镁石（英語：Clinohumite）是矽鎂石組中少見的成員，根據化學式(Mg, Fe)9(SiO4)4(F,OH)2，是矽酸鎂的一種。該分子式可以認為是四顆橄欖石Mg2SiO4
-- [琥珀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ed0cd46de.html) — 琥珀是松科松屬植物的樹脂化石，其狀態透明似水晶，色澤如瑪瑙。不透明的琥珀又稱蜜蠟，蠟狀的光澤和質感為其特色。自新石器時代開始，它的美就被人們讚譽。琥珀能製成各種各樣裝飾品，是從古至
-- [氟磷灰石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0713292b0.html) — 氟磷灰石（英語：Fluorapatite）是一種磷酸鹽礦物，化學式為Ca5(PO4)3F。氟磷灰石是一種硬性無色的六方晶體，但個別出土礦物樣本可因雜質而呈其他顏色。氟磷灰石為最常見
-- [寶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ddf4b0578.html) — 寶石是被切割、打磨、抛光的礦物、石料、土化物體，為收集品、收藏品或穿著裝飾之用。
-- [天珠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd9b99bc2d.html) — 天珠，藏语称思（藏語：གཟི།，威利转写：dzi），是一種鑲蝕瑪瑙珠飾。目前詳細產地及出處不明。有些說法稱它們原本产自印度。
-- [和阗玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f58ee0505.html) — 和闐（tián）玉，又稱和田玉，古名崑崙玉，原產西域莎車國、于闐國（今中国新疆维吾尔自治区和田地区），是一種軟玉石品種，已有一千多年歷史，《史記·大宛列傳》：“漢使窮河源，河源出于
-- [樞要寶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dac8f92111.html) — 樞要寶石（英語：cardinal gems）指的是西方傳統上認為最重要的五種寶石。樞要寶石的稱呼由來已久可追溯至古代，指的都是古時候罕見或有宗教儀式用途的寶石。 在古代，這五種寶石
-- [磷灰石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95d0772cc2.html) — 磷灰石是一类含钙的磷酸盐矿物总称，其化学成分为Ca5(PO4)3(F,Cl,OH)，其中含CaO为55.38%，含P2O5为42.06%，含F为1.25%，含Cl为2.33%，含H
-- [珍珠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62a921dd17.html) — 珍珠，或稱真珠，是软体动物（例如牡蛎）產物，硬而圆滑。一般用於首飾、珍宝等行业。
-- [孔雀石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cec14e0792.html) — 孔雀石（英語：Malachite），又称石绿，是一種碱式碳酸盐矿物，化学式为Cu2(OH)2CO3。这种不透明的绿色带状矿物以单斜晶系结晶，最常见的是在裂缝和深层地下空间中形成葡萄
-- [蓝铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a03a270f0.html) — 蓝铜矿（英語：Azurite），又称石青，是一种柔软的深蓝色含铜矿物，由铜矿床风化而成。它是一种碱式碳酸盐，化学式为Cu3(CO3)2(OH)2，自古以来就为人所知。在老普林尼的博
-- [菱錳礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-26656798a4.html) — 菱錳礦（英語：Rhodochrosite）是一種含錳碳酸鹽礦物，化學式為MnCO3。在其稀有的纯净形式中，它通常是玫瑰红色，但不纯的标本可以是粉红色到浅棕色的色调。它的条痕呈白色，
+### 紙幣上的人物（18 条）
+- [欧内斯特·卢瑟福](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb3bbedf96.html) — 歐内斯特·拉塞福，第一代尼爾森的拉塞福男爵，OM，FRS（英語：Ernest Rutherford, 1st Baron Rutherford of Nelson，1871年8月3
+- [凯特·谢泼德](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a66b6bc169.html) — 凯瑟琳·威尔逊·谢泼德（英語：Katherine Wilson Sheppard，1848年3月10日—1934年7月13日），原名凯瑟琳·威尔逊·马尔科姆（Catherine W
+- [芙烈達·卡蘿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64d72dd65f.html) — 芙烈達·卡蘿（西班牙語：Frida Kahlo；1907年7月6日—1954年7月13日），墨西哥女畫家、社会活动家、前墨西哥共產黨成员，以创作自畫像著称，許多畫作受到墨西哥自然及
+- [艾德蒙·希拉里](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7aae5cc5f.html) — 艾德蒙·珀西瓦尔·希拉里爵士，KG，ONZ，KBE（英語：Edmund Percival Hillary，1919年7月20日—2008年1月11日），是紐西蘭登山家和探險家，在和
+- [让-雅克·德萨林](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f57f941c8.html) — 让-雅克·德萨林（法語：Jean-Jacques Dessalines，法語發音：[ʒɑ̃ ʒak dɛsalin]；1758年9月20日—1806年10月17日），海地革命领导人
+- [何塞·马蒂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-303324a355.html) — 何塞·胡利安·马蒂·佩雷斯（西班牙語：José Julián Martí Pérez；1853年1月28日—1895年5月19日），古巴民族英雄、独立战争领袖、诗人，被尊稱為“獨立
+- [弗洛维尔·伊波利特](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c60e3a27c9.html) — 路易·蒙代斯坦·弗洛维尔·伊波利特（法語：Louis Mondestin Florvil Hyppolite，法語發音：[lwi mɔ̃dɛstɛ̃ flɔʁvil ipɔlit]
+- [马尔科·奥雷利奥·索托](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5afd0a6038.html) — 马尔科·奥雷利奥·索托（西班牙語：Marco Aurelio Soto，1846年11月13日—1908年2月25日）是一名宏都拉斯政治人物，曾於1876年至1833年擔任宏都拉斯
+- [阿尔弗雷多·冈萨雷斯·弗洛雷斯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7112426155.html) — 阿尔弗雷多·冈萨雷斯·弗洛雷斯（西班牙語：Alfredo González Flores，1877年6月15日—1962年12月28日），哥斯达黎加律师，第20任总统 。
+- [安德烈斯·贝略](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a873f041c.html) — 安德烈斯·贝略（西班牙語：Andrés Bello；1781年11月29日—1865年10月15日），全名安德烈斯·德赫苏斯·马里亚·何塞·贝略·洛佩斯（Andrés de Jes
+- [贝纳迪诺·卡瓦列罗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f8966ab42.html) — 胡安·贝纳迪诺·卡瓦列罗·德·阿尼亚斯科·伊·梅勒加莱霍（西班牙語：Juan Bernardino Caballero de Añasco y Melgarejo，1839年5月2
+- [何塞·瑪利亞·奧雷利亞納](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f0dca2e8c.html) — 何塞·玛丽亚·奥雷利亚纳·平托（西班牙語：José María Orellana，1872年7月11日—1926年9月26日），是危地马拉军人、政治家，曾于1921年至1926年担
+- [米格爾·加西亞·格拉納多斯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86203e2331.html) — 米格尔·加西亚·格拉纳多斯·伊·萨瓦拉（西班牙語：Miguel García Granados y Zavala，1809年—1878年）是危地马拉政治家，1871年至1873年担
+- [胡安·曼努埃爾·加爾維斯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32a8222581.html) — 胡安·曼努埃尔·加尔维斯·杜龙（西班牙語：Juan Manuel Gálvez Durón，1887年7月10日—1972年8月20日），洪都拉斯政治人物、律师。1949年至195
+- [卡門·萊拉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d420dd6ce.html) — 玛丽亚·伊莎贝尔·卡瓦哈尔·克萨达（西班牙語：María Isabel Carvajal Quesada，1887年1月15日—1949年5月14日），笔名卡门·莱拉（西班牙語：C
+- [何塞·亚松森·西尔瓦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-919abcfb00.html) — 何塞·亚松森·西尔瓦·戈麦斯（西班牙語：José Asunción Silva Gómez，1865年11月27日—1896年5月23日）是哥伦比亚诗人。哥倫比亞現代主義文學的先驅
+- [胡安·蒙塔尔沃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b37f6cfe6d.html) — 胡安·玛丽亚·蒙塔尔沃·菲亚略斯（西班牙語：Juan María Montalvo Fiallos，1832年4月13日—1889年1月17日）是厄瓜多作家、外交官。拉丁美洲浪漫主
+- [胡安娜·伊瓦沃羅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15439b02aa.html) — 胡安娜·费尔南德斯·莫拉莱斯·德伊瓦沃羅（西班牙語：Juana Fernández Morales de Ibarbourou；1892年3月8日—1979年7月15日），别称美洲
 
 ### 外伤（18 条）
 - [傷口](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8bb2fe943.html) — 傷口（英語：wound）是相對快速發生的創傷引发的皮膚撕裂、割傷和刺穿以及相应的皮下组织、结缔组织或器官损伤。
@@ -5903,23 +6046,6 @@
 - [妇炎洁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52c0b5dff7.html) — 妇炎洁是一种在中国大陆销售的女性清洗液，由仁和药业生产，廠家聲稱該產品可用于改善霉菌性、滴虫性、非特异性阴道炎引起的带下及阴痒。
 - [鬼臼毒素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e4a332716c.html) — 鬼臼毒素，也称普达非洛，是一种非生物碱类木脂素类毒素，提取自鬼臼的根茎。其乙醇溶液和软膏的商品名分别为慷定来和化疣敵，可作为外用药物，用于治疗由人类乳头瘤病毒引起的尖锐湿疣。鬼臼毒
 - [磺胺醋酰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aeb895f780.html) — 磺胺醋酰（Sulfacetamide），是一种磺胺类人工合成抗菌药，主要通过局部用药治疗局部感染，也可以口服用于治疗泌尿道感染。
-
-### 氧化物礦物（15 条）
-- [剛玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dbb703eb2.html) — 剛玉（英語：corundum）是一種由氧化鋁（Al2O3）的結晶形成的成岩矿物。刚玉常含有少量的铁、钛、钒和铬离子。纯氧化铝结晶是无色的，但因为所含杂质不同，刚玉呈现不同的颜色。
-- [方铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36303bb9c8.html) — 方铁矿 （Fe1-xO）是一种以氧化亚铁为主的矿物，常见于陨石和天然铁矿中。 其色泽灰暗，不透明，常带绿色金属光泽。 方铁矿为立方晶体，莫氏硬度为5-5.5，比重大约为5.7到6.
-- [氧化物矿物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d06bc00c3d.html) — 氧化物矿物包括其中氧离子(O2−)与一种或多种金属合金结合的矿物。氢氧化物矿物通常包括在氧化物类中。硅酸盐、硫酸盐、碳酸盐和磷酸盐等具有复杂阴离子基团的矿物单独分类。
-- [红锌矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a15dd49f23.html) — 红锌矿（英語：Zincite）是氧化鋅的礦物形式。它的晶體形式在自然界中非常稀有，除新澤西州Franklin Furnace和Sterling Hill礦區以外，該地區也以其許多熒
-- [褐錳礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d18a79790c.html) — 褐錳礦 （英語：Braunite）是一種含有二價和三價錳的矽酸鹽礦物，化學式為：Mn2+Mn3+6[O8|SiO4，所含雜質包括鐵、鈣、硼、鋇、鈦、鋁和鎂。褐錳礦呈灰色或黑色的四方
-- [硬锰矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-79b6cdf698.html) — 硬錳礦（英語：Hollandite）（化學式：Ba(Mn4+6Mn3+2)O16）是一種氧化物礦物。 它是锰铅矿族的含鋇錳 (三價) 終端礦物。
-- [氧钼矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f46e46b5cb.html) — 氧钼矿（英语：Tugarinovite），又译作秋格瑞诺夫矿，是一种稀有的氧化钼矿物，分子式为MoO2。它作为与缺硫还原环境中的交代作用相关的主要矿物相出现。在模式产地，它与晶质铀
-- [塔菲石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c8cc5eba7.html) — 塔菲石（英語：Taaffeite）又称铍镁晶石，是一种氧化物矿物，其化学式为Mg3BeAl8O16。
-- [鎂鐵鈦礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2151dc1d9.html) — 鎂鐵鈦礦（Armalcolite）是一种鈦氧化物礦物，由阿波罗11号成员1969年在月球表面的静海基地发现。原文的英文是以阿波罗11号的3位宇航员命名：阿姆斯特朗（Armstron
-- [铬铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64e45022c6.html) — 铬铁矿是一种矿物，主要成分为铁、镁和铬的氧化物：(Fe, Mg)Cr2O4，是尖晶石的一种。它是唯一可开采的铬矿石，矿物成分较复杂，镁的含量不定，有时也含铝和铁元素。自然界含铬矿物
-- [Yogo蓝宝石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b209a88463.html) — Yogo蓝宝石（约戈蓝宝石、优戈蓝宝石）是只有在曾经Piegan黑脚族居住的美国蒙大拿州朱迪斯盆地县的Yogo峡谷才能找到的一种刚玉。Yogo蓝宝石通常呈矢车菊蓝色，这是因为其中含
-- [铁方镁石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4070d58b5.html) — 铁方镁石（英語：Ferropericlase）
-- [方鐵錳礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ff62c13fa.html) — 方鐵錳礦（英語：Bixbyite）是一種錳鐵氧化物礦物，化學式為：(Mn,Fe)2O3。 鐵/錳比變化很大，許多樣品幾乎不含鐵。 它是一種深黑金屬色，莫氏硬度為 6.0 - 6.5
-- [镁钛矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d812afc3bb.html) — 镁钛矿是一种镁钛氧化物矿物，化学式为MgTiO3。為钛铁矿族的成员。晶體屬於三方晶系，通常不透明，顏色呈黑色至红黑色。
-- [赤銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f6d207d40f.html) — 赤銅礦（英語：Cuprite），是一種由氧化亞銅（Cu2O）组成的氧化物礦物，是铜的次要矿石。
 
 ### 数论小作品（15 条）
 - [中心多邊形數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-974df3a9fc.html) — 中心多邊形數是一種有形數的級數，它由中間的一點開始，以後每層就以固定的邊數包圍在其四周。層的每邊都比上一層多一點，，即是說在中心k邊形數，由第二層開始，每層都會比上一層多k點。
@@ -6379,6 +6505,36 @@
 - [泊松极限定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a2ca3bafe.html) — 在概率论中，泊松极限定理是指，在一定条件下，泊松分布可以用于近似二项分布，可以用来解释为什么泊松分布适合描述单位时间内随机事件发生的次数。这个定理是以法国数学家西梅翁·德尼·泊松的
 - [柯尔莫哥洛夫二级数定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-669128c17a.html) — 在概率论中，柯尔莫哥洛夫二级数定理是关于随机变量序列的无穷求和收敛性的定理。该定理以苏联数学家安德雷·柯尔莫哥洛夫命名，可以用于证明强大数定律。
 
+### 標本館（13 条）
+- [北關螃蟹博物館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a102a6971.html) — 北關螃蟹博物館，是一家位於台灣宜蘭縣頭城鎮的民間博物館，以收藏與介紹各地螃蟹為主，由李冠興在1998年創設，於1999年開放，其成立之因是為了讓民眾更了解螃蟹的種類和生態，也讓漁民
+- [台江鯨豚館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-28eab65eca.html) — 台江鯨豚館是位於臺灣臺南市安南區的一處博物館，即四草野生動物保護區所在區域內，於2005年4月8日開幕時隸屬臺南市政府建設及產業管理處（2010年縣市合併後，業務拆分為臺南市經發局
+- [威特博物館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8aaf1ddd43.html) — 威特博物馆坐落在德国慕尼黑，是世界上最大的蛾类博物馆。
+- [巴伐利亚州动物标本收集研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8bca1cbcc0.html) — 巴伐利亚州动物标本收集研究所（Die Zoologische Staatssammlung München缩写为ZSM）是德国主要的动物分类学研究所。
+- [国家动物博物馆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-edb4999469.html) — 国家动物博物馆，即中国科学院动物研究所标本展示馆，位于北京市朝阳区北辰西路1-5院，依托于中国科学院动物研究所，是中国最大的动物类专业博物馆（也被称为“亚洲最大的动物专业博物馆”）
+- [上海昆虫博物馆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1857c659c.html) — 上海昆虫博物馆位于上海市徐汇区枫林路300号，是兼具科学研究、标本收藏、科普展览功能的专业昆虫博物馆。另有上海大自然野生昆虫馆，位于浦东新区陆家嘴丰和路1号（东方明珠广播电视塔旁）
+- [台灣土壤陳列館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0cc8eccba5.html) — 台灣土壤陳列館是臺灣一座以土壤為主題的博物館，於台中市霧峰區農業部農業試驗所總所設立，2004年12月20日落成啟用，該館的展示內容以行政院農業委員會農業試驗所歷年來所蒐集之土壤樣
+- [國立臺灣大學植物標本館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c96acd3f6.html) — 國立臺灣大學植物標本館創立於1929年12月27日，位於一號館後方。建築基地面積727平方公尺，戶外面積1057平方公尺。致力於收集臺灣及鄰近地區如東南亞、太平洋島嶼之植物標本。
+- [國立臺灣大學昆蟲標本館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-501f95dcfe.html) — 國立臺灣大學昆蟲標本館，創立於1936年，位於台灣台北市蟾蜍山下。承接自臺北帝國大學時代標本室的收藏，館內收藏為數眾多的百年以上之老標本與珍貴標本。
+- [中央研究院生物多樣性研究博物館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ec42623d5.html) — 中央研究院生物多樣性研究博物館（英語：Biodiversity Research Museum, Academia Sinica，簡稱BRMAS），為隸屬於中華民國中央研究院生物多
+- [目黑寄生虫馆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ec360cc2c.html) — 目黑寄生虫馆（英語：Meguro Parasitological Museum, 日語：目黒寄生虫館）是一座位于日本东京都目黑区下目黑的寄生虫学专业私立博物馆。由公益财团法人目黑寄
+- [现代医学教育博物馆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ac28c3759.html) — 现代医学教育博物馆（英語：Medical Museum of Kawasaki Medical School, 日語：現代医学教育博物館）是一座位于日本冈山县仓敷市的医学主题博物馆
+- [昆明动物博物馆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5beb44e61.html) — 昆明动物博物馆是中华人民共和国云南省昆明市五华区的一家自然科学类博物馆，是国家二级博物馆，隶属中国科学院昆明动物研究所。
+
+### 天文学奖项（13 条）
+- [邵逸夫獎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab3c95427c.html) — 邵逸夫獎（英語：The Shaw Prize）由香港影視製作人邵逸夫爵士於2002年11月15日創立，並於2004年9月7日首次在香港頒發，以表彰在科學學術研究上取得「對人類生活产
+- [布鲁斯奖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15a1d76501.html) — 凯瑟琳·沃尔夫·布鲁斯金质奖章（英語：Catherine Wolfe Bruce Gold Medal），简称布鲁斯奖章（英語：Bruce Medal），是太平洋天文學會頒發最高獎
+- [亨利·德雷伯獎章](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d328f180c6.html) — 亨利·德雷伯獎章（英語：Henry Draper Medal）是由美國天文學家亨利·德雷伯的遺孀成立，由美國國家科學院頒發給對天文物理學有傑出貢獻的人士。
+- [卡爾·史瓦西獎章](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c4e464bd2.html) — 卡爾·史瓦西獎章（德語：Karl-Schwarzschild-Medaille）是德國天文學會頒發給傑出天文學家和天文物理學家的獎章，以德國天文學家卡爾·史瓦西命名。
+- [馬克·阿倫森紀念講座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a9a9ae0c7.html) — 馬克·阿倫森紀念講座（英語：Marc Aaronson Memorial Lectureship）是天文學家馬克·阿倫森去世後，他的家人、朋友和同事為了紀念他而成立的私人講座，目的
+- [科维理奖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d7cab8d0a.html) — 科维理奖（或译为卡夫利奖、卡弗里奖；挪威語：Kavliprisen；英語：the Kavli Prize）成立于2005年，由挪威科学与文学院、挪威教育和研究部、美国科维理基金会联
+- [让森奖章](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6de38e4b03.html) — 让森奖章（法語：Médaille Janssen）是由法国科学院颁发的天体物理学奖项，奖励那些取得重要进展的天文学家。
+- [第谷·布拉赫奖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b065cdbb34.html) — 第谷·布拉赫奖（英語：Tycho Brahe Prize）是欧洲天文学会颁发的年度奖项，它设立于2007年.2008年首次颁奖，以丹麦天文学家第谷·布拉赫的名字命名，旨在奖励对欧洲
+- [巴尔赞奖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-233c4834cd.html) — 巴尔赞基金会国际奖（英語：International Balzan Prize Foundation）每年向在人文、自然科学、文化领域以及促进人类交流与和平做出贡献的个人或组织颁发
+- [拉朗德獎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1029a42602.html) — 拉朗德獎（法語：Prix Lalande）是法國科學院於1802年至1970年間頒發的天文學科學進步獎。
+- [戈登·迈尔斯业余成就奖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb346f0b18.html) — 戈登·迈尔斯业余成就奖（Gordon Myers Amateur Achievement Award）2018 年之前称为太平洋天文学会业余成就奖（Amateur Achievem
+- [朱爾·讓森獎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2dcf48b9b.html) — 朱爾·讓森獎（Prix Jules Janssen）是法國天文學會的最高獎項。
+- [瓦爾茲獎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9aa535b1c8.html) — 瓦爾茲獎（Valz Prize）由法國科學院於1877年至1970年頒發，以表彰天文學的進步。
+
 ### 天文学（12 条）
 - [春分点](https://feng20100326.github.io/obscure-knowledge/entries/wiki-453d064d5a.html) — 春分點或稱白羊宮第一點、白羊宮之心，是三月（北半球的春季，南半球的秋季）分點的位置，用作天球坐標系統中的參考點。在使用這種坐標系的圖表中，它通常用符號「♈︎」表示。它以星座的白羊座
 - [最小角距](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84921e9739.html) — 最小角距，也稱為犯，是在給定週期內從第三個天體（通常是地球）看見一個天體和另一個天體之間的最小視距離。從地球上看，最小角距出現在天空中兩顆行星的典型視運動中，或者在月球繞地球運行時
@@ -6698,6 +6854,19 @@
 - [水果](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64254630ba.html) — 水果一詞指的是主要供應人類生食用途的植物果實，作为重要食物来源，本身含有人体需要的维生素。
 - [主食](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46dd9526f1.html) — 主食是指传统上餐桌上的主要食物，也是人類維繫生命所需能量的主要来源。由于主食是碳水化合物（特别是淀粉）的主要摄入源，因此以淀粉为主要成分的稻米、小麦、玉米等谷物，以及馬鈴薯、甘薯等
 - [糧食政治](https://feng20100326.github.io/obscure-knowledge/entries/wiki-199bdb3218.html) — 糧食政治是指生產、控制、監管、檢查和分發糧食的政治範疇，受有關適當耕作、農業和零售方法和規定的道德、文化、醫療和環境爭論所影響。
+
+### 矽酸鹽礦物（11 条）
+- [石榴石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae63e59b7c.html) — 石榴石（英語：Garnet）為島狀矽酸鹽礦物中的一個礦物族，早在青銅時代已經使用為寶石及研磨料。常見的石榴石為紅色，目前發現的系種類顏色廣闊，足以涵蓋全顏色光譜，晶型則常見菱形正十
+- [堇青石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74adf2a0cf.html) — 堇青石（英語：礦物學稱Cordierite；寶石學稱Iolite；舊稱Dichroite），是一種矽酸鹽礦物。其化學式為 (Mg,Fe)2Al4Si5O18，其中富镁的堇青石和富铁
+- [天河石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c332b97ad.html) — 天河石（Amazonyte），又名亞馬遜石，是寶石中長石類礦物的一種，是一種微斜長石變種、偉晶岩礦物。往往集中於晶體週邊或成細脈體，具格子雙晶，解理發育。飾品中可出現綠、白色格子狀
+- [矽酸鹽鈣鈦礦結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eafbf9dfd2.html) — 矽酸鹽鈣鈦礦結構（Silicate perovskite；(Mg,Fe)SiO3，亦作矽酸鹽鈣鈦礦相）是一種矽酸鹽的鈣鈦礦結構，當中含鎂的被稱為
+- [阳起石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6336fcc22a.html) — 阳起石（英語：Actinolite）為雙鏈矽酸鹽礦物角閃石族的礦物，當透闪石中的镁离子被二价铁离子置换超過2%以上就會成為阳起石，隨著铁含量越高颜色就越偏向深绿色及黑色。石棉状的阳
+- [臺灣玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-99bbbc3678.html) — 臺灣玉（英語︰Taiwan Jade），又稱豐田玉、臺灣閃玉、臺灣碧玉或臺灣軟玉，是一種閃玉，色澤呈淺綠至深綠，產於花蓮縣的荖腦山地區。最早於1956年被廖學誠鑑定出來，1965年
+- [葡萄石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53f572e1d7.html) — 葡萄石（英語：Prehnite），又称“绿碧榴”、“绿碧柳”、“绿粒石”、“好望角祖母绿”，是一种含水的钙铝硅酸盐矿物。莫氏硬度为6.0～6.5。密度为2.8-2.9g/cm³。與
+- [海绿石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf856e4858.html) — 海绿石（英語：Glauconite），是含水的钾、铁、铝硅酸盐矿物。在矿物学上属于云母族矿物，从晶体结构上来说属于白云母亚族。化学式为（K,Na)(Al,Fe3+,Mg)2[(Al
+- [叶蜡石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e57f2b09bf.html) — 叶蜡石（英語：Pyrophyllite），是种重要的非金属矿物原料。工业用途广泛，如耐火材料、陶瓷、电瓷、坩埚、玻璃纤维、橡胶、造纸、颜料、製药、製糖、化妆品、塑料制品的辅助材料。
+- [鈉鋯石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3404e169b1.html) — 鈉鋯石（英語：Catapleiite）又稱單斜鈉鋯石化學式化學式為Na2Zr(Si3O9) · 2H2O 是斜方钠锆石 (Gaidonnayite) 的同质异形体，是一種很少在自然
+- [铌包头矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e0acd13e0.html) — 铌包头矿（niobobaotite）是一种硅酸盐矿物，其化学成分为Ba4（Nb,Ti,Fe）8O16[Si4O12]Cl。发现于内蒙古包头市的白云鄂博矿床。该矿富含元素铌，颜色呈棕
 
 ### 隋朝建築（11 条）
 - [龙门石窟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac29cf8b1e.html) — 龙门石窟位于中华人民共和国河南省洛阳市南郊12公里处的伊水两岸的龙门山和香山崖壁上，主要开凿于北魏至北宋的四百余年间，至今仍存有窟龛（或稱壁龕）2100多个，造像10万余尊，碑刻题
@@ -7044,6 +7213,30 @@
 - [藤甲军](https://feng20100326.github.io/obscure-knowledge/entries/wiki-284aeee6e1.html) — 藤甲軍，《三国演義》第九十回登場的军队。南蛮之地烏戈国王兀突骨属下的战斗军队。
 - [骂死王朗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9bb55ef67c.html) — 骂死王朗，是《三国演义》等文化作品中根据正史的虚构情节，背景为三国时代，讲述武侯北伐期间诸葛亮和王朗在阵前舌战，王朗游说诸葛亮投降，诸葛亮则斥骂王朗是乱臣贼子，漢朝的叛徒，令王朗气
 
+### 天文学软件（10 条）
+- [Starry Night](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71037b9264.html) — Starry Night是一款世界知名的天文应用软件。目前的最新版本是Pro Plus 6.4.3版。
+- [Stellarium](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ab0a08bca.html) — Stellarium是一款天文类自由软件，以GNU通用公共许可证发布，可以运行在Linux、Windows及Mac OS X操作系统中。Stellarium Mobile是该项目衍
+- [Cartes du Ciel](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3f5b53132.html) — Cartes du Ciel是一個開放原始碼的天象儀程式，可以在Linux、Mac OS X及Windows的平台上執行，目前已經發行到第四版，並且加入了Linux做為目標平台，使
+- [天體物理數據系統](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a21cd7b430.html) — 天體物理數據系統（英語：Astrophysics Data System通常簡稱為ADS）由美国国家航空航天局（NASA）開發，是一個有著超過700萬個有或沒有進行過同行評審的天文
+- [Marble (KDE)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94b0830a6f.html) — Marble是一款由KDE開發的免費、開源的虛擬地球和世界地圖軟件。可以用來更了解地球：平移和縮放周圍，可以尋找地方和道路。鼠標點擊位置標籤將提供各自的維基百科文章。
+- [KStars](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e33a28b723.html) — KStars是一個免費、自由的天文學程式，使用GPL授權。它提供了一個從地球上任何地點、任何時間和日期，精確圖形顯示的夜空。該顯示能力包括250萬顆恆星、13000個深空天體、所有
+- [Celestia](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd86edfcd8.html) — Celestia是克里斯·勞瑞爾（Chris Laurel）以OpenGL開發的3D天文模擬軟體。使用者可自由遨遊於依據依巴谷星表模擬出的宇宙，且沒有速度、方向、時間的限制，並可由
+- [斯特拉斯堡天文資料中心](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2bcf6af09.html) — 斯特拉斯堡天文資料中心（法語：Centre de données astronomiques de Strasbourg，CDS；英語：Strasbourg Astronomica
+- [阿拉丁星圖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb63655640.html) — 阿拉丁星圖是一個允許使用著視覺化的一個數位化互動天文星圖，從天文星表或資料庫添加條目或影像，並以對話模式訪問關的資料和資訊:SIMBAD、VizieR服務和所有以隻來源的其它檔案。
+- [体验好奇号](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7974efb39.html) — 体验好奇号（Experience Curiosity）是美国国家航空航天局喷气推进实验室为庆祝好奇号漫游车登陆火星三周年而开发的一款交互式网络应用程序，这款3D功能游戏可操纵漫游车
+
+### 天文学争议（10 条）
+- [阿波罗8号宇航员朗读创世记](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1201ad67cb.html) — 美国的阿波罗8号是首次环绕月球轨道的载人航天任务，共有约1200名记者进行报道，其中英国广播公司（BBC）的报道在54个国家通过15种语言播出。苏联的真理报甚至在报道时没有加入往常
+- [清除鄰近的小天體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de8c5460dc.html) — 在天文学上，“清除鄰近的小天體”（英語：clearing the neighbourhood）或独占轨道（orbital dominance）指一个天体因为其引力在公转轨道内占据动
+- [德雷克公式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3114f5d2c8.html) — 德雷克方程式（英語：Drake equation），又稱格林班克方程式（Green Bank equation），是由天文學家法蘭克·德雷克於1961年提出的一条機率論證，用於估算
+- [北落師門b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd1145bfac.html) — 北落師門b，也稱為大袞（Dagon），據信是在南魚座距離地球大約25光年的一顆行星，最初是在2008年哈伯太空望遠鏡的照片中被發現環繞著A-型主序星北落師門；北落師門b和另外3顆環
+- [半人馬座α Bb](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e15a398cb.html) — 半人馬座αBb（Alpha Centauri Bb），即南門二Bb，是環繞光譜類型 K 型主序星南門二B的一顆可能的系外行星，距離地球約4.37光年，位於半人馬座，然而該行星存在的
+- [幽灵宇航员](https://feng20100326.github.io/obscure-knowledge/entries/wiki-369a0af22d.html) — 幽灵太空人（英語：Phantom Cosmonauts），或消失的太空人（Lost Cosmonauts），是关于苏联和俄罗斯政府不曾提到的、进入外太空的神秘太空人的一个阴谋论。幽
+- [黑暗森林法則](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1c57c2367.html) — 黑暗森林法则是对人类未能发现外星文明的一种假想解释。该假说认为宇宙中存在许多外星文明，但它们都沉默而多疑。该假说假设任何航天文明都会将其他智能生命视为不可避免的威胁，并因此摧毁任何
+- [地外生命](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f1fb145da.html) — 地外生命，指存在于地球以外的生命体。这个概念囊括了简单的细菌到具有高度智慧的“外星人”。研究和测试关于外星生命猜想的学科被称作地外生物学或天体生物学。自从20世纪中叶以来，人类一直
+- [堤喀 (假想行星)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9490422f8.html) — 堤喀（英語：Tyche）是太阳系奥尔特云内的一颗假设的气态巨行星的昵称。路易斯安那大学拉斐特分校的天文学家约翰·马泰塞和丹尼尔·惠特迈尔曾多次发表声明表示，基于长周期彗星运行轨道的
+- [鯨魚座τe](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2198e2d743.html) — 鯨魚座τe（Tau Ceti e），即天倉五e，是一顆尚未確認的太陽系外行星，母恆星是類似太陽的鯨魚座恆星天倉五，距離地球約11.905光年，是距離母恆星第四遠的行星。
+
 ### 三国演义（9 条）
 - [連環計](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cca6893163.html) — 連環計，又稱計中計，是三十六計之一，基本上是一計累敵，一計攻敵，數計並用，以使敵自累從而失敗，就像是指將數個計略，類似環與環一個接一個的相連起來施行一樣。假如連環計中其中一計不成功
 - [祁充格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-163a8d2de5.html) — 祁充格（？—1651年），清初大臣，烏蘇氏，滿洲鑲白旗人。起初隶属满洲正白旗，后改隶镶白旗。
@@ -7054,17 +7247,6 @@
 - [达海](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45f01449db.html) — 达海（滿語：ᡩᠠᡥᠠᡳ，羅馬化：Dahai；1595年—1632年），觉尔察氏，满洲正蓝旗人，通晓蒙、汉语，清太宗皇太极赐号“巴克什”。他在噶盖和额尔德尼创制满文的基础上使之最终完
 - [乱世妖后](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c843db925.html) — 《乱世·妖后》是一部以西晋时期为历史背景的古装电视剧，主要描写了皇后贾南风一生的故事。该剧于1996年12月30日在河南焦作影视城开机拍摄，1998年正式发行，总投资约550万元，
 - [毛宗崗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ebea48dae4.html) — 毛宗崗（gāng）（1632年或1633年—1709年），榜名宗岡，又作宗淵，字序始，號孑庵、孑叟、天谷老人，南直隸蘇州府長洲縣（今江蘇蘇州）人。推測出生於明代崇禎五年（1632年
-
-### 矽酸鹽礦物（9 条）
-- [石榴石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae63e59b7c.html) — 石榴石（英語：Garnet）為島狀矽酸鹽礦物中的一個礦物族，早在青銅時代已經使用為寶石及研磨料。常見的石榴石為紅色，目前發現的系種類顏色廣闊，足以涵蓋全顏色光譜，晶型則常見菱形正十
-- [堇青石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74adf2a0cf.html) — 堇青石（英語：礦物學稱Cordierite；寶石學稱Iolite；舊稱Dichroite），是一種矽酸鹽礦物。其化學式為 (Mg,Fe)2Al4Si5O18，其中富镁的堇青石和富铁
-- [天河石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c332b97ad.html) — 天河石（Amazonyte），又名亞馬遜石，是寶石中長石類礦物的一種，是一種微斜長石變種、偉晶岩礦物。往往集中於晶體週邊或成細脈體，具格子雙晶，解理發育。飾品中可出現綠、白色格子狀
-- [矽酸鹽鈣鈦礦結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eafbf9dfd2.html) — 矽酸鹽鈣鈦礦結構（Silicate perovskite；(Mg,Fe)SiO3，亦作矽酸鹽鈣鈦礦相）是一種矽酸鹽的鈣鈦礦結構，當中含鎂的被稱為
-- [阳起石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6336fcc22a.html) — 阳起石（英語：Actinolite）為雙鏈矽酸鹽礦物角閃石族的礦物，當透闪石中的镁离子被二价铁离子置换超過2%以上就會成為阳起石，隨著铁含量越高颜色就越偏向深绿色及黑色。石棉状的阳
-- [臺灣玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-99bbbc3678.html) — 臺灣玉（英語︰Taiwan Jade），又稱豐田玉、臺灣閃玉、臺灣碧玉或臺灣軟玉，是一種閃玉，色澤呈淺綠至深綠，產於花蓮縣的荖腦山地區。最早於1956年被廖學誠鑑定出來，1965年
-- [葡萄石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53f572e1d7.html) — 葡萄石（英語：Prehnite），又称“绿碧榴”、“绿碧柳”、“绿粒石”、“好望角祖母绿”，是一种含水的钙铝硅酸盐矿物。莫氏硬度为6.0～6.5。密度为2.8-2.9g/cm³。與
-- [海绿石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf856e4858.html) — 海绿石（英語：Glauconite），是含水的钾、铁、铝硅酸盐矿物。在矿物学上属于云母族矿物，从晶体结构上来说属于白云母亚族。化学式为（K,Na)(Al,Fe3+,Mg)2[(Al
-- [叶蜡石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e57f2b09bf.html) — 叶蜡石（英語：Pyrophyllite），是种重要的非金属矿物原料。工业用途广泛，如耐火材料、陶瓷、电瓷、坩埚、玻璃纤维、橡胶、造纸、颜料、製药、製糖、化妆品、塑料制品的辅助材料。
 
 ### 變質岩（9 条）
 - [变质岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a5b21869e.html) — 變質岩（英語：Metamorphic rock）是由變質礦物所組成的岩石，具有變質葉理。原岩受到熱（溫度高於150〜200℃）和壓力（1000巴）與長時間的作用，其內部的物理和化學
@@ -7164,6 +7346,17 @@
 - [竹柏屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a98db8ad40.html) — 竹柏屬（學名：Nageia）是羅漢松科的一個屬，竹柏屬包括喬木和灌木合共6種。此屬物種為常綠樹種，花雌雄異株，葉無明顯中脈，具多數平行細脈。竹柏屬分佈在亞洲，中國廣東、廣西、雲南、
 - [單羽蘇鐵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-208a5d7df4.html) — 單羽蘇鐵（學名：Cycas simplicipinna），是蘇鐵科蘇鐵屬的一種植物
 - [異儲型種子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5bef209562.html) — 異儲型種子（recalcitrant seeds），又稱頑拗型種子，是指那些在異地保育（ex situ conservation）過程中，無法在乾燥與冷凍條件下存活的種子。 大體而
+
+### 有机镁化合物（9 条）
+- [甲基碘化镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70626e8e8b.html) — 甲基碘化镁是一种有机镁化合物，化学式为CH3MgI，它可由碘甲烷和镁屑在醚溶剂中反应得到，它在溶液中以二聚体的形式（施伦克平衡）存在。
+- [烯丙基溴化镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-810165732a.html) — 烯丙基溴化镁（英語：Allylmagnesium bromide）是一种格氏试剂，可用于引入烯丙基。它通常以乙醚溶液的形式销售。如果一定要自行制备，它可由金属镁与1-溴丙烯在无水溶
+- [有机镁化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2753a06dc1.html) — 有机镁化学是研究含有镁-碳键的化学分支。有机镁化合物中，镁都以正二价的形式出现。
+- [二甲基镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5bbabe5ffb.html) — 二甲基镁是一种有机镁化合物，化学式为(CH3)2Mg，为白色易自燃的固体。
+- [乙基溴化镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-221a0201d5.html) — 乙基溴化镁是一种格氏试剂，化学式为C2H5MgBr，该分子中乙基和镁以共价键相连，而溴以离子存在，因此化学式也可写成C2H5Mg+·Br−。它广泛用于实验室的有机物合成之中。
+- [二苯基镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9404ba8c6.html) — 二苯基镁是一种金属有机化合物，化学式为Mg(C6H5)2，它在标准状况下是无色固体。它可由镁和二苯基汞反应得到。
+- [异丙基氯化镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-753cae67b0.html) — 异丙基氯化镁是一种有机镁化合物，化学式为(CH3)2HCMgCl，是2-氯丙烷的格氏试剂。它的市售品一般为四氢呋喃溶液。它可用于金属取代反应或引入异丙基。其反应的一个示例是制备3,
+- [(9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-083774c554.html) — (9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁是一种有机镁化合物，化学式为C26H34MgO3。它可通过加热镁与蒽的四氢呋喃溶液得到。它是橙色固体，溶于四氢呋喃后得到黄色溶
+- [甲基氯化镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5318881724.html) — 甲基氯化镁（英語：Methylmagnesium chloride）是化學式為CH3MgCl的有機金屬化合物，是高度可燃及對濕氣敏感的化合物，也是最簡單的格氏试剂，可由化學材料行購
 
 ### 非親核鹼（9 条）
 - [1,8-二氮杂二环［5.4.0］十一碳-7-烯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd9529653b.html) — 1,8-二氮杂二环[5.4.0]十一碳-7-烯（DBU）化学式为C9H16N2，是一个有位阻的脒类，具碱性。它在有机合成中用作催化剂、配体及非亲核性碱。
@@ -7358,16 +7551,6 @@
 - [词汇学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0051dfa4ac.html) — 词汇学（英語：lexicology），或稱語彙學，是以语言的词汇为研究对象，研究词汇的起源和发展、词的构造、构成及规范，词汇学分为：
 - [语言声学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7252510bf.html) — 聲學語音學（英語：Acoustic phonetics），又稱語音聲學或語言聲學。是處理語音的聲學方面的語音學的子領域。聲學語音學研究諸如波形的均方振幅，其持續時間，其基頻或其頻譜
 - [司法语言学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3bb3bd317.html) — 司法语言学（英文：Forensic linguistics，legal linguistics，或language and the law）是在法律、语言、犯罪调查、庭审以及司法程
-
-### 有机镁化合物（8 条）
-- [甲基碘化镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70626e8e8b.html) — 甲基碘化镁是一种有机镁化合物，化学式为CH3MgI，它可由碘甲烷和镁屑在醚溶剂中反应得到，它在溶液中以二聚体的形式（施伦克平衡）存在。
-- [烯丙基溴化镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-810165732a.html) — 烯丙基溴化镁（英語：Allylmagnesium bromide）是一种格氏试剂，可用于引入烯丙基。它通常以乙醚溶液的形式销售。如果一定要自行制备，它可由金属镁与1-溴丙烯在无水溶
-- [有机镁化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2753a06dc1.html) — 有机镁化学是研究含有镁-碳键的化学分支。有机镁化合物中，镁都以正二价的形式出现。
-- [二甲基镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5bbabe5ffb.html) — 二甲基镁是一种有机镁化合物，化学式为(CH3)2Mg，为白色易自燃的固体。
-- [乙基溴化镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-221a0201d5.html) — 乙基溴化镁是一种格氏试剂，化学式为C2H5MgBr，该分子中乙基和镁以共价键相连，而溴以离子存在，因此化学式也可写成C2H5Mg+·Br−。它广泛用于实验室的有机物合成之中。
-- [二苯基镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9404ba8c6.html) — 二苯基镁是一种金属有机化合物，化学式为Mg(C6H5)2，它在标准状况下是无色固体。它可由镁和二苯基汞反应得到。
-- [异丙基氯化镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-753cae67b0.html) — 异丙基氯化镁是一种有机镁化合物，化学式为(CH3)2HCMgCl，是2-氯丙烷的格氏试剂。它的市售品一般为四氢呋喃溶液。它可用于金属取代反应或引入异丙基。其反应的一个示例是制备3,
-- [(9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-083774c554.html) — (9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁是一种有机镁化合物，化学式为C26H34MgO3。它可通过加热镁与蒽的四氢呋喃溶液得到。它是橙色固体，溶于四氢呋喃后得到黄色溶
 
 ### 占星術史（8 条）
 - [古典元素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5556c63f6e.html) — 古典元素（英語：Classical elements），在古典哲學中，是一種構成世界上所有物質的最基本實體。在歷史上，許多不同的民族，都曾經建構出屬於他們自己的元素思想，最著名的代
@@ -8345,6 +8528,12 @@
 - [對偶多面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45c10f4eb8.html) — 在幾何學，對偶多面體指的是兩種多面體間的一種關聯。若一個多面體的頂點能對應到另一個多面體的面，且每個與兩頂點相連的邊能對應到與兩面相鄰的邊，則這兩個多面體互為對偶多面體。任何多面體
 - [对偶 (数学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e02b83a621.html) — 在数学领域中，对偶一般来说是以一对一的方式，常常（但并不总是）通过某个对合算子，把一种概念、公理或数学结构转化为另一种概念、公理或数学结构：如果A的对偶是B，那么B的对偶是A。由于
 
+### 硼酸盐矿物（4 条）
+- [硼鋁石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e849b85a3.html) — 硼鋁石（Jeremejevite）是一種鋁和硼的氟化物聚合礦物，屬硼酸鹽礦物，非常極度罕見，化學代號Al6B5O15(F,OH)3。
+- [氯羟硼钙石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d21207ea3.html) — 氯羥硼钙石（英語：Hilgardite）
+- [硼酸鹽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1fbd6e1809.html) — 硼酸鹽是一類含硼的化合物。當中的硼可以與三個氧原子鍵合成B(OR)3，也可以與四個氧原子鍵合成B(OR)−4陰離子。
+- [白硼镁锰矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54715a8ddf.html) — 白硼镁锰矿（英語：Sussexite）
+
 ### 工程制图（4 条）
 - [技术制图](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e623cf6ca1.html) — 工程製圖（英語：technical drawing、draughting或drafting，通称工程制图）是创建标准化工程图纸（technical drawing(s)，也称技术图
 - [代針筆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-523a7823b0.html) — 代針筆是工程製圖及漫畫用工具，類似簽字筆，但是有些可以防水，顏色也比較黑。
@@ -8585,6 +8774,12 @@
 - [逆向获益法则](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad1555ba2d.html) — 逆向獲益法則（英語：Inverse Benefit Law）是由美國醫學倫理學者 Howard Brody 與公共衛生學者 Donald W. Light 於 2011 年提出的一
 - [生理药代动力学建模](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98c885895b.html) — 基于生理学的药代动力学 (PBPK) 建模是一种数学建模技术，用于预测合成或天然化学物质在人类和其他动物物种中的吸收 (Absorption)、分布 (Distribution)、
 
+### 標本（4 条）
+- [忠犬八公](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d6fc6537b0.html) — 忠犬八公（日語：忠犬ハチ公，1923年11月10日－1935年3月8日）是一隻日本秋田犬，它以其對主人上野英三郎教授的忠誠而聞名於世。
+- [模式标本](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1bd2b9c585.html) — 模式标本是生物分类学中用于确定和固定某一物种或种下单元学名的凭证材料。它作为物种名称所永久依附的实体，指明了该学名所代表的核心特征，因此在分类与命名中具有基础性地位。
+- [透明骨骼標本](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2bb4f64dc.html) — 透明骨骼標本(Diaphonization)Diaphonization （页面存档备份，存于互联网档案馆）是使用各種染色方法製備的標本，以觀察生物體的骨架。通常使用亞里西安藍（A
+- [洋洋 (抹香鲸)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-745f649ba4.html) — 洋洋（？—2016年2月14日）是中華人民共和國一頭已經製作成標本的抹香鯨，长度為14.88米，重為40吨。它是世界最大的生物塑化标本和第一只被塑化的抹香鲸标本。
+
 ### 先秦（3 条）
 - [负黍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-beb738652e.html) — 负黍，中國先秦地名，故城在今河南登封市西南。
 - [日名](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6236a83651.html) — 日名是中国先秦时期君主以及贵族和平民曾采用过的一种命名方式，以“天干”作为结尾，在死后则成为他们的庙号。日名制盛行于夏商两代和西周前期，西周中期礼制改革以后逐渐被“谥号”所取代，但
@@ -8694,11 +8889,6 @@
 - [度規函數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5bd26f2a88.html) — 度規函數是數學凸分析的一個重要函數。設E為ℝ或ℂ上的向量空間，有需要時可以假設為拓撲向量空間。設C為在E內的凸集，且包含原點。那麼C的度規函數p是從E到ℝ∪{+∞}的函數，定義為
 - [债券凸性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2260d3993.html) — 债券凸性（英語：bond convexity）在金融学中是指债券价格与利率间非线性关系的一种量度，表示为债券价格对利率的二阶导数，即价格－利率曲线的弯曲程度。与其相关的一个概念为债
 - [凸多面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-352d5e5424.html) — 在幾何學中，凸多面體是指所有邊上的二面角（兩個面所形成的角）都不大於180°（平角）且不存在自相交的多面體。為了滿足這個條件，其所有面必須是凸多邊形（所有頂點內角均不大於 180°
-
-### 硼酸盐矿物（3 条）
-- [硼鋁石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e849b85a3.html) — 硼鋁石（Jeremejevite）是一種鋁和硼的氟化物聚合礦物，屬硼酸鹽礦物，非常極度罕見，化學代號Al6B5O15(F,OH)3。
-- [氯羟硼钙石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d21207ea3.html) — 氯羥硼钙石（英語：Hilgardite）
-- [硼酸鹽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1fbd6e1809.html) — 硼酸鹽是一類含硼的化合物。當中的硼可以與三個氧原子鍵合成B(OR)3，也可以與四個氧原子鍵合成B(OR)−4陰離子。
 
 ### 頭盔（3 条）
 - [安全帽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-857f0be93b.html) — 安全帽（Hard hat）是專門在工廠或是工地使用的頭盔，目的是保護頭部，不會受到物體落下、和物體碰撞、碎片碰撞或是電擊的傷害。安全帽內有結構分散安全帽的重量，也分散物體碰撞時的衝
@@ -8912,10 +9102,6 @@
 ### 空间（2 条）
 - [忒伊亚 (行星)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e521c927df.html) — 忒伊亚（英語：Theia，/θiːə/）是天文学上假設早期太阳系曾存在於地球轨道上的一颗遠古矮行星，估测位於太阳—地球系统的L4或L5拉格朗日点，其直徑約6000公里——差不多跟火
 - [亞空間](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9648c1bda.html) — 亚空间（英文：Sub-space）即次空間、超空間、子空間，是科幻小說及物理學用語，是存在的非正物质空间也就是反物质空间中间的一层阻隔界，從愛因斯坦的相对论得出现有世界存在属正（反
-
-### 紙幣上的人物（2 条）
-- [欧内斯特·卢瑟福](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb3bbedf96.html) — 歐内斯特·拉塞福，第一代尼爾森的拉塞福男爵，OM，FRS（英語：Ernest Rutherford, 1st Baron Rutherford of Nelson，1871年8月3
-- [凯特·谢泼德](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a66b6bc169.html) — 凯瑟琳·威尔逊·谢泼德（英語：Katherine Wilson Sheppard，1848年3月10日—1934年7月13日），原名凯瑟琳·威尔逊·马尔科姆（Catherine W
 
 ### 遗传病（2 条）
 - [基因疾患](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4614725d04.html) — 基因疾患（genetic disorder）是由基因组中的一个或多个异常引起的健康问题，其可能由单一基因（单基因，monogenic）或多重基因（多基因，polygenic）突变或
@@ -9186,6 +9372,12 @@
 
 ### 隋朝军事（1 条）
 - [驍果](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df2b2bb810.html) — 驍果，是隋朝隋文帝成立的御林軍，驍衛軍與果毅軍的合稱。驍果軍隸屬朝廷的左右備身府，有著宿衛與出征兩項重要功能。人數在高峰期時曾達到逾十萬人。驍果兩軍在歷史上的影響力見於與隋末兵變將
+
+### 生物（1 条）
+- [拮抗微生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc1f92f66f.html) — 拮抗微生物（英語：Antagonistic microorganism）是指一種能夠導致其他生物（如細菌或昆蟲）生長受阻甚至死亡的微生物。
+
+### 天文组织和机构（1 条）
+- [格鲁伯宇宙学奖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f456e705be.html) — 格鲁伯宇宙学奖（英語：Gruber Prize in Cosmology）设立于2000年，是由位于康涅狄格州纽黑文耶鲁大学的非营利组织格鲁伯基金会（Gruber Foundati
 
 
 ---

@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5e3132e881",
+  "title": "赤铁矿",
+  "short_answer": "赤铁矿（英語：Hematite）是一种常见的氧化铁化合物，分子式为Fe2O3，广泛存在于岩石和土壤中。赤铁矿晶体属于三方晶系，被称为Fe2O3的α多型体。它具有与刚玉（Al2O3）和钛铁矿（FeTiO3）相同的晶体结构。它在950 °C（1,740 °F）以上的温度下形成完全的固溶体。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「赤铁矿」",
+   "chapter": "氧化物礦物",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B5%A4%E9%93%81%E7%9F%BF"
+  },
+  "tags": [
+   "三方晶系矿物",
+   "含铁矿物",
+   "氧化物礦物",
+   "磁性矿物",
+   "赤铁矿族"
+  ],
+  "body": [
+   "赤铁矿（英語：Hematite）是一种常见的氧化铁化合物，分子式为Fe2O3，广泛存在于岩石和土壤中。赤铁矿晶体属于三方晶系，被称为Fe2O3的α多型体。它具有与刚玉（Al2O3）和钛铁矿（FeTiO3）相同的晶体结构。它在950 °C（1,740 °F）以上的温度下形成完全的固溶体。",
+   "== 画廊 ==",
+   "== 参考资料 ==",
+   "== 外部連結 ==",
+   "（英文）Martite - Mindat w/ location data （页面存档备份，存于互联网档案馆）",
+   "（英文）Iron rose - Mindat w/ locations （页面存档备份，存于互联网档案馆）"
+  ],
+  "faq": [
+   {
+    "q": "赤铁矿是什么？",
+    "a": "赤铁矿（英語：Hematite）是一种常见的氧化铁化合物，分子式为Fe2O3，广泛存在于岩石和土壤中。赤铁矿晶体属于三方晶系，被称为Fe2O3的α多型体。它具有与刚玉（Al2O3）和钛铁矿（FeTiO3）相同的晶体结构。它在950 °C（1,740 °F）以上的温度下形成完全的固溶体。（本条依据中文维基百科「赤铁矿」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "赤铁矿有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 画廊 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B5%A4%E9%93%81%E7%9F%BF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e3132e881.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5e3132e881.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B5%A4%E9%93%81%E7%9F%BF"
+ }
+}

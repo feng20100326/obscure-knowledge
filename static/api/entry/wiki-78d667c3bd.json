@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-78d667c3bd",
+  "title": "恒温性",
+  "short_answer": "恒温性（homeothermy，homothermy，homoiothermy）是一种体温调节机制，能使生物体内温度保持稳定，不受外界环境影响。这种体内温度通常高于周围环境温度，但并非一定。恒温性是温血动物物种（warm-blooded animal species）的三种体温调节方式之一。恒温性的对立面是变温性。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「恒温性」",
+   "chapter": "動物生理學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%81%92%E6%B8%A9%E6%80%A7"
+  },
+  "tags": [
+   "人体稳态",
+   "体温调节",
+   "動物生理學"
+  ],
+  "body": [
+   "恒温性（homeothermy，homothermy，homoiothermy）是一种体温调节机制，能使生物体内温度保持稳定，不受外界环境影响。这种体内温度通常高于周围环境温度，但并非一定。恒温性是温血动物物种（warm-blooded animal species）的三种体温调节方式之一。恒温性的对立面是变温性。",
+   "恆溫動物（homeotherms）俗稱溫體動物，在动物学指的是那些能够调节自身体温的动物，其活动性并不像变温动物那样依赖外界温度，與內溫動物（endotherms）不同。",
+   "在鳥和哺乳動物会通过新陳代謝产生穩定的體温，已經滅絕的恐龍也可能是恆溫動物。这体现在基础代谢率。恒温动物的基础代谢率远高于变温动物。",
+   "身体的体温调节系统保证体温的恒定，并且能在外界环境升高的状态下排出热量。这通常通过液体的蒸发实现，如人类的汗和狗的喘息，还有猫的舔舐。",
+   "另有恒温植物，如臭菘（Symplocarpus foetidus），它可以在外界低于0摄氏度的环境下保持20摄氏度的体温，热量是通过花枝的线粒体产生的。（参看连接臭菘冷暖自知 植物也有体温）",
+   "== 人類體溫的恆定 =="
+  ],
+  "faq": [
+   {
+    "q": "恒温性是什么？",
+    "a": "恒温性（homeothermy，homothermy，homoiothermy）是一种体温调节机制，能使生物体内温度保持稳定，不受外界环境影响。这种体内温度通常高于周围环境温度，但并非一定。恒温性是温血动物物种（warm-blooded animal species）的三种体温调节方式之一。恒温性的对立面是变温性。（本条依据中文维基百科「恒温性」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "恒温性有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：恆溫動物（homeotherms）俗稱溫體動物，在动物学指的是那些能够调节自身体温的动物，其活动性并不像变温动物那样依赖外界温度，與內溫動物（endotherms）不同。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%81%92%E6%B8%A9%E6%80%A7"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-78d667c3bd.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-78d667c3bd.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%81%92%E6%B8%A9%E6%80%A7"
+ }
+}

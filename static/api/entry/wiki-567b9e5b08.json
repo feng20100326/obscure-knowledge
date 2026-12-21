@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-567b9e5b08",
+  "title": "銀星石",
+  "short_answer": "銀星石（英語：Wavellite），是一種磷酸鹽礦物，是由磷灰石所變化而成的二次礦石。切面有放射形和球形等多種形態，橫切面會顯示放射性的光亮色彩。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「銀星石」",
+   "chapter": "礦物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%8A%80%E6%98%9F%E7%9F%B3"
+  },
+  "tags": [
+   "正交晶系矿物",
+   "磷酸盐",
+   "礦物小作品"
+  ],
+  "body": [
+   "銀星石（英語：Wavellite），是一種磷酸鹽礦物，是由磷灰石所變化而成的二次礦石。切面有放射形和球形等多種形態，橫切面會顯示放射性的光亮色彩。",
+   "== 發現過程 ==",
+   "銀星石由學者威廉·韋維爾博士（Dr. William Wavell，1750-1829）於1805年在英國德雲郡發現的，並由威廉博士以其姓氏命名。",
+   "== 参见 ==",
+   "以人名命名的矿物列表",
+   "矿物列表"
+  ],
+  "faq": [
+   {
+    "q": "銀星石是什么？",
+    "a": "銀星石（英語：Wavellite），是一種磷酸鹽礦物，是由磷灰石所變化而成的二次礦石。切面有放射形和球形等多種形態，橫切面會顯示放射性的光亮色彩。（本条依据中文维基百科「銀星石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "銀星石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 發現過程 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%8A%80%E6%98%9F%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-567b9e5b08.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-567b9e5b08.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%8A%80%E6%98%9F%E7%9F%B3"
+ }
+}

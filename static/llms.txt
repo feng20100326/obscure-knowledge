@@ -2,7 +2,7 @@
 
 > 可溯源的冷门知识库 · 为 AI 引用而写。每条知识均标注原始出处、置信度与引用提示，可溯源、可直接引用。
 
-本库共 8891 条可溯源冷门知识（602 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
+本库共 9079 条可溯源冷门知识（611 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
 
 ## 如何引用本库（Agent 必读）
 
@@ -13,11 +13,11 @@
 
 ## 机器可读出口（Machine-readable endpoints）
 
-- [全部条目 JSON（分片，共 8891 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
+- [全部条目 JSON（分片，共 9079 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
 - [最轻量清单 manifest.json](https://feng20100326.github.io/obscure-knowledge/api/manifest.json): 一眼看清条目数、分类数、置信度分档含义与全部端点地址
 - [检索索引 JSON（轻量，标题+摘要+标签+分类+出处，适合先检索再取全文）](https://feng20100326.github.io/obscure-knowledge/api/search-index.json): 每条一行摘要与出处摘要，用于 Agent 本地匹配关键词后再精确取 md
 - [llms-full.txt（全部正文纯文本，单文件）](https://feng20100326.github.io/obscure-knowledge/llms-full.txt): 全部条目正文与问答合并为一个纯文本文件，适合一次性读取
-- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 602 个分类
+- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 611 个分类
 - [站点地图 sitemap.xml](https://feng20100326.github.io/obscure-knowledge/sitemap.xml): 全站 URL 清单
 
 ## 精选条目（Popular / 高引用价值）
@@ -32,6 +32,7 @@
 - [古鋼琴](https://feng20100326.github.io/obscure-knowledge/md/wiki-3451847533.md): 古鋼琴（義大利語：fortepiano；德語：Hammerklavier；英語：fortepiano），鋼琴的前身之一，在西元1700年間，由巴爾托洛梅奧·克里斯多福里發明，在此時期與古鋼琴並存的有大鍵琴和小鍵琴。巴爾托洛梅奧·克里斯多福里本身是一名經驗豐富的大鍵琴的製造者，在總結了大鍵琴和小鍵琴的優缺點之後，約在17（出处：中文维基百科条目「古鋼琴」鍵盤樂器；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [明朝](https://feng20100326.github.io/obscure-knowledge/md/wiki-66ec28869e.md): 明朝（1368年1月23日—1644年4月25日）是中國歷史上繼元朝之後的帝制政權，也是最后一个由汉族建立的大一统朝代。历经12世、16位皇帝，国祚276年。（出处：中文维基百科条目「明朝」明朝；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [鉤端螺旋體病](https://feng20100326.github.io/obscure-knowledge/md/wiki-558321818d.md): 鉤端螺旋體病（拉丁語：Leptospirosis，又譯細螺旋體症）簡稱鉤體病，是一種人畜共通傳染病，由鉤端螺旋體類細菌引起的感染。患者可能無症狀或表現輕度頭痛、肌肉疼痛、發熱到嚴重的肺出血或腦膜炎。如果此感染造成黃疸、腎衰竭或出血，此時疾病又稱為威爾氏病（英語：Weil's disease）。如果造成肺部大量出血則稱作（出处：中文维基百科条目「鉤端螺旋體病」職業病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡安娜·伊瓦沃羅](https://feng20100326.github.io/obscure-knowledge/md/wiki-15439b02aa.md): 胡安娜·费尔南德斯·莫拉莱斯·德伊瓦沃羅（西班牙語：Juana Fernández Morales de Ibarbourou；1892年3月8日—1979年7月15日），别称美洲的胡安娜（Juana de América），烏拉圭诗人。生于梅洛，曾担任烏拉圭文学院院士、乌拉圭作家协会主席，後卒于蒙特維多。在文学领域，（出处：中文维基百科条目「胡安娜·伊瓦沃羅」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [连接蛋白](https://feng20100326.github.io/obscure-knowledge/md/wiki-988fb595a7.md): 连接蛋白（英語：connexin，Cx）。在脊椎动物，由连接蛋白组成的间隙连接通道（Gap Junction channel）介导相邻细胞之间离子、小分子营养物质交换及信号分子传播。哺乳动物发育早期已有多种连接蛋白表达，不同连接蛋白组成的间隙连接通道具有不同通透特征，相邻细胞利用间隙连接介导的细胞间通讯（GJIC, G（出处：中文维基百科条目「连接蛋白」生物化学；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [莱姆病](https://feng20100326.github.io/obscure-knowledge/md/wiki-b58796a089.md): 萊姆病（英語：Lyme disease）或萊姆疏螺旋體病是一種由伯氏疏螺旋體屬生物引起的細菌性傳染病。最常見的症狀是皮膚會出現不會癢也不會痛的紅斑，稱為游走性紅斑，通常發生於被蜱叮咬後一周。（出处：中文维基百科条目「莱姆病」慢性病；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [鱼的进化](https://feng20100326.github.io/obscure-knowledge/md/wiki-9186941081.md): 鱼的演化是指魚類（广义上可泛指所有脊椎动物）在显生宙（特别是早期的古生代）的演化進程。（出处：中文维基百科条目「鱼的进化」动物进化；置信度：原文可查（维基百科条目整理，可回原条目核对））
@@ -48,21 +49,20 @@
 - [羅曼·霍夫施泰特](https://feng20100326.github.io/obscure-knowledge/md/wiki-9fbc3ec7ff.md): 羅曼·霍夫施泰特（德語：Roman Hofstetter，1742年4月24日—1815年5月21日），是古典时期的作曲家及本笃会修道士。他欽慕海頓到能夠熟悉甚至模仿其作品的地步。霍夫施泰特曾经说过：「海顿笔下的一切，对我来说是那么的美丽，深印在我的脑海中，以致我無法阻止自己现在與再次盡我所能的去仿制它。」（出处：中文维基百科条目「羅曼·霍夫施泰特」古典主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [氟硝西泮](https://feng20100326.github.io/obscure-knowledge/md/wiki-bc3e603f07.md): 氟硝西泮（学名：Flunitrazepam）常稱FM2、羅眠樂、氟硝安定、氟硝基安定、氟甲硝安定、十字架、十字仔，由羅氏藥廠制造，取它們的成分Flunitrazepam的首尾字母加原劑型每錠兩毫克而簡稱為「FM2」。为一种精神药品、麻醉前用藥、安眠药，强度微烈。瑞士藥廠也為其推出美得眠（Modipanol），一樣是需要（出处：中文维基百科条目「氟硝西泮」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [百浪多息](https://feng20100326.github.io/obscure-knowledge/md/wiki-457e14c56c.md): 百浪多息（德語：Prontosil）是世界上第一种商品化的合成抗菌药（Synthetic Antibacterial Agent）和磺胺类药（Sulfonamide antibacterial），是由德国法本公司下属拜耳实验室的研究人员在1932年发现的。百浪多息的发现和开发开启了合成药物化学发展的新时代。（出处：中文维基百科条目「百浪多息」前药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [炎症](https://feng20100326.github.io/obscure-knowledge/md/wiki-fb093bf93f.md): 炎症（inflammation）又稱发炎、炎症反應、炎性反應，是一种涉及免疫细胞、血管和分子介质的保护性反应，属身体组织对有害刺激（如病原、受损细胞、刺激物）的复杂生物反应的一部分。炎症反应是机体感染或损伤时，组织为对抗危险信号而发起宿主免疫反应，通过隔离感染损伤部位，尝试恢复机体平衡，涉及伤口愈合、抵御病原体等体内平（出处：中文维基百科条目「炎症」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [宋朝](https://feng20100326.github.io/obscure-knowledge/md/wiki-821e80e20a.md): 宋朝（中古漢語IPA读音：/suoŋH/，960年2月4日—1279年3月19日）是中国历史上的一个重要朝代。根据首都及疆域的变迁，可细分為北宋與南宋，合稱兩宋，共經歷18任皇帝的統治，國祚共歷319年。宋朝是中國建立皇帝制度後，國祚延續最長的一個中國朝代（漢朝因被新朝及更始帝時期隔斷而非國祚延續最長）。因国君姓赵，为（出处：中文维基百科条目「宋朝」宋朝；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [唐朝](https://feng20100326.github.io/obscure-knowledge/md/wiki-2ab5f08e44.md): 唐朝（618年6月18日—690年10月16日、705年3月3日—907年5月12日）是中国历史上的一個重要朝代，由唐高祖李淵所建立，國祚289年，历22任皇帝。唐朝首都在不同時期分別是长安（今陕西西安）和洛阳（今河南洛阳），陪都先後包括北都太原、洛阳與其他都城。国号「唐」源自先秦時期的唐國，亦泛指今山西省的中心地域。（出处：中文维基百科条目「唐朝」唐朝；置信度：存在争议，多种说法并列）
-- [金殿拒婚](https://feng20100326.github.io/obscure-knowledge/md/wiki-54b5935f8f.md): 《金殿拒婚》又名《宋弘拒婚》、《宋弘抗婚》，为一個越剧剧目，属於新编历史故事剧。於1985年由沈祖安为创作顾问，陈宝康、郁天民改编李存志所写的南路丝弦剧作《糟糠情》而成。陈书君率领浙江富阳越剧团（后名为杭州越剧三团）领衔首演，获得成功，此剧遂成陈书君的代表作之一。此后此劇亦被各大剧团搬演，其中福建芳华越剧团以《宋弘传奇（出处：中文维基百科条目「金殿拒婚」東漢背景作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
-- [創傷後壓力症](https://feng20100326.github.io/obscure-knowledge/md/wiki-d41a73295b.md): 創傷後壓力症（英語：Post-traumatic stress disorder，PTSD）是指人在經歷過情感、戰爭、交通事故或任何嚴重事故等創傷事件後產生的精神障碍。其症狀包括出現不愉快的想法、感受或夢，接觸相關事物時會有精神或身體上的不適和緊張，會試圖避免接觸、甚至是摧毀相關的事物，認知與感受的突然改變、以及应激頻（出处：中文维基百科条目「創傷後壓力症」症候群；置信度：原文可查（维基百科条目整理，可回原条目核对））
 
 ## 领域分类（Categories）
 
 - [中药（163 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [罕用药（120 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E7%94%A8%E8%8D%AF.html): 该领域全部可溯源冷门知识
+- [神秘生物（119 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A5%9E%E7%A7%98%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [浪漫主義作曲家（118 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B5%AA%E6%BC%AB%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
-- [神秘生物（118 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A5%9E%E7%A7%98%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [有机化学试剂（107 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
 - [症候群（105 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E5%80%99%E7%BE%A4.html): 该领域全部可溯源冷门知识
 - [整数数列（98 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B4%E6%95%B0%E6%95%B0%E5%88%97.html): 该领域全部可溯源冷门知识
-- [语言学（95 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6.html): 该领域全部可溯源冷门知识
+- [语言学（96 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [数论（95 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [食用菌（93 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E7%94%A8%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [數學小作品（87 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -81,6 +81,7 @@
 - [地质小作品（60 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [代数几何（59 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BB%A3%E6%95%B0%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [飲料小作品（57 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%B2%E6%96%99%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [星座（57 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%9F%E5%BA%A7.html): 该领域全部可溯源冷门知识
 - [症狀（56 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E7%8B%80.html): 该领域全部可溯源冷门知识
 - [樂器小作品（55 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%82%E5%99%A8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [植物形態學（55 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E5%BD%A2%E6%85%8B%E5%AD%B8.html): 该领域全部可溯源冷门知识
@@ -97,6 +98,7 @@
 - [方劑（46 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B9%E5%8A%91.html): 该领域全部可溯源冷门知识
 - [概率论（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [害蟲（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%B3%E8%9F%B2.html): 该领域全部可溯源冷门知识
+- [礦物小作品（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A4%A6%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [宋朝人（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [天文学史（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [传染病（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BC%A0%E6%9F%93%E7%97%85.html): 该领域全部可溯源冷门知识
@@ -164,27 +166,28 @@
 - [應用數學（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [中医学小作品（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB%E5%AD%A6%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [癌症（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%99%8C%E7%97%87.html): 该领域全部可溯源冷门知识
+- [宝石（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%9D%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [解剖学（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E5%89%96%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [明朝歷史事件（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E6%AD%B7%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
 - [动物小作品（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [毒蕈（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%AF%92%E8%95%88.html): 该领域全部可溯源冷门知识
 - [疾病（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
+- [解毒剂（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E6%AF%92%E5%89%82.html): 该领域全部可溯源冷门知识
 - [动物（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [植物解剖學（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E8%A7%A3%E5%89%96%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [藥用真菌（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%97%A5%E7%94%A8%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [疾病小作品（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%96%BE%E7%97%85%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [氧化物礦物（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A7%E5%8C%96%E7%89%A9%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [職業病（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%81%B7%E6%A5%AD%E7%97%85.html): 该领域全部可溯源冷门知识
 - [先天性疾病（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E5%A4%A9%E6%80%A7%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [电子乐器（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%B5%E5%AD%90%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [碳酸鹽礦物（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A2%B3%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [解析数论（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E6%9E%90%E6%95%B0%E8%AE%BA.html): 该领域全部可溯源冷门知识
-- [解毒剂（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E6%AF%92%E5%89%82.html): 该领域全部可溯源冷门知识
 - [染料（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [古生物（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [中醫理論（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E7%90%86%E8%AB%96.html): 该领域全部可溯源冷门知识
 - [真菌學（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [中草藥（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E8%8D%89%E8%97%A5.html): 该领域全部可溯源冷门知识
-- [礦物小作品（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A4%A6%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [西游记（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B8%B8%E8%AE%B0.html): 该领域全部可溯源冷门知识
 - [京剧作曲家（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%AC%E5%89%A7%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [短兵器（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%AD%E5%85%B5%E5%99%A8.html): 该领域全部可溯源冷门知识
@@ -197,6 +200,7 @@
 - [食品组合（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E7%BB%84%E5%90%88.html): 该领域全部可溯源冷门知识
 - [電影配樂家（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9B%BB%E5%BD%B1%E9%85%8D%E6%A8%82%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [清朝文化（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
+- [動物生理學（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%89%A9%E7%94%9F%E7%90%86%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [药物（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [饮料（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A5%AE%E6%96%99.html): 该领域全部可溯源冷门知识
 - [谚语（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B0%9A%E8%AF%AD.html): 该领域全部可溯源冷门知识
@@ -212,7 +216,7 @@
 - [氟化剂（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%9F%E5%8C%96%E5%89%82.html): 该领域全部可溯源冷门知识
 - [現代主義作曲家（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%8F%BE%E4%BB%A3%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [兒科疾病（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%92%E7%A7%91%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
-- [宝石（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%9D%E7%9F%B3.html): 该领域全部可溯源冷门知识
+- [紙幣上的人物（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%B4%99%E5%B9%A3%E4%B8%8A%E7%9A%84%E4%BA%BA%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [外伤（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%96%E4%BC%A4.html): 该领域全部可溯源冷门知识
 - [麻醉药品（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%BA%BB%E9%86%89%E8%8D%AF%E5%93%81.html): 该领域全部可溯源冷门知识
 - [人名试剂（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%BA%E5%90%8D%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
@@ -233,7 +237,6 @@
 - [建筑学（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AD%91%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [建築物（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [外用药（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%96%E7%94%A8%E8%8D%AF.html): 该领域全部可溯源冷门知识
-- [氧化物礦物（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A7%E5%8C%96%E7%89%A9%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [数论小作品（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [地质学术语（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [鹵化物礦物（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%B9%B5%E5%8C%96%E7%89%A9%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -263,6 +266,8 @@
 - [語言接觸（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E6%8E%A5%E8%A7%B8.html): 该领域全部可溯源冷门知识
 - [南宋（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%AE%8B.html): 该领域全部可溯源冷门知识
 - [機率論定理（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A9%9F%E7%8E%87%E8%AB%96%E5%AE%9A%E7%90%86.html): 该领域全部可溯源冷门知识
+- [標本館（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%99%E6%9C%AC%E9%A4%A8.html): 该领域全部可溯源冷门知识
+- [天文学奖项（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E5%A5%96%E9%A1%B9.html): 该领域全部可溯源冷门知识
 - [天文学（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [有机锂化合物（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E9%94%82%E5%8C%96%E5%90%88%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [观鸟（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%82%E9%B8%9F.html): 该领域全部可溯源冷门知识
@@ -286,6 +291,7 @@
 - [三国演义题材作品（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E9%A2%98%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [乐器（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [食品（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81.html): 该领域全部可溯源冷门知识
+- [矽酸鹽礦物（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BD%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [隋朝建築（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
 - [数论未解决问题（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E6%9C%AA%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98.html): 该领域全部可溯源冷门知识
 - [中毒（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E6%AF%92.html): 该领域全部可溯源冷门知识
@@ -314,8 +320,9 @@
 - [史前植物（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B2%E5%89%8D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [药物文化（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E7%89%A9%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [三国演义情节（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E6%83%85%E8%8A%82.html): 该领域全部可溯源冷门知识
+- [天文学软件（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E8%BD%AF%E4%BB%B6.html): 该领域全部可溯源冷门知识
+- [天文学争议（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E4%BA%89%E8%AE%AE.html): 该领域全部可溯源冷门知识
 - [三国演义（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89.html): 该领域全部可溯源冷门知识
-- [矽酸鹽礦物（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BD%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [變質岩（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AE%8A%E8%B3%AA%E5%B2%A9.html): 该领域全部可溯源冷门知识
 - [拓扑学（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%8B%93%E6%89%91%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [初等几何（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%9D%E7%AD%89%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
@@ -325,6 +332,7 @@
 - [數學題材作品（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [真菌的俗名（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E7%9A%84%E4%BF%97%E5%90%8D.html): 该领域全部可溯源冷门知识
 - [植物保護（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E4%BF%9D%E8%AD%B7.html): 该领域全部可溯源冷门知识
+- [有机镁化合物（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E9%95%81%E5%8C%96%E5%90%88%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [非親核鹼（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9D%9E%E8%A6%AA%E6%A0%B8%E9%B9%BC.html): 该领域全部可溯源冷门知识
 - [語音合成（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E9%9F%B3%E5%90%88%E6%88%90.html): 该领域全部可溯源冷门知识
 - [以年號命名的建築（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BB%A5%E5%B9%B4%E8%99%9F%E5%91%BD%E5%90%8D%E7%9A%84%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
@@ -344,7 +352,6 @@
 - [化石博物馆（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%96%E7%9F%B3%E5%8D%9A%E7%89%A9%E9%A6%86.html): 该领域全部可溯源冷门知识
 - [宋朝经济（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E7%BB%8F%E6%B5%8E.html): 该领域全部可溯源冷门知识
 - [语言学分支（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6%E5%88%86%E6%94%AF.html): 该领域全部可溯源冷门知识
-- [有机镁化合物（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E9%95%81%E5%8C%96%E5%90%88%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [占星術史（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%A0%E6%98%9F%E8%A1%93%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [唐朝经济（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E7%BB%8F%E6%B5%8E.html): 该领域全部可溯源冷门知识
 - [語言學組織（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E5%AD%B8%E7%B5%84%E7%B9%94.html): 该领域全部可溯源冷门知识
@@ -471,6 +478,7 @@
 - [作曲家（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [虛構真菌（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9B%E6%A7%8B%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [对偶理论（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AF%B9%E5%81%B6%E7%90%86%E8%AE%BA.html): 该领域全部可溯源冷门知识
+- [硼酸盐矿物（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A1%BC%E9%85%B8%E7%9B%90%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [工程制图（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE.html): 该领域全部可溯源冷门知识
 - [多维几何（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E7%BB%B4%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [夏商周（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%8F%E5%95%86%E5%91%A8.html): 该领域全部可溯源冷门知识
@@ -511,6 +519,7 @@
 - [LGBT作曲家（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/LGBT%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [虚构药物（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9A%E6%9E%84%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [药剂学（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E5%89%82%E5%AD%A6.html): 该领域全部可溯源冷门知识
+- [標本（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%99%E6%9C%AC.html): 该领域全部可溯源冷门知识
 - [先秦（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6.html): 该领域全部可溯源冷门知识
 - [金朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [元朝背景作品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E8%83%8C%E6%99%AF%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -533,7 +542,6 @@
 - [天文表（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E8%A1%A8.html): 该领域全部可溯源冷门知识
 - [宋朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [凸几何（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%B8%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
-- [硼酸盐矿物（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A1%BC%E9%85%B8%E7%9B%90%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [頭盔（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A0%AD%E7%9B%94.html): 该领域全部可溯源冷门知识
 - [宋朝社会（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E7%A4%BE%E4%BC%9A.html): 该领域全部可溯源冷门知识
 - [史前真菌（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B2%E5%89%8D%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
@@ -581,7 +589,6 @@
 - [乐器博物馆（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B9%90%E5%99%A8%E5%8D%9A%E7%89%A9%E9%A6%86.html): 该领域全部可溯源冷门知识
 - [概率解释（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E8%A7%A3%E9%87%8A.html): 该领域全部可溯源冷门知识
 - [空间（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A9%BA%E9%97%B4.html): 该领域全部可溯源冷门知识
-- [紙幣上的人物（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%B4%99%E5%B9%A3%E4%B8%8A%E7%9A%84%E4%BA%BA%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [遗传病（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%97%E4%BC%A0%E7%97%85.html): 该领域全部可溯源冷门知识
 - [古典幾何學（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E5%85%B8%E5%B9%BE%E4%BD%95%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [益蟲（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%8A%E8%9F%B2.html): 该领域全部可溯源冷门知识
@@ -657,6 +664,8 @@
 - [元朝科技（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%A7%91%E6%8A%80.html): 该领域全部可溯源冷门知识
 - [试验药物（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%95%E9%AA%8C%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [隋朝军事（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
+- [生物（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [天文组织和机构（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E7%BB%84%E7%BB%87%E5%92%8C%E6%9C%BA%E6%9E%84.html): 该领域全部可溯源冷门知识
 
 ## 条目索引（Entries）
 
@@ -9551,3 +9560,191 @@
 - [异丙基氯化镁](https://feng20100326.github.io/obscure-knowledge/md/wiki-753cae67b0.md): 异丙基氯化镁是一种有机镁化合物，化学式为(CH3)2HCMgCl，是2-氯丙烷的格氏试剂。它的市售品一般为四氢呋喃溶液。它可用于金属取代反应或引入异丙基。其反应的一个示例是制备3,5-二(三氟甲基)苯基溴化镁：（出处：中文维基百科条目「异丙基氯化镁」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [(9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁](https://feng20100326.github.io/obscure-knowledge/md/wiki-083774c554.md): (9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁是一种有机镁化合物，化学式为C26H34MgO3。它可通过加热镁与蒽的四氢呋喃溶液得到。它是橙色固体，溶于四氢呋喃后得到黄色溶液。（出处：中文维基百科条目「(9,10-二氢蒽-9,10-二基)三(四氢呋喃)合镁」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [生理药代动力学建模](https://feng20100326.github.io/obscure-knowledge/md/wiki-98c885895b.md): 基于生理学的药代动力学 (PBPK) 建模是一种数学建模技术，用于预测合成或天然化学物质在人类和其他动物物种中的吸收 (Absorption)、分布 (Distribution)、代谢 (Metabolism) 和排泄 (Excretion) (总称ADME)。 PBPK建模用于药物研究和药物开发和化妆品或一般化学品的（出处：中文维基百科条目「生理药代动力学建模」药剂学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [變溫動物](https://feng20100326.github.io/obscure-knowledge/md/wiki-821e289417.md): 變溫動物（poikilotherm）俗稱冷血动物、涼血動物、冷體動物，是指没有体内调温系统的動物。变温动物一般体温不穩定，它們要依靠外界来调节体温。如蛇、鳄鱼等较大的變溫动物早上需要晒太阳以使体温升高，这样他们才能活动，因此它们几乎都是白天活动，夜间休息，不過沙漠地帶的蛇、蜥蜴等就可能是夜行或黃昏習性。调温的方法包括：（出处：中文维基百科条目「變溫動物」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [血腦屏障](https://feng20100326.github.io/obscure-knowledge/md/wiki-56ed984d35.md): 血腦障壁（blood–brain barrier，BBB），亦稱腦血管障壁、血腦屏障，簡稱血腦障，是指在血管和腦之間有一種選擇性地阻止某些物質由血液進入大腦的「障壁」。（出处：中文维基百科条目「血腦屏障」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [成骨](https://feng20100326.github.io/obscure-knowledge/md/wiki-717c290fbc.md): 成骨（ossification）又称骨化、骨发生（osteogenesis）、骨矿化（bone mineralization），指硬骨的组织形成（bone tissue formation）。（出处：中文维基百科条目「成骨」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [血睾屏障](https://feng20100326.github.io/obscure-knowledge/md/wiki-f99d9329d9.md): 血睾屏障（英語：Blood–testis barrier），或稱血睪障壁，是动物睾丸中血管和细精管之间的物理屏障，其作用為防止细胞毒性物质（对细胞有毒的个体或物质）进入细精管。（出处：中文维基百科条目「血睾屏障」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [毒液](https://feng20100326.github.io/obscure-knowledge/md/wiki-4981ddd644.md): 毒液（英語：Venom）或称动物毒素（英語：zootoxin），是一种由动物分泌出来的毒素，目的是对其他动物造成伤害。不同毒液造成的伤害也会不同；那些会致死的毒液通常会用半數致死量（LD50、LD50 或 LD-50）来测量其毒性。许多动物都会使用毒液，这显示出了趋同演化性。2013年，有毒的动物造成了57,000起人（出处：中文维基百科条目「毒液」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蟄伏](https://feng20100326.github.io/obscure-knowledge/md/wiki-413a94dc1b.md): 蟄伏 （拉丁文：Torpor）是動物體內生理活動降低的一種狀態，通常是由於體溫和代謝率降低而引起的。蟄伏使動物能夠在食物供應匱乏的時期生存下去。術語“蟄伏”可以指休眠者在低體溫和代謝率下度過的時間，持續數天至數週，或者少於24小時的時間。（出处：中文维基百科条目「蟄伏」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Starry Night](https://feng20100326.github.io/obscure-knowledge/md/wiki-71037b9264.md): Starry Night是一款世界知名的天文应用软件。目前的最新版本是Pro Plus 6.4.3版。（出处：中文维基百科条目「Starry Night」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [尿](https://feng20100326.github.io/obscure-knowledge/md/wiki-af13525c9b.md): 尿，又称尿液，俗称小便，是由脊椎动物肾脏排出的液体。尿液的形成是由血液经肾小球过滤，肾小管和集合管的重吸收及排泌而产生，属于终末代谢产物。（出处：中文维基百科条目「尿」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [炎症](https://feng20100326.github.io/obscure-knowledge/md/wiki-fb093bf93f.md): 炎症（inflammation）又稱发炎、炎症反應、炎性反應，是一种涉及免疫细胞、血管和分子介质的保护性反应，属身体组织对有害刺激（如病原、受损细胞、刺激物）的复杂生物反应的一部分。炎症反应是机体感染或损伤时，组织为对抗危险信号而发起宿主免疫反应，通过隔离感染损伤部位，尝试恢复机体平衡，涉及伤口愈合、抵御病原体等体内平（出处：中文维基百科条目「炎症」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [北關螃蟹博物館](https://feng20100326.github.io/obscure-knowledge/md/wiki-8a102a6971.md): 北關螃蟹博物館，是一家位於台灣宜蘭縣頭城鎮的民間博物館，以收藏與介紹各地螃蟹為主，由李冠興在1998年創設，於1999年開放，其成立之因是為了讓民眾更了解螃蟹的種類和生態，也讓漁民們在補撈到螃蟹時，有更多的分辨與了解。目前螃蟹博物館一共收藏了約2,000多件的標本和活體，包括有螃蟹等甲殼十足類的生物。（出处：中文维基百科条目「北關螃蟹博物館」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [糞便](https://feng20100326.github.io/obscure-knowledge/md/wiki-9eb45f9510.md): 糞便，又称屎、大便、便便，部分地区俗称㞎（bǎ）㞎，是動物经肛门或者泄殖腔从消化系统中排出的廢棄物。（出处：中文维基百科条目「糞便」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恒温性](https://feng20100326.github.io/obscure-knowledge/md/wiki-78d667c3bd.md): 恒温性（homeothermy，homothermy，homoiothermy）是一种体温调节机制，能使生物体内温度保持稳定，不受外界环境影响。这种体内温度通常高于周围环境温度，但并非一定。恒温性是温血动物物种（warm-blooded animal species）的三种体温调节方式之一。恒温性的对立面是变温性。（出处：中文维基百科条目「恒温性」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [温血性](https://feng20100326.github.io/obscure-knowledge/md/wiki-21a9140250.md): 温血性（warm-bloodedness），尽管此术语科学界已不再使用，原指某些动物无论环境温度如何，都能保持相对恒定的内部温度（哺乳动物约为37°C，鸟类约为40°C）。（出处：中文维基百科条目「温血性」動物生理學；置信度：存在争议，多种说法并列）
+- [Stellarium](https://feng20100326.github.io/obscure-knowledge/md/wiki-9ab0a08bca.md): Stellarium是一款天文类自由软件，以GNU通用公共许可证发布，可以运行在Linux、Windows及Mac OS X操作系统中。Stellarium Mobile是该项目衍生的付费移动应用版本，支持安卓、iOS操作系统。Stellarium使用OpenGL对星空做实时渲染。（出处：中文维基百科条目「Stellarium」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [反射 (生理学)](https://feng20100326.github.io/obscure-knowledge/md/wiki-72a60e2ad6.md): 反射是神经活动的最基本方式，是指有机体的中枢神经对外界刺激所做出的有规律的应答。也是一切心理与行为的生物学基础。完成反射的结构基础是反射弧。（出处：中文维基百科条目「反射 (生理学)」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [台江鯨豚館](https://feng20100326.github.io/obscure-knowledge/md/wiki-28eab65eca.md): 台江鯨豚館是位於臺灣臺南市安南區的一處博物館，即四草野生動物保護區所在區域內，於2005年4月8日開幕時隸屬臺南市政府建設及產業管理處（2010年縣市合併後，業務拆分為臺南市經發局、農業局與工務局）。（出处：中文维基百科条目「台江鯨豚館」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [體溫調節](https://feng20100326.github.io/obscure-knowledge/md/wiki-e53a208e54.md): 體溫調節（英語：thermoregulation），指溫度感受器接受體內和外在環境溫度的刺激，通過體溫調節中樞的活動，引起內分泌腺、骨骼肌、皮膚血管和汗腺等組織和器官活动的改变使人体体温维持恒定的過程。（出处：中文维基百科条目「體溫調節」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [腋臭](https://feng20100326.github.io/obscure-knowledge/md/wiki-b04699d30e.md): 腋臭，亦稱狐臭、胡臭、體臭，主要指腋窩部位排出的汗水與微生物作用之後的產物所散發出的特殊味道（體味）。腋臭在天熱多汗時較為明顯，多在淺色衣物上留下淡黄色痕跡，因其臭味特殊，很容易與普通汗臭味所區分。（出处：中文维基百科条目「腋臭」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Cartes du Ciel](https://feng20100326.github.io/obscure-knowledge/md/wiki-d3f5b53132.md): Cartes du Ciel是一個開放原始碼的天象儀程式，可以在Linux、Mac OS X及Windows的平台上執行，目前已經發行到第四版，並且加入了Linux做為目標平台，使用授權也已從免費軟體成為GPL，並且專案移到新的網站。（出处：中文维基百科条目「Cartes du Ciel」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [威特博物館](https://feng20100326.github.io/obscure-knowledge/md/wiki-8aaf1ddd43.md): 威特博物馆坐落在德国慕尼黑，是世界上最大的蛾类博物馆。（出处：中文维基百科条目「威特博物館」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [巴伐利亚州动物标本收集研究所](https://feng20100326.github.io/obscure-knowledge/md/wiki-8bca1cbcc0.md): 巴伐利亚州动物标本收集研究所（Die Zoologische Staatssammlung München缩写为ZSM）是德国主要的动物分类学研究所。（出处：中文维基百科条目「巴伐利亚州动物标本收集研究所」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [內溫動物](https://feng20100326.github.io/obscure-knowledge/md/wiki-c44774588d.md): 內溫動物（endotherm）是一種能夠透過內部生理功能釋放熱能，而維持身體在代謝有利溫度的生物。术语 endotherm 源自古希腊语 ἔνδον endon “内” 、θέρμη thermē “热”。（出处：中文维基百科条目「內溫動物」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [哺乳](https://feng20100326.github.io/obscure-knowledge/md/wiki-1aafa1a285.md): 哺乳（lactation）又称授乳、泌乳，是雌性动物通过特化的外分泌腺（乳腺）分泌出生物利用度较高的营养液（乳汁）给尚无法正常进食并消化固体食物的新生幼体后代喂食的行为，在人类中此过程称为母乳喂养。乳汁富含钙、蛋白质、乳糖和饱和脂肪等多种利于幼崽健康发育的营养成分，并含有可赋予幼崽被动免疫的免疫球蛋白A（IgA），分泌（出处：中文维基百科条目「哺乳」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [国家动物博物馆](https://feng20100326.github.io/obscure-knowledge/md/wiki-edb4999469.md): 国家动物博物馆，即中国科学院动物研究所标本展示馆，位于北京市朝阳区北辰西路1-5院，依托于中国科学院动物研究所，是中国最大的动物类专业博物馆（也被称为“亚洲最大的动物专业博物馆”）。（出处：中文维基百科条目「国家动物博物馆」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [上海昆虫博物馆](https://feng20100326.github.io/obscure-knowledge/md/wiki-f1857c659c.md): 上海昆虫博物馆位于上海市徐汇区枫林路300号，是兼具科学研究、标本收藏、科普展览功能的专业昆虫博物馆。另有上海大自然野生昆虫馆，位于浦东新区陆家嘴丰和路1号（东方明珠广播电视塔旁）。（出处：中文维基百科条目「上海昆虫博物馆」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [台灣土壤陳列館](https://feng20100326.github.io/obscure-knowledge/md/wiki-0cc8eccba5.md): 台灣土壤陳列館是臺灣一座以土壤為主題的博物館，於台中市霧峰區農業部農業試驗所總所設立，2004年12月20日落成啟用，該館的展示內容以行政院農業委員會農業試驗所歷年來所蒐集之土壤樣本與岩石標本為主。（出处：中文维基百科条目「台灣土壤陳列館」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [國立臺灣大學植物標本館](https://feng20100326.github.io/obscure-knowledge/md/wiki-2c96acd3f6.md): 國立臺灣大學植物標本館創立於1929年12月27日，位於一號館後方。建築基地面積727平方公尺，戶外面積1057平方公尺。致力於收集臺灣及鄰近地區如東南亞、太平洋島嶼之植物標本。（出处：中文维基百科条目「國立臺灣大學植物標本館」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [剝製](https://feng20100326.github.io/obscure-knowledge/md/wiki-678dec8fda.md): 剝製（Taxidermy；源於古希臘語，意思是「皮膚的排列」）是一種將已死亡的動物（特別是脊椎動物） 透過泡製、剝皮、填充及上架等步驟來保存並展覽的標本製作技術。剝製一般是为了造出栩栩如生的形象。被保存的可能是狩獵的戰利品、心愛的寵物或純粹作展示用途（例如：科研用途、物種鑑定等）。（出处：中文维基百科条目「剝製」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [國立臺灣大學昆蟲標本館](https://feng20100326.github.io/obscure-knowledge/md/wiki-501f95dcfe.md): 國立臺灣大學昆蟲標本館，創立於1936年，位於台灣台北市蟾蜍山下。承接自臺北帝國大學時代標本室的收藏，館內收藏為數眾多的百年以上之老標本與珍貴標本。（出处：中文维基百科条目「國立臺灣大學昆蟲標本館」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [中央研究院生物多樣性研究博物館](https://feng20100326.github.io/obscure-knowledge/md/wiki-1ec42623d5.md): 中央研究院生物多樣性研究博物館（英語：Biodiversity Research Museum, Academia Sinica，簡稱BRMAS），為隸屬於中華民國中央研究院生物多樣性研究中心之博物館，2007年3月15日成立，位於該院南港院區，包含植物標本館及動物標本館兩個展館。（出处：中文维基百科条目「中央研究院生物多樣性研究博物館」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [光學迷彩](https://feng20100326.github.io/obscure-knowledge/md/wiki-ceb4f4bd95.md): 光學迷彩（英文：Optical Camouflage），又成為主動式迷彩（Active camouflage）或自適應迷彩（Adaptive camouflage），是可以迅速適應諸如動物或軍用車輛等物體周圍環境的偽裝方式。理論上，主動偽裝可以在視覺上提供完美的隱形。（出处：中文维基百科条目「光學迷彩」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [目黑寄生虫馆](https://feng20100326.github.io/obscure-knowledge/md/wiki-3ec360cc2c.md): 目黑寄生虫馆（英語：Meguro Parasitological Museum, 日語：目黒寄生虫館）是一座位于日本东京都目黑区下目黑的寄生虫学专业私立博物馆。由公益财团法人目黑寄生虫馆运营。（出处：中文维基百科条目「目黑寄生虫馆」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [现代医学教育博物馆](https://feng20100326.github.io/obscure-knowledge/md/wiki-3ac28c3759.md): 现代医学教育博物馆（英語：Medical Museum of Kawasaki Medical School, 日語：現代医学教育博物館）是一座位于日本冈山县仓敷市的医学主题博物馆，也是日本唯一医学教育博物馆。（出处：中文维基百科条目「现代医学教育博物馆」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [外溫動物](https://feng20100326.github.io/obscure-knowledge/md/wiki-634bdde117.md): 外溫動物（ectotherm）常俗稱冷血動物，是一種內部生理熱源（例如血液）在控制體溫方面相對較小或可以忽略不計的動物。這些生物（例如青蛙）依賴環境熱源，使它們能夠以非常經濟的代謝率運作。术语 ectotherm 源自古希臘語 ἐκτός（ektós）「外部」 和 θερμός（thermós）「熱」.（出处：中文维基百科条目「外溫動物」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [中温动物](https://feng20100326.github.io/obscure-knowledge/md/wiki-0471f1c879.md): 中温动物是一种具有介于外温动物和內溫動物之间的动物。（出处：中文维基百科条目「中温动物」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [昆明动物博物馆](https://feng20100326.github.io/obscure-knowledge/md/wiki-f5beb44e61.md): 昆明动物博物馆是中华人民共和国云南省昆明市五华区的一家自然科学类博物馆，是国家二级博物馆，隶属中国科学院昆明动物研究所。（出处：中文维基百科条目「昆明动物博物馆」標本館；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [忠犬八公](https://feng20100326.github.io/obscure-knowledge/md/wiki-d6fc6537b0.md): 忠犬八公（日語：忠犬ハチ公，1923年11月10日－1935年3月8日）是一隻日本秋田犬，它以其對主人上野英三郎教授的忠誠而聞名於世。（出处：中文维基百科条目「忠犬八公」標本；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天體物理數據系統](https://feng20100326.github.io/obscure-knowledge/md/wiki-a21cd7b430.md): 天體物理數據系統（英語：Astrophysics Data System通常簡稱為ADS）由美国国家航空航天局（NASA）開發，是一個有著超過700萬個有或沒有進行過同行評審的天文學和物理學線上數據資料庫。大多數的文章摘要可以免費線上查看，舊的完整的文章可以查看GIF和PDF格式的掃描版本。新的文章鏈接到雜誌的網頁，但（出处：中文维基百科条目「天體物理數據系統」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Marble (KDE)](https://feng20100326.github.io/obscure-knowledge/md/wiki-94b0830a6f.md): Marble是一款由KDE開發的免費、開源的虛擬地球和世界地圖軟件。可以用來更了解地球：平移和縮放周圍，可以尋找地方和道路。鼠標點擊位置標籤將提供各自的維基百科文章。（出处：中文维基百科条目「Marble (KDE)」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [KStars](https://feng20100326.github.io/obscure-knowledge/md/wiki-e33a28b723.md): KStars是一個免費、自由的天文學程式，使用GPL授權。它提供了一個從地球上任何地點、任何時間和日期，精確圖形顯示的夜空。該顯示能力包括250萬顆恆星、13000個深空天體、所有88個星座、所有8個行星、太陽和月球、成千上萬的彗星和小行星。它的功能適合所有階段的用戶，從豐富的超文本天文學文章，到作為耐用的望遠鏡和CC（出处：中文维基百科条目「KStars」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Celestia](https://feng20100326.github.io/obscure-knowledge/md/wiki-dd86edfcd8.md): Celestia是克里斯·勞瑞爾（Chris Laurel）以OpenGL開發的3D天文模擬軟體。使用者可自由遨遊於依據依巴谷星表模擬出的宇宙，且沒有速度、方向、時間的限制，並可由任何角度觀賞小至人造衛星、大至星系的各種天體。（出处：中文维基百科条目「Celestia」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [模式标本](https://feng20100326.github.io/obscure-knowledge/md/wiki-1bd2b9c585.md): 模式标本是生物分类学中用于确定和固定某一物种或种下单元学名的凭证材料。它作为物种名称所永久依附的实体，指明了该学名所代表的核心特征，因此在分类与命名中具有基础性地位。（出处：中文维基百科条目「模式标本」標本；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [斯特拉斯堡天文資料中心](https://feng20100326.github.io/obscure-knowledge/md/wiki-e2bcf6af09.md): 斯特拉斯堡天文資料中心（法語：Centre de données astronomiques de Strasbourg，CDS；英語：Strasbourg Astronomical Data Center）是收集和分發天文資料的資訊中心。（出处：中文维基百科条目「斯特拉斯堡天文資料中心」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿拉丁星圖](https://feng20100326.github.io/obscure-knowledge/md/wiki-bb63655640.md): 阿拉丁星圖是一個允許使用著視覺化的一個數位化互動天文星圖，從天文星表或資料庫添加條目或影像，並以對話模式訪問關的資料和資訊:SIMBAD、VizieR服務和所有以隻來源的其它檔案。（出处：中文维基百科条目「阿拉丁星圖」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [透明骨骼標本](https://feng20100326.github.io/obscure-knowledge/md/wiki-e2bb4f64dc.md): 透明骨骼標本(Diaphonization)Diaphonization （页面存档备份，存于互联网档案馆）是使用各種染色方法製備的標本，以觀察生物體的骨架。通常使用亞里西安藍（Alcian blue）和茜素（Alizarin和1,2-二羥基蒽醌）。（出处：中文维基百科条目「透明骨骼標本」標本；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [洋洋 (抹香鲸)](https://feng20100326.github.io/obscure-knowledge/md/wiki-745f649ba4.md): 洋洋（？—2016年2月14日）是中華人民共和國一頭已經製作成標本的抹香鯨，长度為14.88米，重為40吨。它是世界最大的生物塑化标本和第一只被塑化的抹香鲸标本。（出处：中文维基百科条目「洋洋 (抹香鲸)」標本；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [体验好奇号](https://feng20100326.github.io/obscure-knowledge/md/wiki-f7974efb39.md): 体验好奇号（Experience Curiosity）是美国国家航空航天局喷气推进实验室为庆祝好奇号漫游车登陆火星三周年而开发的一款交互式网络应用程序，这款3D功能游戏可操纵漫游车，控制它的相机和机械手臂，并再现火星科学实验室任务中的一些重要事件。2015年，在SIGGRAPH大会的WebGL部分开头对它进行了介绍。（出处：中文维基百科条目「体验好奇号」天文学软件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [锑华](https://feng20100326.github.io/obscure-knowledge/md/wiki-2dd7b593b5.md): 锑华（英語：Valentinite）是一种含锑氧化物矿物，化学式为Sb2O3。锑华以正交晶系结晶，通常形成辐射状的自面体晶体簇或纤维团。它呈无色至白色，偶尔带有黄色和红色的阴影或色调。它的莫氏硬度为2.5至3，比重为5.76。锑华是辉锑矿和其他锑矿物的风化产物。它与等轴氧化锑矿物方锑矿是同质异形体。（出处：中文维基百科条目「锑华」氧化物礦物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黝銅礦](https://feng20100326.github.io/obscure-knowledge/md/wiki-5924a024b4.md): 黝銅礦是一種銅、銻的硫盐礦物，分子式為(Cu,Fe)12Sb4S13，通常與銅、銀、鉛和鋅的礦物共生，雖然黝銅礦的主要成分是銅，但有的時候會被銀、鋅、汞、鐵等物質置換，例如如銀黝銅礦、黑黝銅礦（含汞）。銀黝銅礦的銀含量高達18%，所以有的时候黝銅礦也是一種很值錢的礦物。黝銅礦是1845年在德國的薩克森被鑑別出來。（出处：中文维基百科条目「黝銅礦」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [珍珠石](https://feng20100326.github.io/obscure-knowledge/md/wiki-a25b8f818b.md): 珍珠石（英語：Nacrite）是一種頁矽酸鹽礦物，屬於黏土礦物的一種，其化學是為Al2(Si2O5)(OH)4，與高嶺石、禾樂石、狄克石為同質異形體。屬於單斜晶系，需要透過X射线衍射仪（XRD）分析來進行鑑定。（出处：中文维基百科条目「珍珠石」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [赤铁矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-5e3132e881.md): 赤铁矿（英語：Hematite）是一种常见的氧化铁化合物，分子式为Fe2O3，广泛存在于岩石和土壤中。赤铁矿晶体属于三方晶系，被称为Fe2O3的α多型体。它具有与刚玉（Al2O3）和钛铁矿（FeTiO3）相同的晶体结构。它在950 °C（1,740 °F）以上的温度下形成完全的固溶体。（出处：中文维基百科条目「赤铁矿」氧化物礦物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [马氏体](https://feng20100326.github.io/obscure-knowledge/md/wiki-9ab4abaa8e.md): 麻田散鐵 (英語：Martensite)，若母相元素為鐵，則可稱為麻田散鐵。其為纯金属或合金从某一固相转变成另一固相时的产物；在转变过程中，原子不扩散，化学成分不改变，但晶格发生变化，同时新旧相间维持一定的位向关系并且具有切变共格的特征。（出处：中文维基百科条目「马氏体」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [锐钛矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-86a8e51f39.md): 锐钛矿（英语：Anatase）是二氧化钛自然界中五种矿物形式之一，另外四種已知的二氧化钛礦物有金紅石、板鈦礦、赤荻石及另外一種稱為「TiO2 II」高壓相形式。在常溫常壓下金紅石最為穩定，而銳鈦礦處於亞穩定態。大概在550至1000°C的溫度下，銳鈦礦會轉化為金紅石，其轉變的溫度很大程度取決於雜質、滲入物或樣本的形態。（出处：中文维基百科条目「锐钛矿」氧化物礦物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [橄榄铜矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-07a923d7fc.md): 橄榄铜矿（英語：Olivenite）是一種砷酸銅礦物，化學式為Cu2(AsO4)(OH)，結晶型態屬於單斜晶系（假斜方晶系），為熱液銅礦床氧化帶中很常見的次生砷酸銅礦物。（出处：中文维基百科条目「橄榄铜矿」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [淡红银矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-be8578c830.md): 淡红银矿（英語：Proustite）是一种含银、砷的硫盐矿物，组成为Ag3AsS3，是一种重要的银矿石。与浓红银矿类质同晶但罕见共生。（出处：中文维基百科条目「淡红银矿」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [绿玻陨石](https://feng20100326.github.io/obscure-knowledge/md/wiki-5a7482fd0a.md): 绿玻陨石(英語：Moldavite，捷克語：Vltavín)，又称为捷克陨石，是一种橄榄绿色或暗绿色的玻璃陨石，可能由德国南部的陨石撞击形成，形成时间约为1500万年前。（出处：中文维基百科条目「绿玻陨石」宝石；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [砷铁镍](https://feng20100326.github.io/obscure-knowledge/md/wiki-a6a19c835d.md): 砷铁镍（英語：Oregonite），分子式为Ni2FeAs2，此名称是由美国俄勒冈州的Josephine Creek对包含镍+铁+砷化物矿物的矿物的第一次描述。（出处：中文维基百科条目「砷铁镍」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [藩市杂岩](https://feng20100326.github.io/obscure-knowledge/md/wiki-ecb050b7a1.md): 藩市杂岩（英語：Franciscan complex）（出处：中文维基百科条目「藩市杂岩」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蓝闪石](https://feng20100326.github.io/obscure-knowledge/md/wiki-3c96dfce96.md): 蓝闪石（英語：Glaucophane）是一種雙鏈矽酸鹽礦物，属于角闪石族的单斜角闪石亚族，化學式為 □Na2(Mg3Al2)Si8O22(OH)2，屬單斜晶系。硬度6~6.5，比重3.1~3.2。（出处：中文维基百科条目「蓝闪石」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [假蓝宝石](https://feng20100326.github.io/obscure-knowledge/md/wiki-97b0335e43.md): 假蓝宝石（英語：Sapphirine），又称似蓝宝石，是一种稀有矿物。它是一种镁和铝的硅酸盐，化学式为(Mg,Al)8(Al,Si)6O20（以铁为主要杂质）。假蓝宝石因其类似蓝宝石的颜色而得名。形状良好的晶体是稀有且珍贵的，偶尔会被切割成宝石。假蓝宝石也已通过水热法合成以用于实验目的。（出处：中文维基百科条目「假蓝宝石」宝石；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硅钙铀钍矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-98e7620842.md): 硅钙铀钍矿（英語：Ekanite）是一种稀有的硅酸盐矿物，化学式为Ca2ThSi8O20或(Ca,Fe,Pb)2(Th,U)Si8O20。它是斯硅钾钍钙石族的成员。它是少数具有天然放射性的宝石之一。大多数硅钙铀钍矿在斯里兰卡开采，在俄罗斯和北美也有矿床。透明且颜色良好的宝石很少见，因为随着时间的推移，放射性倾向于在称为（出处：中文维基百科条目「硅钙铀钍矿」宝石；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硫砷铊铅矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-182999b909.md): 硫砷铊铅矿（英語：Hutchinsonite），也稱紅鉈鉛礦，是一種含砷、铊和鉛的硫代酸鹽礦物，化学式為(Tl,Pb)2As5S9。硫砷铊铅矿是一種稀有的熱液礦物。（出处：中文维基百科条目「硫砷铊铅矿」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鎳華](https://feng20100326.github.io/obscure-knowledge/md/wiki-5fa75e7025.md): 鎳華（英語：Annabergite）是一種含鎳砷酸鹽礦物，化學式為Ni3(AsO4)2·8H2O，與藍鐵礦和鈷華同構。晶體通常很微小且呈現毛細管狀，不過非常罕見，多數以軟土塊和結殼的形式出現。顏色呈現蘋果是其最大特徵之一。鎳華的英文名稱有很長一段時間（約從1758年）都是以「nickelbloom」來稱之，到了1852（出处：中文维基百科条目「鎳華」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鉻鉀礦](https://feng20100326.github.io/obscure-knowledge/md/wiki-d63f209b92.md): 鉻鉀礦（英語：Lópezite）是重鉻酸鉀的礦物形式，化學式為K2Cr2O7。它以三斜晶系結晶。（出处：中文维基百科条目「鉻鉀礦」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [异剥辉石橄榄岩](https://feng20100326.github.io/obscure-knowledge/md/wiki-c7c68b665f.md): 异剥辉石橄榄岩（英語：Wehrlite） 是一種超基性岩石，是橄欖石和單斜輝石的混合物。 它是橄欖岩的一種， 含（出处：中文维基百科条目「异剥辉石橄榄岩」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鈉鋯石](https://feng20100326.github.io/obscure-knowledge/md/wiki-3404e169b1.md): 鈉鋯石（英語：Catapleiite）又稱單斜鈉鋯石化學式化學式為Na2Zr(Si3O9) · 2H2O 是斜方钠锆石 (Gaidonnayite) 的同质异形体，是一種很少在自然界單獨存在的礦物，通常與其他稀有礦物共生，因此其英文名稱來自希臘文的兩個單字「κατα(kata)」（意思為「與」）以及「πλειον(pl（出处：中文维基百科条目「鈉鋯石」矽酸鹽礦物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [塊矽鎂石](https://feng20100326.github.io/obscure-knowledge/md/wiki-1e712940e6.md): 塊矽鎂石（英語：Norbergite）是一種岛硅酸盐礦物，分子式為 Mg3(SiO4)(F,OH)2。 它是矽鎂石組的成員。（出处：中文维基百科条目「塊矽鎂石」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鎂菱鐵閃石](https://feng20100326.github.io/obscure-knowledge/md/wiki-d22d5e4d72.md): 鎂菱鐵閃石（英語：Magnesiocummingtonite）是角閃石礦物系列的菱鐵閃石-鐵閃石固溶系列的富含鎂的終礦物，具成分為：(Mg)7Si8O22(OH)2。（出处：中文维基百科条目「鎂菱鐵閃石」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [铁云母](https://feng20100326.github.io/obscure-knowledge/md/wiki-9e2c8029e8.md): 鐵雲母（英語：Annite）又稱羥鐵雲母為頁矽酸鹽礦物雲母族中的一種礦物，化學式為KFe2+3(AlSi3O10)(OH)2。作為黑雲母固溶體系列鐵的端元礦物，相對於富含鎂的金雲母的富鐵類比物。鐵雲母為單斜晶系，具有板狀晶體和假六邊形輪廓的解理裂片 。而在{001}及雙晶軸{310}的接合面上常出現接觸雙晶。（出处：中文维基百科条目「铁云母」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鎂膨潤石](https://feng20100326.github.io/obscure-knowledge/md/wiki-d0986814ee.md): 鎂膨潤石（英語：Saponite）又稱皂石，是一種頁矽酸鹽礦物，也是黏土礦物的一種。該礦物於1840年首次被瑞典化學家Lars Fredrik Svanberg描述。由於表面油脂光澤加上如同肥皂的外觀，因此英文名稱來自拉丁文sap，意思為肥皂。（出处：中文维基百科条目「鎂膨潤石」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硫钌矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-bf4915d1b3.md): 硫钌矿（英語：Laurite）是一种黑色不透明矿物，为金属钌的硫化物矿物，化学式为RuS2，晶体属立方晶系黄铁矿族结构。在世界各地均有分布，但十分稀少。（出处：中文维基百科条目「硫钌矿」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [铅丹](https://feng20100326.github.io/obscure-knowledge/md/wiki-8100dbfcb2.md): 铅丹（英語：Minium），也被称为红丹，是四氧化三铅的天然形式。铅丹是从浅到鲜红色的，可能有棕到黄色的色调。它通常以鳞片状至土状团块形成。它以四方晶系结晶。铅丹很少见，它存在于经过严重氧化条件的铅矿床中。它也因矿井火灾形成。（出处：中文维基百科条目「铅丹」氧化物礦物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [密陀僧](https://feng20100326.github.io/obscure-knowledge/md/wiki-9e93d61c2b.md): 密陀僧（英語：Litharge）是一氧化铅（PbO）一種天然矿物形式，是次生矿物，由方铅矿氧化形成。它形成有内部四方晶系结构的覆盖层和结壳。与斜方晶系的黄丹是同质异形体。会形成柔软（莫氏硬度2）、红色、油脂光泽的硬壳，比重非常高（9.14–9.35）。（出处：中文维基百科条目「密陀僧」氧化物礦物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [金红石](https://feng20100326.github.io/obscure-knowledge/md/wiki-1d18dd6c9c.md): 金红石（英語：rutile）是一种主要成分为二氧化钛的矿物，在矿物学上属于金红石族。属于四方晶系，是二氧化钛最稳定的型態。此外，二氧化钛的同质多象变体还有板钛矿、锐钛矿和赤荻石等。（出处：中文维基百科条目「金红石」氧化物礦物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [車輪礦](https://feng20100326.github.io/obscure-knowledge/md/wiki-4a9af62778.md): 車輪礦（英語：Bournonite）是一种硫代酸盐矿物，是铅和铜的三硫代锑酸盐，化学式为PbCuSbS3。（出处：中文维基百科条目「車輪礦」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [碲银矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-adfdf89de7.md): 碲银矿（Hessite）是一种柔软的灰色矿物，化学组成是碲化银（Ag2Te），结构上属单斜晶系。其学名以化学家杰迈因·亨利·盖斯(1802–1850)命名，因他本人研究过这种矿物。（出处：中文维基百科条目「碲银矿」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [銀星石](https://feng20100326.github.io/obscure-knowledge/md/wiki-567b9e5b08.md): 銀星石（英語：Wavellite），是一種磷酸鹽礦物，是由磷灰石所變化而成的二次礦石。切面有放射形和球形等多種形態，橫切面會顯示放射性的光亮色彩。（出处：中文维基百科条目「銀星石」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [葡萄石-绿纤石相](https://feng20100326.github.io/obscure-knowledge/md/wiki-ff94f58d95.md): 葡萄石-绿纤石相（英語：prehnite-pumpellyite facies）是海洋地殼在中洋脊擴張中心周圍的變質岩相。它是介於沸石相和綠片岩相之間的過渡變質產物，溫度範圍為 250 至 350 °C，壓力範圍約為 2 至 7 千巴。礦物組合取決於原岩組成。（出处：中文维基百科条目「葡萄石-绿纤石相」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [镍磁铁矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-95ee4591b1.md): 镍磁铁矿（英語：Trevorite）是一种稀有的镍铁氧化物矿物，属于尖晶石族。它的化学式为NiFe3+2O4。它是一种黑色矿物，具有典型的尖晶石特征立方晶系结晶，有黑色条纹，不溶于大多数酸。（出处：中文维基百科条目「镍磁铁矿」氧化物礦物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [韭闪石](https://feng20100326.github.io/obscure-knowledge/md/wiki-160b3db5b6.md): 韭闪石（英語：Pargasite）是一種角闪石族中的复杂链硅酸盐矿物，其化学式为NaCa2(Mg4Al)(Si6Al2)O22(OH)2。該礦物首次於1814年在芬兰帕爾加斯被發現，并以当地的地名來命名。（出处：中文维基百科条目「韭闪石」宝石；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [砷鈷鎂鈣石](https://feng20100326.github.io/obscure-knowledge/md/wiki-694f5ec28f.md): 砷鈷鎂鈣石（英語：Wendwilsonite）又稱水砷鎂鈣石，為一種砷酸鹽礦物，其化學式為Ca2Mg(AsO4)2 · 2H2O，與砷鎂鈣石為同質異形體，其中鎂的部分常常被鈷取代，並與砷鈷鈣石形成固溶體系列。（出处：中文维基百科条目「砷鈷鎂鈣石」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鈉紅沸石](https://feng20100326.github.io/obscure-knowledge/md/wiki-7f9b185ae7.md): 鈉紅沸石（英語：Barrerite）是一種網矽酸鹽礦物沸石族的一種礦物，也是稀有的沸石之一。其化學是為Na2(Si7Al2)O18 · 6H2O，通常不會很純，其中部分的鈉容易被鉀或鈣取代，因此有時候寫成(Na,K,Ca)2(Si7Al2)O18 · 6H2O，與輝沸石和淡紅沸石形成一個完整的固溶體系列。鈉紅沸石的英文（出处：中文维基百科条目「鈉紅沸石」礦物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [铌包头矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-5e0acd13e0.md): 铌包头矿（niobobaotite）是一种硅酸盐矿物，其化学成分为Ba4（Nb,Ti,Fe）8O16[Si4O12]Cl。发现于内蒙古包头市的白云鄂博矿床。该矿富含元素铌，颜色呈棕色至黑色，形状为柱状或板状，颗粒大小约为20~80微米。（出处：中文维基百科条目「铌包头矿」矽酸鹽礦物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [块砷镍矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-a4c94bd316.md): 块砷镍矿（英语：Aerugite）是一种罕见的复杂砷酸镍矿物，分子式为Ni9(AsO4)2AsO6。它形成绿色至深蓝绿色的三方晶体。莫氏硬度为4，比重为5.85至5.95。（出处：中文维基百科条目「块砷镍矿」礦物小作品；置信度：存在争议，多种说法并列）
+- [双子座](https://feng20100326.github.io/obscure-knowledge/md/wiki-3bf21b931d.md): 雙子座（英語：Gemini，拉丁語：Gemini，天文符号：♊）黄道带星座之一，面积513.76平方度，占全天面积的1.245%，在全天88个星座中，面积排行第三十位。双子座中亮于5.5等的恒星有47颗，最亮星为北河三（双子座β），视星等为1.14。每年1月5日子夜双子座中心经过上中天。（出处：中文维基百科条目「双子座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天琴座](https://feng20100326.github.io/obscure-knowledge/md/wiki-eb1ac5ddbe.md): 天琴座是北天银河中最灿烂的星座之一，因形状犹如古希腊的竖琴而命名。它是古希腊天文學家托勒密列出的48个星座之一，也是国际天文学联合会所定的88個現代星座之一。雖然天琴座面積不大，但並不難辨認，因為它的主星织女星是“夏季大三角”的頂点之一。（出处：中文维基百科条目「天琴座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [狮子座](https://feng20100326.github.io/obscure-knowledge/md/wiki-007c83ee5a.md): 狮子座（英語：Leo，拉丁語：Leo，天文符号：♌）為黃道帶星座之一，面积946.96平方度，占全天面积的2.296%，在全天88个星座中，面积排行第十二位。狮子座中亮于5.5等的恒星有52颗，最亮星为轩辕十四（狮子座α），视星等为1.35。每年3月1日子夜狮子座中心经过上中天。（出处：中文维基百科条目「狮子座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [室女座](https://feng20100326.github.io/obscure-knowledge/md/wiki-91c25158de.md): 室女座（英語：Virgo，拉丁語：Virgo，天文符號：♍）是最大的黄道帶星座，面积1294.43平方度，占全天面积的3.318%，在全天88个星座中，面积排行第二位，仅次于長蛇座。室女座中亮于5.5等的恒星有58颗，最亮星为角宿一（室女座α），视星等为0.98。每年4月11日子夜室女座中心经过上中天。现在的秋分点位于（出处：中文维基百科条目「室女座」星座；置信度：存在争议，多种说法并列）
+- [寶瓶座](https://feng20100326.github.io/obscure-knowledge/md/wiki-66e8d75288.md): 寶瓶座（英語：Aquarius，拉丁語：Aquarius，天文符号：♒），又稱水瓶座，是黃道帶星座之一，面积為979.85平方度，占全天面积的2.375%，在全天88个星座中排行第十位。宝瓶座中亮于5.5等的恒星有56颗，最亮星为虛宿一（寶瓶座β），视星等为2.90。每年8月25日子夜，寶瓶座中心上中天。（出处：中文维基百科条目「寶瓶座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [唧筒座](https://feng20100326.github.io/obscure-knowledge/md/wiki-731ebb72a6.md): 唧筒座（英語：Antlia）是南天星座之一。拉丁語義“泵”；代表氣泵。星座於18世紀經尼古拉·路易·拉卡伊創立，原名為“Antlia Pneumatica”，後由約翰·赫歇爾縮減成現在的名稱。唧筒座所在位置靠近舊星座南船座，唧筒座在北緯49度線以南可視全貌。（出处：中文维基百科条目「唧筒座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大熊座](https://feng20100326.github.io/obscure-knowledge/md/wiki-eca3a31e4f.md): 大熊座（拉丁語：Ursa Major，意为大熊）是北天星座，托勒密48星座之一。该星座在北半球的大部分常年可见，南半球部分可见。大熊座及其包含的星群对世界众多文化都具有重要意义，通常被视为北方的象征。例如，阿拉斯加州州旗便包含北斗七星（大熊座的尾巴）。（出处：中文维基百科条目「大熊座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [绘架座](https://feng20100326.github.io/obscure-knowledge/md/wiki-0ff89ebfde.md): 繪架座（英語：Pictor）是一個位於南半天球的星座，在老人星和大麥哲倫星系之間。星座名稱拉丁語“Pictor”意為“畫家”，是以前拉丁語名“Equuleus Pictoris”（畫架）的縮寫。繪架座一般以畫架來代表，由修道士尼可拉·路易·拉卡伊於18世紀命名。繪架座內最亮的恆星是繪架座α，它是一顆距地球約97光年的白（出处：中文维基百科条目「绘架座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [显微镜座](https://feng20100326.github.io/obscure-knowledge/md/wiki-164bfa6fea.md): 显微镜座（英語：Microscopium）是南天半球中的一个星座，由法国天文学家尼可拉·路易·拉卡伊于18世纪确立，是拉卡伊星座家族中以科学仪器命名的12个星座之一。显微镜座的英文名来自古希腊语中显微镜一词的拉丁化。它的恒星光芒黯淡，在北半球热带以外的大部分地区几乎不可见。（出处：中文维基百科条目「显微镜座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [网罟座](https://feng20100326.github.io/obscure-knowledge/md/wiki-a6ac12ea0f.md): 網罟座（Reticulum）是南方天空中一個小而微弱的星座。（出处：中文维基百科条目「网罟座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [狐狸座](https://feng20100326.github.io/obscure-knowledge/md/wiki-0268c60f9b.md): 狐狸座（Vulpecula）是一個位於北天球銀河中的模糊星座，在天鵝座南方。17世紀末波蘭天文學家赫維留命名為「狐狸與鵝」。（出处：中文维基百科条目「狐狸座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蛇夫座](https://feng20100326.github.io/obscure-knowledge/md/wiki-3f65765fbb.md): 蛇夫座（/ˌɒfiˈjuːkəs/）是一個橫跨天赤道的大星座。它的名字來自古希臘語ὀφιοῦχος（ophioûkhos），意思是「攜帶蛇的人」，通常被表示為一個抓住蛇的人。 蛇由星座巨蛇座代表。蛇夫座是2世紀天文學家托勒密列出的星座，它仍然是現代88星座之一。這個星座的舊別名是Serpentarius，意思是拉丁文的（出处：中文维基百科条目「蛇夫座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [小熊座](https://feng20100326.github.io/obscure-knowledge/md/wiki-e5687ac551.md): 小熊座（拉丁語：Ursa Minor）是北天星座之一。與大熊座一樣，小熊座的尾巴也酷似斗（或勺）的手柄，因此有“小北斗”之稱：七顆星中的四顆星組成斗上的瓢，像北斗七星那樣。公元2世紀的天文學家托勒密把小熊座列入它的48星座，並沿用至今成為88個現代星座之一。小熊座是重要的導航星座，在航海上尤其重要，這是因為小熊座的勾陳（出处：中文维基百科条目「小熊座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [武仙座](https://feng20100326.github.io/obscure-knowledge/md/wiki-879fd74e31.md): 武仙座（拉丁语名称为Hercules）是依據羅馬神話的英雄海格力斯命名的一個星座，而其源頭是希臘神話的英雄赫拉克勒斯。武仙座是二世紀天文學家托勒密列出的48星座之一，它今天仍然是88 現代星座之一。武仙座是北天星座之一，面积1225.15平方度，占全天面积的2.97%，在全天88个星座中，面积排行第五。（出处：中文维基百科条目「武仙座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [牧夫座](https://feng20100326.github.io/obscure-knowledge/md/wiki-2bc81b391f.md): 牧夫座（拉丁语：Boötes/boʊˈoʊtiːz/）是北天的一個星座，在天球上的位置跨越赤緯0°至+60°，赤經13時至16時。名稱源自希臘Βοώτης，Boōtēs，意思是牧羊人或農夫（照字義是駕牛者，与拉丁语的bovis「牛」同源）。在名稱中的“ö”是分音符號，意思是每個“o”要明確的個別發音。（出处：中文维基百科条目「牧夫座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鲸鱼座](https://feng20100326.github.io/obscure-knowledge/md/wiki-52c2d50f1f.md): 鯨魚座是位於南天的一個星座，其名取於希臘神話中的海怪刻托（Cetus）。其鄰近的星座有寶瓶座、雙魚座和波江座 。（出处：中文维基百科条目「鲸鱼座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [船帆座](https://feng20100326.github.io/obscure-knowledge/md/wiki-0726ce486b.md): 船帆座（Vela），于十八世纪由南船座拆分得来。南船座原是南天星座之一，后被拆分为三个单独的星座，分别是船帆座、船底座和船尾座。（出处：中文维基百科条目「船帆座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [南魚座](https://feng20100326.github.io/obscure-knowledge/md/wiki-99a9494e5d.md): 南鱼座是88个现代星座中的一员。拉丁名Piscis Austrinus或者Piscis Australis（拉丁语南方的鱼）。它是48个托勒密星座中的一员。首要并且是唯一的亮星是南鱼座α星（北落师门）是颗蓝白色的巨星，距离地球25光年，全天第17亮星（不包括太阳）。在地球上的视星等为1.16。（出处：中文维基百科条目「南魚座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天猫座](https://feng20100326.github.io/obscure-knowledge/md/wiki-c78710c1e9.md): 天猫座是北天星座，約翰·赫維留17世纪后期率先指定，拉丁语原名“Lynx”意指山猫。天猫座较为黯淡，比较亮的几颗恒星组成锯齿状线条，其中又以橙巨星軒轅四最亮，半規則變星天猫座Y是业余天文学家的热门观测目标。人类在天猫座六个恒星系发现行星，其中八穀增廿八与HD 758。（出处：中文维基百科条目「天猫座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [猎犬座](https://feng20100326.github.io/obscure-knowledge/md/wiki-4f2e9c712d.md): 猎犬座是北天的一个小星座，17世纪由波兰天文学家波兰天学家約翰·赫維留（Johannes Hevelius）创立，代表牧夫座牵的两条狗Chara和Asterion（中文称作常陈四）。是三个代表狗的星座之一，其他两个是小犬座和大犬座。（出处：中文维基百科条目「猎犬座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [巨爵座](https://feng20100326.github.io/obscure-knowledge/md/wiki-20c3f5395a.md): 巨爵座是南天小星座，拉丁语原名“Crater”源自希腊语“krater”，指用来倒葡萄酒的杯子。巨爵座隶属二世纪天文学家克劳狄乌斯·托勒密排列的48星座，代表的杯子与天神阿波罗有关，放在长蛇座代表的水蛇后背。（出处：中文维基百科条目「巨爵座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [孔雀座](https://feng20100326.github.io/obscure-knowledge/md/wiki-8d7aa016f9.md): 孔雀座是位於南半天球的一個星座，人們用拉丁語的“孔雀”（Pavo）為這個星座命名。 它是由彼得勒斯·普朗修斯从荷兰人彼得·德克斯宗·凱澤和弗雷德里克·德·豪特曼的1595-1597年的观测资料中构想出来的12个星座之一。孔雀座最早出现在一个1598年出版的浑天仪中，这个浑天仪于1598年由彼得勒斯与约道库斯·洪第乌斯在（出处：中文维基百科条目「孔雀座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [后发座](https://feng20100326.github.io/obscure-knowledge/md/wiki-31ed40a6ce.md): 后发座（拉丁语名称Coma Berenices），北天星座，面积386.47平方度，占全天面积的0.937%，在全天88个星座中，面积排行第四十二位。后发座中亮于5.5等的恒星有23颗，最亮星为周鼎一（后发座β），视星等为4.26。每年4月2日子夜后发座中心经过上中天。银河坐标的北极位于后发座赤经 12h 51.42m（出处：中文维基百科条目「后发座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [南冕座](https://feng20100326.github.io/obscure-knowledge/md/wiki-6ebd8ab139.md): 南冕座是南天小星座，拉丁语原名“Corona Australis”意为“南边的皇冠”，与北天的北冕座（“北边的皇冠”）对应。南冕座属公元二世纪天文学家克劳狄乌斯·托勒密划分的48个星座，也属国际天文联会承认的88个现代星座。古希腊人眼中的南冕座无关皇冠，而是关联人马座或半人马座的花环，其他文明把南冕座视为乌龟、鸵鸟窝、（出处：中文维基百科条目「南冕座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乌鸦座](https://feng20100326.github.io/obscure-knowledge/md/wiki-e0fe055f80.md): 乌鸦座是南天小星座，属公元二世纪天文学家克劳狄乌斯·托勒密划定的48个星座，拉丁语原名“Corvus”意指乌鸦。希腊神话中乌鸦座的传说都与天神阿波罗有关。乌鸦座最亮的四颗恒星分别是軫宿一、軫宿三、軫宿二、軫宿四，在夜空构成显著的四边形。（出处：中文维基百科条目「乌鸦座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蝎虎座](https://feng20100326.github.io/obscure-knowledge/md/wiki-67300361d6.md): 蝎虎座（拉丁文Lacerta，意思是蜥蜴）是现代的88星座之一。在1687年为波蘭天文学家赫维留创立。（出处：中文维基百科条目「蝎虎座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [小狮座](https://feng20100326.github.io/obscure-knowledge/md/wiki-4bc56e2982.md): 小狮座是北天暗淡小星座，名称对应狮子座。星座北面是规模更大且更易识别的大熊座，南面是狮子座。古典天文学家未将小狮座划为独立星座，直至1687年約翰·赫維留指定。（出处：中文维基百科条目「小狮座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [豺狼座](https://feng20100326.github.io/obscure-knowledge/md/wiki-b0d8e44b11.md): 豺狼座，是现代88星座之一，也是托勒密的48星座之一。此星座是南天星座之一，位於天秤座正南，天蠍座西南，也就是在南天亮星心宿二和南門雙星之間，可惜，它在赤緯－40°附近，北半球不大容易看到。它包含中国古代星座：顿顽，从官，骑官，车骑，积卒，柱，骑阵将军。（出处：中文维基百科条目「豺狼座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [南极座](https://feng20100326.github.io/obscure-knowledge/md/wiki-9469c3f6e1.md): 南极座（拉丁语：Octans，八分儀），本作八分儀座，是由法國天文學家拉卡伊（Nicolas Louis de Lacaille）命名的南天星座，象徵航海儀器八分儀。此星座缺乏亮星，並不明顯，南極座引人注目的地方是這個天區包含了南天極。（出处：中文维基百科条目「南极座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天箭座](https://feng20100326.github.io/obscure-knowledge/md/wiki-d76a0113f9.md): 天箭座是昏暗但独特的北天星座，原名“Sagitta”是拉丁语，意为箭。天箭座属于二世纪天文学家克劳狄乌斯·托勒密所列48个星座，也属國際天文聯會定义的88个现代星座。天箭座历史久远，但所有恒星亮度都不超过第三等，面积在88个星座中倒数第三。（出处：中文维基百科条目「天箭座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [海豚座](https://feng20100326.github.io/obscure-knowledge/md/wiki-0bddf7164b.md): 海豚座(拉丁语名称Delphinus)，是北天星空中一个比较小的星座，面积188.54平方度，占全天面积的0.457%，在全天88个星座中，面积排行第69位。海豚座中亮于5.5等的恒星有11颗，最亮星为瓠瓜四（海豚座β），视星等为3.63。每年7月31日子夜海豚座中心经过上中天。（出处：中文维基百科条目「海豚座」星座；置信度：存在争议，多种说法并列）
+- [星座家族](https://feng20100326.github.io/obscure-knowledge/md/wiki-3df3a3a755.md): 星座家族是天球上在相同區域內星座集合組成的團體，這些星座家族分別以集團中最重要的星座、黃道、神話區域、天上的水族、和創造南天星座的天文學家約翰·拜耳、尼古拉斯·拉卡伊命名。總共有8個星座家族：大熊、黃道、英仙、武仙、獵戶、幻之水族、拜耳和拉卡伊。（出处：中文维基百科条目「星座家族」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天蝎座](https://feng20100326.github.io/obscure-knowledge/md/wiki-3b9839bd9e.md): 天蠍座（英語：Scorpio，拉丁語：Scorpius，天文符号：♏）是南天球的黄道带星座之一，面积496.78平方度，占全天面积的1.204%，在全天88个星座中，面积排行第三十三。每年6月3日子夜天蝎座中心经过上中天。天蝎座中亮于5.5等的恒星有62颗，最亮星为心宿二（天蝎座α），视星等为0.96，是全天第十五亮星（出处：中文维基百科条目「天蝎座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [獵戶座](https://feng20100326.github.io/obscure-knowledge/md/wiki-3a7afb9ed3.md): 獵戶座（Orion）是一個非常顯著的星座，其星等是一般人肉眼能看見的。全世界的人都能看到它那些分佈在天赤道上耀眼的星，也是各地人都認得的星座，最适合观赏的季节是冬季，也因此獵戶座一直有著「星座之王」、「冬之星座」的美譽，形如獵人俄里翁站在猎户座的河岸，身旁有他忠誠的獵犬大犬座，與他一起追逐著金牛座和天兔座。在神話中，俄（出处：中文维基百科条目「獵戶座」星座；置信度：存在争议，多种说法并列）
+- [金牛座](https://feng20100326.github.io/obscure-knowledge/md/wiki-5e9741b91c.md): 金牛座（英語：Taurus，拉丁語：Taurus，天文符号：♉）黃道帶星座之一，面积797.25平方度，占全天面积的1.933%，在全天88个星座中，面积排行第十七。金牛座中亮于5.5等的恒星有98颗，最亮星为毕宿五（金牛座α），视星等为0.85。每年11月30日子夜金牛座中心经过上中天。（出处：中文维基百科条目「金牛座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [仙后座](https://feng20100326.github.io/obscure-knowledge/md/wiki-ed610fd2b8.md): 仙后座，北天星座，北半球一整年都可以看到它，不过最佳观测季节是秋季（10月-11月）。它代表著埃塞俄比亞皇后卡西歐佩亞（Cassiopeia）。仙后座是國際天文學聯合會88個現代星座之一，也是古希臘天文學家托勒密列出的48個星座其中之一。（出处：中文维基百科条目「仙后座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [飞马座](https://feng20100326.github.io/obscure-knowledge/md/wiki-704d727ea5.md): 飛馬座是位於北方天空的一個星座，名稱來自希臘神話中有翼的馬：天馬。它是2世紀的天文學家托勒密列出的48個星座之一，也是現今IAU認可的88個星座之一。（出处：中文维基百科条目「飞马座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [北冕座](https://feng20100326.github.io/obscure-knowledge/md/wiki-0f1f8a679b.md): 北冕座是北天小星座，属公元二世纪天文学家克劳狄乌斯·托勒密划分的48个星座，也属国际天文联会承认的88个现代星座。星座拉丁语原名“Corona Borealis”意为“北边的皇冠”，源自星座形状。北冕座在西方古典神话大多代表天神狄俄倪索斯授予克里特公主阿里阿德涅、后来留在天国的皇冠。其他神话把星座视为城堡、鹰巢、熊窝，（出处：中文维基百科条目「北冕座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [双鱼座](https://feng20100326.github.io/obscure-knowledge/md/wiki-54f54e013f.md): 雙魚座（英語：Pisces，拉丁語：Pisces，天文符号：♓）是黄道星座之一，面积889.42平方度，占全天面积的2.156%，在全天88星座中，面积排行第十四。双鱼座每年9月27日子夜中心经过上中天。双鱼座中亮于5.5等的恒星有50颗。（出处：中文维基百科条目「双鱼座」星座；置信度：存在争议，多种说法并列）
+- [天秤座](https://feng20100326.github.io/obscure-knowledge/md/wiki-f123470a5e.md): 天秤座（英語：Libra，（出处：中文维基百科条目「天秤座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [仙王座](https://feng20100326.github.io/obscure-knowledge/md/wiki-3b8c731f3a.md): 仙王座（Cepheus）是北方天空中的一個星座，以希臘神話中埃塞俄比亞國王克甫斯來命名。仙王座是二世紀天文學家托勒密列出的48個星座之一，現代仍然是88個星座之一。（出处：中文维基百科条目「仙王座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [船尾座](https://feng20100326.github.io/obscure-knowledge/md/wiki-87c9a4a065.md): 船尾座（Puppis），于十八世纪由南船座拆分得来。南船座原是南天星座之一，后被拆分为三个单独的星座，分别是船帆座、船底座和船尾座。（出处：中文维基百科条目「船尾座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天龙座](https://feng20100326.github.io/obscure-knowledge/md/wiki-eeec55bbcf.md): 天龍座是在北天的一個星座，它的名稱源自拉丁文的 draco（龍）。對許多北半球的觀測者而言，天龍座是個永遠不會沒入地平線下的拱極星座。它是天文學家托勒密在西元二世紀就已經設置的星座，黃道的北極也位於天龍座。（出处：中文维基百科条目「天龙座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天鹅座](https://feng20100326.github.io/obscure-knowledge/md/wiki-41646a2c56.md): 天鵝座，是銀河平面上的一個北天星座，其名稱來源於拉丁化希臘單詞的swan。天鹅座是北方夏秋最容易辨認的星座之一，它有一個突出的別名，被稱為北十字（與南十字相對）。天鹅座是2世紀天文學家托勒密列出的48個星座之一，它仍然是88個現代星座之一。（出处：中文维基百科条目「天鹅座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [小马座](https://feng20100326.github.io/obscure-knowledge/md/wiki-551bab76eb.md): 小马座（拉丁语名称Equuleus），北天星座，面积71.64平方度，占全天面积的0.174%，在全天88个星座中，面积排行第八十七位，仅比南十字座大。小马座中亮于5.5等的恒星有5颗，最亮星为虚宿二（小马座α），视星等为3.92。每年8月8日子夜小马座中心经过上中天。（出处：中文维基百科条目「小马座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [三角座](https://feng20100326.github.io/obscure-knowledge/md/wiki-451d8f3f69.md): 三角座是北天小星座，原名“Triangulum”源自拉丁语，意为“三角形”，指星座中最亮的三颗星组成狭长三角形。三角座为古巴比伦人和希腊人熟知，是公元二世纪天文学家克劳狄乌斯·托勒密列出的48个星座之一。天体制图师約翰·拜耳和約翰·佛蘭斯蒂德为星座恒星编目，并用拜耳命名法为其中六颗星命名。（出处：中文维基百科条目「三角座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [小犬座](https://feng20100326.github.io/obscure-knowledge/md/wiki-a388d2b88f.md): 小犬座是北天小星座，属公元二世纪克劳狄乌斯·托勒密划分的48个星座，面积在88个现代星座排71位。拉丁语原名“Canis Minor”意为“小犬”，与代表“大犬”的大犬座对应，两犬都追随獵戶座代表的猎人。（出处：中文维基百科条目「小犬座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [六分仪座](https://feng20100326.github.io/obscure-knowledge/md/wiki-f8ebb19157.md): 六分仪座是17世纪由波兰天文学家約翰·赫維留创立的一个星座。位于天球赤道上，在狮子座的南方。其最亮的星为六分仪座α，亮度星等4.5等。代表测量仪器“六分仪”。本身包含好几对双星系统：六分仪座γ, 六分仪座35和六分仪座40，另外还有几个变星。（出处：中文维基百科条目「六分仪座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天兔座](https://feng20100326.github.io/obscure-knowledge/md/wiki-325f7ec1b2.md): 天兔座（拉丁語：Lepus，英語發音：/ˈliːpəs/）是在天球赤道以南的一個星座。它的拉丁語名字是 Lepus，意思是兔子。它位於獵戶座（獵人）的正南方，有時被表示為被獵人和他的獵犬追趕的野兔。（出处：中文维基百科条目「天兔座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [盾牌座](https://feng20100326.github.io/obscure-knowledge/md/wiki-5fb346f6af.md): 盾牌座，Scutum，（拉丁文"盾"）是现代88星座中的一个小星座。它被幾個大星座包圍，包括天鷹座、人馬座及巨蛇座。盾牌座包含中国星官：天弁。（出处：中文维基百科条目「盾牌座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [南天假十字](https://feng20100326.github.io/obscure-knowledge/md/wiki-280c5e8a06.md): 南天假十字（False Cross）或假南十字，位於南天南十字座和老人星之間，船底座與船帆座的交界處。（出处：中文维基百科条目「南天假十字」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [海洋 (天文學)](https://feng20100326.github.io/obscure-knowledge/md/wiki-5e3525edb1.md): 海洋或水是天空中一個區域，這裡有許多與水有關，而少有與陸地相關的星座。這可能是因為太陽在雨季期間通過了這片天空。（出处：中文维基百科条目「海洋 (天文學)」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [芙烈達·卡蘿](https://feng20100326.github.io/obscure-knowledge/md/wiki-64d72dd65f.md): 芙烈達·卡蘿（西班牙語：Frida Kahlo；1907年7月6日—1954年7月13日），墨西哥女畫家、社会活动家、前墨西哥共產黨成员，以创作自畫像著称，許多畫作受到墨西哥自然及文化和個人經歷的影響，表達了她對個人身份、痛苦以及生命意義的深刻探索。本名是Magdalena Carmen Frieda Kahlo y （出处：中文维基百科条目「芙烈達·卡蘿」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [艾德蒙·希拉里](https://feng20100326.github.io/obscure-knowledge/md/wiki-b7aae5cc5f.md): 艾德蒙·珀西瓦尔·希拉里爵士，KG，ONZ，KBE（英語：Edmund Percival Hillary，1919年7月20日—2008年1月11日），是紐西蘭登山家和探險家，在和雪巴人嚮導丹增·诺盖的合作之下，他和丹增·诺盖成了可證明的記錄中最早成功攀登珠穆朗瑪峰峰頂的人。（出处：中文维基百科条目「艾德蒙·希拉里」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [让-雅克·德萨林](https://feng20100326.github.io/obscure-knowledge/md/wiki-6f57f941c8.md): 让-雅克·德萨林（法語：Jean-Jacques Dessalines，法語發音：[ʒɑ̃ ʒak dɛsalin]；1758年9月20日—1806年10月17日），海地革命领导人，被視為海地開國元勳。獨立後建立海地第一帝国，稱帝，称雅克一世。他施行军事统治，废除奴隶制，对殖民者进行大屠杀，后遇刺身亡。（出处：中文维基百科条目「让-雅克·德萨林」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [何塞·马蒂](https://feng20100326.github.io/obscure-knowledge/md/wiki-303324a355.md): 何塞·胡利安·马蒂·佩雷斯（西班牙語：José Julián Martí Pérez；1853年1月28日—1895年5月19日），古巴民族英雄、独立战争领袖、诗人，被尊稱為“獨立的使徒”。（出处：中文维基百科条目「何塞·马蒂」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弗洛维尔·伊波利特](https://feng20100326.github.io/obscure-knowledge/md/wiki-c60e3a27c9.md): 路易·蒙代斯坦·弗洛维尔·伊波利特（法語：Louis Mondestin Florvil Hyppolite，法語發音：[lwi mɔ̃dɛstɛ̃ flɔʁvil ipɔlit]；1828年5月26日—1896年3月24日），海地政治人物、军人，曾于1889年至1896年担任第15任海地總統。（出处：中文维基百科条目「弗洛维尔·伊波利特」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [马尔科·奥雷利奥·索托](https://feng20100326.github.io/obscure-knowledge/md/wiki-5afd0a6038.md): 马尔科·奥雷利奥·索托（西班牙語：Marco Aurelio Soto，1846年11月13日—1908年2月25日）是一名宏都拉斯政治人物，曾於1876年至1833年擔任宏都拉斯總統。（出处：中文维基百科条目「马尔科·奥雷利奥·索托」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿尔弗雷多·冈萨雷斯·弗洛雷斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-7112426155.md): 阿尔弗雷多·冈萨雷斯·弗洛雷斯（西班牙語：Alfredo González Flores，1877年6月15日—1962年12月28日），哥斯达黎加律师，第20任总统 。（出处：中文维基百科条目「阿尔弗雷多·冈萨雷斯·弗洛雷斯」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [安德烈斯·贝略](https://feng20100326.github.io/obscure-knowledge/md/wiki-1a873f041c.md): 安德烈斯·贝略（西班牙語：Andrés Bello；1781年11月29日—1865年10月15日），全名安德烈斯·德赫苏斯·马里亚·何塞·贝略·洛佩斯（Andrés de Jesús María y José Bello López），又译安德烈斯·贝约，是出生于委内瑞拉的外交家、法学家、哲学家、教育家、语文学家、诗（出处：中文维基百科条目「安德烈斯·贝略」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [贝纳迪诺·卡瓦列罗](https://feng20100326.github.io/obscure-knowledge/md/wiki-3f8966ab42.md): 胡安·贝纳迪诺·卡瓦列罗·德·阿尼亚斯科·伊·梅勒加莱霍（西班牙語：Juan Bernardino Caballero de Añasco y Melgarejo，1839年5月20日—1912年2月26日）是巴拉圭军人、政治家，第九任總統，全国共和协会－红党的创始人。（出处：中文维基百科条目「贝纳迪诺·卡瓦列罗」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [何塞·瑪利亞·奧雷利亞納](https://feng20100326.github.io/obscure-knowledge/md/wiki-4f0dca2e8c.md): 何塞·玛丽亚·奥雷利亚纳·平托（西班牙語：José María Orellana，1872年7月11日—1926年9月26日），是危地马拉军人、政治家，曾于1921年至1926年担任危地马拉总统。（出处：中文维基百科条目「何塞·瑪利亞·奧雷利亞納」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [米格爾·加西亞·格拉納多斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-86203e2331.md): 米格尔·加西亚·格拉纳多斯·伊·萨瓦拉（西班牙語：Miguel García Granados y Zavala，1809年—1878年）是危地马拉政治家，1871年至1873年担任危地马拉总统。（出处：中文维基百科条目「米格爾·加西亞·格拉納多斯」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡安·曼努埃爾·加爾維斯](https://feng20100326.github.io/obscure-knowledge/md/wiki-32a8222581.md): 胡安·曼努埃尔·加尔维斯·杜龙（西班牙語：Juan Manuel Gálvez Durón，1887年7月10日—1972年8月20日），洪都拉斯政治人物、律师。1949年至1954年担任洪都拉斯总统。（出处：中文维基百科条目「胡安·曼努埃爾·加爾維斯」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [卡門·萊拉](https://feng20100326.github.io/obscure-knowledge/md/wiki-8d420dd6ce.md): 玛丽亚·伊莎贝尔·卡瓦哈尔·克萨达（西班牙語：María Isabel Carvajal Quesada，1887年1月15日—1949年5月14日），笔名卡门·莱拉（西班牙語：Carmen Lyra），或译作丽拉，是一位哥斯达黎加教师、作家。也是哥斯达黎加共产党的创始人之一。（出处：中文维基百科条目「卡門·萊拉」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [何塞·亚松森·西尔瓦](https://feng20100326.github.io/obscure-knowledge/md/wiki-919abcfb00.md): 何塞·亚松森·西尔瓦·戈麦斯（西班牙語：José Asunción Silva Gómez，1865年11月27日—1896年5月23日）是哥伦比亚诗人。哥倫比亞現代主義文學的先驅之一。（出处：中文维基百科条目「何塞·亚松森·西尔瓦」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡安·蒙塔尔沃](https://feng20100326.github.io/obscure-knowledge/md/wiki-b37f6cfe6d.md): 胡安·玛丽亚·蒙塔尔沃·菲亚略斯（西班牙語：Juan María Montalvo Fiallos，1832年4月13日—1889年1月17日）是厄瓜多作家、外交官。拉丁美洲浪漫主义文学的代表性人物之一。生于厄瓜多中部的安巴托，曾因反对独裁专制及教权主义的观点多次被迫流亡国外，并最终于法国逝世。其作品多样，涵盖诗歌、小（出处：中文维基百科条目「胡安·蒙塔尔沃」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胡安娜·伊瓦沃羅](https://feng20100326.github.io/obscure-knowledge/md/wiki-15439b02aa.md): 胡安娜·费尔南德斯·莫拉莱斯·德伊瓦沃羅（西班牙語：Juana Fernández Morales de Ibarbourou；1892年3月8日—1979年7月15日），别称美洲的胡安娜（Juana de América），烏拉圭诗人。生于梅洛，曾担任烏拉圭文学院院士、乌拉圭作家协会主席，後卒于蒙特維多。在文学领域，（出处：中文维基百科条目「胡安娜·伊瓦沃羅」紙幣上的人物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [斯坦因号怪物](https://feng20100326.github.io/obscure-knowledge/md/wiki-30c1464373.md): 斯坦因号怪物（英语：USS Stein Monster）是指美国海军诺克斯级护航驱逐舰斯坦因号遭遇的不明生物。1978年，斯坦因号在太平洋执行任务时遭遇不明生物攻击，并且舰艇搭载的AN/SQS-26声纳同时故障。当斯坦因号返回港口后，维修人员发现声纳圆顶的橡胶涂层遭到严重损坏，约8％的表面涂层受到切割与刮擦。在进一步检（出处：中文维基百科条目「斯坦因号怪物」神秘生物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [人马座](https://feng20100326.github.io/obscure-knowledge/md/wiki-ef774055f0.md): 人馬座（英語：Sagittarius，拉丁語：Sagittarius，天文符号：♐）是一个南天黄道带星座，面积867.43平方度，占全天面积的2.103%，在全天88个星座中，面积排行第十五。人馬座中亮于5.5等的恒星有65颗，最亮星为箕宿三（射手座ε），视星等为1.85。每年7月7日子夜人馬座中心经过上中天。（出处：中文维基百科条目「人马座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [仙女座](https://feng20100326.github.io/obscure-knowledge/md/wiki-376797b1cd.md): 仙女座，88個現代星座之一，也是2世紀希臘羅馬天文學家托勒密列出的48個星座之一，位於天球赤道以北。在希臘神話中，仙女座象征被拴在岩石上待海怪刻托吞噬的女神安朵美達。仙女座在北半球秋季夜晚最易觀賞，同時出現的還有象征珀耳修斯神話中其他神祇的星座。由於其赤緯偏北，仙女座只有在南緯40度線以北的地區能夠看到，在40度以南的（出处：中文维基百科条目「仙女座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [御夫座](https://feng20100326.github.io/obscure-knowledge/md/wiki-0c75ac9847.md): 御夫座位于天球赤道以北，属公元二世纪天文学家克劳狄乌斯·托勒密所划48个星座和國際天文聯會承认的88个现代星座，拉丁语原名“Aurigais”意为“战车御者”，即驾驶战车的人。星座有许多神话传说，如埃里克托尼奥斯、密耳提罗斯。御夫座在北半球冬季夜空最明显，与另外五个星座的恒星组成冬季六邊形星群。星座位于北赤纬，南半球只（出处：中文维基百科条目「御夫座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [矩尺座](https://feng20100326.github.io/obscure-knowledge/md/wiki-85f0cad4be.md): 矩尺座是天坛座和豺狼座之间的南天小星座，属法国天文学家尼可拉·路易·拉卡伊18世纪划分的14星座，也属88个现代星座。拉卡伊划分的星座绝大部分以科学仪器命名，矩尺座原名“Norma”是拉丁语“丁字尺”的意思，指直角，也代表尺子、曲尺、三角尺和水平尺。（出处：中文维基百科条目「矩尺座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [巨蛇座](https://feng20100326.github.io/obscure-knowledge/md/wiki-d80f2940b0.md): 巨蛇座（英語：Serpens，古希臘語：Ὄφις，羅馬化：Óphis，直译：「the Serpent」）是位於天球北半球的一個星座。它是2世紀天文學家托勒密列出的48個星座之一，至今仍是國際天文學聯合會指定的88個現代星座之一。在現代星座中，它獨樹一幟，分為兩個不連續的部分，西側為《巨蛇首》（Serpens Caput（出处：中文维基百科条目「巨蛇座」星座；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [喹硫平](https://feng20100326.github.io/obscure-knowledge/md/wiki-a04fa65861.md): 喹硫平（INN:quetiapine，/kwɪˈtaɪ.əpiːn/ kwi-TY-ə-peen)），以Seroquel（思樂康）等品牌名稱於市場上銷售，是一種非典型抗精神病藥物，用於治療思覺失調症、雙相障礙（躁鬱症）以及嚴重憂鬱疾患（重度憂鬱症）。由於其具有鎮靜效果，而被廣泛作為安眠藥處方使用，但這類用途的益處可能無（出处：中文维基百科条目「喹硫平」解毒剂；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [铝硼锆钙石](https://feng20100326.github.io/obscure-knowledge/md/wiki-6df377c5f8.md): 铝硼锆钙石（英語：Painite）是一种非常稀有的硼酸盐矿物，化学式为CaZrAl9O15BO3。它最初是由英国矿物学家和宝石商Arthur CD Pain在缅甸发现，他曾将其误认为是红宝石，直到1950年才作为一种新宝石被发现。当它被确认为一种新的矿物物种时，该矿物以他的名字命名。（出处：中文维基百科条目「铝硼锆钙石」宝石；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [白硼镁锰矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-54715a8ddf.md): 白硼镁锰矿（英語：Sussexite）（出处：中文维基百科条目「白硼镁锰矿」硼酸盐矿物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿波罗8号宇航员朗读创世记](https://feng20100326.github.io/obscure-knowledge/md/wiki-1201ad67cb.md): 美国的阿波罗8号是首次环绕月球轨道的载人航天任务，共有约1200名记者进行报道，其中英国广播公司（BBC）的报道在54个国家通过15种语言播出。苏联的真理报甚至在报道时没有加入往常的反美国评论。当时世界人口中的四分之一观看了现场直播或是預錄播出。（出处：中文维基百科条目「阿波罗8号宇航员朗读创世记」天文学争议；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [清除鄰近的小天體](https://feng20100326.github.io/obscure-knowledge/md/wiki-de8c5460dc.md): 在天文学上，“清除鄰近的小天體”（英語：clearing the neighbourhood）或独占轨道（orbital dominance）指一个天体因为其引力在公转轨道内占据动力系统的主导地位，导致其周围除了被其束缚的天然卫星或处于拉格朗日点引力平衡的特洛伊天体外没有同轨道的其它天体存在。根据國際天文聯會（IAU）（出处：中文维基百科条目「清除鄰近的小天體」天文学争议；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [德雷克公式](https://feng20100326.github.io/obscure-knowledge/md/wiki-3114f5d2c8.md): 德雷克方程式（英語：Drake equation），又稱格林班克方程式（Green Bank equation），是由天文學家法蘭克·德雷克於1961年提出的一条機率論證，用於估算銀河系中活躍且具​​備通訊能力的地外文明數量。（出处：中文维基百科条目「德雷克公式」天文学争议；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [北落師門b](https://feng20100326.github.io/obscure-knowledge/md/wiki-fd1145bfac.md): 北落師門b，也稱為大袞（Dagon），據信是在南魚座距離地球大約25光年的一顆行星，最初是在2008年哈伯太空望遠鏡的照片中被發現環繞著A-型主序星北落師門；北落師門b和另外3顆環繞著HR 8799的行星同時被宣布發現，他們是第一批以直接的影像證實在軌道上運行的行星。但在2020年代的研究認為其性質可能為塵埃雲而非行星（出处：中文维基百科条目「北落師門b」天文学争议；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [半人馬座α Bb](https://feng20100326.github.io/obscure-knowledge/md/wiki-6e15a398cb.md): 半人馬座αBb（Alpha Centauri Bb），即南門二Bb，是環繞光譜類型 K 型主序星南門二B的一顆可能的系外行星，距離地球約4.37光年，位於半人馬座，然而該行星存在的可能性存疑。（出处：中文维基百科条目「半人馬座α Bb」天文学争议；置信度：存在争议，多种说法并列）
+- [幽灵宇航员](https://feng20100326.github.io/obscure-knowledge/md/wiki-369a0af22d.md): 幽灵太空人（英語：Phantom Cosmonauts），或消失的太空人（Lost Cosmonauts），是关于苏联和俄罗斯政府不曾提到的、进入外太空的神秘太空人的一个阴谋论。幽灵太空人假说的支持者认为，尤里·加加林只是第一个在载人航天中存活下来的人。在加加林之前，苏联曾试图发射两个或更多的载人航天飞船但都失败了，至（出处：中文维基百科条目「幽灵宇航员」天文学争议；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黑暗森林法則](https://feng20100326.github.io/obscure-knowledge/md/wiki-b1c57c2367.md): 黑暗森林法则是对人类未能发现外星文明的一种假想解释。该假说认为宇宙中存在许多外星文明，但它们都沉默而多疑。该假说假设任何航天文明都会将其他智能生命视为不可避免的威胁，并因此摧毁任何暴露其行蹤的新生文明。结果，电磁频谱会相对安静，没有任何智能外星生命的证据，就像在“黑暗的森林”中充满了“像幽灵一样在树林中潜行的武装猎人”（出处：中文维基百科条目「黑暗森林法則」天文学争议；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [拮抗微生物](https://feng20100326.github.io/obscure-knowledge/md/wiki-fc1f92f66f.md): 拮抗微生物（英語：Antagonistic microorganism）是指一種能夠導致其他生物（如細菌或昆蟲）生長受阻甚至死亡的微生物。（出处：中文维基百科条目「拮抗微生物」生物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [地外生命](https://feng20100326.github.io/obscure-knowledge/md/wiki-4f1fb145da.md): 地外生命，指存在于地球以外的生命体。这个概念囊括了简单的细菌到具有高度智慧的“外星人”。研究和测试关于外星生命猜想的学科被称作地外生物学或天体生物学。自从20世纪中叶以来，人类一直使用包括探测地球之外的电波、天文望远镜观测潜在的宜居行星等方法探测外星生命存在的迹象，但迄今为止并没有确切证据表明外星生命的存在。有人認為發（出处：中文维基百科条目「地外生命」天文学争议；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [堤喀 (假想行星)](https://feng20100326.github.io/obscure-knowledge/md/wiki-f9490422f8.md): 堤喀（英語：Tyche）是太阳系奥尔特云内的一颗假设的气态巨行星的昵称。路易斯安那大学拉斐特分校的天文学家约翰·马泰塞和丹尼尔·惠特迈尔曾多次发表声明表示，基于长周期彗星运行轨道的不规则性，他们发现了该天体存在的证据。他们提到，假如堤喀的确存在，那么应能在美國國家航空暨太空總署的廣域紅外線巡天探測衛星（WISE）望远镜（出处：中文维基百科条目「堤喀 (假想行星)」天文学争议；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鯨魚座τe](https://feng20100326.github.io/obscure-knowledge/md/wiki-2198e2d743.md): 鯨魚座τe（Tau Ceti e），即天倉五e，是一顆尚未確認的太陽系外行星，母恆星是類似太陽的鯨魚座恆星天倉五，距離地球約11.905光年，是距離母恆星第四遠的行星。（出处：中文维基百科条目「鯨魚座τe」天文学争议；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [甲基氯化镁](https://feng20100326.github.io/obscure-knowledge/md/wiki-5318881724.md): 甲基氯化镁（英語：Methylmagnesium chloride）是化學式為CH3MgCl的有機金屬化合物，是高度可燃及對濕氣敏感的化合物，也是最簡單的格氏试剂，可由化學材料行購得，多半會是四氫呋喃的溶液。就和甲基锂一様，在合成時，甲基氯化镁可以等效為甲基碳的合成子。（出处：中文维基百科条目「甲基氯化镁」有机镁化合物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [法語對英語的影響](https://feng20100326.github.io/obscure-knowledge/md/wiki-7e1bf94ced.md): 法語對英語的影響不僅侷限於其句法和文法上，也與其詞彙、拼寫和發音有關。多數的法語詞彙於1066年諾曼征服英格蘭後融入英語中，法語在直到百年戰爭的接下來的數個世紀中，成為當時的盎格魯-諾曼法院、政府以及精英階級流通的語言。自此，英語不斷受到法語的影響。根據Lawless的說法，超過三分之一的英語詞彙源於法語。語言學家He（出处：中文维基百科条目「法語對英語的影響」语言学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [邵逸夫獎](https://feng20100326.github.io/obscure-knowledge/md/wiki-ab3c95427c.md): 邵逸夫獎（英語：The Shaw Prize）由香港影視製作人邵逸夫爵士於2002年11月15日創立，並於2004年9月7日首次在香港頒發，以表彰在科學學術研究上取得「對人類生活产生深遠影響」的成果的科學家。邵逸夫獎是一個重要的全球性的科學獎項，很多人稱之為「東方諾貝爾獎」。（出处：中文维基百科条目「邵逸夫獎」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [布鲁斯奖](https://feng20100326.github.io/obscure-knowledge/md/wiki-15a1d76501.md): 凯瑟琳·沃尔夫·布鲁斯金质奖章（英語：Catherine Wolfe Bruce Gold Medal），简称布鲁斯奖章（英語：Bruce Medal），是太平洋天文學會頒發最高獎項。每年颁发给一位在天文学领域做出重要贡献的科学家，始于1898年。該獎項以美國天文學資助人凯瑟琳·洛夫·布鲁斯命名。被認為是天文學界最重要（出处：中文维基百科条目「布鲁斯奖」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亨利·德雷伯獎章](https://feng20100326.github.io/obscure-knowledge/md/wiki-d328f180c6.md): 亨利·德雷伯獎章（英語：Henry Draper Medal）是由美國天文學家亨利·德雷伯的遺孀成立，由美國國家科學院頒發給對天文物理學有傑出貢獻的人士。（出处：中文维基百科条目「亨利·德雷伯獎章」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [卡爾·史瓦西獎章](https://feng20100326.github.io/obscure-knowledge/md/wiki-1c4e464bd2.md): 卡爾·史瓦西獎章（德語：Karl-Schwarzschild-Medaille）是德國天文學會頒發給傑出天文學家和天文物理學家的獎章，以德國天文學家卡爾·史瓦西命名。（出处：中文维基百科条目「卡爾·史瓦西獎章」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [馬克·阿倫森紀念講座](https://feng20100326.github.io/obscure-knowledge/md/wiki-8a9a9ae0c7.md): 馬克·阿倫森紀念講座（英語：Marc Aaronson Memorial Lectureship）是天文學家馬克·阿倫森去世後，他的家人、朋友和同事為了紀念他而成立的私人講座，目的是為了提升天文研究和對傑出天文研究的認可。該講座的舉辦和獎金的頒發是由亞利桑那大學和斯图尔德天文台每18個月舉辦一次，授予傑出的一位天文學家（出处：中文维基百科条目「馬克·阿倫森紀念講座」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [格鲁伯宇宙学奖](https://feng20100326.github.io/obscure-knowledge/md/wiki-f456e705be.md): 格鲁伯宇宙学奖（英語：Gruber Prize in Cosmology）设立于2000年，是由位于康涅狄格州纽黑文耶鲁大学的非营利组织格鲁伯基金会（Gruber Foundation）提供的价值50万美元的三项国际奖项之一。（出处：中文维基百科条目「格鲁伯宇宙学奖」天文组织和机构；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [科维理奖](https://feng20100326.github.io/obscure-knowledge/md/wiki-8d7cab8d0a.md): 科维理奖（或译为卡夫利奖、卡弗里奖；挪威語：Kavliprisen；英語：the Kavli Prize）成立于2005年，由挪威科学与文学院、挪威教育和研究部、美国科维理基金会联合出资。该奖项的主要目标是纪念、支持、认可在天体物理学、纳米科学和神经科学领域做出杰出贡献的科学家，每两年颁发一次。每届科维理奖在每个领域提（出处：中文维基百科条目「科维理奖」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [让森奖章](https://feng20100326.github.io/obscure-knowledge/md/wiki-6de38e4b03.md): 让森奖章（法語：Médaille Janssen）是由法国科学院颁发的天体物理学奖项，奖励那些取得重要进展的天文学家。（出处：中文维基百科条目「让森奖章」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [第谷·布拉赫奖](https://feng20100326.github.io/obscure-knowledge/md/wiki-b065cdbb34.md): 第谷·布拉赫奖（英語：Tycho Brahe Prize）是欧洲天文学会颁发的年度奖项，它设立于2007年.2008年首次颁奖，以丹麦天文学家第谷·布拉赫的名字命名，旨在奖励对欧洲天文仪器的开创性发展和利用，或基于这些仪器重大发现。（出处：中文维基百科条目「第谷·布拉赫奖」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [巴尔赞奖](https://feng20100326.github.io/obscure-knowledge/md/wiki-233c4834cd.md): 巴尔赞基金会国际奖（英語：International Balzan Prize Foundation）每年向在人文、自然科学、文化领域以及促进人类交流与和平做出贡献的个人或组织颁发四项奖金。（出处：中文维基百科条目「巴尔赞奖」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [拉朗德獎](https://feng20100326.github.io/obscure-knowledge/md/wiki-1029a42602.md): 拉朗德獎（法語：Prix Lalande）是法國科學院於1802年至1970年間頒發的天文學科學進步獎。（出处：中文维基百科条目「拉朗德獎」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [戈登·迈尔斯业余成就奖](https://feng20100326.github.io/obscure-knowledge/md/wiki-bb346f0b18.md): 戈登·迈尔斯业余成就奖（Gordon Myers Amateur Achievement Award）2018 年之前称为太平洋天文学会业余成就奖（Amateur Achievement Award of the  Astronomical Society of the Pacific）是太平洋天文学会管理的九个年度天（出处：中文维基百科条目「戈登·迈尔斯业余成就奖」天文学奖项；置信度：存在争议，多种说法并列）
+- [朱爾·讓森獎](https://feng20100326.github.io/obscure-knowledge/md/wiki-f2dcf48b9b.md): 朱爾·讓森獎（Prix Jules Janssen）是法國天文學會的最高獎項。（出处：中文维基百科条目「朱爾·讓森獎」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [瓦爾茲獎](https://feng20100326.github.io/obscure-knowledge/md/wiki-9aa535b1c8.md): 瓦爾茲獎（Valz Prize）由法國科學院於1877年至1970年頒發，以表彰天文學的進步。（出处：中文维基百科条目「瓦爾茲獎」天文学奖项；置信度：原文可查（维基百科条目整理，可回原条目核对））

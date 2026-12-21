@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-71037b9264",
+  "title": "Starry Night",
+  "short_answer": "Starry Night是一款世界知名的天文应用软件。目前的最新版本是Pro Plus 6.4.3版。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Starry Night」",
+   "chapter": "天文学软件",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Starry_Night"
+  },
+  "tags": [
+   "天文学软件"
+  ],
+  "body": [
+   "Starry Night是一款世界知名的天文应用软件。目前的最新版本是Pro Plus 6.4.3版。",
+   "== 系统要求 ==",
+   "Windows：Windows XP，800 MHz或更高处理器，256 MB内存（推荐512 MB）3.0 GB硬盘空间。OpenGL支持需要64 MBOpenGL®兼容显卡。最小显示器分辨率为1024×768。DVD光驱。",
+   "Macintosh：OS X 10.3或更高版本，G4 800 MHz或更高处理器，256 MB内存（推荐512 MB）3.0 GB硬盘空间。不支援OS 9.x以及之前的操作系统。OpenGL支持需要64 MB的OpenGL兼容显卡。最小显示器分辨率为1024×768。DVD光驱。",
+   "== 特色 ==",
+   "Starry Night Pro提供超过20000张天体全彩照片。并且可以从网站上下载更多最新照片。这些图片皆可以缩放"
+  ],
+  "faq": [
+   {
+    "q": "Starry Night是什么？",
+    "a": "Starry Night是一款世界知名的天文应用软件。目前的最新版本是Pro Plus 6.4.3版。（本条依据中文维基百科「Starry Night」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Starry Night有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 系统要求 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Starry_Night"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-71037b9264.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-71037b9264.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Starry_Night"
+ }
+}

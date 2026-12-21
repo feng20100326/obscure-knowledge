@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-a6a19c835d",
+  "title": "砷铁镍",
+  "short_answer": "砷铁镍（英語：Oregonite），分子式为Ni2FeAs2，此名称是由美国俄勒冈州的Josephine Creek对包含镍+铁+砷化物矿物的矿物的第一次描述。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「砷铁镍」",
+   "chapter": "礦物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A0%B7%E9%93%81%E9%95%8D"
+  },
+  "tags": [
+   "六方晶系矿物",
+   "含铁矿物",
+   "礦物小作品"
+  ],
+  "body": [
+   "砷铁镍（英語：Oregonite），分子式为Ni2FeAs2，此名称是由美国俄勒冈州的Josephine Creek对包含镍+铁+砷化物矿物的矿物的第一次描述。",
+   "砷鐵鎳晶体属六方晶系，莫氏硬度为5。",
+   "== 來源 ==",
+   "砷鐵鎳除了其标准产地，已知的来源地有：俄罗斯的Chirnaisky Massif，与变质超镁铁矿相关的水热镍矿(針鎳礦，heazelwoodite)相关；赛普勒斯的Skouriatissa矿，与热液硫化物有关；以及加拿大蒂明斯的Kidd矿，在蛇纹岩中的铬铁矿沉积物里。",
+   "== 参考文献 =="
+  ],
+  "faq": [
+   {
+    "q": "砷铁镍是什么？",
+    "a": "砷铁镍（英語：Oregonite），分子式为Ni2FeAs2，此名称是由美国俄勒冈州的Josephine Creek对包含镍+铁+砷化物矿物的矿物的第一次描述。（本条依据中文维基百科「砷铁镍」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "砷铁镍有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：砷鐵鎳晶体属六方晶系，莫氏硬度为5。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A0%B7%E9%93%81%E9%95%8D"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6a19c835d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-a6a19c835d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A0%B7%E9%93%81%E9%95%8D"
+ }
+}

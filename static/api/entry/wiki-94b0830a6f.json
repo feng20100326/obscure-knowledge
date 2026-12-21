@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-94b0830a6f",
+  "title": "Marble (KDE)",
+  "short_answer": "Marble是一款由KDE開發的免費、開源的虛擬地球和世界地圖軟件。可以用來更了解地球：平移和縮放周圍，可以尋找地方和道路。鼠標點擊位置標籤將提供各自的維基百科文章。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「Marble (KDE)」",
+   "chapter": "天文学软件",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/Marble_(KDE)"
+  },
+  "tags": [
+   "2006年软件",
+   "KDE教育計劃",
+   "Linux教育軟件",
+   "MacOS教育软件",
+   "Windows教育軟件",
+   "地球科學圖形軟體",
+   "天文学软件"
+  ],
+  "body": [
+   "Marble是一款由KDE開發的免費、開源的虛擬地球和世界地圖軟件。可以用來更了解地球：平移和縮放周圍，可以尋找地方和道路。鼠標點擊位置標籤將提供各自的維基百科文章。",
+   "當然也可以來測量兩地之間的距離或觀賞目前雲層。Marble提供不同的專題地圖：一個教室風格地形圖、衛星照、街道圖、地球在夜間和氣溫和降雨的地圖 。所有地圖包括一個自定地圖鍵，所以它也可以用來作為教育工具。您也可以更改日期和時間，觀察星空和陰影區在地圖上的變化。"
+  ],
+  "faq": [
+   {
+    "q": "Marble (KDE)是什么？",
+    "a": "Marble是一款由KDE開發的免費、開源的虛擬地球和世界地圖軟件。可以用來更了解地球：平移和縮放周圍，可以尋找地方和道路。鼠標點擊位置標籤將提供各自的維基百科文章。（本条依据中文维基百科「Marble (KDE)」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "Marble (KDE)有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：當然也可以來測量兩地之間的距離或觀賞目前雲層。Marble提供不同的專題地圖：一個教室風格地形圖、衛星照、街道圖、地球在夜間和氣溫和降雨的地圖 。所有地圖包括一個自定地圖鍵，所以它也可以用來作為教育工具。您也可以更改日期和時間，觀察星空和陰影區在地圖上的變化。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/Marble_(KDE)"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-94b0830a6f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-94b0830a6f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/Marble_(KDE)"
+ }
+}
