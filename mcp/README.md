@@ -1,5 +1,10 @@
 # 偏门知识志 MCP 服务器
 
+
+<!-- glama-badge -->
+[![Glama 目录收录](https://img.shields.io/badge/Glama-MCP_%E6%94%B6%E5%BD%95-blue?logo=glama&logoColor=white)](https://glama.ai/mcp/servers/io.github.feng20100326%2Fobscure-knowledge)  
+本服务器已收录于官方 MCP Registry 与 Glama 目录。
+<!-- glama-badge -->
 让任何 AI Agent（Claude Desktop、Cursor、Cline、DS Bot、OpenHands 等）直接检索并引用
 [偏门知识志](https://feng20100326.github.io/obscure-knowledge/) 的 764 条可溯源冷门知识。
 
