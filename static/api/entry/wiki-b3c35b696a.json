@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b3c35b696a",
+  "title": "NGC 1182",
+  "short_answer": "NGC 1182 是波江座的一個螺旋星系。它在哈伯序列中屬於Sa。据估计，它距银河系1.48亿光年，直径约4万光年。它與星系NGC 1185、NGC 1208、NGC 1214、IC 1880位于天球中的同一区域。该天體由奥蒙德·斯通于1886年所发现。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「NGC 1182」",
+   "chapter": "天文小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/NGC_1182"
+  },
+  "tags": [
+   "波江座NGC天体",
+   "天文小作品"
+  ],
+  "body": [
+   "NGC 1182 是波江座的一個螺旋星系。它在哈伯序列中屬於Sa。据估计，它距银河系1.48亿光年，直径约4万光年。它與星系NGC 1185、NGC 1208、NGC 1214、IC 1880位于天球中的同一区域。该天體由奥蒙德·斯通于1886年所发现。",
+   "== 参考文献 ==",
+   "维基共享资源上的相關多媒體資源：NGC 1182",
+   "NED – NGC 1182",
+   "SEDS – NGC 1182",
+   "SIMBAD – NGC 1182"
+  ],
+  "faq": [
+   {
+    "q": "NGC 1182是什么？",
+    "a": "NGC 1182 是波江座的一個螺旋星系。它在哈伯序列中屬於Sa。据估计，它距银河系1.48亿光年，直径约4万光年。它與星系NGC 1185、NGC 1208、NGC 1214、IC 1880位于天球中的同一区域。该天體由奥蒙德·斯通于1886年所发现。（本条依据中文维基百科「NGC 1182」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "NGC 1182有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参考文献 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/NGC_1182"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3c35b696a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b3c35b696a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/NGC_1182"
+ }
+}

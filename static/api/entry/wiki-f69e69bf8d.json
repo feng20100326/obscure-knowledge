@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f69e69bf8d",
+  "title": "4U 0142+61",
+  "short_answer": "4U 0142+61是一顆位於仙后座的磁星，距離地球約13,000光年。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「4U 0142+61」",
+   "chapter": "天文小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/4U_0142%2B61"
+  },
+  "tags": [
+   "仙后座",
+   "脈衝星",
+   "天文小作品"
+  ],
+  "body": [
+   "4U 0142+61是一顆位於仙后座的磁星，距離地球約13,000光年。",
+   "根據2006年4月6日出版的《自然》雜誌報導，麻省理工的Deepto Chakrabarty等人發現有一原行星盤圍繞著這顆脈衝星，因此或可證明有不少中子星均擁有自己的脈衝星行星，推翻之前人們認為中子星的強大電磁輻射無法使行星誕生的說法。而該原行星盤亦含有不少較重的金屬元素。另外，這顆恆星約於距今10萬年前發生超新星爆發。",
+   "== 參考資料 ==",
+   "Spitzer Sees New Planet Disk Around Dead Star (SpaceDaily)（页面存档备份，存于互联网档案馆）",
+   "Planets around Dead Stars (NASA)",
+   "行星可能從已死恆星的餘燼中誕生"
+  ],
+  "faq": [
+   {
+    "q": "4U 0142+61是什么？",
+    "a": "4U 0142+61是一顆位於仙后座的磁星，距離地球約13,000光年。（本条依据中文维基百科「4U 0142+61」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "4U 0142+61有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：根據2006年4月6日出版的《自然》雜誌報導，麻省理工的Deepto Chakrabarty等人發現有一原行星盤圍繞著這顆脈衝星，因此或可證明有不少中子星均擁有自己的脈衝星行星，推翻之前人們認為中子星的強大電磁輻射無法使行星誕生的說法。而該原行星盤亦含有不少較重的金屬元素。另外，這顆恆星約於距今10萬年前發生超新星爆發。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/4U_0142%2B61"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f69e69bf8d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f69e69bf8d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/4U_0142%2B61"
+ }
+}

@@ -37,10 +37,21 @@ def live_total():
         return None
 
 
-def run(cmd, timeout=1800):
-    p = subprocess.run(cmd, cwd=str(ROOT), capture_output=True, text=True,
-                       encoding='utf-8', errors='ignore', timeout=timeout)
-    return p.returncode, (p.stdout or '') + (p.stderr or '')
+def run(cmd, timeout=1800, label=None):
+    """执行子进程。12-22 实测：原先不检查退出码，indexnow.py 因超时被砍时
+    静默失败（日志停在昨天却毫无提示）。现在失败会显式打印并返回非零码。"""
+    try:
+        p = subprocess.run(cmd, cwd=str(ROOT), capture_output=True, text=True,
+                           encoding='utf-8', errors='ignore', timeout=timeout)
+    except subprocess.TimeoutExpired:
+        print(f'  ! {" ".join(cmd[-2:])} 超时（>{timeout}s），已中断', flush=True)
+        return 124, ''
+    out = (p.stdout or '') + (p.stderr or '')
+    if p.returncode != 0:
+        name = label or cmd[-1]
+        print(f'  ! {name} 退出码 {p.returncode}，最后输出：', flush=True)
+        print('    ' + out.strip()[-500:].replace('\n', '\n    '), flush=True)
+    return p.returncode, out
 
 
 def acquire_lock():
@@ -144,9 +155,15 @@ def _main():
         print(f'  本次新增 {gained} 条')
 
     # 部署守护
-    rc, out = run([PY, 'tools\\deploy_guard.py', str(local_total())], timeout=1200)
+    rc, out = run([PY, 'tools\\deploy_guard.py', str(local_total())], timeout=1200,
+                  label='deploy_guard')
     print(out[-800:])
-    run([PY, 'tools\\indexnow.py'], timeout=300)
+    # IndexNow：12-22 首次因 300s 超时被静默砍掉，URL 涨到 2.8 万后 3 批 × 12 端点不够用
+    rc, out = run([PY, 'tools\\indexnow.py'], timeout=900, label='indexnow')
+    if rc == 0:
+        tail = [l for l in out.split('\n') if '成功' in l or '待推送' in l]
+        for l in tail:
+            print('  ' + l.strip())
     final = live_total()
     print(f'[{datetime.now():%H:%M:%S}] 线上={final} 本地={local_total()}')
 

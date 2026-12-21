@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5d5219cd8e",
+  "title": "塑膠數",
+  "short_answer": "塑膠數（英語：Plastic ratio）或銀數是一元三次方程 x3=x+1 的唯一一個實數根，其值為",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「塑膠數」",
+   "chapter": "數學小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A1%91%E8%86%A0%E6%95%B8"
+  },
+  "tags": [
+   "數學常數",
+   "無理數",
+   "數學小作品"
+  ],
+  "body": [
+   "塑膠數（英語：Plastic ratio）或銀數是一元三次方程 x3=x+1 的唯一一個實數根，其值為",
+   "12+162333+12−162333",
+   "約等於1.3247179572447460259609 （OEIS數列A060006）。",
+   "塑膠數對於佩蘭數列和巴都萬數列，就如黃金分割對於斐波那契數列——是兩項的比的極限。它亦是最小的皮索數。",
+   "== 塑膠數的來源 ==",
+   "塑膠數是方程x3=x+1的唯一實數根。"
+  ],
+  "faq": [
+   {
+    "q": "塑膠數是什么？",
+    "a": "塑膠數（英語：Plastic ratio）或銀數是一元三次方程 x3=x+1 的唯一一個實數根，其值為（本条依据中文维基百科「塑膠數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "塑膠數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：12+162333+12−162333 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A1%91%E8%86%A0%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d5219cd8e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5d5219cd8e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A1%91%E8%86%A0%E6%95%B8"
+ }
+}

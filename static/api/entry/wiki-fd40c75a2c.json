@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-fd40c75a2c",
+  "title": "9月英仙座流星雨",
+  "short_answer": "9月英仙座流星雨（學名：September Perseids, SPE）是一個有固定出現頻率的小流星雨，可能以英仙座ε為輻射點，發生時間介乎9月5日至9月21日，極大期約發生於9月9日。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「9月英仙座流星雨」",
+   "chapter": "天文小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/9%E6%9C%88%E8%8B%B1%E4%BB%99%E5%BA%A7%E6%B5%81%E6%98%9F%E9%9B%A8"
+  },
+  "tags": [
+   "流星雨",
+   "英仙座",
+   "天文小作品"
+  ],
+  "body": [
+   "9月英仙座流星雨（學名：September Perseids, SPE）是一個有固定出現頻率的小流星雨，可能以英仙座ε為輻射點，發生時間介乎9月5日至9月21日，極大期約發生於9月9日。",
+   "== 特徵 ==",
+   "9月英仙座流星雨的流星群較暗，速度亦快（每秒約64公里），數量不多（平均每小時5顆），不容易觀察。9月英仙座流星雨曾在2008年出現小爆發，原因未明。",
+   "== 參見 ==",
+   "英仙座",
+   "流星雨"
+  ],
+  "faq": [
+   {
+    "q": "9月英仙座流星雨是什么？",
+    "a": "9月英仙座流星雨（學名：September Perseids, SPE）是一個有固定出現頻率的小流星雨，可能以英仙座ε為輻射點，發生時間介乎9月5日至9月21日，極大期約發生於9月9日。（本条依据中文维基百科「9月英仙座流星雨」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "9月英仙座流星雨有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 特徵 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/9%E6%9C%88%E8%8B%B1%E4%BB%99%E5%BA%A7%E6%B5%81%E6%98%9F%E9%9B%A8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd40c75a2c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-fd40c75a2c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/9%E6%9C%88%E8%8B%B1%E4%BB%99%E5%BA%A7%E6%B5%81%E6%98%9F%E9%9B%A8"
+ }
+}
