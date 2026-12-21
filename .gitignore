@@ -45,3 +45,8 @@ tools/_ms_full.json
 
 _fetch_history.json
 
+
+# MCPB 构建产物与本地凭据（不入库）
+dist/
+_gh_tok.txt
+_npm_token.txt

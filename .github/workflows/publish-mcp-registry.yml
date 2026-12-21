@@ -1,0 +1,43 @@
+name: Publish to Official MCP Registry
+
+# 2026-12-21：打通官方 MCP Registry 发布（让外部 Agent 通过官方渠道发现并安装我们）。
+# 认证方式：GitHub Actions OIDC —— 不需要 PAT、不需要 npm 账号。
+# 包类型：MCPB（自托管 GitHub Release 资产），Registry 只校验 URL + sha256 + 可访问性。
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: mcp-registry-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+
+      - name: Download mcp-publisher
+        run: |
+          set -euo pipefail
+          os="linux"
+          arch="$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/v1.8.41"
+          curl --fail --location --silent --show-error --output mcp-publisher.tar.gz \
+            "${base_url}/mcp-publisher_${os}_${arch}.tar.gz"
+          tar xzf mcp-publisher.tar.gz mcp-publisher
+          chmod +x mcp-publisher
+          ./mcp-publisher --help | head -5
+
+      - name: Authenticate to MCP Registry (OIDC)
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish server to MCP Registry
+        run: ./mcp-publisher publish mcp/server.json
