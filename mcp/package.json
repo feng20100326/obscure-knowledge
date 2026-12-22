@@ -38,5 +38,25 @@
   "engines": {
     "node": ">=18"
   },
-  "mcpName": "io.github.feng20100326/obscure-knowledge"
+  "mcpName": "io.github.feng20100326/obscure-knowledge",
+  "clients": {
+    "obscure-knowledge": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server.mjs"
+      ],
+      "env": {
+        "OBSCURE_SITE": "https://feng20100326.github.io/obscure-knowledge"
+      }
+    }
+  },
+  "mcpConfig": {
+    "command": "node",
+    "args": [
+      "${__dirname}/server.mjs"
+    ],
+    "env": {
+      "OBSCURE_SITE": "https://feng20100326.github.io/obscure-knowledge"
+    }
+  }
 }

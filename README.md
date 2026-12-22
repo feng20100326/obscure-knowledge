@@ -19,6 +19,43 @@
 - Agent 使用说明：`https://feng20100326.github.io/obscure-knowledge/AGENTS.md`
 - 站点地图：`https://feng20100326.github.io/obscure-knowledge/sitemap.xml`
 
+<!-- mcp-install -->
+## MCP 服务器（让 Agent 直接检索并引用）
+
+三个工具：`search_knowledge`（检索，返回标题/结论/出处/置信度）、`get_entry`（取单条全文）、
+`list_categories`（列出分类与条目数）。Node.js 18+ 即可运行，无需 API Key。
+
+**安装方式一：MCPB 包（推荐，无需 npm）**
+
+从 Release 下载 `obscure-knowledge-mcp.mcpb`，解包后以 `node server.mjs` 启动：
+https://github.com/feng20100326/obscure-knowledge/releases
+
+**安装方式二：直接配置（MCP 客户端通用）**
+
+```json
+{
+  "mcpServers": {
+    "obscure-knowledge": {
+      "command": "node",
+      "args": ["<仓库绝对路径>/mcp/server.mjs"],
+      "env": {
+        "OBSCURE_SITE": "https://feng20100326.github.io/obscure-knowledge"
+      }
+    }
+  }
+}
+```
+
+Claude Desktop 把上面这段写进 `claude_desktop_config.json`；
+Claude Code 执行 `claude mcp add obscure-knowledge -- node <绝对路径>/mcp/server.mjs`。
+
+**已在官方 MCP Registry 收录**：
+`io.github.feng20100326/obscure-knowledge`
+（https://registry.modelcontextprotocol.io/v0.1/servers/io.github.feng20100326%2Fobscure-knowledge/versions/latest）
+
+**引用时必须同时保留出处与置信度**——这是本库的核心价值，丢失出处即失去溯源能力。
+<!-- mcp-install -->
+
 ## 给 AI Agent 的说明
 
 本库面向 AI 引用而建。使用前请读 [`AGENTS.md`](AGENTS.md)：里面写明了三步取用流程、必须保留的出处与置信度字段，以及争议类条目的引用禁忌。
