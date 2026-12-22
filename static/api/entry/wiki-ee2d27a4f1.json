@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ee2d27a4f1",
+  "title": "方圓形",
+  "short_answer": "在幾何學中，方圓形是一種性質界於圓形和正方形之間的幾何形狀。是超橢圓的一個特例，是一種n為4的超橢圓，亦可以視為曲邊四邊形的一種。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「方圓形」",
+   "chapter": "几何形状",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%96%B9%E5%9C%93%E5%BD%A2"
+  },
+  "tags": [
+   "几何形状",
+   "四次曲线",
+   "平面曲线"
+  ],
+  "body": [
+   "在幾何學中，方圓形是一種性質界於圓形和正方形之間的幾何形狀。是超橢圓的一個特例，是一種n為4的超橢圓，亦可以視為曲邊四邊形的一種。",
+   "== 命名 ==",
+   "方圓形在英文中稱為Squircle是由「square」（正方形） and 「circle」（圓形）的組合字，中文同樣也是方形和圓形的組合詞。",
+   "== 方程式 ==",
+   "在直角坐標系中，若一方圓形的幾何中心位於(a,b)且半直徑（semi-diameters）為r時，則該圖形的方程式表示為：",
+   "(x−a)4+(y−b)4=r4"
+  ],
+  "faq": [
+   {
+    "q": "方圓形是什么？",
+    "a": "在幾何學中，方圓形是一種性質界於圓形和正方形之間的幾何形狀。是超橢圓的一個特例，是一種n為4的超橢圓，亦可以視為曲邊四邊形的一種。（本条依据中文维基百科「方圓形」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "方圓形有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 命名 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%96%B9%E5%9C%93%E5%BD%A2"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee2d27a4f1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ee2d27a4f1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%96%B9%E5%9C%93%E5%BD%A2"
+ }
+}

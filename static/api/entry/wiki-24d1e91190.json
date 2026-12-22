@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-24d1e91190",
+  "title": "台灣菊石",
+  "short_answer": "高加索溝葉菊石台灣亞種（學名：Holcophylloceras caucasicum taiwanum），又名台灣菊石、台灣溝葉菊石，是生存在早白堊世海洋中的菊石。化石在北港出土。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「台灣菊石」",
+   "chapter": "古生物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E8%8F%8A%E7%9F%B3"
+  },
+  "tags": [
+   "台灣動物",
+   "台灣化石",
+   "台灣軟體動物",
+   "无效保护状况",
+   "白堊紀軟體動物",
+   "白堊紀頭足綱",
+   "古生物小作品"
+  ],
+  "body": [
+   "高加索溝葉菊石台灣亞種（學名：Holcophylloceras caucasicum taiwanum），又名台灣菊石、台灣溝葉菊石，是生存在早白堊世海洋中的菊石。化石在北港出土。",
+   "== 參考文獻 ==",
+   "林朝棨(1958)，臺灣新發現的侏羅紀菊石化石，鑛冶，第3卷第2期，62-64頁",
+   "C. C. Lin(1961)，On the Occurrence of Jurassic Ammonite Newly Found in Taiwan, China，ACTA GEOLOGICA TAIWANICA，No.9，PP.79-8",
+   "Chao-Chi Lin and Tunyow Huang(1974)，A New Name for the Ammonite Fossil from Peikang. Yunlin, Taiwan，ACTA GEOLOGICA TAIWANICA，No.17，P.37"
+  ],
+  "faq": [
+   {
+    "q": "台灣菊石是什么？",
+    "a": "高加索溝葉菊石台灣亞種（學名：Holcophylloceras caucasicum taiwanum），又名台灣菊石、台灣溝葉菊石，是生存在早白堊世海洋中的菊石。化石在北港出土。（本条依据中文维基百科「台灣菊石」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "台灣菊石有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 參考文獻 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E8%8F%8A%E7%9F%B3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-24d1e91190.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-24d1e91190.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E8%8F%8A%E7%9F%B3"
+ }
+}

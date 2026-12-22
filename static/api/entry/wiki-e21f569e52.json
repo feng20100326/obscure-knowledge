@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e21f569e52",
+  "title": "填充維度",
+  "short_answer": "數學中 ，填充维度是一種可用于定义度量空间中子集之维度的概念。某種程度上，填充維度和郝斯多夫維度是對偶的，因為填充維度是利用「填充」給定的子集來定義，而郝斯多夫維度是利用「覆蓋」給定的子集來定義。填充維度C.Tricot Jr.在1982年引入。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「填充維度」",
+   "chapter": "度量几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A1%AB%E5%85%85%E7%B6%AD%E5%BA%A6"
+  },
+  "tags": [
+   "分形",
+   "度量几何",
+   "維度論"
+  ],
+  "body": [
+   "數學中 ，填充维度是一種可用于定义度量空间中子集之维度的概念。某種程度上，填充維度和郝斯多夫維度是對偶的，因為填充維度是利用「填充」給定的子集來定義，而郝斯多夫維度是利用「覆蓋」給定的子集來定義。填充維度C.Tricot Jr.在1982年引入。",
+   "== 定義 ==",
+   "设(X,d)是度量空間且S⊆X，那麼對s≥0，定義S的s維的填充前測度（packing pre-measure）為",
+   "P0s(S)=lim supδ↓0{∑i∈Idiam(Bi)s||I|≤|ℕ|,球Bi∩Bj=∅∀i,j∈I,diam(Bi)≤δ,Bi 的 圓 心 ∈S∀i∈I}.",
+   "上式只是一个前測度，而非真正的测度，S的s維填充測度的定義是",
+   "Ps(S)=inf⁡{∑j∈JP0s(Sj)|S⊆⋃j∈JSj,|J|≤|N|},"
+  ],
+  "faq": [
+   {
+    "q": "填充維度是什么？",
+    "a": "數學中 ，填充维度是一種可用于定义度量空间中子集之维度的概念。某種程度上，填充維度和郝斯多夫維度是對偶的，因為填充維度是利用「填充」給定的子集來定義，而郝斯多夫維度是利用「覆蓋」給定的子集來定義。填充維度C.Tricot Jr.在1982年引入。（本条依据中文维基百科「填充維度」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "填充維度有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定義 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A1%AB%E5%85%85%E7%B6%AD%E5%BA%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e21f569e52.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e21f569e52.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A1%AB%E5%85%85%E7%B6%AD%E5%BA%A6"
+ }
+}

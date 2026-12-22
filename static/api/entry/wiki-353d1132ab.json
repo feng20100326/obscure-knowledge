@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-353d1132ab",
+  "title": "莫比乌斯变换",
+  "short_answer": "在几何学里, 莫比乌斯变换是一类从黎曼球面映射到自身的函数。用扩展复平面上的复数表示的话，其形式为：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「莫比乌斯变换」",
+   "chapter": "共形幾何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%AF%94%E4%B9%8C%E6%96%AF%E5%8F%98%E6%8D%A2"
+  },
+  "tags": [
+   "共形幾何",
+   "复分析",
+   "射影几何",
+   "李群"
+  ],
+  "body": [
+   "在几何学里, 莫比乌斯变换是一类从黎曼球面映射到自身的函数。用扩展复平面上的复数表示的话，其形式为：",
+   "f(z)=az+bcz+d",
+   "其中 z, a, b, c, d 为满足 ad − bc ≠ 0的（扩展）复数。",
+   "莫比乌斯变换也可以被分解为以下几个变换：把平面射影到球面上，把球体进行旋转、位移等任何变换，然后把它射影回平面上。",
+   "莫比乌斯变换是以数学家奥古斯特·费迪南德·莫比乌斯的名字命名的，它也被叫做单应变换（homographic transformation）或分式线性变换（linear fractional  transformation）。",
+   "== 简介 =="
+  ],
+  "faq": [
+   {
+    "q": "莫比乌斯变换是什么？",
+    "a": "在几何学里, 莫比乌斯变换是一类从黎曼球面映射到自身的函数。用扩展复平面上的复数表示的话，其形式为：（本条依据中文维基百科「莫比乌斯变换」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "莫比乌斯变换有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：f(z)=az+bcz+d 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%AF%94%E4%B9%8C%E6%96%AF%E5%8F%98%E6%8D%A2"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-353d1132ab.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-353d1132ab.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E6%AF%94%E4%B9%8C%E6%96%AF%E5%8F%98%E6%8D%A2"
+ }
+}

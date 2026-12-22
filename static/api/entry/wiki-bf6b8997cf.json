@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-bf6b8997cf",
+  "title": "電荷共軛宇稱",
+  "short_answer": "物理學中，電荷共軛宇稱（英語：charge conjugate parity、charge parity或C  parity，可標為CP）是粒子的相乘量子數，用以描述一些粒子在電荷共軛的對稱運算下的行為。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「電荷共軛宇稱」",
+   "chapter": "對稱",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9B%BB%E8%8D%B7%E5%85%B1%E8%BB%9B%E5%AE%87%E7%A8%B1"
+  },
+  "tags": [
+   "對稱",
+   "量子力学",
+   "量子场论"
+  ],
+  "body": [
+   "物理學中，電荷共軛宇稱（英語：charge conjugate parity、charge parity或C  parity，可標為CP）是粒子的相乘量子數，用以描述一些粒子在電荷共軛的對稱運算下的行為。",
+   "電荷共軛改變所有量子荷（quantum charge）的正負號，這些量子荷為相加量子數，包括有電荷、重子數與輕子數，以及味荷如奇異數、魅數、底數、頂數與同位旋（I3）。相對地，電荷共軛不改變粒子的質量、線動量或自旋。",
+   "== 數學形式 ==",
+   "考慮一運算𝒞可將一粒子轉變成其反粒子：",
+   "𝒞|ψ⟩=|ψ¯⟩。",
+   "兩個狀態都必須是可歸一化，因此"
+  ],
+  "faq": [
+   {
+    "q": "電荷共軛宇稱是什么？",
+    "a": "物理學中，電荷共軛宇稱（英語：charge conjugate parity、charge parity或C  parity，可標為CP）是粒子的相乘量子數，用以描述一些粒子在電荷共軛的對稱運算下的行為。（本条依据中文维基百科「電荷共軛宇稱」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "電荷共軛宇稱有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：電荷共軛改變所有量子荷（quantum charge）的正負號，這些量子荷為相加量子數，包括有電荷、重子數與輕子數，以及味荷如奇異數、魅數、底數、頂數與同位旋（I3）。相對地，電荷共軛不改變粒子的質量、線動量或自旋。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9B%BB%E8%8D%B7%E5%85%B1%E8%BB%9B%E5%AE%87%E7%A8%B1"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf6b8997cf.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-bf6b8997cf.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%9B%BB%E8%8D%B7%E5%85%B1%E8%BB%9B%E5%AE%87%E7%A8%B1"
+ }
+}

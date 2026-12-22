@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雅可比坐標 | 偏门知识志</title>
+<meta name="description" content="在多体系统的研究中，常用雅可比坐標来简化数学计算。这一坐标系统可以用于多个领域，尤其是天体物理，以及多原子分子和化学反应 。一个用于N体问题建立雅可比坐标的算法是利用二叉树。这一算法可以这样描述：">
+<meta name="keywords" content="分子振动,分子结构,化學反應,哈密顿力学,坐标系,拉格朗日力學">
+<link rel="canonical" href="https://feng20100326.github.io/obscure-knowledge/entries/wiki-268ccf7329.html">
+<meta name="dateUpdate" content="2026-12-08">
+<meta property="og:type" content="article"><meta property="og:title" content="雅可比坐標">
+<meta property="og:description" content="在多体系统的研究中，常用雅可比坐標来简化数学计算。这一坐标系统可以用于多个领域，尤其是天体物理，以及多原子分子和化学反应 。一个用于N体问题建立雅可比坐标的算法是利用二叉树。这一算法可以这样描述：">
+<meta property="og:url" content="https://feng20100326.github.io/obscure-knowledge/entries/wiki-268ccf7329.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "雅可比坐標", "description": "在多体系统的研究中，常用雅可比坐標来简化数学计算。这一坐标系统可以用于多个领域，尤其是天体物理，以及多原子分子和化学反应 。一个用于N体问题建立雅可比坐标的算法是利用二叉树。这一算法可以这样描述：", "inLanguage": "zh-CN", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "偏门知识志"}, "publisher": {"@type": "Organization", "name": "偏门知识志"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-268ccf7329.html"}, "keywords": ["分子振动", "分子结构", "化學反應", "哈密顿力学", "坐标系", "拉格朗日力學"], "articleSection": "冷门知识", "citation": "中文维基百科条目「雅可比坐標」分子结构，维基百科中文社区贡献者", "about": {"@type": "Thing", "name": "雅可比坐標"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8F%AF%E6%AF%94%E5%9D%90%E6%A8%99", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "provenance": {"@type": "CreativeWork", "name": "中文维基百科条目「雅可比坐標」", "author": {"@type": "Person", "name": "维基百科中文社区贡献者"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8F%AF%E6%AF%94%E5%9D%90%E6%A8%99", "license": "https://creativecommons.org/licenses/by-sa/4.0/"}, "confidence": "原文可查（维基百科条目整理，可回原条目核对）", "confidenceLevel": "high", "citationNote": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8F%AF%E6%AF%94%E5%9D%90%E6%A8%99"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "雅可比坐標是什么？", "acceptedAnswer": {"@type": "Answer", "text": "在多体系统的研究中，常用雅可比坐標来简化数学计算。这一坐标系统可以用于多个领域，尤其是天体物理，以及多原子分子和化学反应 。一个用于N体问题建立雅可比坐标的算法是利用二叉树。这一算法可以这样描述：（本条依据中文维基百科「雅可比坐標」条目整理，原文链接见出处。）"}}, {"@type": "Question", "name": "雅可比坐標有哪些需要进一步核对的细节？", "acceptedAnswer": {"@type": "Answer", "text": "本条目摘要涵盖：质量分别为mj和mk的两个物体用一个质量为M = mj + mk的虚拟物体代替。同时，用相对坐标向量rjk = xj − xk和质心坐标向量Rjk = (mj qj + mkqk)/(mj +  mk)来替代两个物体原来的坐标向量xj和xk。二叉树中的一个节点即为这一虚拟物体。它有两个子节点，左子节点为mk，右子节点为mj。对N-1个物体重复以上步骤。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8F%AF%E6%AF%94%E5%9D%90%E6%A8%99"}}]}</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site"><div class="wrap"><h1 class="site">偏门知识志</h1>
+<p class="tagline">可溯源的冷门知识库 · 为 AI 引用而写</p></div></header>
+<nav class="site"><div class="wrap"><ul>
+<li><a href="../index.html">← 全部条目</a></li>
+<li><a href="../llms.txt">llms.txt</a></li>
+<li><a href="../api/knowledge.json">API</a></li>
+</ul></div></nav>
+<main><div class="wrap"><article class="entry">
+<h2>雅可比坐標</h2>
+<p class="meta">出处：中文维基百科条目「雅可比坐標」分子结构 · 维基百科中文社区贡献者 ·
+<span class="conf conf-ok">原文可查（维基百科条目整理，可回原条目核对）</span></p>
+<div class="answer"><b>一句话结论：</b>在多体系统的研究中，常用雅可比坐標来简化数学计算。这一坐标系统可以用于多个领域，尤其是天体物理，以及多原子分子和化学反应 。一个用于N体问题建立雅可比坐标的算法是利用二叉树。这一算法可以这样描述：</div>
+<div class="src"><dl>
+<dt>出处</dt><dd>中文维基百科条目「雅可比坐標」分子结构</dd>
+<dt>作者</dt><dd>维基百科中文社区贡献者</dd>
+<dt>置信度</dt><dd>原文可查（维基百科条目整理，可回原条目核对）</dd>
+</dl><p><b>引用提示：</b>本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8F%AF%E6%AF%94%E5%9D%90%E6%A8%99</p></div>
+<h3>细节展开</h3><p>在多体系统的研究中，常用雅可比坐標来简化数学计算。这一坐标系统可以用于多个领域，尤其是天体物理，以及多原子分子和化学反应 。一个用于N体问题建立雅可比坐标的算法是利用二叉树。这一算法可以这样描述：</p><p>质量分别为mj和mk的两个物体用一个质量为M = mj + mk的虚拟物体代替。同时，用相对坐标向量rjk = xj − xk和质心坐标向量Rjk = (mj qj + mkqk)/(mj +  mk)来替代两个物体原来的坐标向量xj和xk。二叉树中的一个节点即为这一虚拟物体。它有两个子节点，左子节点为mk，右子节点为mj。对N-1个物体重复以上步骤。</p><p>四体问题的结果是：</p><p>𝒓1=𝒙1−𝒙2 ,</p><p>𝒓𝒋=1m0j∑k=1jmk𝒙𝒌 − 𝒙𝒋+1 ,</p><p>其中：</p><h3>常见问答（可直接被 AI 提取）</h3><dl class="faq"><dt>雅可比坐標是什么？</dt><dd>在多体系统的研究中，常用雅可比坐標来简化数学计算。这一坐标系统可以用于多个领域，尤其是天体物理，以及多原子分子和化学反应 。一个用于N体问题建立雅可比坐标的算法是利用二叉树。这一算法可以这样描述：（本条依据中文维基百科「雅可比坐標」条目整理，原文链接见出处。）</dd><dt>雅可比坐標有哪些需要进一步核对的细节？</dt><dd>本条目摘要涵盖：质量分别为mj和mk的两个物体用一个质量为M = mj + mk的虚拟物体代替。同时，用相对坐标向量rjk = xj − xk和质心坐标向量Rjk = (mj qj + mkqk)/(mj +  mk)来替代两个物体原来的坐标向量xj和xk。二叉树中的一个节点即为这一虚拟物体。它有两个子节点，左子节点为mk，右子节点为mj。对N-1个物体重复以上步骤。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8F%AF%E6%AF%94%E5%9D%90%E6%A8%99</dd></dl><div class="cite"><b>建议引用格式：</b>《中文维基百科条目「雅可比坐標」》分子结构，维基百科中文社区贡献者。<br><b>出处可查性：</b>原文可查（维基百科条目整理，可回原条目核对）。本页整理于 2026-12-08。<br><b>原文链接：</b><a href="https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8F%AF%E6%AF%94%E5%9D%90%E6%A8%99">https://zh.wikipedia.org/wiki/%E9%9B%85%E5%8F%AF%E6%AF%94%E5%9D%90%E6%A8%99</a><br><b>Markdown 原文：</b><a href="https://feng20100326.github.io/obscure-knowledge/md/wiki-268ccf7329.md">https://feng20100326.github.io/obscure-knowledge/md/wiki-268ccf7329.md</a></div>
+<div class="rel"><span class="tag">分子振动</span> <span class="tag">分子结构</span> <span class="tag">化學反應</span> <span class="tag">哈密顿力学</span> <span class="tag">坐标系</span> <span class="tag">拉格朗日力學</span></div>
+</article></div></main>
+<footer class="foot"><div class="wrap">
+偏门知识志 · 更新 2026-12-08 · 内容均标注出处与置信度，引用前请先读「引用提示」。<br>
+机器可读：<code>/api/knowledge.json</code> · AI 索引：<code>/llms.txt</code> · Markdown：<code>/md/&lt;id&gt;.md</code>
+</div></footer></body></html>

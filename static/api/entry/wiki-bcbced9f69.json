@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-bcbced9f69",
+  "title": "日本莽草",
+  "short_answer": "日本莽草（学名：Illicium anisatum），在台湾也称白花八角，为五味子科八角屬常綠喬木。与八角相似，但剧毒，不可食用。可用于製香供佛。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「日本莽草」",
+   "chapter": "香",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%8E%BD%E8%8D%89"
+  },
+  "tags": [
+   "八角属",
+   "有毒植物",
+   "香"
+  ],
+  "body": [
+   "日本莽草（学名：Illicium anisatum），在台湾也称白花八角，为五味子科八角屬常綠喬木。与八角相似，但剧毒，不可食用。可用于製香供佛。",
+   "== 特徵 ==",
+   "常綠喬木，高約10公尺，樹幹灰褐色。葉為長橢圓形，大多生長在枝條的頂端，冬天時不會掉落。花季為每年3-4月，由十幾枚花瓣細長的淡黃色的花朵組成花被，性喜冷涼氣候且耐寒。",
+   "日本莽草的聚合果由7至8个蓇葖果组成。",
+   "== 分布 ==",
+   "分布區域包含日本本州中部以南、四國、九州及中国。"
+  ],
+  "faq": [
+   {
+    "q": "日本莽草是什么？",
+    "a": "日本莽草（学名：Illicium anisatum），在台湾也称白花八角，为五味子科八角屬常綠喬木。与八角相似，但剧毒，不可食用。可用于製香供佛。（本条依据中文维基百科「日本莽草」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "日本莽草有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 特徵 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%8E%BD%E8%8D%89"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcbced9f69.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-bcbced9f69.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%8E%BD%E8%8D%89"
+ }
+}

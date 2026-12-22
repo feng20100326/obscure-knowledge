@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8508859d10",
+  "title": "寬顴弓獸",
+  "short_answer": "寬顴弓獸（學名Euryzygoma）是澳洲一屬已滅絕的有袋類。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「寬顴弓獸」",
+   "chapter": "古生物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AF%AC%E9%A1%B4%E5%BC%93%E7%8D%B8"
+  },
+  "tags": [
+   "1921年描述的分类群",
+   "澳大利亞史前哺乳動物",
+   "澳大利亞哺乳動物",
+   "雙門齒科",
+   "古生物小作品"
+  ],
+  "body": [
+   "寬顴弓獸（學名Euryzygoma）是澳洲一屬已滅絕的有袋類。",
+   "== 參考 ==",
+   "\"Australia's Lost World: Prehistoric Animals of Riversleigh\" by Michael Archer, Suzanne J. Hand, and Henk Godthelp",
+   "\"Prehistoric Mammals of Australia and New Guinea: One Hundred Million Years of Evolution\" by John A. Long, Michael Archer, Timothy Flannery, and Suzanne Hand"
+  ],
+  "faq": [
+   {
+    "q": "寬顴弓獸是什么？",
+    "a": "寬顴弓獸（學名Euryzygoma）是澳洲一屬已滅絕的有袋類。（本条依据中文维基百科「寬顴弓獸」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "寬顴弓獸有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 參考 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AF%AC%E9%A1%B4%E5%BC%93%E7%8D%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8508859d10.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8508859d10.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AF%AC%E9%A1%B4%E5%BC%93%E7%8D%B8"
+ }
+}

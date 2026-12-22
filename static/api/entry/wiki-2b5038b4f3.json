@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2b5038b4f3",
+  "title": "圓柱坐標系",
+  "short_answer": "圓柱坐標系（英語：cylindrical coordinate system）是一種三維坐標系統。它是二維極坐標系往 z-軸的延伸。添加的第三個坐標 z 專門用來表示P點離 xy-平面的高低。按照國際標準化組織建立的約定 (ISO 31-11) ，徑向距離、方位角、高度，分別標記為  (ρ, ϕ, z) 。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「圓柱坐標系」",
+   "chapter": "坐标系",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9C%93%E6%9F%B1%E5%9D%90%E6%A8%99%E7%B3%BB"
+  },
+  "tags": [
+   "坐标系"
+  ],
+  "body": [
+   "圓柱坐標系（英語：cylindrical coordinate system）是一種三維坐標系統。它是二維極坐標系往 z-軸的延伸。添加的第三個坐標 z 專門用來表示P點離 xy-平面的高低。按照國際標準化組織建立的約定 (ISO 31-11) ，徑向距離、方位角、高度，分別標記為  (ρ, ϕ, z) 。",
+   "== 定義 ==",
+   "如圖右，P點的圓柱坐標是 (ρ, ϕ, z) 。",
+   "ρ 是P點與 z-軸的垂直距離。",
+   "ϕ 是線OP在 xy-面的投影線與正 x-軸之間的夾角。",
+   "z 與直角坐標的 z 等值。"
+  ],
+  "faq": [
+   {
+    "q": "圓柱坐標系是什么？",
+    "a": "圓柱坐標系（英語：cylindrical coordinate system）是一種三維坐標系統。它是二維極坐標系往 z-軸的延伸。添加的第三個坐標 z 專門用來表示P點離 xy-平面的高低。按照國際標準化組織建立的約定 (ISO 31-11) ，徑向距離、方位角、高度，分別標記為  (ρ, ϕ, z) 。（本条依据中文维基百科「圓柱坐標系」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "圓柱坐標系有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定義 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9C%93%E6%9F%B1%E5%9D%90%E6%A8%99%E7%B3%BB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b5038b4f3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2b5038b4f3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9C%93%E6%9F%B1%E5%9D%90%E6%A8%99%E7%B3%BB"
+ }
+}

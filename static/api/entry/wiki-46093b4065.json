@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-46093b4065",
+  "title": "图册",
+  "short_answer": "在数学，特别是在拓扑学中，一个图册（英語：atlas）描述了一个流形如何装备一个微分结构。每一小块由一个卡（英語：chart）给出（也称为坐标卡，coordinate chart，或局部坐标系，local coordinate system）。以圖冊來定義流形的概念由夏尔·埃雷斯曼於1943年所提出。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「图册」",
+   "chapter": "坐标系",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%86%8C"
+  },
+  "tags": [
+   "全部需要合併的條目頁面",
+   "坐标系",
+   "微分拓扑学"
+  ],
+  "body": [
+   "在数学，特别是在拓扑学中，一个图册（英語：atlas）描述了一个流形如何装备一个微分结构。每一小块由一个卡（英語：chart）给出（也称为坐标卡，coordinate chart，或局部坐标系，local coordinate system）。以圖冊來定義流形的概念由夏尔·埃雷斯曼於1943年所提出。",
+   "== 卡 ==",
+   "流形 ℳ 上的一个卡（或区图）是 ℳ 的一个开集 U 到 ℝn 中开集 V 的一个同胚映射φ:U→V。",
+   "卡的定义与图册的定义密切相关。",
+   "== 定义 ==",
+   "流形 ℳ 上的一个图册是一族 ℳ 上的卡 𝒜={(Uα,φα)}，使得其定义域覆盖整个 ℳ 。"
+  ],
+  "faq": [
+   {
+    "q": "图册是什么？",
+    "a": "在数学，特别是在拓扑学中，一个图册（英語：atlas）描述了一个流形如何装备一个微分结构。每一小块由一个卡（英語：chart）给出（也称为坐标卡，coordinate chart，或局部坐标系，local coordinate system）。以圖冊來定義流形的概念由夏尔·埃雷斯曼於1943年所提出。（本条依据中文维基百科「图册」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "图册有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 卡 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%86%8C"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-46093b4065.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-46093b4065.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9B%BE%E5%86%8C"
+ }
+}

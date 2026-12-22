@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f332bbfb93",
+  "title": "完备空间",
+  "short_answer": "完备空间，或称完备度量空间（英語：Complete metric space）是具有下述性质的一种度量空间：空间中的任何柯西序列都收敛在该空间之内。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「完备空间」",
+   "chapter": "度量几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AE%8C%E5%A4%87%E7%A9%BA%E9%97%B4"
+  },
+  "tags": [
+   "度量几何",
+   "数学分析",
+   "点集拓扑学"
+  ],
+  "body": [
+   "完备空间，或称完备度量空间（英語：Complete metric space）是具有下述性质的一种度量空间：空间中的任何柯西序列都收敛在该空间之内。",
+   "== 例子 ==",
+   "有理数空间不是完备的，因为2的有限位小数表示是一个柯西序列，但是其极限2不在有理数空间内。",
+   "实数空间是完备的",
+   "开区间(0,1)不是完备的。序列(12,13,14,15,⋯)是柯西序列但其不收敛於(0,1)中任何的点。",
+   "令S为任一集合，SN为S中的所有序列。如下定义SN上任意两个序列(xn)和(yn)的距离：如果存在某个最小的N，使xN≠yN，那么定义距离为1N；否则（所有的对应项都相等）距离为0。按此方式定义的度量空间是完备的。该空间同胚于离散空间S的可数个副本的积。"
+  ],
+  "faq": [
+   {
+    "q": "完备空间是什么？",
+    "a": "完备空间，或称完备度量空间（英語：Complete metric space）是具有下述性质的一种度量空间：空间中的任何柯西序列都收敛在该空间之内。（本条依据中文维基百科「完备空间」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "完备空间有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 例子 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AE%8C%E5%A4%87%E7%A9%BA%E9%97%B4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f332bbfb93.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f332bbfb93.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AE%8C%E5%A4%87%E7%A9%BA%E9%97%B4"
+ }
+}

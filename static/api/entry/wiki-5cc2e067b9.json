@@ -1,0 +1,47 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5cc2e067b9",
+  "title": "亞歷山大·辛欽",
+  "short_answer": "亞歷山大·雅科夫列維奇·辛欽（俄語：Алекса́ндр Я́ковлевич Хи́нчин，法語：Alexandre Khintchine﹐英語：Aleksandr Yakovlevich Khinchin，1894年7月19日—1959年11月8日），前蘇聯數學家，是蘇聯概率論學派的重要奠基人之一。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「亞歷山大·辛欽」",
+   "chapter": "数论学家",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%9E%E6%AD%B7%E5%B1%B1%E5%A4%A7%C2%B7%E8%BE%9B%E6%AC%BD"
+  },
+  "tags": [
+   "1894年出生",
+   "1959年逝世",
+   "20世纪数学家",
+   "俄罗斯数学家",
+   "卡卢加省人",
+   "安葬于顿河修道院公墓者",
+   "数论学家"
+  ],
+  "body": [
+   "亞歷山大·雅科夫列維奇·辛欽（俄語：Алекса́ндр Я́ковлевич Хи́нчин，法語：Alexandre Khintchine﹐英語：Aleksandr Yakovlevich Khinchin，1894年7月19日—1959年11月8日），前蘇聯數學家，是蘇聯概率論學派的重要奠基人之一。",
+   "== 生平 ==",
+   "辛欽生於俄羅斯帝國卡盧加州孔德羅沃，他的父親是一名工程師。辛欽高中時就對數學產生了濃厚的興趣。1911年辛欽高中畢業，同年他考上了莫斯科大學，並成為了盧津學派的首批學員。1916年辛欽從莫斯科大學畢業並留從事研究工作。幾年後他開始在莫斯科和伊萬諾沃的多所大學裡教學。1927年辛欽成為了莫斯科大學的教授。1935年時辛欽曾短暫離開莫斯科，來到了薩拉托夫國立大學，1937年辛欽就回到了莫斯科大學。",
+   "== 學術研究 ==",
+   "1916至1922年間，辛欽發表的論文都專注於函數的測度理論（英語：Measure theory of functions），並推廣了当茹瓦積分（英語：Denjoy integral）。",
+   "辛欽被認為是是現代概率論的創始人。1923至1925年間，辛欽把函數測量論中（Metric theory of functions）的研究方法運用到了概率論和數論上，於1924年發明了重對數律（英語：law of iterated logarithms）。其後，辛欽創立了平稳過程的基本理論。"
+  ],
+  "faq": [
+   {
+    "q": "亞歷山大·辛欽是什么？",
+    "a": "亞歷山大·雅科夫列維奇·辛欽（俄語：Алекса́ндр Я́ковлевич Хи́нчин，法語：Alexandre Khintchine﹐英語：Aleksandr Yakovlevich Khinchin，1894年7月19日—1959年11月8日），前蘇聯數學家，是蘇聯概率論學派的重要奠基人之一。（本条依据中文维基百科「亞歷山大·辛欽」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "亞歷山大·辛欽有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 生平 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%9E%E6%AD%B7%E5%B1%B1%E5%A4%A7%C2%B7%E8%BE%9B%E6%AC%BD"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cc2e067b9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5cc2e067b9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%9E%E6%AD%B7%E5%B1%B1%E5%A4%A7%C2%B7%E8%BE%9B%E6%AC%BD"
+ }
+}

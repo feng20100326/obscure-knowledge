@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-d07441f264",
+  "title": "马兰·梅森",
+  "short_answer": "马兰·梅森（法語：Marin Mersenne，法語發音：[maʁɛ̃ mɛʁsɛn]，1588年9月8日—1648年9月1日），法国博学家。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「马兰·梅森」",
+   "chapter": "数论学家",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%B0%C2%B7%E6%A2%85%E6%A3%AE"
+  },
+  "tags": [
+   "1588年出生",
+   "1648年逝世",
+   "17世紀法國人",
+   "天主教教士科学家",
+   "数论学家",
+   "法国数学家"
+  ],
+  "body": [
+   "马兰·梅森（法語：Marin Mersenne，法語發音：[maʁɛ̃ mɛʁsɛn]，1588年9月8日—1648年9月1日），法国博学家。",
+   "== 生平 ==",
+   "梅森1611年进入修道院，成为法国最小兄弟会會士。1626年，他把自己在巴黎的修道室办成了科学家聚会场所和交流信息中心，称为“梅森学院”。他与同时代的最伟大的数学家保持经常的通信联系，和“业余数学王子”费马是好朋友。梅森编辑过多位希腊数学家的著作，并对其中的的课题用出论述，尤其是以梅森素数闻名，并于1644年发表的《物理数学随感》（Cogitata physico—mathe-matica）中讨论它。其著作《宇宙和谐》（Harmonie universelle）一书，是记录当代乐器的一份珍贵的史料。1648年9月1日，梅森于巴黎逝世。",
+   "== 参考资料 =="
+  ],
+  "faq": [
+   {
+    "q": "马兰·梅森是什么？",
+    "a": "马兰·梅森（法語：Marin Mersenne，法語發音：[maʁɛ̃ mɛʁsɛn]，1588年9月8日—1648年9月1日），法国博学家。（本条依据中文维基百科「马兰·梅森」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "马兰·梅森有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 生平 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%B0%C2%B7%E6%A2%85%E6%A3%AE"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-d07441f264.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-d07441f264.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%B0%C2%B7%E6%A2%85%E6%A3%AE"
+ }
+}

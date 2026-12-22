@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-81576279d2",
+  "title": "豪斯多夫距离",
+  "short_answer": "豪斯多夫距离（英語：Hausdorff distance）量度度量空间中紧子集之间的距离。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「豪斯多夫距离」",
+   "chapter": "度量几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B1%AA%E6%96%AF%E5%A4%9A%E5%A4%AB%E8%B7%9D%E7%A6%BB"
+  },
+  "tags": [
+   "度量几何",
+   "距离"
+  ],
+  "body": [
+   "豪斯多夫距离（英語：Hausdorff distance）量度度量空间中紧子集之间的距离。",
+   "== 定义 ==",
+   "设X和Y是度量空间M的两个紧子集。那么豪斯多夫距离dH(X,Y)是最小的数r使得X的闭r—邻域包含Y，Y的闭r—邻域也包含X。换句话说，若d(x, y)表M中的距离，那么",
+   "dH(X,Y)=max⁡{supx∈Xinfy∈Yd(x,y),supy∈Yinfx∈Xd(x,y)}.",
+   "这距离函数令M的所有紧子集组成的集成为度量空间，且记为F(M)。F(M)的拓扑只是依赖于M的拓扑。若M是紧的，则F(M)也是。",
+   "豪斯多夫空间也可以照样定义在M的闭非紧子集上，但距离可能是无限大，F(M)的拓扑不只依赖于M的拓扑，也依赖于M的特有度量。非闭子集间的豪斯多夫距离可以定义为它们的闭包的豪斯多夫距离。这给予M的所有子集组成的集一个伪度量。（两个有相同闭包的子集的豪斯多夫距离是零）。"
+  ],
+  "faq": [
+   {
+    "q": "豪斯多夫距离是什么？",
+    "a": "豪斯多夫距离（英語：Hausdorff distance）量度度量空间中紧子集之间的距离。（本条依据中文维基百科「豪斯多夫距离」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "豪斯多夫距离有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 定义 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B1%AA%E6%96%AF%E5%A4%9A%E5%A4%AB%E8%B7%9D%E7%A6%BB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-81576279d2.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-81576279d2.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B1%AA%E6%96%AF%E5%A4%9A%E5%A4%AB%E8%B7%9D%E7%A6%BB"
+ }
+}

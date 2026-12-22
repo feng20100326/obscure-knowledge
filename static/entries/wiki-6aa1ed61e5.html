@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>編輯距離 | 偏门知识志</title>
+<meta name="description" content="編輯距離是針對二個字符串（例如英文字）的差異程度的量化量測，量測方式是看至少需要多少次的處理才能將一個字符串變成另一個字符串。編輯距離可以用在自然语言处理中，例如拼寫檢查可以根據一個拼錯的字和其他正確的字的編輯距離，判斷哪一個（或哪幾個）是比較可能的字。DNA也可以視為用A、C、G和T組成的字符串，">
+<meta name="keywords" content="信息论,字符串,字符串相似性度量,字符串算法,度量几何">
+<link rel="canonical" href="https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa1ed61e5.html">
+<meta name="dateUpdate" content="2026-12-08">
+<meta property="og:type" content="article"><meta property="og:title" content="編輯距離">
+<meta property="og:description" content="編輯距離是針對二個字符串（例如英文字）的差異程度的量化量測，量測方式是看至少需要多少次的處理才能將一個字符串變成另一個字符串。編輯距離可以用在自然语言处理中，例如拼寫檢查可以根據一個拼錯的字和其他正確的字的編輯距離，判斷哪一個（或哪幾個）是比較可能的字。DNA也可以視為用A、C、G和T組成的字符串，">
+<meta property="og:url" content="https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa1ed61e5.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "編輯距離", "description": "編輯距離是針對二個字符串（例如英文字）的差異程度的量化量測，量測方式是看至少需要多少次的處理才能將一個字符串變成另一個字符串。編輯距離可以用在自然语言处理中，例如拼寫檢查可以根據一個拼錯的字和其他正確的字的編輯距離，判斷哪一個（或哪幾個）是比較可能的字。DNA也可以視為用A、C、G和T組成的字符串，因此編輯距離也用在生物信息学中，判斷二個DNA的類似程度。Unix 下的 diff 及 patch 即是利用编辑距离来进行文本编辑对比的例子", "inLanguage": "zh-CN", "dateModified": "2026-12-08", "author": {"@type": "Organization", "name": "偏门知识志"}, "publisher": {"@type": "Organization", "name": "偏门知识志"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa1ed61e5.html"}, "keywords": ["信息论", "字符串", "字符串相似性度量", "字符串算法", "度量几何"], "articleSection": "冷门知识", "citation": "中文维基百科条目「編輯距離」度量几何，维基百科中文社区贡献者", "about": {"@type": "Thing", "name": "編輯距離"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%BC%AF%E8%B7%9D%E9%9B%A2", "license": "https://creativecommons.org/licenses/by-sa/4.0/", "provenance": {"@type": "CreativeWork", "name": "中文维基百科条目「編輯距離」", "author": {"@type": "Person", "name": "维基百科中文社区贡献者"}, "isBasedOn": "https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%BC%AF%E8%B7%9D%E9%9B%A2", "license": "https://creativecommons.org/licenses/by-sa/4.0/"}, "confidence": "原文可查（维基百科条目整理，可回原条目核对）", "confidenceLevel": "high", "citationNote": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%BC%AF%E8%B7%9D%E9%9B%A2"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "編輯距離是什么？", "acceptedAnswer": {"@type": "Answer", "text": "編輯距離是針對二個字符串（例如英文字）的差異程度的量化量測，量測方式是看至少需要多少次的處理才能將一個字符串變成另一個字符串。編輯距離可以用在自然语言处理中，例如拼寫檢查可以根據一個拼錯的字和其他正確的字的編輯距離，判斷哪一個（或哪幾個）是比較可能的字。DNA也可以視為用A、C、G和T組成的字符串，因此編輯距離也用在生物信息学中，判斷二個DNA的類似程度。Unix 下的 diff 及 patch 即是利用编辑距离来进行文本编辑对比的例子（本条依据中文维基百科「編輯距離」条目整理，原文链接见出处。）"}}, {"@type": "Question", "name": "編輯距離有哪些需要进一步核对的细节？", "acceptedAnswer": {"@type": "Answer", "text": "本条目摘要涵盖：編輯距離有幾種不同的定義，差異在可以對字符串進行的處理。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%BC%AF%E8%B7%9D%E9%9B%A2"}}]}</script>
+<link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header class="site"><div class="wrap"><h1 class="site">偏门知识志</h1>
+<p class="tagline">可溯源的冷门知识库 · 为 AI 引用而写</p></div></header>
+<nav class="site"><div class="wrap"><ul>
+<li><a href="../index.html">← 全部条目</a></li>
+<li><a href="../llms.txt">llms.txt</a></li>
+<li><a href="../api/knowledge.json">API</a></li>
+</ul></div></nav>
+<main><div class="wrap"><article class="entry">
+<h2>編輯距離</h2>
+<p class="meta">出处：中文维基百科条目「編輯距離」度量几何 · 维基百科中文社区贡献者 ·
+<span class="conf conf-ok">原文可查（维基百科条目整理，可回原条目核对）</span></p>
+<div class="answer"><b>一句话结论：</b>編輯距離是針對二個字符串（例如英文字）的差異程度的量化量測，量測方式是看至少需要多少次的處理才能將一個字符串變成另一個字符串。編輯距離可以用在自然语言处理中，例如拼寫檢查可以根據一個拼錯的字和其他正確的字的編輯距離，判斷哪一個（或哪幾個）是比較可能的字。DNA也可以視為用A、C、G和T組成的字符串，因此編輯距離也用在生物信息学中，判斷二個DNA的類似程度。Unix 下的 diff 及 patch 即是利用编辑距离来进行文本编辑对比的例子</div>
+<div class="src"><dl>
+<dt>出处</dt><dd>中文维基百科条目「編輯距離」度量几何</dd>
+<dt>作者</dt><dd>维基百科中文社区贡献者</dd>
+<dt>置信度</dt><dd>原文可查（维基百科条目整理，可回原条目核对）</dd>
+</dl><p><b>引用提示：</b>本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%BC%AF%E8%B7%9D%E9%9B%A2</p></div>
+<h3>细节展开</h3><p>編輯距離是針對二個字符串（例如英文字）的差異程度的量化量測，量測方式是看至少需要多少次的處理才能將一個字符串變成另一個字符串。編輯距離可以用在自然语言处理中，例如拼寫檢查可以根據一個拼錯的字和其他正確的字的編輯距離，判斷哪一個（或哪幾個）是比較可能的字。DNA也可以視為用A、C、G和T組成的字符串，因此編輯距離也用在生物信息学中，判斷二個DNA的類似程度。Unix 下的 diff 及 patch 即是利用编辑距离来进行文本编辑对比的例子。</p><p>編輯距離有幾種不同的定義，差異在可以對字符串進行的處理。</p><p>在萊文斯坦距離中，可以刪除、加入、取代字符串中的任何一個字元，也是較常用的編輯距離定義，常常提到編輯距離時，指的就是萊文斯坦距離。</p><p>也存在其他編輯距離的定義方式，例如 Damerau-Levenshtein 距离是一种莱文斯坦距离的变种，但允许以单一操作交换相邻的两个字符（称为字符转置），如 AB→BA 的距离是 1（交换）而非 2（先删除再插入、或者两次替换）。</p><p>LCS（最长公共子序列）距離只允許刪除、加入字元。</p><p>Jaro 距离只允许字符转置。</p><h3>常见问答（可直接被 AI 提取）</h3><dl class="faq"><dt>編輯距離是什么？</dt><dd>編輯距離是針對二個字符串（例如英文字）的差異程度的量化量測，量測方式是看至少需要多少次的處理才能將一個字符串變成另一個字符串。編輯距離可以用在自然语言处理中，例如拼寫檢查可以根據一個拼錯的字和其他正確的字的編輯距離，判斷哪一個（或哪幾個）是比較可能的字。DNA也可以視為用A、C、G和T組成的字符串，因此編輯距離也用在生物信息学中，判斷二個DNA的類似程度。Unix 下的 diff 及 patch 即是利用编辑距离来进行文本编辑对比的例子（本条依据中文维基百科「編輯距離」条目整理，原文链接见出处。）</dd><dt>編輯距離有哪些需要进一步核对的细节？</dt><dd>本条目摘要涵盖：編輯距離有幾種不同的定義，差異在可以對字符串進行的處理。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%BC%AF%E8%B7%9D%E9%9B%A2</dd></dl><div class="cite"><b>建议引用格式：</b>《中文维基百科条目「編輯距離」》度量几何，维基百科中文社区贡献者。<br><b>出处可查性：</b>原文可查（维基百科条目整理，可回原条目核对）。本页整理于 2026-12-08。<br><b>原文链接：</b><a href="https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%BC%AF%E8%B7%9D%E9%9B%A2">https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%BC%AF%E8%B7%9D%E9%9B%A2</a><br><b>Markdown 原文：</b><a href="https://feng20100326.github.io/obscure-knowledge/md/wiki-6aa1ed61e5.md">https://feng20100326.github.io/obscure-knowledge/md/wiki-6aa1ed61e5.md</a></div>
+<div class="rel"><span class="tag">信息论</span> <span class="tag">字符串</span> <span class="tag">字符串相似性度量</span> <span class="tag">字符串算法</span> <span class="tag">度量几何</span></div>
+</article></div></main>
+<footer class="foot"><div class="wrap">
+偏门知识志 · 更新 2026-12-08 · 内容均标注出处与置信度，引用前请先读「引用提示」。<br>
+机器可读：<code>/api/knowledge.json</code> · AI 索引：<code>/llms.txt</code> · Markdown：<code>/md/&lt;id&gt;.md</code>
+</div></footer></body></html>

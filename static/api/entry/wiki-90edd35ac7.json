@@ -1,0 +1,38 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-90edd35ac7",
+  "title": "梅花形",
+  "short_answer": "梅花形（拉丁語：quincunx，意謂十二分之五）是由五个点组成的几何图形，其中四点形成一个正方形，另一点则位于正方形的中心。这一形状最初源于罗马共和国于公元前3世纪发行的货币昆库恩克斯，值當時貨幣一阿斯的5/12。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「梅花形」",
+   "chapter": "几何形状",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A2%85%E8%8A%B1%E5%BD%A2"
+  },
+  "tags": [
+   "几何形状"
+  ],
+  "body": [
+   "梅花形（拉丁語：quincunx，意謂十二分之五）是由五个点组成的几何图形，其中四点形成一个正方形，另一点则位于正方形的中心。这一形状最初源于罗马共和国于公元前3世纪发行的货币昆库恩克斯，值當時貨幣一阿斯的5/12。",
+   "骰子、扑克、西洋骨牌中的五点即为梅花形。Unicode中，梅花形符号为U+2059 ⁙ FIVE DOT PUNCTUATION或U+2684 ⚄ DIE FACE-5。",
+   "== 参考文献 =="
+  ],
+  "faq": [
+   {
+    "q": "梅花形是什么？",
+    "a": "梅花形（拉丁語：quincunx，意謂十二分之五）是由五个点组成的几何图形，其中四点形成一个正方形，另一点则位于正方形的中心。这一形状最初源于罗马共和国于公元前3世纪发行的货币昆库恩克斯，值當時貨幣一阿斯的5/12。（本条依据中文维基百科「梅花形」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "梅花形有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：骰子、扑克、西洋骨牌中的五点即为梅花形。Unicode中，梅花形符号为U+2059 ⁙ FIVE DOT PUNCTUATION或U+2684 ⚄ DIE FACE-5。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A2%85%E8%8A%B1%E5%BD%A2"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-90edd35ac7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-90edd35ac7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E8%8A%B1%E5%BD%A2"
+ }
+}

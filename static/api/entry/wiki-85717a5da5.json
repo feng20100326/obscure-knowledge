@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-85717a5da5",
+  "title": "二阶导数的对称性",
+  "short_answer": "二阶导数的对称性，也称为混合导数的相等，或杨定理（英語：Young's theorem），指取一个n元函数",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「二阶导数的对称性」",
+   "chapter": "對稱",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E9%98%B6%E5%AF%BC%E6%95%B0%E7%9A%84%E5%AF%B9%E7%A7%B0%E6%80%A7"
+  },
+  "tags": [
+   "分析定理",
+   "多变量微积分",
+   "對稱",
+   "广义函数"
+  ],
+  "body": [
+   "二阶导数的对称性，也称为混合导数的相等，或杨定理（英語：Young's theorem），指取一个n元函数",
+   "f(x1,x2,…,xn)",
+   "的偏导数可以交换。如果关于xi的偏导数用一个下标i表示，则对称性断言二阶偏导数fij满足等式",
+   "fij=fji",
+   "从而它们组成一个n×n 对称矩阵。",
+   "== 黑塞矩阵是典型对称的 =="
+  ],
+  "faq": [
+   {
+    "q": "二阶导数的对称性是什么？",
+    "a": "二阶导数的对称性，也称为混合导数的相等，或杨定理（英語：Young's theorem），指取一个n元函数（本条依据中文维基百科「二阶导数的对称性」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "二阶导数的对称性有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：f(x1,x2,…,xn) 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%8C%E9%98%B6%E5%AF%BC%E6%95%B0%E7%9A%84%E5%AF%B9%E7%A7%B0%E6%80%A7"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-85717a5da5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-85717a5da5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%8C%E9%98%B6%E5%AF%BC%E6%95%B0%E7%9A%84%E5%AF%B9%E7%A7%B0%E6%80%A7"
+ }
+}

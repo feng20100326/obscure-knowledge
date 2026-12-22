@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-bf96be1392",
+  "title": "貝祖定理",
+  "short_answer": "贝祖定理是代数几何中，用来描述两个代数曲线的交点个数的定理，定理说明两条互质的曲线X 和Y的交点个数等于它们次数的乘积。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「貝祖定理」",
+   "chapter": "重合幾何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B2%9D%E7%A5%96%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "代数几何定理",
+   "平面几何定理",
+   "相交理论",
+   "重合幾何"
+  ],
+  "body": [
+   "贝祖定理是代数几何中，用来描述两个代数曲线的交点个数的定理，定理说明两条互质的曲线X 和Y的交点个数等于它们次数的乘积。",
+   "== 参阅 ==",
+   "William Fulton. Algebraic Curves (pdf). Mathematics Lecture Note Series. W.A. Benjamin. 1974: 112  [2014-02-14]. ISBN 0-8053-3080-1. （原始内容存档 (PDF)于2009-10-07）.",
+   "埃里克·韦斯坦因. Bézout's Theorem. MathWorld.",
+   "== 外部链接 ==",
+   "Bezout's Theorem （页面存档备份，存于互联网档案馆） at MathPages"
+  ],
+  "faq": [
+   {
+    "q": "貝祖定理是什么？",
+    "a": "贝祖定理是代数几何中，用来描述两个代数曲线的交点个数的定理，定理说明两条互质的曲线X 和Y的交点个数等于它们次数的乘积。（本条依据中文维基百科「貝祖定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "貝祖定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参阅 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B2%9D%E7%A5%96%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf96be1392.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-bf96be1392.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B2%9D%E7%A5%96%E5%AE%9A%E7%90%86"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7c9d5e0262",
+  "title": "始海百合",
+  "short_answer": "始海百合（eocrinoids）是一类已灭绝的棘皮动物，生存于寒武纪至志留纪。大多数有茎（Column），有典型的海蕾的萼（Calyx）。萼板（Thecal plate）不规则排列，萼板之间有外露的缝孔（Sutural pore）作为外呼吸孔。始海百合在分类上属于海蕾亚门（Blastozoa）下的始海百合纲（Eocrinoidea），也有人将其划为海百合亚门（Crinozoa）的一纲。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「始海百合」",
+   "chapter": "古生物小作品",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A7%8B%E6%B5%B7%E7%99%BE%E5%90%88"
+  },
+  "tags": [
+   "1899年描述的分類群",
+   "无效保护状况",
+   "海蕾亞門",
+   "古生物小作品"
+  ],
+  "body": [
+   "始海百合（eocrinoids）是一类已灭绝的棘皮动物，生存于寒武纪至志留纪。大多数有茎（Column），有典型的海蕾的萼（Calyx）。萼板（Thecal plate）不规则排列，萼板之间有外露的缝孔（Sutural pore）作为外呼吸孔。始海百合在分类上属于海蕾亚门（Blastozoa）下的始海百合纲（Eocrinoidea），也有人将其划为海百合亚门（Crinozoa）的一纲。",
+   "== 参考文献 ==",
+   "张永辂 刘冠邦 边立曾等. 古生物学（上册） (M) 1. 北京: 地质出版社. 1988: 321. ISBN 7-116-00148-4.",
+   "费尔布里奇 雅布隆斯基等. 古生物学百科全书（上册） (M) 1. 北京: 地质出版社. 1989: 332. ISBN 7-116-00271-5."
+  ],
+  "faq": [
+   {
+    "q": "始海百合是什么？",
+    "a": "始海百合（eocrinoids）是一类已灭绝的棘皮动物，生存于寒武纪至志留纪。大多数有茎（Column），有典型的海蕾的萼（Calyx）。萼板（Thecal plate）不规则排列，萼板之间有外露的缝孔（Sutural pore）作为外呼吸孔。始海百合在分类上属于海蕾亚门（Blastozoa）下的始海百合纲（Eocrinoidea），也有人将其划为海百合亚门（Crinozoa）的一纲。（本条依据中文维基百科「始海百合」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "始海百合有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参考文献 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A7%8B%E6%B5%B7%E7%99%BE%E5%90%88"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c9d5e0262.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7c9d5e0262.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A7%8B%E6%B5%B7%E7%99%BE%E5%90%88"
+ }
+}
