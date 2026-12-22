@@ -1,14 +1,14 @@
 运营CEO 每日汇报 · 独立站「偏门知识志」
 ==============================================
-时间：2026-12-21 08:00
+时间：2026-12-22 08:00
 站点：https://feng20100326.github.io/obscure-knowledge
 
 【一】内容资产（核心：供 AI Agent 引用）
-  条目总数：8891（唯一标题 8891，必须相等）
-  领域分类：602
-  置信度分布：8680条 原文可查（维基百科条目整，202条 存在争议，多种说法并列，1条 原文可查，1条 存在争议，附主要假说
-  sitemap URL：27287  |  llms-full 分册：45
-  较 2026-12-20：净增 542 条，分类 +19
+  条目总数：9302（唯一标题 9302，必须相等）
+  领域分类：619
+  置信度分布：9079条 原文可查（维基百科条目整，214条 存在争议，多种说法并列，1条 原文可查，1条 存在争议，附主要假说
+  sitemap URL：28537  |  llms-full 分册：47
+  较 2026-12-21：净增 411 条，分类 +17
 
 【二】Agent 消费通道可用性（每项都实测 HTTP 状态）
   api/manifest.json (Agent 冷启动清单) HTTP 200
@@ -29,21 +29,25 @@
   md/hlm-jiageng.md (单条Markdown) HTTP 200
 
 【三】站点可用性
-  首页 HTTP 200  |  sitemap HTTP 200（27287 个URL / 14 分片）  |  API HTTP 200  |  llms.txt HTTP 200
-  条目页实际可达：59 个
+  首页 HTTP 200  |  sitemap HTTP 200（28537 个URL / 15 分片）  |  API HTTP 200  |  llms.txt HTTP 200
+  条目页实际可达：60 个
 
 【四】Agent 发现通道（核心：外部 AI 怎么找到并引用我们）
+  · 官方 MCP Registry 收录：io.github.feng20100326/obscure-knowledge v1.2.0：已推送
+      官方 MCP Registry 收录：io.github.feng20100326/obscure-knowledge v1.2.0（status=active）
+  · punkpeye/awesome-mcp-servers PR #24064：已推送
+      punkpeye/awesome-mcp-servers PR #24064（99380 stars，生态最大列表）
   · llmstxthub.com PR #3429：已提交
       llmstxthub.com PR #3429（已创建，CodeRabbit 通过，等维护者合并）
   · YuzeHao2023/Awesome-MCP-Servers PR #1506：已提交
       YuzeHao2023/Awesome-MCP-Servers PR #1506（已创建，中文社区列表）
-  · Bing IndexNow：最近提交 27286 个 URL，6/12 端点接受
-      2026-12-21 05:09:38
+  · Bing IndexNow：最近提交 28536 个 URL，6/12 端点接受
+      2026-12-22 05:12:37
   · MCP 服务器：已发布（search_knowledge / get_entry / list_categories）
       https://github.com/feng20100326/obscure-knowledge/tree/main/mcp
 
 【四·附】传统搜索引擎（次要指标）
-  Bing         未收录  1,610,000 results
+  Bing         未收录  4,620 results
   百度           未收录  
   DuckDuckGo   未收录  
   百度说明：脚本直连被反爬拦截，本项不可测（需真实浏览器）
@@ -57,17 +61,17 @@
     · 人类能统治地球，因为我们是唯一会讲“虚构故事”的物种
 
 【六】今日动作
-  - 内容批次 2 次提交（最近：auto: nightly 12-21 04:23）
+  - 内容批次 2 次提交（最近：auto: nightly 12-22 04:31）
 
 【七】增长曲线（近 7 日）
   日期              条目总数    分类 sitemap URL   Agent通道
-  2026-12-15      3394   376       10570     16/16
   2026-12-16      4494   417       13911     16/16
   2026-12-17      5855   474       18051     16/16
   2026-12-18      6454   501       19875     16/16
   2026-12-19      7486   544       23014     16/16
   2026-12-20      8349   583       25642     16/16
   2026-12-21      8891   602       27287     16/16
-  期间净增：7518 条
+  2026-12-22      9302   619       28537     16/16
+  期间净增：7929 条
 
 —— 运营CEO

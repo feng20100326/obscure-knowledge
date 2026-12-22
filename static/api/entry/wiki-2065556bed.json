@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-2065556bed",
+  "title": "泰拉霉素",
+  "short_answer": "泰拉霉素（Tulathromycin，商品名 Draxxin 等）是一种大环内酯类抗生素，为三胺内酯（triamilide）亚类的兽药，用于治疗牛的牛呼吸道疾病与猪的猪呼吸道疾病综合征。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「泰拉霉素」",
+   "chapter": "兽药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%8B%89%E9%9C%89%E7%B4%A0"
+  },
+  "tags": [
+   "Drugs with non-standard legal status",
+   "兽药",
+   "大環內酯",
+   "抗生素",
+   "没有ChemSpiderID的化学条目",
+   "没有EBI来源的条目"
+  ],
+  "body": [
+   "泰拉霉素（Tulathromycin，商品名 Draxxin 等）是一种大环内酯类抗生素，为三胺内酯（triamilide）亚类的兽药，用于治疗牛的牛呼吸道疾病与猪的猪呼吸道疾病综合征。",
+   "== 作用机制 ==",
+   "与其他大环内酯类相同，泰拉霉素与细菌核糖体50S核糖体亚基结合，抑制蛋白质合成。该药对溶血曼海姆菌、多杀性巴氏杆菌、睡眠嗜血杆菌、牛支原体及胸膜肺炎放线杆菌、支原体属的猪源病原等有抗菌活性。",
+   "== 临床应用 ==",
+   "泰拉霉素用于牛的牛呼吸道疾病治疗与群体预防性用药，针对敏感的溶血曼海姆菌、多杀性巴氏杆菌、睡眠嗜血杆菌与牛支原体；也用于牛传染性角膜结膜炎，针对牛莫拉菌。在猪，用于猪呼吸道疾病的治疗与群体预防性用药，针对胸膜肺炎放线杆菌、多杀性巴氏杆菌、猪肺炎支原体、副猪格拉菌与支气管败血波氏杆菌。",
+   "在羊，该药用于由结节状杆菌引起的早期传染性蹄皮炎、需全身治疗的情形。"
+  ],
+  "faq": [
+   {
+    "q": "泰拉霉素是什么？",
+    "a": "泰拉霉素（Tulathromycin，商品名 Draxxin 等）是一种大环内酯类抗生素，为三胺内酯（triamilide）亚类的兽药，用于治疗牛的牛呼吸道疾病与猪的猪呼吸道疾病综合征。（本条依据中文维基百科「泰拉霉素」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "泰拉霉素有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 作用机制 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%8B%89%E9%9C%89%E7%B4%A0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-2065556bed.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-2065556bed.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E6%8B%89%E9%9C%89%E7%B4%A0"
+ }
+}

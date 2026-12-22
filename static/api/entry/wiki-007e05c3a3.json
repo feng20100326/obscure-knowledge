@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-007e05c3a3",
+  "title": "質量下限",
+  "short_answer": "在天文學上的質量下限（Minimum mass）是指觀測到的行星、恆星、聯星和黑洞等天體的估計質量最小值。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「質量下限」",
+   "chapter": "天文学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B3%AA%E9%87%8F%E4%B8%8B%E9%99%90"
+  },
+  "tags": [
+   "天文学术语",
+   "質量"
+  ],
+  "body": [
+   "在天文學上的質量下限（Minimum mass）是指觀測到的行星、恆星、聯星和黑洞等天體的估計質量最小值。",
+   "== 應用 ==",
+   "最小質量常用於太陽系外行星的統計上，因為大多數系外行星是使用徑向速度量測的方式藉由視線傳播上的恆星運動量測發現，而這些行星的實際軌道傾角和真實質量經常是未知的。",
+   "如果軌道傾角可以測定出來，系外行星的真實質量就可以使用以下關係式計算出：",
+   "Mtrue=Mminsin⁡i",
+   "對於太陽系外的恆星系統和行星系而言，軌道傾角0°或180°代表面對觀測者的軌道；而傾角90°的軌道則代表側面對著觀測者的軌道。"
+  ],
+  "faq": [
+   {
+    "q": "質量下限是什么？",
+    "a": "在天文學上的質量下限（Minimum mass）是指觀測到的行星、恆星、聯星和黑洞等天體的估計質量最小值。（本条依据中文维基百科「質量下限」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "質量下限有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 應用 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B3%AA%E9%87%8F%E4%B8%8B%E9%99%90"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-007e05c3a3.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-007e05c3a3.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B3%AA%E9%87%8F%E4%B8%8B%E9%99%90"
+ }
+}

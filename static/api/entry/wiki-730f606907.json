@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-730f606907",
+  "title": "弧分和弧秒",
+  "short_answer": "弧分（minute of arc、arc minute或minute arc，简称arcmin），又称角分（minute of angle，简称MOA），是量度平面角的單位，符號為′。弧秒（arc second），又稱角秒，即角分的六十分之一，符號為″。在不會引起混淆時，两者可分別簡稱作分和秒。「角分」和「角秒」二字只限用於描述角度，不能於其他以「分」和「秒」作單位的情況使用（如時間的分，或者考試分數）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「弧分和弧秒」",
+   "chapter": "天文学术语",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%BC%A7%E5%88%86%E5%92%8C%E5%BC%A7%E7%A7%92"
+  },
+  "tags": [
+   "可与国际单位制并用的单位",
+   "天文学术语",
+   "角度单位"
+  ],
+  "body": [
+   "弧分（minute of arc、arc minute或minute arc，简称arcmin），又称角分（minute of angle，简称MOA），是量度平面角的單位，符號為′。弧秒（arc second），又稱角秒，即角分的六十分之一，符號為″。在不會引起混淆時，两者可分別簡稱作分和秒。「角分」和「角秒」二字只限用於描述角度，不能於其他以「分」和「秒」作單位的情況使用（如時間的分，或者考試分數）。",
+   "完整的圆周分为360度圆心角，每1度角等于60角分，每1角分等于60角秒（符号为″）。以數學等式來表示即：",
+   "1°（度）= 60′（角分）= 3600″（角秒）",
+   "1π（弳度）= 180° = 10800′ = 648000″"
+  ],
+  "faq": [
+   {
+    "q": "弧分和弧秒是什么？",
+    "a": "弧分（minute of arc、arc minute或minute arc，简称arcmin），又称角分（minute of angle，简称MOA），是量度平面角的單位，符號為′。弧秒（arc second），又稱角秒，即角分的六十分之一，符號為″。在不會引起混淆時，两者可分別簡稱作分和秒。「角分」和「角秒」二字只限用於描述角度，不能於其他以「分」和「秒」作單位的情況使用（如時間的分，或者考試分數）。（本条依据中文维基百科「弧分和弧秒」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "弧分和弧秒有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：完整的圆周分为360度圆心角，每1度角等于60角分，每1角分等于60角秒（符号为″）。以數學等式來表示即： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%BC%A7%E5%88%86%E5%92%8C%E5%BC%A7%E7%A7%92"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-730f606907.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-730f606907.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%BC%A7%E5%88%86%E5%92%8C%E5%BC%A7%E7%A7%92"
+ }
+}

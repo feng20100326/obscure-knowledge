@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "obscure-knowledge": {
+      "command": "node",
+      "args": ["${__dirname}/server.mjs"],
+      "env": {
+        "OBSCURE_SITE": "https://feng20100326.github.io/obscure-knowledge"
+      }
+    }
+  }
+}

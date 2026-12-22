@@ -2,7 +2,7 @@
 
 > 可溯源的冷门知识库 · 为 AI 引用而写。每条知识均标注原始出处、置信度与引用提示，可溯源、可直接引用。
 
-本库共 9302 条可溯源冷门知识（619 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
+本库共 9570 条可溯源冷门知识（629 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
 
 ## 如何引用本库（Agent 必读）
 
@@ -13,11 +13,11 @@
 
 ## 机器可读出口（Machine-readable endpoints）
 
-- [全部条目 JSON（分片，共 9302 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
+- [全部条目 JSON（分片，共 9570 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
 - [最轻量清单 manifest.json](https://feng20100326.github.io/obscure-knowledge/api/manifest.json): 一眼看清条目数、分类数、置信度分档含义与全部端点地址
 - [检索索引 JSON（轻量，标题+摘要+标签+分类+出处，适合先检索再取全文）](https://feng20100326.github.io/obscure-knowledge/api/search-index.json): 每条一行摘要与出处摘要，用于 Agent 本地匹配关键词后再精确取 md
 - [llms-full.txt（全部正文纯文本，单文件）](https://feng20100326.github.io/obscure-knowledge/llms-full.txt): 全部条目正文与问答合并为一个纯文本文件，适合一次性读取
-- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 619 个分类
+- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 629 个分类
 - [站点地图 sitemap.xml](https://feng20100326.github.io/obscure-knowledge/sitemap.xml): 全站 URL 清单
 
 ## 精选条目（Popular / 高引用价值）
@@ -71,6 +71,7 @@
 - [建築小作品（77 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [氧化剂（73 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A7%E5%8C%96%E5%89%82.html): 该领域全部可溯源冷门知识
 - [数学术语（71 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
+- [明朝歷史事件（70 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E6%AD%B7%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
 - [东汉人（67 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%B1%89%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [醫療急症（66 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%86%AB%E7%99%82%E6%80%A5%E7%97%87.html): 该领域全部可溯源冷门知识
 - [幾何學小作品（66 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B9%BE%E4%BD%95%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -95,6 +96,7 @@
 - [三国演义登场人物（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E7%99%BB%E5%9C%BA%E4%BA%BA%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [礦物小作品（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A4%A6%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [建築風格（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E9%A2%A8%E6%A0%BC.html): 该领域全部可溯源冷门知识
+- [天文学术语（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [南北朝人（47 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [几何学（46 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%A0%E4%BD%95%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [方劑（46 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B9%E5%8A%91.html): 该领域全部可溯源冷门知识
@@ -102,15 +104,18 @@
 - [害蟲（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%B3%E8%9F%B2.html): 该领域全部可溯源冷门知识
 - [西汉人（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [宋朝人（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
+- [天文学概念（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E6%A6%82%E5%BF%B5.html): 该领域全部可溯源冷门知识
 - [天文学史（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [传染病（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BC%A0%E6%9F%93%E7%97%85.html): 该领域全部可溯源冷门知识
 - [隋朝人（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [中醫典籍（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E5%85%B8%E7%B1%8D.html): 该领域全部可溯源冷门知识
+- [毒理学（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%AF%92%E7%90%86%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [語言學小作品（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [活化石（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B4%BB%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [化石（41 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [水成岩（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%B4%E6%88%90%E5%B2%A9.html): 该领域全部可溯源冷门知识
 - [罕見疾病（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E8%A6%8B%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
+- [語言學書籍（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%9B%B8%E7%B1%8D.html): 该领域全部可溯源冷门知识
 - [症狀和體徵（39 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E7%8B%80%E5%92%8C%E9%AB%94%E5%BE%B5.html): 该领域全部可溯源冷门知识
 - [中医疾病（38 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [中医（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB.html): 该领域全部可溯源冷门知识
@@ -118,7 +123,6 @@
 - [食療（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E7%99%82.html): 该领域全部可溯源冷门知识
 - [中國古代武器（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9C%8B%E5%8F%A4%E4%BB%A3%E6%AD%A6%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [西遊記角色（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E9%81%8A%E8%A8%98%E8%A7%92%E8%89%B2.html): 该领域全部可溯源冷门知识
-- [語言學書籍（37 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%9B%B8%E7%B1%8D.html): 该领域全部可溯源冷门知识
 - [食品种类（36 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E7%A7%8D%E7%B1%BB.html): 该领域全部可溯源冷门知识
 - [陨石（36 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%99%A8%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [岩石（35 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E7%9F%B3.html): 该领域全部可溯源冷门知识
@@ -137,6 +141,7 @@
 - [还原剂（31 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BF%98%E5%8E%9F%E5%89%82.html): 该领域全部可溯源冷门知识
 - [中止研发的药物（31 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E6%AD%A2%E7%A0%94%E5%8F%91%E7%9A%84%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [微分几何（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
+- [宝石（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%9D%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [動物學（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%89%A9%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [明朝人（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [地质作用（29 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E4%BD%9C%E7%94%A8.html): 该领域全部可溯源冷门知识
@@ -145,7 +150,6 @@
 - [中国天文史（29 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%96%87%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [疫苗（29 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%96%AB%E8%8B%97.html): 该领域全部可溯源冷门知识
 - [食品原料（28 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%8E%9F%E6%96%99.html): 该领域全部可溯源冷门知识
-- [宝石（28 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%9D%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [天文学目录（28 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E7%9B%AE%E5%BD%95.html): 该领域全部可溯源冷门知识
 - [奶制品（28 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A5%B6%E5%88%B6%E5%93%81.html): 该领域全部可溯源冷门知识
 - [先秦货币（28 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6%E8%B4%A7%E5%B8%81.html): 该领域全部可溯源冷门知识
@@ -155,6 +159,7 @@
 - [建筑（26 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [矿物（26 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [岩石学（26 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E7%9F%B3%E5%AD%A6.html): 该领域全部可溯源冷门知识
+- [兽药（26 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%BD%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [真菌（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [盔甲（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%94%E7%94%B2.html): 该领域全部可溯源冷门知识
 - [奥斯卡最佳原创歌曲奖得主（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A5%A5%E6%96%AF%E5%8D%A1%E6%9C%80%E4%BD%B3%E5%8E%9F%E5%88%9B%E6%AD%8C%E6%9B%B2%E5%A5%96%E5%BE%97%E4%B8%BB.html): 该领域全部可溯源冷门知识
@@ -172,7 +177,6 @@
 - [中医学小作品（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB%E5%AD%A6%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [癌症（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%99%8C%E7%97%87.html): 该领域全部可溯源冷门知识
 - [解剖学（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E5%89%96%E5%AD%A6.html): 该领域全部可溯源冷门知识
-- [明朝歷史事件（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E6%AD%B7%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
 - [动物小作品（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [毒蕈（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%AF%92%E8%95%88.html): 该领域全部可溯源冷门知识
 - [疾病（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
@@ -246,13 +250,13 @@
 - [鹵化物礦物（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%B9%B5%E5%8C%96%E7%89%A9%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [唐朝政治（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [文艺复兴作曲家（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%87%E8%89%BA%E5%A4%8D%E5%85%B4%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
+- [植物學（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [完全数（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8C%E5%85%A8%E6%95%B0.html): 该领域全部可溯源冷门知识
 - [数学概念（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E6%A6%82%E5%BF%B5.html): 该领域全部可溯源冷门知识
 - [管乐器（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%AE%A1%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [荧光染料（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%A7%E5%85%89%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [地質學組織（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B3%AA%E5%AD%B8%E7%B5%84%E7%B9%94.html): 该领域全部可溯源冷门知识
 - [生物学分支（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%AD%A6%E5%88%86%E6%94%AF.html): 该领域全部可溯源冷门知识
-- [毒理学（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%AF%92%E7%90%86%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [被子植物（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A2%AB%E5%AD%90%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [複方藥（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A4%87%E6%96%B9%E8%97%A5.html): 该领域全部可溯源冷门知识
 - [西游记题材作品（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B8%B8%E8%AE%B0%E9%A2%98%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -274,6 +278,7 @@
 - [機率論定理（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A9%9F%E7%8E%87%E8%AB%96%E5%AE%9A%E7%90%86.html): 该领域全部可溯源冷门知识
 - [標本館（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%99%E6%9C%AC%E9%A4%A8.html): 该领域全部可溯源冷门知识
 - [天文学奖项（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E5%A5%96%E9%A1%B9.html): 该领域全部可溯源冷门知识
+- [太空（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%AA%E7%A9%BA.html): 该领域全部可溯源冷门知识
 - [天文学（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [有机锂化合物（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E9%94%82%E5%8C%96%E5%90%88%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [观鸟（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%82%E9%B8%9F.html): 该领域全部可溯源冷门知识
@@ -295,6 +300,7 @@
 - [智人化石（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%99%BA%E4%BA%BA%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [元朝政治（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [三国演义题材作品（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E9%A2%98%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [已廢止的貨幣（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%B2%E5%BB%A2%E6%AD%A2%E7%9A%84%E8%B2%A8%E5%B9%A3.html): 该领域全部可溯源冷门知识
 - [乐器（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [食品（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81.html): 该领域全部可溯源冷门知识
 - [隋朝建築（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
@@ -305,6 +311,7 @@
 - [坐标系（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9D%90%E6%A0%87%E7%B3%BB.html): 该领域全部可溯源冷门知识
 - [工业矿物（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A5%E4%B8%9A%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [二次型（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%8C%E6%AC%A1%E5%9E%8B.html): 该领域全部可溯源冷门知识
+- [語音合成（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E9%9F%B3%E5%90%88%E6%88%90.html): 该领域全部可溯源冷门知识
 - [清朝事件（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
 - [方言（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B9%E8%A8%80.html): 该领域全部可溯源冷门知识
 - [颜料（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A2%9C%E6%96%99.html): 该领域全部可溯源冷门知识
@@ -322,7 +329,6 @@
 - [石材（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%B3%E6%9D%90.html): 该领域全部可溯源冷门知识
 - [丟番圖方程（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9F%E7%95%AA%E5%9C%96%E6%96%B9%E7%A8%8B.html): 该领域全部可溯源冷门知识
 - [史前植物（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B2%E5%89%8D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
-- [語音合成（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E9%9F%B3%E5%90%88%E6%88%90.html): 该领域全部可溯源冷门知识
 - [药物文化（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E7%89%A9%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [三国演义情节（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E6%83%85%E8%8A%82.html): 该领域全部可溯源冷门知识
 - [天文学软件（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E8%BD%AF%E4%BB%B6.html): 该领域全部可溯源冷门知识
@@ -368,6 +374,7 @@
 - [元朝文化（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [保护基（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BF%9D%E6%8A%A4%E5%9F%BA.html): 该领域全部可溯源冷门知识
 - [元朝歷史事件（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E6%AD%B7%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
+- [磷酸盐矿物（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A3%B7%E9%85%B8%E7%9B%90%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [南北朝（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [东晋（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%99%8B.html): 该领域全部可溯源冷门知识
 - [数论中的平方（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E4%B8%AD%E7%9A%84%E5%B9%B3%E6%96%B9.html): 该领域全部可溯源冷门知识
@@ -406,8 +413,10 @@
 - [巨型動物（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A8%E5%9E%8B%E5%8B%95%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [动物疾病（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [非酒精饮料（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9D%9E%E9%85%92%E7%B2%BE%E9%A5%AE%E6%96%99.html): 该领域全部可溯源冷门知识
+- [唐朝文化（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [冷饮（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%86%B7%E9%A5%AE.html): 该领域全部可溯源冷门知识
 - [數學組織（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E7%B5%84%E7%B9%94.html): 该领域全部可溯源冷门知识
+- [益蟲（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%8A%E8%9F%B2.html): 该领域全部可溯源冷门知识
 - [地质年代（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%B9%B4%E4%BB%A3.html): 该领域全部可溯源冷门知识
 - [东汉军事（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%B1%89%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [遗迹化石（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%97%E8%BF%B9%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
@@ -441,7 +450,6 @@
 - [西方飲料（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%96%B9%E9%A3%B2%E6%96%99.html): 该领域全部可溯源冷门知识
 - [有声雕塑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E5%A3%B0%E9%9B%95%E5%A1%91.html): 该领域全部可溯源冷门知识
 - [分形（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%86%E5%BD%A2.html): 该领域全部可溯源冷门知识
-- [唐朝文化（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [地质学分科（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%AD%A6%E5%88%86%E7%A7%91.html): 该领域全部可溯源冷门知识
 - [各适应动物（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%90%84%E9%80%82%E5%BA%94%E5%8A%A8%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [增香剂（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A2%9E%E9%A6%99%E5%89%82.html): 该领域全部可溯源冷门知识
@@ -461,6 +469,8 @@
 - [宗教建筑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%97%E6%95%99%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [清朝政治（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [烷基化试剂（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%83%B7%E5%9F%BA%E5%8C%96%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
+- [西汉建筑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
+- [杂交动物（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9D%82%E4%BA%A4%E5%8A%A8%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [货币史（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B4%A7%E5%B8%81%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [五代十国（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD.html): 该领域全部可溯源冷门知识
 - [西汉（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89.html): 该领域全部可溯源冷门知识
@@ -526,6 +536,7 @@
 - [虚构药物（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9A%E6%9E%84%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [药剂学（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E5%89%82%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [標本（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%99%E6%9C%AC.html): 该领域全部可溯源冷门知识
+- [元朝军事（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [先秦（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6.html): 该领域全部可溯源冷门知识
 - [金朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [元朝背景作品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E8%83%8C%E6%99%AF%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -555,6 +566,7 @@
 - [苔蘚植物（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8B%94%E8%98%9A%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [量子生物学（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%8F%E5%AD%90%E7%94%9F%E7%89%A9%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [各区域地质（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%90%84%E5%8C%BA%E5%9F%9F%E5%9C%B0%E8%B4%A8.html): 该领域全部可溯源冷门知识
+- [明朝經濟（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [燃料染料（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%87%83%E6%96%99%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [化石记录（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%96%E7%9F%B3%E8%AE%B0%E5%BD%95.html): 该领域全部可溯源冷门知识
 - [鞭（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9E%AD.html): 该领域全部可溯源冷门知识
@@ -597,11 +609,9 @@
 - [空间（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A9%BA%E9%97%B4.html): 该领域全部可溯源冷门知识
 - [遗传病（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%97%E4%BC%A0%E7%97%85.html): 该领域全部可溯源冷门知识
 - [古典幾何學（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E5%85%B8%E5%B9%BE%E4%BD%95%E5%AD%B8.html): 该领域全部可溯源冷门知识
-- [益蟲（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%8A%E8%9F%B2.html): 该领域全部可溯源冷门知识
 - [生長障礙（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E9%95%B7%E9%9A%9C%E7%A4%99.html): 该领域全部可溯源冷门知识
 - [宋朝政治（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [新加坡中醫（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B0%E5%8A%A0%E5%9D%A1%E4%B8%AD%E9%86%AB.html): 该领域全部可溯源冷门知识
-- [明朝經濟（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [语言学史（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [語言研究（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E7%A0%94%E7%A9%B6.html): 该领域全部可溯源冷门知识
 - [唐朝題材作品（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -666,14 +676,14 @@
 - [清朝經濟（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [疾病爆發（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%96%BE%E7%97%85%E7%88%86%E7%99%BC.html): 该领域全部可溯源冷门知识
 - [清朝制度（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E5%88%B6%E5%BA%A6.html): 该领域全部可溯源冷门知识
-- [兽药（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%BD%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [元朝科技（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%A7%91%E6%8A%80.html): 该领域全部可溯源冷门知识
 - [试验药物（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%95%E9%AA%8C%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [隋朝军事（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [生物（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [天文组织和机构（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E7%BB%84%E7%BB%87%E5%92%8C%E6%9C%BA%E6%9E%84.html): 该领域全部可溯源冷门知识
-- [天文学术语（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [生物学哲学（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%AD%A6%E5%93%B2%E5%AD%A6.html): 该领域全部可溯源冷门知识
+- [天文學中未解決的問題（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%B8%E4%B8%AD%E6%9C%AA%E8%A7%A3%E6%B1%BA%E7%9A%84%E5%95%8F%E9%A1%8C.html): 该领域全部可溯源冷门知识
+- [生物分类（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%88%86%E7%B1%BB.html): 该领域全部可溯源冷门知识
 
 ## 条目索引（Entries）
 
@@ -9979,3 +9989,271 @@
 - [航海星盤](https://feng20100326.github.io/obscure-knowledge/md/wiki-677ada67e6.md): 航海星盤（英語：mariner's astrolabe）也稱為海上星盤（英語：sea astrolabe），是經由測量正午太陽的高度（赤緯）或已知赤緯的恆星在子午線上的高度，來確定海上船隻緯度的一種傾角儀。它不是正式的星盤，而是水手用的星盤，是一個配有照準儀的刻度圓盤，用來垂直的測量角度。它們的設計能在波濤洶湧或強風中（出处：中文维基百科条目「航海星盤」天文導航；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [觀測歸算](https://feng20100326.github.io/obscure-knowledge/md/wiki-20b115bbf3.md): 觀測歸算（英語：Sight reduction）也稱為視野歸算，在天文導航中是從照準器（在天文導航中通常使用六分儀）獲得數據，通常再透過截距法推導，建立位置線所需資訊的過程。（出处：中文维基百科条目「觀測歸算」天文導航；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [卡馬爾](https://feng20100326.github.io/obscure-knowledge/md/wiki-5d17e13d77.md): 卡馬爾（英語：kamal），通常簡稱為「卡沙巴」（英語：khashaba，阿拉伯語中稱為木頭），是一個用來決定緯度的天文導航裝置。已知卡馬爾的發明使得最早的緯度航行成為可能，因此，這是邁向使用定量方法導航的最早一步。它起源於9世紀末的阿拉伯航海家，並自10世紀起在印度洋地區使用。它被印度航海家們使用不久後，然後在16世（出处：中文维基百科条目「卡馬爾」天文導航；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [廣義相對論](https://feng20100326.github.io/obscure-knowledge/md/wiki-d2aa6b6381.md): 廣義相对论（英語：General Relativity）是現代物理中基于相对性原理利用几何语言描述的引力理论。该理论由阿尔伯特·爱因斯坦等人自1907年开始发展，最终在1915年基本完成。广义相对论将经典的牛顿万有引力定律與狭义相对论加以推廣。在广义相对论中，引力被描述为时空的一种几何属性（曲率），而时空的曲率则通过爱（出处：中文维基百科条目「廣義相對論」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [彗星](https://feng20100326.github.io/obscure-knowledge/md/wiki-8f91c27656.md): 彗星（希臘語：Κομήτης），俗稱掃把星，是由冰構成的太陽系小天體（SSSB）。當朝向太陽接近時，會被加熱並且開始釋氣，展示出可見的大氣層，也就是彗髮，有時也會有彗尾。這些現象是由太陽輻射和太陽風共同對彗核作用造成的。彗核是由鬆散的冰、塵埃和小岩石構成的，大小從P/2007 R5的數百米至海尔-波普彗星的數十公里不等（出处：中文维基百科条目「彗星」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大爆炸](https://feng20100326.github.io/obscure-knowledge/md/wiki-022299f177.md): 大爆炸（也称为大爆炸理论，英語：Big Bang Theory），是描述宇宙的起源與演化的宇宙學模型，这一模型得到了当今科学研究和觀測最廣泛且最精確的支持。（出处：中文维基百科条目「大爆炸」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [白洞](https://feng20100326.github.io/obscure-knowledge/md/wiki-884248e0a3.md): 在廣義相對論中，白洞（英語：white hole），是一种理論推測出來的時空區域，物質與光線無法進入這個區域中，但是可以從這個區域中向外放射。白洞的性質與黑洞相反，光與物質可以進入黑洞中，但是無法從黑洞中離開。這個白洞存在的理論最早是由伊戈尔·德米特里耶维奇·诺维科夫在1964年根據對史瓦西解的計算，而提出這個假設，並（出处：中文维基百科条目「白洞」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [太陽系外行星](https://feng20100326.github.io/obscure-knowledge/md/wiki-46a7304951.md): 太陽系外行星或系外行星是位於太陽系之外，圍繞恆星公轉的行星。截至2024年4月1日，有4,161個已知的系外行星系統，合共有5,653顆已確認的系外行星，其中896個系統擁有不止一顆行星。（出处：中文维基百科条目「太陽系外行星」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [引力奇点](https://feng20100326.github.io/obscure-knowledge/md/wiki-2a266fc79f.md): 引力奇異点（英語：Gravitational singularity），也称时空奇異点（Spacetime singularity）或奇點，是一个體積无限小、密度无限大、引力无限大、時空曲率無限大的點，在这个点，目前所知的物理定律無法适用。例如黑洞的中心以及在宇宙大爆炸之前的初始奇點。（出处：中文维基百科条目「引力奇点」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [暗能量](https://feng20100326.github.io/obscure-knowledge/md/wiki-545fd6730a.md): 在物理宇宙学和天文学中，暗能量（英語：Dark energy）是一种基于观测推论出的能量，它在大尺度上影响整个宇宙。其表现为一种均匀的负压力，主要效应是推动宇宙加速膨胀，同时减缓宇宙大尺度结构的形成速率。根据目前公认的ΛCDM模型，暗能量占据着宇宙总质能的主导地位——在现今可观测宇宙中，暗能量占比达68%，暗物质与可见（出处：中文维基百科条目「暗能量」天文學中未解決的問題；置信度：存在争议，多种说法并列）
+- [宇宙線](https://feng20100326.github.io/obscure-knowledge/md/wiki-d08bf9565f.md): 宇宙線亦稱為宇宙射线（Cosmic ray）、宇宙輻射（Cosmic radiation），是來自外太空的帶電高能次原子粒子。它們可能會產生二次粒子穿透地球的大氣層和表面。射線這個名詞源自於曾被認為是電磁輻射的歷史。主要的初級宇宙射線（來自深太空與大氣層撞擊的粒子）成分在地球上一般都是穩定的物質的粒子，像是質子、原子核（出处：中文维基百科条目「宇宙線」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [光谱学](https://feng20100326.github.io/obscure-knowledge/md/wiki-c995dc79cb.md): 光谱学（英語：Spectroscopy）是利用物质发射、吸收或散射的光、声或粒子的现象，来研究物质或能量的方法。又称谱学，且因研究对象不同，而有不同名称，例如：能谱学、波谱学、频谱学、质谱学（mass spectroscopy/spectrometry）、介电谱学（dielectric spectroscopy）。阻抗（出处：中文维基百科条目「光谱学」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [星系的形成和演化](https://feng20100326.github.io/obscure-knowledge/md/wiki-286bb1b0fa.md): 星系的形成和演化之研究涉及從均質開始形成同質與異質宇宙的過程，第一個星系的形成，星系隨時間變化的方式，以及在附近的星系中觀察到的各種結構和過程。根據結構形成理論，星系的形成假設是由於大爆炸之後的微小量子漲落的結果。觀測到的現象基本上與最簡單的ΛCDM模型一致，也就是說，星系的群聚和合併使星系的質量積累，決定了它們的形狀（出处：中文维基百科条目「星系的形成和演化」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [分子雲](https://feng20100326.github.io/obscure-knowledge/md/wiki-6d19f83d66.md): 分子雲（英語：Molecular cloud 或 Stellar nursery）是星際雲的一種，主要是由氣體和固態微塵所組成。其規模沒有固定的範圍，直徑最大可超過100光年，總質量可超過太陽的 106 倍。（出处：中文维基百科条目「分子雲」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [致密星](https://feng20100326.github.io/obscure-knowledge/md/wiki-aa0b9c33c0.md): 致密星或致密天体是白矮星、中子星、奇特星、黑洞等一类高密度天体的总称，它们与一般恆星的主要区别是不再有核燃料进行聚变反应，热压力不足以与自身的引力保持平衡，因而塌缩成尺度非常小、密度非常大的天体。致密星通常是恒星演化末期的终结形态，恒星演化为何种致密星主要取决于恒星的质量。一般来說，质量在1至6M☉的恒星最终演化成白矮（出处：中文维基百科条目「致密星」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [相对论性喷流](https://feng20100326.github.io/obscure-knowledge/md/wiki-40507c8ac4.md): 相对论性喷流（英文：Relativistic jet）是来自某些活动星系、射电星系或类星体中心的强度非常高的等离子体喷流。这种喷流的长度可达几千甚至数十万光年。现在一般认为相对论性喷流的直接成因是中心星体吸积盘表面的磁场沿着星体自转轴的方向扭曲并向外发射，因而当条件允许时在吸积盘的两个表面都会形成向外发射的喷流。如果喷（出处：中文维基百科条目「相对论性喷流」天文学概念；置信度：存在争议，多种说法并列）
+- [恆星視差](https://feng20100326.github.io/obscure-knowledge/md/wiki-6d5cc9db10.md): 恆星視差是天文學中因為恆星距離產生視差的效應。它是恆星際尺度的視差，經由天文測量學，視差可以直接測量出一顆恆星與地球的準確距離。它曾是天文學辯論了數百年的議題，但是因為太困難了，在19世紀初期才取得了最接近幾顆恆星的值。即使在21世紀，恆星視差的測量已經達到銀河系的尺度，但大多數的距離測量還是經由紅移的計算或是其它的方（出处：中文维基百科条目「恆星視差」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [潮汐力](https://feng20100326.github.io/obscure-knowledge/md/wiki-c710887636.md): 潮汐力（英語：tidal force）是將物體壓縮或拉伸的一種假想力，是由於引力場強度不同所導致的。潮汐力引發的現象如潮汐，潮汐鎖定，天體分解，在洛希極限內環的生成，並在極端的情況下，造成物體的麵條化。潮汐力產生的原因是一個物體的不同部分受到來自另一個物體的引力場強度不相同，在靠近引力場源那側受到的引力大於遠離的那側，（出处：中文维基百科条目「潮汐力」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [万有引力定律](https://feng20100326.github.io/obscure-knowledge/md/wiki-9b401192f2.md): 牛頓的万有引力定律（英語：Newton's Law of universal gravitation）將重力描述為一種力，指出宇宙中任意兩個質點彼此之間必相互吸引，且作用力與它們的質量乘積成正比，並與它們之間的距離成平方反比。（出处：中文维基百科条目「万有引力定律」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宇宙](https://feng20100326.github.io/obscure-knowledge/md/wiki-348838ac03.md): 宇宙（英語：universe，拉丁語：universum）包括所有的空間、時間及其內容。它包括所有存在的事物、所有基本相互作用、物理變化和物理常數，因此也包括所有形式的物質和能量及其所形成的結構，其範圍小到次原子粒子，大到整個星系絲狀結構。根據當前主流的宇宙學理論——大爆炸理論，空間和時間在大約137.87±0.020（出处：中文维基百科条目「宇宙」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恒星](https://feng20100326.github.io/obscure-knowledge/md/wiki-ca0f82ac33.md): 恆星（英語：Star）是一种能发光发热的球形天体。它由等离子体组成，在自引力的作用下聚集在一起。太阳是距离地球最近的恒星。在地球的夜空中也可以看见其他恒星，由于距离遥远，它们看似在天幕上恒定不动。整个可觀測宇宙中包含了大约1022到1024顆恆星，其中大約4,000顆肉眼可見。历史上，这些肉眼可见的恒星被组合成一个个星（出处：中文维基百科条目「恒星」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [星云](https://feng20100326.github.io/obscure-knowledge/md/wiki-052681ca5e.md): 星雲（英语:Nebula，源自拉丁语的nebulae，意为“雲”）是宇宙塵、氫氣、氦氣和其他等離子體聚集的星際雲。原本是天文學上通用的名詞，泛指任何天文上的擴散天體，包括在銀河系之外的星系。（出处：中文维基百科条目「星云」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [引力透镜效应](https://feng20100326.github.io/obscure-knowledge/md/wiki-efdb58cd4c.md): 引力透镜效應（英語：gravitational lensing），根據廣義相對論，當背景光源發出的光在引力场（比如星系、星系團及黑洞）附近經過時，光線會像通過透鏡一樣發生彎曲。光线弯曲的程度主要取决于引力场的强弱。分析背景光源的扭曲，可以帮助研究中间作為“透镜”的引力场的性质。根据尺度与效果的不同，引力透镜效应可以分为（出处：中文维基百科条目「引力透镜效应」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [秒差距](https://feng20100326.github.io/obscure-knowledge/md/wiki-05929deaec.md): 秒差距（英語：parsec，符號為pc）是一個宇宙距离尺度，用以測量太陽系以外天體距離的單位。1秒差距約為3.26光年、206,000天文單位或 3.085677585519×1016公尺（约31万亿公里）。秒差距的原理使用了視差與三角學，其定義為「1天文單位（AU）的對角為1角秒時的距離」，但於2015年時被重新定義（出处：中文维基百科条目「秒差距」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [主序星](https://feng20100326.github.io/obscure-knowledge/md/wiki-debd2ea96b.md): 主序星（英語：main sequence）是在顯示恒星演化過程的赫羅圖上被稱為主序帶上的恆星，分布在從左上角至右下角。（出处：中文维基百科条目「主序星」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恆星演化](https://feng20100326.github.io/obscure-knowledge/md/wiki-e63eb270c6.md): 恆星演化（英語：Stellar evolution）是恆星隨著時間的推移而變化的過程。根據恆星的質量，它的壽命可以從質量最大恆星的幾百萬年到質量最小恆星的萬億年，這是比宇宙年齡還要長許多的時間。這張表格顯示恆星壽命與其質量的關聯性。 所有的恆星都誕生於氣體和塵埃雲，也就是通常所說的星雲或分子雲。纖維狀結構遍布在分子雲中（出处：中文维基百科条目「恆星演化」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [引力波](https://feng20100326.github.io/obscure-knowledge/md/wiki-695811371b.md): 在廣義相對論裡，重力波是時空的漣漪。當投擲石頭到池塘裡時，會在池塘表面產生漣漪，從石頭入水的位置向外傳播。當帶質量物體呈加速度運動時，也會在時空產生漣漪，從該物體位置向外傳播，這种時空的漣漪就是重力波。由於廣義相對論限制了引力相互作用的傳播速度為光速，因此兩個宇宙物體間萬有引力的感應會產生重力波的現象，我們可以想像在平（出处：中文维基百科条目「引力波」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恆星形成](https://feng20100326.github.io/obscure-knowledge/md/wiki-97226fa02b.md): 恆星的形成是分子雲的高密度區坍缩成為球形并尽而形成等離子态恒星的過程。在这过程中，一般会经历原恒星和前主序星阶段。这两个阶段也被称为初期恒星体。作為天文物理的一個分支，恆星形成的研究主要是作為前導的星際物質和分子雲到恆星形成過程，但也涉及行星形成的过程。恆星形成的理論，不僅是一顆單獨恆星的形成，還必須統計聯星和初始质量（出处：中文维基百科条目「恆星形成」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宇宙論原則](https://feng20100326.github.io/obscure-knowledge/md/wiki-11df26a180.md): 宇宙論原則（英語：cosmological principle）不是一種原理，但即使只是一種合理的假設或是通則，仍然嚴格的限制了許多合理的宇宙學的理論。它論斷了在大尺度觀測下的宇宙該呈現的面貌：在大尺度的觀測下，宇宙是均質與各向同性的。（出处：中文维基百科条目「宇宙論原則」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [徑向速度](https://feng20100326.github.io/obscure-knowledge/md/wiki-b5be1cd730.md): 徑向速度（英語：Radial velocity）是物體相對於給定點之間距離的變化率。也就是說徑向速度是速度在視線方向上的分量，這個分量指向定點和該物體的半徑方向。在天文學中，給定點通常被視為地球上的觀測者，因此徑向速度表示該物體離開地球的速度（為正值）或接近地球的速度（為負值）。（出处：中文维基百科条目「徑向速度」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [標準燭光](https://feng20100326.github.io/obscure-knowledge/md/wiki-44e00aa477.md): 標準燭光（standard candles）是天文學中已經知道光度的天體，而在宇宙學和星系天文學中獲得距離的幾種重要方法都是以標準燭光做基礎的。比較已知的光度（或是它的對應函數的數值，絕對星等）和他的觀測亮度（視星等），距離可以經由下面的公式計算而得：（出处：中文维基百科条目「標準燭光」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [可觀測宇宙](https://feng20100326.github.io/obscure-knowledge/md/wiki-be865db2a9.md): 可观测宇宙（英語：Observable universe）是一个以观测者作为中心的球体空间，小得足以让观测者观测到该范围内的物体，也就是说物体发出的光有足够时间到达观测者。截至2013年對宇宙年齡最精確的估計是137.98±0.37 億年。但由於宇宙的膨脹，可觀測宇宙的半徑並不是固定的138億光年，人類所觀測的古老天體（出处：中文维基百科条目「可觀測宇宙」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [金屬量](https://feng20100326.github.io/obscure-knowledge/md/wiki-56593c0781.md): 金属丰度是天文學和物理宇宙學中的一個術語，它是指恒星之內除了氫和氦元素之外，其他的化學元素所占的比例（這個術語不同於一般所認知的“金屬”，因為在宇宙中氫和氦的組成量占了壓倒性的大數量，天文學家將所有更重的元素都視為金屬。）（出处：中文维基百科条目「金屬量」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [消光](https://feng20100326.github.io/obscure-knowledge/md/wiki-7848e12f0d.md): 消光（英語：Extinction）是天文學中观测者用來描述被觀測的天體發射的电磁辐射被路途中的物質（气体和塵埃）吸收和散射的过程。星際消光在1930年首次被莊普勒記錄下來。然而，其影響在1847年就被瓦西里·雅可夫列維奇·斯特魯維注意到；它對恒星顏色的影響已經被一些人觀測到，但尚未與普遍存在的星系塵埃連繫在一起。對於位（出处：中文维基百科条目「消光」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [超大質量黑洞](https://feng20100326.github.io/obscure-knowledge/md/wiki-f5aac3807b.md): 超大質量黑洞是黑洞的一種，其質量是太陽質量的105至109倍（1035至1039千克）。現時一般相信，在所有的大型星系的中心（包括銀河系的中心在內）都存在超大質量黑洞。（出处：中文维基百科条目「超大質量黑洞」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [有效溫度](https://feng20100326.github.io/obscure-knowledge/md/wiki-e1ba269864.md): 有效溫度指的是和某物體（恆星，行星等）發出等量電磁輻射的黑體的溫度。常在一個物體的發射率曲線未知時使用。（出处：中文维基百科条目「有效溫度」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宇宙的年龄](https://feng20100326.github.io/obscure-knowledge/md/wiki-9b9bef4462.md): 宇宙年龄是指自宇宙大爆炸开始至今所經歷的宇宙历史歷經时间，当今天文學界及宇宙學理论和观测皆一致认为这个年龄介於137亿－138亿年之间。这个不确定的区间是从多个科研项目的研究结果的共识中取得的，其中使用的先进科研仪器和方法已经能够将测量精度提升到相当高的量级。这些科研项目包括对宇宙微波背景辐射的测量以及对宇宙膨胀的多种（出处：中文维基百科条目「宇宙的年龄」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [流體靜力平衡](https://feng20100326.github.io/obscure-knowledge/md/wiki-28207c4e39.md): 流體靜力平衡 （法文: Équilibre hydrostatique; 德文: Hydrostatisches Gleichgewicht; 英文：Hydrostatic equilibrium）也稱爲靜力學平衡、靜水壓平衡，是指當流體處於相對靜止，或匀速運動時的平衡狀態。比如地球大氣在重力和由壓力梯度形成的與前者方（出处：中文维基百科条目「流體靜力平衡」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宇宙距离尺度](https://feng20100326.github.io/obscure-knowledge/md/wiki-abedd6fe6d.md): 宇宙距離階梯（也稱為銀河系外星系距離尺度）是天文學家用以決定天體距離的一系列方法。只有那些距離地球「足夠近」（大約在一千秒差距內）的天體，才有可能直接量測距離。測量更遙遠天體距離的技術，都是奠基於對近距離天體量測方法之間的關聯。有幾種方法依賴標準燭光：已知光度的幾種天體。（出处：中文维基百科条目「宇宙距离尺度」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天体演化学](https://feng20100326.github.io/obscure-knowledge/md/wiki-88ea867294.md): 天体演化学（cosmogony，又译为宇宙进化论）是指各种关于天体及宇宙起源与演化的学说、理论或宗教教义等。该词来自希腊语的κοσμογονία （或κοσμογενία），由κόσμος（意为宇宙、世界）与γί(γ)νομαι（或γέγονα，意为发生、起源）所组成。（出处：中文维基百科条目「天体演化学」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宇宙暴脹](https://feng20100326.github.io/obscure-knowledge/md/wiki-637387a435.md): 在物理宇宙學中，宇宙暴脹（英語：cosmic inflation），簡稱暴脹（英語：inflation），是早期宇宙的一種空間膨脹呈加速度狀態的過程。（出处：中文维基百科条目「宇宙暴脹」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宇宙 (系统)](https://feng20100326.github.io/obscure-knowledge/md/wiki-e73df10c2a.md): 宇宙（英语：Cosmos）是人类对于客观宇宙（英語：Universe）所理解的产物。（出处：中文维基百科条目「宇宙 (系统)」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宇宙學相變](https://feng20100326.github.io/obscure-knowledge/md/wiki-e6380620fc.md): 宇宙學相變是一個物理過程，物質的整體狀態在整個宇宙中一起變化。大爆炸模型的成功使研究人員推測出宇宙早期可能發生的相變，當時宇宙比今天更熱、密度更大。（出处：中文维基百科条目「宇宙學相變」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [完美宇宙學原理](https://feng20100326.github.io/obscure-knowledge/md/wiki-112179df1d.md): 完美宇宙論原理（英語：Perfect cosmological principle）是宇宙論原則的延伸。相比起宇宙論原則，该原理指出宇宙並不是只有三維空間是均勻（homogeneous）且各向同性的（哥白尼原則），在時間上也是。在这种观点下，宇宙從宏觀尺度來看是永遠不變的，無論在空間還是時間上都是如此。正因為這樣，完美（出处：中文维基百科条目「完美宇宙學原理」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [光年](https://feng20100326.github.io/obscure-knowledge/md/wiki-517c099723.md): 光年（英語：Light Year）是长度单位之一，指光在真空中一年时间内直線传播的距离，大约为9.46万亿公里（9.46×1012公里或5.88×1012英里）。（出处：中文维基百科条目「光年」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [自行](https://feng20100326.github.io/obscure-knowledge/md/wiki-80d411366b.md): 自行是恆星相對於太陽系的質量中心，隨著時間變化的推移所顯示出在位置在角度上的改變，它的測量是以角秒/年為單位（3600角秒等同於角度的1度）。反之，徑向速度是在視線方向上天體接近或遠離的速度，隨著時間推展的變化率，通常是測量輻射中的都卜勒頻移。自行不是恆星的本質（即恆星的內稟性質），因為它包含了太陽系本身運動的元素在內（出处：中文维基百科条目「自行」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弓形震波](https://feng20100326.github.io/obscure-knowledge/md/wiki-effa0739a9.md): 弓形激波（Bow shock）是太阳风与行星的磁层顶相遇处形成的激波。一个已经被深入研究的例子是太阳风与地球磁场相遇时形成的弓形激波。地球的弓形激波距离地球大约9万公里，厚度大约为100-1000公里（出处：中文维基百科条目「弓形震波」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恆星核合成](https://feng20100326.github.io/obscure-knowledge/md/wiki-dff95caeb2.md): 恆星核融合是解釋重元素是由恆星內部的原子經由核融合創造出來的化學元素理論。自從大爆炸期間產生氫、氦、鋰之後，重元素就一直经由恆星核融合产生。该理论原为高度預測的理論，但經由觀測到的元素豐度和計算的基礎上，已經有了良好的证实。它解釋了宇宙中元素的豐度的增长与時間的关系，以及不同元素及其同位素的豐度的不同的原因。這個理論最（出处：中文维基百科条目「恆星核合成」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [ΛCDM模型](https://feng20100326.github.io/obscure-knowledge/md/wiki-a912adbc32.md): ΛCDM模型（英語：ΛCDM Model）是所谓Λ-冷暗物质（Lambda Cold Dark Matter）模型的简称。它在大爆炸宇宙学中经常被称作索引模型，这是因为它尝试解释了对宇宙微波背景辐射、宇宙大尺度结构以及宇宙加速膨胀的超新星观测。它是当前能够对这些现象提供融洽合理解释的最简单模型。（出处：中文维基百科条目「ΛCDM模型」天文学概念；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [延误列车](https://feng20100326.github.io/obscure-knowledge/md/wiki-fb4cf46766.md): 延误列车（日語：ラグトレイン，Lagtrain）是日本VOCALOID创作者稻叶昙创作、由语音合成软件歌爱雪演唱的歌曲。也是其以“稻叶昙”名义发布的第14首VOCALOID原创曲。歌曲封面以及MV中的动画由ぬくぬくにぎりめし（Nukunuku Nigirimeshi）负责制作。（出处：中文维基百科条目「延误列车」語音合成；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [獨居石](https://feng20100326.github.io/obscure-knowledge/md/wiki-6a4dab536e.md): 獨居石（Monazite），也称磷铈镧矿，化学成分为（Ce,Y,La,Th）PO4，单斜晶系，晶体常呈板状、板柱状或楔状，黄褐色、棕色或红色，树脂或玻璃光泽，硬度5-5.5，比重4.9-5.5。是提取稀土元素和钍的矿物原料。（出处：中文维基百科条目「獨居石」磷酸盐矿物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [绿松石](https://feng20100326.github.io/obscure-knowledge/md/wiki-3433d3dbf1.md): 绿松石，又称松石，也被稱為突厥玉（法文與英語：turquoise）、土耳其石、土耳其玉。是一种水合铜铝磷酸盐矿物，属于磷酸盐矿物。分子结构式：CuAl6(PO4)4(OH)8·4H2O。一般是由水流沉淀生成，颜色从蓝、绿色到浅绿、浅黄色，硬度则差异较大。其中以蓝色的最为贵重，可作昂贵的首饰装饰。蓝色和蓝绿色翠绿等纯正色（出处：中文维基百科条目「绿松石」宝石；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [羥磷灰石](https://feng20100326.github.io/obscure-knowledge/md/wiki-a3e83dbecd.md): 羥（qiǎng）磷灰石（英語：hydroxyapatite、IMA名稱：hydroxylapatite），又稱氫氧基磷灰石，是一種天然的磷灰石族礦物，其分子式（化学成分）為Ca5(PO4)3(OH)（羟基磷酸钙），不過常寫成Ca10(PO4)6(OH)2以表示由二個分子組成的晶體結構。羥磷灰石是磷灰石中含氫氧根的純正端（出处：中文维基百科条目「羥磷灰石」磷酸盐矿物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鳥糞石](https://feng20100326.github.io/obscure-knowledge/md/wiki-4201a472d6.md): 鸟粪石（英語：Struvite）是一种磷酸盐矿物，化学式为NH4MgPO4·6H2O。鸟粪石属于正交晶系，呈白色至淡黄色或棕白色锥形晶体，或呈片状或云母状晶体。它是一种软矿物，莫氏硬度为1.5-2，比重较低，为1.7。在中性和碱性条件下微溶，但在酸性条件下易溶。（出处：中文维基百科条目「鳥糞石」磷酸盐矿物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [呋虫胺](https://feng20100326.github.io/obscure-knowledge/md/wiki-7fb4f20259.md): 呋虫胺（英語：Dinotefuran）是一种由三井化学开发的新烟碱杀虫剂，主要用于控制蚜虫、粉虱、蓟马、叶蝉、潛葉蟲、叶蜂、螻蛄、金龜子、网蝽、象鼻蟲、甲虫、粉蚧和蟑螂等蔬菜种植、住宅建筑、草坪管理中的常见害虫。它的作用机理是抑制烟碱型乙酰胆碱受体来造成昆虫神经系统的中断。为了避免伤及蜜蜂等益虫，应该避免在开花期使用。（出处：中文维基百科条目「呋虫胺」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [磷钇矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-6eb7a9d64a.md): 磷钇矿是一种稀土磷酸盐矿物，其主要成分为正磷酸钇（YPO4），它可以和chernovite-(Y)矿（YAsO4）形成固溶体共生，因此会有痕量的杂质，如砷、钙和二氧化硅。此外，镝、铒、铽、镱、钍、铀等元素可以取代矿物中的钇，成为磷钇矿中第二丰度的成分。由于可能含有的钍或铀，使得矿物具有放射性。磷锰锂矿、独居石和紫磷铁锰（出处：中文维基百科条目「磷钇矿」磷酸盐矿物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蓝铁矿](https://feng20100326.github.io/obscure-knowledge/md/wiki-73da78000f.md): 蓝铁矿（英語：Vivianite）是可以在许多地质环境中发现的水合含铁磷酸盐矿物，化学式為Fe3(PO4)2·8H2O。少量的Mn2+、Mg2+和Ca2+可以替代结构中的Fe2+。纯蓝铁矿无色，但极易氧化变色，通常呈深蓝色至深蓝绿色棱柱形至扁平晶体。蓝铁矿晶体通常存在于化石壳内，例如双壳类和腹足类动物的壳，或附着在化石（出处：中文维基百科条目「蓝铁矿」磷酸盐矿物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [嫦娥石](https://feng20100326.github.io/obscure-knowledge/md/wiki-28b38396cb.md): 嫦娥石（英語：Changesite-(Y)）是一種磷酸鹽礦物，呈柱狀晶體，存在於月球玄武岩顆粒中，是人類在月球上發現的第六種新礦物（前五種包括鎂鐵鈦礦、三斜鐵輝石、靜海石、吉岡石和自然鈰單質），也讓中國成為繼美蘇後第三個在月球發現並命名新物質的國家。（出处：中文维基百科条目「嫦娥石」磷酸盐矿物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [銅鈾雲母](https://feng20100326.github.io/obscure-knowledge/md/wiki-e7f6705272.md): 銅鈾雲母（英語：Torbernite）是一種放射性的水合綠色含銅鈾磷酸鹽礦物，它作為次生礦物存在於花崗岩和其他含鈾礦床中。其英文名來源於瑞典化學家托爾貝恩·貝里曼。銅鈾雲母與類似的含鈾礦物鈣鈾雲母同構。（出处：中文维基百科条目「銅鈾雲母」磷酸盐矿物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [磷酸鹽礦物](https://feng20100326.github.io/obscure-knowledge/md/wiki-6a15486274.md): 磷酸鹽礦物含有四面體配位的磷酸根（PO43−）陰離子，有時還有砷酸根（AsO43−）和釩酸根（VO43−）替代物，以及氯離子（Cl（出处：中文维基百科条目「磷酸鹽礦物」磷酸盐矿物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [唑拉西泮](https://feng20100326.github.io/obscure-knowledge/md/wiki-9030cf9719.md): 唑拉西泮（INN：zolazepam）是属于吡唑并二氮杂䓬酮（pyrazolodiazepinone）衍生物的镇静催眠药，在结构上与苯二氮䓬类药物相关，具有抗焦虑、镇静、抗惊厥和肌肉松弛作用，在兽医学中用作多种动物的麻醉剂。（出处：中文维基百科条目「唑拉西泮」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [巴西石](https://feng20100326.github.io/obscure-knowledge/md/wiki-dd4556d1af.md): 巴西石（英語：Brazilianite）是一種磷酸鹽礦物，其名稱源自其原產地巴西。這種礦物通常呈黃綠色，常見於富含磷的伟晶岩中。（出处：中文维基百科条目「巴西石」宝石；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [玻尿酸](https://feng20100326.github.io/obscure-knowledge/md/wiki-3d72b338a8.md): 玻尿酸（英語：Hyaluronan、Hyaluronic acid），又稱透明质酸、玻璃醣醛酸、琉璃醣碳基酸，是一种由雙糖（D-葡萄糖醛酸及N-乙酰葡糖胺）基本結構組成的糖胺聚糖。玻尿酸广泛存在于结缔组织、上皮组织和神经组织中。与多数糖胺聚糖不同，玻尿酸並未硫酸化，并在细胞膜而非高基氏体中形成。其相对分子质量可达106（出处：中文维基百科条目「玻尿酸」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [伊維菌素](https://feng20100326.github.io/obscure-knowledge/md/wiki-4d7266fdbc.md): 伊維菌素（INN：ivermectin）常見動物用藥商品名 Ivomec（愛獲滅），人類用藥商品名 Stromectol，是阿維菌素的衍生物，屬於阿維菌素家族藥物，能有效抗多種寄生蟲，其適用於治療頭蝨、疥蟎引起的疥瘡，蟠尾絲蟲症（河盲症），線蟲感染，班氏絲蟲感染導致的象皮病等。（出处：中文维基百科条目「伊維菌素」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [头孢维星](https://feng20100326.github.io/obscure-knowledge/md/wiki-f0edb8e27a.md): 头孢维星（Cefovecin，INN），是第三代的头孢类抗菌药，用于治疗猫狗的皮肤感染，临床上使用钠盐。头孢维星由輝瑞旗下的碩騰公司（Zoetis）販售，商品名为Convenia、康卫宁（中國大陸）、久安（臺灣）。（出处：中文维基百科条目「头孢维星」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [烯啶虫胺](https://feng20100326.github.io/obscure-knowledge/md/wiki-77a1233c34.md): 烯啶虫胺（英語：Nitenpyram）是一种杀虫剂，常用于农业和兽医学中以杀死家畜或宠物身上的寄生虫。（出处：中文维基百科条目「烯啶虫胺」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [司坦唑醇](https://feng20100326.github.io/obscure-knowledge/md/wiki-b8ae65c41d.md): 司坦唑醇（INN：stanozolol），是一种从二氢睾酮衍生的合成代谢雄激素类固醇药物。它用于治疗遗传性血管性水肿。它由美国斯特林製藥公司于 1962 年开发，并获得美国食品药品监督管理局批准用于人类使用，尽管已不再在美国销售。它也用于兽医学。司坦唑醇已基本停产，目前仅在少数几个国家有售。在人类中，它通过口服给药；而（出处：中文维基百科条目「司坦唑醇」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [吡喹酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-5750ea8b71.md): 吡喹酮（INN：praziquantel）常见商品名有 Biltricide、Pyquiton等，是一种广谱抗蠕虫药，用於治療哺乳動物、鳥類、兩棲動物、爬行動物和魚類中多種蠕蟲病感染。專用於人類的包含治療血吸蟲病、華枝睪吸蟲病、後睪吸蟲病、絛蟲病、囊蟲病、棘球蚴病、肺吸蟲病、布氏薑片蟲病和筋膜吸蟲病。它不可用於治療眼部（出处：中文维基百科条目「吡喹酮」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氯米帕明](https://feng20100326.github.io/obscure-knowledge/md/wiki-261f4dacee.md): 氯米帕明（INN：clomipramine），又名氯丙咪嗪，商品名有 Anafranil等，是一種三環類抗憂鬱藥 (TCA)。本品可用於治療強迫症（OCD）、聽覺過敏、恐慌症、嚴重憂鬱疾患、拔毛癖和軀體變形障礙及慢性疼痛外，它還在治療早洩和伴隨發作性睡病的猝倒發作方面有良好效果。65歲以上年長者用藥可能會降低自殺風險。（出处：中文维基百科条目「氯米帕明」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [玉米赤霉醇](https://feng20100326.github.io/obscure-knowledge/md/wiki-20d43a4141.md): 玉米赤霉醇（英文名Zeranol），又称右环十四酮酚，折仑诺，α-玉米赤霉醇，是一种在镰刀菌属（Fusarium genus）中发现的属于间羟基苯甲酸内酯的合成非甾体雌激素，主要用作兽药中的合成代谢剂。（出处：中文维基百科条目「玉米赤霉醇」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿莫西林克拉維酸鉀](https://feng20100326.github.io/obscure-knowledge/md/wiki-76ddcd0ae2.md): 阿莫西林克拉維酸鉀（INN：amoxicillin/clavulanate potassium；缩写：amox/clav，co-amoxiclav），以Augmentin等商品名於市面販售，是一種用於治療多種細菌感染的抗生素藥物。此藥物是由阿莫西林（一種β-內醯胺抗生素）和克拉維酸（一種β-內醯胺酶抑制劑）組成的複方劑（出处：中文维基百科条目「阿莫西林克拉維酸鉀」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [達那唑](https://feng20100326.github.io/obscure-knowledge/md/wiki-4644e5d6a3.md): 達那唑（Danazol）為一種用於治療子宮內膜異位症、乳腺小叶增生、遺傳性血管性水腫及其他疾病的藥物，主要經口服给药。（出处：中文维基百科条目「達那唑」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [GS-441524](https://feng20100326.github.io/obscure-knowledge/md/wiki-15d0291569.md): GS-441524是一種核糖核苷酸类似物之抑制剂，作為治療由貓冠狀病毒引起的貓傳染性腹膜炎（FIP，簡稱貓傳腹）的特效藥，此病以往為家貓之絕症。此藥由吉利德（Gilead）公司研發，其機制主要是本身作為“偽裝者”，“欺騙”病毒的RNA依赖性RNA聚合酶（RdRp）與之結合，進而中斷RNA病毒複製，然後靠自身免疫來打敗病（出处：中文维基百科条目「GS-441524」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [马赛替尼](https://feng20100326.github.io/obscure-knowledge/md/wiki-3c1cb44762.md): 马赛替尼（INN：Masitinib）是一种酪氨酸激酶抑制剂，用于治疗动物肥大细胞瘤，尤其是狗。自2009年下半年以来，它已经在欧洲上市。马赛替尼已针对多种人类疾病进行了研究，包括黑色素瘤、多发性骨髓瘤、胃肠道癌、胰腺癌、阿尔茨海默病、多发性硬化症、类风湿性关节炎、肥大细胞增多症、肌萎缩性侧索硬化症和 COVID-19（出处：中文维基百科条目「马赛替尼」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [美索巴莫](https://feng20100326.github.io/obscure-knowledge/md/wiki-f0e608183f.md): 美索巴莫（英語：Methocarbamol，商品名：Robaxin等），分子式C11H15NO5，是一种用于短期肌肉骨骼系统疼痛的药物。（出处：中文维基百科条目「美索巴莫」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [头孢噻呋](https://feng20100326.github.io/obscure-knowledge/md/wiki-f22e0d6479.md): 头孢噻呋（英语：Ceftiofur）是一种头孢菌素类抗生素（第三代），获准用作兽药。它于1987年首次被描述。它由制药公司硕腾销售，商品名包括Excenel、Naxcel和Excede，也是该公司Spectramast LC（泌乳牛配方）和Spectramast DC（干奶牛配方）产品中的活性成分。（出处：中文维基百科条目「头孢噻呋」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恩诺沙星](https://feng20100326.github.io/obscure-knowledge/md/wiki-684d01ab06.md): 恩诺沙星（英語：Enrofloxacin），又稱恩氟喹啉羧酸，商品名：拜有利（Baytril），分子式C19H22FN3O3，是一种喹诺酮类动物专用抑菌剂。（出处：中文维基百科条目「恩诺沙星」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [比卡魯胺](https://feng20100326.github.io/obscure-knowledge/md/wiki-7f6a17cd7b.md): 比卡魯胺（英語：Bicalutamide）以Casodex（康士得）等品牌於市面銷售，是種抗雄激素藥物，主要用於治療攝護腺癌。它通常與促性腺激素釋放激素調節劑 (GnRH) 類似物或睪丸切除術（去勢）同時使用，以治療轉移性攝護腺癌 (mPC)。在較不嚴重的案例，可用它作單一療法，以高劑量治療局部晚期攝護腺癌（LAPC）（出处：中文维基百科条目「比卡魯胺」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硝碘酚腈](https://feng20100326.github.io/obscure-knowledge/md/wiki-0f7407f74e.md): 硝碘酚腈（英語：Nitroxinil），又称硝羟碘苄腈、碘硝腈酚等，是一种兽用杀肝片驱虫药。对牛羊肝吸虫、前后盘吸虫成虫有良好效果，对猪肝片吸虫、牛羊捻转血矛线虫等线虫、犬蛔虫等消化道寄生虫也有一定效果。（出处：中文维基百科条目「硝碘酚腈」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莫能菌素](https://feng20100326.github.io/obscure-knowledge/md/wiki-382e7ee0a9.md): 莫能菌素（英語：Monensin）是一种从肉桂地链霉菌（Streptomyces cinnamonensis）中提取到的一种聚醚抗生素，商品名瘤胃素。市售为其钠盐制剂，主要用于治疗反刍动物的球虫病。（出处：中文维基百科条目「莫能菌素」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [艾司氯胺酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-4ff3d08b72.md): 艾司氯胺酮（INN：Esketamine）用于治療難治型抑鬱症或伴有急性自殺意念的抑鬱症 。然而，似乎不如氯胺酮有效。也可用在麻醉和止痛。有鼻腔喷雾剂或静脉注射剂等不同劑型 。治療抑郁症時，疗效通常在 24 小时内显现。（出处：中文维基百科条目「艾司氯胺酮」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [卡巴氧](https://feng20100326.github.io/obscure-knowledge/md/wiki-011f0f2b38.md): 卡巴氧（Carbadox，又称卡巴多、痢立清）是一种喹喔啉类兽用抗菌药物和饲料添加剂，主要用于猪。（出处：中文维基百科条目「卡巴氧」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [双氢链霉素](https://feng20100326.github.io/obscure-knowledge/md/wiki-6dd0c4da09.md): 双氢链霉素（英語：Dihydrostreptomycin），又名二氢链霉素、双氢霉素，是一种具有杀菌作用的半合成氨基糖苷类抗生素。它是链霉素的二氢化衍生物，曾被用于治疗肺结核。（出处：中文维基百科条目「双氢链霉素」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [兽药](https://feng20100326.github.io/obscure-knowledge/md/wiki-a1f4ea91c1.md): 兽药是指用于预防、治疗、诊断动物疾病或者有目的地调节动物生理机能的药物，包括药物饲料添加剂。其使用对象为非人类动物，质量、安全性与使用方式受专门法规约束。（出处：中文维基百科条目「兽药」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [泰拉霉素](https://feng20100326.github.io/obscure-knowledge/md/wiki-2065556bed.md): 泰拉霉素（Tulathromycin，商品名 Draxxin 等）是一种大环内酯类抗生素，为三胺内酯（triamilide）亚类的兽药，用于治疗牛的牛呼吸道疾病与猪的猪呼吸道疾病综合征。（出处：中文维基百科条目「泰拉霉素」兽药；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阳历](https://feng20100326.github.io/obscure-knowledge/md/wiki-054ccdea77.md): 陽曆（英語：Solar Calendar），又稱太陽曆，最早出现於6000多年前的古埃及，為據地球圍繞太陽公轉軌道位置，或地球上所呈現出太陽直射點的週期性變化，所制定的曆法；不據月亮的月相周期，歲實為365.2421897日，有大小月之分。1、3、5、7、8、10、12月各31日；4、6、9、11月各30日。而2月平年（出处：中文维基百科条目「阳历」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [平方度](https://feng20100326.github.io/obscure-knowledge/md/wiki-fdf7e5423b.md): 平方度（英語：square degree），符号为°2，是一個量度立體角的非國際單位制單位。這個單位是從對平面角的度量推廣得到的。對應於切分圓為360份所得到的單位度，將一個球面切分為129600π份（約41252.96），每一份即為一平方度。（出处：中文维基百科条目「平方度」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [適眼距](https://feng20100326.github.io/obscure-knowledge/md/wiki-896573c147.md): 適眼距是望遠鏡、顯微鏡或雙筒望遠鏡等儀器，在使用者能清楚的看見影像時，所能允許的眼睛與目鏡間的最大距離，在這段距離內出射瞳的直徑與人眼的瞳孔值徑相近。光學設計不良的系統，不是會強迫使用者的眼睛必須貼近目鏡以避免影像週邊的暈像產生，就是在可以舒適觀察的位置上，出射瞳的直徑大於瞳孔的直徑，造成光線的浪費和影像變得黯淡。（出处：中文维基百科条目「適眼距」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弧分和弧秒](https://feng20100326.github.io/obscure-knowledge/md/wiki-730f606907.md): 弧分（minute of arc、arc minute或minute arc，简称arcmin），又称角分（minute of angle，简称MOA），是量度平面角的單位，符號為′。弧秒（arc second），又稱角秒，即角分的六十分之一，符號為″。在不會引起混淆時，两者可分別簡稱作分和秒。「角分」和「角秒」二字只（出处：中文维基百科条目「弧分和弧秒」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [J2000.0](https://feng20100326.github.io/obscure-knowledge/md/wiki-1118b0129c.md): J2000.0是在天文学上使用的曆元，前缀「J」代表这是一个儒略纪元法，而不是一个贝塞耳纪元。（出处：中文维基百科条目「J2000.0」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [空洞 (天文学)](https://feng20100326.github.io/obscure-knowledge/md/wiki-0e16d5f184.md): 在天文学裡，空洞或巨洞（英語：Void）指的是纖維狀結構之间的空间，空洞与纖維狀結構一起是宇宙组成中最大尺度的结构。空洞中只包含很少或完全不包含任何星系。一个典型的空洞直径大约为11至150个百万秒差距；特别的，对于空間等同超星系團的大型空洞，时常被称为超级空洞或超空洞。（出处：中文维基百科条目「空洞 (天文学)」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [衛星食](https://feng20100326.github.io/obscure-knowledge/md/wiki-f65e978aef.md): 衛星食或衛星蝕，是指人造衛星被其圍繞著的天體擋住，得不到陽光照射的現象。（出处：中文维基百科条目「衛星食」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [造父变星](https://feng20100326.github.io/obscure-knowledge/md/wiki-e629adee43.md): 造父變星（Cepheid，發音： /ˈsɛfiːɪd/或/ˈsiːfiːɪd/）的成員是一種非常明亮的變星，其變光的光度和脈動週期有著非常強的直接關聯性。造父變星是建立銀河和河外星系距離標尺的可靠且重要的標準燭光。（出处：中文维基百科条目「造父变星」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [周光关系](https://feng20100326.github.io/obscure-knowledge/md/wiki-839bfb2524.md): 周光关系（英語：period-luminosity relation），即勒维特定律（英語：Leavitt Law），指造父变星具有的光变周期和绝对星等之间的关系。（出处：中文维基百科条目「周光关系」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [光行差](https://feng20100326.github.io/obscure-knowledge/md/wiki-81a333830a.md): 光行差（或称为天文光行差、恒星光行差）是指运动的观测者观察到光的方向与同一时间同一地点静止的观测者观察到的方向有偏差的现象。光行差现象在天文观测上表现得尤为明显。由于地球公转、自转等原因，地球上观察天体的位置时总是存在光行差，其大小与观测者的速度和天体方向与观测者运动方向之间的夹角有关，并且在不断变化。（出处：中文维基百科条目「光行差」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [超光速運動](https://feng20100326.github.io/obscure-knowledge/md/wiki-619e8f4cc5.md): 天文學中，超光速運動是一種外顯的超過光速的運動，出現在一些電波星系、類星體中，最近也發現出現在一些稱作微類星體的星系類輻射源。這些來源被認為中心含有黑洞，因此造成了質量體以高速射出。（出处：中文维基百科条目「超光速運動」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [章動](https://feng20100326.github.io/obscure-knowledge/md/wiki-105f09e7f2.md): 章動（英語：Nutation）是在行星或陀螺儀的自轉運動中，軸在進動中的一種輕微不規則運動，使自轉軸在方向的改變中出現如「點頭」般的搖晃現象。（出处：中文维基百科条目「章動」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [包克雲球](https://feng20100326.github.io/obscure-knowledge/md/wiki-1f8487b56d.md): 包克雲球（英語：Bok globule）是在恆星形成過程中含有稠密的宇宙塵埃和可能發生氣體雲；在天文學中是孤立，相對較小的暗星雲。包克雲球位於電離氫區（H II區）內，通常質量約為2至50太陽質量，包含在大約跨越一光年左右的區域內（數量級大約為4.5×1047 m3）。它們含有分子氫、碳氧化物和氦，以及約1%（按質量計（出处：中文维基百科条目「包克雲球」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [微引力透镜](https://feng20100326.github.io/obscure-knowledge/md/wiki-4fb1365923.md): 微引力透镜（英語：Gravitational microlensing）是发生在恒星级天体中的引力透镜现象。与发生在星系尺度上的引力透镜现象相比，微引力透镜的源天体质量很小，光的偏转要小得多，通常情况下难以直接观测到微引力透镜所成的像，而只能观察到光度在瞬间增强的现象。银河系存在相当数量的恒星级黑洞、褐矮星、红矮星、白（出处：中文维基百科条目「微引力透镜」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [中天 (天文學)](https://feng20100326.github.io/obscure-knowledge/md/wiki-53ce91103b.md): 中天是天文學上當行星、恆星或星座等天體，在周日運動的過程中所經過的一個點，在觀察上是該天體正經過當地子午圈的時刻。換言之，是該天體在最高點的位置，也是該天體最接近天頂的時刻。（出处：中文维基百科条目「中天 (天文學)」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [周日運動](https://feng20100326.github.io/obscure-knowledge/md/wiki-def0ef7c20.md): 周日運動亦稱周日視運動，是描述地球上的觀測者每天觀測到天空上的天體明顯的視運動狀態，在近極區尤為明顯。由於地球繞軸自轉使然，使得所有天體都繞著這個軸（從觀測者眼中即繞著北極星）作圓周運動，這個圓圈稱周日圈，完成一圈運動需時23小時56分4.09秒（即一整個恆星日）。而日、月之東升西落也是周日運動之體現。（出处：中文维基百科条目「周日運動」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [九宮](https://feng20100326.github.io/obscure-knowledge/md/wiki-fe5ce7588c.md): 九宮，玄學術語，亦見用於數學、地理(九州觀念)、軍事(佈陣行營)、書法及武术方面。（出处：中文维基百科条目「九宮」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [萨哈电离方程](https://feng20100326.github.io/obscure-knowledge/md/wiki-88b37eab36.md): 萨哈电离方程（Saha ionization equation），又称为萨哈-朗缪尔方程（Saha-Langmuir equation），用于描述原子的离子化状态与温度和压力之间的关系的表达式，由印度物理学家梅格纳德·萨哈（1920年）和欧文·朗缪尔（1923年）发现。这个方程的一个最重要的应用，是解释恒星的光谱分类。（出处：中文维基百科条目「萨哈电离方程」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [行星際磁場](https://feng20100326.github.io/obscure-knowledge/md/wiki-d4d2d75a65.md): 行星際磁場（英語：Interplanetary magnetic field，縮寫：IMF）是指存在于太陽系行星际空間的磁場。（出处：中文维基百科条目「行星際磁場」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [光子带](https://feng20100326.github.io/obscure-knowledge/md/wiki-f20c7ee965.md): 光子带（光子环，Photon Belt）來自於新纪元运动的信仰內容。其主张地球将在2012年12月22日完全進入光子带，并认为这一交互作用将导致长达2至3日的极昼或极夜，其间电气设备将大范围地失效。（出处：中文维基百科条目「光子带」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [和谐汇聚](https://feng20100326.github.io/obscure-knowledge/md/wiki-421b5bee8a.md): 和谐汇聚又称谐波汇聚（英：Harmonic Convergence）是新时代占星学中的术语，代表发生于1987年8月16日至17日的行星对齐。（出处：中文维基百科条目「和谐汇聚」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [本地靜止標準](https://feng20100326.github.io/obscure-knowledge/md/wiki-9dd1b1cea7.md): 本地靜止標準（LSR）是天文學以銀河系在太陽附近物質的平均運動設置的參考座標。但這些物質的路徑不是正圓形的。太陽遵循的路徑稱為太陽圓 (離心率 e < 0.1 )，當從銀河北極的方向鳥瞰時是順時針方向，速率大約是220km/s，相對於接近銀河中心人馬座A*的軌道半徑大約是8,000秒差距，相對於本地靜止標準只有微量朝向（出处：中文维基百科条目「本地靜止標準」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [太陽輻射壓力](https://feng20100326.github.io/obscure-knowledge/md/wiki-ac8b4a181f.md): 太陽輻射壓力是太陽輻射抵達物體時，施加在該物體的壓力，這是天文學上的現象。在太空動力學，太陽輻射壓力是非常有趣的，它也是軌道攝動的一個來源。（出处：中文维基百科条目「太陽輻射壓力」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [核融合體](https://feng20100326.github.io/obscure-knowledge/md/wiki-670566fff7.md): 核融合體（英語：fusor）是加州柏克萊大學的教授吉布尔·巴斯里向國際天文聯合會建議，用來協助說明天體的術語。（出处：中文维基百科条目「核融合體」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [象鼻管](https://feng20100326.github.io/obscure-knowledge/md/wiki-2793ee2988.md): 象鼻管是在大質量的O型和B型恆星所創建，還在逐漸擴大的H II區邊緣發現的。這些恆星通過強烈的紫外線輻射，推擠在附近太空中的星際物質而形成。象鼻管看起來像是大柱子或成列的氣體和塵埃，但是有各種不同的形狀、長度和顏色。因其獨特的形成過程，天文學家試圖使用2D和3D模擬，理解這種現象是如何發生，。（出处：中文维基百科条目「象鼻管」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [重力昏暗](https://feng20100326.github.io/obscure-knowledge/md/wiki-417fbb0ce8.md): 重力昏暗（Gravity darkening），也相對的被稱為重力增亮，是一顆恆星快速自轉使它的形狀成為扁橢球體時，例如獅子座的軒轅十四，造成的一種天文現象。（出处：中文维基百科条目「重力昏暗」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天體震動](https://feng20100326.github.io/obscure-knowledge/md/wiki-933d1e7ea8.md): 天體震動指天體表面的震動，通常是因為突然釋放的能量以地震波的形式傳送，其程度可能十分劇烈。它以震動的主體分類，如地震、月震等。（出处：中文维基百科条目「天體震動」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [太空作戰](https://feng20100326.github.io/obscure-knowledge/md/wiki-a3bc8ee505.md): 太空戰爭指將太空作為戰場的想定情況，因為人類史上至今未發生實質太空戰爭。（出处：中文维基百科条目「太空作戰」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [殭屍恆星](https://feng20100326.github.io/obscure-knowledge/md/wiki-ccec63f99d.md): 殭屍恆星是一種假設的結果，是不會將祖恆星完全摧毀的Iax超新星所留下的殘骸。Iax超新星類似Ia超新星，但是它的噴發物速度較低，光度也較暗淡。科學家認為Iax超新星約佔Ia超新星的5%至30%。已有30顆超新星屬於此一類別。（出处：中文维基百科条目「殭屍恆星」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [電離原行星盤](https://feng20100326.github.io/obscure-knowledge/md/wiki-d32eeb3900.md): 電離原行星盤（英語：proplyd）是指圍繞年輕恆星外部因光致蒸發的發光盤面。在獵戶座大星雲中發現了近180個電離原行星盤。其它恆星形成區域中的電離原行星盤非常少見，而獵戶座因為相對接近地球，是唯一一個擁有大量已知樣本的區域。（出处：中文维基百科条目「電離原行星盤」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [外层空间](https://feng20100326.github.io/obscure-knowledge/md/wiki-534ff94bd3.md): 外层空间，亦称外太空、宇宙空间，简称空间、外空或太空（英語：outer space），指的是地球大氣層及其他天體之外的虛空區域。（出处：中文维基百科条目「外层空间」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [行星際物質](https://feng20100326.github.io/obscure-knowledge/md/wiki-35f0c92223.md): 行星際物質（英語：interplanetary medium，縮寫為IPM）或 行星際空間由充滿太陽系的質量與能量組成，所有較大的太陽系天體，例如行星、矮行星、小行星和彗星，都是在這個空間內移動的質量。IPM在太陽圈頂（日球層頂）停止，該處外面是星際介質。 1950年以前，行星際空間普遍被認為是空無一物的真空，或是由「（出处：中文维基百科条目「行星際物質」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [地出](https://feng20100326.github.io/obscure-knowledge/md/wiki-2177b4c017.md): 《地出》（英語：Earthrise，或譯地球上升），為美國太空總署的照片。這張編號“AS8-14-2383HR”的照片由正在阿波羅8號太空船上執行前往月球任務的宇航员威廉·安德斯在1968年12月24日拍攝。（出处：中文维基百科条目「地出」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [激光干涉空间天线](https://feng20100326.github.io/obscure-knowledge/md/wiki-389ee5ff4d.md): 激光干涉空间天线（英語：Laser Interferometer Space Antenna，縮寫：LISA）是一个由美国国家航空航天局（NASA）和欧洲空间局（ESA）合作的引力波探测计划，由於募款問題，美国国家航空航天局於2011年宣布終止合作關係。欧洲空间局因此修改任務概念，於2013年宣布改名為演化激光干涉空间（出处：中文维基百科条目「激光干涉空间天线」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黑障區](https://feng20100326.github.io/obscure-knowledge/md/wiki-237c229f09.md): 黑障區（英語：Blackout zone），是导弹弹头和航天器返回舱等再入体返回大气层时，因再入体表面超高速摩擦形成高温等离子区导致无线电信号衰减至中断的飞行区段。其范围取决于再入体的外形、材料、再入速度，以及发射信号的频率和功率等。黑障现象给载人飞船再入返回时的实时通信、再入测量造成困难，而比如高超音速武器等也會出現（出处：中文维基百科条目「黑障區」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [登陸月球](https://feng20100326.github.io/obscure-knowledge/md/wiki-e2d8305a2c.md): 登陸月球（英語：moon landing，lunar landing）是指人類控制無人太空船或者直接駕駛太空船降落在月球上。到目前為止，只有苏联、美國、中华人民共和国、印度和日本成功把探測器送到月球表面，其中仅美国宇航员登陆月球表面。美國在阿波罗计划中，有六次成功的宇航员登月。（出处：中文维基百科条目「登陸月球」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [太空筆](https://feng20100326.github.io/obscure-knowledge/md/wiki-3286f7aeff.md): 太空筆，宇航员專用的筆。由總部位於美國內華達州的飞梭公司所研制，该筆被多国航天中心所采用。事實上大部分的筆都能在太空書寫，太空筆並非美蘇太空科技竞赛的產物，而是因为美國的文具商認為太空船的環境惡劣，主動發展出一種較傳統的書寫工具更適合太空船中使用的筆，後來被實踐證明較其他的筆在太空更好用，本筆是從傳統原子筆改良而來的新（出处：中文维基百科条目「太空筆」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [卡門線](https://feng20100326.github.io/obscure-knowledge/md/wiki-cea05246a9.md): 卡门线（英語：Kármán line）是一個試圖定義外太空与地球大气层的分界线，负责国际的航空太空标准制定、记录保存的机构国际航空联合会目前認為卡門線位于海拔100公里（62英里）处，來作為大气层和太空的界线。但這個定義不被所有的組織所接受，例如美國空軍和美國太空總署將大气层和太空的界线定義為80公里（50英里） ，目（出处：中文维基百科条目「卡門線」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [太空實驗室](https://feng20100326.github.io/obscure-knowledge/md/wiki-8a0e33232d.md): 太空實驗室（英語：Spacelab）是由欧洲空间局开发的可重复使用实验室，曾用于美国航天飞机执行的某些太空飞行任务。该实验室由多个组件构成，包括一个加压舱、一个非加压载体以及其他相关硬件，这些组件都安装在航天飞机的货舱内。根据每次太空飞行的需求，这些组件会以不同的配置进行布置。（出处：中文维基百科条目「太空實驗室」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大唐开元礼](https://feng20100326.github.io/obscure-knowledge/md/wiki-bb194407c7.md): 《大唐开元礼》原名《开元礼》，为正式颁行于唐代开元二十年（732年）的官修礼制专著，署名为唐玄宗时期宰相萧嵩奉敕修撰，实际参与编纂工作的则包括张说、萧嵩、王仲邱、徐坚、李锐、施敬本、贾登、张煊、陆善经和洪孝昌等人。该书编纂的主要基础为唐太宗贞观年间和唐高宗显庆年间的礼书，通过折衷异同编次而成，为唐代礼制的集大成者。对于（出处：中文维基百科条目「大唐开元礼」唐朝文化；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [次軌道太空飛行](https://feng20100326.github.io/obscure-knowledge/md/wiki-09384a1a01.md): 次軌道太空飛行（英語：sub-orbital spaceflight）是進入了太空，但因其飛行軌跡與大氣層或地球表面相交而無法完成一周軌道飛行的太空飛行。与大气层相交时，飞行弹道称为跨大气层轨道。（出处：中文维基百科条目「次軌道太空飛行」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [外太空的不明飞行物目击](https://feng20100326.github.io/obscure-knowledge/md/wiki-4dc50f0567.md): 外太空的不明飞行物目击是指宇航员在太空中所报告的无法解释的不明飞行物目击事件。而这些目击报告被不明飞行物学家宣称为外星人到访地球的直接证据。但仍有一些所谓的目击事件根本就从来没有发生过，比如：科幻小说家奥托·班德编造了阿波罗11号的指挥官尼尔 · 阿姆斯特朗在执行阿波罗任务时目击到不明飞行物的骗局。不明飞行物爱好者认为（出处：中文维基百科条目「外太空的不明飞行物目击」太空；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [星期](https://feng20100326.github.io/obscure-knowledge/md/wiki-9e71cf606e.md): 星期又作週或者禮拜，是一個時間單位，每星期有七天。古巴比倫人使用日、月、五星代表以七天為一週期的時間單位，後來猶太人傳之到古埃及，又由古埃及傳到羅馬，西元3世紀以後，就廣泛地傳播到歐洲大陸。 唐朝時期，由於西域和華夏交流，傳入了中土，再傳入朝鮮半島、日本。光緒三十一年（1905年）由袁嘉穀所定用「星期」代替「七曜日」，（出处：中文维基百科条目「星期」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黃道面](https://feng20100326.github.io/obscure-knowledge/md/wiki-2b922d5e9c.md): 黄道面（英語：plane of the ecliptic）的定义中，是假想地球是不动的，而太陽绕地球旋转。黄道面即为地球绕太陽旋转的轨道平面，目前与地球赤道面交角为23°26'。由于月球和其它行星等天体的引力影响地球的公转运动，黄道面在空间的位置总是在不规则地连续变化。但在变动中，任一时间这个平面总是通过太阳中心。黄道（出处：中文维基百科条目「黃道面」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [曆元](https://feng20100326.github.io/obscure-knowledge/md/wiki-9e3e172ff6.md): 曆元（英語：Epoch），在天文學是一些天文變數作為參考的時刻點，例如天球座標或天體的橢圓軌道要素，因為這些會受到攝動而隨著時間變化。這些會隨著時間變動的天文變量可能包括天體的平黃經或平近點角、軌道相對於參考平面的交點、軌道近日點和遠日點或拱點的方向、其軌道半長軸的大小等等。（出处：中文维基百科条目「曆元」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [絕對星等](https://feng20100326.github.io/obscure-knowledge/md/wiki-09721a6db8.md): 在天文學上，絕對星等（Absolute magnitude, M）是指把天體放在指定的距離时（10秒差距）天体所呈现出的视星等（Apparent magnitude, m）。此方法可把天體的光度在不受距離的影響下，作出客觀的比較。（出处：中文维基百科条目「絕對星等」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [地球公转](https://feng20100326.github.io/obscure-knowledge/md/wiki-0bafa69eca.md): 地球环绕太阳的运动称为地球公轉（zhuàn）。因为同地球一起环绕太阳的还有太阳系的其他天体，太阳是它们共有的中心天体，故被称为“公”转。方向是自西向东，从北天极看呈逆时针，从南天极看呈顺时针。周期为1个恒星年，需时365日6时9分10秒。轨道是近似正圆的椭圆，太阳位于其中一个焦点上。（出处：中文维基百科条目「地球公转」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [重力紅移](https://feng20100326.github.io/obscure-knowledge/md/wiki-710761ab17.md): 重力紅移（Gravitational redshift）或稱引力紅移指的是光波或者其他波動從引力場源（如巨大星體或黑洞）遠離時，整體頻譜會往紅色端方向偏移，亦即發生「頻率變低，波長增長」的現象。原因是因為光子的能量從一開始的能量 在經過一段距離後,一部分轉化為重力勢能 而光子的能量正比於頻率。（出处：中文维基百科条目「重力紅移」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [撞击坑](https://feng20100326.github.io/obscure-knowledge/md/wiki-5e0ce66462.md): 撞击坑又称陨石坑或环形山，為行星、卫星、小行星或其它類地天体表面通过陨石撞击而形成的环形的凹坑。撞击坑的中心往往会有一座小山，在地球上撞击坑内常常会積水，形成撞击湖，湖心则有一座小岛。（出处：中文维基百科条目「撞击坑」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [高斯年](https://feng20100326.github.io/obscure-knowledge/md/wiki-8fef51b997.md): 高斯年的定義是 365.2568983 天，他是卡爾·高斯在太陽系的動力學研究中所採用的恆星年數值，與現在所採用的恆星年長度有些微的不同，因此給予了專有的名稱。（出处：中文维基百科条目「高斯年」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [反射星雲](https://feng20100326.github.io/obscure-knowledge/md/wiki-ef807ac792.md): 反射星雲，以天文學的觀點，只是由塵埃組成，單純的反射附近恆星或星團光線的雲氣。這些鄰近的恆星沒有足夠的熱讓雲氣像發射星雲那樣因被電離而發光，但有足夠的亮度可以讓塵粒因散射光線而被看見。因此，反射星雲顯示出的頻率光譜與照亮他的恆星相似。在星雲中散射光線的是含碳的微粒（像是鑽石塵粒）和其他成分的元素，特別是鐵和鎳，後二者經（出处：中文维基百科条目「反射星雲」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [霍曼轉移軌道](https://feng20100326.github.io/obscure-knowledge/md/wiki-a7cc4dcbe6.md): 在太空動力學，霍曼轉移軌道（或譯為郝曼轉移軌道，Hohmann transfer orbit）是一種被用於變換太空船軌道的軌道操縱，途中只需兩次引擎推進，相對地節省燃料。例如，霍曼轉移可用於將衛星的軌道從近地軌道提升到地球靜止軌道。在理想情況下，初始軌道和目標軌道都是圓形的且共平面的。該機動是透過將飛行器置於與初始軌道（出处：中文维基百科条目「霍曼轉移軌道」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [天文學綱要](https://feng20100326.github.io/obscure-knowledge/md/wiki-df64eef390.md): 天文學是源於地球大氣層之外天體（如：恆星、行星、彗星、和星系）的科學和現象。天文學是最古老的科學之一，早期文明的天文學家有條不紊地在夜晚觀測天空，並且在早期就已經發現許多天體的組織結構。但是，直到望遠鏡發明之後，天文學才發展成為現代的科學。 下面的綱要提供天文學的專題指南的條目和概述。（出处：中文维基百科条目「天文學綱要」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [月球日](https://feng20100326.github.io/obscure-knowledge/md/wiki-13c6ed813c.md): 在太空探索，月球日是地球的衛星相對於太陽繞著自身的轉軸完成一個完整的旋轉所經歷的時間。等同於月球在軌道上完整的繞著地球回到相同相位的時間。它通常被標示為從朔到下一次朔的時間。（出处：中文维基百科条目「月球日」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [質量下限](https://feng20100326.github.io/obscure-knowledge/md/wiki-007e05c3a3.md): 在天文學上的質量下限（Minimum mass）是指觀測到的行星、恆星、聯星和黑洞等天體的估計質量最小值。（出处：中文维基百科条目「質量下限」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [恆星穿越](https://feng20100326.github.io/obscure-knowledge/md/wiki-7ff50cac58.md): 恆星穿越是恆星由望遠鏡的目鏡通過。（出处：中文维基百科条目「恆星穿越」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [真實質量](https://feng20100326.github.io/obscure-knowledge/md/wiki-b8431bfb0c.md): 天文學中的真實質量是行星真正的質量，和經由徑向速度量測得到的質量下限是不同的。確定行星真實質量的方式包含了量測衛星和行星的距離以及軌道週期，較先進的天文測量技術則可以藉由量測在同一個恆星系統中其他行星的運動，並結合包含凌星觀測的徑向速度方式（這表示系統是極低軌道傾角的狀態）和包含視差量測的徑向速度方式（同時決定軌道傾角（出处：中文维基百科条目「真實質量」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [无量纲转动惯量](https://feng20100326.github.io/obscure-knowledge/md/wiki-fa8719dd9d.md): 无量纲转动惯量是天文学中常用的的一个物理量，用以衡量天体内部的质量分布，是测量天体内部结构的重要指标。通常这一值越大（越接近0.4），天体密度越均匀。（出处：中文维基百科条目「无量纲转动惯量」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乌莫夫效应](https://feng20100326.github.io/obscure-knowledge/md/wiki-a9359d0811.md): 乌莫夫效应（英語：Umov effect）也称乌莫夫定律，指的是天文学物体反照率a和其反射光线性极化度P成反比例。这效应是俄国物理学家尼古拉·乌莫夫于1905年发现的。可从星际物体，如月亮和星状物的表面反射验证此效应。（出处：中文维基百科条目「乌莫夫效应」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [千新星](https://feng20100326.github.io/obscure-knowledge/md/wiki-48f02ac326.md): 千新星（kilonova 或 r-process 超新星），是一类发生于双致密天体（如双中子星，中子星与黑洞）并合过程中的暂现天文事件。由于在并合过程中产生各向同性的物质抛射和重的R-過程元素的放射性衰变，千新星被认为可以发出短伽玛射线暴和强电磁辐射。（出处：中文维基百科条目「千新星」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [DGP模型](https://feng20100326.github.io/obscure-knowledge/md/wiki-ca9ea01573.md): DGP模型是由Giorgi Dvali、Gregory Gabadadze和Massimo Porrati在2000年提出的一种有关重力的模型，该模型受一些模型构建者的欢迎，但一直被拒绝加入到弦理论中。（出处：中文维基百科条目「DGP模型」天文学术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蚯蚓](https://feng20100326.github.io/obscure-knowledge/md/wiki-ee711ea7e6.md): 蚯蚓是对环节动物门环带纲寡毛类动物的通称。在過往的科学分类中，它们属于单向蚓目；但根據現時台灣生物多樣性資訊入口網（TaiBIF）的紀錄，蚯蚓物種分佈於環帶綱之下的三個目，即：單向蚓目（Haplotaxida）、鏈胃蚓目（Moniligastrida）及顫蚓目（Tubificida）。身體细长，兩側對稱，由很多环節组成（出处：中文维基百科条目「蚯蚓」益蟲；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [家蚰蜒](https://feng20100326.github.io/obscure-knowledge/md/wiki-e2fe61032d.md): 家蚰蜒（學名：Scutigera coleoptrata；英語：house centipede）是歐洲常見的一種蚰蜒，體色呈黃灰色，體有3條黑色縱紋，有15對步足。牠原產於環地中海地帶，現已擴散到世界其它地区，通常棲息於人類的房屋中。牠是食蟲動物，獵食諸如昆蟲綱和蛛形綱等節肢動物。（出处：中文维基百科条目「家蚰蜒」益蟲；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [薩爾瓦多科朗](https://feng20100326.github.io/obscure-knowledge/md/wiki-d322dc445e.md): 科朗 是薩爾瓦多在1919年到2001年期間發行的貨幣。貨幣編號SVC。2001年，美元取代科朗，成為薩爾瓦多的法定貨幣，但货币代码SVC保留至今。科朗停止流通時，1美元=8.75科朗。（出处：中文维基百科条目「薩爾瓦多科朗」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [東非蜂](https://feng20100326.github.io/obscure-knowledge/md/wiki-c24d179a1d.md): 東非蜂又名非洲蜂、非洲蜜蜂（学名：Apis mellifera scutellata）西方蜜蜂在非洲的一個亞種，原產於非洲東部包括北從衣索匹亞、南至南非的廣大區域。東非蜂適應惡劣乾燥多變的環境，對一些蜜蜂的疾病也有抵抗性，但卻有兇猛的性情。（出处：中文维基百科条目「東非蜂」益蟲；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [墨西哥銀圓](https://feng20100326.github.io/obscure-knowledge/md/wiki-f37e9dd2cb.md): 墨西哥銀圓，又稱鷹洋、英洋、或墨银，為墨西哥獨立後所鑄造的8雷阿尔銀圓，曾經流通於世界各地，是最具代表性的貿易銀之一。（出处：中文维基百科条目「墨西哥銀圓」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [通孔银圆](https://feng20100326.github.io/obscure-knowledge/md/wiki-800a0ff83c.md): 通孔银圆（英語：Holey dollar）指的是19世纪初期英国殖民地爱德华王子岛和新南威尔士发行的一种中间带有圆孔的银圆（出处：中文维基百科条目「通孔银圆」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [皮亚斯特](https://feng20100326.github.io/obscure-knowledge/md/wiki-8ae772fae6.md): 皮亚斯特（法語：piastre）是一系列货币的名称。皮亚斯特一词来源于西班牙语的「比索」（peso de ocho）一词，其词汇更深层的来源可追溯到意大利语，本意是「薄的金属盘子」。（出处：中文维基百科条目「皮亚斯特」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蚰蜒](https://feng20100326.github.io/obscure-knowledge/md/wiki-c4683f3848.md): 蚰蜒（yóu yán）是節肢動物門多足亚门唇足綱之下蚰蜒目（學名：Scutigeromorpha）所有无脊椎动物的統稱，俗稱錢串子、草鞋蟲、草鞋底、蓑衣蟲、香油蟲和毛乍乍等，古名䗅𧕯。在中國古代，“蚰蜒”一詞原指地蜈蚣目（Geophilomorpha）中的長頭地蜈蚣屬（Mecistocephalus），自明朝以來此詞的（出处：中文维基百科条目「蚰蜒」益蟲；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [汽车币](https://feng20100326.github.io/obscure-knowledge/md/wiki-f1b29bc0c1.md): 汽车币也称贵州汽车银币，简称车板，是1928年（民国十七年）贵州军阀周西成为庆祝贵州省第一条公路通车和贵阳第一辆汽车而铸造发行的银币，是世界上唯一以汽车为图案的流通银币。（出处：中文维基百科条目「汽车币」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [污染物](https://feng20100326.github.io/obscure-knowledge/md/wiki-ed7ffa9470.md): 污染物是指直接或间接损害环境或人类健康的物质，污染物有自然界产生的，如火山爆发、森林大火产生的烟尘；也有人类活动产生的，环境科学主要研究和关注人类活动产生的污染物。（出处：中文维基百科条目「污染物」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氯痤瘡](https://feng20100326.github.io/obscure-knowledge/md/wiki-73d1142d7e.md): 氯痤疮（英語：chloracne）是由氯化多环芳烃化合物（氯苯酚、多氯联苯等）所致的囊状皮疹，表现与寻常痤疮类似，亦可并发肝毒、神经病变、血脂异常。也有因二噁英引发的病例。（出处：中文维基百科条目「氯痤瘡」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [致死量](https://feng20100326.github.io/obscure-knowledge/md/wiki-1a054c9666.md): 致死量（英語：Lethal dose，缩写LD）是指特定物質或是輻射可造成死亡的量。對於不同的動物，或是其他條件差異（如年齡、健康狀態等）而言，同一物質所能致死的量並不一定。（出处：中文维基百科条目「致死量」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [細胞毒性](https://feng20100326.github.io/obscure-knowledge/md/wiki-20bbce038c.md): 細胞毒性（英語：cytotoxicity）是指化學物質、物理因子或是免疫細胞對活細胞造成損傷或導致其死亡的能力，是藥理學、毒理學與生物醫學研究中的一項關鍵指標。細胞毒性與細胞抑制效果不同，後者僅會抑制細胞生長與增殖，而不直接導致細胞死亡。細胞毒性劑可誘發一系列細胞反應，包括抑制細胞生長、誘導細胞凋亡或是細胞壞死，以及破（出处：中文维基百科条目「細胞毒性」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [生物濃縮性](https://feng20100326.github.io/obscure-knowledge/md/wiki-7e839976a7.md): 生物濃縮性，因自工業革命之後，人類大量合成各種化學物質應用在生活上，在經過使用之後，其中之化學毒性進入環境當中，在經過食物鏈生產者→初級消費者→次級消費者逐漸累積體內中的化學毒性，使生物體中之化學毒性效果逐漸濃縮增加使毒性濃度提升，當中之化學毒性包含了氯苯類、重金屬、戴奧辛、環境賀爾蒙等，而生物體中最容易累積此類化學毒（出处：中文维基百科条目「生物濃縮性」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [生物累積](https://feng20100326.github.io/obscure-knowledge/md/wiki-90c6e192f0.md): 生物累積（英語：Bioaccumulation）是指生物食用或體表吸收生活環境中的某些化學物質，這些物質沒辦法被代謝，便累積於生物體內，經由食物鏈中各階層消費者的食性關係而累積，越高級消費者的體內其累積濃度越高的現象。（出处：中文维基百科条目「生物累積」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [最低危害值](https://feng20100326.github.io/obscure-knowledge/md/wiki-97778d2b12.md): 最低危害值(Minimal Risk Level,MRL)又可稱為每日安全劑量、最小風險水平（MRL值）或最大殘留限量。（出处：中文维基百科条目「最低危害值」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [生物放大作用](https://feng20100326.github.io/obscure-knowledge/md/wiki-ce34da9b8d.md): 生物放大作用（biomagnification，biological magnification）又称生物富集作用、生物放大、生物顯聚，是自然环境中的化学物质浓度沿生物链在各级生物体内逐渐递增的现象。例如DDT或汞的浓度沿生物链的递增。（出处：中文维基百科条目「生物放大作用」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [箭毒](https://feng20100326.github.io/obscure-knowledge/md/wiki-058b54f3af.md): 箭毒（Curare，/kjuːˈrɑːriː/），一种生物碱类骨骼肌松弛药。来源于植物，现代医学中用作全身麻醉的辅助用药，常与环丙烷合用，尤其常用于腹部手术。属于神经肌肉阻断药，注射后在神经末梢与乙酰胆碱竞争，阻断来自骨骼肌的神经冲动，使骨骼肌松弛无力。首先对脚趾、耳部及眼部肌肉发生作用，次及颈部、背部及四肢肌肉，最后（出处：中文维基百科条目「箭毒」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氧气中毒](https://feng20100326.github.io/obscure-knowledge/md/wiki-e40ce36214.md): 氧氣中毒（英語：Oxygen toxicity），是指吸入高濃度高壓氧氣的不良反應，又稱氧气毒性症，氧气毒性。这种症状历史上曾称以发现及描述此病症的19世纪研究员命名，其對中樞神经系统的影響称为保罗·伯特症，對肺的影響則稱為劳伦史密斯症。氧氣中毒嚴重時會導致細胞的受損及死亡，多数症状表现在中樞神经系统、肺和眼睛。氧氣中（出处：中文维基百科条目「氧气中毒」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [超级抗原](https://feng20100326.github.io/obscure-knowledge/md/wiki-037e9e971a.md): 超级抗原（SAgs）是一类导致非特异性免疫的蛋白质。超级抗原非特异性地激活T细胞，导致T细胞克隆激活和大量细胞激素的释放。超级抗原被微生物抗原（包括支原体，细菌，病毒等等）作为可以破坏人体免疫机制的防御措施。 相比于普通抗原之激活人体总量的0.0001-0.001%的T细胞，超级抗原可以激活高达25%的T细胞。Anti（出处：中文维基百科条目「超级抗原」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [香蕉等效劑量](https://feng20100326.github.io/obscure-knowledge/md/wiki-7ace80009e.md): 香蕉等效劑量（Banana Equivalent Dose，BED）是一种非正式的电离辐射暴露剂量单位，旨在向大众比较通常的辐射剂量与吃下一个平均尺寸香蕉所受到的天然放射性核素辐射剂量。香蕉包含着天然放射性的钾-40 (40K)。（出处：中文维基百科条目「香蕉等效劑量」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [劑量成毒藥](https://feng20100326.github.io/obscure-knowledge/md/wiki-1d31c31135.md): 唯剂量成毒药（拉丁語：sola dosis facit venenum）是一个西谚，意在表明毒理学的基本原理之一。這個想法一般被認為由帕拉塞爾蘇斯最早提出：（出处：中文维基百科条目「劑量成毒藥」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [窒息气体](https://feng20100326.github.io/obscure-knowledge/md/wiki-27499b9e67.md): 窒息气体又称窒息性气体，是一种无毒或低毒的气体，它能降低空气中正常的氧气浓度。人一旦呼吸到大量窒息性气体，使得吸入體內氣體的氧气浓度不足，會窒息死亡。由于窒息性气体大多相对惰性和无味，因此除了二氧化碳（高碳酸血症）外，高浓度的窒息气体可能不会被注意到。（出处：中文维基百科条目「窒息气体」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [美國國家毒物計畫](https://feng20100326.github.io/obscure-knowledge/md/wiki-3ddb02ece5.md): 美國國家毒物計畫(National Toxicology Program, NTP)是由美國衛生及公共服務部(HHS)進行的一項跨部門計畫，合作的部門包含：美國國家癌症研究所、美國國家職業安全衛生研究所、國家毒物研究中心及國家環境健康科學研究所。（出处：中文维基百科条目「美國國家毒物計畫」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [醫用活性碳](https://feng20100326.github.io/obscure-knowledge/md/wiki-7ab4156c22.md): 醫用活性炭（英語：Activated charcoal (medication)，也可寫為activated carbon），是一種用於治療經由口服有毒物質而避免中毒的藥物。為能達到治療效果，必須在事件發生後甚短的時間內（通常是一個小時）施用。但此種療法不適用於由氰化物、腐蝕劑、鐵質、鋰、酒精或馬拉松 (農藥)（出处：中文维基百科条目「醫用活性碳」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [毒剂](https://feng20100326.github.io/obscure-knowledge/md/wiki-822c958ca8.md): 毒剂（英語：Toxicant，或称有毒物质、有害物质、毒物），是指任何有毒物质，无论是人工的还是天然产生的。 相比之下，毒素（toxin）是生物体（例如植物、动物、昆虫、细菌）自然界产生的毒素。 空气、土壤、水或食物中都存在不同类型的有毒物质。（出处：中文维基百科条目「毒剂」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [狗洞 (那不勒斯)](https://feng20100326.github.io/obscure-knowledge/md/wiki-af6ead5710.md): 狗洞（義大利語：Grotta del Cane）是位於義大利那不勒斯附近火山區坎皮弗莱格雷的一處天然洞穴，以持續釋放高濃度二氧化碳而聞名。由於二氧化碳密度高於空氣，會在洞穴底部形成穩定積聚的有毒氣層，對站立於較高位置的人類影響較小，但會使較矮或停留在低處的動物因缺氧與高碳酸血症而昏厥。（出处：中文维基百科条目「狗洞 (那不勒斯)」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [白渠](https://feng20100326.github.io/obscure-knowledge/md/wiki-04473d5f89.md): 白渠，中国陕西关中地区古代著名水利工程。白渠开凿于西汉武帝太始二年（前95年），由于是赵中大夫白公的建议，故而得名白渠，也常与原有的郑国渠合称郑白渠。因渠水來自涇河，明代開始又叫涇渠。（出处：中文维基百科条目「白渠」西汉建筑；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [迪拉姆](https://feng20100326.github.io/obscure-knowledge/md/wiki-6fee3328bb.md): 迪拉姆（Dirham 又稱 dirhem 或是 "Dirhm" (درهم) ），又译第尔汗，是古代以及當前流通於阿拉伯國家地區的貨幣單位，在古時鄂圖曼帝國和波斯帝國也有相近的物質單位（鄂圖曼 打蘭）。其名稱由來是希臘的貨幣單位德拉克馬（2銀幣）。（出处：中文维基百科条目「迪拉姆」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [雅浦島石幣](https://feng20100326.github.io/obscure-knowledge/md/wiki-cddf3e653b.md): 雅浦島石幣 （Rai Stones）是原始貨幣之一，產自雅浦島。約在西元前2000年，雅浦島是一個位於太平洋，人口只有約10000人的小島。島上的原住民使用一種巨大石幣作為流通貨幣。由於當地不出產金屬，於是石頭便成為當地重要的資源，並發展出以石頭充當交易媒介的貿易模式。當地人稱這種石幣為費（Fei）。（出处：中文维基百科条目「雅浦島石幣」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [南宫 (东汉)](https://feng20100326.github.io/obscure-knowledge/md/wiki-3cd18da834.md): 南宫是中国东汉时期的宫殿，位于汉魏洛阳故城南隅。（出处：中文维基百科条目「南宫 (东汉)」西汉建筑；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [武库](https://feng20100326.github.io/obscure-knowledge/md/wiki-b4a2a5d105.md): 武库是中国西汉皇家兵器库，建于汉高祖四年（公元前199年），为丞相萧何主持营建。位于未央宫与长乐宫之间。20世纪70年代中期已经全面考古发掘。这是唯一一座经过考古发掘的中国古代中央级“武库”遗址。（出处：中文维基百科条目「武库」西汉建筑；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [西班牙銀圓](https://feng20100326.github.io/obscure-knowledge/md/wiki-29d89a1118.md): 西班牙銀圓（西班牙語：Real de a ocho、Dólar、Peso duro、Peso fuerte、Peso），即西班牙銀元，在中國又稱本洋、双柱、柱洋、佛洋、佛頭、佛面、佛銀、佛面銀、佛頭銀或鐳等，是一種銀質硬幣，直徑約38毫米，價值8個西班牙雷亞爾，此銀圓透過國際貿易，流行極廣，是最具代表性的貿易銀之一。（出处：中文维基百科条目「西班牙銀圓」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [昌邑故城址](https://feng20100326.github.io/obscure-knowledge/md/wiki-68fe9a159c.md): 昌邑故城址，位于山东省菏泽市巨野县昌邑乡前、后昌邑村，是中华人民共和国全国重点文物保护单位之一。西汉时，是山陽郡郡治和昌邑國国都。（出处：中文维基百科条目「昌邑故城址」西汉建筑；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [普尔 (货币)](https://feng20100326.github.io/obscure-knowledge/md/wiki-3b95c09366.md): 普尔（俄語：пул，韃靼語：پول），历史上中亚及周边地区曾使用的一种小额铜币称谓。曾使用普尔钱的有金帐汗国、阿富汗、布哈拉汗国、察合台汗国、浩罕汗国、准噶尔汗国、俄属突厥斯坦、哲德沙尔汗国等。约每50枚普尔钱折合1个腾格；约60枚普尔钱折合1个阿尔滕。如今，普尔仍为阿富汗的辅币单位，每100普尔等于1阿富汗尼。（出处：中文维基百科条目「普尔 (货币)」已廢止的貨幣；置信度：存在争议，多种说法并列）
+- [夏威夷元](https://feng20100326.github.io/obscure-knowledge/md/wiki-48dd5916cd.md): 夏威夷元（夏威夷语：dala）是夏威夷王国于1847年至1898年发行的货币。夏威夷元与美元等值，其辅币为夏威夷分（keneta）。一夏威夷元等于100夏威夷分。（出处：中文维基百科条目「夏威夷元」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [格鲁吉亚库邦](https://feng20100326.github.io/obscure-knowledge/md/wiki-3ed42dc93b.md): 格鲁吉亚库邦，或称库邦拉里（喬治亞語：ქუფონ ლარი），格鲁吉亚曾于1993年4月5日至1995年10月2日间使用的一种临时货币。发行初期是为了弥补之前流通的卢布由于苏联解体、国家独立造成的不足，于1993年8月20日成为格鲁吉亚境内的唯一法定货币。库邦以1:1的比率等价收兑卢布，库邦未发行硬币，仅发行了面额从1（出处：中文维基百科条目「格鲁吉亚库邦」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿根廷里亞爾](https://feng20100326.github.io/obscure-knowledge/md/wiki-64f8a91452.md): 阿根廷里亞爾是一種阿根廷於1881年前所使用的貨幣。（出处：中文维基百科条目「阿根廷里亞爾」已廢止的貨幣；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鸡鹿塞](https://feng20100326.github.io/obscure-knowledge/md/wiki-3bc143ed1c.md): 鸡鹿塞，是一座始建于西汉的瓮城军事要塞，遗址位于今内蒙古自治区巴彦淖尔市磴口县西北。（出处：中文维基百科条目「鸡鹿塞」西汉建筑；置信度：存在争议，多种说法并列）
+- [砷](https://feng20100326.github.io/obscure-knowledge/md/wiki-1474641937.md): 砷（shēn）（英語：arsenic），旧称砒，是一種化學元素，化學符號为As，原子序數为33，原子量為74.921595 u。砷分布在多种矿物中，通常与硫和其它金属元素共存，也有纯的元素晶体。艾尔伯图斯·麦格努斯在1250年首次对砷进行了记载。砷是一种非金属元素。单质以灰砷、黑砷和黄砷这三种同素异形体的形式存在，但只（出处：中文维基百科条目「砷」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氨](https://feng20100326.github.io/obscure-knowledge/md/wiki-3561be920c.md): 氨（ān）（英語：Ammonia，或称氨氣、無水氨，曾音譯作氬、阿摩尼亞，分子式为NH3）是无色气体，有强烈刺激气味（尿味），极易溶於水。常温常压下，1單位体积水可溶解700倍体积的氨。氨對地球上的生物相當重要，是所有食物和肥料的重要成分。氨也是很多藥物和商業清潔用品直接或间接的組成部分，具有腐蝕性等危險性质。（出处：中文维基百科条目「氨」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鲨烯](https://feng20100326.github.io/obscure-knowledge/md/wiki-76b0cf029a.md): 鲨烯（英語：Squalene），又称角鲨烯，是一种开链三萜类化合物。因最初从鲨鱼肝油中提取得到，故得名鲨烯。随后发现鲨鱼卵油及其他鱼中也含有它，现在发现它的分布比预想的要广泛许多，真菌及人類耳垢中含有少量。鲨烯是胆固醇生物合成中间体之一，是所有类固醇类物质的生物合成前体。（出处：中文维基百科条目「鲨烯」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [每日耐受量](https://feng20100326.github.io/obscure-knowledge/md/wiki-4005c76c91.md): 每日耐受量（英語：Tolerable Daily Intake，簡稱TDI），是指在生物體的體內，每天所能容忍攝入的最大毒物質量，如果超出每日的耐受量，則會對身體造成傷害。（出处：中文维基百科条目「每日耐受量」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [2,4-二硝基苯酚](https://feng20100326.github.io/obscure-knowledge/md/wiki-264847dc0f.md): 2,4-二硝基苯酚（英語：2,4-Dinitrophenol，简称DNP），分子式C6H4N2O5，是一种细胞代谢毒素。DNP能够通过运送质子通过线粒体膜使氧化磷酸化解偶联化，使得能量被大量消耗却不被用来制造ATP。（出处：中文维基百科条目「2,4-二硝基苯酚」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [毒物兴奋效应](https://feng20100326.github.io/obscure-knowledge/md/wiki-7e3939a438.md): 毒物兴奋效应或激效反應（英語：Hormesis，源自希腊语hormáein，意为“激活”）是毒理学中用来描述毒物或放射線双相剂量效应的术语，亦即高剂量毒物对生物体有害，但低剂量毒物反而对生物体有益。其剂量效应曲线的特征为低剂量具有刺激效应、高剂量具有抑制效应。（出处：中文维基百科条目「毒物兴奋效应」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [一日可接受攝取量](https://feng20100326.github.io/obscure-knowledge/md/wiki-96f2c613d2.md): 一日可接受攝取量 或 ADI 是指食物或飲用水中特定物質每天不影响健康下口服可攝入量。最初適用於食品添加劑，後來也適用於獸藥或農藥殘留物。ADI通常以每公斤體重每天可摄取毫克表示。（出处：中文维基百科条目「一日可接受攝取量」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [暴露評估](https://feng20100326.github.io/obscure-knowledge/md/wiki-86a8c3f26f.md): 暴露評估是環境科學與職業衛生的一個分支領域，其著重於含有污染物環境與生物體之間發生的過程。這是釋放環境污染物的最後步驟，可經由(物質)傳輸而影響生物系統。它試圖去測量已暴露的目標生物體可以吸收多少污染物以及在吸收過程中是以何種形式、何種速率及實際吸收了多少量而造成生物效應。雖然相同的一般概念可適用於其他生物體，但絕大多（出处：中文维基百科条目「暴露評估」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氟乙酸钠](https://feng20100326.github.io/obscure-knowledge/md/wiki-8adac3ab4e.md): 氟乙酸钠是一种有机氟化合物，化学式为FCH2CO2Na。这种无色盐的味道类似于氯化钠，可用作代谢毒物。钠盐和钾盐都是氟乙酸的衍生物。（出处：中文维基百科条目「氟乙酸钠」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氨基糖苷類耳毒性](https://feng20100326.github.io/obscure-knowledge/md/wiki-95d337bd79.md): 胺基醣苷類耳毒性（英語：aminoglycoside‑induced ototoxicity）是指氨基糖苷类抗生素在治療感染時對內耳結構造成的不可逆損傷，導致感音神經性聽力下降及前庭功能異常。此類耳毒性多為雙側、對稱、高頻優先的感音神經性聽力損失，常伴有耳鳴，停藥後仍可能持續進展，是長期或高強度氨基糖苷类治療的一項重要（出处：中文维基百科条目「氨基糖苷類耳毒性」毒理学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [衛軍](https://feng20100326.github.io/obscure-knowledge/md/wiki-329113278b.md): 衛軍是元朝宿衛制度的一環。（出处：中文维基百科条目「衛軍」元朝军事；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [达鲁花赤](https://feng20100326.github.io/obscure-knowledge/md/wiki-9cb78a4f71.md): 达鲁花赤（蒙古语：ᠳᠠᠷᠤᠭᠠᠴᠢ，鲍培转写：Daruγači），一作“達嚕噶齊”，意为“掌印者”，是蒙古帝国一种特殊的职官称谓，與它同源的答魯合剌禿孩意謂「提調」，另有宣差，持節之意。（出处：中文维基百科条目「达鲁花赤」元朝军事；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [探馬赤軍](https://feng20100326.github.io/obscure-knowledge/md/wiki-278ff622ff.md): 探馬赤軍是蒙古帝国軍隊一種編製，又名簽軍，上馬則備戰，下馬則屯聚牧養，精於火器，攻城力強。（出处：中文维基百科条目「探馬赤軍」元朝军事；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亦思巴奚军](https://feng20100326.github.io/obscure-knowledge/md/wiki-29c209b196.md): 亦思巴奚军，又称亦思法杭兵，是元朝末年，居住在泉州的波斯人建立的民兵组织。“亦思巴奚”可能来源于波斯语的“民兵”（سپاه）一词，与“西帕希”、“西帕依”等词同源。（出处：中文维基百科条目「亦思巴奚军」元朝军事；置信度：存在争议，多种说法并列）
+- [植物生理學](https://feng20100326.github.io/obscure-knowledge/md/wiki-cbbad34cc2.md): 植物生理學是植物学的一个分支科学，它研究植物的功能或生理学。密切相关的领域包括植物形态学（植物结构），植物生态学（与环境的相互作用），植物化学（植物的生物化学），细胞生物学，遗传学，生物物理学，和分子生物学。（出处：中文维基百科条目「植物生理學」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胚](https://feng20100326.github.io/obscure-knowledge/md/wiki-0cf999c222.md): 胚一般指初期发育的生物体，在生物学上一般指新生植物的雏体，是构成种子最重要的部分。（出处：中文维基百科条目「胚」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鸭跖草类植物](https://feng20100326.github.io/obscure-knowledge/md/wiki-aa2d10c47e.md): 鸭跖草类植物（Commelinids）是在被子植物分类学中APG 分类法和APG II 分类法中设立的一个演化支，属于单子叶植物下的二级分支。在鸭跖草类中的植物种类具有基因演化中的亲缘关系，它们是单子叶植物中的核心部分。（出处：中文维基百科条目「鸭跖草类植物」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [真双子叶植物](https://feng20100326.github.io/obscure-knowledge/md/wiki-b866f0a0af.md): 真双子叶植物（学名：eudicots）是指花粉具有三孔（具三叉沟型花粉粒）的植物类群，属于被子植物的演化支之一。该植物学术语由进化植物学家詹姆斯·A·道尔（James A. Doyle）和古植物学家卡罗尔·L·霍顿（Carol L. Hotton）在1991年所倡议，其划分出了被子植物门中的“非木兰类双子叶植物”，包括（出处：中文维基百科条目「真双子叶植物」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蔷薇类植物](https://feng20100326.github.io/obscure-knowledge/md/wiki-9c9b897e9c.md): 蔷薇类植物是APG 分类法中的一个具有亲缘关系的植物类群，和菊类一起组成真双子叶植物的主要部分。蔷薇类基本包括克朗奎斯特分类法中金缕梅亚纲和蔷薇亚纲中的种类，还有五桠果亚纲中的部分种。因为基于分子生物学的数据，所以比传统分类法更能准确反映植物的进化关系。（出处：中文维基百科条目「蔷薇类植物」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [菊类植物](https://feng20100326.github.io/obscure-knowledge/md/wiki-55e65888b7.md): 菊类植物（学名：asterids）是在APG 分类法、APG II分类法、APG III分类法及APG IV分类法所确立的被子植物分支之一，是具有亲缘关系的一个植物类群，和蔷薇分支一起组成真双子叶植物分支中的主要部分。（出处：中文维基百科条目「菊类植物」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [唐韻](https://feng20100326.github.io/obscure-knowledge/md/wiki-f0743b40c1.md): 《唐韻》由唐人孫愐著的音韻書籍，時間約在唐玄宗開元二十年（732年）之後，是《切韻》的一個增修本，但原書已佚失。據清代卞永譽《式古堂書畫匯考》所錄唐元和年間《唐韻》寫本的序文和各卷韻數的記載，全書5卷，共195韻，與稍早的王仁昫的《刊謬補缺切韻》同，其上、去二聲都比陸法言《切韻》多一韻。（出处：中文维基百科条目「唐韻」語言學書籍；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [说文解字注](https://feng20100326.github.io/obscure-knowledge/md/wiki-bcbb72d500.md): 《說文解字注》，凡30卷，清代段玉裁著。（出处：中文维基百科条目「说文解字注」語言學書籍；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [植物老化](https://feng20100326.github.io/obscure-knowledge/md/wiki-4426f48488.md): 植物老化是一種生物過程，是一系列生理及生化的改變。如同其他生物，植物老化也可分為計畫性和非計畫性衰老。如葉片老化會導致落葉樹木的葉片轉黃掉落。（出处：中文维基百科条目「植物老化」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [绿色植物](https://feng20100326.github.io/obscure-knowledge/md/wiki-25c9f1d7eb.md): 绿色质体生物（學名：Chloroplastida）旧称绿色植物（Viridiplantae），是由绿藻、中斑藻纲、绿方藻、链丝藻纲等水生藻类和陆地植物（有胚植物）组成的真核自营生物演化支 ，是原始质体生物的冠群。绿色质体生物的共同特点是细胞壁中存在纤维素，负责光合固碳的叶绿体由祖先内共生的蓝绿菌演化而来，主要含有叶绿素（出处：中文维基百科条目「绿色植物」生物分类；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [民族植物學](https://feng20100326.github.io/obscure-knowledge/md/wiki-b535a09ecc.md): 民族植物學又称为民俗植物學，是一門研究人与植物之间相互关系的交叉学科。该学科涵盖了人类对植物的利用、认知、管理以及植物在人类文化、社会和经济中的作用。它结合了植物学、人类学、生态学和药理学等多个学科的理论与方法，其目的是紀錄、描述和解釋人類在文化上（及使用）與植物（常常也包括真菌）間的關係，並著重於研究植物如何在人類社（出处：中文维基百科条目「民族植物學」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [蝸牛考](https://feng20100326.github.io/obscure-knowledge/md/wiki-14f3fc575f.md): 《蝸牛考》（日語：蝸牛考／かぎゅうこう，羅馬化：kagyūkō）為柳田國男發表的語言學研究。柳田國男調查日本各地方言稱呼蝸牛的方式後，提出方言周圈論學說。1930年由刀江書院出版。1943年收錄於創元選書、1980年收錄於岩波文庫。（出处：中文维基百科条目「蝸牛考」語言學書籍；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [植物考察](https://feng20100326.github.io/obscure-knowledge/md/wiki-c4c2c7bbaf.md): 植物考察（英語：Botanical expedition）是為研究一特定區域的植物所進行的科學考察旅行，其目的可能是探索某一種特定植物群，又或是研究一個地理區域的自然史，通常由博物學家或植物学家進行。（出处：中文维基百科条目「植物考察」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [植物遗传学](https://feng20100326.github.io/obscure-knowledge/md/wiki-cdb65ad7d9.md): 植物遗传学（英語：Plant Genetics），是一门研究植物遗传与变异的遗传学分支学科。植物遗传学有植物细胞遗传学与植物分子遗传学两门分支学科。植物是研究遗传学的理想对象。（出处：中文维基百科条目「植物遗传学」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [非结构性碳水化合物](https://feng20100326.github.io/obscure-knowledge/md/wiki-f18efc1692.md): 非结构性碳水化合物（英语：Non-structural carbohydrates，缩写：NSC）是植物体内重要的代谢成分，包括可溶性糖和淀粉两大类。是植物呼吸作用的主要能量来源，并参与渗透调节和防御体系的构建。（出处：中文维基百科条目「非结构性碳水化合物」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [植物细胞学](https://feng20100326.github.io/obscure-knowledge/md/wiki-b844fa77f6.md): 植物细胞学（Plant Cell Biology，或傳統上的plant cytology），是研究植物细胞結構的科学，是廣義的形態學的一部分，也是細胞學的一個分支。植物細胞學以植物细胞作為研究對象，利用生物學、化學和物理學等研究方法來研究细胞層級的生命活動。植物細胞可分為原生質體、後生質、細胞壁三部分。（出处：中文维基百科条目「植物细胞学」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [落葉植物](https://feng20100326.github.io/obscure-knowledge/md/wiki-54d9077360.md): 落葉植物，是植物學中一個概念，與常綠植物相對，在一年中有一段時間葉片將完全脫落，枝幹將變得光禿禿的沒有葉子。落葉性出現的原因如季節及氣候有明顯關係。由於在秋冬季節溫度一般較低，氣候亦較乾旱及易有缺水情況，致使植物生長停止，葉全部脫落，於翌年再長出嫰葉。除了於熱帶及部分溫帶地區生長的物種較多為常綠性外，其餘植物皆為落葉性（出处：中文维基百科条目「落葉植物」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [千种植物项目](https://feng20100326.github.io/obscure-knowledge/md/wiki-9858bb4dc1.md): 千种植物项目（英語：1KP project）是由加拿大科学家在2008年11月发起，由深圳华大基因研究院负责对1000多种植物包括藻类、陆地及水生植物进行测序。目前已有多个科研团体参与这个项目。项目的所有测序数据将会通过公共渠道公开，尤其是美国国家生物技术信息中心（NCBI）或其他公开网站。（出处：中文维基百科条目「千种植物项目」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [植物修復](https://feng20100326.github.io/obscure-knowledge/md/wiki-1ddc63c751.md): 植物修复（英語：phytoremediation）又称植生復育，是指利用植物修复受污染土壤的过程，或使环境無害化之整治方法。其英语语源为古希臘語：φυτό（phyto-，plant）以及拉丁語：remedium（restoring balance）。（出处：中文维基百科条目「植物修復」植物學；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [明末三案](https://feng20100326.github.io/obscure-knowledge/md/wiki-8a716ccd7f.md): 明末三案，是中国明朝末期宫廷中发生的梃击案、红丸案、移宫案的总称。这三起事件引發了滿朝士大夫互相傾軋，故有“三大案”之称。事實上早在三大案之前，明神宗萬曆年間還兩次妖書案，這些案件表面上的問題都是所謂的「國本之爭」，但實際上是激烈的東林黨爭，直到南明滅亡為止。（出处：中文维基百科条目「明末三案」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [萬曆三大征](https://feng20100326.github.io/obscure-knowledge/md/wiki-5d1a9253ff.md): 萬曆三大征是明神宗萬曆二十年至廿八年（1592－1600年）間，先後在西北、東北、西南邊疆接連展開的三次大規模軍事行動；三役分別為平定蒙古人哱拜叛亂的寧夏之役、平定日本豐臣秀吉入侵朝鮮的朝鮮之役，以及平定貴州土司楊應龍叛亂的播州之役。（出处：中文维基百科条目「萬曆三大征」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [永乐迁都](https://feng20100326.github.io/obscure-knowledge/md/wiki-dd798c9549.md): 永樂遷都，即永乐十九年（1421年）明成祖朱棣将明朝的首都从應天府（今江苏省南京市）迁往順天府（今北京市），是中国具有重大历史意义的事件，其对中国政治、经济、文化造成的影响一直延续到现代。（出处：中文维基百科条目「永乐迁都」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [楚宗之變](https://feng20100326.github.io/obscure-knowledge/md/wiki-b754714eb8.md): 楚宗之變，明朝万历年间发生的一起有关楚國（楚藩）宗室身分的政治案件。在此案的審定過程中，又引發楚宗之亂。（出处：中文维基百科条目「楚宗之變」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [寧夏之役](https://feng20100326.github.io/obscure-knowledge/md/wiki-e9e707af52.md): 寧夏之役，又稱寧夏兵變、哱拜之亂，是指明萬曆二十年（1592年）明朝的寧夏地區的叛亂，是由嘉靖年間投降明朝的副總兵哱拜（當時已退休致仕）所主導的叛亂。主要叛亂的因素是貧窮的士兵自主產生的叛亂。這是萬曆帝統治下發生的萬曆三大征的其中之一。（出处：中文维基百科条目「寧夏之役」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [播州之役](https://feng20100326.github.io/obscure-knowledge/md/wiki-c743e995c3.md): 播州之役，又稱平播，是万历二十八年（1600年）明朝与播州土司之间的战争，与寧夏之役、朝鮮之役合称“万历三大征”。（出处：中文维基百科条目「播州之役」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [京师保卫战](https://feng20100326.github.io/obscure-knowledge/md/wiki-84ecb56c04.md): 京师保卫战亦称北京保卫战，发生于明正統十四年（1449年）十月，中國明朝在兵部尚書于谦領導的北京城下，抵抗蒙古汗國瓦剌首領也先大軍入侵，并将其擊退的战役。（出处：中文维基百科条目「京师保卫战」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [俺答封贡](https://feng20100326.github.io/obscure-knowledge/md/wiki-023614c6c2.md): 俺答封貢發生於隆慶四年（1570年），是明朝少數以非軍事手段解決與外族敵對關係的事件。明朝中央內閣官大臣張居正和高拱，以及地方上的宣大總督王崇古及大同巡撫方逢時趁把漢那吉因與其祖父漠南蒙古強權首領俺答起了家事爭執而投奔明朝的機會，讓明朝與俺答汗達成了封貢及互市的協議，結束了近二百年的敵對狀態。明朝又藉機剷除包括白蓮教領（出处：中文维基百科条目「俺答封贡」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [明初四大案](https://feng20100326.github.io/obscure-knowledge/md/wiki-0670fb4a49.md): 明初四大案，亦被称为，洪武四大案，是指明朝初期，明太祖朱元璋为整顿吏治、惩治贪污與消滅他認為對政權有威脅的人，而啓動的四大嚴重事件，分别为：洪武九年（1376年）或十五年（1382年）的“空印案”，十三年（1380年）的胡惟庸案，十八年（1385年）的郭桓案，二十六年（1393年）的蓝玉案。胡惟庸与蓝玉案件习称“胡蓝党（出处：中文维基百科条目「明初四大案」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [國本之爭](https://feng20100326.github.io/obscure-knowledge/md/wiki-c60f7c7b35.md): 國本之爭，又稱爭國本。是明神宗冊立太子的爭議，由於中國古代有“太子者，國之根本”之說，所以被稱為國本之爭。（出处：中文维基百科条目「國本之爭」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [南北榜案](https://feng20100326.github.io/obscure-knowledge/md/wiki-394f1d8c37.md): 南北榜案又称“春夏榜案”。是發生在明朝洪武三十年（1397年）丁丑科會試。此次考試特別之處在於北方考生全數落榜，引發一時轟動。（出处：中文维基百科条目「南北榜案」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [朱高熾監國](https://feng20100326.github.io/obscure-knowledge/md/wiki-75f6ac57d9.md): 朱高熾監國，是指明朝永樂年間，皇太子朱高熾在明成祖朱棣北征或北行，留守南直隸應天府并代行皇權、進行監國，一共有六次。（出处：中文维基百科条目「朱高熾監國」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [明末民變](https://feng20100326.github.io/obscure-knowledge/md/wiki-e1fd75c1e7.md): 明末民變，又称晚明民变、明末农民战争，或稱李自成、张献忠之乱等，是从明朝天启七年（1627年）叛军与明军作战开始，直至清朝顺治年间结束的一场民變。大部分官方史料認為晚明民变是由於拖欠軍餉、給養不足及強迫徵兵所致，加上連串的饑荒，促成民變越演越烈。（出处：中文维基百科条目「明末民變」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [汪直擅政](https://feng20100326.github.io/obscure-knowledge/md/wiki-68e6889a17.md): 汪直擅政，又稱汪直亂政、汪直用事、汪直專權，是指明朝成化十三年（1477年）至十九年（1483年）間，太監汪直通過西廠控制朝政的時期。雖然汪直擅政沒有像王振擅政一樣導致明朝政權出現土木堡之變的情形，但其卻打開了宦官通過特務系統與朝廷官員勾結的先例。（出处：中文维基百科条目「汪直擅政」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鄖陽民變](https://feng20100326.github.io/obscure-knowledge/md/wiki-e3148ae0fc.md): 鄖陽民變，又稱“鄖陽盜亂”“鄖陽起義”，為明代中期成化年間，河南西華的“劉千斤”劉通、“石和尚”石龍、“李胡子”李原等人率数万流民造反的歷史事件。明朝兵部尚书白圭、都御史項忠指挥镇压，四路围攻，最终平定民變。明憲宗后又命都御史原傑負責平撫，并設立鄖陽撫治以及鄖陽府等州縣進行管理。（出处：中文维基百科条目「鄖陽民變」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [王二起義](https://feng20100326.github.io/obscure-knowledge/md/wiki-f24f0dfda3.md): 王二起義是爆发于1627年（明天启七年）七月，陕北的一次民變。这次起义揭开了明末民變的序幕 。（出处：中文维基百科条目「王二起義」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [河套之患](https://feng20100326.github.io/obscure-knowledge/md/wiki-55a9699226.md): 河套之患，明朝称为套寇，是指在明英宗天顺年间和明宪宗成化年间在河套地区（河套的内蒙古部分，前套地区），因漠南蒙古的南下骚扰对明朝边疆安全的威胁。（出处：中文维基百科条目「河套之患」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [川蜀盜亂](https://feng20100326.github.io/obscure-knowledge/md/wiki-22f4fedc9e.md): 川蜀盜亂，也称明朝四川民变、蓝廷瑞鄢本恕起义，是指明朝中叶正德年间，在四川爆发的一起民变。民变领袖藍廷瑞、鄢本恕等转战各地，后被林俊、彭澤等成功平定。（出处：中文维基百科条目「川蜀盜亂」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [南贛盜亂](https://feng20100326.github.io/obscure-knowledge/md/wiki-d010b9ffe5.md): 南贛盜亂，或称南赣戡乱，是指明朝正德年间，在江西地区一场民变。从正德六年（1511年）开始，波及赣、闽、广三省，一直到正德十三年（1518年）才被王守仁平定民变。（出处：中文维基百科条目「南贛盜亂」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [甲申南迁之议](https://feng20100326.github.io/obscure-knowledge/md/wiki-c72cbfba12.md): 甲申南迁之议或称南迁之议，是指明朝崇祯十七年（1644年）中国农历甲申年的一次南迁国都的历史事件。崇祯末年春，李自成已破宣大，京城危急，廷臣有南迁之议。崇祯帝欲迁都南京，但最終南迁计划因故不能实施。最终北京被李自成攻破，崇祯帝自缢殉国。（出处：中文维基百科条目「甲申南迁之议」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大同之战](https://feng20100326.github.io/obscure-knowledge/md/wiki-da31b1a49b.md): 大同之战是指中国明朝明英宗正统十四年（1449年），明朝同瓦刺蒙古部落在山西大同的一场军事斗争。（出处：中文维基百科条目「大同之战」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凤阳之战](https://feng20100326.github.io/obscure-knowledge/md/wiki-183994fee4.md): 凤阳之战，明朝崇祯八年（1635年）正月，明末农民战争中，起义军首领张献忠率军为了攻克凤阳府进行的远袭战。（出处：中文维基百科条目「凤阳之战」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [潼关之战 (1644年)](https://feng20100326.github.io/obscure-knowledge/md/wiki-5bef843270.md): 潼关之战，大顺永昌元年（清世祖顺治元年，1644年）12月，清朝定国大将军多铎率领清军与李自成麾下的大顺军在潼关进行的决定性战役。（出处：中文维基百科条目「潼关之战 (1644年)」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [陕北之战](https://feng20100326.github.io/obscure-knowledge/md/wiki-0b82e33a95.md): 陕北之战，大顺永昌元年（清世祖顺治元年，1644年）十二月，清军与李自成大顺军在陕北进行的战役，与同时的潼关之战导致大顺的迅速灭亡。（出处：中文维基百科条目「陕北之战」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [新会之战](https://feng20100326.github.io/obscure-knowledge/md/wiki-c4406c2a4a.md): 新會之戰，清世祖順治十一年（1654年）十月至十二月，南明安西王李定國率軍圍攻新會（今廣東省新會市）的作戰。（出处：中文维基百科条目「新会之战」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [潮州之役](https://feng20100326.github.io/obscure-knowledge/md/wiki-7fa5c241e5.md): 潮州之役，南明时代，郑成功势力先后和永历朝廷与清朝控制的潮州。（出处：中文维基百科条目「潮州之役」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [京畿之戰](https://feng20100326.github.io/obscure-knowledge/md/wiki-3dd861dc4d.md): 京畿之戰，明朝崇祯二年（后金天聪三年，1629年）十月至崇祯三年（后金天聪四年，1630年）正月，明清战争己巳之变中，后金汗皇太极率军在明朝京师周边与明军进行的作战。是第一次清兵入塞，又称己巳之役。（出处：中文维基百科条目「京畿之戰」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [壬午之役](https://feng20100326.github.io/obscure-knowledge/md/wiki-0b3fb8e7dd.md): 壬午之役，明朝崇祯十五年（清太宗崇德七年，1642年）十月到崇祯十六年（崇德八年，1643年）五月，明清战争中，清军第五次入塞。因为1642年是壬午年，所以称为壬午之役，又称为第二次北直隶山东之战。（出处：中文维基百科条目「壬午之役」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [徙富民](https://feng20100326.github.io/obscure-knowledge/md/wiki-9cfd2b915f.md): 徙富民是明朝洪武、永樂年間打擊地方勢力的措施。（出处：中文维基百科条目「徙富民」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [左安门之战](https://feng20100326.github.io/obscure-knowledge/md/wiki-edb54083de.md): 左安门之战是后金于1629年己巳之变爆发之后，皇太极率领八旗军与袁崇焕辽军之间的一场战役，因发生于左安门而得名。（出处：中文维基百科条目「左安门之战」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [明朝天順癸未春闈火災](https://feng20100326.github.io/obscure-knowledge/md/wiki-c8e71b6bf3.md): 天順癸未春闈火災是明英宗天順七年二月（1463年3月）在京師（順天府）舉行癸未科會試首場期間，貢院發生的一場嚴重火災，貢院建築大部分遭焚毀，遇難者達千餘人，其中應考舉子九十餘人。（出处：中文维基百科条目「明朝天順癸未春闈火災」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [移宮案](https://feng20100326.github.io/obscure-knowledge/md/wiki-376b16937e.md): 移宮案，明末三案之一。泰昌元年（1620年），明熹宗朱由校即位，抚养皇帝的李选侍和魏忠贤，利用熹宗年幼強居乾清宮，把持朝政。東林黨人楊漣、左光斗等反对，不让李选侍与皇帝同住，迫使她移居他处，是为移宫案 。（出处：中文维基百科条目「移宮案」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [武学](https://feng20100326.github.io/obscure-knowledge/md/wiki-930f39fe69.md): 武学是中国古代的军事学校，始于王安石变法，其提出学校教育要“求专门，兼文武”，在东京设立武学，教授军事知识。乾道七年(1171年)七月庚寅，詔武學該赴解試人，以五十人為額。淳熙五年(1178年)置武学国子员。其後慶元五年(1199年)，諸州州學置武士齋舍，按其學生武藝而選任官員，閒時耕種，「籍在官荒田，以備餼廪」，但此（出处：中文维基百科条目「武学」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [费氏花龟](https://feng20100326.github.io/obscure-knowledge/md/wiki-22494fa134.md): 费氏花龟（学名：Mauremys philippeni）为潮龟科石龟属的爬行动物。在中华人民共和国，分布于海南岛等地。该物种的模式产地在海南岛东方市。（出处：中文维基百科条目「费氏花龟」杂交动物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [臘戍擬水龜](https://feng20100326.github.io/obscure-knowledge/md/wiki-041f0d4579.md): 臘戍擬水龜（Mauremys pritchardi），又名皮氏山龜，是地龜科一種屬間混種。有指牠們是源自緬甸，現已分佈在中國及日本的野外，在中國的養龜業也有出產。在世界自然保護聯盟中由於來源不明，故資料不詳。（出处：中文维基百科条目「臘戍擬水龜」杂交动物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [萬曆怠政](https://feng20100326.github.io/obscure-knowledge/md/wiki-96b5dded8b.md): 萬曆怠政，是指明朝明神宗皇帝當政后期的怠政現象。明神宗的長期怠政主要是執政中後期，因其對政事心灰意冷，加上久病不癒無法處理政事，造成了其長達30余年的怠政。數十年的怠政造成當時明政府政務廢弛的現象。尤其女真族興起建立后金，並侵佔明朝東北領土，擴張勢力至山海关的时期，明神宗依然稱疾不上朝，是導致明朝逐步滅亡的原因之一。（出处：中文维基百科条目「萬曆怠政」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [唐赛儿民变](https://feng20100326.github.io/obscure-knowledge/md/wiki-de49ea4296.md): 唐賽兒民变，又称唐赛儿起义，为明朝初期永乐十八年（1420年）发生于中国山东的一系列以白莲教为旗号的民变事件，民变领袖为民间称唐三姐的唐賽兒。（出处：中文维基百科条目「唐赛儿民变」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [贵州建制](https://feng20100326.github.io/obscure-knowledge/md/wiki-358f171d85.md): 贵州建制，为明朝洪武、永乐年间中央政府在贵州等地区建立行省一级的行政区划——贵州承宣布政使司。此建制为中国历史上的首次对贵州地区进行直接行政管辖领导，并对明朝以及此后的清朝、中华民国、中华人民共和国的贵州行政区划设置有深远的影响。（出处：中文维基百科条目「贵州建制」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [藤峡盗乱](https://feng20100326.github.io/obscure-knowledge/md/wiki-8b5039cf0e.md): 藤峽盜亂，又称大藤峽起義、藤峽起義、藤峽民變，是指明朝中期的一系列廣西、廣東瑤族、僮族民變。明朝政府曾三次派兵征討平定叛亂，分別是成化元年的右僉都御史韓雍、嘉靖七年的新建伯兵部尚書王守仁、嘉靖十八年的兵部侍郎蔡經。（出处：中文维基百科条目「藤峡盗乱」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [非洲化蜜蜂](https://feng20100326.github.io/obscure-knowledge/md/wiki-a9b8c42aa0.md): 非洲化蜜蜂（英語：Africanized honey bee），俗称杀人蜂，是西方蜜蜂（Apis mellifera）在人为引入过程中意外产生的杂交种。该杂交种由原产非洲的东非蜂（Apis mellifera scutellata，西方蜜蜂的一个亚种）与引入美洲的欧洲蜜蜂亚种自然杂交而形成，以强烈的防御行为和群体攻击性（出处：中文维基百科条目「非洲化蜜蜂」杂交动物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [南徽北晋](https://feng20100326.github.io/obscure-knowledge/md/wiki-c78dbd562d.md): 南徽北晋指的是明朝时期在山西的晋商和徽州的徽商的称呼。明朝时期，晋商以其雄厚的财力于徽商一同执商界之牛耳。所以有“南徽北晋”之说。（出处：中文维基百科条目「南徽北晋」明朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [洪武血洗湖南](https://feng20100326.github.io/obscure-knowledge/md/wiki-50c1dc8e45.md): 洪武血洗湖南，即朱元璋血洗湖南，傳說明朝洪武年間，明太祖朱元璋和陈友谅大军在湖南地区交战造成湖南人大量死亡事件，从湘潭至茶陵五百里纵深地带两军交战，百姓所剩无几。此事不見錄於正史，但此事记载于湖南一些地区的晚清地方志與一些「江西填湖廣」（由江西被強徵，移民到湖南、湖北）家族的族谱。（出处：中文维基百科条目「洪武血洗湖南」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [1488年韦朝威起义](https://feng20100326.github.io/obscure-knowledge/md/wiki-4fbec1be62.md): 1488年韦朝威起义，指的是從明朝弘治年间開始，韦朝威、覃万贤的起义。（出处：中文维基百科条目「1488年韦朝威起义」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [朱元璋反腐](https://feng20100326.github.io/obscure-knowledge/md/wiki-cc05f8d6c9.md): 朱元璋反腐，又称朱元璋反贪，指的是大明开国皇帝朱元璋在位期间的反腐事件。朱元璋反腐是下了重典的，他反腐主要以铁腕惩贪，不避亲故，法不徇私著称，对贪官动则处以枭首和剝皮示众的酷刑。虽然有一定效果，但是并没能有效地遏制腐败。（出处：中文维基百科条目「朱元璋反腐」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [礦稅之弊](https://feng20100326.github.io/obscure-knowledge/md/wiki-9cda427c79.md): 礦稅之弊，即明神宗在位期间與民爭利的賦稅措施，一般被認為是萬曆怠政的一部分。（出处：中文维基百科条目「礦稅之弊」明朝歷史事件；置信度：存在争议，多种说法并列）
+- [1490年慶陽事件](https://feng20100326.github.io/obscure-knowledge/md/wiki-f793d658e1.md): 1490年慶陽事件，又稱慶陽流星雨，是史籍記載於公历1490年（明弘治三年）3月或4月間，时陝西慶陽府（现甘肃省辖）境內發生的流星雨或小天體撞擊事件。有研究认为此事件实际上是流星空中爆炸。（出处：中文维基百科条目「1490年慶陽事件」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [歐洲水蛙](https://feng20100326.github.io/obscure-knowledge/md/wiki-c35019aead.md): 歐洲水蛙（學名：Pelophylax kl. esculentus）是一種常見的歐洲蛙類。此種蛙類常被人做為食材，如法國菜青蛙腿就是主要使用以此物種。此類蛙種的成蛙雌性身長在5至9公分，雄性則在6至11公分。（出处：中文维基百科条目「歐洲水蛙」杂交动物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [议复河套](https://feng20100326.github.io/obscure-knowledge/md/wiki-2868731ecf.md): 议复河套或称河套之议、复套之议，是中国明朝明世宗时期关于处置河套问题的争论。嘉靖二十五年（1546年），总督陕西三边军务曾铣条上复套之议，建议朝廷重新将河套纳入明朝的统治范围，以减少蒙古对边地的威胁。内阁首辅夏言给予了全力支持，后因种种原因而失败。虽然议复河套功亏一篑，主张者又惨遭杀身之祸，但此一重大事件对明朝的政治、（出处：中文维基百科条目「议复河套」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [景泰易储](https://feng20100326.github.io/obscure-knowledge/md/wiki-3d8175adf2.md): 景泰易储，是指明景帝接替土木堡之变中被俘的明英宗皇位后，欲废除明英宗太子朱见深立自己孩子为太子的政治事件。明景帝在于谦等大臣的辅佐下，获得了京师保卫战的胜利后，将太上皇明英宗迎回来，并囚禁于南宫，防止其复辟。与此同时，产生了将自己的儿子立为皇太子的念头，为了实施这一意图，他进行了一系列工作，不择手段，乃至贿赂大臣，不惜（出处：中文维基百科条目「景泰易储」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [第二次京畿之戰](https://feng20100326.github.io/obscure-knowledge/md/wiki-5e3b3b426a.md): 第二次京畿之戰，明朝崇祯九年（清太宗崇德元年，1636年）五月到九月，明清战争中，清军第三次入塞。因为1636年是丙子年，所以又称为丙子之役。（出处：中文维基百科条目「第二次京畿之戰」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宣大之戰](https://feng20100326.github.io/obscure-knowledge/md/wiki-1c16912319.md): 宣大之戰是明清战争中後金進攻宣府和大同地區的戰鬥。明朝崇祯五年（清太宗天聪六年，1632年）五月到崇祯八年（天聪九年，1635年）八月，後金軍第二次入塞。（出处：中文维基百科条目「宣大之戰」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [奴变](https://feng20100326.github.io/obscure-knowledge/md/wiki-69cc671965.md): 奴变是明末清初富户奴仆與主人之間的衝突。（出处：中文维基百科条目「奴变」明朝歷史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [杂交骆驼](https://feng20100326.github.io/obscure-knowledge/md/wiki-d0a073c62f.md): 杂交骆驼，是一种由双峰驼（Camelus bactrianus）与单峰驼（Camelus dromedarius）杂交产生的后代。人类自古代起就有意识地利用杂种优势获得比双亲更强壮、耐寒且驮载能力更强的役畜。（出处：中文维基百科条目「杂交骆驼」杂交动物；置信度：原文可查（维基百科条目整理，可回原条目核对））

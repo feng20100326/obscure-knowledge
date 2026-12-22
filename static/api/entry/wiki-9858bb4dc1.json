@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9858bb4dc1",
+  "title": "千种植物项目",
+  "short_answer": "千种植物项目（英語：1KP project）是由加拿大科学家在2008年11月发起，由深圳华大基因研究院负责对1000多种植物包括藻类、陆地及水生植物进行测序。目前已有多个科研团体参与这个项目。项目的所有测序数据将会通过公共渠道公开，尤其是美国国家生物技术信息中心（NCBI）或其他公开网站。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「千种植物项目」",
+   "chapter": "植物學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%83%E7%A7%8D%E6%A4%8D%E7%89%A9%E9%A1%B9%E7%9B%AE"
+  },
+  "tags": [
+   "基因组计划",
+   "植物學"
+  ],
+  "body": [
+   "千种植物项目（英語：1KP project）是由加拿大科学家在2008年11月发起，由深圳华大基因研究院负责对1000多种植物包括藻类、陆地及水生植物进行测序。目前已有多个科研团体参与这个项目。项目的所有测序数据将会通过公共渠道公开，尤其是美国国家生物技术信息中心（NCBI）或其他公开网站。",
+   "== 应用 ==",
+   "免费在线的Blast比对平台（Blast  for OneKP Project），提供在线Blast分析服务。该平台包括5个blast工具，即blastn、tblastn、tblastx、blastp、blastx，可针对性的选择参考物种数据集。",
+   "== 后续 ==",
+   "万种植物项目（英語：10KP project）是其后续项目。",
+   "== 参考来源 =="
+  ],
+  "faq": [
+   {
+    "q": "千种植物项目是什么？",
+    "a": "千种植物项目（英語：1KP project）是由加拿大科学家在2008年11月发起，由深圳华大基因研究院负责对1000多种植物包括藻类、陆地及水生植物进行测序。目前已有多个科研团体参与这个项目。项目的所有测序数据将会通过公共渠道公开，尤其是美国国家生物技术信息中心（NCBI）或其他公开网站。（本条依据中文维基百科「千种植物项目」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "千种植物项目有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 应用 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%83%E7%A7%8D%E6%A4%8D%E7%89%A9%E9%A1%B9%E7%9B%AE"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9858bb4dc1.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9858bb4dc1.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E7%A7%8D%E6%A4%8D%E7%89%A9%E9%A1%B9%E7%9B%AE"
+ }
+}

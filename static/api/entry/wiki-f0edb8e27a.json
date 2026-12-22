@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f0edb8e27a",
+  "title": "头孢维星",
+  "short_answer": "头孢维星（Cefovecin，INN），是第三代的头孢类抗菌药，用于治疗猫狗的皮肤感染，临床上使用钠盐。头孢维星由輝瑞旗下的碩騰公司（Zoetis）販售，商品名为Convenia、康卫宁（中國大陸）、久安（臺灣）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「头孢维星」",
+   "chapter": "兽药",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%B4%E5%AD%A2%E7%BB%B4%E6%98%9F"
+  },
+  "tags": [
+   "兽药",
+   "噻唑",
+   "四氢呋喃",
+   "有CAS號重定向的物質條目",
+   "有多個CAS號的物質條目",
+   "没有ChemSpiderID的化学条目"
+  ],
+  "body": [
+   "头孢维星（Cefovecin，INN），是第三代的头孢类抗菌药，用于治疗猫狗的皮肤感染，临床上使用钠盐。头孢维星由輝瑞旗下的碩騰公司（Zoetis）販售，商品名为Convenia、康卫宁（中國大陸）、久安（臺灣）。",
+   "== 批准及使用 ==",
+   "头孢维星于2006年6月首次得到欧盟批准使用於犬、貓。2008年6月，美国批准使用於犬、貓。",
+   "14天一次的皮下注射為此抗生素的使用方式，適應症包括細菌引起之皮膚病（膿皮症）、泌尿道感染（UTI）或細菌性口炎，獸醫師可針對病情來調整使用的頻次，如七天一次。",
+   "== 参考文献 ==",
+   "== 外部链接 =="
+  ],
+  "faq": [
+   {
+    "q": "头孢维星是什么？",
+    "a": "头孢维星（Cefovecin，INN），是第三代的头孢类抗菌药，用于治疗猫狗的皮肤感染，临床上使用钠盐。头孢维星由輝瑞旗下的碩騰公司（Zoetis）販售，商品名为Convenia、康卫宁（中國大陸）、久安（臺灣）。（本条依据中文维基百科「头孢维星」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "头孢维星有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 批准及使用 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%B4%E5%AD%A2%E7%BB%B4%E6%98%9F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0edb8e27a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f0edb8e27a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A4%B4%E5%AD%A2%E7%BB%B4%E6%98%9F"
+ }
+}

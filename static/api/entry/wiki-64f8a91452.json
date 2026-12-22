@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-64f8a91452",
+  "title": "阿根廷里亞爾",
+  "short_answer": "阿根廷里亞爾是一種阿根廷於1881年前所使用的貨幣。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「阿根廷里亞爾」",
+   "chapter": "已廢止的貨幣",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%98%BF%E6%A0%B9%E5%BB%B7%E9%87%8C%E4%BA%9E%E7%88%BE"
+  },
+  "tags": [
+   "已廢止的貨幣",
+   "现代过时货币",
+   "阿根廷经济史",
+   "阿根廷金融"
+  ],
+  "body": [
+   "阿根廷里亞爾是一種阿根廷於1881年前所使用的貨幣。",
+   "== 歷史 ==",
+   "在1813年阿根廷製造了自己的貨幣之前，流通於阿根廷的貨幣是西班牙里亞爾。而從1820年起，除了硬幣之外，也開始印製紙鈔。1826年，現今所使用之阿根廷披索僅採用了紙鈔。1881年阿根廷里亞爾停用，並且以8阿根廷里亞爾比1阿根廷披索的匯率進行兌換。",
+   "== 資料來源 ==",
+   "Krause, Chester L., and Clifford Mishler. Standard Catalog of World Coins: 1801–1900. ISBN 0873414276.",
+   "Pick, Albert. Standard Catalog of World Paper Money. ISBN 0-87341-149-8."
+  ],
+  "faq": [
+   {
+    "q": "阿根廷里亞爾是什么？",
+    "a": "阿根廷里亞爾是一種阿根廷於1881年前所使用的貨幣。（本条依据中文维基百科「阿根廷里亞爾」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "阿根廷里亞爾有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%98%BF%E6%A0%B9%E5%BB%B7%E9%87%8C%E4%BA%9E%E7%88%BE"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-64f8a91452.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-64f8a91452.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E6%A0%B9%E5%BB%B7%E9%87%8C%E4%BA%9E%E7%88%BE"
+ }
+}

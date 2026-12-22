@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-55e65888b7",
+  "title": "菊类植物",
+  "short_answer": "菊类植物（学名：asterids）是在APG 分类法、APG II分类法、APG III分类法及APG IV分类法所确立的被子植物分支之一，是具有亲缘关系的一个植物类群，和蔷薇分支一起组成真双子叶植物分支中的主要部分。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「菊类植物」",
+   "chapter": "植物學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8F%8A%E7%B1%BB%E6%A4%8D%E7%89%A9"
+  },
+  "tags": [
+   "植物學",
+   "生物分類學",
+   "菊类植物"
+  ],
+  "body": [
+   "菊类植物（学名：asterids）是在APG 分类法、APG II分类法、APG III分类法及APG IV分类法所确立的被子植物分支之一，是具有亲缘关系的一个植物类群，和蔷薇分支一起组成真双子叶植物分支中的主要部分。",
+   "菊分支中的植物种类主要包括1981年克朗奎斯特分类法中分到菊亚纲的种类以及一些合瓣花类植物。由于这种分类法更能正确地表示植物种类之间的亲缘关系，因而被多数的植物学家所采用。",
+   "菊分支包括：",
+   "菊分支 Asterids",
+   "山茱萸目 Cornales",
+   "杜鹃花目 Ericales"
+  ],
+  "faq": [
+   {
+    "q": "菊类植物是什么？",
+    "a": "菊类植物（学名：asterids）是在APG 分类法、APG II分类法、APG III分类法及APG IV分类法所确立的被子植物分支之一，是具有亲缘关系的一个植物类群，和蔷薇分支一起组成真双子叶植物分支中的主要部分。（本条依据中文维基百科「菊类植物」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "菊类植物有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：菊分支中的植物种类主要包括1981年克朗奎斯特分类法中分到菊亚纲的种类以及一些合瓣花类植物。由于这种分类法更能正确地表示植物种类之间的亲缘关系，因而被多数的植物学家所采用。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8F%8A%E7%B1%BB%E6%A4%8D%E7%89%A9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-55e65888b7.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-55e65888b7.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8F%8A%E7%B1%BB%E6%A4%8D%E7%89%A9"
+ }
+}
