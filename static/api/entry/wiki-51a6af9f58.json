@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-51a6af9f58",
+  "title": "交叉格拉姆矩陣",
+  "short_answer": "交叉格拉姆矩陣（cross Gramian）是控制理论中的名詞，會用WX或WCO來表示，是用來判斷線性系統可控制性及可觀測性的格拉姆矩阵。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「交叉格拉姆矩陣」",
+   "chapter": "解析几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BA%A4%E5%8F%89%E6%A0%BC%E6%8B%89%E5%A7%86%E7%9F%A9%E9%99%A3"
+  },
+  "tags": [
+   "矩陣",
+   "系統理論",
+   "行列式",
+   "解析几何"
+  ],
+  "body": [
+   "交叉格拉姆矩陣（cross Gramian）是控制理论中的名詞，會用WX或WCO來表示，是用來判斷線性系統可控制性及可觀測性的格拉姆矩阵。",
+   "針對線性的时不变線性系統",
+   "x˙=Ax+Bu",
+   "y=Cx",
+   "其交叉格拉姆矩陣定義為：",
+   "WX:=∫0∞eAtBCeAtdt"
+  ],
+  "faq": [
+   {
+    "q": "交叉格拉姆矩陣是什么？",
+    "a": "交叉格拉姆矩陣（cross Gramian）是控制理论中的名詞，會用WX或WCO來表示，是用來判斷線性系統可控制性及可觀測性的格拉姆矩阵。（本条依据中文维基百科「交叉格拉姆矩陣」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "交叉格拉姆矩陣有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：針對線性的时不变線性系統 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BA%A4%E5%8F%89%E6%A0%BC%E6%8B%89%E5%A7%86%E7%9F%A9%E9%99%A3"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-51a6af9f58.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-51a6af9f58.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BA%A4%E5%8F%89%E6%A0%BC%E6%8B%89%E5%A7%86%E7%9F%A9%E9%99%A3"
+ }
+}

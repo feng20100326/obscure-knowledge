@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-f297a0cb9b",
+  "title": "米尔斯常数",
+  "short_answer": "米尔斯常数是使对于所有正整数n，二重指数函数",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「米尔斯常数」",
+   "chapter": "素數",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%B0%94%E6%96%AF%E5%B8%B8%E6%95%B0"
+  },
+  "tags": [
+   "數學常數",
+   "素數"
+  ],
+  "body": [
+   "米尔斯常数是使对于所有正整数n，二重指数函数",
+   "A3n",
+   "的整数部分都是素数的最小正实数A。这个常数以W·H·米尔斯命名，他在1947年证明了这个常数的存在。",
+   "米尔斯常数的值是未知的，但如果黎曼猜想成立，它的值大约为：",
+   "A≈1.30637788386308069046...（A051021 （页面存档备份，存于互联网档案馆））。",
+   "== 米尔斯素数 =="
+  ],
+  "faq": [
+   {
+    "q": "米尔斯常数是什么？",
+    "a": "米尔斯常数是使对于所有正整数n，二重指数函数（本条依据中文维基百科「米尔斯常数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "米尔斯常数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：A3n 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%B0%94%E6%96%AF%E5%B8%B8%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-f297a0cb9b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-f297a0cb9b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%B1%B3%E5%B0%94%E6%96%AF%E5%B8%B8%E6%95%B0"
+ }
+}

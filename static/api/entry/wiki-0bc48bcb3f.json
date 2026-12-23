@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0bc48bcb3f",
+  "title": "共边定理",
+  "short_answer": "== 共边定理 ==",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「共边定理」",
+   "chapter": "几何定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%B1%E8%BE%B9%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "几何定理"
+  ],
+  "body": [
+   "== 共边定理 ==",
+   "在一些特殊情况下,共边三角形的面积比可以转化成线段比表示.用数学语言来表示就是共边定理",
+   "设直线AB与PQ交于M,则",
+   "△PAB△QAB=PMQM",
+   "证明:有4种情形:;P,Q在直线AB两侧,A,B也在直线PQ两侧",
+   "P,Q在直线AB同侧,A,B在直线PQ两侧"
+  ],
+  "faq": [
+   {
+    "q": "共边定理是什么？",
+    "a": "== 共边定理 ==（本条依据中文维基百科「共边定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "共边定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：在一些特殊情况下,共边三角形的面积比可以转化成线段比表示.用数学语言来表示就是共边定理 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%B1%E8%BE%B9%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0bc48bcb3f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0bc48bcb3f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%B1%E8%BE%B9%E5%AE%9A%E7%90%86"
+ }
+}

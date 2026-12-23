@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-983d742aaf",
+  "title": "林德勒夫引理",
+  "short_answer": "在拓扑学中，林德勒夫引理（Lindelöf's lemma）所阐述的是：满足C2公理和T3公理的空间也满足T4公理。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「林德勒夫引理」",
+   "chapter": "拓扑学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E5%8B%92%E5%A4%AB%E5%BC%95%E7%90%86"
+  },
+  "tags": [
+   "引理",
+   "拓扑学"
+  ],
+  "body": [
+   "在拓扑学中，林德勒夫引理（Lindelöf's lemma）所阐述的是：满足C2公理和T3公理的空间也满足T4公理。",
+   "== 证明 ==",
+   "取X的一个可数拓扑基ℬ。设F和F′是不相交的闭集，构造它们的不相交邻域如下：",
+   "对∀x∈F，则x∉F′。由T3公理可知，有x和F′的不相交邻域W和W′，于是W¯∩F′=∅。取B∈ℬ，使得x∈B⊂W，则B¯∩F′=∅。记{B1, B2, ⋯}是ℬ中所有闭包与F′不相交的成员，上面已证明F⊂⋃n=1∞Bn。记{B1′, B2′, ⋯}是ℬ中所有闭包与F不相交的成员，则F′⊂⋃n=1∞Bn′。",
+   "记Un=Bn∖⋃i=1nBi′¯，Vn=Bn′∖⋃i=1nBi¯ (n=1,2,⋯)，则Un和Vn都是开集，并且∀n,m, Un∩Vm=∅。令U=⋂n=1∞Un，V=⋂n=1∞Vn，则U∩V=⋃n,m=1∞(Un∩Vm)=∅。设x∈F，则存在n，使得x∈Bn，从而x∈Un⊂U。因此U是F的开邻域，同理V是F′的开邻域。从而U和V是F和F′的不相交邻域，空间X满足T4公理。",
+   "== 参见 =="
+  ],
+  "faq": [
+   {
+    "q": "林德勒夫引理是什么？",
+    "a": "在拓扑学中，林德勒夫引理（Lindelöf's lemma）所阐述的是：满足C2公理和T3公理的空间也满足T4公理。（本条依据中文维基百科「林德勒夫引理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "林德勒夫引理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 证明 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E5%8B%92%E5%A4%AB%E5%BC%95%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-983d742aaf.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-983d742aaf.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%9E%97%E5%BE%B7%E5%8B%92%E5%A4%AB%E5%BC%95%E7%90%86"
+ }
+}

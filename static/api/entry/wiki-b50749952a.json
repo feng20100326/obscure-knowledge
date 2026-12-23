@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b50749952a",
+  "title": "圆幂定理",
+  "short_answer": "圓冪定理（英語：circle power theorem），是平面幾何中的一個定理。這定理指出，給定一個圓 Γ 以及一點 P，從該點引出兩條割線，分別與 Γ 相交於 A、B 以及 C、D，則有",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「圆幂定理」",
+   "chapter": "几何定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9C%86%E5%B9%82%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "几何定理",
+   "圆"
+  ],
+  "body": [
+   "圓冪定理（英語：circle power theorem），是平面幾何中的一個定理。這定理指出，給定一個圓 Γ 以及一點 P，從該點引出兩條割線，分別與 Γ 相交於 A、B 以及 C、D，則有",
+   "PA‾⋅PB‾=PC‾⋅PD‾",
+   "這個乘積，是 P 對於  Γ  的圓冪（英語：circle power），故定理以此為名。",
+   "== 圓冪定義 ==",
+   "平面上任意一點 P ，以及半徑為 r 、圓心為 O 的圓，則定義圓冪 h 為：",
+   "h=OP2−r2。"
+  ],
+  "faq": [
+   {
+    "q": "圆幂定理是什么？",
+    "a": "圓冪定理（英語：circle power theorem），是平面幾何中的一個定理。這定理指出，給定一個圓 Γ 以及一點 P，從該點引出兩條割線，分別與 Γ 相交於 A、B 以及 C、D，則有（本条依据中文维基百科「圆幂定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "圆幂定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：PA‾⋅PB‾=PC‾⋅PD‾ 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9C%86%E5%B9%82%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b50749952a.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b50749952a.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9C%86%E5%B9%82%E5%AE%9A%E7%90%86"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e05c055477",
+  "title": "强素数",
+  "short_answer": "在数学中，强素数是指具有某些特性的素数。强素数的定义在密码学和数论中是不同的（但有一定的关联）。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「强素数」",
+   "chapter": "素數",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%BC%BA%E7%B4%A0%E6%95%B0"
+  },
+  "tags": [
+   "密码学",
+   "素數"
+  ],
+  "body": [
+   "在数学中，强素数是指具有某些特性的素数。强素数的定义在密码学和数论中是不同的（但有一定的关联）。",
+   "== 密码学中的定义 ==",
+   "在密码学中，一个素数p在满足下列条件时被称为强素数",
+   "：",
+   "p 必须是很大的数。",
+   "p−1 有很大的质因数。也就是说，对于某个整数a1以及大素数q1，我们有p=a1q1+1。"
+  ],
+  "faq": [
+   {
+    "q": "强素数是什么？",
+    "a": "在数学中，强素数是指具有某些特性的素数。强素数的定义在密码学和数论中是不同的（但有一定的关联）。（本条依据中文维基百科「强素数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "强素数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 密码学中的定义 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%BC%BA%E7%B4%A0%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e05c055477.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e05c055477.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%BC%BA%E7%B4%A0%E6%95%B0"
+ }
+}

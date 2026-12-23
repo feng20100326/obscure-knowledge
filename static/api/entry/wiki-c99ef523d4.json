@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c99ef523d4",
+  "title": "維費里希素數",
+  "short_answer": "若素数p2|2p−1−1，則稱為維費里希素数（Wieferich prime）。它最先在1909年阿圖爾·維費里希（Arthur Wieferich）有關費馬大定理的作品描述。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「維費里希素數」",
+   "chapter": "素數",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%B6%AD%E8%B2%BB%E9%87%8C%E5%B8%8C%E7%B4%A0%E6%95%B8"
+  },
+  "tags": [
+   "素數"
+  ],
+  "body": [
+   "若素数p2|2p−1−1，則稱為維費里希素数（Wieferich prime）。它最先在1909年阿圖爾·維費里希（Arthur Wieferich）有關費馬大定理的作品描述。",
+   "1909年，維費里希證明：x,y,z是整數同時p是質數使得xp+yp+zp=0，並且p∤xyz，那麼p就是維費里希素数。",
+   "1910年Mirimanoff擴展這個定理，證明了若p符合上面的條件，p|3p−1−1。",
+   "梅森數Mq=2q−1的質因數p是維費里希素数若且唯若p2|2q−1，顯然，梅森質數不可能是維費里希素数。",
+   "== 尋找 ==",
+   "現時已知的維費里希素数只有1093和3511（OEIS:A001220），由W. Meissner在1913年和N. G. W. H. Beeger在1922年各自發現。若有更大的存在，它必須大於1.25×1015 [1]。雖然1988年J. H. Silverman證明若abc猜想成立，對於任何正整數a>1，存在無限個質數p使得p2∤ap−1−1；但「維費里希素数的數量有限」這個猜想仍未證實。"
+  ],
+  "faq": [
+   {
+    "q": "維費里希素數是什么？",
+    "a": "若素数p2|2p−1−1，則稱為維費里希素数（Wieferich prime）。它最先在1909年阿圖爾·維費里希（Arthur Wieferich）有關費馬大定理的作品描述。（本条依据中文维基百科「維費里希素數」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "維費里希素數有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：1909年，維費里希證明：x,y,z是整數同時p是質數使得xp+yp+zp=0，並且p∤xyz，那麼p就是維費里希素数。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%B6%AD%E8%B2%BB%E9%87%8C%E5%B8%8C%E7%B4%A0%E6%95%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c99ef523d4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c99ef523d4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%B6%AD%E8%B2%BB%E9%87%8C%E5%B8%8C%E7%B4%A0%E6%95%B8"
+ }
+}

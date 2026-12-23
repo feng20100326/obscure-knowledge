@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-1ee6333c53",
+  "title": "质数币",
+  "short_answer": "质数币（Primecoin，XPM），又称素数币，是以寻找质数为工作量证明的加密货币。质数币的创始人是Sunny King。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「质数币」",
+   "chapter": "素數",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%B4%A8%E6%95%B0%E5%B8%81"
+  },
+  "tags": [
+   "加密貨幣項目",
+   "素數"
+  ],
+  "body": [
+   "质数币（Primecoin，XPM），又称素数币，是以寻找质数为工作量证明的加密货币。质数币的创始人是Sunny King。",
+   "== 质数币的诞生原因 ==",
+   "质数币旨在避免PoW的能量浪费，质数币使用PoW机制，它挖矿的过程就是寻找质数链。",
+   "== 质数币的PoW机制 ==",
+   "质数币将寻找坎宁安链（Cunningham chains）和双链（Bi-twin chains）作为PoW（Proof-of-Work）工作量证明机制。PoW的设计使得质数币网络上的所有节点都可以高效的进行验证工作。",
+   "== 参考资料 =="
+  ],
+  "faq": [
+   {
+    "q": "质数币是什么？",
+    "a": "质数币（Primecoin，XPM），又称素数币，是以寻找质数为工作量证明的加密货币。质数币的创始人是Sunny King。（本条依据中文维基百科「质数币」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "质数币有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 质数币的诞生原因 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%B4%A8%E6%95%B0%E5%B8%81"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ee6333c53.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-1ee6333c53.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%B4%A8%E6%95%B0%E5%B8%81"
+ }
+}

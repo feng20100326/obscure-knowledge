@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-c9c4103a81",
+  "title": "完全四边形",
+  "short_answer": "完全四边形（英語：complete quadrangle）是重合幾何以及投影幾何中的幾何圖形，由四条直线以及六個對應的交點组成的图形，其中任意三条直線都不共点。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「完全四边形」",
+   "chapter": "古典幾何學",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AE%8C%E5%85%A8%E5%9B%9B%E8%BE%B9%E5%BD%A2"
+  },
+  "tags": [
+   "古典幾何學",
+   "射影几何"
+  ],
+  "body": [
+   "完全四边形（英語：complete quadrangle）是重合幾何以及投影幾何中的幾何圖形，由四条直线以及六個對應的交點组成的图形，其中任意三条直線都不共点。",
+   "相应地，四个三三不共线的点加上它们之间的六条连线所构成的图形则称为完全四点形（英語：complete quadrangle）。完全四點形是完全四邊形的對偶概念。",
+   "== 性质 ==",
+   "完全四边形的一条对角线与其他两条对角线的交点，调和地分开这条对角线的顶点。",
+   "如图，直线AE,BE,AF,BI构成一个完全四边形，直线AB,IF,EG为对角线。记A,B,C,D的交比为(ABCD)，则(ABCD)=−1。证明如下：",
+   "根据交比的不变性，由E点的投影，有 x=(ABCD)=(IFHD)"
+  ],
+  "faq": [
+   {
+    "q": "完全四边形是什么？",
+    "a": "完全四边形（英語：complete quadrangle）是重合幾何以及投影幾何中的幾何圖形，由四条直线以及六個對應的交點组成的图形，其中任意三条直線都不共点。（本条依据中文维基百科「完全四边形」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "完全四边形有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：相应地，四个三三不共线的点加上它们之间的六条连线所构成的图形则称为完全四点形（英語：complete quadrangle）。完全四點形是完全四邊形的對偶概念。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AE%8C%E5%85%A8%E5%9B%9B%E8%BE%B9%E5%BD%A2"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9c4103a81.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-c9c4103a81.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AE%8C%E5%85%A8%E5%9B%9B%E8%BE%B9%E5%BD%A2"
+ }
+}

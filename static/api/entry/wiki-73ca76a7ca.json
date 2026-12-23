@@ -1,0 +1,45 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-73ca76a7ca",
+  "title": "古爾丁定理",
+  "short_answer": "古爾丁定理（英語：Guldinus theorem），最初由古希臘的帕普斯發現，後來在16世紀保羅·古爾丁又重新發現了這個定理。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「古爾丁定理」",
+   "chapter": "几何定理",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%88%BE%E4%B8%81%E5%AE%9A%E7%90%86"
+  },
+  "tags": [
+   "体积",
+   "几何中心",
+   "几何定理",
+   "微積分定理",
+   "面积"
+  ],
+  "body": [
+   "古爾丁定理（英語：Guldinus theorem），最初由古希臘的帕普斯發現，後來在16世紀保羅·古爾丁又重新發現了這個定理。",
+   "== 表面積 ==",
+   "有一條平面曲線，跟它的同一個平面上有一條軸。由該平面曲線以該條軸與旋轉而產生的旋轉曲面的表面積A，等於曲線的長度s乘以曲線的幾何中心經過的距離d1：A=sd1。",
+   "例：設環面圓管半徑為r，圓管中心到環面中心距離為R，把環面看成上面提到的曲線，其幾何中心是圓管中心。所以環面表面積為(2πr)(2πR)=4π2rR",
+   "若有平面連續曲線y=f(x)，求x在[a,b]時，曲線以x軸旋轉所得的曲面表面積。可考慮一小段曲線，其幾何中心便是y，曲線長度為1+(dydx)2，因此這個曲面的表面積便是：",
+   "2π∫aby1+(dydx)2dx。"
+  ],
+  "faq": [
+   {
+    "q": "古爾丁定理是什么？",
+    "a": "古爾丁定理（英語：Guldinus theorem），最初由古希臘的帕普斯發現，後來在16世紀保羅·古爾丁又重新發現了這個定理。（本条依据中文维基百科「古爾丁定理」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "古爾丁定理有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 表面積 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%88%BE%E4%B8%81%E5%AE%9A%E7%90%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-73ca76a7ca.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-73ca76a7ca.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8F%A4%E7%88%BE%E4%B8%81%E5%AE%9A%E7%90%86"
+ }
+}
