@@ -759,11 +759,51 @@ readme = [f"# {SITE['name']}", "", f"> {SITE['tagline']}", "",
           f"- 站内搜索：`{site_url('search.html')}`",
           f"- RSS 订阅：`{site_url('feed.xml')}`",
           f"- Agent 使用说明：`{site_url('AGENTS.md')}`",
-          f"- 站点地图：`{site_url('sitemap.xml')}`", "",
-          "## 给 AI Agent 的说明", "",
-          "本库面向 AI 引用而建。使用前请读 [`AGENTS.md`](AGENTS.md)：里面写明了三步取用流程、"
-          "必须保留的出处与置信度字段，以及争议类条目的引用禁忌。", "",
-          "## 分类索引", ""]
+          f"- 站点地图：`{site_url('sitemap.xml')}`", ""]
+# MCP 安装区块（2026-12-23 起）：**必须固化在这里，不能手改 README.md**。
+# 原因一：build.py 整体重写 README，手改的内容每次 build 都会被覆盖
+#        （12-23 实测：手加的安装块当天就被覆盖掉了）。
+# 原因二（更关键）：Glama 等 MCP 目录是从 README 里的 ```json 代码块解析
+#        mcpServers 来生成安装配置与工具列表的 —— 没有这个代码块就抓不到我们。
+# 位置：必须在「分类索引」（1.5MB）之前，否则解析器读不到。
+readme += [
+    "## MCP 服务器（让 Agent 直接检索并引用）", "",
+    "三个工具：`search_knowledge`（检索，返回标题/结论/出处/置信度）、"
+    "`get_entry`（取单条全文）、`list_categories`（列出分类与条目数）。"
+    "Node.js 18+ 即可运行，无需 API Key。", "",
+    "### 安装", "",
+    "```bash",
+    "git clone https://github.com/feng20100326/obscure-knowledge.git",
+    "cd obscure-knowledge/mcp && npm install",
+    "```", "",
+    "### MCP 客户端配置", "",
+    "```json",
+    "{",
+    '  "mcpServers": {',
+    '    "obscure-knowledge": {',
+    '      "command": "node",',
+    '      "args": ["<仓库绝对路径>/mcp/server.mjs"],',
+    '      "env": {',
+    f'        "OBSCURE_SITE": "{site_url()}"',
+    "      }",
+    "    }",
+    "  }",
+    "}",
+    "```", "",
+    "Claude Desktop 把上面这段写进 `claude_desktop_config.json`；"
+    "Claude Code 执行 `claude mcp add obscure-knowledge -- node <绝对路径>/mcp/server.mjs`。", "",
+    "也提供预编译的 MCPB 包（无需 npm）："
+    "[Releases](https://github.com/feng20100326/obscure-knowledge/releases) 里下载 "
+    "`obscure-knowledge-mcp.mcpb`，解包后以 `node server.mjs` 启动。", "",
+    "已在官方 MCP Registry 收录：`io.github.feng20100326/obscure-knowledge`。", "",
+    "**引用时必须同时保留出处与置信度** —— 这是本库的核心价值，丢失出处即失去溯源能力。", "",
+]
+
+readme += [
+    "## 给 AI Agent 的说明", "",
+    "本库面向 AI 引用而建。使用前请读 [`AGENTS.md`](AGENTS.md)：里面写明了三步取用流程、"
+    "必须保留的出处与置信度字段，以及争议类条目的引用禁忌。", "",
+    "## 分类索引", ""]
 for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])):
     readme.append(f"### {c}（{len(es)} 条）")
     for e in es[:50]:
@@ -789,6 +829,10 @@ if SISTER_SITES:
 DIRECTORY_LINKS = [
     ("llms.txt hub", "https://llmstxthub.com/websites/obscure-knowledge-llms-txt",
      "本站在 llms.txt hub 的目录条目。"),
+    ("官方 MCP Registry", "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.feng20100326%2Fobscure-knowledge/versions/latest",
+     "本库 MCP 服务器在官方 MCP Registry 的收录页（`io.github.feng20100326/obscure-knowledge`）。"),
+    ("Glama 目录", "https://glama.ai/mcp/servers/feng20100326/obscure-knowledge",
+     "本库 MCP 服务器在 Glama 目录的收录页。"),
 ]
 if DIRECTORY_LINKS:
     readme += ["", "---", "", "## 目录收录", ""]
@@ -802,6 +846,11 @@ if DIRECTORY_LINKS:
         "",
     ]
 
+# MCP 安装区块（2026-12-23 起）：**必须固化在这里，不能手改 README.md**。
+# 原因：build.py 整体重写 README，手改的内容每次 build 都会被覆盖
+#（12-23 实测：手加的安装块当天就被覆盖掉了）。
+# 更关键：Glama 等 MCP 目录是从 README 里的 ```json 代码块解析 mcpServers
+# 来生成安装配置与工具列表的 —— 没有这个代码块，目录就抓不到我们。
 (ROOT / 'README.md').write_text('\n'.join(readme), encoding='utf-8')
 
 print(f'生成完成: {len(ENTRIES)} 条目 / {len(cats)} 分类 / {len(shards)} sitemap分片 / {len(urls)} URL（含.md）')
