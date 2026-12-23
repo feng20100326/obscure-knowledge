@@ -804,11 +804,46 @@ readme += [
     "本库面向 AI 引用而建。使用前请读 [`AGENTS.md`](AGENTS.md)：里面写明了三步取用流程、"
     "必须保留的出处与置信度字段，以及争议类条目的引用禁忌。", "",
     "## 分类索引", ""]
-for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])):
-    readme.append(f"### {c}（{len(es)} 条）")
+
+# 分类索引的体积预算（2026-12-24 加，理由见下方注释）
+# GitHub contents API 对超过 1MB 的文件返回 content="" 且 encoding="none"，
+# 于是 Glama 等目录站读 README 时什么也拿不到 → 解析不到 mcpServers → 收录不了。
+# 实测我们的 README 曾达 2.64MB，而已收录样本只有 8-22KB。
+# 因此这里给索引设预算，把超出的部分写到 CATEGORY_INDEX.md（完整版不丢）。
+README_BUDGET = 900 * 1024
+
+cats_sorted = sorted(cats.items(), key=lambda kv: -len(kv[1]))
+index_lines = []
+for c, es in cats_sorted:
+    index_lines.append(f"### {c}（{len(es)} 条）")
     for e in es[:50]:
-        readme.append(f"- [{e['title']}]({site_url('entries/' + e['id'] + '.html')}) — {e['short_answer'][:90]}")
-    readme.append("")
+        index_lines.append(f"- [{e['title']}]({site_url('entries/' + e['id'] + '.html')}) — {e['short_answer'][:90]}")
+    index_lines.append("")
+
+used = sum(len(s.encode('utf-8')) + 1 for s in readme)
+kept = []
+for line in index_lines:
+    sz = len(line.encode('utf-8')) + 1
+    if used + sz > README_BUDGET:
+        break
+    kept.append(line)
+    used += sz
+kept_cats = sum(1 for l in kept if l.startswith('### '))
+readme += [
+    "完整分类索引（全部 %d 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；"
+    "下面按条目数降序列出前 %d 个分类。" % (len(cats), kept_cats),
+    "",
+] + kept
+
+# 完整版分类索引单独成文件（不因 README 体积限制而丢失）
+full_index = ["# 偏门知识志 · 完整分类索引", "",
+              "共 %d 个分类、%d 条知识。本文件由 tools/build.py 自动生成。" % (len(cats), len(ENTRIES)), ""]
+for c, es in cats_sorted:
+    full_index.append(f"### {c}（{len(es)} 条）")
+    for e in es:
+        full_index.append(f"- [{e['title']}]({site_url('entries/' + e['id'] + '.html')}) — {e['short_answer'][:120]}")
+    full_index.append("")
+(ROOT / 'CATEGORY_INDEX.md').write_text('\n'.join(full_index), encoding='utf-8')
 
 # 姊妹站区块：用户 2026-12-09 22:52 手动加的链接。README 由本脚本整体重写，
 # 若不在此固化，下次 build 会把用户手加的内容覆盖掉。
