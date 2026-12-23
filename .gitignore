@@ -50,3 +50,7 @@ _fetch_history.json
 dist/
 _gh_tok.txt
 _npm_token.txt
+
+# Node（根 package.json 引入 npm install 后产生的依赖目录）
+node_modules/
+package-lock.json

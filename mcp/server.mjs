@@ -7,6 +7,36 @@ const SITE = process.env.OBSCURE_SITE ?? 'https://feng20100326.github.io/obscure
 const LOCAL_INDEX = process.env.OBSCURE_INDEX ?? ''
 const UA = 'obscure-knowledge-mcp/1.0 (+agent-citation)'
 
+/**
+ * 带重试的 fetch。
+ * 直连 GitHub Pages 时前几次请求可能以 ECONNRESET 失败（TLS 握手前断开），
+ * 2026-12-24 实测约 50% 概率。若不重试，Agent 调用工具会随机报
+ * "fetch failed"。这里做指数退避重试，最多 4 次。
+ */
+async function fetchRetry(url, opts = {}, attempts = 4) {
+  let lastErr
+  for (let i = 0; i < attempts; i++) {
+    try {
+      const res = await fetch(url, opts)
+      if (res.status >= 500 && i < attempts - 1) {
+        lastErr = new Error(`HTTP ${res.status}`)
+        await new Promise((r) => setTimeout(r, 500 * (i + 1)))
+        continue
+      }
+      return res
+    } catch (e) {
+      lastErr = e
+      const code = e?.cause?.code ?? e?.code ?? ''
+      process.stderr.write(
+        `[obscure] fetch 失败(${code || e?.message})，第 ${i + 1}/${attempts} 次重试: ${url}\n`)
+      if (i < attempts - 1) {
+        await new Promise((r) => setTimeout(r, 800 * (i + 1)))
+      }
+    }
+  }
+  throw lastErr
+}
+
 let INDEX = null      // 轻量检索索引（id/title/short_answer/tags/cat/md_url）
 let FULL = null       // 全量条目（含 body/faq/source/confidence）
 
@@ -22,7 +52,7 @@ async function loadIndex() {
       process.stderr.write(`[obscure] 本地索引读取失败，改用在线: ${e.message}\n`)
     }
   }
-  const res = await fetch(`${SITE}/api/search-index.json`, { headers: { 'User-Agent': UA } })
+  const res = await fetchRetry(`${SITE}/api/search-index.json`, { headers: { 'User-Agent': UA } })
   if (!res.ok) throw new Error(`search-index HTTP ${res.status}`)
   const j = await res.json()
   INDEX = j.entries ?? []
@@ -31,7 +61,7 @@ async function loadIndex() {
 
 async function loadFull() {
   if (FULL) return FULL
-  const res = await fetch(`${SITE}/api/knowledge.json`, { headers: { 'User-Agent': UA } })
+  const res = await fetchRetry(`${SITE}/api/knowledge.json`, { headers: { 'User-Agent': UA } })
   if (!res.ok) throw new Error(`knowledge.json HTTP ${res.status}`)
   const j = await res.json()
   // v4 起 knowledge.json 即全量；旧版只带前 200 条，需从分片补齐
@@ -40,7 +70,7 @@ async function loadFull() {
     const parts = j.parts ?? []
     for (const p of parts) {
       try {
-        const r = await fetch(`${SITE}/api/${p.file}`, { headers: { 'User-Agent': UA } })
+        const r = await fetchRetry(`${SITE}/api/${p.file}`, { headers: { 'User-Agent': UA } })
         if (!r.ok) continue
         const pj = await r.json()
         for (const e of pj.entries ?? []) {

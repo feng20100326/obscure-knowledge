@@ -774,7 +774,7 @@ readme += [
     "### 安装", "",
     "```bash",
     "git clone https://github.com/feng20100326/obscure-knowledge.git",
-    "cd obscure-knowledge/mcp && npm install",
+    "cd obscure-knowledge && npm install",
     "```", "",
     "### MCP 客户端配置", "",
     "```json",

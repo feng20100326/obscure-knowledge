@@ -1,0 +1,41 @@
+{
+  "name": "obscure-knowledge",
+  "version": "1.3.0",
+  "description": "偏门知识志 · 可溯源的冷门知识库，为 AI 引用而写。含 MCP 服务器（search_knowledge / get_entry / list_categories）。",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "feng20100326",
+  "homepage": "https://feng20100326.github.io/obscure-knowledge/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/feng20100326/obscure-knowledge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/feng20100326/obscure-knowledge/issues"
+  },
+  "workspaces": [
+    "mcp"
+  ],
+  "scripts": {
+    "postinstall": "npm install --prefix mcp --no-package-lock",
+    "start": "node mcp/server.mjs",
+    "mcp": "node mcp/server.mjs",
+    "build": "python tools/build.py"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "knowledge-base",
+    "citation",
+    "provenance",
+    "llm",
+    "rag",
+    "agent",
+    "chinese"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
