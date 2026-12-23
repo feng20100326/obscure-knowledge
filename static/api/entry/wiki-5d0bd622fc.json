@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5d0bd622fc",
+  "title": "三角积分",
+  "short_answer": "三角积分是含有三角函数的一种积分。一些简单的含有三角函数的积分，可在三角函数积分表中找到。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「三角积分」",
+   "chapter": "三角学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E7%A7%AF%E5%88%86"
+  },
+  "tags": [
+   "三角学",
+   "積分"
+  ],
+  "body": [
+   "三角积分是含有三角函数的一种积分。一些简单的含有三角函数的积分，可在三角函数积分表中找到。",
+   "== 正弦积分 ==",
+   "有两种不同的正弦积分：",
+   "Si(x)=∫0xsin⁡ttdt",
+   "si(x)=−∫x∞sin⁡ttdt",
+   "Si(x)是sin⁡xx的原函数，当x=0时为零；si(x)是sin⁡xx的原函数，当x=∞时为零。我们有："
+  ],
+  "faq": [
+   {
+    "q": "三角积分是什么？",
+    "a": "三角积分是含有三角函数的一种积分。一些简单的含有三角函数的积分，可在三角函数积分表中找到。（本条依据中文维基百科「三角积分」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "三角积分有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 正弦积分 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E7%A7%AF%E5%88%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d0bd622fc.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5d0bd622fc.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E7%A7%AF%E5%88%86"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-de997ddb4c",
+  "title": "極正弦",
+  "short_answer": "極正弦（polar sine）是正弦函數的推廣。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「極正弦」",
+   "chapter": "三角学",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E6%A5%B5%E6%AD%A3%E5%BC%A6"
+  },
+  "tags": [
+   "三角学",
+   "多胞形"
+  ],
+  "body": [
+   "極正弦（polar sine）是正弦函數的推廣。",
+   "其將正弦函數從原本只能計算平面角推廣到可以計算多胞形的頂角。",
+   "極正弦函數通常記為psin或polsin。",
+   "不同於一般的正弦，極正弦的輸入值並非是角度，而是能代表特定立體角的向量組。",
+   "== 定義 ==",
+   "=== n維空間的n向量 ==="
+  ],
+  "faq": [
+   {
+    "q": "極正弦是什么？",
+    "a": "極正弦（polar sine）是正弦函數的推廣。（本条依据中文维基百科「極正弦」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "極正弦有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：其將正弦函數從原本只能計算平面角推廣到可以計算多胞形的頂角。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E6%A5%B5%E6%AD%A3%E5%BC%A6"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-de997ddb4c.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-de997ddb4c.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E6%A5%B5%E6%AD%A3%E5%BC%A6"
+ }
+}

@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **10193** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **10387** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -60,7 +60,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 648 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 65 个分类。
+完整分类索引（全部 649 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 64 个分类。
 
 ### 中药（163 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -269,6 +269,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [亞歷山大·鮑羅丁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10bb65d865.html) — 亞歷山大·波菲里耶維奇·鮑羅定（俄語：Александр Порфирьевич Бородин，羅馬化：Aleksandr Porfiryevich Borodin；1833年1
 - [莱奥什·雅纳切克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9255dec1f6.html) — 莱奥什·雅纳切克（捷克語：Leoš Janáček，捷克語發音：[ˈlɛoʃ ˈjanaːtʃɛk]，1854年7月3日—1928年8月12日），捷克作曲家、音乐理论家與民俗音樂學
 - [约瑟夫·约阿希姆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ee17947e8.html) — 约瑟夫·约阿希姆（德語：Joseph Joachim，1831年6月28日—1907年8月15日），匈牙利写法为约阿希姆·约瑟夫（Joachim József），匈牙利小提琴演奏家
+
+### 數學小作品（110 条）
+- [伯努利分布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76ad7a2193.html) — 伯努利分布（英語：Bernoulli distribution），又名两点分布或者0-1分布，是一個離散型概率分布，為紀念瑞士科學家雅各布·伯努利而命名。若伯努利試驗成功，則伯努利
+- [仿射联络](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b48180eb5.html) — 仿射聯絡是微分幾何中定義在流形上的幾何概念，連接了鄰近幾點上的切空間，使得在流形上的切向量場可以求導。仿射聯絡的概念起源於19世紀的幾何學和張量微積分，但那時並沒有被完備的定義出來
+- [內射分解](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f839889609.html) — 在同調代數中，一個阿貝爾範疇 𝒜 中的對象 A 之內射分解定義為一正合序列
+- [內射對象與投射對象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16726efe61.html) — 在同調代數中，內射對象與投射對象是內射模與投射模在阿貝爾範疇中的推廣，二者的定義相對偶。以下固定一個阿貝爾範疇 𝒞 。
+- [信息集 (博弈论)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3be771dd26.html) — 博弈论中，信息集是指对于特定的参与者，建立基于其所观察到的所有博弈中可能发生的行动的集合。如果博弈是完美信息的，每个信息集只能有一个参与者，并显示博弈所处的阶段。否则，有的参与者可
+- [Epsilon归纳法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bebbf6d3e8.html) — 在数学中，∈归纳法（ε歸納法、Epsilon归纳法）是超限归纳法的变种，在集合论中，用以证明所有集合x皆满足某性质P，即命題P[x]成立。∈归纳公理斷言對所有性質P，
+- [亞太數學奧林匹亞競賽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e101510233.html) — 亞太數學奧林匹亞競賽（英語：Asian Pacific Mathematics Olympiad，簡稱APMO）為亞洲和太平洋地區的數學奧林匹亞競賽。
+- [向量勢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b844202e36.html) — 向量微積分中，向量勢（英語：vector potential），或稱向量位，是一個向量場，其旋度為一給定向量場。這情形類比於純量勢為一純量場，其負值梯度為一給定向量場。
+- [中國女子數學奧林匹克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-361b70e2eb.html) — 中國女子數學奧林匹克（英語：China Girls' Mathematical Olympiad，簡稱CGMO），是特別為女學生而設的數學競賽。設立目的在鼓勵女學生學習數學和參與競
+- [快速行进算法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8341447703.html) — 赛斯詹姆斯引入的快速行进算法(fast marching method) 是求解程函方程:
+- [伯利坎普-梅西算法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09a5cd6ab7.html) — 伯利坎普－梅西算法（英語：Berlekamp-Massey algorithm，简称B-M算法）用来构造一个尽可能短的线性反馈移位寄存器（linear feedback shift
+- [ICTP拉马努金奖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3eab513ccb.html) — ICTP面向发展中国家中年轻数学家的拉马努金奖（英語：ICTP Ramanujan Prize for Young Mathematicians from Developing C
+- [三不互扣環](https://feng20100326.github.io/obscure-knowledge/entries/wiki-023393204a.html) — 三不互扣環，或是波羅緬環（英語：Borromean rings，/bɒroʊˈmiːən/）是三維空間中三條簡單閉合曲線，它們互相拓撲式連接並且不能彼此分離，但切斷或移除其中一個時
+- [上沃尔法赫数学研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c1103ffbb.html) — 上沃尔法赫数学研究所（德語：Mathematisches Forschungsinstitut Oberwolfach）是顶尖的数学研究所，位於德国巴登-符腾堡州上沃尔法赫。194
+- [广义函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7212d638ba.html) — 数学上，广义函数（generalized function）或是“分布”，是将函数的概念一般化得到的对象。得到承认的理论不止一种。广义函数在使得不连续函数表现得更像光滑函数的方面很
+- [元球](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf4b461798.html) — 变形球是计算机图形学中的 n 维物体。变形球渲染技术最初是 Jim Blinn 于1980年代初提出的。
+- [一致性 (邏輯)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f04e68a77d.html) — 邏輯上，一致理论（consistent theory）、相容理论、自洽理论，是指不蘊涵矛盾的理论。在大部分逻辑系统中，不一致理论总是蕴含所有命题，因此不大有用。
+- [弗洛凱理論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45a818db55.html) — 弗洛凱理論（Floquet theory）是常微分方程理論的一種，討論有關下列微分方程類型的解答類別，
+- [名数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1365c5b76f.html) — 名数（concrete number）是带有单位名称的数，由“量（liàng）數”和“计量（liáng）单位的名称”组合而成。
+- [分率](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4245121e6.html) — 分率，精确的称呼是分比，是不带计量单位的分数，表示的是部分与整体的关系。它在物理学、工程学和化學中均有應用。
+- [单位偶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcf976a89d.html) — 在数学中，单位偶（unit doublet）是狄拉克δ函数的导数。其可用于对信号进行微分运算。假设u1是单位偶，则
+- [Sugawara構造](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4974aa47d1.html) — 菅原構造（英語：Sugawara construction）是共形場論中的一个構造，用流來表示出應力-能量張量：
+- [排序不等式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d19829c08f.html) — 排序不等式是數學上的一條不等式。它可以推導出很多有名的不等式，例如算術幾何平均不等式（簡稱算幾不等式），柯西不等式，和切比雪夫總和不等式。它是說：
+- [夏侯阳算经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac888d6fa7.html) — 《夏侯阳算经》，三卷，算经十书之一。唐代夏侯陽著，原書已失傳。
+- [分部求和法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0c5919788a.html) — 分部求和法（英語：Summation by parts）也叫阿贝尔变换（英語：Abel transformation，有别于Abel transform）或阿贝尔引理（英語：Abe
+- [六次方程](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbb9abb595.html) — 六次方程是可以用下式表示的方程
+- [Z检验](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aab6b98f31.html) — Z检验，也称“U检验”，是为了检验在零假设情况下测试数据能否可以接近正态分布的一种统计测试。根据中心极限定理，在大样本条件下许多测验可以被贴合为正态分布。在不同的显著性水平上，Z检
+- [拓扑缺陷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68e6ec73ba.html) — 拓扑孤立波（英語：topological soliton）指两种相连的结构位于不同的相面，导致这两种结构之间无法无缝对接。如有绳电话机在多次使用之后，电话绳会出现旋转方向不一的情形
+- [彭羅斯密鋪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d255e87703.html) — 彭罗斯铺砌（英語：Penrose tiling）屬於非周期铺砌 。铺砌是用不重疊的多邊形或其它形狀覆蓋平面，而非周期铺砌意味將此铺砌不是平移對稱，平移任何距離後，所得的铺砌都和原有
+- [和算](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9e48dfdeb.html) — 和算是日本的傳統數學（算學），廣義的和算指西方數學傳入之前日本發展的數學，狹義則專指江户时代由數學家關孝和发展起来的一种数学。其深受中國算學影響，成就包括一些很优秀的行列式和微积分
+- [传递集合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14defdd53e.html) — 傳遞集合、即在ZF或ZFC集合论中，一个集合(或类)X是传递的，如果
+- [内旋轮线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa150643e2.html) — 内旋轮线（英語：hypotrochoid）是追踪附着在围绕半径为 R 的固定的圆内侧滚转的半径为 r 的圆上的一个点得到的转迹线，这个点到内部滚动的圆的中心的距离是 d。
+- [中缀表示法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5117a7ab81.html) — 中缀表示法（或中缀记法）是一个通用的算术或逻辑公式表示方法， 操作符是以中缀形式处于操作数的中间（例：3 + 4）。与前缀表达式（例：+ 3 4 ）或后缀表达式（例：3 4 + ）
+- [垂线测试](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c561602c4a.html) — 在数学中，垂线测试用于判定一个关系或其图像是否为一个函数。对于一个函数，每一个x值至多对应一个y值。因此，對於實函數，一条垂直于x轴的直线（x=k）与一个函数的图像至多有1个交点。
+- [坎宁安函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67321b6d05.html) — 坎宁安函数又称为皮尔逊-坎宁安函数（Pearson-Cunningham function)是英国数学家坎宁安在1908年首先研究的特殊函数,，定义如下：
+- [圈积](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bee1535e01.html) — 在群論中，圈積( wreath product)是一個基於半直積專門應用於兩個群的乘積。圈積專門應用於置換群的歸類，並提供一些方法建構有趣的例子。
+- [凸锥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2be35c4642.html) — 在线性代数中，锥体——有时称为线性锥体（英语：linear cone），以区别于其他类型的锥体——是向量空间的子集，在正标量乘法下是封闭的。也就是说C 是圆锥体，如果x∈C证明对于
+- [单位向量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ac173a7e2.html) — 数学上，赋范向量空间中的单位向量就是长度为 1 的向量。单位向量的符号通常有个“帽子”，如：𝐢̂ 。欧几里得空间中，两个单位向量的点积就是它们之间角度的余弦（因为它们的长度都是1）
+- [大小限制公理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b8237cd1a.html) — 在类理论中，大小限制公理声称对于任何类 C，C 是真類(不可以是其他类的元素的类)，当且仅当冯·诺伊曼全集 V (所有集合的类)能一一映射到 C。
+- [外旋轮线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1c7ecdbce.html) — 外旋轮线（Epitrochoid - IPA [ɛpɪˈtrɒkɔɪd, -ˈtrəʊ-]）是追踪附着在围绕半径为R的固定的圆外侧滚转的半径r的圆上的一个点而得到的转迹线，这个点距
+- [坐標曲面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c028b97ae7.html) — 一個三維坐標系的坐標曲面，是這坐標系中，一個坐標的等值曲面；稱為這個坐標的坐標曲面。一個三維坐標系的坐標曲線，是這坐標系中，兩個不同坐標曲面的交集。所以，這坐標曲線有兩個坐標是常數
+- [内乘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f18da77bba.html) — 在数学中，内乘（英語：interior product，或译内插積、內縮積）是光滑流形上的微分形式外代数上一个次数为 −1 导子，定义为微分形式与一个向量场的缩并。从而如果 X 是
+- [峰值因數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7a0628257.html) — 峰值因數又稱波峰因數（crest factor，簡寫 CF，又稱peak-to-average ratio，簡稱PAR）是和波形有關的無因次量，為波形的振幅再除以波形RMS （ti
+- [因果迴路圖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c45157385.html) — 因果迴路圖（CLD）是一種因果關係圖，用於視覺化系統中不同變數之間的因果關係。該圖由一組文字和箭頭組成。因果迴路圖通常配有敘述，描述 CLD 所呈現的封閉因果情境。圖中的封閉迴路或
+- [凸组合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5d4e63201.html) — 在凸几何领域，凸组合（英語：convex combination）指点的线性组合，要求所有系数都非负且和为 1。此处的「点」可以是仿射空间中的任何点，包括向量和标量。
+- [反餘割](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b43c9da0d0.html) — 反餘割（英語：arccosecant、記為：arccsc或csc−1）是一種反三角函數，對應的三角函數為餘割函數，用來計算已知斜邊與對邊的比值求出其夾角大小的函數，是高等數學中的一
+- [斯捷克洛夫数学研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a28f5e1355.html) — 斯捷克洛夫数学研究所（俄語：Математический институт имени В.А.Стеклова），於1934年4月24日列宁格勒的苏联科学院大會决议成立。研究所以
+- [賦值 (邏輯)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-38e60ba33e.html) — 在逻辑和模型论中，賦值（valuation）是从一阶语言的变量的集合到这个语言的某个释义的全集的映射。
+- [數值進位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff9e009b1a.html) — Isopsephy（源自希臘文，意譯「相等鵝卵石」）意思是「把數值相加而湊成一個數字」，是進制的核心概念。早期希臘人把鵝卵石排成樣式以學習數學的算術和幾何學。鵝卵石的拉丁文「cal
+- [多重复数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f360d5bf4.html) — 在数学中，多重复数系Cn定义如下:
 
 ### 有机化学试剂（107 条）
 - [AD-混合物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65cfad91e2.html) — AD-混合物（英語：AD-mix）在有机化学中指一种市售的混合试剂，主要用途是作为不对称催化剂，如烯烃的Sharpless不对称双羟基化反应。字母AD代表不对称二羟基化（asymm
@@ -582,58 +634,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [初等數論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c176ab6fcf.html) — 初等數論意指使用不超過高中程度的初等代數處理的數論問題，最主要的工具包括整數的整除性與同餘。重要的結論包括中國餘數定理、費馬小定理、二次互反律等等。
 - [魯斯-阿倫數對](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e479818a0f.html) — 魯斯-阿倫數對（英語：Ruth–Aaron pair）指質因子之和相等的兩個連續正整數。
 
-### 數學小作品（95 条）
-- [伯努利分布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76ad7a2193.html) — 伯努利分布（英語：Bernoulli distribution），又名两点分布或者0-1分布，是一個離散型概率分布，為紀念瑞士科學家雅各布·伯努利而命名。若伯努利試驗成功，則伯努利
-- [仿射联络](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b48180eb5.html) — 仿射聯絡是微分幾何中定義在流形上的幾何概念，連接了鄰近幾點上的切空間，使得在流形上的切向量場可以求導。仿射聯絡的概念起源於19世紀的幾何學和張量微積分，但那時並沒有被完備的定義出來
-- [內射分解](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f839889609.html) — 在同調代數中，一個阿貝爾範疇 𝒜 中的對象 A 之內射分解定義為一正合序列
-- [內射對象與投射對象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16726efe61.html) — 在同調代數中，內射對象與投射對象是內射模與投射模在阿貝爾範疇中的推廣，二者的定義相對偶。以下固定一個阿貝爾範疇 𝒞 。
-- [信息集 (博弈论)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3be771dd26.html) — 博弈论中，信息集是指对于特定的参与者，建立基于其所观察到的所有博弈中可能发生的行动的集合。如果博弈是完美信息的，每个信息集只能有一个参与者，并显示博弈所处的阶段。否则，有的参与者可
-- [Epsilon归纳法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bebbf6d3e8.html) — 在数学中，∈归纳法（ε歸納法、Epsilon归纳法）是超限归纳法的变种，在集合论中，用以证明所有集合x皆满足某性质P，即命題P[x]成立。∈归纳公理斷言對所有性質P，
-- [亞太數學奧林匹亞競賽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e101510233.html) — 亞太數學奧林匹亞競賽（英語：Asian Pacific Mathematics Olympiad，簡稱APMO）為亞洲和太平洋地區的數學奧林匹亞競賽。
-- [向量勢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b844202e36.html) — 向量微積分中，向量勢（英語：vector potential），或稱向量位，是一個向量場，其旋度為一給定向量場。這情形類比於純量勢為一純量場，其負值梯度為一給定向量場。
-- [中國女子數學奧林匹克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-361b70e2eb.html) — 中國女子數學奧林匹克（英語：China Girls' Mathematical Olympiad，簡稱CGMO），是特別為女學生而設的數學競賽。設立目的在鼓勵女學生學習數學和參與競
-- [快速行进算法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8341447703.html) — 赛斯詹姆斯引入的快速行进算法(fast marching method) 是求解程函方程:
-- [伯利坎普-梅西算法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09a5cd6ab7.html) — 伯利坎普－梅西算法（英語：Berlekamp-Massey algorithm，简称B-M算法）用来构造一个尽可能短的线性反馈移位寄存器（linear feedback shift
-- [ICTP拉马努金奖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3eab513ccb.html) — ICTP面向发展中国家中年轻数学家的拉马努金奖（英語：ICTP Ramanujan Prize for Young Mathematicians from Developing C
-- [三不互扣環](https://feng20100326.github.io/obscure-knowledge/entries/wiki-023393204a.html) — 三不互扣環，或是波羅緬環（英語：Borromean rings，/bɒroʊˈmiːən/）是三維空間中三條簡單閉合曲線，它們互相拓撲式連接並且不能彼此分離，但切斷或移除其中一個時
-- [上沃尔法赫数学研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c1103ffbb.html) — 上沃尔法赫数学研究所（德語：Mathematisches Forschungsinstitut Oberwolfach）是顶尖的数学研究所，位於德国巴登-符腾堡州上沃尔法赫。194
-- [广义函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7212d638ba.html) — 数学上，广义函数（generalized function）或是“分布”，是将函数的概念一般化得到的对象。得到承认的理论不止一种。广义函数在使得不连续函数表现得更像光滑函数的方面很
-- [元球](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf4b461798.html) — 变形球是计算机图形学中的 n 维物体。变形球渲染技术最初是 Jim Blinn 于1980年代初提出的。
-- [一致性 (邏輯)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f04e68a77d.html) — 邏輯上，一致理论（consistent theory）、相容理论、自洽理论，是指不蘊涵矛盾的理论。在大部分逻辑系统中，不一致理论总是蕴含所有命题，因此不大有用。
-- [弗洛凱理論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45a818db55.html) — 弗洛凱理論（Floquet theory）是常微分方程理論的一種，討論有關下列微分方程類型的解答類別，
-- [名数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1365c5b76f.html) — 名数（concrete number）是带有单位名称的数，由“量（liàng）數”和“计量（liáng）单位的名称”组合而成。
-- [分率](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4245121e6.html) — 分率，精确的称呼是分比，是不带计量单位的分数，表示的是部分与整体的关系。它在物理学、工程学和化學中均有應用。
-- [单位偶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcf976a89d.html) — 在数学中，单位偶（unit doublet）是狄拉克δ函数的导数。其可用于对信号进行微分运算。假设u1是单位偶，则
-- [Sugawara構造](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4974aa47d1.html) — 菅原構造（英語：Sugawara construction）是共形場論中的一个構造，用流來表示出應力-能量張量：
-- [排序不等式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d19829c08f.html) — 排序不等式是數學上的一條不等式。它可以推導出很多有名的不等式，例如算術幾何平均不等式（簡稱算幾不等式），柯西不等式，和切比雪夫總和不等式。它是說：
-- [夏侯阳算经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac888d6fa7.html) — 《夏侯阳算经》，三卷，算经十书之一。唐代夏侯陽著，原書已失傳。
-- [分部求和法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0c5919788a.html) — 分部求和法（英語：Summation by parts）也叫阿贝尔变换（英語：Abel transformation，有别于Abel transform）或阿贝尔引理（英語：Abe
-- [六次方程](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbb9abb595.html) — 六次方程是可以用下式表示的方程
-- [Z检验](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aab6b98f31.html) — Z检验，也称“U检验”，是为了检验在零假设情况下测试数据能否可以接近正态分布的一种统计测试。根据中心极限定理，在大样本条件下许多测验可以被贴合为正态分布。在不同的显著性水平上，Z检
-- [拓扑缺陷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68e6ec73ba.html) — 拓扑孤立波（英語：topological soliton）指两种相连的结构位于不同的相面，导致这两种结构之间无法无缝对接。如有绳电话机在多次使用之后，电话绳会出现旋转方向不一的情形
-- [彭羅斯密鋪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d255e87703.html) — 彭罗斯铺砌（英語：Penrose tiling）屬於非周期铺砌 。铺砌是用不重疊的多邊形或其它形狀覆蓋平面，而非周期铺砌意味將此铺砌不是平移對稱，平移任何距離後，所得的铺砌都和原有
-- [和算](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9e48dfdeb.html) — 和算是日本的傳統數學（算學），廣義的和算指西方數學傳入之前日本發展的數學，狹義則專指江户时代由數學家關孝和发展起来的一种数学。其深受中國算學影響，成就包括一些很优秀的行列式和微积分
-- [传递集合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14defdd53e.html) — 傳遞集合、即在ZF或ZFC集合论中，一个集合(或类)X是传递的，如果
-- [内旋轮线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa150643e2.html) — 内旋轮线（英語：hypotrochoid）是追踪附着在围绕半径为 R 的固定的圆内侧滚转的半径为 r 的圆上的一个点得到的转迹线，这个点到内部滚动的圆的中心的距离是 d。
-- [中缀表示法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5117a7ab81.html) — 中缀表示法（或中缀记法）是一个通用的算术或逻辑公式表示方法， 操作符是以中缀形式处于操作数的中间（例：3 + 4）。与前缀表达式（例：+ 3 4 ）或后缀表达式（例：3 4 + ）
-- [垂线测试](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c561602c4a.html) — 在数学中，垂线测试用于判定一个关系或其图像是否为一个函数。对于一个函数，每一个x值至多对应一个y值。因此，對於實函數，一条垂直于x轴的直线（x=k）与一个函数的图像至多有1个交点。
-- [坎宁安函数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67321b6d05.html) — 坎宁安函数又称为皮尔逊-坎宁安函数（Pearson-Cunningham function)是英国数学家坎宁安在1908年首先研究的特殊函数,，定义如下：
-- [圈积](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bee1535e01.html) — 在群論中，圈積( wreath product)是一個基於半直積專門應用於兩個群的乘積。圈積專門應用於置換群的歸類，並提供一些方法建構有趣的例子。
-- [凸锥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2be35c4642.html) — 在线性代数中，锥体——有时称为线性锥体（英语：linear cone），以区别于其他类型的锥体——是向量空间的子集，在正标量乘法下是封闭的。也就是说C 是圆锥体，如果x∈C证明对于
-- [单位向量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ac173a7e2.html) — 数学上，赋范向量空间中的单位向量就是长度为 1 的向量。单位向量的符号通常有个“帽子”，如：𝐢̂ 。欧几里得空间中，两个单位向量的点积就是它们之间角度的余弦（因为它们的长度都是1）
-- [大小限制公理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b8237cd1a.html) — 在类理论中，大小限制公理声称对于任何类 C，C 是真類(不可以是其他类的元素的类)，当且仅当冯·诺伊曼全集 V (所有集合的类)能一一映射到 C。
-- [外旋轮线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1c7ecdbce.html) — 外旋轮线（Epitrochoid - IPA [ɛpɪˈtrɒkɔɪd, -ˈtrəʊ-]）是追踪附着在围绕半径为R的固定的圆外侧滚转的半径r的圆上的一个点而得到的转迹线，这个点距
-- [坐標曲面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c028b97ae7.html) — 一個三維坐標系的坐標曲面，是這坐標系中，一個坐標的等值曲面；稱為這個坐標的坐標曲面。一個三維坐標系的坐標曲線，是這坐標系中，兩個不同坐標曲面的交集。所以，這坐標曲線有兩個坐標是常數
-- [内乘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f18da77bba.html) — 在数学中，内乘（英語：interior product，或译内插積、內縮積）是光滑流形上的微分形式外代数上一个次数为 −1 导子，定义为微分形式与一个向量场的缩并。从而如果 X 是
-- [峰值因數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7a0628257.html) — 峰值因數又稱波峰因數（crest factor，簡寫 CF，又稱peak-to-average ratio，簡稱PAR）是和波形有關的無因次量，為波形的振幅再除以波形RMS （ti
-- [因果迴路圖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c45157385.html) — 因果迴路圖（CLD）是一種因果關係圖，用於視覺化系統中不同變數之間的因果關係。該圖由一組文字和箭頭組成。因果迴路圖通常配有敘述，描述 CLD 所呈現的封閉因果情境。圖中的封閉迴路或
-- [凸组合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5d4e63201.html) — 在凸几何领域，凸组合（英語：convex combination）指点的线性组合，要求所有系数都非负且和为 1。此处的「点」可以是仿射空间中的任何点，包括向量和标量。
-- [反餘割](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b43c9da0d0.html) — 反餘割（英語：arccosecant、記為：arccsc或csc−1）是一種反三角函數，對應的三角函數為餘割函數，用來計算已知斜邊與對邊的比值求出其夾角大小的函數，是高等數學中的一
-- [斯捷克洛夫数学研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a28f5e1355.html) — 斯捷克洛夫数学研究所（俄語：Математический институт имени В.А.Стеклова），於1934年4月24日列宁格勒的苏联科学院大會决议成立。研究所以
-- [賦值 (邏輯)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-38e60ba33e.html) — 在逻辑和模型论中，賦值（valuation）是从一阶语言的变量的集合到这个语言的某个释义的全集的映射。
-- [數值進位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff9e009b1a.html) — Isopsephy（源自希臘文，意譯「相等鵝卵石」）意思是「把數值相加而湊成一個數字」，是進制的核心概念。早期希臘人把鵝卵石排成樣式以學習數學的算術和幾何學。鵝卵石的拉丁文「cal
-- [多重复数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f360d5bf4.html) — 在数学中，多重复数系Cn定义如下:
-
 ### 食用菌（93 条）
 - [平菇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aeb71aa8ba.html) — 秀珍菇（學名：Pleurotus ostreatus，另名側耳、糙皮側耳、蠔菇、黑牡丹菇、北風菌、鮑魚菇或天喜菇）為側耳科側耳屬一个物種，亦是種相當常見的灰色食用菇，其白變種有白玉
 - [石耳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eaae8f3d3c.html) — 石耳（學名：Umbilicaria esculenta），又名石壁花、岩茸或石茸，是子囊菌门石耳科菌類。多生長於岩石之上，岩壁需湿润，体扁平，呈不规则圆形，像人耳一般。
@@ -686,7 +686,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [紫丁香蘑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e19bb3c0e.html) — 紫丁香蘑（學名：Collybia nuda）是金錢菌屬的一種蕈類，原產於歐洲與北美洲，並已被引入澳洲，常見於針葉林與落葉林，可形成仙女環。本種最早於1790年由皮埃尔·比利亚尔發表
 - [美味羊肚菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69faea5142.html) — 美味羊肚菌（學名：Morchella esculenta），又稱普通羊肚菌、羊肚菌、黃羊肚菌、真羊肚菌、羊肚菇和海綿羊肚菌，是子囊菌門羊肚菌科的一種真菌。
 
-### 数学定理（86 条）
+### 数学定理（87 条）
 - [克莱尼不动点定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e450d7472.html) — 在数学中，序理论的克萊尼不動點定理（英語：Kleene fixed-point theorem）指出给定任何完全格 L 和任何具有斯科特连续性的函数
 - [布勞爾-鈴木定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3cfde08625.html) — 布勞爾─鈴木定理(Brauer–Suzuki theorem)是抽象代數上的一個定理。
 - [威尔逊定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-26028a52db.html) — 威尔逊定理是以英格兰数学家爱德华·华林的学生约翰·威尔逊命名的，尽管这对师生都未能给出证明。华林于1770年提出该定理，1771年由拉格朗日首次证明。
@@ -737,6 +737,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [等周定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9c14e24a5.html) — 等周定理，又稱等周不等式（英語：Isoperimetric inequality），是一个几何中的不等式定理，说明了欧几里得平面上的封闭图形的周长以及其面积之间的关系。其中的“等周
 - [纳什嵌入定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2123801104.html) — 納許嵌入定理(Nash embedding theorems)：，以约翰·福布斯·纳什命名，指出每个黎曼流形可以等距嵌入到欧几里得空间 Rn。
 - [阿基米德公理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa0923556b.html) — 在抽象代数和分析学中，以古希腊数学家阿基米德命名的公理，是一些赋范的群、域和代数结构具有的一个性质，可表述如下：
+
+### 微分几何（86 条）
+- [向量丛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-017e8fed01.html) — 向量叢(vector bundle)也翻譯成向量束，是数学，特別是幾何學，上的一種幾何結構，在空間 X（X 可以是拓撲空間、流形或代数簇）的每一點指定(或"黏上")一個向量空间(比
+- [切点](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c89efbd873.html) — 数学上，函数的k阶切点，或称触点，接点（point of contact, tangent point）是一个等价关系，表示函数在点P有同样的取值并且有直到k阶的相同的导数。等价类
+- [曲线的微分几何](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aaf305aca.html) — 曲线的微分几何是几何学的一个分支，使用微分与积分专门研究平面与欧几里得空间中的光滑曲线。
+- [前推 (微分)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d4baf93f6.html) — 假设 ϕ:M→N 是光滑流形之间的光滑映射；则 ϕ 在一点 x 处的微分在某种意义上是 ϕ 在 x 附近的最佳线性逼近。这可以视为通常微积分中全导数的推广。确切地说，它是从 M 在
+- [弗莱纳公式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5679d892f.html) — 在向量微积分中，弗勒内-塞雷公式（Frenet–Serret 公式）用来描述欧几里得空间R3中的粒子在连续可微曲线上的运动。更具体的说，弗勒内公式描述了曲线的切向，法向，副法方向之
+- [廣義協變性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f79102ad75.html) — 理論物理學中，廣義協變性（又稱為微分同胚協變性、廣義不變性）為物理定律的形式在任意微分座標轉換下保持不變。其精神在於座標並非先驗地存在於自然中，而是人們欲描述自然所伴隨的人工產物；
+- [喷丛 (数学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f9c7d9459.html) — 在微分几何中，喷丛是切从TM上的向量场H ，它编码了底流形M上的拟线性二阶常微分方程组。喷丛（spray）通常要求满足齐次性条件，即其积分曲线t →Φ H t (ξ)∈ TM满足如
+- [主丛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5466244753.html) — 数学上，一个G主丛(principal G-bundle)是一种特殊的纤维丛，其纤维为拓扑群G的作用的扭子（torsor）（也称为主齐性空间）。主G丛是G丛，因为群G也是丛的结构群
+- [外代数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90d5f72f2e.html) — 外代数（英語：Exterior algebra）也稱為格拉斯曼代数（Grassmann algebra），以紀念数学家赫爾曼·格拉斯曼。
+- [对称性 (物理学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b380c3f82a.html) — 对称性（symmetry）是现代物理学中的一个核心概念，系统从一个状态变换到另一个状态時，系統內的物理或數學特征仍然不變。它也是指一个理论的拉格朗日量或运动方程在某些变量的变化下的
+- [包絡線](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20cf7ebfac.html) — 包絡線（Envelope）是幾何學裡的概念，代表一條曲線與某個曲線族中的每條線都有至少一點相切。（曲線族即一些曲線的無窮集，它們有一些特定的關係。）
+- [G-结构](https://feng20100326.github.io/obscure-knowledge/entries/wiki-99fcee0149.html) — 在微分几何中，对一个给定的结构群 G，n 维流形 M 上一个 G-结构是 M 的切标架丛 FM（或 GL(M)）的一个 G-子丛。
+- [宇宙的形状](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b382268e41.html) — 在物理宇宙学中，宇宙的形状既指其局部几何，也指其宇宙拓扑。局部几何主要由其曲率定义，广义相对论解释了空间曲率（局部几何）如何受引力约束。宇宙的宇宙学拓扑不能仅凭从均匀广义相对论模型
+- [完整群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49596d1fe6.html) — 微分几何中，一個微分流形上的联络的完整（英語：holonomy，又譯和樂），描述向量繞閉圈平行移动一週回到起點後，與原先相異的現象。平聯絡的和樂是一種單值性現象，其於全域有定義。曲
+- [射影微分几何](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f533fa2d9.html) — 在数学领域中，射影微分几何研究的是在射影群变换下保持不变的数学对象（如函数、微分同胚和子流形）的性质。它融合了黎曼几何中探究不变性的思路，以及埃尔朗根纲领中通过群对称性来刻画几何学
+- [微分几何](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37aeb207a0.html) — 微分幾何研究微分流形的幾何性質，是現代數學中的一主流研究方向，也是廣義相對論的基礎，與拓撲學、代數幾何及理論物理關係密切。
+- [张量场](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0efbe529b4.html) — 在数学，物理和工程上，张量场（tensor field）是一个的非常一般化的几何变量的概念。它被用在微分几何和流形的理论中，在代数几何中，在广义相对论中，在材料的应力和应变的分析中
+- [切丛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-72262dad74.html) — 数学上，一个微分流形M的切丛(tangent bundle) T(M)是一个由M各點上切空間組成的向量丛，其總空間是各切空间的不交并：
+- [协变微商](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32d8528a2e.html) — 数学上，共变导数或称协变导数是在流形上定义沿着向量场的导数的方法之一。
+- [四頂點定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-525eb5e91a.html) — 四頂點定理是微分幾何關於平面曲線的整體性質的定理。這定理指出，一條簡單閉曲線的曲率函數，如果不是常值，便有至少四個局部極值。更確切地說，這函數有至少兩個局部極大值和兩個局部極小值。
+- [垂足曲线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a4a0ffc6b.html) — 在曲线微分几何中，踩踏板曲綫是從給定曲綫所創造的曲綫，構造方法像自行車用腳踩踏在原有曲綫上，故稱為踩踏板曲綫，又譯作垂足曲线。给定一个曲线和一个定点P（称为垂足点或踩踏點(Peda
+- [可定向性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-503c555119.html) — 欧几里得空间R3中一个曲面S是可定向（orientable）的如果一个二维图形（比如）沿着曲面移动后回到起点不能使它看起来像它的镜像（）。否则曲面是不可定向（non-orienta
+- [反德西特空間](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2c715ff7a.html) — 數學與物理學中，一個n維反德西特空間（英語：Anti-de Sitter space），標作AdSn為一最大對稱的勞侖茲流形，具有負常數的純量曲率。其為雙曲空間的勞侖茲類比，一如閔
+- [度规符号](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c57650a2fc.html) — 在数学中，度量张量g （或等效地，实二次型，被认为是有限维向量空间上的实对称双线性形式）的度规符号是这个度量张量的实对称矩阵gab相对于基的正、负和零特征值的数量（以多重性计算）。
+- [張量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85dad92449.html) — 張量（英語：Tensor）在数学中是一个代数对象，描述了与向量空间相关的代数对象集之间的多重线性映射。张量可以作为不同的对象之间的映射，例如向量、标量以及其他张量。张量有很多种类型
+- [弗罗贝尼乌斯定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f3365951e.html) — 弗罗贝尼乌斯定理指出（C1光滑的情况）：
+- [曳物线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9228c565f1.html) — 曳物线（英语：tractrix）是几何学中的一个曲线。力学意义下，曳物线是指连接一个线段的质点受垂直于初始静止状态时线段方向的牵引力作用下的运动轨迹，其笛卡尔坐标系下的最常用的参数
+- [微分形式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3152697230.html) — 微分形式（英語：Differential form）是多变量微积分，微分拓扑和张量分析领域的一个数学概念。现代意义上的微分形式，及其以楔积和外微分结构形成外代数的想法，都是由法国数
+- [扭率張量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5d7cebe50.html) — 在微分几何中，扭率或稱挠率此一概念是刻画沿着曲线移动的标架的扭曲或螺旋的方法。例如曲线的挠率，出现在弗莱纳公式中，量化了一条曲线变化时关于它的切向量的扭曲程度（更确切的说弗莱纳标架
+- [拉回 (微分几何)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7cf4695d0d.html) — 在微分几何中，拉回是将一个流形上某种结构转移到另一个流形上的一种方法。具体地说，假设 ϕ:M→N 是从光滑流形 M 到 N 的光滑映射；那么伴随有一个从 N 上 1- 形式（余切丛
+- [几何分析](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1394ed63b6.html) — 幾何分析（英語：Geometric analysis）是數學分析的分支，把非线性偏微分方程的方法解決幾何和理論物理學問題的數學領域。
+- [马尤厄-嘉当形式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76eb4fe7be.html) — 数学上，一个李群G的Maurer-Cartan形式是一个特别的微分形式，它包含关于这个李群的结构的基本的无穷小信息。它被埃里·嘉当多次使用，作为他的移动标架法的基本组成。
+- [弗勒利歇尔-奈恩黑斯括号](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6aa8c60e6.html) — 在数学中，弗勒利歇尔－奈恩黑斯括号（Frölicher–Nijenhuis  bracket）是光滑流形上向量场的李括号到向量值微分形式的推广。它在研究联络，特别是埃雷斯曼联络，以
+- [殆复流形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d36a59eef4.html) — 在数学中，一个殆複流形（almost complex manifold）是在每个切空间上带有一个光滑线性複结构的光滑流形。此结构的存在性是一个流形成为複流形的必要条件，但非充分条件
+- [瞬子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba180a0d1b.html) — 瞬子(instanton)來自於運動方程式的經典解，無論在量子力學或量子場論，它都是有限的且為非零作用量。更精確地說，它是歐氏空間中经典場論運動方程式的解。它在量子場論中扮演重要角
+- [博赫纳–小平–中野恒等式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1871508195.html) — 在数学中，博赫纳–小平–中野恒等式是埃尔米特流形上Weitzenböck恒等式的类比，它给出埃尔米特流形上向量丛的反全纯拉普拉斯算子的表达式，根据其复共轭，丛的曲率和流形度规的挠率
+- [焦散线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2191bfe414.html) — 微分几何中，焦散线（caustic）指由流形反射或折射的射线的包络线。这与几何光学中的焦散现象有关。射线的来源可以是点（辐射点，radiant）或来自无穷远处某点的平行射线，这时要
+- [芬斯勒流形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e9cd13877.html) — 芬斯勒流形（Finsler manifold）或芬斯勒几何（Finsler geometry）由瑞士數學家保羅·芬斯勒（Paul Finsler）在1918年的博士论文中提出。芬斯
+- [李代數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-313cf06bc2.html) — 数学上，李代数是一个代数结构，主要用于研究像李群和微分流形之类的几何对象。李代数因研究无穷小变换的概念而引入。“李代数”（以索菲斯·李命名）一词是由赫尔曼·外尔在1930年代引入的
+- [度量张量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46bb90fc98.html) — 度量張量（英語：Metric tensor）在黎曼幾何裡面又叫黎曼度量，物理学译为度規張量，是指一用來衡量度量空间中距離，面積及角度的二階張量。
+- [切空间](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d57c5b2fcb.html) — 切空间（Tangent space）是在某一点所有的切向量组成的线性空间。向量（切向量）存在多种定义。直观的讲，如果所研究的流形（Manifold）是一个三维空间中的曲面，则在每一
+- [李导数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-416230b640.html) — 在微分幾何中，李导数（Lie derivative）是一個以索甫斯·李命名的算子，作用在流形上的張量場，向量場或函数，將該張量沿著某個向量場的流做方向導數。因為該作用在座標變換下保
+- [黎曼曲面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b04683dd6.html) — 数学上，特别是在复分析中，一个黎曼曲面是一个一维复流形。黎曼曲面可以被視为是一个复平面的变形版本：在每一点局部看来，他们就像一片复平面，但整体的拓扑可能极为不同。例如，他们可以看起
+- [节丛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-254bcfb667.html) — 在微分几何中，节丛(jet bundle，或称射流丛、射丛)是一种特殊的构造，从给定的光滑纤维丛建立一个新的光滑纤维丛。它使得在纤维丛的截面上用一种不变形式来表达微分方程成为可能。
+- [陈类](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d32b0b08b6.html) — 数学上，特别是在代数拓扑和微分几何中，陈类（英語：Chern class，或稱陳氏類）是一类复向量叢的示性类，类比于斯蒂弗尔-惠特尼类作为实向量叢的示性类。
+- [联络](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d1173762e.html) — 在幾何之中，聯絡是一點所對應的空間與另一點所對應的空間之間的轉換。這種轉換是沿著一曲線（族）的連續地變化，遵循平行性及邏輯上的一致性。在現代幾何中，依照不同的空間，可定義出好幾種不
+- [亏格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4ae98cda0.html) — 数学上的亏格，也称为曲面种数（英語：Genus）有几个不同但密切相关的意思。最常见的概念是（有方向的）曲面的亏格，是其具有的“孔”的数量，因此，一个球体的亏格为0，而一个圆环的亏格
+- [余切丛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1c5b99a82.html) — 微分几何中，流形的余切丛是流形每点的余切空间组成的向量丛。余切空间有一个标准的辛形式，从中可以一个余切丛的非退化的体积形式。因此，本身作为一个流形的余切丛总是可定向的。可以在余切丛
+- [切触几何](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5326b442a1.html) — 数学上，切触几何(英語：Contact geometry)是研究流形上的完全不可积超平面的几何。根据弗洛比尼斯定理，这个（大致来讲）可以通过叶状结构的不成立来识别。作为它的姐妹，辛
+- [活动标架法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d396adc251.html) — 数学上，光滑流形上的标架可以理解为从一点到一点变化的标架。给定一个这样的流形M和一个其中的点P，在P点的一个标架表示一个M在P点的切空间的向量空间基底。也就是说，若M维数为n，我们
 
 ### 数论学家（82 条）
 - [马林娜·维亚佐夫斯卡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70deade283.html) — 馬林娜·塞爾希伊芙娜·維亞佐夫斯卡（烏克蘭語：Марина Сергіївна В'язовська，羅馬化：Maryna Serhiivna Viazovska；1984年12月
@@ -946,6 +998,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [三溴化吡啶𬭩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9b4756f70.html) — 三溴化吡啶𬭩 （又称吡啶鎓三溴化物）是一种有机化合物，由吡啶鎓阳离子和三溴阴离子组成。它也可以被看成是吡啶氢溴酸盐和溴 (Br2) 形成的配合物。该化学物质是固体，其反应性与溴相似
 - [铬酰氟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c31e9d4c67.html) — 铬酰氟是一种无机化合物，化学式 CrO2F2。它是一种紫红色晶体（也有文献报道为橙色晶体），液态时为红橙色。
 
+### 元朝人（72 条）
+- [朱世珍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d2eb74c70.html) — 朱世珍（1281年—1344年），明太祖朱元璋父亲。原名朱五四，妻子陈氏。句容（今江苏句容）人，父亲朱初一渡淮迁居泗州（今江苏盱眙淮河镇一带），朱世珍又迁居濠州钟离（今安徽凤阳）。
+- [扈鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39bb021e99.html) — 扈鐸，元朝汴梁路蘭陽縣（今河南省兰考县）人。
+- [崔敏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77c543d868.html) — 崔敏，字好学，明朝襄陵县（今山西省襄汾县）人。
+- [周古象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f967c8239a.html) — 周古象，元朝蕲水县人。
+- [仇成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de84c05fe8.html) — 仇成（1325年—1388年8月10日），和州含山县铜城乡（现称铜闸镇）人，1355年投奔驻军和州的朱元璋，曾參與攻克采石、太平，又随大将徐达攻克江苏的溧水、溧阳，每次作戰都勇冠三
+- [張閏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb4fc7b08a.html) — 张闰，元朝延安延长县人，隶属于军籍。
+- [孫秀實](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a72a830a1b.html) — 孙秀实，元朝大宁（今内蒙古自治区宁城县西北大明城）人。
+- [段义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37497fa8ac.html) — 段义（?—?），又名段信苴义。元朝辖下的第八位世袭大理总管。
+- [夏庭芝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d260065d9.html) — 夏庭芝（1325年—1386年），字伯和，一作百和，號雪蓑釣翁，華亭人，元末明初詞曲作家、戲曲史家。
+- [史彥斌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16d8a1194c.html) — 史彦斌，元朝邳州（今江苏省邳州市西南）人。
+- [丘鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a54a04c9e.html) — 丘铎，字文振，明朝开封府祥符县（今河南省开封市）人。
+- [李国同](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ededde29f5.html) — 李国同，元朝初年登州人。
+- [朱初一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d4717225a.html) — 朱初一（1256年—1327年），江东句容朱家巷（今江苏句容）人，明懿祖朱四九之长子；明仁祖朱世珍的父親，明太祖朱元璋的祖父，朱初一渡淮迁居泗州（今江苏盱眙淮河镇一带）。
+- [张介福](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67b43c2593.html) — 张介福，字子祺，元朝末年、明朝初年怀庆（今河南省沁阳市）人。
+- [姚玭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-032e06a6fb.html) — 姚玭，明朝松江府（今上海市松江区）人。
+- [徐允讓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b420eeef4b.html) — 徐允让，明朝浙江绍兴府山阴县（今浙江省绍兴市）人。
+- [孙潼发](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7f7026c4d.html) — 孙潼发（1244年—1310年），字帝锡，南宋末年、元朝初年睦州人。
+- [郭狗狗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3afafcd08.html) — 郭狗狗，中國元朝平陽翼城人，因為幼年時勇敢保護家人而被記載到《元史》中。
+- [段光](https://feng20100326.github.io/obscure-knowledge/entries/wiki-590a7f1cea.html) — 段光（？—1344年），亦称段信苴光，段隆之子（一作段义之子），是蒙古轄下的第九位大理總管，同時元朝也授他為承務郞、蒙化州知州，時值蕃兵作亂，段光以大將高蓬于河尾关（今下关）擊破蕃
+- [段实](https://feng20100326.github.io/obscure-knowledge/entries/wiki-254fffce16.html) — 段實（？—1282年）是段興智之弟，又叫段信苴日、段日、信苴实。蒙古轄下的第二位大理总管。1253年，蒙古军南下侵大理，围攻国都羊苴咩城。其随段兴智出城投降，蒙古将军兀良哈台释而不
+- [郭道卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d95568a9e2.html) — 郭道卿，元朝兴化莆田人。
+- [田改住](https://feng20100326.github.io/obscure-knowledge/entries/wiki-478981bdf6.html) — 田改住，元朝东平路汶上县（今山东省汶上县）人。
+- [李心道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22db92aa5.html) — 李心道（1246年—1312年1月27日），字聖傳，自號疏懶翁，室號旹（shí）軒，饒州浮梁（今江西省景德鎮市浮梁縣）人，元代初期地方士紳、儒學者，曾受邀主管浮梁縣糧倉事務（司庾事
+- [朱五一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e51016dfe7.html) — 朱五一（13世纪?—?），元朝濠州钟离（今安徽省凤阳县东）人。是明朝开国皇帝朱元璋的大伯，朱初一与王氏長子。朱五一有四个儿子。洪武元年（1368年），明朝建立后，朱五一被追封寿春王
+- [张恭 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec9cbdef61.html) — 张恭，河南府偃师县人，元朝人物。
+- [赵一德 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f447abcdda.html) — 赵一德，元朝龙兴新建（今江西省南昌市新建区）人。
+- [沈万三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df00bbd257.html) — 沈萬三（？—？），傳說為明初富商，一名秀（一說，沈秀是沈壽二）、富，字仲荣，小名万三，又號万山，本浙江乌程县南潯鎮（今湖州）人，父親沈佑，始徙居平江路（明改苏州府）長洲县（今江蘇蘇
+- [周达观](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58b3a2cac2.html) — 周达观（约1266年—？），字草庭，号草庭逸民，漢族，南人，元朝浙江温州永嘉人，通曉高棉語或其他語言。在元朝政府擔任事務官，曾出使真臘國並短期居留吳哥城一年。
+- [冷謙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f57eda242a.html) — 冷謙，元末明初武陵人，字啟敬，道號龍陽子，初為僧人，後習儒，入道隱杭州吳山，博學，精通易經。著有琴书《琴声十六法》、養生學著作《修齡要指》。明朝協律郎。據說與劉秉忠相交，擔任協律郎
+- [廖永安](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8c81c95a4.html) — 廖永安（1320年—1366年），字彦敬，安徽巢縣人，元朝末年军事人物。
+- [段功](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14fdd6904e.html) — 段功（？—1365年），亦称段信苴功，《明史》作段得功，段隆之子，段光之弟，是蒙古轄下的第十位大理總管。
+- [王艮 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca875e153a.html) — 王艮（？—？），字止善，齋名止止齋，人稱王止齋，浙江諸暨人，元朝政治人物。
+- [傣蚌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85f16ff3fe.html) — 傣蚌（傣那語：ᥖᥭᥰ ᥙᥨᥒ，Tai Pong），《元史》作带邦、绐邦。元朝时期木邦土官。
+- [丁文忠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d09be0f066.html) — 丁文忠，元朝许州偃城（今河南省郾城县）人。
+- [賴祿孫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aae7e87666.html) — 赖禄孙，元朝汀州宁化（今福建省宁化县）人。
+- [孙瑾 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b76281443.html) — 孙瑾，元朝镇江丹徒（今江苏省镇江市市区）人。
+- [王士弘 (黄陵)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-495eb8a4f0.html) — 王士弘，元朝延安路中部县（今陕西省黄陵县西北）人。
+- [何从义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa880ed459.html) — 何从义，元朝延安洛川（今陕西省洛川县）人。
+- [魏璠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5643305f96.html) — 魏璠，字邦彦，金朝弘州顺圣（今河北阳原县）人，一作浑源人。
+- [李茂 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a94de5ddc.html) — 李茂，大名（今河北大名县）人，后迁居扬州，元朝政治人物。
+- [楊皞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4ca09906e.html) — 杨皞，元朝扶风（今陕西省扶风县）人。
+- [魏敬益](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4b2a53f4a.html) — 魏敬益，字士友，元朝雄州容城（今安徽省容城县）人。
+- [高必達](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e7c3e5378.html) — 高必达，元朝建昌（今江西永修县西北）人。
+- [郭佐卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25ab13e363.html) — 郭佐卿，南宋至元朝兴化莆田（今福建莆田市）人。
+- [赵应祥 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c715b7d16.html) — 赵应祥，元朝庐陵县（今江西省吉安县）人。
+- [郑德璋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b409855e5f.html) — 郑德璋（1244年—1305年），南宋末年元朝初年浦江县（今浙江省浦江县）人，浦江义门郑氏累世同居的第五代，鄭綺的玄孙。
+- [錢瑛 (吉水)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a572ca7b9.html) — 钱瑛，字可大，明朝初年江西承宣布政使司吉安府吉水县人。
+- [张时起](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca39db57c1.html) — 张时起，字才英，元代东平(今山东东平)人。生卒不详，活跃与元文宗年间。元代著名杂剧作家。据《录鬼簿》和《东平府新学记》等记载，张时起曾就学于东平府学。《录鬼簿》录其作品有：“《昭君
+- [陈俊 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f13398636c.html) — 陈俊（公元881年？—1324年），字克明，福建永泰人。《永泰县志》中聲稱陳俊是福建永嘉县山区汤泉村（今永泰县梧桐乡汤埕村）人，生于唐朝僖宗中和辛丑年（公元881年），死于元朝。泰
+- [馬慶祥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b1b549afd.html) — 马庆祥（1178年—1223年），字瑞宁，本名习礼吉思，元史作锡里吉思。
+
 ### 明朝歷史事件（72 条）
 - [清兵入塞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2070ac6809.html) — 清兵入塞，又称“清（后金）南略”，是皇太极（后金和清政权君主）在辽西与明朝交战因无法完全打通关宁锦防线而陷入僵持局面时，绕道漠南蒙古，从山海关西面的明长城关隘进入华北开辟第二战场的
 - [嘉靖大地震](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd02443307.html) — 嘉靖大地震，也称华县大地震，是发生于明朝嘉靖三十四年农历十二月十二（儒略历1556年1月23日）发生的大地震，震央位於陝西华县（今中华人民共和国陕西省渭南市华州区）。现代科学家根据
@@ -997,58 +1101,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [新会之战](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4406c2a4a.html) — 新會之戰，清世祖順治十一年（1654年）十月至十二月，南明安西王李定國率軍圍攻新會（今廣東省新會市）的作戰。
 - [潮州之役](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7fa5c241e5.html) — 潮州之役，南明时代，郑成功势力先后和永历朝廷与清朝控制的潮州。
 - [京畿之戰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3dd861dc4d.html) — 京畿之戰，明朝崇祯二年（后金天聪三年，1629年）十月至崇祯三年（后金天聪四年，1630年）正月，明清战争己巳之变中，后金汗皇太极率军在明朝京师周边与明军进行的作战。是第一次清兵入
-
-### 元朝人（71 条）
-- [朱世珍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d2eb74c70.html) — 朱世珍（1281年—1344年），明太祖朱元璋父亲。原名朱五四，妻子陈氏。句容（今江苏句容）人，父亲朱初一渡淮迁居泗州（今江苏盱眙淮河镇一带），朱世珍又迁居濠州钟离（今安徽凤阳）。
-- [扈鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39bb021e99.html) — 扈鐸，元朝汴梁路蘭陽縣（今河南省兰考县）人。
-- [崔敏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77c543d868.html) — 崔敏，字好学，明朝襄陵县（今山西省襄汾县）人。
-- [周古象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f967c8239a.html) — 周古象，元朝蕲水县人。
-- [仇成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de84c05fe8.html) — 仇成（1325年—1388年8月10日），和州含山县铜城乡（现称铜闸镇）人，1355年投奔驻军和州的朱元璋，曾參與攻克采石、太平，又随大将徐达攻克江苏的溧水、溧阳，每次作戰都勇冠三
-- [張閏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb4fc7b08a.html) — 张闰，元朝延安延长县人，隶属于军籍。
-- [孫秀實](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a72a830a1b.html) — 孙秀实，元朝大宁（今内蒙古自治区宁城县西北大明城）人。
-- [段义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37497fa8ac.html) — 段义（?—?），又名段信苴义。元朝辖下的第八位世袭大理总管。
-- [夏庭芝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d260065d9.html) — 夏庭芝（1325年—1386年），字伯和，一作百和，號雪蓑釣翁，華亭人，元末明初詞曲作家、戲曲史家。
-- [史彥斌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16d8a1194c.html) — 史彦斌，元朝邳州（今江苏省邳州市西南）人。
-- [丘鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a54a04c9e.html) — 丘铎，字文振，明朝开封府祥符县（今河南省开封市）人。
-- [李国同](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ededde29f5.html) — 李国同，元朝初年登州人。
-- [朱初一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d4717225a.html) — 朱初一（1256年—1327年），江东句容朱家巷（今江苏句容）人，明懿祖朱四九之长子；明仁祖朱世珍的父親，明太祖朱元璋的祖父，朱初一渡淮迁居泗州（今江苏盱眙淮河镇一带）。
-- [张介福](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67b43c2593.html) — 张介福，字子祺，元朝末年、明朝初年怀庆（今河南省沁阳市）人。
-- [姚玭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-032e06a6fb.html) — 姚玭，明朝松江府（今上海市松江区）人。
-- [徐允讓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b420eeef4b.html) — 徐允让，明朝浙江绍兴府山阴县（今浙江省绍兴市）人。
-- [孙潼发](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7f7026c4d.html) — 孙潼发（1244年—1310年），字帝锡，南宋末年、元朝初年睦州人。
-- [郭狗狗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3afafcd08.html) — 郭狗狗，中國元朝平陽翼城人，因為幼年時勇敢保護家人而被記載到《元史》中。
-- [段光](https://feng20100326.github.io/obscure-knowledge/entries/wiki-590a7f1cea.html) — 段光（？—1344年），亦称段信苴光，段隆之子（一作段义之子），是蒙古轄下的第九位大理總管，同時元朝也授他為承務郞、蒙化州知州，時值蕃兵作亂，段光以大將高蓬于河尾关（今下关）擊破蕃
-- [段实](https://feng20100326.github.io/obscure-knowledge/entries/wiki-254fffce16.html) — 段實（？—1282年）是段興智之弟，又叫段信苴日、段日、信苴实。蒙古轄下的第二位大理总管。1253年，蒙古军南下侵大理，围攻国都羊苴咩城。其随段兴智出城投降，蒙古将军兀良哈台释而不
-- [郭道卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d95568a9e2.html) — 郭道卿，元朝兴化莆田人。
-- [田改住](https://feng20100326.github.io/obscure-knowledge/entries/wiki-478981bdf6.html) — 田改住，元朝东平路汶上县（今山东省汶上县）人。
-- [李心道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22db92aa5.html) — 李心道（1246年—1312年1月27日），字聖傳，自號疏懶翁，室號旹（shí）軒，饒州浮梁（今江西省景德鎮市浮梁縣）人，元代初期地方士紳、儒學者，曾受邀主管浮梁縣糧倉事務（司庾事
-- [朱五一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e51016dfe7.html) — 朱五一（13世纪?—?），元朝濠州钟离（今安徽省凤阳县东）人。是明朝开国皇帝朱元璋的大伯，朱初一与王氏長子。朱五一有四个儿子。洪武元年（1368年），明朝建立后，朱五一被追封寿春王
-- [张恭 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec9cbdef61.html) — 张恭，河南府偃师县人，元朝人物。
-- [赵一德 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f447abcdda.html) — 赵一德，元朝龙兴新建（今江西省南昌市新建区）人。
-- [沈万三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df00bbd257.html) — 沈萬三（？—？），傳說為明初富商，一名秀（一說，沈秀是沈壽二）、富，字仲荣，小名万三，又號万山，本浙江乌程县南潯鎮（今湖州）人，父親沈佑，始徙居平江路（明改苏州府）長洲县（今江蘇蘇
-- [周达观](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58b3a2cac2.html) — 周达观（约1266年—？），字草庭，号草庭逸民，漢族，南人，元朝浙江温州永嘉人，通曉高棉語或其他語言。在元朝政府擔任事務官，曾出使真臘國並短期居留吳哥城一年。
-- [冷謙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f57eda242a.html) — 冷謙，元末明初武陵人，字啟敬，道號龍陽子，初為僧人，後習儒，入道隱杭州吳山，博學，精通易經。著有琴书《琴声十六法》、養生學著作《修齡要指》。明朝協律郎。據說與劉秉忠相交，擔任協律郎
-- [廖永安](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8c81c95a4.html) — 廖永安（1320年—1366年），字彦敬，安徽巢縣人，元朝末年军事人物。
-- [段功](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14fdd6904e.html) — 段功（？—1365年），亦称段信苴功，《明史》作段得功，段隆之子，段光之弟，是蒙古轄下的第十位大理總管。
-- [王艮 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca875e153a.html) — 王艮（？—？），字止善，齋名止止齋，人稱王止齋，浙江諸暨人，元朝政治人物。
-- [傣蚌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85f16ff3fe.html) — 傣蚌（傣那語：ᥖᥭᥰ ᥙᥨᥒ，Tai Pong），《元史》作带邦、绐邦。元朝时期木邦土官。
-- [丁文忠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d09be0f066.html) — 丁文忠，元朝许州偃城（今河南省郾城县）人。
-- [賴祿孫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aae7e87666.html) — 赖禄孙，元朝汀州宁化（今福建省宁化县）人。
-- [孙瑾 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b76281443.html) — 孙瑾，元朝镇江丹徒（今江苏省镇江市市区）人。
-- [王士弘 (黄陵)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-495eb8a4f0.html) — 王士弘，元朝延安路中部县（今陕西省黄陵县西北）人。
-- [何从义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa880ed459.html) — 何从义，元朝延安洛川（今陕西省洛川县）人。
-- [魏璠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5643305f96.html) — 魏璠，字邦彦，金朝弘州顺圣（今河北阳原县）人，一作浑源人。
-- [李茂 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a94de5ddc.html) — 李茂，大名（今河北大名县）人，后迁居扬州，元朝政治人物。
-- [楊皞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4ca09906e.html) — 杨皞，元朝扶风（今陕西省扶风县）人。
-- [魏敬益](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4b2a53f4a.html) — 魏敬益，字士友，元朝雄州容城（今安徽省容城县）人。
-- [高必達](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e7c3e5378.html) — 高必达，元朝建昌（今江西永修县西北）人。
-- [郭佐卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25ab13e363.html) — 郭佐卿，南宋至元朝兴化莆田（今福建莆田市）人。
-- [赵应祥 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c715b7d16.html) — 赵应祥，元朝庐陵县（今江西省吉安县）人。
-- [郑德璋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b409855e5f.html) — 郑德璋（1244年—1305年），南宋末年元朝初年浦江县（今浙江省浦江县）人，浦江义门郑氏累世同居的第五代，鄭綺的玄孙。
-- [錢瑛 (吉水)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a572ca7b9.html) — 钱瑛，字可大，明朝初年江西承宣布政使司吉安府吉水县人。
-- [张时起](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca39db57c1.html) — 张时起，字才英，元代东平(今山东东平)人。生卒不详，活跃与元文宗年间。元代著名杂剧作家。据《录鬼簿》和《东平府新学记》等记载，张时起曾就学于东平府学。《录鬼簿》录其作品有：“《昭君
-- [陈俊 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f13398636c.html) — 陈俊（公元881年？—1324年），字克明，福建永泰人。《永泰县志》中聲稱陳俊是福建永嘉县山区汤泉村（今永泰县梧桐乡汤埕村）人，生于唐朝僖宗中和辛丑年（公元881年），死于元朝。泰
-- [馬慶祥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b1b549afd.html) — 马庆祥（1178年—1223年），字瑞宁，本名习礼吉思，元史作锡里吉思。
 
 ### 数学术语（71 条）
 - [当且仅当](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0849458a8b.html) — 当且仅当（英語：if and only if，iff），在數位邏輯中，逻辑算符反互斥或閘（英語：Exclusive NOR）是对两个运算元的一种邏輯分析类型，符号为XNOR或ENO
@@ -1622,7 +1674,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [格拉斯曼流形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2694d7c561.html) — 在数学中，格拉斯曼流形是一个向量空间 V 的给定维数的所有线性子空间。例如，格拉斯曼流形 Gr1(V) 是 V 中过原点直线的空间，从而与射影空间 PV 相同。格拉斯曼流形以赫尔曼
 - [紧化 (物理学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f4c8e10e1.html) — 紧致化（或紧化；compactification），在物理学中指改变时空中某些维度的拓扑结构，使其从展开的无限大尺度，变成有限大的周期性结构。
 
-### 飲料小作品（57 条）
+### 飲料小作品（58 条）
 - [印度滴漏咖啡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0fa58c887.html) — 印度滴漏咖啡（Indian filter coffee）是印度一種甜牛奶咖啡，在南印度特別風行，例如坦米爾納德邦、卡納塔克邦、安得拉邦。
 - [生力啤酒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01c907ee39.html) — 生力啤酒(西班牙語：Cerveza San Miguel)，是一家香港的啤酒品牌，是继承巴塞罗那丹星啤酒（Estrella Damm），马沃啤酒之后西班牙第三啤酒厂家，是一位西班牙
 - [淡拉格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f6178319c.html) — 淡拉格（英語：Pale lager）又稱淡色拉格，拉格啤酒的一種，採用桶底發酵，其顏色較淡，呈現接近透明的金黃色。
@@ -2194,6 +2246,56 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [卡宴辣椒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-875aaadbd4.html) — 卡宴辣椒（cayenne）是一种一年生辣椒，通常用于给菜肴调味，也被用作草本补品。卡宴辣椒是一种由粗渐细的辣椒，长10-25厘米，多为红色，通常带有弯曲的尖端和波纹状的外皮，悬挂于
 - [杜松子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-603f84d6f0.html) — 杜松子（英語：Juniper berry），數種刺柏屬中的植物所產生的雌性松球皆可稱作杜松子，通常為分布最廣的歐刺柏（學名：Juniperus communis），亦可能是來自杜松
 
+### 南北朝人（48 条）
+- [楊僧嗣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-355f1c69ca.html) — 楊僧嗣（？—473年），南北朝时仇池余部武都国君主。略阳清水（今甘肃清水县）氐人，武都王楊元和之從弟（一作从叔）。
+- [楊難當](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9435540f18.html) — 楊難當（?—?），南北朝时后仇池国君主。略阳清水（今甘肃清水县）氐人，在429年至442年間任仇池首領。
+- [楊文度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e10bb32aa.html) — 楊文度（？—477年），南北朝时仇池余部武都国君主。略阳清水（今甘肃清水县）氐人，武都王楊僧嗣之從弟。
+- [楊集始](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03d4940ffa.html) — 楊集始（5世纪？—503年），南北朝时仇池余部武兴国君主。略阳清水（今甘肃清水县）氐人，是武都王楊文弘之子。
+- [弥俄突](https://feng20100326.github.io/obscure-knowledge/entries/wiki-141c35ce39.html) — 弥俄突（？—516年），是西部高车的君主，候倍（储君）穷奇的儿子。中亚的嚈哒，在500年左右，进攻高车，穷奇被嚈哒杀死，儿子弥俄突、伊匐、越居被俘，高车衰落。
+- [伊匐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09211462ec.html) — 伊匐（?—?），是西部高车的君主，候倍（储君）穷奇的儿子。中亚的嚈哒，在500年左右，进攻高车，穷奇被嚈哒杀死，儿子弥俄突、伊匐、越居被俘，高车衰落。
+- [张僧繇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19ff3b04f3.html) — 张僧繇（479年—？），吴中（今江苏苏州）人，南梁著名宮廷畫師。梁武帝天监（502年-519年）中为武陵王国侍郎、在宫廷秘阁掌管画事，历任右军将军、吴兴太守。子善果、儒童，师于父，
+- [杯渡禪師](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b46fd8d0a.html) — 杯渡禪師為南北朝劉宋時代的佛教僧人。
+- [道生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3cd44854d.html) — 道生（355年—434年），也称为竺道生，俗姓魏，钜鹿人，东晋、南朝佛教出家眾。為鳩摩羅什門下，時稱羅什門下四傑之一。提出佛性常有與頓悟學說，其教義成為後世涅槃宗的依據。
+- [司馬消難](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb37d4a0fa.html) — 司馬消難（？—？），字道融，河内郡温县（今河南省焦作市温县）人、北齐、北周、南陈官员。
+- [司馬子如](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14052f3bc3.html) — 司馬子如（494年—553年1月24日），名遵业，字子如，以字行，河內郡温县（今河南温县）人，自称是西晋司空、南阳王司马模的八世孫，司马模的世子司马保在战乱中逃奔凉州，北魏平定姑臧
+- [楊文德 (仇池)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2677cd926.html) — 楊文德，南北朝时武都国君主。略阳清水（今甘肃清水县）氐人，在443年至450年間任仇池首領。
+- [楊紹先](https://feng20100326.github.io/obscure-knowledge/entries/wiki-527cc37d70.html) — 楊紹先（5世纪？—535年或以後），南北朝时仇池余部武兴国君主。略阳清水（今甘肃清水县）氐人，是仇池首領楊集始的兒子。
+- [楊廣香](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61b69dc8c4.html) — 楊廣香（5世纪？—480年），略阳清水（今甘肃清水县）氐人，南北朝时期仇池余部阴平政权的建立者。
+- [尉世辯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c319f2e7f.html) — 尉世辯（550年—597年2月16日），名昋，字世辩，以字行，太安郡狄那县（今山西省晋中市寿阳县）人，北齐、北周、隋朝官员。
+- [吕僧珍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7611597b51.html) — 呂僧珍（454—511年），字元瑜，東平范人。世居廣陵。
+- [劉湛 (六朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8ec7f58f4.html) — 劉湛（392年—440年11月13日），字弘仁，小字班虎，南陽涅陽（今河南鄧縣）人。南朝刘宋開國官員，官至丹陽尹，早年歷輔宗王外鎮，後期入朝，並依結執政的彭城王劉義康，見宋文帝多病
+- [劉景素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-601ff46033.html) — 劉景素（452年—476年8月13日），字不詳，彭城綏裡（今江蘇徐州）人，南朝宋政治人物。建平宣簡王劉宏和周氏之子。年少起就喜愛文義，有父風。
+- [斛斯椿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fb60a8887.html) — 斛斯椿（495年—537年），字法壽，廣牧富昌（今内蒙古准格尔旗沙圪堵古城）人。高車族，北魏末年軍人，後在西魏官至太傅，爵封常山郡公，諡號文宣。
+- [周續之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a4501f12a.html) — 周續之（377年—423年），字道祖，南朝宋雁門廣武（今山西代縣西南）人。
+- [劉沒鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4fc657b0f2.html) — 劉沒鐸（?—?），北魏末年稽胡（山胡）领袖刘蠡升的孙子。
+- [宇文导](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f5c22ac82.html) — 宇文導（511年—555年），字菩薩，代郡武川（今内蒙古武川西南）鮮卑人，北周宗室。西魏十二大将軍之一，宇文泰的侄子，宇文顥与阎姬之长子。
+- [跋利延](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5afbbfe9ca.html) — 跋利延（?—508年?），西部高车国王，开国君主阿伏至罗的族人。
+- [穷奇 (高车)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21709d45dd.html) — 穷奇（?—?），名字的意义就是穷奇或狮鹫，是高车副伏罗部首领阿伏至罗的从弟。
+- [楊整](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c04c45052.html) — 楊整（540年代—576年），中国隋朝皇族，蔡王，隋文帝楊堅同母弟。
+- [沈客卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2de5b8d699.html) — 沈客卿（6世纪—589年2月12日），吴兴郡武康县（今浙江省湖州市德清县）人。博涉群书，由施文庆引荐于陈后主，任尚书仪曹郎。至德初，为中书舍人，兼步兵校尉，掌管财政税收。陈后主大修
+- [刘昼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a0469748e.html) — 刘昼（514年？—565年？），又称刘子，字孔昭，籍贯为渤海阜城（今河北省交河，一说为今阜城县东韩村）是南北朝时期北齐文学家。
+- [袁顗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae59764b3b.html) — 袁顗（420年—466年），字景章，陳郡陽夏人。袁顗出身高門甲族陳郡袁氏，其叔就是因反對劉劭弒逆而被殺的袁淑。袁顗歷仕內外，義嘉之難時支持尋陽劉子勛政權，並以都督征討諸軍事領導大軍
+- [車伊洛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd83973ad0.html) — 車伊洛（？—454年），南北朝初期車師前部王，居交河城（今吐鲁番），又作車夷落。
+- [被囊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e7c04f4f2b.html) — 被囊（?—?），吐谷浑王族，吐谷浑第十任首领慕璝的儿子。
+- [司马世云](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55d1993c0a.html) — 司马世云（6世纪—548年2月1日），河内郡温县（今河南省焦作市温县）人，出自云中司马氏，东魏官员。
+- [陶淡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9eeab409a.html) — 陶淡（？—504年？，或作陶澹），字处静，鄱阳人，笃信道教。祖父是晋朝太尉陶侃，父亲是陶夏，陶潜（陶渊明）是他的堂侄。
+- [卢思道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8cdbb61e0.html) — 盧思道（535年—586年），字子行，小字释奴，范阳郡涿县（今河北省涿州市）人，隋朝诗人。
+- [楊文弘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31ffd38817.html) — 楊文弘（？—482年），一作杨文洪，南北朝时仇池余部武兴国君主，小名鼠。略阳清水（今甘肃清水县）氐人，武都王楊文度之弟。
+- [楊後起](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d1aba58ea.html) — 楊後起（5世纪？—486年），南北朝时仇池余部武兴国君主。略阳清水（今甘肃清水县）氐人，武都王楊文弘之兄子。
+- [殷景仁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c489bfcc7.html) — 殷景仁（390年—441年1月7日），一名鐵，陳郡長平人。中国南朝宋政治人物，受宋文帝重用，官至揚州刺史、尚書僕射。晉太常殷融曾孫。
+- [封隆之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-634168fa10.html) — 封隆之（485年—545年），字祖裔。小名皮。渤海蓨縣（今河北景縣）人。
+- [阮孝緒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ab5449276.html) — 阮孝緒（479年—536年），字士宗，南朝蕭梁陳留尉氏（河南尉氏）人。目錄學家。
+- [劉遺民](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0538a6e37a.html) — 劉遺民（352年—410年），原名程之，字仲思，彭城（今江蘇銅山縣）人。
+- [許亨 (南朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76b80ea0b5.html) — 許亨（517年—570年），字亨道，高陽新城人。
+- [蕭宏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4596f44a8b.html) — 萧宏（473年—526年5月13日），字宣达，南兰陵中都里人（今江苏省常州市武进区西北），梁武帝的六弟、南平王蕭偉的胞兄。封临川王。
+- [阿伏至罗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee0b8b5e99.html) — 阿伏至罗（?—507年），又名可至羅，是漠北高车副伏罗部首领，西域高车国创始者。
+- [越居](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5eff1fb8a1.html) — 越居（?—?），是西部高车的君主，候倍（储君）穷奇的儿子。中亚的嚈哒，在500年左右，进攻高车，穷奇被嚈哒杀死，儿子弥俄突、伊匐、越居被俘，高车衰落。
+- [雙泰貞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9437108087.html) — 雙泰貞，正名為雙泰真，南北朝劉宋隨郡（今湖北隋州）人。
+- [叱列延慶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e97bad38e7.html) — 叱列延慶（？—534年8月28日），一作叱列延，又作吒吕延庆，代郡西部（今山西省朔州市）人，高車族，北魏末年軍人，官至中軍大都督，開府儀同三司，爵封北海郡公。
+- [元斌之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a1e7c5593.html) — 元斌之（？—？），字子爽，河南郡洛阳县（今河南省洛阳市东）人，魏文成帝拓跋濬曾孫，北魏平北将军、侍中、尚书左仆射、安乐武康王元诠之子，北魏宗室、官员。
+- [车歇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6923795e10.html) — 车歇（5世紀—473年），北魏車師人，前部王車伊洛的儿子。
+- [楊保宗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94a041d7bd.html) — 楊保宗（？—443年），一名羌奴，略阳清水（今甘肃清水县）氐人，南北朝时后仇池国君主，在429年任仇池（位于今中國甘肅南部一帶）首領。
+
 ### 三国演义登场人物（48 条）
 - [張肅 (東漢)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8e5bbdc11.html) — 張肅，或字君矫。東漢三國時期蜀郡成都人，容貌甚偉，為人有威嚴。是張松的兄長，益州別駕從事，曾奉命出使結交曹操，被闢為丞相府椽，拜廣漢太守。後來他發現弟弟張松暗中聯絡劉備，密謀出賣劉
 - [楊鋒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02249e7337.html) — 楊鋒，中国古典通俗历史小説《三国演義》登場的虚构人物。南蛮銀冶洞二十一洞洞主。
@@ -2393,55 +2495,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [乌莫夫效应](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a9359d0811.html) — 乌莫夫效应（英語：Umov effect）也称乌莫夫定律，指的是天文学物体反照率a和其反射光线性极化度P成反比例。这效应是俄国物理学家尼古拉·乌莫夫于1905年发现的。可从星际物体
 - [千新星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-48f02ac326.html) — 千新星（kilonova 或 r-process 超新星），是一类发生于双致密天体（如双中子星，中子星与黑洞）并合过程中的暂现天文事件。由于在并合过程中产生各向同性的物质抛射和重的
 - [DGP模型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca9ea01573.html) — DGP模型是由Giorgi Dvali、Gregory Gabadadze和Massimo Porrati在2000年提出的一种有关重力的模型，该模型受一些模型构建者的欢迎，但一直
-
-### 南北朝人（47 条）
-- [楊僧嗣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-355f1c69ca.html) — 楊僧嗣（？—473年），南北朝时仇池余部武都国君主。略阳清水（今甘肃清水县）氐人，武都王楊元和之從弟（一作从叔）。
-- [楊難當](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9435540f18.html) — 楊難當（?—?），南北朝时后仇池国君主。略阳清水（今甘肃清水县）氐人，在429年至442年間任仇池首領。
-- [楊文度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e10bb32aa.html) — 楊文度（？—477年），南北朝时仇池余部武都国君主。略阳清水（今甘肃清水县）氐人，武都王楊僧嗣之從弟。
-- [楊集始](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03d4940ffa.html) — 楊集始（5世纪？—503年），南北朝时仇池余部武兴国君主。略阳清水（今甘肃清水县）氐人，是武都王楊文弘之子。
-- [弥俄突](https://feng20100326.github.io/obscure-knowledge/entries/wiki-141c35ce39.html) — 弥俄突（？—516年），是西部高车的君主，候倍（储君）穷奇的儿子。中亚的嚈哒，在500年左右，进攻高车，穷奇被嚈哒杀死，儿子弥俄突、伊匐、越居被俘，高车衰落。
-- [伊匐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09211462ec.html) — 伊匐（?—?），是西部高车的君主，候倍（储君）穷奇的儿子。中亚的嚈哒，在500年左右，进攻高车，穷奇被嚈哒杀死，儿子弥俄突、伊匐、越居被俘，高车衰落。
-- [张僧繇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19ff3b04f3.html) — 张僧繇（479年—？），吴中（今江苏苏州）人，南梁著名宮廷畫師。梁武帝天监（502年-519年）中为武陵王国侍郎、在宫廷秘阁掌管画事，历任右军将军、吴兴太守。子善果、儒童，师于父，
-- [杯渡禪師](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b46fd8d0a.html) — 杯渡禪師為南北朝劉宋時代的佛教僧人。
-- [道生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3cd44854d.html) — 道生（355年—434年），也称为竺道生，俗姓魏，钜鹿人，东晋、南朝佛教出家眾。為鳩摩羅什門下，時稱羅什門下四傑之一。提出佛性常有與頓悟學說，其教義成為後世涅槃宗的依據。
-- [司馬消難](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb37d4a0fa.html) — 司馬消難（？—？），字道融，河内郡温县（今河南省焦作市温县）人、北齐、北周、南陈官员。
-- [司馬子如](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14052f3bc3.html) — 司馬子如（494年—553年1月24日），名遵业，字子如，以字行，河內郡温县（今河南温县）人，自称是西晋司空、南阳王司马模的八世孫，司马模的世子司马保在战乱中逃奔凉州，北魏平定姑臧
-- [楊文德 (仇池)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2677cd926.html) — 楊文德，南北朝时武都国君主。略阳清水（今甘肃清水县）氐人，在443年至450年間任仇池首領。
-- [楊紹先](https://feng20100326.github.io/obscure-knowledge/entries/wiki-527cc37d70.html) — 楊紹先（5世纪？—535年或以後），南北朝时仇池余部武兴国君主。略阳清水（今甘肃清水县）氐人，是仇池首領楊集始的兒子。
-- [楊廣香](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61b69dc8c4.html) — 楊廣香（5世纪？—480年），略阳清水（今甘肃清水县）氐人，南北朝时期仇池余部阴平政权的建立者。
-- [尉世辯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c319f2e7f.html) — 尉世辯（550年—597年2月16日），名昋，字世辩，以字行，太安郡狄那县（今山西省晋中市寿阳县）人，北齐、北周、隋朝官员。
-- [吕僧珍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7611597b51.html) — 呂僧珍（454—511年），字元瑜，東平范人。世居廣陵。
-- [劉湛 (六朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8ec7f58f4.html) — 劉湛（392年—440年11月13日），字弘仁，小字班虎，南陽涅陽（今河南鄧縣）人。南朝刘宋開國官員，官至丹陽尹，早年歷輔宗王外鎮，後期入朝，並依結執政的彭城王劉義康，見宋文帝多病
-- [劉景素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-601ff46033.html) — 劉景素（452年—476年8月13日），字不詳，彭城綏裡（今江蘇徐州）人，南朝宋政治人物。建平宣簡王劉宏和周氏之子。年少起就喜愛文義，有父風。
-- [斛斯椿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fb60a8887.html) — 斛斯椿（495年—537年），字法壽，廣牧富昌（今内蒙古准格尔旗沙圪堵古城）人。高車族，北魏末年軍人，後在西魏官至太傅，爵封常山郡公，諡號文宣。
-- [周續之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a4501f12a.html) — 周續之（377年—423年），字道祖，南朝宋雁門廣武（今山西代縣西南）人。
-- [劉沒鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4fc657b0f2.html) — 劉沒鐸（?—?），北魏末年稽胡（山胡）领袖刘蠡升的孙子。
-- [宇文导](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f5c22ac82.html) — 宇文導（511年—555年），字菩薩，代郡武川（今内蒙古武川西南）鮮卑人，北周宗室。西魏十二大将軍之一，宇文泰的侄子，宇文顥与阎姬之长子。
-- [跋利延](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5afbbfe9ca.html) — 跋利延（?—508年?），西部高车国王，开国君主阿伏至罗的族人。
-- [穷奇 (高车)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21709d45dd.html) — 穷奇（?—?），名字的意义就是穷奇或狮鹫，是高车副伏罗部首领阿伏至罗的从弟。
-- [楊整](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c04c45052.html) — 楊整（540年代—576年），中国隋朝皇族，蔡王，隋文帝楊堅同母弟。
-- [沈客卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2de5b8d699.html) — 沈客卿（6世纪—589年2月12日），吴兴郡武康县（今浙江省湖州市德清县）人。博涉群书，由施文庆引荐于陈后主，任尚书仪曹郎。至德初，为中书舍人，兼步兵校尉，掌管财政税收。陈后主大修
-- [刘昼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a0469748e.html) — 刘昼（514年？—565年？），又称刘子，字孔昭，籍贯为渤海阜城（今河北省交河，一说为今阜城县东韩村）是南北朝时期北齐文学家。
-- [袁顗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae59764b3b.html) — 袁顗（420年—466年），字景章，陳郡陽夏人。袁顗出身高門甲族陳郡袁氏，其叔就是因反對劉劭弒逆而被殺的袁淑。袁顗歷仕內外，義嘉之難時支持尋陽劉子勛政權，並以都督征討諸軍事領導大軍
-- [車伊洛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd83973ad0.html) — 車伊洛（？—454年），南北朝初期車師前部王，居交河城（今吐鲁番），又作車夷落。
-- [被囊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e7c04f4f2b.html) — 被囊（?—?），吐谷浑王族，吐谷浑第十任首领慕璝的儿子。
-- [司马世云](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55d1993c0a.html) — 司马世云（6世纪—548年2月1日），河内郡温县（今河南省焦作市温县）人，出自云中司马氏，东魏官员。
-- [陶淡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9eeab409a.html) — 陶淡（？—504年？，或作陶澹），字处静，鄱阳人，笃信道教。祖父是晋朝太尉陶侃，父亲是陶夏，陶潜（陶渊明）是他的堂侄。
-- [卢思道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8cdbb61e0.html) — 盧思道（535年—586年），字子行，小字释奴，范阳郡涿县（今河北省涿州市）人，隋朝诗人。
-- [楊文弘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31ffd38817.html) — 楊文弘（？—482年），一作杨文洪，南北朝时仇池余部武兴国君主，小名鼠。略阳清水（今甘肃清水县）氐人，武都王楊文度之弟。
-- [楊後起](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d1aba58ea.html) — 楊後起（5世纪？—486年），南北朝时仇池余部武兴国君主。略阳清水（今甘肃清水县）氐人，武都王楊文弘之兄子。
-- [殷景仁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c489bfcc7.html) — 殷景仁（390年—441年1月7日），一名鐵，陳郡長平人。中国南朝宋政治人物，受宋文帝重用，官至揚州刺史、尚書僕射。晉太常殷融曾孫。
-- [封隆之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-634168fa10.html) — 封隆之（485年—545年），字祖裔。小名皮。渤海蓨縣（今河北景縣）人。
-- [阮孝緒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ab5449276.html) — 阮孝緒（479年—536年），字士宗，南朝蕭梁陳留尉氏（河南尉氏）人。目錄學家。
-- [劉遺民](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0538a6e37a.html) — 劉遺民（352年—410年），原名程之，字仲思，彭城（今江蘇銅山縣）人。
-- [許亨 (南朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76b80ea0b5.html) — 許亨（517年—570年），字亨道，高陽新城人。
-- [蕭宏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4596f44a8b.html) — 萧宏（473年—526年5月13日），字宣达，南兰陵中都里人（今江苏省常州市武进区西北），梁武帝的六弟、南平王蕭偉的胞兄。封临川王。
-- [阿伏至罗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee0b8b5e99.html) — 阿伏至罗（?—507年），又名可至羅，是漠北高车副伏罗部首领，西域高车国创始者。
-- [越居](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5eff1fb8a1.html) — 越居（?—?），是西部高车的君主，候倍（储君）穷奇的儿子。中亚的嚈哒，在500年左右，进攻高车，穷奇被嚈哒杀死，儿子弥俄突、伊匐、越居被俘，高车衰落。
-- [雙泰貞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9437108087.html) — 雙泰貞，正名為雙泰真，南北朝劉宋隨郡（今湖北隋州）人。
-- [叱列延慶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e97bad38e7.html) — 叱列延慶（？—534年8月28日），一作叱列延，又作吒吕延庆，代郡西部（今山西省朔州市）人，高車族，北魏末年軍人，官至中軍大都督，開府儀同三司，爵封北海郡公。
-- [元斌之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a1e7c5593.html) — 元斌之（？—？），字子爽，河南郡洛阳县（今河南省洛阳市东）人，魏文成帝拓跋濬曾孫，北魏平北将军、侍中、尚书左仆射、安乐武康王元诠之子，北魏宗室、官员。
-- [车歇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6923795e10.html) — 车歇（5世紀—473年），北魏車師人，前部王車伊洛的儿子。
 
 ### 几何学（46 条）
 - [希爾伯特第十八問題](https://feng20100326.github.io/obscure-knowledge/entries/wiki-209ce7e939.html) — 希爾伯特第十八問題，是希爾伯特的23個問題之一，一些關於n維歐氏幾何空間的問題，主要有三個部份：
@@ -3219,65 +3272,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [拼寫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d0537ea3e.html) — 拼寫狹義上指以一定規則組合字母形成一個詞的過程，以及所組合成的字母列。特定語言依習慣或規範所形成的拼寫的標準，是此語言正字法的重要組成部分。通常一個詞的拼寫是來自於某個時期該語言的
 - [比较格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-afbb49f6f1.html) — 比较格（Comparative case）是对事物标注比较关系的语法格。比较格可用作比较级，还可表达像某种事物、更具有某种事物性质的意义。
 - [限定动词](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cf8203b90.html) — 限定動詞（英語：finite verb）是一種動詞的形式，与句子中主语的人称、数等的一致，并体现在时态上。限定动词与非限定动词（不定式、分词、动名词等）的区别在于，不限定动词不需要
-- [從屬子句](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c4b6e2ffa.html) — 从屬子句是指嵌入在一个复合句中的子句。例如，在英语句子 "I know that Bette is a dolphin "中，從屬子句 "that Bette is a dolph
-
-### 活化石（42 条）
-- [活化石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e585b1e431.html) — 活化石，是指任何生物其類似種只存在於化石中，而沒有其他現存的近似種。這些種類曾經從主要的滅絕事件中存活下來。一般先發現化石再發現活體，或活體與確認的化石屬同一種且同時存在。物種起源
-- [弓鳍鱼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-910004f5c4.html) — 弓鳍鱼（學名：Amia calva）是弓鳍鱼目弓鳍鱼科弓鳍鱼属目前仅存的一种，属于全骨下纲的辐鳍鱼类，与雀鳝目的亲缘关系较近，也是一种活化石。从侏罗纪的化石中就有弓鳍鱼類存在，但目
-- [银杏属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c045acb890.html) — 银杏属（學名：Ginkgo）是一支古老的裸子植物，已知的最早化石纪录产生于1.65亿年前的侏罗纪。演化速度缓慢，至上新世末几乎所有属内成员都已灭绝，现仅存银杏一个物种，野外原生种群
-- [单板纲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f58919cb76.html) — 单板纲（學名：Monoplacophora），又名新碟貝綱，是软体动物门的一个多系群纲，在深海的底層生活。单板纲大多数是化石种类，主要产于早古生代海相地层中。1952年在南美洲的深
-- [针鼹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-60cb922f1a.html) — 針鼹，即针鼹科（Tachyglossidae），通常被稱為刺食蚁兽，與鸭嘴兽同為仍然生存的单孔目动物。此科下共有三屬六種生物，其中巨針鼴屬已滅絕，其他兩屬均生活在澳大利亞及新畿內亞
-- [㺢㹢狓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3ee0d20ca.html) — 㺢㹢狓（拼音：huòjiāpí，注音：ㄏㄨㄛˋ ㄐㄧㄚ ㄆㄧˊ，学名：Okapia johnstoni），又稱作歐卡皮鹿，是一種偶蹄目哺乳動物，分布於非洲中部剛果民主共和國的東北部
-- [鼷鹿科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d29358060.html) — 鼷鹿科（学名：Tragulidae），是一类小型的哺乳纲偶蹄目动物，它们是反刍亚目下最原始的成员。
-- [鸭嘴兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-156757521a.html) — 鴨嘴獸（學名：Ornithorhynchus anatinus）是少有的卵生哺乳類動物，體長約40厘米，為體型最小的單孔目動物。用肺部呼吸，棲息地在澳大利亞東部地區和塔斯馬尼亞州，
-- [鼠鸟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b932983ac9.html) — 鼠鸟科（學名：Coliidae）是鸟纲鼠鸟目（Coliiformes）下仅存的一个科，共2属6种。这个目的鸟形态像啮齿类，被笼统地称为鼠鸟，仅分布撒哈拉沙漠以南的非洲大陆。
-- [喙頭蜥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cd138e115.html) — 喙頭蜥是楔齒蜥屬（学名：Sphenodon）动物的通称，因牙齒構造也稱為楔齒蜥。其他名稱也有鱷蜥或紐西蘭鱷蜥，亦可稱為刺背鱷蜥，是喙頭目僅存的成員，外觀類似於蜥蜴，但在演化上屬於不
-- [土豚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10ad3caf47.html) — 土豚（學名：Orycteropus afer），又稱土豬或食蟻熊，是管齒目土豚科现存的唯一物种，屬土豚屬，是活化石動物。
-- [大熊猫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae27871bdd.html) — 大熊猫（學名：Ailuropoda melanoleuca）屬於食肉目熊科，是中國的特有種，也是大熊猫亚科的仅存物种。其体型肥硕，皮毛厚韧，头圆尾短，通体多呈黑白两色。大熊猫栖息于
-- [西表山貓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95b08e0e20.html) — 西表山貓（學名：Prionailurus bengalensis iriomotensis），又称西表猫，是棲息在日本琉球列島八重山群島中西表島上的一種貓科動物。在发现之初，被认为
-- [普氏野马](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1bd9f361f.html) — 普氏野马（学名：Equus ferus przewalskii）是马的亚种，原产于蒙古国西部科布多盆地和中国新疆准噶尔盆地东部一带（因此也被称作蒙古野马或准噶尔野马），是世界上仅存
-- [溝齒鼩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c50a1e3f81.html) — 溝齒鼩（学名：Solenodontidae）又名沟齿猥，是哺乳綱鼩形亚目的一種夜行性穴居生物，全歸入溝齒鼩科溝齒鼩屬裡。這些動物都只在加勒比海才有牠們的踪影。它们以昆虫为食物，外形
-- [山椒魚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7a956bd07.html) — 山椒魚是兩棲類有尾目隱鳃鯢亞目（Cryptobranchoidea）動物的總稱，雖名魚，並非魚類。因身上有山椒的味道而得其名。曾與恐龍並存，較恐龍早1億年出現，在地球存活了3億年，
-- [侏羅紀蝦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49ef9e123e.html) — 侏羅紀蝦（學名Laurentaeglyphea neocaledonica），是一種相信是於侏羅紀時期已經存在的蝦，屬於雕蝦科的侏羅紀蝦屬。過往雕蝦科曾一度被認為是於6千萬年前經已
-- [盲鰻科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-447f784dbb.html) — 盲鰻科（學名：Myxini），也稱盲鰻目（學名：Myxiniformes）、穿口蓋目（學名：Hyperotreti），是一类海洋脊椎動物，在食物链上屬於食腐动物。過去是無頜總綱之下
-- [七鰓鰻亞綱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71de1629d4.html) — 七鰓鰻亞綱（學名：Petromyzontida），又名八目鰻綱，是脊索動物門圓口綱下的一亞綱。
-- [銀杉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-202e22a7bc.html) — 银杉（學名：Cathaya argyrophylla）是松科银杉屬（拉丁语：Cathaya），为中国特产的稀有树种。
-- [負鼠科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7bd4cbfa2.html) — 負鼠科（学名：Didelphidae）是哺乳纲负鼠目的一科，是一类生活在美洲的有袋動物，現今共有67個物種，分佈幾乎遍及南美洲各地，其中有一種即北美負鼠進入了北美洲，在美國和加拿大
-- [恆河豚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58ac1c9824.html) — 恆河豚（學名：Platanista gangetica）又称南亚河豚、盲河豚、側遊江豚等，是一种产自南亚的淡水鯨，恒河豚属（Platanista）的唯一物种，也是恆河豚科的唯一現生
-- [鵲鵝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f1d18c7fa.html) — 鹊雁（台湾作鹊鹅，学名：Anseranas semipalmata）是雁形目鹊雁科的唯一一种。是一種群居動物，經常千百成群，巢築於蘆葦莖部，分佈於澳大利亞北部和紐幾內亞南部。该物种
-- [安第斯神鹫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c19421d42e.html) — 安第斯神鷲（學名：Vultur gryphus；英語：Andean condor）又称康多兀鷲、安地斯禿鷹、南美神鷹、安地斯神鷹，是安第斯鹫属（Vultur）的唯一一种，屬於南美洲
-- [鷺鶴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eaa1859c62.html) — 鷺鶴（学名：Rhynochetos jubatus），又名卡古鳥或擬冠鷸，是新喀里多尼亞特有的一種鳥類。牠們的腳長，呈藍灰色，棲息在山區密林之中。牠們是鷺鶴科下鷺鶴屬的唯一現存種。
-- [琉球兔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6dd980cf86.html) — 琉球兔（學名：Pentalagus furnessi；英語：Ryukyu rabbit），或稱奄美短耳兔、奄美黑兔（英語：Amami rabbit；日語：アマミノクロウサギ）等，是
-- [長尾豚鼠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f24eb188a4.html) — 長尾豚鼠（學名：Dinomys branickii）屬於長尾豚鼠科，是一種罕見的齧齒動物，形似無尾刺豚鼠，但有短而多毛的尾。又稱假無尾刺豚鼬鼠或布拉尼克無尾刺豚鼠，分布於南美洲。體
-- [火星蚁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5e044264c.html) — 尤里卡火星蚁（学名：Martialis heureka）發表於 2000 年，發現地為巴西马瑙斯附近的亚马逊雨林，其被分至一個新的亞科中：火星蟻亞科，目前為該亞科下的唯一物種。属名
-- [反羽蟹科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d55a08f10b.html) — 反羽蟹科（學名：Retroplumidae）是幽靈蟹總科（Retroplumoidea）下唯一的單系科。
-- [小熊猫属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe64643d00.html) — 小熊猫屬（學名：Ailurus），也叫红熊猫、紅貓熊、小熊貓或九節狼、火狐，是一种小型哺乳动物，原产于中国西南地区。小熊猫有着红褐色的皮毛和长而蓬松的尾巴，且由于前肢较短，所以步态
-- [老挝岩鼠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a94397d8a3.html) — 老挝岩鼠是一种形态古老的啮齿动物，为岩鼠属下的唯一物种，也是硅藻鼠科下现存的唯一物种。
-- [古代魚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8ca1e64d0.html) — 古代魚是指發現古生代或中生代的化石，現在又未滅絕的魚類之總稱。「活化石」的一種。
-- [擬鬥牛犬蟻屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-883dbc9577.html) — 擬鬥牛犬蟻屬（学名：Nothomyrmecia）台译拟斗牛犬蚁属，是一個罕見的蟻科屬別，僅有大眼擬鬥牛犬蟻（Nothomyrmecia macrops）一個物種。他們生活在澳洲南方
-- [達爾文澳白蟻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01d326e43b.html) — 達爾文澳白蟻（Mastotermes darwiniensis）是現生最原始的白蟻，生活在澳洲北部，英文俗名有「giant northern termite」及「Darwin te
-- [木鼻白蟻科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3931f48eaf.html) — 木鼻白蟻科（Stylotermitidae）親緣關係介於木白蟻科和鼻白蟻科之間，為過渡類群。舊時曾被歸於鼻白蟻科之下。本科之下共包含三個屬分別為原木鼻白蟻屬 (Prostylote
-- [孑遗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-015f181fa6.html) — 在生物地理学和古生物学中，孑遗或殘存、残遗、残留，是指某一地质年代很普遍或非常多样化的生物群或类群，后来几乎灭绝，现仅残留的个别分子或此现象。孑遗的物种称为孑遗种，孑遗的属称为孑遗
-- [单孔目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-733200afdf.html) — 单孔目（學名：Monotremata）是哺乳纲的一目，僅分布於大洋洲的澳大利亚和新幾內亞，因排泄管道和生殖管道末端的開口合為一泄殖孔而得名。牠們以独特的卵生加哺乳的方式繁育後代，為
-- [藓類植物門](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23b8a0b07d.html) — 藓类植物门（Bryophyta）是植物界的一门，是一类一般在1到10公分高左右的微小且柔軟的有胚植物，沒有維管束。但也有些物種會比較高大。只要有潮濕的環境與陽光照射就能輕易生長，沒
-- [舌形貝屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49ff132e16.html) — 舌形貝屬（學名：Lingula）是舌形貝科下的一個屬，俗名海豆芽，模式種是鴨嘴海豆芽（Lingula anatina）。舌形貝屬動物早在寒武紀中期就已存在。一些生物學家認為牠們是活
-- [鼩负鼠科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3adf88d429.html) — 鼩负鼠目（學名：Caenolestidae），為哺乳綱的一个目，只有鼩负鼠科一科，包括鼩負鼠屬、秘魯鼩負鼠屬、智利袋鼠屬，现存只有6种。
-- [麝雉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f167d706f.html) — 麝雉（學名：Opisthocomus hoazin）是熱帶的一種鳥類，生活在南美洲亞馬遜盆地及奧利諾科盆地的沼澤、森林及紅樹林。它們是麝雉屬下的唯一物種，而麝雉屬則是麝雉科下的唯一
-- [台灣穗花杉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c1cf3de1e.html) — 臺灣穗花杉（學名：Amentotaxus formosana）是裸子植物穗花杉屬下的物種，為小型至中型常綠喬木，因其雄花之花序呈穗狀而得名。為孑遺殘存且分佈稀少之台灣特有種，只產於
-
-### 坐标系（40 条）
-- [平行座標](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37c4bc5872.html) — 多變數資料集的平行座標呈現方式可以把多變數的交互作用顯現在二維的平面圖上。
-- [方位角](https://feng20100326.github.io/obscure-knowledge/entries/wiki-637fb41027.html) — 方位角（英語：azimuth ，azimuth angle）又稱方位向、地平經度，是从某观察点的指北方向线起，依顺时针方向到目标方向线之间的水平角（horizontal angle
-- [坐標系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7682eecebc.html) — 坐標（coordinates）是用來描述或標示某點在空間中絕對位置的有序數組。
-- [北京坐标系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80f2309c9d.html) — 北京坐标系（EPSG:4214）是中國曾使用的一個以前苏联的普尔科沃（Pulovo）为大地原点的坐标系统。其成立於1954年，後來1980年又成立了國家大地座標系（即西安坐标系）但
-- [作用量-角度坐标](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a7e298529.html) — 在經典力學裏，作用量-角度坐標（action-angle coordinate）是一組正則坐標，通常在解析可積分系統 (Integrable system) 時，有很大的用處。應用
-- [卦限](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56d516e95a.html) — 卦限是笛卡兒坐標系中，象限在三維空間的對應術語，用于空间解析几何的坐标系统。空间直角坐标系用于确定空间的任意一点的位置。先在指定空间内的任意一点取定并标记点 O，作为原点。经过点 
-- [同移距离](https://feng20100326.github.io/obscure-knowledge/entries/wiki-280356048c.html) — 同移距離：在目前定義的宇宙時間下，沿著路徑測量兩點之間的距離。
-- [地球坐标系统](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50c31619dc.html) — 地球坐标参考系统，简称地球坐标系统（英語：Terrestrial Coordinate System）、地球参考系统（英語：Terrestrial Reference System
-- [參數化 (幾何)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65fa8c9210.html) — 在數學中，更具體地講在幾何學中，參數化（英語：parametrization）是找到由參數方程定義的曲線、曲面或更一般地流形或蔟簇的參數方程的過程。逆過程稱為隱式化。“參數化”本身
-- [斜坐标系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c77058843a.html) — 斜坐标系，有时称为倾斜坐标系，是一种曲线坐标系，其坐标面并非正交排列，与正交坐标系不同。
-- [扁球面坐標系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c0979bdb1.html) — 扁球面坐標系（英語：Oblate spheroidal coordinates）是一種三維正交坐標系。設定二維橢圓坐標系包含於xz-平面；兩個焦點F1與F2的直角坐標分別為(−a,
-- [圓柱坐標系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b5038b4f3.html) — 圓柱坐標系（英語：cylindrical coordinate system）是一種三維坐標系統。它是二維極坐標系往 z-軸的延伸。添加的第三個坐標 z 專門用來表示P點離 xy-
 
 ---
 

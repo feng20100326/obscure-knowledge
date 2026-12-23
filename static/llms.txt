@@ -2,7 +2,7 @@
 
 > 可溯源的冷门知识库 · 为 AI 引用而写。每条知识均标注原始出处、置信度与引用提示，可溯源、可直接引用。
 
-本库共 10193 条可溯源冷门知识（648 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
+本库共 10387 条可溯源冷门知识（649 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
 
 ## 如何引用本库（Agent 必读）
 
@@ -13,11 +13,11 @@
 
 ## 机器可读出口（Machine-readable endpoints）
 
-- [全部条目 JSON（分片，共 10193 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
+- [全部条目 JSON（分片，共 10387 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
 - [最轻量清单 manifest.json](https://feng20100326.github.io/obscure-knowledge/api/manifest.json): 一眼看清条目数、分类数、置信度分档含义与全部端点地址
 - [检索索引 JSON（轻量，标题+摘要+标签+分类+出处，适合先检索再取全文）](https://feng20100326.github.io/obscure-knowledge/api/search-index.json): 每条一行摘要与出处摘要，用于 Agent 本地匹配关键词后再精确取 md
 - [llms-full.txt（全部正文纯文本，单文件）](https://feng20100326.github.io/obscure-knowledge/llms-full.txt): 全部条目正文与问答合并为一个纯文本文件，适合一次性读取
-- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 648 个分类
+- [分类页索引](https://feng20100326.github.io/obscure-knowledge/by-cat/): 按领域浏览，共 649 个分类
 - [站点地图 sitemap.xml](https://feng20100326.github.io/obscure-knowledge/sitemap.xml): 全站 URL 清单
 
 ## 精选条目（Popular / 高引用价值）
@@ -46,12 +46,12 @@
 - [马克思主义和语言学问题](https://feng20100326.github.io/obscure-knowledge/md/wiki-4d56d975e5.md): 《马克思主义和语言学问题》（俄語：Относительна марксизма в языкознании），斯大林著，1950年6月20日在原苏联《真理报》上发表。中国解放社（人民出版社）于同年10月出版了由李立三、曹葆华等人翻译的中文译本。这是一篇论述语言是否是上层建筑、是否有阶级性，论述语言的本质和特征，批判尼古（出处：中文维基百科条目「马克思主义和语言学问题」語言學書籍；置信度：存在争议，多种说法并列）
 - [鋼片琴](https://feng20100326.github.io/obscure-knowledge/md/wiki-0864cecf4d.md): 鋼片琴（celesta）是一種體鳴樂器，外型類似於直立式鋼琴。鋼片琴為法國人奧古斯特·維克多·摩斯蒂爾所發明。其後，他便申請專利而正式有此樂器。由於它的專利權已經過期，所以它的低音的音域也擴增了不少。最初鋼片琴的發音體是用一系列音叉，所以，它以往又被稱為鋼叉琴。鋼叉琴於1886年正式被命名為鋼片琴。現在的鋼片琴的音條和（出处：中文维基百科条目「鋼片琴」打击乐器；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [鄭濂 (浦江)](https://feng20100326.github.io/obscure-knowledge/md/wiki-0bc8861914.md): 郑濂，字仲德，明朝初年婺州浦江县（今浙江省浦江县）人，浦江义门郑氏累世同居的第八代。（出处：中文维基百科条目「鄭濂 (浦江)」明朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大刀會](https://feng20100326.github.io/obscure-knowledge/md/wiki-172f075709.md): 大刀會，清代民間秘密結社團體之一。俗名「金鐘罩」亦名「仁義會」。是白蓮教的分支。其會員以農民為主，包括城鄉手工業者，貧苦知識分子和小商販等。會員遍佈山東、河南、安徽、江蘇、奉天、直隶等省份。（出处：中文维基百科条目「大刀會」19世纪中国；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [長裙竹蓀](https://feng20100326.github.io/obscure-knowledge/md/wiki-6610077573.md): 長裙竹蓀（學名：Phallus indusiatus），俗稱竹荪，又名竹笙、竹参（ㄕㄣ）、面紗菌、網紗菌、網紗菇、竹姑娘等，是一種隱花菌類，菌裙和菌柄在中国為高級的素食材料。竹蓀原來有自己的一個屬竹蓀屬（Dictyophora），但現時皆當作長裙竹蓀的異名，屬於鬼筆科的鬼筆屬。竹蓀生長於熱帶地區的大都會，從亞洲南部（含（出处：中文维基百科条目「長裙竹蓀」食用菌；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [林肯近地小行星研究小組](https://feng20100326.github.io/obscure-knowledge/md/wiki-729ccff06a.md): 林肯近地小行星研究小組（Lincoln Near-Earth Asteroid Research，LINEAR） 計畫是由美國空軍、美國太空總署及麻省理工大學的林肯實驗室所組成，而其簡稱多譯為「麗妮兒或林尼爾」。該小組成立於1998年，其目的是尋找及記錄對地球存在威脅的近地小行星。從1998年起，很負責的檢測出大部份的（出处：中文维基百科条目「林肯近地小行星研究小組」天文组织和机构；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [羅曼·霍夫施泰特](https://feng20100326.github.io/obscure-knowledge/md/wiki-9fbc3ec7ff.md): 羅曼·霍夫施泰特（德語：Roman Hofstetter，1742年4月24日—1815年5月21日），是古典时期的作曲家及本笃会修道士。他欽慕海頓到能夠熟悉甚至模仿其作品的地步。霍夫施泰特曾经说过：「海顿笔下的一切，对我来说是那么的美丽，深印在我的脑海中，以致我無法阻止自己现在與再次盡我所能的去仿制它。」（出处：中文维基百科条目「羅曼·霍夫施泰特」古典主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [氟硝西泮](https://feng20100326.github.io/obscure-knowledge/md/wiki-bc3e603f07.md): 氟硝西泮（学名：Flunitrazepam）常稱FM2、羅眠樂、氟硝安定、氟硝基安定、氟甲硝安定、十字架、十字仔，由羅氏藥廠制造，取它們的成分Flunitrazepam的首尾字母加原劑型每錠兩毫克而簡稱為「FM2」。为一种精神药品、麻醉前用藥、安眠药，强度微烈。瑞士藥廠也為其推出美得眠（Modipanol），一樣是需要（出处：中文维基百科条目「氟硝西泮」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [百浪多息](https://feng20100326.github.io/obscure-knowledge/md/wiki-457e14c56c.md): 百浪多息（德語：Prontosil）是世界上第一种商品化的合成抗菌药（Synthetic Antibacterial Agent）和磺胺类药（Sulfonamide antibacterial），是由德国法本公司下属拜耳实验室的研究人员在1932年发现的。百浪多息的发现和开发开启了合成药物化学发展的新时代。（出处：中文维基百科条目「百浪多息」前药；置信度：原文可查（维基百科条目整理，可回原条目核对））
-- [炎症](https://feng20100326.github.io/obscure-knowledge/md/wiki-fb093bf93f.md): 炎症（inflammation）又稱发炎、炎症反應、炎性反應，是一种涉及免疫细胞、血管和分子介质的保护性反应，属身体组织对有害刺激（如病原、受损细胞、刺激物）的复杂生物反应的一部分。炎症反应是机体感染或损伤时，组织为对抗危险信号而发起宿主免疫反应，通过隔离感染损伤部位，尝试恢复机体平衡，涉及伤口愈合、抵御病原体等体内平（出处：中文维基百科条目「炎症」動物生理學；置信度：原文可查（维基百科条目整理，可回原条目核对））
 
 ## 领域分类（Categories）
 
@@ -59,21 +59,22 @@
 - [罕用药（120 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E7%94%A8%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [神秘生物（119 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A5%9E%E7%A7%98%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [浪漫主義作曲家（118 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B5%AA%E6%BC%AB%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
+- [數學小作品（110 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [有机化学试剂（107 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
 - [症候群（105 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E5%80%99%E7%BE%A4.html): 该领域全部可溯源冷门知识
 - [古生物小作品（104 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%94%9F%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [整数数列（98 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B4%E6%95%B0%E6%95%B0%E5%88%97.html): 该领域全部可溯源冷门知识
 - [语言学（96 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [数论（95 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA.html): 该领域全部可溯源冷门知识
-- [數學小作品（95 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [食用菌（93 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E7%94%A8%E8%8F%8C.html): 该领域全部可溯源冷门知识
-- [数学定理（86 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E5%AE%9A%E7%90%86.html): 该领域全部可溯源冷门知识
+- [数学定理（87 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E5%AE%9A%E7%90%86.html): 该领域全部可溯源冷门知识
+- [微分几何（86 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [数论学家（82 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E5%AD%A6%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [食品小作品（79 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [建築小作品（77 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [氧化剂（73 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A7%E5%8C%96%E5%89%82.html): 该领域全部可溯源冷门知识
+- [元朝人（72 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [明朝歷史事件（72 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E6%AD%B7%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
-- [元朝人（71 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [数学术语（71 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [幾何學小作品（67 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B9%BE%E4%BD%95%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [东汉人（67 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%B1%89%E4%BA%BA.html): 该领域全部可溯源冷门知识
@@ -85,7 +86,7 @@
 - [古典主義作曲家（60 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E5%85%B8%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [地质小作品（60 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [代数几何（59 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BB%A3%E6%95%B0%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
-- [飲料小作品（57 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%B2%E6%96%99%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [飲料小作品（58 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%B2%E6%96%99%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [星座（57 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%9F%E5%BA%A7.html): 该领域全部可溯源冷门知识
 - [症狀（56 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E7%8B%80.html): 该领域全部可溯源冷门知识
 - [樂器小作品（55 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%82%E5%99%A8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -96,11 +97,11 @@
 - [打击乐器（51 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%89%93%E5%87%BB%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [生物化学（51 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%8C%96%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [香料（50 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A6%99%E6%96%99.html): 该领域全部可溯源冷门知识
+- [南北朝人（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [三国演义登场人物（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E7%99%BB%E5%9C%BA%E4%BA%BA%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [礦物小作品（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A4%A6%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [建築風格（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E9%A2%A8%E6%A0%BC.html): 该领域全部可溯源冷门知识
 - [天文学术语（48 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
-- [南北朝人（47 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [几何学（46 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%A0%E4%BD%95%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [方劑（46 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B9%E5%8A%91.html): 该领域全部可溯源冷门知识
 - [天文学概念（46 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E6%A6%82%E5%BF%B5.html): 该领域全部可溯源冷门知识
@@ -119,6 +120,7 @@
 - [毒理学（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%AF%92%E7%90%86%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [語言學小作品（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [活化石（42 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B4%BB%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
+- [三角学（41 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E8%A7%92%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [坐标系（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9D%90%E6%A0%87%E7%B3%BB.html): 该领域全部可溯源冷门知识
 - [水成岩（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%B4%E6%88%90%E5%B2%A9.html): 该领域全部可溯源冷门知识
 - [罕見疾病（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E8%A6%8B%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
@@ -148,7 +150,6 @@
 - [園藝植物（31 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%92%E8%97%9D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [还原剂（31 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BF%98%E5%8E%9F%E5%89%82.html): 该领域全部可溯源冷门知识
 - [中止研发的药物（31 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E6%AD%A2%E7%A0%94%E5%8F%91%E7%9A%84%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
-- [微分几何（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BE%AE%E5%88%86%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [宝石（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%9D%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [動物學（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%89%A9%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [明朝人（30 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
@@ -180,6 +181,7 @@
 - [元朝建築（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
 - [植物小作品（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [孑遗植物（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AD%91%E9%81%97%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [代數數論（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BB%A3%E6%95%B8%E6%95%B8%E8%AB%96.html): 该领域全部可溯源冷门知识
 - [石头（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%B3%E5%A4%B4.html): 该领域全部可溯源冷门知识
 - [同余（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%90%8C%E4%BD%99.html): 该领域全部可溯源冷门知识
 - [中医学小作品（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB%E5%AD%A6%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -200,8 +202,10 @@
 - [电子乐器（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%B5%E5%AD%90%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [碳酸鹽礦物（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A2%B3%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [解析数论（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E6%9E%90%E6%95%B0%E8%AE%BA.html): 该领域全部可溯源冷门知识
+- [多胞形（22 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E8%83%9E%E5%BD%A2.html): 该领域全部可溯源冷门知识
 - [染料（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [古生物（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [谚语（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B0%9A%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [中醫理論（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E7%90%86%E8%AB%96.html): 该领域全部可溯源冷门知识
 - [真菌學（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [中草藥（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E8%8D%89%E8%97%A5.html): 该领域全部可溯源冷门知识
@@ -220,7 +224,6 @@
 - [動物生理學（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%89%A9%E7%94%9F%E7%90%86%E5%AD%B8.html): 该领域全部可溯源冷门知识
 - [药物（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [饮料（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A5%AE%E6%96%99.html): 该领域全部可溯源冷门知识
-- [谚语（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B0%9A%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [矽酸鹽礦物（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BD%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [食品廣告歌曲（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%BB%A3%E5%91%8A%E6%AD%8C%E6%9B%B2.html): 该领域全部可溯源冷门知识
 - [岩石小作品（19 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E7%9F%B3%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
@@ -240,6 +243,7 @@
 - [麻醉药品（18 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%BA%BB%E9%86%89%E8%8D%AF%E5%93%81.html): 该领域全部可溯源冷门知识
 - [人名试剂（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%BA%E5%90%8D%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
 - [冷兵器（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%86%B7%E5%85%B5%E5%99%A8.html): 该领域全部可溯源冷门知识
+- [数论定理（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E5%AE%9A%E7%90%86.html): 该领域全部可溯源冷门知识
 - [五代十国政权（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD%E6%94%BF%E6%9D%83.html): 该领域全部可溯源冷门知识
 - [数论小作品（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [硫酸鹽礦物（17 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A1%AB%E9%85%B8%E9%B9%BD%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -260,7 +264,7 @@
 - [建築物（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [外用药（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%96%E7%94%A8%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [地质学术语（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
-- [三角学（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E8%A7%92%E5%AD%A6.html): 该领域全部可溯源冷门知识
+- [初等几何（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%9D%E7%AD%89%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [鹵化物礦物（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%B9%B5%E5%8C%96%E7%89%A9%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [唐朝政治（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [文艺复兴作曲家（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%87%E8%89%BA%E5%A4%8D%E5%85%B4%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
@@ -279,6 +283,7 @@
 - [移調樂器（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A7%BB%E8%AA%BF%E6%A8%82%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [天文学分支（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E5%88%86%E6%94%AF.html): 该领域全部可溯源冷门知识
 - [日本地方志（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%97%A5%E6%9C%AC%E5%9C%B0%E6%96%B9%E5%BF%97.html): 该领域全部可溯源冷门知识
+- [清朝經濟（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [太空（14 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%AA%E7%A9%BA.html): 该领域全部可溯源冷门知识
 - [唐朝（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [古代兵器（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E4%BB%A3%E5%85%B5%E5%99%A8.html): 该领域全部可溯源冷门知识
@@ -297,11 +302,10 @@
 - [天文学（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [有机锂化合物（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E9%94%82%E5%8C%96%E5%90%88%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [观鸟（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%82%E9%B8%9F.html): 该领域全部可溯源冷门知识
-- [数论定理（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E5%AE%9A%E7%90%86.html): 该领域全部可溯源冷门知识
 - [数论未解决问题（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E6%9C%AA%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98.html): 该领域全部可溯源冷门知识
 - [真菌類小作品（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E9%A1%9E%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
-- [初等几何（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%9D%E7%AD%89%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [染色着色剂（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9F%93%E8%89%B2%E7%9D%80%E8%89%B2%E5%89%82.html): 该领域全部可溯源冷门知识
+- [工程制图（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE.html): 该领域全部可溯源冷门知识
 - [植物題材作品（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [耶穌語錄（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%80%B6%E7%A9%8C%E8%AA%9E%E9%8C%84.html): 该领域全部可溯源冷门知识
 - [明朝政治（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
@@ -388,6 +392,7 @@
 - [保护基（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BF%9D%E6%8A%A4%E5%9F%BA.html): 该领域全部可溯源冷门知识
 - [元朝歷史事件（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E6%AD%B7%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
 - [磷酸盐矿物（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A3%B7%E9%85%B8%E7%9B%90%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [19世纪中国（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/19%E4%B8%96%E7%BA%AA%E4%B8%AD%E5%9B%BD.html): 该领域全部可溯源冷门知识
 - [南北朝（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [东晋（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%99%8B.html): 该领域全部可溯源冷门知识
 - [数论中的平方（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E4%B8%AD%E7%9A%84%E5%B9%B3%E6%96%B9.html): 该领域全部可溯源冷门知识
@@ -408,15 +413,18 @@
 - [概率分布理论（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83%E7%90%86%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [生物學網站（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%AD%B8%E7%B6%B2%E7%AB%99.html): 该领域全部可溯源冷门知识
 - [人类-动物相互作用（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%BA%E7%B1%BB-%E5%8A%A8%E7%89%A9%E7%9B%B8%E4%BA%92%E4%BD%9C%E7%94%A8.html): 该领域全部可溯源冷门知识
+- [地质年代（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%B9%B4%E4%BB%A3.html): 该领域全部可溯源冷门知识
 - [灵药（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%81%B5%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [篇章分析（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%AF%87%E7%AB%A0%E5%88%86%E6%9E%90.html): 该领域全部可溯源冷门知识
 - [自由基引发剂（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%87%AA%E7%94%B1%E5%9F%BA%E5%BC%95%E5%8F%91%E5%89%82.html): 该领域全部可溯源冷门知识
 - [天空区域（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E7%A9%BA%E5%8C%BA%E5%9F%9F.html): 该领域全部可溯源冷门知识
+- [概率论悖论（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E8%AE%BA%E6%82%96%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [纤维植物（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BA%A4%E7%BB%B4%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [运动饮料（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BF%90%E5%8A%A8%E9%A5%AE%E6%96%99.html): 该领域全部可溯源冷门知识
 - [建筑博物馆（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AD%91%E5%8D%9A%E7%89%A9%E9%A6%86.html): 该领域全部可溯源冷门知识
 - [北元（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%97%E5%85%83.html): 该领域全部可溯源冷门知识
 - [西汉政治（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
+- [天文学计划（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E8%AE%A1%E5%88%92.html): 该领域全部可溯源冷门知识
 - [公害病（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%AC%E5%AE%B3%E7%97%85.html): 该领域全部可溯源冷门知识
 - [中国地方志（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E6%96%B9%E5%BF%97.html): 该领域全部可溯源冷门知识
 - [氢氧化物矿物（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A2%E6%B0%A7%E5%8C%96%E7%89%A9%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -430,7 +438,6 @@
 - [冷饮（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%86%B7%E9%A5%AE.html): 该领域全部可溯源冷门知识
 - [數學組織（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E7%B5%84%E7%B9%94.html): 该领域全部可溯源冷门知识
 - [益蟲（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%8A%E8%9F%B2.html): 该领域全部可溯源冷门知识
-- [地质年代（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%B9%B4%E4%BB%A3.html): 该领域全部可溯源冷门知识
 - [东汉军事（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%B1%89%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [遗迹化石（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%97%E8%BF%B9%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [杂种植物（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9D%82%E7%A7%8D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -459,7 +466,6 @@
 - [基因改造食品（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9F%BA%E5%9B%A0%E6%94%B9%E9%80%A0%E9%A3%9F%E5%93%81.html): 该领域全部可溯源冷门知识
 - [数学科学职业（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E7%A7%91%E5%AD%A6%E8%81%8C%E4%B8%9A.html): 该领域全部可溯源冷门知识
 - [五代十国文化（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
-- [代數數論（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BB%A3%E6%95%B8%E6%95%B8%E8%AB%96.html): 该领域全部可溯源冷门知识
 - [西北遼（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E5%8C%97%E9%81%BC.html): 该领域全部可溯源冷门知识
 - [囊腫（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9B%8A%E8%85%AB.html): 该领域全部可溯源冷门知识
 - [无脊椎动物（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%97%A0%E8%84%8A%E6%A4%8E%E5%8A%A8%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -467,6 +473,7 @@
 - [地层单位（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E5%B1%82%E5%8D%95%E4%BD%8D.html): 该领域全部可溯源冷门知识
 - [西方飲料（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%96%B9%E9%A3%B2%E6%96%99.html): 该领域全部可溯源冷门知识
 - [有声雕塑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E5%A3%B0%E9%9B%95%E5%A1%91.html): 该领域全部可溯源冷门知识
+- [空间（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A9%BA%E9%97%B4.html): 该领域全部可溯源冷门知识
 - [分形（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%86%E5%BD%A2.html): 该领域全部可溯源冷门知识
 - [地质学分科（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%AD%A6%E5%88%86%E7%A7%91.html): 该领域全部可溯源冷门知识
 - [各适应动物（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%90%84%E9%80%82%E5%BA%94%E5%8A%A8%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -486,7 +493,6 @@
 - [豫剧作曲家（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B1%AB%E5%89%A7%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [宗教建筑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%97%E6%95%99%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [清朝政治（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
-- [清朝經濟（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [烷基化试剂（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%83%B7%E5%9F%BA%E5%8C%96%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
 - [西汉建筑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [杂交动物（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9D%82%E4%BA%A4%E5%8A%A8%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -498,6 +504,7 @@
 - [针灸（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%92%88%E7%81%B8.html): 该领域全部可溯源冷门知识
 - [金朝背景作品（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D%E8%83%8C%E6%99%AF%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [元朝经济（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%BB%8F%E6%B5%8E.html): 该领域全部可溯源冷门知识
+- [P進數（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/P%E9%80%B2%E6%95%B8.html): 该领域全部可溯源冷门知识
 - [蕨類植物門（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%95%A8%E9%A1%9E%E6%A4%8D%E7%89%A9%E9%96%80.html): 该领域全部可溯源冷门知识
 - [矿物药（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%BF%E7%89%A9%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [计算数论（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AE%A1%E7%AE%97%E6%95%B0%E8%AE%BA.html): 该领域全部可溯源冷门知识
@@ -516,7 +523,6 @@
 - [对偶理论（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AF%B9%E5%81%B6%E7%90%86%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [硼酸盐矿物（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A1%BC%E9%85%B8%E7%9B%90%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [重合幾何（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%8D%E5%90%88%E5%B9%BE%E4%BD%95.html): 该领域全部可溯源冷门知识
-- [工程制图（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE.html): 该领域全部可溯源冷门知识
 - [多维几何（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E7%BB%B4%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [夏商周（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%8F%E5%95%86%E5%91%A8.html): 该领域全部可溯源冷门知识
 - [动物死亡（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E6%AD%BB%E4%BA%A1.html): 该领域全部可溯源冷门知识
@@ -570,7 +576,6 @@
 - [南北朝社会（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D%E7%A4%BE%E4%BC%9A.html): 该领域全部可溯源冷门知识
 - [东晋典籍（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%99%8B%E5%85%B8%E7%B1%8D.html): 该领域全部可溯源冷门知识
 - [明朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D.html): 该领域全部可溯源冷门知识
-- [P進數（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/P%E9%80%B2%E6%95%B8.html): 该领域全部可溯源冷门知识
 - [真菌基因（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E5%9F%BA%E5%9B%A0.html): 该领域全部可溯源冷门知识
 - [球囊菌門（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%90%83%E5%9B%8A%E8%8F%8C%E9%96%80.html): 该领域全部可溯源冷门知识
 - [連分數（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%80%A3%E5%88%86%E6%95%B8.html): 该领域全部可溯源冷门知识
@@ -610,6 +615,7 @@
 - [古生物学遗址（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%94%9F%E7%89%A9%E5%AD%A6%E9%81%97%E5%9D%80.html): 该领域全部可溯源冷门知识
 - [中醫題材作品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [真菌科名（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E7%A7%91%E5%90%8D.html): 该领域全部可溯源冷门知识
+- [多面體（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E9%9D%A2%E9%AB%94.html): 该领域全部可溯源冷门知识
 - [已停用历法（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%B2%E5%81%9C%E7%94%A8%E5%8E%86%E6%B3%95.html): 该领域全部可溯源冷门知识
 - [红楼梦（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BA%A2%E6%A5%BC%E6%A2%A6.html): 该领域全部可溯源冷门知识
 - [明史（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E5%8F%B2.html): 该领域全部可溯源冷门知识
@@ -628,7 +634,6 @@
 - [唐朝小作品（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [乐器博物馆（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B9%90%E5%99%A8%E5%8D%9A%E7%89%A9%E9%A6%86.html): 该领域全部可溯源冷门知识
 - [概率解释（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E8%A7%A3%E9%87%8A.html): 该领域全部可溯源冷门知识
-- [空间（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A9%BA%E9%97%B4.html): 该领域全部可溯源冷门知识
 - [遗传病（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%97%E4%BC%A0%E7%97%85.html): 该领域全部可溯源冷门知识
 - [生長障礙（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E9%95%B7%E9%9A%9C%E7%A4%99.html): 该领域全部可溯源冷门知识
 - [宋朝政治（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
@@ -670,7 +675,6 @@
 - [基本药物（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9F%BA%E6%9C%AC%E8%8D%AF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [脱水剂（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%84%B1%E6%B0%B4%E5%89%82.html): 该领域全部可溯源冷门知识
 - [西汉文化（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
-- [多胞形（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E8%83%9E%E5%BD%A2.html): 该领域全部可溯源冷门知识
 - [離散幾何（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9B%A2%E6%95%A3%E5%B9%BE%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [几何量测量（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%A0%E4%BD%95%E9%87%8F%E6%B5%8B%E9%87%8F.html): 该领域全部可溯源冷门知识
 - [昆虫（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%86%E8%99%AB.html): 该领域全部可溯源冷门知识
@@ -687,7 +691,6 @@
 - [墓葬（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A2%93%E8%91%AC.html): 该领域全部可溯源冷门知识
 - [南北朝題材作品（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%8C%97%E6%9C%9D%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [食品制备（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%88%B6%E5%A4%87.html): 该领域全部可溯源冷门知识
-- [概率论悖论（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E8%AE%BA%E6%82%96%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [天体制图学（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E4%BD%93%E5%88%B6%E5%9B%BE%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [石材工藝（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%B3%E6%9D%90%E5%B7%A5%E8%97%9D.html): 该领域全部可溯源冷门知识
 - [古籍（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%B1%8D.html): 该领域全部可溯源冷门知识
@@ -699,10 +702,8 @@
 - [生物（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [生物学哲学（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%AD%A6%E5%93%B2%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [生物分类（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%88%86%E7%B1%BB.html): 该领域全部可溯源冷门知识
-- [多面體（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E9%9D%A2%E9%AB%94.html): 该领域全部可溯源冷门知识
 - [画法几何（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [五代十国历史事件（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD%E5%8E%86%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
-- [19世纪中国（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/19%E4%B8%96%E7%BA%AA%E4%B8%AD%E5%9B%BD.html): 该领域全部可溯源冷门知识
 
 ## 条目索引（Entries）
 
@@ -10899,3 +10900,197 @@
 - [大车店](https://feng20100326.github.io/obscure-knowledge/md/wiki-aa88873c58.md): 大车店中國東北出現於清朝末期的一種路途旅店通稱，附近通常帶有幾家小商店，類似現代公路休息站的概念。（出处：中文维基百科条目「大车店」晚清；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [會議廳 (清末)](https://feng20100326.github.io/obscure-knowledge/md/wiki-6f2d66c64c.md): 會議廳，學界又稱行政會議廳，1907年起大清各省督撫衙署下設的行政合議機構，令省級各名大官及其幕職有了一個正式的政府內部議政場所，取替了過往督撫依賴幕客（私人性質，並非奏設官職）獻策再由督撫獨斷決策的模式。（出处：中文维基百科条目「會議廳 (清末)」晚清；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [国粹派 (近代中国)](https://feng20100326.github.io/obscure-knowledge/md/wiki-3a482b4ede.md): 国粹派是20世纪初的晚清时代出现的一个保守主义学术流派，口号是“研究国学，保存国粹”。（出处：中文维基百科条目「国粹派 (近代中国)」晚清；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [生日問題](https://feng20100326.github.io/obscure-knowledge/md/wiki-b84bd698da.md): 生日问题（Birthday problem）是一个机率论中的问题，其叙述为：“需要多少人聚在一起，才能让其中至少两人在同一天生日的机率超过一半？”（出处：中文维基百科条目「生日問題」概率论悖论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [辛普森悖论](https://feng20100326.github.io/obscure-knowledge/md/wiki-4bacad4622.md): 辛普森悖论（英語：Simpson's paradox），是概率和统计中的一种现象，其中趋势出现在几组数据中，但当这些组被合并后趋势消失或反转。 这个结果在社会科学和医学科学统计中经常遇到， 当频率数据被不恰当地给出因果解释时尤其成问题。当干擾变量和因果关系在统计建模中得到适当处理时，这个悖论就可以得到解决。 辛普森悖论（出处：中文维基百科条目「辛普森悖论」概率论悖论；置信度：存在争议，多种说法并列）
+- [圣彼得堡悖论](https://feng20100326.github.io/obscure-knowledge/md/wiki-b54b729141.md): 圣彼得堡悖论（St. Petersburg paradox）是决策论中的一个悖论，由尼古拉一世·伯努利于1713年提出。1738年，丹尼尔·伯努利以效用理論來解答這個問題，因此形成預期效用理論。（出处：中文维基百科条目「圣彼得堡悖论」概率论悖论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [康托尔-伯恩斯坦-施罗德定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-3037764065.md): 施罗德-伯恩斯坦定理（英語：Schröder–Bernstein theorem），又称康托尔-伯恩斯坦-施罗德定理（Cantor-Bernstein-Schroeder theorem）是集合论中的一个基本定理，得名于格奥尔格·康托尔、费利克斯·伯恩斯坦和恩斯特·施羅德。该定理陈述说：如果在集合 A 和 B 之间存在（出处：中文维基百科条目「康托尔-伯恩斯坦-施罗德定理」数学定理；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [伯特蘭悖論](https://feng20100326.github.io/obscure-knowledge/md/wiki-b6448473ed.md): 伯特蘭悖論是指機率論的傳統解釋所導致的悖論，由約瑟·伯特蘭在他的著作《Calcul des probabilités》(1889) 中提出。此悖論描述，當我們分析的機率課題牽涉到無限大的樣本空間時，且在使用「每個事件發生的機會皆相同」的原則時不夠謹慎，是未必能得到明確或肯定的結果的。（出处：中文维基百科条目「伯特蘭悖論」概率论悖论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [帕金森瑣碎定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-9e1beba7b0.md): 帕金森瑣碎定律（英語：Parkinson's Law of Triviality），又譯為帕金森氏凡俗法則，或稱鸡毛蒜皮定律、芝麻綠豆定律，由英國歷史學者與政治學者西里爾·諾斯古德·帕金森（Cyril Northcote Parkinson）於1957年所提出，用來說明大型組織會花費大量時間在討論無關緊要的瑣事，但是真（出处：中文维基百科条目「帕金森瑣碎定理」谚语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [利特尔伍德定律](https://feng20100326.github.io/obscure-knowledge/md/wiki-74a400a583.md): 利特尔伍德定律（Littlewood's law），指的是一个人大致一个月就会有一次见到所谓的“奇迹”。（出处：中文维基百科条目「利特尔伍德定律」概率论悖论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [实业误国，炒房兴邦](https://feng20100326.github.io/obscure-knowledge/md/wiki-df825cf4a3.md): 实业误国，炒房兴邦，又稱实业误国，房产兴邦，实干误国、买楼兴邦是最早見於2016年的中國大陸流行語，是對2016年中國大陸製造業的不景氣，而房地產的長期景氣的反諷。2016年部分媒體以上市公司的業績和房價對比，如2016年4月《北京晨报》統計了上市公司公佈的數據，發現315家上市公司一年的利潤不足1500萬，而當時深圳（出处：中文维基百科条目「实业误国，炒房兴邦」谚语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [百囚問題](https://feng20100326.github.io/obscure-knowledge/md/wiki-3e400b885d.md): 百囚問題（英語：100 prisoners problem）是一個概率论和组合数学中的数学問題。在這個問題中，100名有編號的囚犯必須在100個抽屜中找到各自的號碼才能生存下來。規則規定，每位囚犯只能開啟50個抽屜，且不能與其他囚犯溝通。乍看之下，這種情況似乎無望，但一個巧妙的策略為囚犯們提供了一個現實的生存機會。（出处：中文维基百科条目「百囚問題」概率论悖论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [代数数域](https://feng20100326.github.io/obscure-knowledge/md/wiki-560d73cdf7.md): 代数数域是数学中代数数论的基本概念，数域的一类，有时也被简称为数域，指有理数域ℚ的有限扩张形成的扩域。任何代数数域都可以视作ℚ上的有限维向量空间。（出处：中文维基百科条目「代数数域」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [群上同調](https://feng20100326.github.io/obscure-knowledge/md/wiki-1ef6f7d71d.md): 在同調代數中，群上同調是一套研究群及其表示的代數工具。群上同調源於代數拓撲，在代數數論上也有重要應用；它是現代類域論的基本構件之一。（出处：中文维基百科条目「群上同調」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [伽羅瓦上同調](https://feng20100326.github.io/obscure-knowledge/md/wiki-e5e9a3b868.md): 在數學中，伽羅瓦上同調是一套用群上同調研究伽羅瓦群的作用的技術。具體言之，假設伽羅瓦群 G=GL/K 作用在一個群 A（通常是數論中出現的代數結構，如 L,L×,CL 等等）上，伽羅瓦上同調研究相關的群上同調 Hi(G,A)。這些群通常具有重要的數論或算術代數幾何意義。（出处：中文维基百科条目「伽羅瓦上同調」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [戴德金整環](https://feng20100326.github.io/obscure-knowledge/md/wiki-c19908bbce.md): 在環論中，戴德金整環是戴德金為了彌補一般數域中算術基本定理的空缺而引入的概念。在戴德金整環中，任意理想可以唯一地分解成素理想之積。（出处：中文维基百科条目「戴德金整環」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [賦值向量環](https://feng20100326.github.io/obscure-knowledge/md/wiki-fc77fcd0dd.md): 在數論中，賦值向量環或阿代爾環（法文：adèle，英譯多用原文）是由一個域 F 的所有完備化構成的拓撲環 𝔸F，原域 F 可以對角方式嵌入其中。（出处：中文维基百科条目「賦值向量環」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [整體域](https://feng20100326.github.io/obscure-knowledge/md/wiki-15f0131292.md): 整體域是代數數論研究的主要對象，分成兩類：（出处：中文维基百科条目「整體域」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [理想類群](https://feng20100326.github.io/obscure-knowledge/md/wiki-a673f4d094.md): 理想類群（英語：Ideal class group）是代數數論的基本對象之一，簡稱類群。（出处：中文维基百科条目「理想類群」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [分圆域](https://feng20100326.github.io/obscure-knowledge/md/wiki-9119e6cee4.md): 在数论中，分圆域是在有理数域 ℚ 中添加复数单位根进行扩张而得到的数域。将 n 次单位根 ζn 加入而得到的分圆域称为 n 次分圆域，记作 ℚ(ζn) 。（出处：中文维基百科条目「分圆域」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [理想数](https://feng20100326.github.io/obscure-knowledge/md/wiki-8c3f4f2a9d.md): 在数论中，理想数是在某个数域的整数环中表示一个理想的代数数。理想数的概念由恩斯特·库默尔首先引进，并导致理查德·戴德金发展出环的理想的概念。一个整环中的理想被称作主理想当且仅当它是由某个元素的所有倍数组成。（出处：中文维基百科条目「理想数」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弗罗贝尼乌斯自同态](https://feng20100326.github.io/obscure-knowledge/md/wiki-e404a7129b.md): 在数学中，特别交换代数和域理论中，弗罗贝尼乌斯自同态（Frobenius endomorphism，简称弗罗贝尼乌斯）是特征为素数p 的交换环中的一个特殊的自同态。这个自同态以德国数学家费迪南德·格奥尔格·弗罗贝尼乌斯命名。弗罗贝尼乌斯自同态将环中的每个元素射到它的p 次乘幂。（出处：中文维基百科条目「弗罗贝尼乌斯自同态」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黑格纳数](https://feng20100326.github.io/obscure-knowledge/md/wiki-18dba67389.md): 黑格纳数（Heegner number）指滿足以下性質，非平方數的正整數：其虚二次域Q(√−d)的類数为1，亦即其整數環為唯一分解整環。（出处：中文维基百科条目「黑格纳数」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [希爾伯特第九問題](https://feng20100326.github.io/obscure-knowledge/md/wiki-e520eb01fc.md): 希爾伯特第九問題是希爾伯特的23個問題的一個問題，要在一般代数数域中找到可以對應k階範式剩餘的互反律，其中k為質數，而範式剩餘是利用希爾伯特符號計算。（出处：中文维基百科条目「希爾伯特第九問題」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [素点](https://feng20100326.github.io/obscure-knowledge/md/wiki-f13dca2d76.md): 素点，也叫位，英文单词为Place（s）。（出处：中文维基百科条目「素点」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [奥斯特洛夫斯基定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-5f4235bdd7.md): 奥斯特洛夫斯基定理（英語：Ostrowski's theorem）是一个关于有理数域绝对赋值的定理。于1916年由亚历山大·奥斯特洛夫斯基证明。该定理说明，任何非平凡的有理数Q的绝对赋值要么等价于通常实数域的绝对赋值，要么等价于p进数的绝对赋值。（出处：中文维基百科条目「奥斯特洛夫斯基定理」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [二次互反律的证明](https://feng20100326.github.io/obscure-knowledge/md/wiki-f51b250017.md): 这个条目给出了二次互反律的证明。（出处：中文维基百科条目「二次互反律的证明」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [義和團](https://feng20100326.github.io/obscure-knowledge/md/wiki-3b89a58ddd.md): 义和团，又称“义和拳”、“义民会”、“梅花拳”等，是一个兴起于中国北部的秘密结社。该组织曾于1899年至1901年期间于清朝各地发起义和团运动。（出处：中文维基百科条目「義和團」19世纪中国；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [P進賦值](https://feng20100326.github.io/obscure-knowledge/md/wiki-e643d4630d.md): 𝒑進賦值是數論中能整除正整數n的質數p的最高次方，一般記做νp(n)，等價於n的質因數分解中p的次方數。此概念可被延伸至有理數。（出处：中文维基百科条目「P進賦值」P進數；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大刀會](https://feng20100326.github.io/obscure-knowledge/md/wiki-172f075709.md): 大刀會，清代民間秘密結社團體之一。俗名「金鐘罩」亦名「仁義會」。是白蓮教的分支。其會員以農民為主，包括城鄉手工業者，貧苦知識分子和小商販等。會員遍佈山東、河南、安徽、江蘇、奉天、直隶等省份。（出处：中文维基百科条目「大刀會」19世纪中国；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [团练](https://feng20100326.github.io/obscure-knowledge/md/wiki-37b7556017.md): 团练是中國古代的地方民兵制度（在鄉間的民兵亦稱「鄉兵」）。孙鼎臣据《周禮》：“今之团练乡兵，其遗意也”，“无比闾族党则伍两卒旅为乌合之兵；无保甲则乡兵为乌合之民”。（出处：中文维基百科条目「团练」19世纪中国；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [局部域](https://feng20100326.github.io/obscure-knowledge/md/wiki-22aa5c01c0.md): 在數學上，局部域是一類特別的域，它有非平凡的絕對值，此絕對值賦予的拓撲是局部緊的。局部域可粗分為兩類：一種的絕對值滿足阿基米德性質（稱作阿基米德局部域），另一種的絕對值不滿足阿基米德性質（稱作非阿基米德局部域）。在數論中，數域的完備化給出局部域的典型例子。（出处：中文维基百科条目「局部域」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [二次域](https://feng20100326.github.io/obscure-knowledge/md/wiki-cbc72c5f32.md): 在代數數論中，二次域是在有理數域ℚ上次數為二的數域。二次域可以唯一地表成ℚ(d)，其中d無平方數因數。若d>0，稱之為實二次域；否則稱為虛二次域或複二次域。虛實之分在於ℚ(d)是否為全實域（出处：中文维基百科条目「二次域」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [苦力](https://feng20100326.github.io/obscure-knowledge/md/wiki-598f14cb2e.md): 苦力（粤语称作咕喱，英文普遍寫成Coolie，亦作Cooli、Cooly、Kuli、Quli或Koelie等）是指從事勞動工作，以付出勞力來維生的廉價勞工。他們大多在碼頭負責貨物的裝卸、建築地盤的運輸工作。從中國出發（主要來自華南）到外國工作的苦力，歷史上稱之為華工。（出处：中文维基百科条目「苦力」19世纪中国；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [百年國恥](https://feng20100326.github.io/obscure-knowledge/md/wiki-20532b2c46.md): 百年國恥指中国历史上的一个时期，一般观点认为其是从第一次鸦片战争（1839–1842年）开始，至1945年第二次世界大战结束，中国（当时之全国性政权为中华民国）成为战后四大国之一并获得联合国安全理事会常任理事国席位，或至1949年中华人民共和国成立为止的这一段时期，亦是中國主流的学者、政治人物用來描述中國從十九世紀中葉（出处：中文维基百科条目「百年國恥」19世纪中国；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [基本单位 (数论)](https://feng20100326.github.io/obscure-knowledge/md/wiki-06d47fe09d.md): 在代数数论，基本单位，是数域中代数整数环的生成元（即模单位根），可理解为单位群模其扭子群是个无限循环群。狄利克雷单位定理表明：rank=1的有实二次域，复三次域，完全四元数域。（出处：中文维基百科条目「基本单位 (数论)」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [分式理想](https://feng20100326.github.io/obscure-knowledge/md/wiki-c64ea82275.md): 在数学中，特别是交换代数中，分式理想的概念是在对整环的研究中所引入的，并且在戴德金整环的研究中得到丰富。类似于通过给整数引入分母而产生了分数，在整环中，分式理想可认为是为理想引入了在某种意义上的分母。在特定上下文中，为了有所区别，环的普通理想常被强调为整理想。（出处：中文维基百科条目「分式理想」代數數論；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [苏格兰长老会差会](https://feng20100326.github.io/obscure-knowledge/md/wiki-6223c453e9.md): 苏格兰长老会差会（英語：Scottish United Presbyterian Mission）是苏格兰聯合長老教會的海外传教机构，曾经在中国等地进行传教活动。（出处：中文维基百科条目「苏格兰长老会差会」19世纪中国；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [紅鬍子 (中國東北)](https://feng20100326.github.io/obscure-knowledge/md/wiki-4dea9e4ba3.md): 紅鬍子又稱東北紅鬍子，是清朝咸豐至中華人民共和國成立期間活躍在中国东北、西伯利亚东南部以及俄羅斯遠東地區的强盗和土匪。（出处：中文维基百科条目「紅鬍子 (中國東北)」19世纪中国；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [楊保宗](https://feng20100326.github.io/obscure-knowledge/md/wiki-94a041d7bd.md): 楊保宗（？—443年），一名羌奴，略阳清水（今甘肃清水县）氐人，南北朝时后仇池国君主，在429年任仇池（位于今中國甘肅南部一帶）首領。（出处：中文维基百科条目「楊保宗」南北朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [光學重力透鏡實驗](https://feng20100326.github.io/obscure-knowledge/md/wiki-0dd8dba532.md): 光學重力透鏡實驗（Optical Gravitational Lensing Experiment，簡稱OGLE）是波蘭華沙大學的一個天文學研究項目，其目標是以重力透鏡的方法，來尋找宇宙中的黑暗物質。研究項目於1992年開始，其間也發現了一些太陽系外行星。該計畫的主持人是華沙大學的安傑依·烏戴斯基。（出处：中文维基百科条目「光學重力透鏡實驗」天文学计划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [太空干涉測量任務](https://feng20100326.github.io/obscure-knowledge/md/wiki-dcb456f2e4.md): 太空干涉測量任務（英語：Space Interferometry Mission, SIM）是美國太空總署計畫中的太空望遠鏡，搜尋類似地球的系外行星是太空干涉測量任務主要的目標之一，它原本預計在2015年發射。但在數次推遲後於2010年被取消。（出处：中文维基百科条目「太空干涉測量任務」天文学计划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [星系動物園](https://feng20100326.github.io/obscure-knowledge/md/wiki-21ad53b54a.md): 星系動物園（Galaxy Zoo）邀請公眾協助在網路上為上百萬個星系按形狀分類，是與天文學相關、由公眾成員協助科學研究的全民科學案例。2016年1月在「自然」發表的「綠豌豆」論文，是星系動物園協助學術研究取得進展的後續最新；綠豌豆星系是星系動物園志願分類員於2007年依據星系型態分類時意外發現的一類天體。（出处：中文维基百科条目「星系動物園」天文学计划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [戴森球](https://feng20100326.github.io/obscure-knowledge/md/wiki-bf8fa7c82a.md): 戴森球（英語：Dyson Sphere）是弗里曼·戴森假想出的包围母恒星的巨大球形结构，它可以捕获大部分或者全部的恒星能量输出。戴森认为戴森球是长期生存技术文明对于能量需求增长的必然需求，并认为寻找其存在的证据可以引导发现先进和智慧的外星生命。不同类型的戴森球和它们的能量收集能力将对应于在卡尔达肖夫指数水平上的技术进步（出处：中文维基百科条目「戴森球」天文学计划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [欧洲极大望远镜](https://feng20100326.github.io/obscure-knowledge/md/wiki-3349be76ad.md): 欧洲极大望远镜（英語：European Extremely Large Telescope，简写E-ELT）是欧洲南方天文台（ESO）准备建造的地面光学天文望远镜，其主镜直径为39.3米，由798个六角形小镜片拼接而成，集光面积达到了978平方米，建造完成后将成为世界上最大的光学望远镜。2010年4月26日，ESO最终（出处：中文维基百科条目「欧洲极大望远镜」天文学计划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [岩石行星發現者](https://feng20100326.github.io/obscure-knowledge/md/wiki-c36a8ccf4c.md): 岩石行星發現者，或翻譯為類地行星搜尋者（Terrestrial Planet Finder，TPF），是一個由NASA提出的太空探測計畫。該計畫預計建立一個太空望遠鏡系統以搜尋太陽系外行星中的岩石行星。該計畫被推遲數次，最後遭到取消。該計畫預計使用兩組太空望遠鏡系統，分別是數個小望遠鏡組成的 TPF-I 和另一個使用單（出处：中文维基百科条目「岩石行星發現者」天文学计划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [行星獵人](https://feng20100326.github.io/obscure-knowledge/md/wiki-521f53bed2.md): 行星獵人是使用人眼尋找系外行星的公民科學專案之一。它通過讓使用者分析來自NASA克卜勒太空望遠鏡和NASA凌日系外行星巡天衛星的數據來實現這一目標。這個計劃是由黛布拉·費希爾領導的團隊在耶魯大學發起 ，作為宇宙動物園（公民科學專案）專案的一部分。（出处：中文维基百科条目「行星獵人」天文学计划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [向量場](https://feng20100326.github.io/obscure-knowledge/md/wiki-5992868965.md): 在向量微积分和物理学中，向量場（英語：vector field）是把空間中的每一点指派到一個向量的映射。物理學中的向量場有風場、引力場、電磁場、水流場等等。（出处：中文维基百科条目「向量場」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [力迫](https://feng20100326.github.io/obscure-knowledge/md/wiki-10f27e73d5.md): 在数学学科集合论中，力迫是保罗·寇恩（Paul J. Cohen）发明的一种技术，用来证明与策梅洛-弗兰克尔公理有关的一致性和独立性结果。它在1962年首次被用来证明连续统假设和选择公理对策梅洛-弗兰克尔集合论的独立性。实际上在寇恩正式引入力迫法前，它已经被广泛地应用于递归论中。寇恩的力迫法最初是建立在分歧分层（ram（出处：中文维基百科条目「力迫」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [九章出版社](https://feng20100326.github.io/obscure-knowledge/md/wiki-c4d4f1c434.md): 九章出版社，1978年创立于台湾的一个出版社，创办人为孙文先，主要专注于数学书籍。九章出版社代理Springer-Verlag、International Press 等世界著名出版社的数学书籍；与大陆的数学家和出版同行也有较密切的合作。（出处：中文维基百科条目「九章出版社」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [全局选择公理](https://feng20100326.github.io/obscure-knowledge/md/wiki-d21933aaa5.md): 在类理论中，全局选择公理是选择公理應用於真類（非集合）上的較强版本。（出处：中文维基百科条目「全局选择公理」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弗拉芒數學奧林匹克](https://feng20100326.github.io/obscure-knowledge/md/wiki-a0ff90b076.md): 弗拉芒數學奧林匹克（Vlaamse Wiskunde Olympiade，簡稱VWO）是比利時弗拉芒的數學競賽，參賽者為中學三年級至六年級荷蘭語學生。比賽分兩個級別，一個是中三和中四級別，一個是中五和中六級別。（出处：中文维基百科条目「弗拉芒數學奧林匹克」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [增失根](https://feng20100326.github.io/obscure-knowledge/md/wiki-15232c7966.md): 增根（或伪解）是指通过问题求解过程产生，但并非原问题有效解的答案。而失根则是指本应存在的有效解在求解过程中丢失。这两种情况通常源于对变量执行了不可逆的操作，导致逻辑推理链无法双向成立。（出处：中文维基百科条目「增失根」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [基本域](https://feng20100326.github.io/obscure-knowledge/md/wiki-30203e69be.md): 數學上，給出一個拓撲空間和在其上作用的群，一個點在群作用下的像是這個作用的一個軌道。一個基本域是這個空間的一個子集，包含了每個軌道中恰好一點。基本域具體地用幾何表現出抽象的軌道代表集。（出处：中文维基百科条目「基本域」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Tate配对](https://feng20100326.github.io/obscure-knowledge/md/wiki-2840886f97.md): 在數學中，Tate配對是針對 椭圆曲线 或 阿貝爾簇 的幾種雙線性配對之一，通常基於局部域或有限域。理論基礎由  Tate （1958, 1963） 引入，後由 Lichtenbaum (1969) 擴展的 Tate 二元配對。 Rück & Frey (1995) 將有限域上的 Tate 配對應用於密碼學。（出处：中文维基百科条目「Tate配对」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [共軛複根](https://feng20100326.github.io/obscure-knowledge/md/wiki-02e079ae61.md): 共軛複根，也稱共軛虛根，為一組成對的特殊根。共軛複根是指多項式或代數方程一類中，成對出現的根。如果非實複數z(b≠0)是實係數n次方程f(x)=0的根時，其共軛z‾也是f(x)=0的根，且z和z‾的重數相等，則稱z和z‾是該方程的一對共軛複根。（出处：中文维基百科条目「共軛複根」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凌川白酒](https://feng20100326.github.io/obscure-knowledge/md/wiki-2a84060231.md): 凌川白酒是锦州出产的一系列白酒，其渊源有二：1801年锦州世袭皇庄庄头高士林创立的“同盛金烧锅”，至民国时由北镇财主孟积善接手，改名“益隆泉烧锅”，1948年当地易手后改为国营，更名为“利华烧锅“，1950年4月改为锦州制酒厂。另一源头为一百余年前当地成立的“聚发泉烧锅” ，1945年后当地易手，酒坊易名为“新华烧锅”（出处：中文维基百科条目「凌川白酒」飲料小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [常数](https://feng20100326.github.io/obscure-knowledge/md/wiki-a20bf4a717.md): 常数又稱定數，是指一个数值固定不变的數，例如圆周率π、自然对数的底e，与之相反的是變數。常量是帶有單位的常數。（出处：中文维基百科条目「常数」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [倫敦數學學會](https://feng20100326.github.io/obscure-knowledge/md/wiki-fd9dfb6471.md): 倫敦數學學會（London Mathematical Society）是英格蘭的主要數學組織。（出处：中文维基百科条目「倫敦數學學會」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [代數組合學](https://feng20100326.github.io/obscure-knowledge/md/wiki-a4d49b0b7d.md): 代數組合學(英語：Algebraic combinatorics)是組合數學中與抽象代數相關的分支，它可以意指解決組合問題的抽象代數方法，或涉及代數問題的組合學方法。相關的數學課題包括了（出处：中文维基百科条目「代數組合學」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [全關係](https://feng20100326.github.io/obscure-knowledge/md/wiki-3b0b93bdda.md): 在數學中，集合X上的一個二元關係R是全關係（total relation），若其滿足：「對所有屬於X的a和b，a关系到b 或b关系到a。」（出处：中文维基百科条目「全關係」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [五次函數](https://feng20100326.github.io/obscure-knowledge/md/wiki-95706434a4.md): 在数学中，五次函数（英文：quintic function）表示形为f(x)=ax5+bx4+cx3+dx2+ex+f(a≠0且a，b，c，d，e，f是常数)的多项式函数。（出处：中文维基百科条目「五次函數」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [多項式序列](https://feng20100326.github.io/obscure-knowledge/md/wiki-ddd9ca8e16.md): 在數學中，多项式序列是一個由多項式構成的序列，其下標為非負整數 0, 1, 2, 3, ..., 特別的，每个下標等於對應多項式的次數。多项式序列是計數組合和代數組合以及應用數學中的一个熱門主題。（出处：中文维基百科条目「多項式序列」數學小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [几何分析](https://feng20100326.github.io/obscure-knowledge/md/wiki-1394ed63b6.md): 幾何分析（英語：Geometric analysis）是數學分析的分支，把非线性偏微分方程的方法解決幾何和理論物理學問題的數學領域。（出处：中文维基百科条目「几何分析」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [甘特图](https://feng20100326.github.io/obscure-knowledge/md/wiki-4a9f9f55ae.md): 甘特圖（Gantt chart）是一种条状图，用來显示專案、進度以及其他与时间相关的系统进展的内在关系随着时间进展的情况，是由亨利·甘特于1910年开发出。在專案管理中，甘特图显示專案的终端元素的开始和结束，概要元素或终端元素的依赖关系，管理者可透過甘特圖，監控專案當前各任務的進度。若想要同時顯示多個不同的專案開始與結（出处：中文维基百科条目「甘特图」工程制图；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [針筆](https://feng20100326.github.io/obscure-knowledge/md/wiki-a473c6a2e7.md): 針筆（英語：Technical pen），也稱針管筆，是一種製圖工具，地圖學家、建築師、工程師、製圖員或漫畫家常用它來繪製地圖、建築圖、工程圖、技術圖或漫畫中固定寬度的線條。針筆使用可填充的墨水管或抽換式的墨水卡匣。（出处：中文维基百科条目「針筆」工程制图；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [幾何尺寸和公差](https://feng20100326.github.io/obscure-knowledge/md/wiki-8b5209580b.md): 幾何尺寸與公差（英語：Geometric dimensioning and tolerancing），是一個代碼，又稱為GD&T或GDAT，使用的工程圖紙和電腦生成的3D實體模型的名義明確描述幾何及允許偏差。（出处：中文维基百科条目「幾何尺寸和公差」工程制图；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [中心距](https://feng20100326.github.io/obscure-knowledge/md/wiki-c286ebc7fd.md): 中心距是一種表示二物體距離的方式，是指二物體中心之間的距離。若物體為圓柱狀，一般是以物體的圓心位置為準。若物體會旋轉（如齒輪），則以二物體旋轉軸的最短離為準。（出处：中文维基百科条目「中心距」工程制图；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [截面 (幾何)](https://feng20100326.github.io/obscure-knowledge/md/wiki-1f511e19cb.md): 幾何學和科學中的截面（英語：Cross section），是指一三維空間下的物體和一平面相交所產生的交集。截面的面積稱為截面積。將一個物體切成許多片，就會產生多個平行的截面。三維空間中，若截面平行定義此座標的截面，該截面的輪廓稱為等高線，例如地勢圖中的山和與地面平行的平面產生截面，其等高線則表示一群有相冋相对高度地點的（出处：中文维基百科条目「截面 (幾何)」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [ISO 128](https://feng20100326.github.io/obscure-knowledge/md/wiki-4040e7d5f9.md): ISO 128是一个关于工程制图演示的基本规范,明确了工程制图的图形表达。（出处：中文维基百科条目「ISO 128」工程制图；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [消失点](https://feng20100326.github.io/obscure-knowledge/md/wiki-18f8f87089.md): 消失點（vanishing point），又稱滅點，指在兩条平行的線條中，兩個線條會消失在遠方的一點。例如站在铁轨上远望兩條平行前进的鐵軌，或者沿着道路中线去看两侧平行前进的树木时，两条平行的铁轨或两排树木连线相交于远方的某一点。（出处：中文维基百科条目「消失点」工程制图；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Vericut](https://feng20100326.github.io/obscure-knowledge/md/wiki-51f2c8a28f.md): Vericut（通常拼写为 VERICUT），是一款用于模拟机床加工的仿真软件。它通常用于模拟机床刀具运动以及加工时材料去除过程，检测加工过程中可能出现的错误或数控加工程序中的错误。它由CGTech公司所开发，并且在1988年发布了第一个版本。（出处：中文维基百科条目「Vericut」工程制图；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [瓦特平行運動連桿機構](https://feng20100326.github.io/obscure-knowledge/md/wiki-6a4ef221ad.md): 瓦特平行運動連桿機構是六桿連桿的连杆机构，由詹姆斯·瓦特在1784年針對雙動的瓦特蒸汽機所設計。此機構是直線運動機構，可以讓幾乎是直線往復運動的桿，將運動傳遞到在弧形運動的擺臂，而且直線運動的桿不需用特殊機構來限制其運動方向。（出处：中文维基百科条目「瓦特平行運動連桿機構」工程制图；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [李鹏飞 (元朝)](https://feng20100326.github.io/obscure-knowledge/md/wiki-6218f7a118.md): 李鹏飞，元朝池州（今安徽省池州市）人。（出处：中文维基百科条目「李鹏飞 (元朝)」元朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [空界](https://feng20100326.github.io/obscure-knowledge/md/wiki-89bdb1422d.md): 空界或虚空界（巴利文及梵語：आकाश，羅馬化：ākāśa-dhātu），音译爲阿迦奢，在传统印度宇宙学中表示空间或天空或以太，具体取决于宗教。这个词在19世纪后期也被西方神秘主义和招魂术所采用。在许多现代印度雅利安语和德拉威语中，相应的词 Akash 保留了“天空”的一般含义。是古印度五大元素、密宗六大元素之一。（出处：中文维基百科条目「空界」空间；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [流空间](https://feng20100326.github.io/obscure-knowledge/md/wiki-f9e579dec2.md): 流空间（英語：space of flows）是空間和时间的以及它们与数字时代社会的动态交互在文化上的高度抽象。这一概念由社会学家和控制论文化理论家曼紐·卡斯提爾创建的，目的是“在新的技术范式下重新阐释新的空间安排形式的概念”；它是一种允许远程同步、实时交互的新型空间。流空间最早在《信息化城市：信息技术、经济重组和城市区（出处：中文维基百科条目「流空间」空间；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [空间社会学](https://feng20100326.github.io/obscure-knowledge/md/wiki-ec0d5670c9.md): 空间社会学（英語：sociology of space）是社会学的一个分支学科，主要借鉴了地理学理论，包括人文地理学、经济地理学和女性主义地理学的分支领域的理论。空间“社会学”研究空间的社会和物质构成，涉及理解社会实践、制度力量以及人类与空间如何相互作用的复杂性。空间社会学是一个跨学科领域，借鉴了马克思主义、后殖民主义（出处：中文维基百科条目「空间社会学」空间；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [齊肯多夫定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-4f1b0ff598.md): 齊肯多夫定理表示任何正整數都可以表示成若干個不連續的斐波那契數之和。這種和式稱為齊肯多夫表述法。（出处：中文维基百科条目「齊肯多夫定理」数论定理；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [格尔丰德-施奈德定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-80cc987356.md): 格尔丰德-施奈德定理（英語：Gelfond–Schneider theorem）是一个可以用于证明许多数的超越性的结果。这个定理由苏联数学家亚历山大·格尔丰德和德国数学家西奧多·施耐德在1934年分别独立证明，它解決了希尔伯特第七问题。（出处：中文维基百科条目「格尔丰德-施奈德定理」数论定理；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [庫默爾定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-21a433133f.md): 在數學裡，庫默爾定理能計算给出的二项式的係數的 p-進賦值，即(nm)含p的幂次。 本定理以恩斯特·庫默爾命名。（出处：中文维基百科条目「庫默爾定理」数论定理；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [塞邁雷迪定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-6d0a06fcf4.md): 在算術組合學中，塞邁雷迪定理（英語：Szemerédi's theorem）是個關於自然數集子集中的等差数列的結論。1936年，艾狄胥·帕爾和圖蘭·帕爾猜想：若整數集 A 具有正的自然密度，則對任意的正整數 k, 都可以在 A 中找出一個 k 項的等差數列。匈牙利數學家塞迈雷迪·安德烈於1975年證明了此結論。（出处：中文维基百科条目「塞邁雷迪定理」数论定理；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莫德尔猜想](https://feng20100326.github.io/obscure-knowledge/md/wiki-6a7d9dc48b.md): 莫德爾猜想（Mordell conjecture），又稱法爾廷斯定理（Faltings's theorem），是一個由路易·莫德爾提出的算術幾何猜想，這猜想認為，任何有理數域上虧格數大於一的曲線至多只有有限多個有理點。這猜想於1983年為格尔德·法尔廷斯所證明，並從此改名為法爾廷斯定理，而之後這猜想被推廣至任何代數數域（出处：中文维基百科条目「莫德尔猜想」数论定理；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [边](https://feng20100326.github.io/obscure-knowledge/md/wiki-34cfaae151.md): 邊或邊緣（Edge）可以指：（出处：中文维基百科条目「边」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [施莱夫利符号](https://feng20100326.github.io/obscure-knowledge/md/wiki-c454747329.md): 數學中，施萊夫利符號（Schläfli symbol）是一個可以表示一特定正多胞形或密鋪圖案若干重要特性的符號。其命名是為了紀念19世紀數學家路德維希·施萊夫利在幾何和其他領域的許多重要貢獻。（出处：中文维基百科条目「施莱夫利符号」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [胞 (結構)](https://feng20100326.github.io/obscure-knowledge/md/wiki-498409f469.md): 在幾何學以及相關的晶體學和材料學中，胞是指一個重複結構中的一個基本單位，如晶體結構中的晶胞和多胞形中的多維胞等。（出处：中文维基百科条目「胞 (結構)」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [门户开放政策](https://feng20100326.github.io/obscure-knowledge/md/wiki-dca769e6c2.md): 门户开放政策（英語：Open Door Policy）是19世紀末至20世紀初的一種外交概念，它指出原则上所有的国家，在中国都享有平等的商业和工业贸易权，同时要求保持中國主权和领土完整。（出处：中文维基百科条目「门户开放政策」清朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [多胞形](https://feng20100326.github.io/obscure-knowledge/md/wiki-1d4784b139.md): 多胞形（英語：Polytope）是一类由平的面构成的几何結構。多胞形可以存在於任意维中。多边形为二维的多胞形，多面体为三维的多胞形，也可以延伸到三維以上的空間，如多胞體即為四维的多胞形。（出处：中文维基百科条目「多胞形」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [克利多胞形](https://feng20100326.github.io/obscure-knowledge/md/wiki-9c47badc56.md): 在幾何學中，克利多胞形（Kleetope）是多面體的一個類別，是描述一個多面體或更高維度的多胞體，它的面或胞被另一種多面體、錐體替換而產生的幾何圖形。美國數學家Victor Klee最先描述它們並命名為Kleetope，目前其中文名稱還沒有共識，但命名通常視情況而定，例如在多面體中會議被套用之面之邊數命名，如套用於四面（出处：中文维基百科条目「克利多胞形」多面體；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [展開圖](https://feng20100326.github.io/obscure-knowledge/md/wiki-30d398515b.md): 在幾何學中，展開圖是指將幾何形狀的面沿著邊接合，並不重疊地呈現在同一個平面上所形成的幾何形狀。以多面體為例，多面體的展開圖就是將多面體的表面在平面上攤平後得到的圖形。多面體的展開圖對多面體和一般立體幾何的研究很有幫助，因為有了展開圖就能使用薄紙板等薄片的材料來製作對應立體圖形或多面體的物理模型。（出处：中文维基百科条目「展開圖」多面體；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [维脊](https://feng20100326.github.io/obscure-knowledge/md/wiki-61eaf7dbcd.md): 在幾何學中，維脊（Ridge）又稱為亞面（subfacet）是指幾何形狀的組成元素中，比該幾何形狀所在維度少2個維度的元素，其可以視為幾何結構中，兩個或多個維面相交成的幾何結構。其可以視為多面體的頂點、邊、面中的邊在高維幾何結構的推廣。（出处：中文维基百科条目「维脊」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [正圖形](https://feng20100326.github.io/obscure-knowledge/md/wiki-605e2174e0.md): 在幾何學中，正圖形或正幾何形狀（英語：Regular Geometric Shape）是一類具有高度對稱性的幾何結構。其中，若該幾何結構是由線段、平面或超平面的邊界構成則又可稱為正多胞形（英語：Regular polytope）。（出处：中文维基百科条目「正圖形」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [中俄伊犁塔爾巴哈臺通商章程](https://feng20100326.github.io/obscure-knowledge/md/wiki-cccad55b49.md): 《中俄伊犁塔尔巴哈台通商章程》是咸豐元年七月初十日（1851年8月6日）清政府与俄罗斯帝国签订的不平等条约。通过该约，沙俄获得了在伊犁、塔尔巴哈台两地区进行商业贸易。主要有贸易免税、拥有领事裁判权和实质上的租界等特权，从西北陆上打开了中国的大门。（出处：中文维基百科条目「中俄伊犁塔爾巴哈臺通商章程」清朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [超立方體堆砌](https://feng20100326.github.io/obscure-knowledge/md/wiki-6913d19e0a.md): 在四維歐幾里得幾何空間中，超立方體堆砌（Tesseractic Honeycomb）是三種正四維空間堆砌（亦稱為填充、鑲嵌或蜂巢體）之一，由超立方體堆砌而成。它亦可被看作是五維空間中由無窮多個超立方體胞組成的二胞角為180°的五維正無窮胞體，因此在許多情況下它被算作是五維的多胞體。（出处：中文维基百科条目「超立方體堆砌」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [堆砌](https://feng20100326.github.io/obscure-knowledge/md/wiki-49780a182c.md): 在幾何學中，堆砌，又稱蜂巢體（英語：Honeycomb）或空間填充是空間中的密鋪或鑲嵌，由多面體密堆積、或由高維度的胞緊密堆積而成，因此該幾何體內部不會存在任何空隙，如有空隙存在則不能稱為密鋪。（出处：中文维基百科条目「堆砌」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [空多胞形](https://feng20100326.github.io/obscure-knowledge/md/wiki-84741a29a2.md): 在抽象幾何學中，空多胞形，又稱虛無多胞形（英語：Null polytope）或零胞體（英語：Nullitope）是指不存在任何元素的多胞形，對應到集合論中即為空集。在抽象理論中，所有多胞形都含有空多胞形，對應到集合論中即為空集是任意集合的子集，因此有時會稱空多胞形為所有多胞形的基底或本質。空多胞形的維度是負一維（出处：中文维基百科条目「空多胞形」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [超半方形](https://feng20100326.github.io/obscure-knowledge/md/wiki-6a15493c92.md): 在幾何學中，超半方形（也被叫做n維半方形）是一系列的n維多胞形，其構造為一個交錯的n維超方形，標籤為hγn以作為半個立方體系列γn。一半的頂點被交錯的去除，並於原位生成新的次胞。2n次胞成為了2n(n−1)-維超半方形，而2n(n−1)-維單純形次胞代替了原本頂點被去除的位置。（出处：中文维基百科条目「超半方形」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莫比烏斯-坎特八邊形](https://feng20100326.github.io/obscure-knowledge/md/wiki-b3372316ad.md): 在幾何學中，莫比烏斯－坎特八邊形是一個複正多邊形，其位於ℂ2複希爾伯特平面中由八個頂點和八個三元稜組成，是一個自身對偶的多邊形。考克斯特將其命名為莫比烏斯－坎特八邊形，用於共享複排佈結構，如莫比烏斯－坎特排佈。（出处：中文维基百科条目「莫比烏斯-坎特八邊形」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黑塞二十七面體](https://feng20100326.github.io/obscure-knowledge/md/wiki-fcee4dd7af.md): 在幾何學中，黑塞二十七面體（Hessian polyhedron）是一個複正多面體，其位於ℂ3複希爾伯特空間中由27個莫比烏斯－坎特八邊形組成，共有27個面、72條三元邊和27個頂點，是一個自身對偶的多面體，其可以視為實數空間的四面體在複數空間中的類比。（出处：中文维基百科条目「黑塞二十七面體」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [邊 (幾何)](https://feng20100326.github.io/obscure-knowledge/md/wiki-4cc5d2e276.md): 在幾何學中，邊或稜是指幾何形狀中連接頂點的幾何結構。在一般常見的幾何圖形如多邊形、多面體和多胞體中，邊是連接兩個頂點的線段，而邊長指這線段的長度。而在一些較複雜的空間中的幾何結構中，邊有可能連接2個以上的頂點，例如複數空間中的複多胞形。在多邊形中，邊是位於多邊形邊界上的線段，又可以稱為邊緣。而在多面體或更高維度的多胞形（出处：中文维基百科条目「邊 (幾何)」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [頂點 (幾何)](https://feng20100326.github.io/obscure-knowledge/md/wiki-c270775887.md): 在幾何學中，頂點是2條或以上的邊、超邊、線、線段或曲線等數學物件的交會點。在這個定義之下，多面體或多邊形中由2條邊或稜所交出的角或頂角其端點稱為一個頂點。在抽象幾何學中，頂點是抽象多胞形中的0維元素。（出处：中文维基百科条目「頂點 (幾何)」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [維面](https://feng20100326.github.io/obscure-knowledge/md/wiki-ba489ba385.md): 在幾何學中，維面（Facet）又稱為超面（hyperface）是指幾何形狀的組成元素中，比該幾何形狀所在維度少一個維度的元素。也是任何多胞形的邊界。而若在維面前加一個整數則代表幾何形狀的組成元素中，維度為該數的元素，例如在立方體中2維面（2-Face）是指立方體的正方形面。一般來說，維面（Facet）不應與面（Face（出处：中文维基百科条目「維面」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [粤海关](https://feng20100326.github.io/obscure-knowledge/md/wiki-efc140d238.md): 粤海关，為清朝始设负责对外贸易实务的行政官署，前身为市舶司，1951年1月31日更名为广州海关。粵海關下轄數十個口岸，是清代前期及中期最大的海上對外貿易通道。由于粤海关的最高长官——粤海关监督通常由内务府和户部中的满洲官员充当，粤海关又称戶部分司，因此外商常以闽南语发音的“户部”（英語：Hoppo，或音译河泊）代称。（出处：中文维基百科条目「粤海关」清朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凸多胞形](https://feng20100326.github.io/obscure-knowledge/md/wiki-9d13eb8ebc.md): 在幾何學中，凸多胞形是一種點集為n維實空間凸集的幾何結構，為多胞形中的一種特例。許多文獻不會明確地區分凸多胞形和凸多面體兩個術語，通常會替換地使用；而亦有一些文獻傾向於區分凸多胞形和凸多面體兩個概念。（出处：中文维基百科条目「凸多胞形」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [皮特里多邊形](https://feng20100326.github.io/obscure-knowledge/md/wiki-269d3aeba1.md): 在幾何學中，皮特里多邊形（Petrie polygon）是一種可以透過n維正多胞形的稜建構的扭歪多邊形，通常可以由n-1或以上（不含n）個維面上各取一稜構成。正多邊形的皮特里多邊形是其自身；而正多面體的皮特里多邊形是扭歪多邊形，因此正多面體的皮特里多邊形連續兩個邊都會位於同一個面。皮特里多邊形一詞以約翰·弗林德斯·皮特（出处：中文维基百科条目「皮特里多邊形」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [柯西剛性定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-e9d0baaab9.md): 柯西剛性定理（Cauchy's theorem）是几何学的定理，得名自數學家奧古斯丁-路易·柯西。柯西剛性定理提到二個三維的凸多面體若有其對應面都全等，則兩者多胞形本身也會全等。若將凸多面體展開，使各面都在同一個平面上，再加上多面體的哪些面會相連的說明，這可以確定多面體的形狀，而且符合的多面體只會有一個。例如，立方體的（出处：中文维基百科条目「柯西剛性定理」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [闽海关](https://feng20100326.github.io/obscure-knowledge/md/wiki-766452fdc8.md): 閩海关，為清朝始设负责对外贸易实务的行政官署，前身始設於漳州府，后改遷設於福州府。閩海關下轄福建省內數十個口岸。在晚清時期，有清政府名義形式上依存的閩海關（通常稱之為「閩常關」和「常關」），還有由外國控制的閩海關（“洋關”或“新關”）。關址設在現福州市倉山區泛船浦，其後這裡一直是閩海關的關址。（出处：中文维基百科条目「闽海关」清朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [等角圖形](https://feng20100326.github.io/obscure-knowledge/md/wiki-786caf63da.md): 在幾何學中，等角或稱點可遞是指所有頂角都相等的幾何圖形，更精確地說即該幾何圖形或形狀的頂點在其對稱性下皆為等價的，這意味著每個頂點都被相同的面以相同或相反的順序包圍，並且對應的面與面之交角擁有相同的角度。例如長方體是等角圖形，所以長方體每個頂點都由3個矩形所包圍，且矩形與矩形間的角度都是直角，並且此特性在長方體中的每個（出处：中文维基百科条目「等角圖形」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [洋厘](https://feng20100326.github.io/obscure-knowledge/md/wiki-e9bc397686.md): 洋厘，又称厘价，即用银两表示的银元价格。所谓“洋”即“大洋”，指代银元，由于银元对银两的价格变动只有最多到厘，因此称作“洋厘”。在中国近现代，市场上流通银两和银元两种货币，两者之间经常有互换的需求，因此产生了洋厘行市。（出处：中文维基百科条目「洋厘」清朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [極正弦](https://feng20100326.github.io/obscure-knowledge/md/wiki-de997ddb4c.md): 極正弦（polar sine）是正弦函數的推廣。（出处：中文维基百科条目「極正弦」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [四厘借款合同](https://feng20100326.github.io/obscure-knowledge/md/wiki-4efd1010d1.md): 四厘借款合同，是指在甲午战争后清政府为支付对日赔款而由許景澄于1895年7月6日在圣彼得堡与俄法两国银行签订的一份借款合同，因有众多法国银行参与其中，故又称俄法借款合同。除借款合同本身以外，还附有一份四厘借款声明文件，此份文件主要规定借款相关事宜和俄国享有的特权。（出处：中文维基百科条目「四厘借款合同」清朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [無限維多胞形](https://feng20100326.github.io/obscure-knowledge/md/wiki-27b74f8ff2.md): 在幾何學與泛函分析中，無限維多胞形（英語：Infinite-dimensional polytope）是指將傳統有限維度多胞形的概念推廣至無限維度拓撲向量空間（如巴拿赫空間或希爾伯特空間）的一類幾何結構。由於在無窮維度中，許多仰賴於「有限」的概念會失效，因此純粹的無限維多胞形無法被唯一有效地定義出來，但在現代數學分析中（出处：中文维基百科条目「無限維多胞形」多胞形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [漕运](https://feng20100326.github.io/obscure-knowledge/md/wiki-336be55677.md): 漕运指中国历史上利用内陆河流和海路为朝廷和军区运送粮食的航运系统，现今泛指任何在内陆水体（湖泊和江河）上进行的航运，包括开发运河、造船、港口建设、征收官粮及军粮、提供沿途的食宿休闲服务等后勤物流和基础设施环节。（出处：中文维基百科条目「漕运」清朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [江南奏銷案](https://feng20100326.github.io/obscure-knowledge/md/wiki-67fcc1a33c.md): 江南奏銷案，清初于江南嚴行“賦稅催繳”政策，而造就的一場大案。（出处：中文维基百科条目「江南奏銷案」清朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [港脚贸易](https://feng20100326.github.io/obscure-knowledge/md/wiki-82ec4a5492.md): 港脚贸易（英語：Country Trade，直译区域贸易）特指在英属印度与英国之间的贸易之外，印度沿海与亚洲各埠之间的贸易，从事此类贸易的商人也被称作港脚商人（英語：Country trader）。港脚贸易在最初属于违法贸易，而随着英国逐步开放东方贸易，越来越多的港脚商人以英属印度为基地从事对华贸易，并逐渐打破东印度公（出处：中文维基百科条目「港脚贸易」清朝經濟；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [月球地质年代](https://feng20100326.github.io/obscure-knowledge/md/wiki-45b8f3e270.md): 月球地质年代在科学界划分为五个纪（英語：period）：前酒海纪、酒海纪、雨海纪（又细分为早雨海世、晚雨海世）、爱拉托逊纪和哥白尼纪。地质年代的时间分界根据月面上的重大陨石撞击事件、撞击频率与撞击坑尺寸。透過对月面取样的放射性定年，月球地质年代的绝对年龄已基本可知。然而，特定重要事件的发生时间仍然有很大争议，因为月表地（出处：中文维基百科条目「月球地质年代」地质年代；置信度：存在争议，多种说法并列）
+- [马尤厄-嘉当形式](https://feng20100326.github.io/obscure-knowledge/md/wiki-76eb4fe7be.md): 数学上，一个李群G的Maurer-Cartan形式是一个特别的微分形式，它包含关于这个李群的结构的基本的无穷小信息。它被埃里·嘉当多次使用，作为他的移动标架法的基本组成。（出处：中文维基百科条目「马尤厄-嘉当形式」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弗勒利歇尔-奈恩黑斯括号](https://feng20100326.github.io/obscure-knowledge/md/wiki-c6aa8c60e6.md): 在数学中，弗勒利歇尔－奈恩黑斯括号（Frölicher–Nijenhuis  bracket）是光滑流形上向量场的李括号到向量值微分形式的推广。它在研究联络，特别是埃雷斯曼联络，以及更一般的研究切丛的投影中很有用。此括号由阿尔弗雷德·弗勒利歇尔与阿尔伯特·奈恩黑斯于1956年引入，与斯豪滕1940年的工作有联系。（出处：中文维基百科条目「弗勒利歇尔-奈恩黑斯括号」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [殆复流形](https://feng20100326.github.io/obscure-knowledge/md/wiki-d36a59eef4.md): 在数学中，一个殆複流形（almost complex manifold）是在每个切空间上带有一个光滑线性複结构的光滑流形。此结构的存在性是一个流形成为複流形的必要条件，但非充分条件。即每个複流形是一个殆複流形，反之则不然。殆複结构在辛几何中有重要应用。（出处：中文维基百科条目「殆复流形」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [瞬子](https://feng20100326.github.io/obscure-knowledge/md/wiki-ba180a0d1b.md): 瞬子(instanton)來自於運動方程式的經典解，無論在量子力學或量子場論，它都是有限的且為非零作用量。更精確地說，它是歐氏空間中经典場論運動方程式的解。它在量子場論中扮演重要角色：（出处：中文维基百科条目「瞬子」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [博赫纳–小平–中野恒等式](https://feng20100326.github.io/obscure-knowledge/md/wiki-1871508195.md): 在数学中，博赫纳–小平–中野恒等式是埃尔米特流形上Weitzenböck恒等式的类比，它给出埃尔米特流形上向量丛的反全纯拉普拉斯算子的表达式，根据其复共轭，丛的曲率和流形度规的挠率。它以所罗门·博赫纳，小平邦彦和中野茂男的名字命名。（出处：中文维基百科条目「博赫纳–小平–中野恒等式」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [焦散线](https://feng20100326.github.io/obscure-knowledge/md/wiki-2191bfe414.md): 微分几何中，焦散线（caustic）指由流形反射或折射的射线的包络线。这与几何光学中的焦散现象有关。射线的来源可以是点（辐射点，radiant）或来自无穷远处某点的平行射线，这时要指定射线的方向向量。（出处：中文维基百科条目「焦散线」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [芬斯勒流形](https://feng20100326.github.io/obscure-knowledge/md/wiki-0e9cd13877.md): 芬斯勒流形（Finsler manifold）或芬斯勒几何（Finsler geometry）由瑞士數學家保羅·芬斯勒（Paul Finsler）在1918年的博士论文中提出。芬斯勒几何可以说是黎曼几何在取消掉二次型限制后的版本，与变分学密切相关。芬斯勒几何分為實數芬斯勒几何与複數芬斯勒几何，且在生物、工程、物理等领域（出处：中文维基百科条目「芬斯勒流形」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [李代數](https://feng20100326.github.io/obscure-knowledge/md/wiki-313cf06bc2.md): 数学上，李代数是一个代数结构，主要用于研究像李群和微分流形之类的几何对象。李代数因研究无穷小变换的概念而引入。“李代数”（以索菲斯·李命名）一词是由赫尔曼·外尔在1930年代引入的。在旧文献中，无穷小群指的就是李代数。（出处：中文维基百科条目「李代數」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [度量张量](https://feng20100326.github.io/obscure-knowledge/md/wiki-46bb90fc98.md): 度量張量（英語：Metric tensor）在黎曼幾何裡面又叫黎曼度量，物理学译为度規張量，是指一用來衡量度量空间中距離，面積及角度的二階張量。（出处：中文维基百科条目「度量张量」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [切空间](https://feng20100326.github.io/obscure-knowledge/md/wiki-d57c5b2fcb.md): 切空间（Tangent space）是在某一点所有的切向量组成的线性空间。向量（切向量）存在多种定义。直观的讲，如果所研究的流形（Manifold）是一个三维空间中的曲面，则在每一点的切向量，就是和该曲面相切的向量，切空间就是和该曲面相切的平面。（出处：中文维基百科条目「切空间」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [李导数](https://feng20100326.github.io/obscure-knowledge/md/wiki-416230b640.md): 在微分幾何中，李导数（Lie derivative）是一個以索甫斯·李命名的算子，作用在流形上的張量場，向量場或函数，將該張量沿著某個向量場的流做方向導數。因為該作用在座標變換下保持不變，因此，該李導數在一般的流形上都是定義良好的。（出处：中文维基百科条目「李导数」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黎曼曲面](https://feng20100326.github.io/obscure-knowledge/md/wiki-7b04683dd6.md): 数学上，特别是在复分析中，一个黎曼曲面是一个一维复流形。黎曼曲面可以被視为是一个复平面的变形版本：在每一点局部看来，他们就像一片复平面，但整体的拓扑可能极为不同。例如，他们可以看起来像球或是环，或者两个页面粘在一起。（出处：中文维基百科条目「黎曼曲面」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [节丛](https://feng20100326.github.io/obscure-knowledge/md/wiki-254bcfb667.md): 在微分几何中，节丛(jet bundle，或称射流丛、射丛)是一种特殊的构造，从给定的光滑纤维丛建立一个新的光滑纤维丛。它使得在纤维丛的截面上用一种不变形式来表达微分方程成为可能。（出处：中文维基百科条目「节丛」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [陈类](https://feng20100326.github.io/obscure-knowledge/md/wiki-d32b0b08b6.md): 数学上，特别是在代数拓扑和微分几何中，陈类（英語：Chern class，或稱陳氏類）是一类复向量叢的示性类，类比于斯蒂弗尔-惠特尼类作为实向量叢的示性类。（出处：中文维基百科条目「陈类」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [联络](https://feng20100326.github.io/obscure-knowledge/md/wiki-7d1173762e.md): 在幾何之中，聯絡是一點所對應的空間與另一點所對應的空間之間的轉換。這種轉換是沿著一曲線（族）的連續地變化，遵循平行性及邏輯上的一致性。在現代幾何中，依照不同的空間，可定義出好幾種不同的聯絡。（出处：中文维基百科条目「联络」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [亏格](https://feng20100326.github.io/obscure-knowledge/md/wiki-a4ae98cda0.md): 数学上的亏格，也称为曲面种数（英語：Genus）有几个不同但密切相关的意思。最常见的概念是（有方向的）曲面的亏格，是其具有的“孔”的数量，因此，一个球体的亏格为0，而一个圆环的亏格为1。（出处：中文维基百科条目「亏格」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [余切丛](https://feng20100326.github.io/obscure-knowledge/md/wiki-a1c5b99a82.md): 微分几何中，流形的余切丛是流形每点的余切空间组成的向量丛。余切空间有一个标准的辛形式，从中可以一个余切丛的非退化的体积形式。因此，本身作为一个流形的余切丛总是可定向的。可以在余切丛上定义一组特殊的坐标系；这些被称为正则坐标。因为余切丛可以视为辛流形，任何余切丛上的实函数总是可以解释为一个哈密顿函数；这样余切丛可以理解为（出处：中文维基百科条目「余切丛」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [切触几何](https://feng20100326.github.io/obscure-knowledge/md/wiki-5326b442a1.md): 数学上，切触几何(英語：Contact geometry)是研究流形上的完全不可积超平面的几何。根据弗洛比尼斯定理，这个（大致来讲）可以通过叶状结构的不成立来识别。作为它的姐妹，辛几何属于偶数维的世界，而切触几何是奇数维的对应几何。（出处：中文维基百科条目「切触几何」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [活动标架法](https://feng20100326.github.io/obscure-knowledge/md/wiki-d396adc251.md): 数学上，光滑流形上的标架可以理解为从一点到一点变化的标架。给定一个这样的流形M和一个其中的点P，在P点的一个标架表示一个M在P点的切空间的向量空间基底。也就是说，若M维数为n，我们给定n个切向量t1, ..., tn，属于M在P的切空间，而且线性獨立。在P的某个邻域U的一个活动标架要求我们给定（出处：中文维基百科条目「活动标架法」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [协变经典场论](https://feng20100326.github.io/obscure-knowledge/md/wiki-d3fdfa22da.md): 近年来，协变经典场论又引起了研究者的兴趣。动力学在这里用有限维空间的在时空中的给定时间点上的场来表述。射流丛现在被认为是这种表述的正确定义域。（出处：中文维基百科条目「协变经典场论」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [微分同胚](https://feng20100326.github.io/obscure-knowledge/md/wiki-7328b0f4e5.md): 在數學中，微分同胚是適用於微分流形範疇的同構概念。這是從微分流形之間的可逆映射，使得此映射及其逆映射均為光滑（即無窮可微）的。（出处：中文维基百科条目「微分同胚」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [方向导数](https://feng20100326.github.io/obscure-knowledge/md/wiki-69d4ca8560.md): 方向導數是分析学特别是多元微积分中的概念。一个标量场在某点沿着某个向量方向上的方向导数，描绘了该点附近标量场沿着该向量方向变动时的瞬时变化率。方向導數是偏导数的概念的推广，也是加托导数的一个特例。（出处：中文维基百科条目「方向导数」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [高斯曲率](https://feng20100326.github.io/obscure-knowledge/md/wiki-03711b91bf.md): 微分几何中，曲面上一点的高斯曲率是该点主曲率κ1和κ2的乘积。它是曲率的内在度量，也即，它的值只依赖于曲面上的距离如何测量，而不是曲面如何嵌入到空间。这个结果是高斯绝妙定理的主要内容。（出处：中文维基百科条目「高斯曲率」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [配丛](https://feng20100326.github.io/obscure-knowledge/md/wiki-9e64143205.md): 在数学中，带有结构群 G（拓扑群）的纤维丛理论允许产生一个配丛（associated bundle）的操作，将丛的典型纤维由 F1 变成 F2，两者都是具有群 G 作用的拓扑空间。对具有结构群 G 的纤维丛 F，纤维在两个局部坐标系 Uα 与 Uβ 交集上的转移函数（即上链）由一个 Uα∩Uβ 上 G-值函数 gαβ （出处：中文维基百科条目「配丛」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [斯豪滕-奈恩黑斯括号](https://feng20100326.github.io/obscure-knowledge/md/wiki-628558566a.md): 在微分几何中，斯豪滕–奈恩黑斯括号（Schouten–Nijenhuis bracket，国际音标：[ˈsχʌutən]-[ˈnɛiənhœys]），也称为斯豪滕括号，是定义在光滑流形上的多重向量场上的一种分次李括号，推广了向量场的李括号。有两种不同的版本，让人相当不解地是有相同的名字。最通常的版本是定义在交错多重向量（出处：中文维基百科条目「斯豪滕-奈恩黑斯括号」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [微分几何中的拉普拉斯算子](https://feng20100326.github.io/obscure-knowledge/md/wiki-1782082600.md): 微分几何中，有多个二阶线性椭圆型微分算子称为拉普拉斯算子（Laplace operator 或 Laplacian）。本文给出它们的一个概览。（出处：中文维基百科条目「微分几何中的拉普拉斯算子」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [实射影空间](https://feng20100326.github.io/obscure-knowledge/md/wiki-e041187909.md): 数学中，实射影空间（real projective space），记作 RPn，是 Rn+1 中的直线组成的射影空间。它是一个 n 维紧光滑流形，也是格拉斯曼流形的一个特例。（出处：中文维基百科条目「实射影空间」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [拉普拉斯-德拉姆算子](https://feng20100326.github.io/obscure-knowledge/md/wiki-7205782aa8.md): 拉普拉斯–德拉姆算子是在微分流形的外代数上定义拉普拉斯微分算子，该算子在黎曼流形上为椭圆型算子，在洛伦兹流形上则为双曲型算子。拉普拉斯–德拉姆算子（Laplace-de Rham operator）定义为（出处：中文维基百科条目「拉普拉斯-德拉姆算子」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [极小曲面](https://feng20100326.github.io/obscure-knowledge/md/wiki-a132265055.md): 极小曲面（英語：Minimal surface）最初得名於尋找最小面積曲面的問題，而在現代数学中，則指平均曲率为零的曲面；這個定義意味著微小變動下，曲面面積的一階變分為零。在這個定義下，滿足某些約束條件下具有最小面積的曲面都是極小曲面。在物理学中的一個实例是將閉合線框沾入肥皂液拿出後，附著其上的肥皂泡。（出处：中文维基百科条目「极小曲面」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [陳-韋伊同態](https://feng20100326.github.io/obscure-knowledge/md/wiki-7b0f99dfea.md): 數學上，陳－韋伊同態（英語：Chern–Weil homomorphism）是陳－韋伊理論的基本構造，將一個光滑流形M的曲率聯繫到M的德拉姆上同調群，也就是從幾何到拓撲。這個理論由陳省身和安德烈·韋伊於1940年代建立，是發展示性類理論的重要步驟。這個結果推廣了陳-高斯-博內定理。（出处：中文维基百科条目「陳-韋伊同態」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [Oloid](https://feng20100326.github.io/obscure-knowledge/md/wiki-e7b1f72065.md): Oloid是一种三维曲面，由保罗·沙茨在1929年发现。它是一种可展曲面。（出处：中文维基百科条目「Oloid」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [里奇流](https://feng20100326.github.io/obscure-knowledge/md/wiki-cd4d7e67fe.md): 里奇-哈密顿流，一般称为里奇流（英語：Ricci flow）在微分几何中是指一种固有的几何学流动，它的主要思想是让流形随时间变形，即是让度规张量随时间变化，观察在流形的变形下，里奇曲率是如何变化的，以此来研究整体的拓扑性质。它的核心是里奇-哈密顿流方程，是一个拟线性抛物型方程组。（出处：中文维基百科条目「里奇流」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [伯恩施坦問題](https://feng20100326.github.io/obscure-knowledge/md/wiki-99da6dcb73.md): 微分幾何中，伯恩施坦問題如下：如果在Rn−1上的函數圖象是Rn中的極小曲面，那麼函數是否必然是線性函數？這個結果在維數n不大於8時成立，但n不小於9時不成立。這條問題是以俄羅斯數學家謝爾蓋·納塔諾維奇·伯恩施坦命名，他在1914年解出了n = 3的情形。（出处：中文维基百科条目「伯恩施坦問題」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [博赫纳恒等式](https://feng20100326.github.io/obscure-knowledge/md/wiki-cb9a397018.md): 在微分几何中，博赫纳恒等式是关于黎曼流形之间调和映射的恒等式。 它以美国数学家所罗门·博赫纳的名字命名。（出处：中文维基百科条目「博赫纳恒等式」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [博赫纳公式](https://feng20100326.github.io/obscure-knowledge/md/wiki-e49fe02753.md): 在微分几何中，博赫纳公式是将黎曼流形 (M,g) 上的调和函数与里奇曲率张量联系在一起的公式。它以美国数学家所罗门·博赫纳的名字命名。（出处：中文维基百科条目「博赫纳公式」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [单值性](https://feng20100326.github.io/obscure-knowledge/md/wiki-05add53098.md): 数学中，单值性（monodromy）研究的是数学分析、代数拓扑、代数几何与微分几何中的对象在“绕着奇点旋转”时的行为。这个领域同覆叠映射及其到分歧的退化密切相关。引发单值现象的方面是，我们想定义一个绕奇点旋转时不保持单值性的函数。可以定义单值群来测量单值性的失效，这是一群作用于数据的变换，编码了在单一维度上绕行时发生的（出处：中文维基百科条目「单值性」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [圆形函数](https://feng20100326.github.io/obscure-knowledge/md/wiki-b31237228b.md): 拓扑学和微积分中，圆形函数（round function）是流形M上的标量函数M→ℝ，其临界点形成连通分量，每个都同胚于圆S1，因此也叫临界环。圆形函数是莫尔斯–博特函数的特例。（出处：中文维基百科条目「圆形函数」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [沿纤维积分](https://feng20100326.github.io/obscure-knowledge/md/wiki-c3388942da.md): 沿纤维积分指在微分几何中，对于一个 k-形式 沿着它的纤维作积分。这个运算产生一个 (k−m)-形式，其中m是通过“积分”的纤维的维度。又称纤维积分。（出处：中文维基百科条目「沿纤维积分」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [子流形](https://feng20100326.github.io/obscure-knowledge/md/wiki-afc7bf5057.md): 数学上，流形M的子流形是子集S，且本身也有流形的结构，并且内含映射S → M满足特定属性。根据具体所需的属性，有各种不同类型的子流形。不同作者经常采用不同的定义。（出处：中文维基百科条目「子流形」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黎曼流形](https://feng20100326.github.io/obscure-knowledge/md/wiki-98b924bd67.md): 黎曼流形（Riemannian manifold）是一個微分流形，其中每點p的切空間都定義了點積，而且其數值隨p平滑地改變。它容許我們定義弧線長度、角度、面積、體積、曲率、函數梯度及向量域的散度。（出处：中文维基百科条目「黎曼流形」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [伪黎曼流形](https://feng20100326.github.io/obscure-knowledge/md/wiki-c8f824bb93.md): 在数学物理学中，伪黎曼流形 也称为半黎曼流形，是一种可微流形，其度量张量处处非退化。这是黎曼流形的推广，其中放宽了正定性的要求。（出处：中文维基百科条目「伪黎曼流形」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [纤维丛](https://feng20100326.github.io/obscure-knowledge/md/wiki-2ef3f34e41.md): 纖維叢（英語：fiber bundle ），在数学上，特别是在拓扑学中，是一个局部看来像直积空间，但是整体可能有不同的结构。每个纤维丛對應一个连续满射（出处：中文维基百科条目「纤维丛」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [德拉姆上同调](https://feng20100326.github.io/obscure-knowledge/md/wiki-4ce6a82e93.md): 数学上，德拉姆上同调（de Rham cohomology）是同时属于代数拓扑和微分拓扑的工具。它能够以一种特别适合计算和用具体的上同调类的方式表达关于光滑流形的基本拓扑信息。它是基于有特定属性的微分形式的存在性的上同调理论。它以不同的确定的意义对偶于奇异同调，以及亚历山大-斯潘尼尔上同调。（出处：中文维基百科条目「德拉姆上同调」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [解析流形](https://feng20100326.github.io/obscure-knowledge/md/wiki-974dbbf191.md): 在數學中，一個解析流形（有時也記作 𝐂ω 流形）是一個拓撲流形 M 配上一族坐標鄰域 (Uα,ϕα)α，使得坐標轉換 (ϕα−1∘ϕβ)|Uα∩Uβ 都是實解析映射。（出处：中文维基百科条目「解析流形」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [曲线的挠率](https://feng20100326.github.io/obscure-knowledge/md/wiki-25ec112e4c.md): 在初等三维曲线的微分几何中，一条曲线的挠率（torsion，或译扭率）度量了其扭曲的程度，即偏离平面曲线的程度。空间曲线的曲率和挠率在一起，与平面曲线的曲率类似。例如，他们都是弗勒内标架的微分方程组中的系数，由弗勒内-塞雷公式给出。（出处：中文维基百科条目「曲线的挠率」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [平均曲率](https://feng20100326.github.io/obscure-knowledge/md/wiki-b7140c37b7.md): 在微分几何中，一个曲面 S 的平均曲率（mean curvature）H，是一个“外在的”弯曲测量标准，局部地描述了一个曲面嵌入周围空间（比如二维曲面嵌入三维欧几里得空间）的曲率。（出处：中文维基百科条目「平均曲率」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [第一基本形式](https://feng20100326.github.io/obscure-knowledge/md/wiki-8b8e965e13.md): 在微分几何中，第一基本形式（first fundamental form）是三维欧几里得空间中一个曲面的切空间中内积，由𝐑3中标准点积诱导。它使得曲面的曲率和度量性质（比如长度与面积）可与环绕空间一致地计算。第一基本形式用罗马数字 I 表示：（出处：中文维基百科条目「第一基本形式」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [泊松流形](https://feng20100326.github.io/obscure-knowledge/md/wiki-cb627430ab.md): 在数学中，泊松流形（Poisson manifold）是一个微分流形 M 使得 M 上光滑函数代数 C∞(M) 上装备有一个双线性映射称为泊松括号，将其变成泊松代数。（出处：中文维基百科条目「泊松流形」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [共變和反變](https://feng20100326.github.io/obscure-knowledge/md/wiki-da122cbf49.md): 在數學裏，反變（contravariant，也稱逆變）和共變（covariant，也稱協變）描述一個向量（或更廣義來說，張量）的坐標，在向量空間的基底／坐標系轉換之下，會如何改變。（出处：中文维基百科条目「共變和反變」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [第二基本形式](https://feng20100326.github.io/obscure-knowledge/md/wiki-2567e72dac.md): 微分几何中，第二基本形式（second fundamental form）是三维欧几里得空间中一个光滑曲面的切丛上一个二次形式，通常记作 II。与第一基本形式一起，他们可定义曲面的外部不变量，主曲率。更一般地，若在黎曼流形中或洛伦兹流形中，的一个光滑超曲面上，选取了一个光滑单位法向量场，则可定义这样一个二形式。（出处：中文维基百科条目「第二基本形式」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [山邊問題](https://feng20100326.github.io/obscure-knowledge/md/wiki-8e78df1083.md): 山邊（Yamabe）問題是微分幾何的問題，得名自山邊英彥。雖然山邊英彥在1960年初宣稱得到解答，他的證明中一個關鍵錯誤在1968年被尼爾·特魯丁格發現，而山邊英彥已在1960年底逝世。後來陸續由尼爾·特魯丁格、蒂埃里·奧班、理查德·舍恩研究，山邊問題在1984年得到完全解決。（出处：中文维基百科条目「山邊問題」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [结构群的约化](https://feng20100326.github.io/obscure-knowledge/md/wiki-e708f3dec8.md): 数学中，特别是在主丛理论中，我们可问一个 G-丛能否“来自”一个子群 H<G。这称为结构群的约化（Reduction of structure group，约化为 H），且对任何映射 H→G 有意义，不必要求是包含（尽管使用了这个术语）。（出处：中文维基百科条目「结构群的约化」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [陳-西蒙斯形式](https://feng20100326.github.io/obscure-knowledge/md/wiki-e3e40e172b.md): 在數學中，陳-西蒙斯形式（英語：Chern–Simons form）以陳省身和詹姆斯·哈里斯·西蒙斯的名字命名。這些微分形式在規範理論、楊-米爾斯理論、物理學、幾何、和拓撲有許多應用。他們是陳-西蒙斯理論的主要對象。（出处：中文维基百科条目「陳-西蒙斯形式」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [微分叠](https://feng20100326.github.io/obscure-knowledge/md/wiki-9fbec173f4.md): 微分叠'是代数几何中的代数叠在微分几何中的类似物，可描述为微分流形上的叠，也可描述为森田等价下的李群胚。（出处：中文维基百科条目「微分叠」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [積分曲線](https://feng20100326.github.io/obscure-knowledge/md/wiki-74e5ddb32b.md): 数学裡的積分曲線（integral curve）是表示常微分方程或方程組之解的參數方程。（出处：中文维基百科条目「積分曲線」微分几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [直角](https://feng20100326.github.io/obscure-knowledge/md/wiki-bf307d01e5.md): 在幾何學和三角學中，直角，又稱正角，是角度為90度的角。它相對於四分之一個圓周（即四分之一個圓形），因为把圆周对应的圆心角划分为360度，所以直角等于90度，而兩個直角便等於一個平角（180°）。角度比直角小的稱為銳角，比直角大而比平角小的稱為鈍角。（出处：中文维基百科条目「直角」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [正弦](https://feng20100326.github.io/obscure-knowledge/md/wiki-4a50826a3d.md): 在數學中，正弦（英語：sine、縮寫sin）是一種周期函数，是三角函数的一種。它的定义域是整个实数集，值域是[−1,1]。它是周期函数，其最小正周期为2π（360∘）。在自变量为(4n+1)π2（360∘n+90∘，其中n为整数）时，该函数有极大值1；在自变量为(4n+3)π2（360∘n+270∘）时，该函数有极小值（出处：中文维基百科条目「正弦」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [正弦曲線](https://feng20100326.github.io/obscure-knowledge/md/wiki-dba9cc2772.md): 正弦曲線或正弦波（Sinusoid／Sine wave）是一種來自數學三角函數中的正弦比例的曲線。也是模拟信号的代表，與代表數位信號的方波相對。（出处：中文维基百科条目「正弦曲線」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [古德曼函數](https://feng20100326.github.io/obscure-knowledge/md/wiki-c655a05a8b.md): 古德曼函數（Gudermannian function）是一個函數。它無須涉及複數便將三角函數和雙曲函數連繫起來。（出处：中文维基百科条目「古德曼函數」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [三角积分](https://feng20100326.github.io/obscure-knowledge/md/wiki-5d0bd622fc.md): 三角积分是含有三角函数的一种积分。一些简单的含有三角函数的积分，可在三角函数积分表中找到。（出处：中文维基百科条目「三角积分」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [斜邊](https://feng20100326.github.io/obscure-knowledge/md/wiki-3eaf9f1739.md): 斜邊（希臘語：ὑποτείνουσα），亦稱作弦，是直角三角形中最長的一條邊，位於直角（90°角）對面。斜邊的長度通常使用勾股定理計算。（出处：中文维基百科条目「斜邊」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [角距離](https://feng20100326.github.io/obscure-knowledge/md/wiki-6eb8ff231a.md): 角距離，也稱為角分離、視距離、或視分離，在數學(特別是幾何學和三角學)和自然科學(包括天文學、地質學等等)，從不同於兩個點物體的位置（即第三點）觀察這兩個物體，由觀測者指向這兩個物體的直線之間所夾角度的大小。角距離(或分離)與角度本身是同義的，但意義卻是對兩個天體(對恆星，是當從地球觀測)之間線距離的建議(通常是很大或（出处：中文维基百科条目「角距離」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [正切](https://feng20100326.github.io/obscure-knowledge/md/wiki-e7548dd27b.md): 正切（Tangent，tan，东欧国家将其写作tg）是三角函数的一种。它的值域是整个实数集，定义域落在{x|x≠kπ+π2,k∈ℤ}（{x∈ℝ|x≠180∘k+90∘,k∈ℤ}）。它是周期函数，其最小正周期为π（180°）。正切函数是奇函数。（出处：中文维基百科条目「正切」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [餘切](https://feng20100326.github.io/obscure-knowledge/md/wiki-0eaed1ab7d.md): 餘切（英語：Cotangent，一般記作cot，或者ctg）是三角函数的一种，是正切的餘角函數。它的定义域是整个不等于kπ（180°k）的实数的集合，k为整数，值域是整个实数集。它是周期函数，其最小正周期为π（180°）。餘切函数是奇函数。（出处：中文维基百科条目「餘切」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [餘割](https://feng20100326.github.io/obscure-knowledge/md/wiki-85b93d13c3.md): 餘割（Cosecant，csc）是三角函数的一种。它的定义域不是kπ（或180°k，其中k為整數）的整个实数集，值域是絕對值大於等于一的实数。它是周期函数，其最小正周期为2π（360°）。（出处：中文维基百科条目「餘割」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [毫弧度](https://feng20100326.github.io/obscure-knowledge/md/wiki-3e7c46dda7.md): 毫弧度（milliradian，简称mrad或mil）也音译称密位，是一种在几何学和应用物理学上用来测量平面角的SI导出单位，经常被军事和射击运动用来校正火器瞄具。毫弧度是1弧度的千分之一，一个360度圆周所对应的弧度为2π，也就是2000π（6283.185）个毫弧度，因此1毫弧度和1角分之间的比为10.8/π ≃ （出处：中文维基百科条目「毫弧度」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [迭代稀疏漸近最小方差算法](https://feng20100326.github.io/obscure-knowledge/md/wiki-5332578a48.md): 迭代稀疏漸近最小方差算法是用於信號處理中的譜估計和到達方向（DOA）估計的無參數超分辨率算法。 這個名稱是為了強調漸近最小方差（AMV）標準的創造基礎。 它是在惡劣環境下恢復多個高相關源的幅度和頻率特性的有力工具，例如有限數量的快照，低信噪比。 它可以用於合成孔徑雷達。（出处：中文维基百科条目「迭代稀疏漸近最小方差算法」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [均衡點](https://feng20100326.github.io/obscure-knowledge/md/wiki-b0f6e4550a.md): 均衡點（equant或punctum aequans）是托勒密在2世紀時開發，用於解釋行星運動的數學概念。均衡點用於解釋行星在軌道不同階段時所觀測到的行星軌道速度變化。這個概念允許托密在維持一致的圓周運動理論下，通過一個在圓上均勻運動的點，圍繞另一個圓的均勻運動，描述出天體在天球上的路徑。（出处：中文维基百科条目「均衡點」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [割圓八線](https://feng20100326.github.io/obscure-knowledge/md/wiki-5bd2715dad.md): 割圓八線是割圓術之一，與三角學和三角函數相關，主要用於測量。八線指割圓有八個線段，分別為正弦、餘弦、正切、餘切、正割、餘割、正矢、餘矢。（出处：中文维基百科条目「割圓八線」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [直角三角形](https://feng20100326.github.io/obscure-knowledge/md/wiki-12fa3861b2.md): 有一个角为直角的三角形称为直角三角形（英語：right triangle）。在直角三角形中，直角相邻的两条边称为直角邊。直角所对的边称为斜边。直角三角形直角所对的边也叫作「弦」。若兩條直角邊不一樣長，短的那條邊叫作「勾」，長的那條邊叫作「股」。（出处：中文维基百科条目「直角三角形」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [欧拉公式](https://feng20100326.github.io/obscure-knowledge/md/wiki-891bb9bd5b.md): 欧拉公式（英語：Euler's formula，又稱尤拉公式）是複分析领域的公式，它将三角函数與复指数函数关联起来，因其提出者莱昂哈德·歐拉而得名。歐拉公式提出，對任意实数 x，都存在（出处：中文维基百科条目「欧拉公式」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [球面三角學](https://feng20100326.github.io/obscure-knowledge/md/wiki-172e95609d.md): 球面三角學（英語：spherical trigonometry）是球面幾何學的一部分，主要在處理、發現和解釋多邊形 (特別是三角形) 在球面上的角與邊的聯繫和關聯。在天文學上的重要性是用於計算天體軌道和地球表面與太空航行時的天文導航。（出处：中文维基百科条目「球面三角學」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [三角形内角的嵌入不等式](https://feng20100326.github.io/obscure-knowledge/md/wiki-577a68ba0c.md): 三角形内角的嵌入不等式是平面几何中的一个不等式。在不至于引起歧义的情况下简称嵌入不等式。该不等式指出，若A、B、C是一个三角形的三个内角，则对任意实数 x、y、z，有：（出处：中文维基百科条目「三角形内角的嵌入不等式」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [正切半角公式](https://feng20100326.github.io/obscure-knowledge/md/wiki-766fa2e743.md): 正切半角公式又称万能公式，这一组公式有四个功能：（出处：中文维基百科条目「正切半角公式」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [三角换元法](https://feng20100326.github.io/obscure-knowledge/md/wiki-cc92244797.md): 三角换元法是一种计算积分的方法，是换元积分法的一个特例。（出处：中文维基百科条目「三角换元法」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [三角函数线](https://feng20100326.github.io/obscure-knowledge/md/wiki-79b5c941e5.md): 三角函数线是正弦线、余弦线和正切线的总称，是三角函数的几何表示。（出处：中文维基百科条目「三角函数线」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [正割](https://feng20100326.github.io/obscure-knowledge/md/wiki-b7514f90e6.md): 正割（secant，sec）是三角函数的一种。它的定义域是不含kπ+π2（或180°k+90°，其中k為整數）的整个实数集，值域是絕對值大於等于一的实数。它是周期函数，其最小正周期为2π（360°）。（出处：中文维基百科条目「正割」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [同界角](https://feng20100326.github.io/obscure-knowledge/md/wiki-d745234d01.md): 在幾何學中，同界角（英語：Coterminal angles）是指兩個有向角（有標示起始邊與終邊的角）有著各自的角度量值（其量值可能相等），且共用同一對起始邊與終邊，即共享相同始邊和終邊的角度，但擁有不同的旋轉量，就稱為同界角。同界角擁有相同的三角函數值，因此三角函數具有周期性。每個角皆有無限多個同界角，其量值可以為負（出处：中文维基百科条目「同界角」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [三分之一角公式](https://feng20100326.github.io/obscure-knowledge/md/wiki-55787be42e.md): 三分之一角公式，為三角恆等式的一種，是三等分角問題在代數上的一個解。由於該解不一定是規矩數因此也可以證明三等分角尺規作圖的不可行性 。（出处：中文维基百科条目「三分之一角公式」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莫尔魏德公式](https://feng20100326.github.io/obscure-knowledge/md/wiki-e6362a4771.md): 在三角学中，莫尔魏德公式（英語：Mollweide's formula；德語：Mollweidesche Formeln），早期文献中有时又称莫尔魏德方程（英语：Mollweide's equations），是三角形的边与角之间的两组关系，由卡尔·莫尔魏德引入并以其命名。（出处：中文维基百科条目「莫尔魏德公式」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [餘函數](https://feng20100326.github.io/obscure-knowledge/md/wiki-5044ebe52f.md): 在數學中，餘函數（cofunction或complementary function） 是一個用來描述三角函數間關係的術語。如果函數 f 是函數 g 的餘函數，那麼 f 的函數值等於對應餘角代入函數 g 的函數值，也就是說，若f(A) = g(B)，則A與B互為餘角（即兩個角之和為直角）。這個定義通常適用於三角函數。（出处：中文维基百科条目「餘函數」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [相位響應](https://feng20100326.github.io/obscure-knowledge/md/wiki-e2645464f2.md): 在訊號處理領域中，相位響應描述了一個線性系統（如放大器或濾波器）在接收正弦波輸入後，其輸出訊號與輸入訊號之間的相位差隨頻率變化的關係。當此類設備接收輸入訊號並產生對應的輸出時，其傳輸特性通常由幅度響應與相位響應（波德圖）共同定義。（出处：中文维基百科条目「相位響應」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））

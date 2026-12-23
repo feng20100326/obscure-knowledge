@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b31237228b",
+  "title": "圆形函数",
+  "short_answer": "拓扑学和微积分中，圆形函数（round function）是流形M上的标量函数M→ℝ，其临界点形成连通分量，每个都同胚于圆S1，因此也叫临界环。圆形函数是莫尔斯–博特函数的特例。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「圆形函数」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%9C%86%E5%BD%A2%E5%87%BD%E6%95%B0"
+  },
+  "tags": [
+   "几何拓扑学",
+   "各种类函数",
+   "微分几何"
+  ],
+  "body": [
+   "拓扑学和微积分中，圆形函数（round function）是流形M上的标量函数M→ℝ，其临界点形成连通分量，每个都同胚于圆S1，因此也叫临界环。圆形函数是莫尔斯–博特函数的特例。",
+   "== 例子 ==",
+   "例如，令M为环面；",
+   "K=(0,2π)×(0,2π).",
+   "则知映射X:K→ℝ3",
+   "X(θ,ϕ)=((2+cos⁡θ)cos⁡ϕ,(2+cos⁡θ)sin⁡ϕ,sin⁡θ)"
+  ],
+  "faq": [
+   {
+    "q": "圆形函数是什么？",
+    "a": "拓扑学和微积分中，圆形函数（round function）是流形M上的标量函数M→ℝ，其临界点形成连通分量，每个都同胚于圆S1，因此也叫临界环。圆形函数是莫尔斯–博特函数的特例。（本条依据中文维基百科「圆形函数」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "圆形函数有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 例子 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%9C%86%E5%BD%A2%E5%87%BD%E6%95%B0"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b31237228b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b31237228b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%9C%86%E5%BD%A2%E5%87%BD%E6%95%B0"
+ }
+}

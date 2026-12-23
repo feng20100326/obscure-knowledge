@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0e9cd13877",
+  "title": "芬斯勒流形",
+  "short_answer": "芬斯勒流形（Finsler manifold）或芬斯勒几何（Finsler geometry）由瑞士數學家保羅·芬斯勒（Paul Finsler）在1918年的博士论文中提出。芬斯勒几何可以说是黎曼几何在取消掉二次型限制后的版本，与变分学密切相关。芬斯勒几何分為實數芬斯勒几何与複數芬斯勒几何，且在生物、工程、物理等领域有广泛应用。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「芬斯勒流形」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8A%AC%E6%96%AF%E5%8B%92%E6%B5%81%E5%BD%A2"
+  },
+  "tags": [
+   "光滑流形",
+   "微分几何",
+   "黎曼几何"
+  ],
+  "body": [
+   "芬斯勒流形（Finsler manifold）或芬斯勒几何（Finsler geometry）由瑞士數學家保羅·芬斯勒（Paul Finsler）在1918年的博士论文中提出。芬斯勒几何可以说是黎曼几何在取消掉二次型限制后的版本，与变分学密切相关。芬斯勒几何分為實數芬斯勒几何与複數芬斯勒几何，且在生物、工程、物理等领域有广泛应用。",
+   "芬斯勒流形是一个在每个切空间有巴拿赫(Banach)範數的微分流形，该巴拿赫范数是位置的光滑函数并满足以下条件：",
+   "对M中的每点x，对切空间TxM中的每一向量v，如下函数L:TxM→R的二阶导数",
+   "L(𝐰)=12‖w‖2",
+   "在v是正定的。",
+   "黎曼流形(但不包括伪黎曼流形)是芬斯勒流形在嘉当张量处处为零时的特例。"
+  ],
+  "faq": [
+   {
+    "q": "芬斯勒流形是什么？",
+    "a": "芬斯勒流形（Finsler manifold）或芬斯勒几何（Finsler geometry）由瑞士數學家保羅·芬斯勒（Paul Finsler）在1918年的博士论文中提出。芬斯勒几何可以说是黎曼几何在取消掉二次型限制后的版本，与变分学密切相关。芬斯勒几何分為實數芬斯勒几何与複數芬斯勒几何，且在生物、工程、物理等领域有广泛应用。（本条依据中文维基百科「芬斯勒流形」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "芬斯勒流形有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：芬斯勒流形是一个在每个切空间有巴拿赫(Banach)範數的微分流形，该巴拿赫范数是位置的光滑函数并满足以下条件： 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8A%AC%E6%96%AF%E5%8B%92%E6%B5%81%E5%BD%A2"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e9cd13877.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0e9cd13877.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8A%AC%E6%96%AF%E5%8B%92%E6%B5%81%E5%BD%A2"
+ }
+}

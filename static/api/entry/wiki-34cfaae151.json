@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-34cfaae151",
+  "title": "边",
+  "short_answer": "邊或邊緣（Edge）可以指：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「边」",
+   "chapter": "多胞形",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%BE%B9"
+  },
+  "tags": [
+   "图论",
+   "多胞形"
+  ],
+  "body": [
+   "邊或邊緣（Edge）可以指：",
+   "邊 (幾何)或稱稜（Edge）是一个几何图形两个相邻頂點之间线段。假如连接两个端点的是一段曲线，数学上稱為弧。",
+   "邊 (圖論)（Edge，Line）是两个事物间某种特定关系的抽象化。两个事物间有联系，则这两个事物代表的顶点间就连有边，用一根直线或曲线表示。",
+   "邊 (魔術方塊)或稱邊塊：魔術方塊解法術語。",
+   "边长通常指一個邊的長度，亦可以指：",
+   "边长或稱稜長：一個幾何結構內特定邊的長度"
+  ],
+  "faq": [
+   {
+    "q": "边是什么？",
+    "a": "邊或邊緣（Edge）可以指：（本条依据中文维基百科「边」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "边有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：邊 (幾何)或稱稜（Edge）是一个几何图形两个相邻頂點之间线段。假如连接两个端点的是一段曲线，数学上稱為弧。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%BE%B9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-34cfaae151.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-34cfaae151.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%BE%B9"
+ }
+}

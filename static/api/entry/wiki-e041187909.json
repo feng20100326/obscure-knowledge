@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e041187909",
+  "title": "实射影空间",
+  "short_answer": "数学中，实射影空间（real projective space），记作 RPn，是 Rn+1 中的直线组成的射影空间。它是一个 n 维紧光滑流形，也是格拉斯曼流形的一个特例。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「实射影空间」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%AE%9E%E5%B0%84%E5%BD%B1%E7%A9%BA%E9%97%B4"
+  },
+  "tags": [
+   "代数拓扑",
+   "射影几何",
+   "微分几何"
+  ],
+  "body": [
+   "数学中，实射影空间（real projective space），记作 RPn，是 Rn+1 中的直线组成的射影空间。它是一个 n 维紧光滑流形，也是格拉斯曼流形的一个特例。",
+   "== 构造 ==",
+   "与所有射影空间一样，RPn 是通过取 Rn+1 − {0} 在等价关系 x ∼ λx 对所有实数 λ ≠ 0 下的商空间。对所有 x 属于 Rn+1 − {0}，总可找到一个 λ 使得t λx 的范数为 1。恰好有相差一个符号的两个这样的 λ。",
+   "故 RPn 也可通过将 Rn+1 中单位 n-维球面 Sn 的对径点等同起来得到。",
+   "进一步我们限制在  Sn 的上半球面，仅将边界赤道上的对径点等同。这说明 RPn 闭 n-维圆盘 Dn 将边界 ∂Dn = Sn−1 上的对径点等同。",
+   "== 低维例子 =="
+  ],
+  "faq": [
+   {
+    "q": "实射影空间是什么？",
+    "a": "数学中，实射影空间（real projective space），记作 RPn，是 Rn+1 中的直线组成的射影空间。它是一个 n 维紧光滑流形，也是格拉斯曼流形的一个特例。（本条依据中文维基百科「实射影空间」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "实射影空间有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 构造 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%AE%9E%E5%B0%84%E5%BD%B1%E7%A9%BA%E9%97%B4"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e041187909.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e041187909.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%AE%9E%E5%B0%84%E5%BD%B1%E7%A9%BA%E9%97%B4"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e643d4630d",
+  "title": "P進賦值",
+  "short_answer": "𝒑進賦值是數論中能整除正整數n的質數p的最高次方，一般記做νp(n)，等價於n的質因數分解中p的次方數。此概念可被延伸至有理數。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「P進賦值」",
+   "chapter": "P進數",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/P%E9%80%B2%E8%B3%A6%E5%80%BC"
+  },
+  "tags": [
+   "P進數",
+   "代數數論"
+  ],
+  "body": [
+   "𝒑進賦值是數論中能整除正整數n的質數p的最高次方，一般記做νp(n)，等價於n的質因數分解中p的次方數。此概念可被延伸至有理數。",
+   "p進賦值是一種賦值，可導出對應的p進絕對值。正如有理數經常規絕對值完備化可得到實數ℝ，經p進絕對值完備化後，則可得到p進數ℚp。",
+   "== 定義 ==",
+   "=== p進賦值 ===",
+   "給定質數p，定義函數",
+   "νp:ℚ→ℤ∪{∞},x↦{∞if x=0,kif x=pkab(a,b,k∈ℤ,p∤a,p∤b)."
+  ],
+  "faq": [
+   {
+    "q": "P進賦值是什么？",
+    "a": "𝒑進賦值是數論中能整除正整數n的質數p的最高次方，一般記做νp(n)，等價於n的質因數分解中p的次方數。此概念可被延伸至有理數。（本条依据中文维基百科「P進賦值」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "P進賦值有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：p進賦值是一種賦值，可導出對應的p進絕對值。正如有理數經常規絕對值完備化可得到實數ℝ，經p進絕對值完備化後，則可得到p進數ℚp。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/P%E9%80%B2%E8%B3%A6%E5%80%BC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e643d4630d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e643d4630d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/P%E9%80%B2%E8%B3%A6%E5%80%BC"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e3e40e172b",
+  "title": "陳-西蒙斯形式",
+  "short_answer": "在數學中，陳-西蒙斯形式（英語：Chern–Simons form）以陳省身和詹姆斯·哈里斯·西蒙斯的名字命名。這些微分形式在規範理論、楊-米爾斯理論、物理學、幾何、和拓撲有許多應用。他們是陳-西蒙斯理論的主要對象。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「陳-西蒙斯形式」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%99%B3-%E8%A5%BF%E8%92%99%E6%96%AF%E5%BD%A2%E5%BC%8F"
+  },
+  "tags": [
+   "代数拓扑",
+   "同调论",
+   "弦理论",
+   "微分几何",
+   "陈-西蒙斯理论",
+   "陈省身"
+  ],
+  "body": [
+   "在數學中，陳-西蒙斯形式（英語：Chern–Simons form）以陳省身和詹姆斯·哈里斯·西蒙斯的名字命名。這些微分形式在規範理論、楊-米爾斯理論、物理學、幾何、和拓撲有許多應用。他們是陳-西蒙斯理論的主要對象。",
+   "== 公式 ==",
+   "若(M, G)是主丛，F是曲率：",
+   "F=dA+A∧A",
+   "陳-西蒙斯形式是：",
+   "dCS2k−1(A)=tr(Fk)"
+  ],
+  "faq": [
+   {
+    "q": "陳-西蒙斯形式是什么？",
+    "a": "在數學中，陳-西蒙斯形式（英語：Chern–Simons form）以陳省身和詹姆斯·哈里斯·西蒙斯的名字命名。這些微分形式在規範理論、楊-米爾斯理論、物理學、幾何、和拓撲有許多應用。他們是陳-西蒙斯理論的主要對象。（本条依据中文维基百科「陳-西蒙斯形式」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "陳-西蒙斯形式有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 公式 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%99%B3-%E8%A5%BF%E8%92%99%E6%96%AF%E5%BD%A2%E5%BC%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3e40e172b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e3e40e172b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%99%B3-%E8%A5%BF%E8%92%99%E6%96%AF%E5%BD%A2%E5%BC%8F"
+ }
+}

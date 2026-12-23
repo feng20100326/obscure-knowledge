@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-74e5ddb32b",
+  "title": "積分曲線",
+  "short_answer": "数学裡的積分曲線（integral curve）是表示常微分方程或方程組之解的參數方程。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「積分曲線」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%A9%8D%E5%88%86%E6%9B%B2%E7%B7%9A"
+  },
+  "tags": [
+   "常微分方程",
+   "微分几何"
+  ],
+  "body": [
+   "数学裡的積分曲線（integral curve）是表示常微分方程或方程組之解的參數方程。",
+   "== 名稱 ==",
+   "積分曲線有許多不同的名稱，依微分方程或向量方程的本質不同而異。物理学中，電場或磁場的積分曲線常稱為場線（field line），流體之流速的積分曲線會稱為流線（streamline）。动力系统理论中，其統御方程的積分曲線會稱為軌跡。",
+   "== 定義 ==",
+   "假設F是靜態向量場，也就是在笛卡儿坐标系下的向量值函数，分量是(F1,F2,...,Fn)，且x(t)是笛卡儿坐标系(x1(t),x2(t),...,xn(t))下的參數方程，則x(t)是F的積分曲線，若這是常微分方程自治系統的解",
+   "dx1dt=F1(x1,…,xn)⋮dxndt=Fn(x1,…,xn)."
+  ],
+  "faq": [
+   {
+    "q": "積分曲線是什么？",
+    "a": "数学裡的積分曲線（integral curve）是表示常微分方程或方程組之解的參數方程。（本条依据中文维基百科「積分曲線」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "積分曲線有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 名稱 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%A9%8D%E5%88%86%E6%9B%B2%E7%B7%9A"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-74e5ddb32b.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-74e5ddb32b.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%A9%8D%E5%88%86%E6%9B%B2%E7%B7%9A"
+ }
+}

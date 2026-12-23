@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-e49fe02753",
+  "title": "博赫纳公式",
+  "short_answer": "在微分几何中，博赫纳公式是将黎曼流形 (M,g) 上的调和函数与里奇曲率张量联系在一起的公式。它以美国数学家所罗门·博赫纳的名字命名。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「博赫纳公式」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%9A%E8%B5%AB%E7%BA%B3%E5%85%AC%E5%BC%8F"
+  },
+  "tags": [
+   "微分几何"
+  ],
+  "body": [
+   "在微分几何中，博赫纳公式是将黎曼流形 (M,g) 上的调和函数与里奇曲率张量联系在一起的公式。它以美国数学家所罗门·博赫纳的名字命名。",
+   "== 数学表述 ==",
+   "具体地说，如果 u:M→ℝ 是一个调和函数（即Δgu=0，其中 Δg 是关于度规 g 的拉普拉斯算子），则",
+   "Δ12|∇u|2=|∇2u|2+Ric(∇u,∇u),",
+   "其中 ∇u 是 u 关于 g的梯度。 博赫纳使用这一公式来证明博赫纳消没定理。",
+   "== 变化和推广 =="
+  ],
+  "faq": [
+   {
+    "q": "博赫纳公式是什么？",
+    "a": "在微分几何中，博赫纳公式是将黎曼流形 (M,g) 上的调和函数与里奇曲率张量联系在一起的公式。它以美国数学家所罗门·博赫纳的名字命名。（本条依据中文维基百科「博赫纳公式」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "博赫纳公式有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 数学表述 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%9A%E8%B5%AB%E7%BA%B3%E5%85%AC%E5%BC%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-e49fe02753.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-e49fe02753.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E8%B5%AB%E7%BA%B3%E5%85%AC%E5%BC%8F"
+ }
+}

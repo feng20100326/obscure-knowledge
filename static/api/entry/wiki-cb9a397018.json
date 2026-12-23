@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-cb9a397018",
+  "title": "博赫纳恒等式",
+  "short_answer": "在微分几何中，博赫纳恒等式是关于黎曼流形之间调和映射的恒等式。 它以美国数学家所罗门·博赫纳的名字命名。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「博赫纳恒等式」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%8D%9A%E8%B5%AB%E7%BA%B3%E6%81%92%E7%AD%89%E5%BC%8F"
+  },
+  "tags": [
+   "微分几何",
+   "数学恒等式"
+  ],
+  "body": [
+   "在微分几何中，博赫纳恒等式是关于黎曼流形之间调和映射的恒等式。 它以美国数学家所罗门·博赫纳的名字命名。",
+   "== 数学表述 ==",
+   "设 M 和 N 为黎曼流形，并令 u : M → N 为一个调和映射。 设du 表示的u的（向前）导数，∇为梯度，Δ为拉普拉斯–贝尔特拉米算子，RiemN 为N上的 黎曼曲率张量，RicM 为M上的里奇曲率张量，则有",
+   "12Δ(|∇u|2)=|∇(du)|2+⟨RicM∇u,∇u⟩−⟨RiemN(u)(∇u,∇u)∇u,∇u⟩.",
+   "== 参见 ==",
+   "博赫纳公式"
+  ],
+  "faq": [
+   {
+    "q": "博赫纳恒等式是什么？",
+    "a": "在微分几何中，博赫纳恒等式是关于黎曼流形之间调和映射的恒等式。 它以美国数学家所罗门·博赫纳的名字命名。（本条依据中文维基百科「博赫纳恒等式」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "博赫纳恒等式有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 数学表述 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%8D%9A%E8%B5%AB%E7%BA%B3%E6%81%92%E7%AD%89%E5%BC%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb9a397018.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-cb9a397018.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%8D%9A%E8%B5%AB%E7%BA%B3%E6%81%92%E7%AD%89%E5%BC%8F"
+ }
+}

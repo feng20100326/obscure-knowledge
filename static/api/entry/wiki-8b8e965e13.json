@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-8b8e965e13",
+  "title": "第一基本形式",
+  "short_answer": "在微分几何中，第一基本形式（first fundamental form）是三维欧几里得空间中一个曲面的切空间中内积，由𝐑3中标准点积诱导。它使得曲面的曲率和度量性质（比如长度与面积）可与环绕空间一致地计算。第一基本形式用罗马数字 I 表示：",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「第一基本形式」",
+   "chapter": "微分几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E5%9F%BA%E6%9C%AC%E5%BD%A2%E5%BC%8F"
+  },
+  "tags": [
+   "微分几何",
+   "曲面",
+   "曲面的微分几何"
+  ],
+  "body": [
+   "在微分几何中，第一基本形式（first fundamental form）是三维欧几里得空间中一个曲面的切空间中内积，由𝐑3中标准点积诱导。它使得曲面的曲率和度量性质（比如长度与面积）可与环绕空间一致地计算。第一基本形式用罗马数字 I 表示：",
+   "I(v,w)=⟨v,w⟩.",
+   "设X(u,v)是一个参数曲面，则两个切向量的内积为",
+   "I(aXu+bXv,cXu+dXv)=ac⟨Xu,Xu⟩+(ad+bc)⟨Xu,Xv⟩+bd⟨Xv,Xv⟩=Eac+F(ad+bc)+Gbd,",
+   "这里E、F与G是第一基本形式的系数。",
+   "第一基本形式可以表示为一个对称矩阵"
+  ],
+  "faq": [
+   {
+    "q": "第一基本形式是什么？",
+    "a": "在微分几何中，第一基本形式（first fundamental form）是三维欧几里得空间中一个曲面的切空间中内积，由𝐑3中标准点积诱导。它使得曲面的曲率和度量性质（比如长度与面积）可与环绕空间一致地计算。第一基本形式用罗马数字 I 表示：（本条依据中文维基百科「第一基本形式」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "第一基本形式有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：I(v,w)=⟨v,w⟩. 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E5%9F%BA%E6%9C%AC%E5%BD%A2%E5%BC%8F"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b8e965e13.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-8b8e965e13.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E4%B8%80%E5%9F%BA%E6%9C%AC%E5%BD%A2%E5%BC%8F"
+ }
+}
