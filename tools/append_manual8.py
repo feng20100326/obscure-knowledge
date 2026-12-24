@@ -110,7 +110,6 @@ if CSS_SRC.exists():
 - ❌ 收录有延迟（0Mattias/bettermemory 昨天推今天就收录）
 - ❌ 官方 Registry 收录后 Glama 会自动收录
 """
-    return
 
 
 def main():
