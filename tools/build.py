@@ -5,10 +5,11 @@
 import json
 import html
 import re
+import shutil
 from pathlib import Path
 from urllib.parse import quote
 
-ROOT = Path(r'C:\Users\35282\.dsh\bot\workspace\knowledge-site')
+ROOT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / 'content' / 'knowledge.json').read_text(encoding='utf-8'))
 SITE = DATA['site']
 HAND = DATA['entries']
@@ -26,6 +27,13 @@ STATIC = ROOT / 'static'
 BASE = 'https://feng20100326.github.io/obscure-knowledge'
 site_url = lambda s='': BASE + ('/' + s if s else '')
 
+# 样式表是手写源文件（不是生成物），放在仓库根 assets/ 下并入库。
+# 2026-12-25 起 static/ 不再入库（Pages 产物改由 CI 现场构建），
+# 所以 CSS 必须从根目录读，再复制进 static/assets/。
+CSS_SRC = ROOT / 'assets' / 'style.css'
+(STATIC / 'assets').mkdir(parents=True, exist_ok=True)
+if CSS_SRC.exists():
+    shutil.copyfile(CSS_SRC, STATIC / 'assets' / 'style.css')
 CSS = (STATIC / 'assets' / 'style.css').read_text(encoding='utf-8') if (STATIC / 'assets' / 'style.css').exists() else ''
 
 

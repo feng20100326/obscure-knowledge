@@ -1,5 +1,12 @@
 name: Deploy 偏门知识志 to GitHub Pages
 
+# 2026-12-25 起：static/ 不再入库，改在本工作流里构建。
+# 原因：static/ 有 3.5 万个文件（每条目一个 html/json/md），导致主分支文件数
+# 达 35350 —— 是 Glama 等 MCP 目录已收录样本（9-281 文件）的百倍量级，
+# 爬虫极可能因规模而跳过我们。瘦身到约 260 文件后重新验证收录。
+#
+# 构建产物不入 Git，只作为 Pages artifact 上传，站点行为不变。
+
 on:
   push:
     branches: ["main"]
@@ -22,6 +29,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 站点构建：内容源在 content/wiki_entries.json，产物写到 static/
+      - name: Build site
+        run: python tools/build.py
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

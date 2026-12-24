@@ -51,3 +51,9 @@ _npm_token.txt
 
 # Node（根 package.json 引入 npm install 后产生的依赖目录）
 node_modules/
+
+# GitHub Pages 构建产物（2026-12-25 起不入库）
+# 原因：static/ 有 3.5 万文件，使主分支文件数达 35350，
+# 是 MCP 目录站已收录样本（9-281 文件）的百倍量级，爬虫极可能因此跳过我们。
+# 改为在 .github/workflows/deploy.yml 里跑 tools/build.py 现场构建。
+static/
