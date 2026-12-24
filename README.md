@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **10715** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **11048** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -60,7 +60,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 649 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 64 个分类。
+完整分类索引（全部 649 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 63 个分类。
 
 ### 中药（163 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -113,6 +113,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [山楂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-642dafb624.html) — 山楂（學名：Crataegus pinnatifida）是蔷薇科山楂属的落叶乔木，果实可食用，也叫红果、酸楂、仙楂、胭脂紅、山裡紅、山裡果、棠毬子、朹（音同“球”）。中国东北的野生
 - [连翘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-086f69e96b.html) — 连翘（学名：Forsythia suspensa），香港俗稱一串金，是木犀科连翘属植物。
 - [中药分类方法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a0a61154d.html) — 中药分类方法，是尚未有定型的中药分类。现时有主张参照西药分类方法，按药效功能划分，但也尚在研究中。中国中药进出口分类规范化研究也尚在进行中。
+
+### 植物科名（133 条）
+- [柏科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7060f7c73.html) — 柏科（学名：Cupressaceae）植物广泛分布在全世界，包括27-30个属，（其中有17个属只有单一种），大约有130-140种。
+- [冬青科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e602ee4d4.html) — 冬青科是一个小科，只有1属，大约600余种，分布在除澳洲和北美西海岸以外的世界各地，中国有大约120余种。本科植物都是灌木或小乔木，有常绿的也有落叶的品种，另有一种山地冬青（Nem
+- [钩枝藤科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-747d6ffaa1.html) — 钩枝藤科（學名：Ancistrocladaceae）是被子植物的一個科，旗下只有
+- [葫芦科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb7b446886.html) — 葫芦科（学名：Cucurbitaceae），是真双子叶植物葫芦目的一科，共有約95個屬，逾1000種，其中包括黄瓜、南瓜、丝瓜、西瓜等常见的蔬菜和瓜果。中國大陆有约35屬，逾150
+- [殼斗科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f86d2e57fd.html) — 壳（qiào）斗科（學名：Fagaceae），亦称山毛榉科，属真双子叶植物。由十一個屬組成，約有927種。本科植物除熱帶非洲及南非地區不產外，在北半球均有分布，並以亞洲種類最多。
+- [紫葳科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a66b530955.html) — 紫葳科（学名：Bignoniaceae）为真双子叶植物唇形目的一科，约有110属共约650种，有乔木、灌木和藤本植物，只有少数是草本，广泛分布在世界各地热带和亚热带地区，在北美和东
+- [草海桐科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c363812a4f.html) — 草海桐科有12属约404种(Flora of Australia, vol. 35)主要分布在澳大利亚各地，尤其是干旱和半干旱地带；其中草海桐属（ Scaevola）广泛分布在世界
+- [盖裂寄生科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd1eff4b8b.html) — 盖裂寄生科又名多室花科，共有3属7种，都是生长在中美洲和南美洲北部的寄生植物，是当地的特有品种。
+- [蘿藦亞科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91d4c5c369.html) — 蘿藦亞科又名马利筋亚科，是雙子葉植物綱，夾竹桃科的一個亞科，其模式屬為馬利筋屬（Asclepias）。多年生草本、灌木、藤本、稀為喬木。
+- [溝繁縷科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-465f030f90.html) — 溝繁縷科只有两个属共大约40种，绝大部分都是水生植物，一年生草本，分布在欧亚大陆的温带和热带地区，葉子呈現對生倒卵狀或轮生，花一至數朵聚生、2至5瓣，果实通常為橢圓。一般來說，該種
+- [漆树科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b6818ceea.html) — 漆树科為植物界之一科。該植物於被子植物种系发生学组所发表的APG III、APG IV中歸於真雙子葉植物無患子目。漆树科包括83屬，约600余种。
+- [樺木科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f24eaaefcb.html) — 桦木科共有6属，大约200种，都是落叶的乔木或灌木，一般都是原生于北半球温带的植物，只有很少几种是原生于南美洲安第斯山区。
+- [白樟科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c835ebbaf0.html) — 白樟科(Canellaceae)也叫白桂皮科，共有6属，都是富含芳香油的常绿植物，大部分是乔木，也有少数灌木。白樟科和林仙科共同属于白樟目。
+- [败酱科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2132a855e6.html) — 败酱科（学名：Valerianaceae）是川续断目下的一个科的植物，2003年经过修订的APG II 分类法将本科植物和忍冬科合并。
+- [桔梗科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e68b89c6e.html) — 桔梗科（學名：Campanulaceae）是菊目下的一個大科，包括了84属大约2380种，一般为多年生草本或灌木，也有一些种是小乔木，一般茎叶折断后都会流出无毒的白色乳汁。其中包含
+- [大戟科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-87bae3327a.html) — 大戟科（学名：Euphorbiaceae），是被子植物的第七大科，属真双子叶植物金虎尾目中的一个大科，有224属大约6,400种。中國大陆有66屬370種，臺灣有25屬80種。
+- [鸭跖草科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b36d111afe.html) — 鸭跖草科都是草本植物，主要分布在全世界的热带地区，也有少数分布在温带和亚热带地区，中国有13属约50种，分布在全国各地，主要在广东和云南。
+- [百子莲亚科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-daae92e63e.html) — 百子莲亞科，屬石蒜科，只有一属—百子莲属（Agapanthus L'Hér.）约十几种，原生于南非，作为观赏花卉被各地引种，都叫做百子莲。
+- [芳香草科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9afcbd5e0b.html) — 芳香草科（学名：Asteliaceae）又名聚星草科，为单子叶植物天门冬目的一科，共有4属39种，有乔木、灌木和草本植物，主要分布在南半球。
+- [凤梨科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9167c2a54c.html) — 凤梨科（学名：Bromeliaceae）为单子叶植物禾本目的一科，包含76属，近3700种，物种多样性主要集聚于热带美洲，少数原生于美洲亚热带，唯一一种东半球原生的种为艳红凤梨属的
+- [秋水仙科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dfdbe62e8e.html) — 秋水仙科（學名：Colchicaceae）包括20多属约几百种，都是草本植物，分布在世界各地，以热带地区种类最多。
+- [火把树科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98a788e034.html) — 火把树科，下有26属，约350余种，主要分布在澳大利亚、新西兰、新几内亚、南美、新喀里多尼亚群岛和南非等南半球国家和地区。据调查，也有一些分布在北非，如Caldcluvia也向北越
+- [翅萼树科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b60044af73.html) — 翅萼树科，也叫鞣木科，是生长在美洲热带和亚热带地区的特有科，只包括两个属，每个属都只有一个种—鞣木（Cyrilla racemiflora，也叫多花荞麦树）和荞麦树（Clifton
+- [胡颓子科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f56c73cc1b.html) — 胡颓子科共有3属约50余种，主要分布在北半球温带和亚热带地区。中国有2属41种。
+- [瓣鳞花科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f00e0990a.html) — 瓣鳞花科共有4属，约90种，分布于热带和温带地区的沿海或盐碱地区。中国有1属—瓣鳞花属（Frankenia），1种—瓣鳞花（Frankenia pulverulenta Linn.
+- [半邊蓮亞科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cee4d4f1c0.html) — 半邊蓮亞科（學名：Lobelioideae）也叫山梗菜亞科，约20属375余种，主要分布在热带和暖温带。中国有3属24种，生长在长江以南地区。
+- [香皮檫科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f64a4d047d.html) — 香皮檫科（Atherospermataceae）又名香皮茶科共有7属14种，全部生长在南半球，其中两种生长在智利南部，其余12种都生长在澳洲。
+- [阿福花科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7cf7d5c323.html) — 阿福花科（学名：Asphodelaceae）原名黄脂木科或刺叶树科（Xanthorrhoeaceae），为被子植物天门冬目下一科。
+- [钩毛树科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6047fd30f.html) — 钩毛树科也叫钩毛叶科，只有1属1种—钩毛树，生长在非洲的索马里、埃塞俄比亚山区以及亚洲的阿拉伯半岛，是一种小乔木，单叶对生。
+- [北极花科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86947426a5.html) — 北极花科共有5属约36种，分布在东亚和北美的温带地区，中国有4属约15种，主要分布在北方和西南山区。
+- [高柱花科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11d712cc2b.html) — 高柱花科又名安山草科，只有1属8种，分布在南美洲的安第斯山区。
+- [杜香果科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e44c7a2e5.html) — 杜香果科共有3属12种，都生长在南美洲的安第斯山区一带。
+- [番茱萸科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2708265f6.html) — 番茱萸科又名黑叶树科，只有1属7-8种，都是生长在马达加斯加岛东部的当地特有种。
+- [绒球花科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ae7057565.html) — 绒球花科又名鳞叶树科、假石楠科、小叶树科或刻球花科，共有12属75 种，全部生长在南非，是当地的特有种。
+- [刺茉莉科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51f269a713.html) — 刺茉莉科共有3属12种，分布在热带非洲、亚洲和马达加斯加岛，中国只有1种——刺茉莉 （Azima sarmentosa (Bl.) Benth. et Hook. f.） 生长在海
+- [澳远志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7606504d5c.html) — 澳远志（學名：Emblingia calceoliflora）又名龙柱花，是澳远志科（Emblingiaceae）及澳远志屬的唯一物種，属于真双子叶植物十字花目，只生长在澳大利亚的
+- [刺枝树科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3354d9e3b1.html) — 刺枝树科（学名：Koeberliniaceae）又名旱白花菜科或耶稣刺科，只有1属1种，是单种科，只生长在美国西南，墨西哥和南美洲玻利维亚的一小片区域。
+- [方枝树科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fead373614.html) — 方枝树科只有1属约10种，分布在非洲西部和南部。
+- [管萼科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f04d31d0ce.html) — 管萼科又名管萼木科或木乃耳科，共有9属29种，全部分布在非洲最南端的亚热带地区。
+- [川苔草科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1227baf2d0.html) — 川苔草科又名河苔草科或川草科，共有48属约270种，分布在全世界的热带和亚热带地区。中国有3属共3种，分布在云南和福建，是被保护物种。
+- [合丝花科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b010cd05b.html) — 合丝花科只有一属两种，全部生长在在南美洲的圭亚那高原上。
+- [鎖陽屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3d0bb8544.html) — 鎖陽屬（学名：Cynomorium）是锁阳科（Cynomoriaceae）的唯一属，属真双子叶植物虎耳草目，只有1、2种，分布在地中海沿岸和中亚地区，中国有1种，主要分布在西北的新
+- [光果科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7427da3ac.html) — 光果科又名尖药科，只有唯一一属，可能有几种，都是生长在南美洲的热带地区的小乔木。
+- [大血藤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6be0e2db6.html) — 大血藤，亦称“红藤”，是木通科大血藤属唯一种，生长在中国南方各省。
+- [海桑科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3c6c8deba.html) — 海桑科共有2属约7种，生长在非洲的热带地区、马达加斯加岛、东南亚、澳大利亚北部和西太平洋的岛屿上。
+- [房底珠科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c37a3ff65.html) — 房底珠科又名绿乳科，共有4属12种，生长在南美洲的热带地区和西印度群岛。
+- [天南星科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-08e609af78.html) — 天南星科（學名：Araceae）又名浮萍科，是單子葉開花植物中的一個大科，隸屬於澤瀉目。本科目前包含約144個屬、超過3,750個已知物種（部分來源估計已達約4,000種），是單子
+- [豆科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-660cee13e5.html) — 豆科（學名：Fabaceae，替換名：Leguminosae、Papilionaceae）又名蝶形花科、蘇木科、含羞草科，屬於真雙子葉植物豆目，有805屬，逾两万種，為目前已知陸生
+- [閉鞘薑科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd130e805a.html) — 閉鞘薑科是單子葉植物薑目的一科。閉鞘薑科有4屬，約200種，原產於熱帶地區。多年生草本。
+- [旋花科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ddce7edc2.html) — 旋花科（學名：Convolvulaceae）是真雙子葉植物茄目的一個科。
 
 ### 罕用药（120 条）
 - [亚硝酸钠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ec7ee254d.html) — 亚硝酸钠（NaNO2）常用于鱼类、肉类等食品的染色和防腐。纯净的亚硝酸钠是一种白色至浅黄色晶体。它有非常好的水溶性和吸湿性，水溶液呈弱碱性，pH约为9，易溶于液氨，微溶于乙醇、甲醇
@@ -529,6 +581,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [古怪蟹屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31632e2a9e.html) — 古怪蟹屬（學名：Archaeogeryon）是怪蟹科下已滅絕的一個屬，生存於早中新世，為生活在深水中的肉食性螃蟹。其化石僅發現於智利。
 - [中鱟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9a210cbf4.html) — 中鱟（學名：Mesolimulus）是一屬已滅絕的鱟，生存於晚侏羅世，為現存鱟的祖先。其化石分布於英格蘭、西班牙、西伯利亞和摩洛哥等地，最著名的樣本被發現於德國巴伐利亞州索倫霍芬石
 - [網孔貝屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d31e7d753.html) — 網孔貝屬（學名：Dictyothyris）是網孔貝科下已滅絕的一個屬，生存於侏羅紀至早白堊紀，牠們生活在海底鬆軟的泥質沉積物中，附著在貝殼碎片上。
+
+### 多面體（104 条）
+- [棱锥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7abb63a41a.html) — 在幾何學中，棱锥又稱角錐，是三维多面体的一種，由多边形各个顶点向它所在的平面外一点依次连直线段而构成。多边形称为棱锥的底面。随着底面形状不同，棱锥的稱呼也不相同，依底面多边形而定，
+- [克利多胞形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c47badc56.html) — 在幾何學中，克利多胞形（Kleetope）是多面體的一個類別，是描述一個多面體或更高維度的多胞體，它的面或胞被另一種多面體、錐體替換而產生的幾何圖形。美國數學家Victor Kle
+- [展開圖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30d398515b.html) — 在幾何學中，展開圖是指將幾何形狀的面沿著邊接合，並不重疊地呈現在同一個平面上所形成的幾何形狀。以多面體為例，多面體的展開圖就是將多面體的表面在平面上攤平後得到的圖形。多面體的展開圖
+- [長方體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b67962b642.html) — 在幾何學中，長方體（Rectangular cuboid）是一種由六個矩形組成、且每條稜對應的二面角都是直角的凸多面體，是四角柱的一種，也是一種現代建築常見的形狀。長方體和矩形柱（
+- [内切球](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32c1dd2b51.html) — 内切球是几何学中的概念。如果三维空间中的一个多面体内部的某个球和这个多面体的每一个面都相切，就称这个球为多面体的内切球。这时称这个多面体为球外切多面体。内切球的球心被称为多面体的内
+- [正八面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77801dfcfe.html) — 正八面體是一種八面體，由八個等邊三角形，分別為上、下各四個三角形與一個正方形組成的正方錐體，上下黏合在一起而構成，是五種正多面體的第三種，有6個頂點和12條邊。正八面體也是正三角反
+- [星形正多面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c60b00238.html) — 星形正多面體（克卜勒-龐索特多面體）是一類非凸多面體，共有四個。它們的表面均為正多邊形或星形正多邊形，且每個頂點都有相同數目的邊連接。
+- [截角十二面体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ca586c998.html) — 在幾何學中，截角十二面體是一種由正十邊形和正三角形組成的三十二面體，是一種阿基米德立體。其每個頂點都是1個三角形和2個十邊形的公共頂點，具有每個頂角相等的性質，因此截角十二面體是一
+- [偏方面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6cb221172.html) — 偏方面體（英語：trapezohedron）又稱偏四角面體、雙反角錐（antidipyramid）、鳶形多面體（deltohedron），是反稜柱的對偶多面體。形狀為兩個全等的稜錐
+- [四角化立方體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b84eea169.html) — 在幾何學中，四角化立方體又稱為四角化六面體是一種卡塔蘭立體，其對偶多面體為截角正八面體，由24個全等的等腰三角形組成，具有36條邊和14個頂點，可以視為在正方體的每個面上加入正四角
+- [五角化扭棱十二面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ceedf5a88.html) — 在幾何學中，五角化扭棱十二面體是一種凸多面體，乍看之下像是由正三角形組成，但實際上正三角形只有80个，其余60个是等腰三角形。
+- [截半截角二十面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0948dadc56.html) — 截半截角二十面體（rectified truncated icosahedron）是一種凸多面體，屬於環帶多面體，其對偶多面體為菱形九十面體。有92個面，其中有12個正五邊形、20
+- [二面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5327902bca.html) — 在幾何學中，二面體是指由2個面組成的多面體，但由於三維空間中的多面體至少要具有4個面，因此少於四個面的多面體只能是退化的，換句話說，小於4個面的多面體無法具有非零的體積。二面體中最
+- [六面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e2189e9dd.html) — 在幾何學中，六面體是指由六個面組成的多面體。所有面都全等、所有邊等長且所有角相等的六面體稱為正六面體。幾何學上的正六面體是立方體，由6個正方形組成，但在抽象幾何學中有另外一種具有6
+- [六角化五角化截角三角化四面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6dc43caf59.html) — 在幾何學中，六角化五角化截角三角化四面體是一種凸多面體，且屬於三角面多面體，乍看之下像是由正三角形組成，但實際上它是由多種不同的不等邊三角形所組成。
+- [截角三角化四面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7dfbc6a71a.html) — 截角三角化四面體（truncated triakis tetrahedron）或更精確地稱為截六階角三角化四面體（order-6 truncated triakis tetrahe
+- [四角化截半立方體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b6364ea786.html) — 在幾何學中，四角化截半立方體是一種凸多面體，乍看之下像是由正三角形組成，但實際上正三角形面只有八个，其余的24个三角形面都是由等腰三角形所組成。
+- [凹五角錐十二面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-488406b800.html) — 在幾何學中，凹五角錐十二面體是一種星形多面體。 它的外形是一個Ef1g1星狀的二十面體。
+- [五複合正四面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9894a0194d.html) — 在幾何學中，五複合正四面體是一種由五個正四面體組合成的幾何圖形，屬於星形二十面體，也是唯一五種正複合體之一，其索引編號為UC5。溫尼爾在他的書中列出了許多星形多面體模型，其中也收錄
+- [星形八面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4cf1cbbfbb.html) — 在幾何學中，星形八面體（英語：Stellated octahedron）是八面體中唯一的星形多面體，是一種二複合四面體，又稱為八角星體（英語：stella octangula、拉丁
+- [四階十二面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7db79cedf1.html) — 在幾何學中，四階十二面體（英語：Tetrated dodecahedron），又稱為四次十二面體是一種擬詹森多面體。它最早於2002年由亞歷克斯·多斯基（Alex Doskey）發
+- [帳塔柱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9fdd3ac146.html) — 在幾何學中，帳塔柱又稱為棱帳塔柱、長帳塔（英語：Elongated cupola），是指一系列的多面體，滿足一個帳塔由底面向下延伸形成柱體並與原來的錐體共同圍出的一個封閉空間，換句
+- [扭歪無限面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b615dd576.html) — 在幾何學中，扭歪無限面體（英語：Skew apeirohedron）是一種頂點並非全部共面的無限面體，存在非平面的面或非平面的頂點圖，並保持圖形不折回形成封閉區間而無限延伸。其也可
+- [十七面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-611a3034ef.html) — 在幾何學中，十七面體是指有17個面的多面體，在十七面體當中沒有任何一個形狀是正多面體，換言之即正十七面體並不存在，但仍然有接近球形的十七面體，例如一些十七面體型的化學結構，但時其面
+- [十九面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c21a882b8.html) — 在幾何學中，十九面體是指有19個面的多面體，在十九面體當中沒有任何一個形狀是正多面體，換言之即正十九面體並不存在，但仍有許多由正多邊形組成的十九面體，例如正十七角柱，與之拓樸結構類
+- [截對角偏方面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07f83d796a.html) — 在幾何學中，截對角偏方面體是一種多面體，可以透過將偏方面體截去上下兩個頂點構成，並具備二面體群對稱性。它的命名方式是根據上下兩個面的形狀而命名的，例如：正十二面體可以視為是截對角正
+- [截對角三方偏方面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f62799392.html) — 在 幾何學中， 截對角三方偏方面體是截對角偏方面體這一系列的多面體中的第一個。它有六個五邊形，兩個三角形。
+- [柱狀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4e567900e.html) — 柱狀又稱柱形是指一類長形的形狀，通常用於表示一類能區分底面與側面，並且平行於底面的截面皆存在類似特性的形狀，例如均勻多面體中的柱形均勻多面體（Prismatic uniform p
+- [六方偏方面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd9ad9664b.html) — 在幾何學中，六方偏方面體是一個由12個全等的鳶形組成的多面體，是十二面體的一種，同時也是鳶形多面體。其對偶多面體為六角反稜柱。在化學中，原子的晶體結構可以在空間中以六方偏方面體形狀
+- [三十面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6efe281fbd.html) — 在幾何學中，三十面體是指有30個面的多面體，在三維空間的三十面體當中沒有任何一個形狀是正多面體，換言之即正三十面體並不存在，但仍有許多由正多邊形組成的三十面體，例如二側帳塔截角立方
+- [多面体群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7da3e9e328.html) — 几何学中，多面体群指柏拉图立体的对称群。
+- [二十二面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f52726cb9.html) — 在幾何學中，二十二面體（icosidihedron）是指有22個面的多面體，在二十二面體當中沒有任何一個形狀是正多面體，換言之即正二十二面體並不存在，但仍有許多由正多邊形組成的二十
+- [丟勒圖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2265d6db8.html) — 丢勒图是一个有12个顶点和18条边的無向图。它以阿尔布雷希特·丢勒的名字命名，丢勒在他1514年創作的版画忧郁 I中畫了一個截對角三方偏方面體，这是一个以丢勒图为基礎構建的多面体。
+- [柏拉圖立體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e44be30c81.html) — 在幾何學中，凸正多面體，又稱為柏拉圖立體，是指各面都是全等的正多邊形且每一個頂點所接的面數都是一樣的凸多面體，是一種三維的正幾何形狀，符合這種特性的立體總共只有5種。在漢語文化中，
+- [三角化八面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd4216cbcb.html) — 在幾何學中，三角化八面體又稱三角三八面體
+- [五方偏方面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37a1cdb13a.html) — 五方偏方面體是正十二面體的相對的兩個面下面所接的棱延長交于一點所形成的多面體。
+- [截角五角六十面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6671adb0f.html) — 在幾何學中，截角五角六十面體是一種凸多面體，由12個正五邊形和60個六邊形組成，那60個六邊形是全等的，但不是正六邊形。
+- [十二面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b170bbdae.html) — 在幾何學中，十二面體是指由十二個面組成的多面體，而由十二個全等的正五邊形組成的十二面體稱為正十二面體。
+- [五面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2417148f2.html) — 在幾何學中，五面體是指由五個面組成的多面體。沒有任何五面體是正五面體，也就是說找不到面由正多邊形組成且每個面全等、每個角相等的正五面體，但若放寬限制，不考慮是否所有面全等的話則有一
+- [七面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b4cdf6a27.html) — 在幾何學中，七面體是指由7個面組成的多面體。沒有任何一種七面體是正七面體，也就是說找不到所有面全等、所有邊等長、所有角相等的七面體，有一種等邊的單正的七面體，由四個三角形和三個四邊
+- [四角化扭棱立方體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4bc1fe69b2.html) — 在幾何學中，四角化扭棱立方體是一種凸多面體，由正三角形和等腰三角形組成，是一種康威多面體，其對偶是截角五角化二十四面體。
+- [十八面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c8a58818a.html) — 在幾何學中，十八面體（英語：octadecahedron）是指具有十八個面的多面體。在十八面體當中沒有任何一個形狀是正多面體，換言之即正十八面體並不存在，但仍有存在一些等面或等角的
+- [倒角立方体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2df2727629.html) — 在幾何學中，倒角立方體又稱切稜立方体或裁邊立方體（英語：Chamfered Cube）是一種凸十八面體，共有18個面、48個邊和32個頂點，是四角化截半立方體的對偶多面體，是由立方
+- [小三角六边形二十面体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95cf8e7d5f.html) — 在幾何學中，小三角六邊形二十面體是一種星形二十面體，由20個等邊但不等角且互相相交的六邊形組成，其索引編號為DU30。溫尼爾在他的書中列出28種星形多面體模型，並將小三角六邊形二十
+- [内侧菱形三十面体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d1e73a9cf7.html) — 在幾何學中，內側菱形三十面體，又稱小星形三十面體是一種菱形三十面體的星形多面體，由30個全等且互相相交的菱形組成。其對偶多面體為截半大十二面體。
+- [大星形十二面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-38b30f66e8.html) — 在幾何學上，大星形十二面體是一個由五角星組成的非凸正多面體，是正十二面體的星形多面體，其在非凸均勻多面體被編號為U52、在溫尼爾多面體模型被編號為W22。该多面體最早是由温佐·雅姆
+- [完全星形二十面體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d44e9f1ef.html) — 在幾何學中，完全星形二十面體（英語：Final stellation of the icosahedron或complete stellation of the icosahedr
+- [五複合立方體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3be41456ca.html) — 在幾何學中，五複合立方體，是一種由五個立方體組合成的複合多面體，其索引編號為UC9，是唯一五種正複合體之一，亦是一種星形多面體。埃德蒙·赫斯在1876年首先描述了該幾何結構。
+- [四複合六角柱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d252a7534.html) — 在幾何學中，四複合六角柱（英語：Compound of four hexagonal prisms），是一種凹多面體，屬於星形多面體，結構是四個六角柱的複合體。這可以被看作是多面體
+- [施瓦茨三角形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e24ce9bcf1.html) — 在幾何學中，施瓦茨三角形（英語：Schwarz triangle）是一個球面三角形，可用於球面鑲嵌，透過在其邊緣反射，但是可能會重疊。他們被歸類於施瓦茨1873。
 
 ### 城市规划（101 条）
 - [敷地計畫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-081c697b57.html) — 敷地計畫（英語：site planning）是在土地安排結構物，並用來形成其間空間樣式的一種藝術，為結合建築學、工程學、景園建築學與都市計畫學的一門藝術。
@@ -3161,117 +3265,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [痘苗病毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9241eadaf.html) — 痘苗病毒（vaccinia virus；VACV、VV），是一种正痘病毒，用于天花疫苗的制造。世界卫生组织在1958–1977年间，通过推广这一病毒制成的疫苗，成功消灭了天花。19
 - [弯杆菌病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff3b5ca82b.html) — 弯杆菌病（campylobacteriosis，又称弯曲杆菌病）是由弯曲菌属（Campylobacter）细菌引起的一类人畜共患病，主要表现为急性肠炎、腹泻、发热与腹痛，亦可在猪、
 - [传染](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e5c301906.html) — 传染（contagion），在医学定义中，是一种特殊类型的感染 ，特指病原体从有病的生物体传到其他健康的生物体。术语“感染”的定义则较广泛，其可造成传染病和非传染性感染病；因为感染
-- [尿道炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a1db5e007.html) — 尿道炎（英語：urethritis）指尿道發炎，屬於泌尿道感染之一種。最常見的症狀是疼痛或排尿困難（dysuria）。
-- [抗链球菌溶血素O试验](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8408c382e.html) — 抗鏈球菌溶血素O試驗（Anti-streptolysin O），簡稱ASO试验，是一種毒素和抗毒素的中和试验，用於疑风湿热或急性肾小球肾炎患者。
-- [蚊子傳播的疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9601d00aa8.html) — 蚊子傳播的疾病包括各種以蚊子為主要傳播載體的疾病，包括有由病毒、寄生蟲或其他病原體引起的疾病。在各種以動物為傳播載體的疾病中，蚊子佔有相當大的比重，從動物傳動物、動物傳人及人傳人三
-- [新興傳染病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-efaa3f5afb.html) — 新興傳染病（英語：Emerging infectious disease，縮寫：EID）又称新发传染病，一般定義是近二十年以來，新出現在人類身上的傳染病，而該疾病的發生率除了有快速
-- [粪口路径](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31faeb3adf.html) — 粪口路径（也称为口腔-粪便路径或者口粪路径），是一种疾病传播途径。具体指的是，病原体由一个宿主的粪便中被引入另一个宿主的口腔中的传播方式。在一些发展中国家，粪口疾病传播的主要原因是
-
-### 隋朝人（43 条）
-- [李玄霸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e980f7bf6.html) — 李玄霸（599年—614年），字大德，唐高祖李渊第三子，获追封为卫怀王。隋朝大业十年（614年）逝世，得年十六，沒有儿女。
-- [劉焯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfcde5875f.html) — 劉焯（544年—610年），字士元，信都昌亭（今河北省冀縣一帶）人，隋朝天文學家。
-- [王玄應](https://feng20100326.github.io/obscure-knowledge/entries/wiki-932c9f296a.html) — 王玄應（？—621年），隋末唐初郑国皇帝王世充的大兒子，开明元年（619年）四月初十，被封为太子，开明二年（620年）七月廿一，被派驻守洛阳东城。先后败于唐军大将罗士信、黄君汉、史
-- [王玄恕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14973937cb.html) — 王玄恕（？—621年），隋末唐初郑国皇帝王世充的二兒子，开明元年（619年）四月初十，被封为汉王，开明二年（620年）七月廿一，被派驻守洛阳含嘉城。
-- [杜楚客](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1318d8cf69.html) — 杜楚客（588年—655年），字山宾，京兆郡杜陵县（今陕西省西安市长安区）人，，唐朝官员。
-- [薛收](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98e3393bcd.html) — 薛收（6世纪？—624年），字伯褒，蒲州汾陰县（今山西省运城市萬榮縣）人，出自河东薛氏西祖第三房，唐朝之际的官员、文学家。
-- [曹武彻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-206a68401a.html) — 曹武彻（?—?），桂阳（今湖南郴州）人。隋朝末年起事领袖。
-- [张公艺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf32f56418.html) — 张公艺（578—676），中国唐代郓州寿张县（今山东阳谷县或河南台前县）人。九代同堂，家族九百余人，北齐、北周、隋、唐各朝都对他家予以表彰。665年，唐高宗封禅泰山，经过寿张，来到
-- [王琬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b0d4c8801.html) — 王琬（?—?），隋末唐初郑国皇帝王世充的哥哥楚王王世伟的儿子。
-- [陈至泽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-061e71dbcf.html) — 陈至泽（566年5月13日—？），南朝陈皇族，废太子，後封臨海王世子。
-- [刘炫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22569d213b.html) — 刘炫（约546年—约613年），隋经学家。字光伯。河间景城（今河北献县东北）人。
-- [陆法言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1509c0ff50.html) — 陆法言（？—？），名詞，字法言，以字行，魏郡临漳（今河北临漳）人，隋朝音韵学家，于仁寿元年（601年）编成《切韵》五卷，汇集各家之说，乃集大成之作，对后世音韵学影响颇大。
-- [秦爱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20371bf134.html) — 秦爱（546年—614年12月27日）字季养，齐郡历城（山东历城）人。唐朝大将秦叔宝之父。
-- [白苏尼咥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae122ae165.html) — 白苏尼咥（?—?），隋代龟兹国王。
-- [卢祖尚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cca45f2003.html) — 卢祖尚（600年—628年11月16日），字季良，光州乐安人。本为隋朝末年地方割据首领，后归顺唐朝。唐太宗年间因抗拒太宗任命，被杀。
-- [東何](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9356c0aee2.html) — 東何，姓東名何，字子俊，原名司馬富，為晉朝皇室後裔，為避禍以祖姓改名「東何」。
-- [嵬王诃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-daf08869e9.html) — 嵬王诃（?—?），吐谷浑王族，可汗夸吕的小儿子。
-- [可博汗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-740277dc21.html) — 可博汗（?—?），吐谷浑王族，可汗夸吕的儿子，被立为太子。
-- [李韶 (北周)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de87e06a8a.html) — 李韶（6世纪？—？），南北朝北周人，唐太祖李虎的第四子李璋的长子。死于隋朝时期，李渊建立唐朝，武德年间，追封李韶为东平王。
-- [裴子通](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c14eb7e810.html) — 裴子通（510年—590年6月4日），字叔灵，河东郡闻喜县（今山西省运城市闻喜县）人，出自河东裴氏的中眷裴第一房，东魏汾州诸军事、汾州刺史、散骑常侍、太府卿裴良第四子，北魏、东魏、
-- [徐孝肅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ef542e0d9.html) — 徐孝肃（?—?），隋朝汲郡人。
-- [徐則](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4357e59438.html) — 徐则（?—?），东海郡郯县人，隋朝隐士。
-- [何蛮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7bed52f8a6.html) — 何蛮（?—?），隋朝建安郡（治所位於今福建省建瓯市）人。
-- [郑子翻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cb3b1b613.html) — 郑子翻（?—?），字灵雀，北齐官员，荥阳郡开封县（今河南省开封市西南）人。出自荥阳郑氏北祖第六房，郑绍元之子、郑敬祖之孙。
-- [乙弗弘礼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3669d2b1b8.html) — 乙弗弘礼（?—?），隋末唐初贝州高唐县（今山东省高唐县）人，工相术。
-- [杨师道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0569d9b4c5.html) — 楊師道（6世纪568年后—647年），字景猷，封爵安德懿公，唐太宗时期的宰相，桂陽公主之夫，趙節繼父。
-- [陈胤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45513f983e.html) — 陈胤（573年4月16日或5月10日—618年前），字承业，南北朝人，陈朝废太子、吴兴王。后主陈叔宝的庶长子，母为姬妾孙氏，嫡母沈婺华。
-- [陈伯义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f10245430.html) — 陈伯义（？—589年），字堅之，吳興郡長城縣（今浙江長興縣）人。南朝陳宗室，陳文帝陈蒨的第九子。
-- [祖君彦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33edb2f6ab.html) — 祖君彦（？—618年），北齐仆射祖孝徵之子。博学强记，属辞赡速。薛道衡推荐给隋文帝，隋文帝说：“就是杀斛律明月之人的儿子？朕不用他。”隋炀帝立，更加忌知名士，遂调他为东都书佐，检校
-- [蔡建德](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b59bbab3e6.html) — 蔡建德（?—?），隋朝末年人物，是瓦岗军李密的死士，奉命刺殺瓦岗军大司徒翟让。
-- [陈庄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-076c749446.html) — 陈庄（？—？），字承肅，南北朝人，陳後主的第八個兒子，皇貴妃張麗華所生，陈渊之同母弟。
-- [柴保昌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-88efaa3257.html) — 柴保昌，生卒年不详，绛郡人，隋末山西汾晋农民起义军领袖之一。
-- [无素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cbaa523efe.html) — 无素（?—?），吐谷浑王族，吐谷浑第十八任首领夸吕的孙子，第十九任首领世伏的哥哥的儿子。
-- [長孫孝政](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c73f8f43cd.html) — 長孫孝政（?—?），《元和姓纂》作長孫雅正，隋朝、唐朝初年河南郡洛阳县人，出自河南长孙氏。唐高祖的驸马。
-- [魯廣達](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd2afe95f7.html) — 魯廣達（531年—589年），字遍覽，扶風郿縣人，南梁、南陳官员。
-- [李士謙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f322e9ada7.html) — 李士謙（523年—588年），表字子約，小字客郎，趙郡平棘县（今河北省赵县）人，北魏到隋朝年间著名的隐士。
-- [紐回](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6db9017e67.html) — 纽回（?—?），字孝政，河东郡安邑县（今山西省夏县）人，隋朝人物。
-- [華秋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7daeb6cb07.html) — 华秋（?—?），隋朝人物，汲郡临河（今河南省浚县东）人。
-- [楊伯醜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12a400076e.html) — 杨伯丑（?—?），冯翊武乡（今陕西省高陵县）人，隋朝政治人物。
-- [張文詡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77e31a6ae4.html) — 张文诩（?—?），隋朝学者，河东人。
-- [章仇太翼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-583f81eff2.html) — 章仇太翼（?—?），后来改名卢太翼，字协昭，隋朝河间人。
-- [柳靖 (大都督)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-26a58e85cc.html) — 柳靖，字思休，南梁、西梁、北周、隋朝官员，河东郡解县（今山西运城市西南）人，柳遐之子，柳庄之兄。
-- [王仁则](https://feng20100326.github.io/obscure-knowledge/entries/wiki-946aa79200.html) — 王仁则（？—？），隋末唐初郑国皇帝王世充的哥哥齐王王世恽的儿子，619年，被王世充封为唐王。王世恽劝说王世充杀死隋朝的皇泰主杨侗，王世充派王仁则、家奴梁百年毒死杨侗。杨侗临终前说道
-
-### 化石（42 条）
-- [亞化石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ba560be95.html) — 亞化石，亦作半化石或準化石，泛指所有因時間不足或其他未能滿足化石化的條件而形成的生物殘骸，例如：骨塊、巢穴或排泄物。常見於數千年前的生物出土物，存在於岩洞或其他遮蔽物。
-- [微生物席](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cdc4cb780.html) — 微生物席也称菌毯，是一种主要由原核微生物（细菌和古细菌）组成的多层群落。微生物席生长在不同类物质的交界面上，大部分在水下或潮湿的表面上，但少数也能在沙漠中生存。 它们的生长环境温度
-- [左鎮動物群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56e66b6016.html) — 左鎮動物群（Chochen Fauna）是1932年台北帝國大學教授早坂一郎在臺南州新化郡左鎮庄發現的史前生物化石群，後在1984年由鹿兒島大學教授大塚裕之將其命名。
-- [安氏犬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40cb9629a4.html) — 安氏犬（学名：Canis antonii）是一种犬属化石。选型标本来自中国河南渑池仰韶村，时代可能为泥河湾期。早期研究将其归入归入异豺（Xenocyon），最新的评估则认为它是直隶
-- [Fossilworks](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7cd702ab8c.html) — Fossilworks（化石工廠）是一个古生物学線上資料庫，由美国古生物學家、悉尼麦考瑞大学高級教職員约翰·阿尔罗伊（英文：John Alroy）创建并维护，作為連結古生物学数据库
-- [欧洲湖鸟龙属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df79f14d33.html) — 欧洲湖鸟龙（学名：Eurolimnornis）是一个早白垩世翼龙目单型属。唯一已知物种科内特欧洲湖鸟龙（E. corneti）最初被鉴定为一个原始但本质上是现代鸟类（甚至一种疑似䴙
-- [澎湖動物群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21351d66d1.html) — 澎湖動物群是1975年在澎湖水道的海底撈起被發現，這些動物的化石包括了古菱齒象、古蝦夷鹿、日本古鹿、梅氏四不像、普氏野马、德氏水牛、長鬚山羊、野豬、老虎、斑鬣狗、海豚、長鬚鯨、長江
-- [化石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c764b8d05d.html) — 化石是保存在岩石中的古生物遗体、遗物或其生活活动留下的痕迹，常見的有动物骸骨、貝殼和植物遗存等。通过研究化石，科学家不仅能够了解生物的演化历程和人類的起源与发展，还可以据此推定地层
-- [指準化石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-00e2bfb6b4.html) — 指準化石（英語：Index fossils，又稱為標準化石、指標化石）是指一種可以被用來推知所處地層的地質年代之化石。其運作原理基於一個前提上：雖然沉積物可能會因為沉積時所處的環境
-- [伯吉斯頁岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f413818484.html) — 伯吉斯頁岩（英語：Burgess Shale）又譯博捷斯頁岩，位於加拿大西北的英屬哥倫比亞境內的落磯山脈。美國古生物學家查尔斯·都利特·沃尔科特於1909年首先發現。當地地質是黑色
-- [鈣板金藻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-774138554d.html) — 鈣板金藻（coccolithophores）又名球石藻、颗石藻，屬於定鞭藻門（Haptophyta）、钙板金藻科、钙板金藻属（Gephyrocapsa，也称桥石藻属），是海洋中的一
-- [微体化石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af2fb03d9f.html) — 微体化石是各地质时代沉积岩层中所保存的微小古生物化石，是微体古生物学主要的研究对象。微体化石可以作为地层学中划分地层、进行地质年代研究的重要依据，也可作为推断古环境和恢复古地理的标
-- [石松類](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9f69b16f3.html) — 石松类是一类維管植物，在取广泛定义时包括了起源时间最早的现存維管植物、其已滅絕的近緣類群以及工蕨類，出現於約四億一千萬年前，而狭义的石松类不包含工蕨类。此類植物藉由散佈孢子繁殖，並
-- [淮南生物群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62d5d1ecea.html) — 淮南生物群是1980年代初在中国安徽淮南市的前寒武纪沉积物中发现的宏观生物群。这些生物体的历史可以追溯到 8.4 亿至 7.4 亿年前 ，也即拉伸纪时期。
-- [貨幣蟲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ae099ece6.html) — 貨幣蟲（學名：Nummulites）是一種曾在新生代第三紀（Tertiary）大量生長的古老海生單細胞有孔蟲，存在於中生代末期到新生代早期。其化石呈大型扁豆狀，直徑約可達6公分。貨
-- [囉哩山蟲屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-116ded7edd.html) — 囉哩山蟲屬（屬名：Luolishania）又稱羅哩山蟲或儸哩山蟲，是屬於囉哩山蟲科的原始葉足動物，發現於中國雲南省玉溪市海口鎮的澄江化石地，屬於寒武紀時期的帽天山頁岩（黑林铺组玉案
-- [索爾恩霍芬石灰岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19cff72d5c.html) — 索爾恩霍芬石灰岩（德語：Solnhofener Plattenkalk；英語：Solnhofen Limestone）位於德國南部的著名採石場，該區生產的石灰岩多呈板狀，適於用作屋
-- [斑彩石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c74d35906.html) — 斑彩石（Ammolite）是一种類似蛋白石的有機寶石。主要發現于洛基山脉的东坡，成分来源是菊石貝殼的化石残骸，而菊石貝殼主要成分為霰石。斑彩石的商品名为Calcentin或Kori
-- [牙形石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-602345f7a5.html) — 牙形石（英語：conodont）是牙形石纲（学名：Conodonta）的水生脊椎动物（或有头类脊索动物），是一类已灭绝的史前无颌鱼，广泛生存于从寒武纪到侏罗纪早期近三亿年间的海洋生
-- [硅化木](https://feng20100326.github.io/obscure-knowledge/entries/wiki-637a83a0fa.html) — 硅化木，又称木变石，是远古树木的遗骸经过长期的化学元素替换过程（特指硅化过程）而形成的化石。生物以木质树的植物形式在地球上出现已久，遍及世界各角落，在世界六大陆都能发现。其中以松柏
-- [木化石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba052d717c.html) — 木化石是以化石的狀態保存著的木材。經過一段時間後，木材通常會是植物保留得最好（且最容易被找到）的一部份。木化石可能會也可能不會被石化。
-- [歐巴賓海蠍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-87c4586d6e.html) — 皇室歐巴賓海蠍（學名：Opabinia regalis）是歐巴賓海蠍屬（屬名：Opabinia）的模式種，也是唯一的物種。
-- [棘被螈屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc45a29648.html) — 棘被螈（屬）（學名：Acanthostega）又名棘螈、 棘魚石螈，一支已滅絕的坚头类動物，約在 3.65 億年前的晚泥盆世出现，是最早具有明顯四肢的脊椎動物，也是水生肉鰭魚類和陸
-- [劍齒虎亞科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9045590d8.html) — 劍齒虎亞科（Machairodontinae）是貓科下的一個亞科。牠包括了已滅絕的劍齒虎及一些犬齒只有些微增長的貓科。曾广泛分布于欧洲、亚洲、非洲、南美洲和北美洲的中中新世-晚更新
-- [疑源类](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0773085d69.html) — 疑源类（Acritarchs）是具有机壁的、亲缘关系不明的微体化石类群，很可能是多源的、具有不同亲缘关系的集合体。目前無法将它们归为任何已知的生物门类，但随着研究的深入，一些疑源类
-- [假托勒利叶属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85e87849f5.html) — 假托勒利叶属（Pseudotorellia Florin,1936），是银杏类植物的一个营养叶的形态属。
-- [阿爾迪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95ac21e79f.html) — 阿爾迪（阿非利卡語：Ardi）是現時於1992年發現，具有440萬年歷史的女性始祖地猿遺骸化石 ARA-VP-6/500 的綽號。
-- [過港貝化石層](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8b2524f86.html) — 過港貝化石層，是位於台灣苗栗縣後龍鎮南港里、海線鐵路附近的貝類化石層。2021年2月4日苗栗縣政府依《文化資產保存法》內的「自然地景、自然紀念物」將此處以「苗栗過港貝化石層」（後龍
-- [蜂巢蟲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9b41bf2d8.html) — 蜂巢蟲（學名：Alveolina）是一種生存於古新世贊尼特期至始新世的已滅絕海生單細胞有孔蟲，其化石呈橢圓形或球形且體型很大。蜂巢蟲的殼體由眾多的小殼室組成，內部長滿共生的藻類。它
-- [模铸化石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-155cf4d0e7.html) — 模铸化石（英语：fossil mold and cast）是古生物遗体留在岩层或围岩中的印痕和复铸物。根据与围岩的关系被分为5种类型：印痕化石、印模化石、模核化石、铸型化石和複合模
-- [恐龙化石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a5856b0e5.html) — 恐龙化石是恐龙的化石。目前已在全球各大洲發現恐龍化石，包含南極洲在內。
-- [三稜籽屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-298c3cac94.html) — 三稜籽屬（學名：Trigonocarpus），曾又名三角果屬，是種子蕨類植物的一個種子的形態屬，許多髓木目種子蕨的種子印模和鑄件化石都包含在此屬之下。
-- [松型毬果屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c6f31a8ec.html) — 松型毬果屬（學名：Pityostrobus），又名古松屬，是松科植物的一個毬果的形態屬，其下包含侏羅紀至白堊紀常見的各種松樹的毬果化石。
-- [希望螈目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c87fd748e7.html) — 希望螈目（學名：Elpistostegalia）為生活於泥盆紀晚期（約 385 - 374 百萬年前）肉鰭魚總綱下的一目，屬於較為進階的四足形類，親緣關係上比骨鱗魚目更為與四足類接
-- [地质记录](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a63f01a29a.html) — 地层学、古生物学和其他自然科学中的地质记录（geologic record）指的是整个层状岩层，也即由火山作用或风化碎屑（粘土、砂等）堆积形成的沉积物，这包括了所有化石内容以及它们
-- [生物地层学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3586171ca.html) — 生物地层学（英語：Biostratigraphy）是地层学的一个分支，其重点是利用岩石地层中所包含的化石组合来对比和测定岩层的相对年龄。生物地层学的主要目标是关联，证明一个地质剖面
-- [神奇囉哩山蟲屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e77b6e086e.html) — 海口神奇囉（ㄌㄨㄛ）哩山蟲（學名：Miraluolishania haikouensis）是神奇囉哩山蟲屬（學名：Miraluolishania）的唯一物種也是模式種。是在中國雲南
-- [小可愛蟲屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1be824cddc.html) — 始祖小可愛蟲（學名：Parvibellus atavus）是小可愛蟲屬（學名：Parvibellus）唯一的物種，屬於節肢動物門、恐蝦綱。生存在寒武纪第三期的中國，屬於澄江生物群。
-- [盎格魯斯球接子屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30a8f194a7.html) — 盎格魯斯球接子屬（學名：Anglagnostus）是球接子目球接子科下的一個屬。是美國地質學家本傑明·富蘭克林·豪厄爾（Benjamin F. Howell）於1935年發表的。其
-- [史丹利虾屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39d81349c9.html) — 史丹利蝦屬（學名：Stanleycaris），又音譯為斯坦利蝦屬，屬於節肢動物門、恐蝦綱、放射齒目、赫德蝦科底下的屬。其底下有兩個物種，耙肢史丹利蝦（學名：Stanleycaris
-- [马龙动物群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cb8e29a29.html) — 马龙动物群是一个主要产自中国西南红井哨组（或称沧浪铺组红井哨段）的海相动物群，由罗惠麟命名于1992年，标准剖面位于马龙红军哨。该动物群在西面以小江断裂带与时代更早的小石坝动物群相
-- [怪誕蟲屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77dfabb4b0.html) — 怪誕蟲屬（屬名：Hallucigenia）是一类已灭绝的寒武紀叶足动物，生存于约5.25亿至5.05亿年前，化石主要發現於加拿大伯吉斯頁岩及中国雲南澄江生物群。该属因早期复原曾被严
-
-### 中醫典籍（42 条）
-- [本草纲目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b1238eebd.html) — 《本草纲目》是一部集中国16世紀以前本草學大成的著作，明代万历六年（1578年）定稿，万历二十三年（1596年）在南京正式刊行，作者為醫學家、藥學家和博物學家李時珍。此著收录于《四
-- [東醫寶鑑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a77154dc4.html) — 《東醫寶鑑》（韓語：동의보감／東醫寶鑑）是朝鲜宣祖御医许浚所编撰的一部漢文医学著作，成书于1610年，1613年正式刻版刊行。《东医宝鉴》共有25卷，由内景、外景、杂病、汤液、针灸
-- [御纂醫宗金鑑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed23c476b2.html) — 《御纂醫宗金鑒》，全書九十卷，清乾隆朝時政府編著的大型醫學叢書，由供奉內庭太醫、太醫院右判吳謙奉敕主編，後收入《四庫全書》之中。《四庫全書總目提要》中，給與這套書籍相當高的評價。
-- [中药大辞典](https://feng20100326.github.io/obscure-knowledge/entries/wiki-749be9069c.html) — 《中药大辞典》是中华人民共和国成立后出版的第一部大型中药专业工具书，由南京中医学院（现南京中医药大学）编纂，于1958年至1966年完成初稿，1972年至1976年修订，1977年
-- [伤寒指掌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-954c4c5445.html) — 《伤寒指掌》，清朝医学著作，作者吴贞，字坤安。
-- [元亨疗马集](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76b1ce7ad8.html) — 《元亨疗马集》是中国古代一部兽医经典著作，刊行于1608年（明萬曆36年），作者为喻氏兄弟，兄喻仁，字本元，别号曲川；弟喻杰，字本亨，别号月川，皆為安徽六安市人。
-- [本草衍义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4718af942.html) — 《本草衍义》，又名《本草广义》、《圖經衍義本草》，北宋寇宗奭撰，共20卷。
-- [傷寒補亡論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-18aae1a155.html) — 《傷寒補亡論》，又名《仲景傷寒補亡論》，傷寒著作，共二十卷。宋郭雍著。
-- [洗冤集录](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33dead6282.html) — 《洗冤集錄》為宋朝人宋慈所作，以其從事刑獄中的驗屍經驗，並綜合當時的屍傷檢驗諸書而成的古代法医学書。這是世界最早的一部完整的法医学专书。明清两朝，均有人在实践经验的基础上不断地对此
-- [外臺秘要](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11695e061f.html) — 《外台秘要》，唐朝医学巨著，作者王焘。
-- [東醫壽世保元](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a64fa1756.html) — 《東醫壽世保元》（동의수세보원）是一部朝鲜民族傳統醫學著作，由朝鮮王朝末期醫學家李濟馬於1894年所著。全書共4卷，分為性命論、四端論、擴充論、臟腑論、醫源論、廣濟論、四象人辨證論
-- [質問本草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb640fab0b.html) — 《質問本草》是一部18世紀的醫書，撰成于1789年（清朝乾隆五十四年，日本宽政元年）。作者署名為琉球國的吳子善，一般認為是吳繼志。不過有學者認為此書的實際作者是尚穆王、尚溫王時代的
-- [黄帝外经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f00f0c1f25.html) — 《黃帝外經》首見於《漢書》卷三十，藝文志第五，方技類之醫經中，惟不見錄經文。相關之書目為：《黃帝外經》三十九卷或三十七卷。另有《扁鵲外經》十二卷。又有《白氏外經》三十六卷，《旁篇》
-- [名醫類案](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80a06d2b55.html) — 名醫類案是一部明代醫案著作。十二卷。江瓘編輯，其子應宿增補。成書于1552年。后經清乾隆年間魏之琇等重校，即今流通本。
-- [湯液經法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3557aa8c16.html) — 《湯液經法》，先秦時代中醫著作，相傳作者為伊尹。
 
 ---
 
