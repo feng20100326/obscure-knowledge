@@ -23,7 +23,6 @@ _captcha_cells/
 tools/_expanded_cats.json
 tools/_id_map.json
 
-
 # 运行时状态数据（不入库）
 _last_mail_date.txt
 _growth_history.json
@@ -45,7 +44,6 @@ tools/_ms_full.json
 
 _fetch_history.json
 
-
 # MCPB 构建产物与本地凭据（不入库）
 dist/
 _gh_tok.txt
@@ -53,4 +51,3 @@ _npm_token.txt
 
 # Node（根 package.json 引入 npm install 后产生的依赖目录）
 node_modules/
-package-lock.json
