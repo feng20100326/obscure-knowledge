@@ -57,8 +57,6 @@ print(d['size'], d.get('encoding'))   # encoding='none' → 对方读不到
 **下一步**：若下一轮仍未收录，改攻 Claim 路径或换目录站，不要再猜判据。
 """
 
-    return
-
 
 def main():
     with io.open(MANUAL, encoding='utf-8') as f:
