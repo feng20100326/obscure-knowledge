@@ -1,14 +1,14 @@
 运营CEO 每日汇报 · 独立站「偏门知识志」
 ==============================================
-时间：2026-12-23 08:00
+时间：2026-12-24 08:00
 站点：https://feng20100326.github.io/obscure-knowledge
 
 【一】内容资产（核心：供 AI Agent 引用）
-  条目总数：9931（唯一标题 9931，必须相等）
-  领域分类：639
-  置信度分布：9694条 原文可查（维基百科条目整，228条 存在争议，多种说法并列，1条 原文可查，1条 存在争议，附主要假说
-  sitemap URL：30444  |  llms-full 分册：50
-  较 2026-12-22：净增 629 条，分类 +20
+  条目总数：10387（唯一标题 10387，必须相等）
+  领域分类：649
+  置信度分布：10141条 原文可查（维基百科条目整，237条 存在争议，多种说法并列，1条 原文可查，1条 存在争议，附主要假说
+  sitemap URL：31822  |  llms-full 分册：52
+  较 2026-12-23：净增 456 条，分类 +10
 
 【二】Agent 消费通道可用性（每项都实测 HTTP 状态）
   api/manifest.json (Agent 冷启动清单) HTTP 200
@@ -29,7 +29,7 @@
   md/hlm-jiageng.md (单条Markdown) HTTP 200
 
 【三】站点可用性
-  首页 HTTP 200  |  sitemap HTTP 200（30444 个URL / 16 分片）  |  API HTTP 200  |  llms.txt HTTP 200
+  首页 HTTP 200  |  sitemap HTTP 200（31822 个URL / 16 分片）  |  API HTTP 200  |  llms.txt HTTP 200
   条目页实际可达：60 个
 
 【四】Agent 发现通道（核心：外部 AI 怎么找到并引用我们）
@@ -37,19 +37,20 @@
       官方 MCP Registry 收录：io.github.feng20100326/obscure-knowledge v1.3.0（status=active）
   · punkpeye/awesome-mcp-servers PR #24064：已推送
       punkpeye/awesome-mcp-servers PR #24064（99380 stars，生态最大列表）
-  · Glama 收录信号已补：仓库根目录 glama.json：已推送
-      Glama 收录信号已补：仓库根目录 glama.json（maintainers=[feng20100326]）——已收录样本 4/4 都有此文件
+  · Glama 三个收录判据全部满足并已验证：① README 的 mcpServers 代码块 ② 根目录 package.json ③ README <1MB：已推送
+  · MCP server 端到端可用性修复：fetch 间歇 ECONNRESET 已加重试：已推送
+      MCP server 端到端可用性修复：fetch 间歇 ECONNRESET 已加重试（3/3 成功），有回归测试 tools/test_mcp_server.py
   · llmstxthub.com PR #3429：已提交
       llmstxthub.com PR #3429（已创建，CodeRabbit 通过，等维护者合并）
   · YuzeHao2023/Awesome-MCP-Servers PR #1506：已提交
       YuzeHao2023/Awesome-MCP-Servers PR #1506（已创建，中文社区列表）
-  · Bing IndexNow：最近提交 30443 个 URL，8/16 端点接受
-      2026-12-23 05:18:03
+  · Bing IndexNow：最近提交 31821 个 URL，7/16 端点接受
+      2026-12-24 05:12:45
   · MCP 服务器：已发布（search_knowledge / get_entry / list_categories）
       https://github.com/feng20100326/obscure-knowledge/tree/main/mcp
 
 【四·附】传统搜索引擎（次要指标）
-  Bing         未收录  2,780,000 results
+  Bing         未收录  14,000,000 results
   百度           未收录  
   DuckDuckGo   未收录  
   百度说明：脚本直连被反爬拦截，本项不可测（需真实浏览器）
@@ -63,17 +64,18 @@
     · 人类能统治地球，因为我们是唯一会讲“虚构故事”的物种
 
 【六】今日动作
-  - 内容批次 2 次提交（最近：auto: nightly 12-23 04:24）
+  - 内容批次 2 次提交（最近：auto: nightly 12-24 04:24）
+  - 工程修复 2 项（fix(build): keep README under 1MB so directories c 等）
 
 【七】增长曲线（近 7 日）
   日期              条目总数    分类 sitemap URL   Agent通道
-  2026-12-17      5855   474       18051     16/16
   2026-12-18      6454   501       19875     16/16
   2026-12-19      7486   544       23014     16/16
   2026-12-20      8349   583       25642     16/16
   2026-12-21      8891   602       27287     16/16
   2026-12-22      9302   619       28537     16/16
   2026-12-23      9931   639       30444     16/16
-  期间净增：8558 条
+  2026-12-24     10387   649       31822     16/16
+  期间净增：9014 条
 
 —— 运营CEO

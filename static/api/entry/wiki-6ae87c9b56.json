@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6ae87c9b56",
+  "title": "凸分析",
+  "short_answer": "凸分析是研究凸函数与凸集性质的数学分支，其应用称作凸优化，是最优化理论的子分支。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「凸分析」",
+   "chapter": "凸几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%87%B8%E5%88%86%E6%9E%90"
+  },
+  "tags": [
+   "凸几何",
+   "凸分析"
+  ],
+  "body": [
+   "凸分析是研究凸函数与凸集性质的数学分支，其应用称作凸优化，是最优化理论的子分支。",
+   "== 凸集 ==",
+   "某向量空间X的子集C⊆X，若满足下列任意一条等价条件，就称其是凸的（convex）：",
+   "若0≤r≤1是实数，x,y∈C，则rx+(1−r)y∈C.",
+   "若0<r<1是实数，x,y∈C, x≠y,则rx+(1−r)y∈C.",
+   "f:X→[−∞,∞]始终是以扩展实数线[−∞,∞]=ℝ∪{±∞}为值域、以某向量空间的凸子集domain⁡f=X为定义域的映射。"
+  ],
+  "faq": [
+   {
+    "q": "凸分析是什么？",
+    "a": "凸分析是研究凸函数与凸集性质的数学分支，其应用称作凸优化，是最优化理论的子分支。（本条依据中文维基百科「凸分析」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "凸分析有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 凸集 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%87%B8%E5%88%86%E6%9E%90"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ae87c9b56.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6ae87c9b56.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%87%B8%E5%88%86%E6%9E%90"
+ }
+}

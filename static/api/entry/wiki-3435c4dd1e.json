@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-3435c4dd1e",
+  "title": "都市工程學",
+  "short_answer": "都市工程學（英語：municipal engineering、urban engineering）是研究構築都市，讓人可以安全、舒適地生活的工程學。也稱作都市工學。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「都市工程學」",
+   "chapter": "城市规划",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%83%BD%E5%B8%82%E5%B7%A5%E7%A8%8B%E5%AD%B8"
+  },
+  "tags": [
+   "土木工程",
+   "城市规划",
+   "工程學科"
+  ],
+  "body": [
+   "都市工程學（英語：municipal engineering、urban engineering）是研究構築都市，讓人可以安全、舒適地生活的工程學。也稱作都市工學。",
+   "== 都市工程學之分野 ==",
+   "基礎設施之構築技術",
+   "都市設計手法之研究和實踐",
+   "都市環境之分析評價",
+   "都市計畫之策定方法"
+  ],
+  "faq": [
+   {
+    "q": "都市工程學是什么？",
+    "a": "都市工程學（英語：municipal engineering、urban engineering）是研究構築都市，讓人可以安全、舒適地生活的工程學。也稱作都市工學。（本条依据中文维基百科「都市工程學」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "都市工程學有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 都市工程學之分野 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%83%BD%E5%B8%82%E5%B7%A5%E7%A8%8B%E5%AD%B8"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-3435c4dd1e.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-3435c4dd1e.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%83%BD%E5%B8%82%E5%B7%A5%E7%A8%8B%E5%AD%B8"
+ }
+}

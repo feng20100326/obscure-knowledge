@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **10387** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **10715** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -270,6 +270,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [莱奥什·雅纳切克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9255dec1f6.html) — 莱奥什·雅纳切克（捷克語：Leoš Janáček，捷克語發音：[ˈlɛoʃ ˈjanaːtʃɛk]，1854年7月3日—1928年8月12日），捷克作曲家、音乐理论家與民俗音樂學
 - [约瑟夫·约阿希姆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ee17947e8.html) — 约瑟夫·约阿希姆（德語：Joseph Joachim，1831年6月28日—1907年8月15日），匈牙利写法为约阿希姆·约瑟夫（Joachim József），匈牙利小提琴演奏家
 
+### 中草藥（113 条）
+- [厚朴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5cc749f94.html) — 厚朴（学名：Houpoea officinalis），又稱作川朴、赤朴、厚朴、朴仝、厚皮、烈朴，是木兰科厚朴属的一种植物。其樹皮用作中药材。
+- [毛葉杜鵑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7bec1b8af.html) — 毛葉杜鵑（學名：Rhododendron championae），又名刺毛杜鹃、毛鵑、大葉杜鵑、春鵑大葉種、太平杜鹃，杜鵑花科杜鵑花屬，屬於灌木或小喬木，首次於1849年在香港發現
+- [柴胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8f971d605.html) — 柴胡（拉丁文：Bupleuri Radix），《神農本草經》中稱為茈胡，為繖形科多年生草本植物北柴胡（Bupleurum chinense DC.）和紅柴胡（Bupleurum s
+- [一點紅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2bc4487f1.html) — 一點紅（學名：Emilia sonchifolia）， 又名紅背葉、羊蹄草、野木耳菜、花古帽（貴州）、牛奶奶、紅頭草（雲南）、葉下紅、片紅青、紅背果（海南）、紫背草（台灣），是菊科
+- [山桐子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21dcf2c0e3.html) — 山桐子（学名：Idesia polycarpa），也叫南天桐、椅樹、桐椅、水冬桐、水冬瓜，为杨柳科（原属大风子科）山桐子属的唯一一种。它是一种落叶乔木，生于东亚海拔400-2500
+- [忍冬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15ccb3ba55.html) — 忍冬（学名：Lonicera japonica），是忍冬科的一種植物，花称为金银花、也叫忍冬藤、金銀藤､ 密銀花､ 東銀花､ 小山花､ 忍冬草､ 鴛鴦草、雙花、毛金銀花、二寶花、雙
+- [何首烏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b01d1d6cfe.html) — 何首烏（學名：Fallopia multiflora），又名夜交藤、野苗、交藤、交莖、夜合、地精、桃柳籐、赤葛、九真藤、芮草、蛇草、陈知白、馬肝石、九真藤、瘡帚等。為蓼科植物，有雌
+- [台湾骨碎补](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c04ee5ab87.html) — 台湾骨碎补（学名：Davallia formosana），又名大叶骨碎补，为骨碎补科骨碎补属下的一个种，主要分布于‌台湾‌、福建、广东、海南、广西、云南等地，以及越南北部、柬埔寨等
+- [吊岩风](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f11d58847.html) — 吊岩风，别名：爬山虎，单吊根，上树蜈蚣。葡萄科爬山虎属植物-异叶爬山虎。拉丁学名：Parthenocissus heterophylla (Bl.)Merr.药用部分：异叶爬山虎的
+- [半夏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-491f3a21b3.html) — 半夏（學名：Pinellia ternata）又名三叶半夏（山西、河南、广西）、三步跳（湖北、四川、贵州、云南）、麻芋果（贵州）、田里心、无心菜、燕子尾、地慈姑、地鹧鸪、地文、和姑
+- [荜拔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-458f1ff8bb.html) — 荜拔（学名：Piper longum）是胡椒科胡椒属的植物。分布在斯里兰卡、马来西亚、印度、尼泊尔、越南以及中国大陆的福建、云南、广西、广东等地，生长于海拔580米的地区，多生在疏
+- [芫荽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8934782784.html) — 芫（yán）荽（suī）（学名：Coriandrum sativum），又名胡荽、香菜、盐须、香茜、臭菜，广东等地为避衰讳也称芫（）茜（）。芫荽屬一年生草本植物。在中東、地中海、印
+- [孜然](https://feng20100326.github.io/obscure-knowledge/entries/wiki-096c4f029b.html) — 孜然芹（學名：Cuminum cyminum），又名香旱芹，其果实作为香料时简称孜然（英語：cumin），又稱阿拉伯茴香、安息茴香、枯茗，伞形科孜然芹属一年生草本植物。原產自中东至
+- [番紅花 (香料)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a7311c690.html) — 番紅花或稱西紅花、藏紅花，是番紅花的雌蕊柱頭所製作的香料，因為其重量非常之低，所以若用重量衡量，番紅花會是世界上最昂貴的香料。
+- [芸香](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af359e81a4.html) — 芸香（學名：Ruta graveolens），別稱芸香草、小葉草、小香草、小葉香、雞鬼草、百應草、香草、臭草、臭艾、臭節草 、臭芙蓉、荆芥七及心臟草等，為芸香科芸香屬植物。本種種加
+- [雞骨草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2c3011dc1.html) — 雞骨草（學名：Abrus pulchellus subsp. cantoniensis，英文名稱：Prayer-beads），別稱廣州相思子、廣東相思子、 大黃草、黃頭草、黃食草、
+- [小木通](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1491861f8.html) — 小木通（學名：Clematis armandii，英文名稱：Armand Clematis、Evergreen Clematis，別稱木通、大木通、大淮通、川木通、淮木通、淡木通、
+- [沙参](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a0e646a42.html) — 沙参（学名：Adenophora stricta），又名泡参、白参、南沙参，是桔梗科沙参属的一种植物。
+- [川党参](https://feng20100326.github.io/obscure-knowledge/entries/wiki-371874639c.html) — 川党参（Codonopsis tangshen）为桔梗科党参属的一种植物，有时也被视为黨參的亚种（学名：Codonopsis pilosula subsp. tangshen），为
+- [翼齒六棱菊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92696162b3.html) — 翼齿六棱菊（学名：Laggera crispata）是菊科六棱菊属多年生草本植物。全草高1米左右，有强烈臭气。分布于非洲、中南半岛、印度以及中国大陆的贵州、云南、四川、广西、湖北等
+- [女菀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-008d455ffb.html) — 女菀（学名：Turczaninowia fastigiata），又稱菀、织女菀、女肠、羊须草、茆，为菊科女菀属下的一种多年生草本植物，也是該屬唯一一種，洗喜好生長在潮濕處，高30至
+- [莲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-baf5196198.html) — 莲（學名：Nelumbo nucifera；英語：lotus）是莲科莲属多年生草本出水植物，又称荷、荷花、蓮花，古称芙蓉、菡萏、芙蕖，梵名迦摩羅（梵語：कमल，羅馬化：kamala
+- [大花美人蕉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d4caa4274f.html) — 大花美人蕉（学名：Canna × generalis）也称水生美人蕉，是美人蕉科美人蕉属三个物种——粉美人蕉（C. glauca） 、 美人蕉（C. indica） 及鸢尾花美人蕉
+- [花旗参](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96cb8e0445.html) — 西洋参，又名花旗参（學名：Panax quinquefolius），是人参的一种。原產於美國北部到加拿大南部一帶，以安大略省和威斯康辛州為主。美国旧称为花旗國，花旗参由此得名。此外
+- [香附子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cccaea9bf0.html) — 香附子（学名：Cyperus rotundus），別名莎草、大香附、香頭草、土香草、土香（臺灣和閩南一帶）、水香稜、地藾草，為莎草科的多年生草本植物，莖直立，三棱形，高40厘米；葉
+- [羊躑躅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4587aa02b5.html) — 羊躑躅（學名：Rhododendron molle），別稱黃杜鵑（本草蒙荃）、黃花杜鵑、黃花女、黃牯牛花、黃喇叭花、黃色映心紅、黃躑躅、鬧羊花（本草綱目）、鬧頭花、驚羊花、驚羊草、
+- [東北紅豆杉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06ddaff87b.html) — 東北紅豆杉（学名：Taxus cuspidata），又稱紫杉、日本紅豆杉、赤柏松、紫柏松、朱樹。其木材紋理細緻、色澤美麗且具有香味，被視為良好的建築及家俱用材，比重約為0.51，心
+- [三七](https://feng20100326.github.io/obscure-knowledge/entries/wiki-08b8ded950.html) — 三七（学名：Panax notoginseng）又稱三七草、三七仔、參漆草、蔘三七、田七、土三七、血山草、六月淋、蠍子草、山漆、田漆，为五加科人参属的物种，是雲南白藥的主要成分。主
+- [乌拉草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd48625711.html) — 乌拉草（学名：Carex meyeriana），也称“靰鞡草”，是莎草科薹草属的植物；曾被誉为中国东北三宝之一。
+- [爬墙虎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-866f39f26c.html) — 爬墙虎（学名：Parthenocissus tricuspidata）又名爬山虎、地錦、土鼓藤、红葡萄藤，屬葡萄科地錦屬。原產朝鮮半島、日本及中國華北和東北地區。
+- [石菖蒲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e84be4476.html) — 石菖蒲（学名：Acorus gramineus），又稱金錢蒲、堯韭、昌陽、山菖蒲、石蜈蚣、水劍草，屬菖蒲科，為禾草狀的多年生草本植物，其根莖具氣味，根莖常作藥用。
+- [黨參](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3325415507.html) — 黨參（学名：Codonopsis pilosula）為中國常用的傳統補益藥，古代以山西上党地区出产的党参为上品。
+- [泽泻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac4856bafe.html) — 泽泻（学名：Alisma plantago-aquatica），又名藚、水舄。为多年生沼生草木，属泽泻科。其根状茎较短，叶子呈长椭圆形，基生。泽泻夏季开白花，排成大型轮状分枝的圆锥
+- [貓耳菊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3824be1665.html) — 貓耳菊（學名：Hypochaeris radicata），又名貓兒菊、貓葉菊、貓耳葉菊、假蒲公英猫儿菊，日本名為豚菜，是一種多年生的草本植物，一般在草地上發現。貓耳菊是歐洲的原生植
+- [黄芩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c67c519bbc.html) — 黄芩（學名：Scutellaria baicalensis；英語：Chinese skullcap）是唇形科黄芩属的一种植物。黄芩的根是一种草药，味苦、性寒，能清热燥湿、泻火解毒、
+- [九眼独活](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e601be9c8.html) — 九眼独活（学名：Aralia cordata）是五加科楤木属的植物。又名食用土當歸。种名cordata意为心形的。
+- [老鼠簕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb1bf634ca.html) — 老鼠簕（學名：Acanthus ilicifolius）；簕注音：ㄌㄜˋ；拼音：lè；粵拼：lak6））是爵床科老鼠簕属的一種灌木，高0.5—1米（1英尺8英寸—3英尺3英寸）。其
+- [大萼党参](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f0d7ff991.html) — 大萼党参（学名：Codonopsis macrocalyx）是桔梗科党参属的植物。分布于缅甸以及中国大陆的西藏、云南、四川等地，生长于海拔2,800米至3,700米的地区，一般生长
+- [雷公藤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3323f79dc.html) — 雷公藤（学名：Tripterygium wilfordii），別名黃藤、黃藤草、黃藤根、黃藤木、黃臘藤、莽草、水莽、水莽草、水莽子、水莽兜、斷腸草、蒸龍草、紅紫根、紅柴根、震龍根、
+- [地枫皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25c6f66339.html) — 地枫皮（学名：Illicium difengpi）为五味子科八角属的植物，为中国的特有植物。分布于中国大陆的广西等地，生长于海拔200米至1,200米的地区，一般生长在石灰岩石山山
+- [粉防己](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8896f47ce1.html) — 粉防己（学名：Stephania tetrandra），又名石蟾蜍，为防已科千金藤属的植物。含多种生物碱，包括粉防己鹼（Tetrandrine，又名汉防己甲素）、防己诺林碱（Fan
+- [秋牡丹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-561d35d242.html) — 秋牡丹（学名：Anemone hupehensis var. japonica），又名吹牡丹、土牡丹、秋明菊、貴船菊，为毛茛科銀蓮花屬打破碗花花的变种。分布於日本以及中国大陆的云南
+- [地丁草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d6ce3e6a9c.html) — 地丁草（學名：Corydalis bungeana），又名地丁、苦地丁、小雞菜，是一種紫堇屬的草藥，全株洗淨、曬乾、切斷後可以煎湯或搗汁的方式入藥，亦可搗敷塗抹於患部。
+- [牛耳楓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-635888aea5.html) — 牛耳楓（學名：Daphniphyllum calycinum，英文名稱：Calyx-shaped Daphniphyllum、Calyx-shaped Tigernanmu），別稱
+- [大香葉樹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40930d63ab.html) — 大香葉樹（学名：Lindera megaphylla），也叫黑壳楠，为樟科釣樟屬下的一个种。
+- [小鱼仙草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3de7bf912f.html) — 小鱼仙草（学名：Mosla dianthera），也叫粗鋸齒薺薴，别名土荆芥、假鱼香、野香薷、热痱草、痱子草、月味草、红花月味草、姜芥、四方草、山苏麻、疏花荠宁，为石荠苧属下的一种
+- [双盖蕨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb1f1e60e3.html) — 双盖蕨（学名：Diplazium donianum），又名大羽双盖蕨、细柄双盖蕨、梳篦叶、大克蕨，为蹄盖蕨科双盖蕨属下的一个种，生长于低海拔的亚热带林地。有清热解毒的功效，可治黄疸
+- [赶黄草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-29cc3edc52.html) — 赶黄草（學名：Penthorum chinense Pursh），又名扯根菜，俗名山黃鱔、水楊柳、水澤蘭，是四川古蔺出产的一种中藥材、苗醫藥材，當地苗人稱之為神仙草，生長在約海拔1
+- [林投](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c8b8f1f7e.html) — 林投（學名：Pandanus tectorius），古作菻荼，別稱露兜樹、野菠蘿、假菠蘿、海菠蘿等，為露兜樹科露兜树属下的一個物种，原產於馬來界，澳大利亚東部及太平洋三大島群。林投
+- [罌粟茶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57be9dc417.html) — 罌粟茶（英語：Poppy tea），一種草藥飲品，其中含有罌粟稈或罌粟籽。罌粟茶的原料可能來自罌粟目中的許多品種，但以罌粟（Papaver somniferum）最為常見，這種植物
+
 ### 數學小作品（110 条）
 - [伯努利分布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76ad7a2193.html) — 伯努利分布（英語：Bernoulli distribution），又名两点分布或者0-1分布，是一個離散型概率分布，為紀念瑞士科學家雅各布·伯努利而命名。若伯努利試驗成功，則伯努利
 - [仿射联络](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b48180eb5.html) — 仿射聯絡是微分幾何中定義在流形上的幾何概念，連接了鄰近幾點上的切空間，使得在流形上的切向量場可以求導。仿射聯絡的概念起源於19世紀的幾何學和張量微積分，但那時並沒有被完備的定義出來
@@ -477,6 +529,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [古怪蟹屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31632e2a9e.html) — 古怪蟹屬（學名：Archaeogeryon）是怪蟹科下已滅絕的一個屬，生存於早中新世，為生活在深水中的肉食性螃蟹。其化石僅發現於智利。
 - [中鱟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9a210cbf4.html) — 中鱟（學名：Mesolimulus）是一屬已滅絕的鱟，生存於晚侏羅世，為現存鱟的祖先。其化石分布於英格蘭、西班牙、西伯利亞和摩洛哥等地，最著名的樣本被發現於德國巴伐利亞州索倫霍芬石
 - [網孔貝屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d31e7d753.html) — 網孔貝屬（學名：Dictyothyris）是網孔貝科下已滅絕的一個屬，生存於侏羅紀至早白堊紀，牠們生活在海底鬆軟的泥質沉積物中，附著在貝殼碎片上。
+
+### 城市规划（101 条）
+- [敷地計畫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-081c697b57.html) — 敷地計畫（英語：site planning）是在土地安排結構物，並用來形成其間空間樣式的一種藝術，為結合建築學、工程學、景園建築學與都市計畫學的一門藝術。
+- [代謝運動](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa1ad8d913.html) — 代謝運動（日語：メタボリズム）是1950年代末至1970年代初期興起於日本的戰後建築運動，由一群日本建築師、城市規劃師及設計師共同倡議。該運動以生物學中的「新陳代謝」概念為名，主張
+- [建築修復](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21972c920c.html) — 建築修復是指對不可移動的建築物的修理與維護。它廣義上包括對所有非臨時建築的保養、維修；狹義上指保護、修復重要歷史建築或其他具有代表性的建築，以延長其壽命，延續其實用功能和文化價值，
+- [雅典憲章](https://feng20100326.github.io/obscure-knowledge/entries/wiki-689b24e2df.html) — 《雅典憲章》（法語：Charte d'Athènes），是法國-瑞士知名建築師勒·柯布西耶於1933年提出，並在1943年正式出版的一份有關於城市規劃的文件。該憲章是基於勒·柯布西
+- [城市美化运动](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8df6ffa168.html) — 城市美化运动（City Beautiful Movement）是1890年代和1900年代在北美洲达到繁荣的建筑和城市规划领域的进步主义改革运动，意图在城市进行美化，兴建宏伟的纪念
+- [建蔽率](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97287b9a61.html) — 建蔽率，又稱建蔽率或建筑覆盖率，係指建築基地上，建築物的水平投影面積與建築基地面積的比值。因此容積率管制屬立體管制，而建蔽率則屬平面管制，在台灣屬於建築管制單位。
+- [新都市主義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b6cec64f5.html) — 新都市主義（英語：New urbanism）是一種城市設計的理念，該理念希望建設可以容納各種不同住房和工作崗位的步行社區，並改善環境。新都市主義起源於20世紀80年代初的美國，並逐
+- [生态城市](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0bee11e54f.html) — 生态城市（Eco-city）又稱永續城市（Sustainable city），是一種趨向盡可能降低對於能源、水或是食物等必需品的需求量，也盡可能降低廢熱、二氧化碳、甲烷與廢水的排放
+- [都市衰退](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91aed1779f.html) — 城市衰退（英語：urban decay）是一個城市、或城市的一部分，逐漸變得失修、荒廢的過程。通常伴隨這個過程產生的現象包括去工業化、去城市化、人口流失、財產放棄、高失業率與犯罪率
+- [城市整合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a31445be6.html) — 城市整合（也称城市集约，Urban consolidation），是指一组不同的规划政策，旨在更好地利用现有的城市基础设施，鼓励发展现有的城市化区域（所谓的“棕色地块”）而非未城市
+- [建成区](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174b73cb62.html) — 建成区（英語：built-up area），是一種地理和市政概念，與都市計畫息息相關，一般指城市中的城市化区域，其面積大小亦能反映一座城市的城市化進程。
+- [都市社會學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f38a352847.html) — 都市社會學（英語：Urban sociology）是社會學的分支之一，是以都市為主體，對都市內社會結構、社會組織、社會心理、社會問題、社會發展規律等等作研究對象的科學。
+- [城中村](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f267f4df68.html) — 城中村是指留存在城市区域内的传统乡村，是中国地区城市化进程中出现的一种特有的现象。在1978年开始改革开放后的30多年间里，一些经济发达地区（如珠三角、长三角、环渤海、直辖市、省会
+- [噪音污染](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cf8b15d2b.html) — 噪音污染（英語：Noise pollution，也稱聲音污染英語：sound pollution）指的是噪音或聲音的傳播，對人類活動或是動物生命產生的各式影響，其中大部分在某種程度
+- [土地創富投資](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c894141aa2.html) — 土地創富投資（英語：land banking），又稱土地儲蓄、或策略性土地投資，其做法是購買未經開發的土地，並持有一段時間直至這有利可圖時出售給其他買家，以賺取利潤。
+- [再城市化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2a81cbd19.html) — 再城市化（英語：Reurbanization），也称为再城镇化，是城市化发展进程的一个阶段，是针对逆城市化而言的一个应对过程，使得城市因发生逆城市化而衰败的城市中心区再度城市化的过
+- [城市承载力](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02ef16e0f0.html) — 城市承载力（英語：urban carrying capacity），是指一个城市在可以预见到的期间内，利用本地能源、自然资源和智力、技术等条件，在符合其社会文化准则的物质生活水平条
+- [都市工程學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3435c4dd1e.html) — 都市工程學（英語：municipal engineering、urban engineering）是研究構築都市，讓人可以安全、舒適地生活的工程學。也稱作都市工學。
+- [城市規劃師](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef69dd3921.html) — 城市规划师（英語：Urban planner，又称城镇规划师，简称规划师）是负责城市规划与设计的专业人士。其核心工作旨在强化社区土地利用与基础设施的有效性，从而推动城市及周边区域的
+- [市區重建局 (新加坡)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac52af757b.html) — 市區重建局（英語：Urban Redevelopment Authority，簡稱：URA；馬來語：Lembaga Pembangunan Semula Bandar），於1974
+- [门户城市](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47815281f1.html) — 门户城市或稱玄關城市（英語：Gateway City）是具有良好自然条件区位，并控制腹地的进口和出口之城市，即承担一个区域门户职能的城市。作为腹地的进出口控制中心，门户城市通常为拥
+- [城市规划区](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab3a2f7590.html) — 城市规划区，也称城乡规划区，简称规划区，是中国大陆编制城市总体规划或城乡总体规划所划定的地域范围，一般包括市区、郊区和城市发展需要控制的地区，亦可包括乡镇和村庄等需要控制的地区。随
+- [TOLD开发模式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a91a205636.html) — TOLD开发模式，又称旅游为导向的土地综合发展（英語：Tourism-oriented Land Development，TOLD），是指在一片较大规模的地区范围内，以旅游开发为导
+- [里坊制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8235a861b5.html) — 里坊制，又稱「坊市制度」，是一种基于《周礼》的城市布局，城市遵循中轴对称布局，以贯通全城的大街为中轴，左右完全对称，城内居住区像棋盘一样切割成一个个小方格。唐长安城、新罗王城、日本
+- [巴黎改造](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3161b1769a.html) — 巴黎改造或奥斯曼工程（法語：travaux haussmanniens）是指19世紀时期法兰西第二帝国皇帝拿破仑三世在位时由法国塞纳省省长喬治-歐仁·奧斯曼和拿破仑三世所規劃的法國
+- [私有公共空間](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1a8468ae4.html) — 私有公共空間（英語：privately owned public space (POPS) / privately owned public open space (POPOS)）
+- [带状发展](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b75e05346e.html) — 带状发展（英語：ribbon development）是一类地理学概念，指人类聚落辐射方向，呈狭长带状发展或是指文化产业空间布局突破传统区域环状分布而代之以线性带状分布。这类发展在
+- [低影响开发](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6302aa73f5.html) — 低影响开发（Low-impact development，LID，又譯低衝擊開發），也被称为低影响设计（Low Impact Design，LID）或低影响城市设计和开发（Low 
+- [海绵城市](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c78b2bd61.html) — 海绵城市是一種在城市中建設防洪防澇並兼有生態環保功能的新型城市模型，將城市比喻為海绵，在降水时能吸水、蓄水、渗水、净水，而平时则可“挤”出收集的雨水来利用。海绵城市概括而言有“渗、
+- [合併 (政治)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c0492bec9.html) — 在政治學、公共行政學或都市計畫中，廣義的合併（英語：merger / consolidation / amalgamation）是指在一個主權實體內部，兩個（或以上）政府組織、市政
+- [交通寧靜化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e6781dafb.html) — 交通寧靜化（英語：traffic calming），又稱交通穩靜化、交通靜穩化、交通安定化、交通镇静化或交通稳化等，是采用物理设计和其他措施来提高驾驶者、行人和骑行者安全的技术领域
+- [防御空间](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74a49aab6d.html) — 防御空间（英語：Defensible space，又译防卫空间、可防御空间、可防卫空间、防御性空间）是建筑师和城市規劃師奥斯卡·纽曼（Oscar Newman）提出的有关预防犯罪和
+- [附屬住宅單元](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2799cb1ede.html) — 附屬住宅單元（英語：accessory dwelling unit，缩成ADU），又称为二級單元（英語：secondary suite），是建造到现有的住宅建筑物的從屬單元。在某些
+- [城市增长边界](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd0374658d.html) — 城市增长边界（英語：urban growth boundary，UGB，在中国的国土空间规划中称为城镇开发边界）是为了控制城市蔓延而划定的区域边界，其最简单的形式是规定边界内的区域
+- [韧性城市](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14900cb90c.html) — 传统上， 城市韧性（英語：urban resilience）定义为“城市系统及其居民在各种冲击和压力下保持正常运作，且积极适应并能转向可持续发展”。因此，一座韧性城市就是对自然和人
+- [都市主義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1f76035b9.html) — 都市主義（英語：Urbanism），是對城鎮居民居住在建成環境的研究。
+- [城市经济学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4b67675ae.html) — 城市经济学广义上是对城市地区的经济研究；因此，它涉及使用经济学工具来分析城市问题，例如犯罪、教育、公共交通、住房和地方财政。更具体而言，它是研究城市空间结构以及家庭和企业区位的微观
+- [市长盟约](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b92d678e46.html) — 市长盟约（英語：Covenant of Mayors）是一个由各地方当局参与的欧洲合作运动。市长盟约签署者自愿承诺在其领土上提高能源效率和使用可再生能源，以支持欧盟在2020年之前
+- [1976年城乡规划法令](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c53705265.html) — 1976年城乡规划法令（馬來語：Akta Perancangan Bandar dan Desa 1976；英語：Town and Country Planning Act 197
+- [马来西亚土地用途分类](https://feng20100326.github.io/obscure-knowledge/entries/wiki-72b71587c3.html) — 马来西亚土地用途分类（馬來語：Klasifikasi Guna Tanah Malaysia）是马来西亚联邦政府用于规范和记录全国土地实际利用情况的官方地理信息系统（GIS）标准。
+- [女性安全審計](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dfbad7011f.html) — 女性安全審計（英語：Women's Safety Audit），是藉由女性參與來評估城市公共空間安全的工具。
+- [城市设计](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b523ca372.html) — 城市设计（英語：Urban design，台湾作都市设计），具体定义在建筑界和规划界众说纷纭，通常是指以城市作为研究对象的设计工作，介于城市规划、景觀建築与建筑设计之间的一种设计。
+- [容积率](https://feng20100326.github.io/obscure-knowledge/entries/wiki-561b1bd3c0.html) — 容积率（英語：floor area ratio, plot ratio），香港称地积比率，是指总建筑面积与建筑用地面积的比值，指的是在既有土地面積上，建筑的總樓層面積可以達到多少。
+- [建筑间距](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9bdf77c4b.html) — 建筑间距简而言之就是指建筑之间的距离，其具体计算方法可能因地而异。在中国大陆，建筑间距可分为日照（正向）间距、侧向间距和消防间距。城市规划特别是在详细规划中对建筑间距有严格要求，这
+- [郊區](https://feng20100326.github.io/obscure-knowledge/entries/wiki-304d9cb45b.html) — 郊區（英語：suburban，或簡稱suburb，亦稱近郊、鄰近都市區域、市郊）是指城市外圍人口較多的區域。通常是商業區較少，而以住宅為主，或者還有相當程度農業活動但屬於都市行政轄
+- [都市生態學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96be58f4ed.html) — 都市生態學是研究城市環境中生物體之間及其生物體與周圍環境的關係的科學研究。城市環境是指以高密度住宅和商業建築、鋪裝路面以及其他與城市有關的因素為主的環境，這些因素形成了一種獨特的景
+- [中心地理論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-589d1cf40d.html) — 中心地理論（德語：System zentraler Orte），出自德國地理學家克里斯塔勒於1933年出版的著作《地圖的中心說》中。著作裡克里斯塔勒以系統性的科學概念，配以數學計算
+- [水岸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0284ab1d88.html) — 水岸（英語：Waterfront）是對城市或集鎮內靠近岸邊地區的稱呼，可泛指瀕臨海、河、湖等各種水體的土地開發區塊。
+- [鄰里社區](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d740e0b5fe.html) — 鄰里社區（英語：Neighbourhood），也非正式地稱為街區、街坊，是指都市、市鎮等城鎮地帶內的一種社區。近鄰社區中的居民互相之間為鄰居、鄰里、厝邊、鄰舍、鄰人、近鄰、隔壁等，
+- [同心圓模式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2ba076a64.html) — 同心圓模式（英語：Concentric zone model），又稱為伯吉斯模式（Burgess model），是第一個用於解釋社會階層於城市內的分布的模型。此模式於1924年由社
 
 ### 整数数列（98 条）
 - [斐波那契数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e05fb05c85.html) — 斐波那契数（意大利语：Numero di Fibonacci），又譯為菲波拿契數、菲波那西數、斐氏數、黃金分割數、費氏數列。所形成的數列稱為斐波那契数列（意大利语：Successi
@@ -945,6 +1049,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [伊奧拉尼宮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1639be9f9.html) — 伊奧拉尼宮（英語：ʻIolani Palace）位於美國夏威夷州的檀香山市，它是夏威夷王室住所之一，由夏威夷王國國王卡拉卡瓦所建造的歐洲風格式皇宮。在1893年夏威夷王國遭到推翻後
 - [家庭保險大樓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71b8edc427.html) — 家庭保險大樓（Home Insurance Building），世界第一幢摩天大樓，建于1885年，位於美國伊利諾州的芝加哥，樓高10層，42米，公認為世界第一幢摩天建築，由美国建
 - [凯旋门 (平壤市)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ebf7a7856.html) — 平壤凱旋門（朝鮮語：개선문／凱旋門）位於朝鮮民主主義人民共和國首都平壤市之牡丹峰區的牡丹峰大街及凱旋大街的交界處，地處牡丹峰的西麓，鄰近金日成競技場及凱旋青年公園。
+
+### 罕見疾病（74 条）
+- [普卢默-文森综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e46ecdc7c.html) — 普卢默-文森综合征（Plummer-Vinson syndrome，PVS）又称佩特森-凯利综合征（Paterson-Kelly syndrome）（英），简称普-文综合征，旧称缺
+- [先天性遗传多毛症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40213547da.html) — 先天性遗传多毛症（hypertrichosis）是一种返祖现象，患者一般在出生后不久全身就长满了乌黑而坚硬的毛，有如傳說故事中的狼人，因此又稱狼人綜合症。患者身体其他状况与常人无异
+- [大疱性表皮鬆解症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b01f8e2422.html) — 大疱性表皮鬆解症（epidermolysis bullosa，EB）又稱表皮溶解水疱症，是一组皮肤和黏膜出现大疱（bulla）的遗传性结缔组织病。由角蛋白或胶原基因突变引起，导致蛋
+- [原发性CD4+淋巴细胞减少症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-797ad410ba.html) — 原发性 CD4+ 淋巴细胞减少症 (idiopathic CD4+ lymphocytopenia, ICL) 是一种极为罕见的综合徵。 发病时, 患者体内的 CD4+ T 淋巴细
+- [常染色体显性多囊肾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a43000527.html) — 常染色体显性多囊肾（Autosomal dominant polycystic kidney disease，ADPKD）又称为成人型多囊肾，是一种遗传性全身性疾病，主要影响肾脏，
+- [古巴斯捷氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07ec4814c1.html) — 古巴斯捷氏症候群（Goodpasture syndrome，GPS），又稱古德巴斯捷氏病（Goodpasture's disease）、肺出血腎炎症候群、抗腎小球基底膜抗體病（an
+- [Β-酮硫解酶缺乏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27558a14b6.html) — β-酮硫解酶缺乏症是一种罕见的常染色体隐性代謝疾病，全世界仅报告有50至60例。患者机体无法正确处理異亮氨酸或脂质分解产物，典型发作年龄为6个月至24个月。
+- [壞疽性膿皮症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbbb63918d.html) — 壞疽性膿皮症（英語：Pyoderma gangrenosum，縮寫成 PG）是一种皮膚病，通常先出现小肿块，再逐渐扩大为溃疡，面積隨後逐渐變大。溃疡边界清晰，常合併疼痛。虽然最常出
+- [泄殖腔外翻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee2d57bf51.html) — 泄殖腔外翻（ CE ）是一種嚴重的先天性缺陷，導致大部分腹部器官（如膀胱和肠道）外露。該缺陷通常會引起膀胱、生殖器官和肛門的分裂。它有時也被稱為 OEIS 綜合徵。
+- [剝脫性骨軟骨炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c26fb8c4b.html) — 剝脫性骨軟骨炎（英語：Osteochondritis dissecans，普遍縮寫為OCD或OD）是一種關節軟骨和下層的軟骨下骨中形成碎裂的關節疾病。剝脫性骨軟骨炎會造成受損關節的
+- [斑色鱼鳞癣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85201e4a01.html) — 斑色鱼鳞癣，又称为小丑鱼鳞癣（Harlequin-type ichthyosis ，在英文还有Harlequin ichthyosis、ichthyosis congenita、I
+- [先天性痛覺不敏感合併無汗症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-739dbf1524.html) — 先天性痛覺不敏感合併無汗症（congenital insensitivity to pain with anhidrosis，CIPA）又称先天性无痛无汗症、遗传性感觉和自主神经病
+- [C型尼曼匹克氏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45d32e17e4.html) — C型尼曼匹克氏症（Niemann–Pick disease, type C、NPC）是一種具有遺傳性和不可逆性的慢性惡化性腦脊髓交感神經疾病，然而可以被治療。C型尼曼匹克氏症的最低
+- [瀰漫性泛細支氣管炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95116153b4.html) — 弥漫性泛细支气管炎（英語：Diffuse panbronchiolitis，缩写：DPB）是一种病因尚未明确的进行性炎性肺部疾病，以细支气管为主要受累部位。当疾病累及整个肺部时称为
+- [三叉神經痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fe8d306b6.html) — 三叉神经痛（trigeminal neuralgia，TN，TGN）是局限于三叉神经的一个或两个分支区域内，以出现严重、阵发、短暂、单侧、电击样疼痛为特征的神经痛。三叉神经痛一般仅
+- [XMEN病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54f7a36ff0.html) — XMEN病是一種罕見遺傳性免疫疾病。英文病名簡寫XMEN，其全名為「X染色體性聯免疫缺乏合併鎂缺乏(M)、EB病毒(E)、腫瘤(N)」。疾病特徵為CD4+淋巴球不足、嚴重慢性病毒感
+- [恶性高热](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12919741f5.html) — 惡性高熱（malignant hyperthermia，MH）又称致命高熱，是某些全身麻醉药引起的全身骨骼肌强烈收缩、体温急剧升高及进行性循环衰竭的代谢亢进危象，属于常染色体显性遗
+- [副甲狀腺功能低下症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7f2a61712.html) — 副甲狀腺功能低下症（英語：Hypoparathyroidism）為一種罕見疾病，是由於副甲狀腺分泌之副甲狀腺素（PTH）不足導致的內分泌疾病。副甲狀腺功能低下症可能造成低血鈣，相關
+- [伊米苷酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-411ad8e906.html) — 伊米苷酶（商品名：思而赞，英文名称：Cerezyme）是由赛诺菲研发1994年在美国上市，罕见病戈谢病注射剂特效药。2009年开始，思而赞进入中国大陆。
+- [掌腱膜攣縮症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dce43a472.html) — 掌腱膜攣縮症（英語：Dupuytren's contracture）是一种造成一根或多根手指永久弯曲的疾病。开始时通常只是手掌皮肤下出現小而硬的结节，随着时间而恶化，直到手指无法再
+- [化膿性汗腺炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5908deac1e.html) — 化膿性汗腺炎（Hidradenitis suppurativa，HS）又名反常性痤瘡（acne inversa）。它是一种慢性皮膚病，會反复出现膿瘍  。这些伤口通常很痛，且会破裂
+- [先天性巨結腸症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2dbfbe1721.html) — 先天性巨结肠（Hirschsprung disease，简称HSCR）又称肠无神经节细胞症，是引起儿童肠梗阻最常见的消化系统先天发育异常性疾病。它的发病机制主要涉及胚胎发育期肠神经
+- [淋巴管平滑肌瘤病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-633d627448.html) — 淋巴管平滑肌瘤病（lymphangioleiomyomatosis，LAM）又称淋巴管肌瘤病、淋巴管平滑肌增生症，是一种罕见、进行性、多系统疾病，多以肺部弥漫性囊性病变为特征，為弥
+- [特雷徹·柯林斯症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-227f867ce9.html) — 特雷徹·柯林斯症候群（Treacher Collins syndrome，TCS）是一種先天性臉頰骨及下頷骨發育不全疾病，又稱為下頷骨顏面發育不全症，它也是第一腮弓症候群的其中一種
+- [皮纹病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2210ec7996.html) — 皮紋病（英語：Adermatoglyphia）是一個非常罕見的遺傳疾病，會導致患者沒有指紋。目前全世界只有四個已知的大家庭受此情況影響。
+- [肌萎缩侧索硬化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e76020b62.html) — 肌萎缩侧索硬化（英語：amyotrophic lateral sclerosis，缩写：ALS）又称肌萎缩性侧索硬化症，是一种运动神经元疾病，以大脑皮质锥体细胞、脑干运动神经核和脊
+- [罕见病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7f34669b7.html) — 罕见病（rare disease），或稱罕见疾病，是指仅在极少数人身上发生的稀罕病症，所以也被称为孤儿病。
+- [貓叫症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcea2fd54c.html) — 猫叫综合征（英語：Cri du chat syndrome），也称貓哭症、貓啼症、5號染色體短臂缺失症候群（chromosome 5p deletion syndrome），是一種
+- [腺苷脱氨酶缺乏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-671e8d6bd7.html) — 腺苷脱氨酶缺乏症（英語：Adenosine deaminase deficiency）缺乏症是一種體染色體隱性遺傳疾病，會破壞免疫系統並導致嚴重複合型免疫缺乏症（SCID）。此病的
+- [進行性骨化性纖維發育不良](https://feng20100326.github.io/obscure-knowledge/entries/wiki-611778131a.html) — 進行性骨化性纖維發育不良（英語：Fibrodysplasia Ossificans Progressiva，簡稱FOP）又稱進行性骨化性纖維增殖症或是進行性骨化性纖維炎，舊稱為進行
+- [臟器逆位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f108da17bf.html) — 臟器逆位（拉丁語：situs inversus或situs transversus，直译：「位置倒置、位置横向」）亦稱內臟反位（拉丁語：situs oppositus，直译：「位置
+- [阿拉吉歐症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-caf0593412.html) — 阿拉吉歐症候群是一種體染色體基因異常的疾病，其會導致膽汁鬱積、先天性心臟血管疾病、骨骼結構異常、眼球角膜異常以及特殊的外觀長相。此病通常藉由肝臟內膽管的數目來判定。
+- [阿爾斯特倫症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e7d01c933.html) — 阿尔斯特伦症候群，亦常稱為Alstrom氏症候群，是一罕見的遺傳性疾病，患者的基因突變使身體在嬰兒時使器官產生異常，包括失明、失聰、糖尿病、肥胖等。ALMS1基因與此症有相關。
+- [Léri-Weill軟骨骨生成障礙綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3cdb538c8.html) — Léri-Weill軟骨骨生成障礙綜合症（英語：Léri-Weill dyschondrosteosis，LWD），是一種罕見的基因疾病，肇因於性染色體上偽體染色體區的「SHOX基
+- [非24小時睡眠覺醒障礙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a85ce16add.html) — 非24小時睡眠覺醒障礙（英語：Non-24-hour sleep–wake disorder，簡稱：non-24、N24SWD），又稱非24小時睡眠周期綜合症、非24小時睡醒症候群
+- [進行性上眼神經核麻痺症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8d14b871e.html) — 進行性上眼神經核麻痺症（Progressive supranuclear palsy，PSP）是一种大脑的退行性疾病，病情会随时间而恶化 。症状包括平衡障碍、運動功能減退症、眼肌麻
+- [急性發熱性嗜中性皮病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-163f2480f0.html) — 急性發熱性嗜中性皮病（Acute febrile neutrophilic dermatosis），又稱史維德氏症候群（Sweet syndrome，簡稱SS）是一種皮膚病。其特徵
+- [菊池病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61799ec017.html) — 菊池病，也称组织细胞坏死性淋巴结炎或菊池-藤本病。1972年由日本福岡大學病理学教授菊池昌弘發現，同年，另一名日本學者藤本吉秀也報告了這種疾病。
+- [法布瑞氏病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a3f85be82.html) — 法布瑞氏病（Fabry disease，Fabry's disease，Anderson-Fabry disease）又称法布瑞病，是一种X连锁隐性遗传的溶酶体贮积病，由于GLA基
+- [淚血症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f24c58a49.html) — 淚血症（英語：Haemolacria）是身體的一種現象，指眼睛因為不明原因而排出含部分血液的淚水。這可能是多種疾病的病徵，也有可能是淚器有腫瘤的現象。最常見的可能，是細菌、環境破壞
+- [尼曼匹克症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-266fbfa129.html) — 尼曼匹克症（Niemann-Pick disease），是一種脂質代謝異常的遺傳疾病。過量脂類累積於病人的肝臟、腎臟、脾臟、骨髓等，甚至腦部，而造成這些器官的病變。遺傳模式為體染色
+- [龐貝氏病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6086c0c926.html) — 龐貝氏病（英語：Pompe disease）又稱肝醣儲積症第II型（GSD-II），是一種罕見疾病，成因為第17對染色體17q25.2-q25.3點位出現病變，導致體內缺乏酸性α-
+- [致死性家族失眠症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-213633a88f.html) — 致死性家族失眠症（Fatal familial insomnia，縮寫為FFI），一種罕見的家族性體染色體顯性遗传疾病。與傳染性海綿狀腦病類似，由朊毒体（prion）引起。它絕大多
+- [腎源性尿崩症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f46a48699.html) — 腎源性尿崩症（Nephrogenic diabetes insipidus (NDI)）主要是源於腎臟病理的一種尿崩症。這是相對於中央/神經性尿崩症（neurogenic diab
+- [嚴重複合型免疫缺乏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5e13e8341.html) — 嚴重複合型免疫缺乏症（英語：Severe combined immunodeficiency，縮寫 SCID），泛指一群罕見的先天遺傳性疾病，患者因為免疫功能缺乏 (例如 B 細胞
+- [阿加糖酶β](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51e82df7f3.html) — 阿加糖酶β（商品名：法布赞；英語：Fabrazyme）是由赛诺菲的子公司健赞（Genzyme）研发，于2001年最先在欧洲上市，2003年在美国上市，罕见病法布雷病（也叫法布里病）
+- [精氨基琥珀酸尿症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd9ac235a8.html) — 精氨基琥珀酸尿症是一種遺傳性疾病，使氨積聚在血液內。由於氨是有毒的，尤其對神經系統造成破壞，精氨基琥珀酸尿症在出生數天便會發現。
+- [連體雙胞胎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff86391cdb.html) — 連體双胞胎（英語：conjoined twins），俗称连体婴儿，指人类一次生育裡生出同卵雙胞胎，但两者之间并未完全分離独立的情况，發生機率約為五萬至二十萬分之一。
+- [苯丙酮尿症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb13a61a1a.html) — 苯丙酮尿症，又稱苯酮尿症（英語：Phenylketonuria，縮寫為PKU），是一種遺傳性代謝缺陷，肇因於苯丙氨酸的代謝能力下降。如果不接受治療，苯丙酮尿症可能引起智能障礙、癲癇
+- [硬皮病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-79ec889592.html) — 硬皮病（英語：Scleroderma），也称系统性硬化症（Systemic sclerosis, SSc），是一种以血管病变、自身免疫和纤维化为基本病理特征的自身免疫病，临床上以皮
 
 ### 氧化剂（73 条）
 - [三氧化铬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06c44beb3b.html) — 三氧化铬（化学式：CrO3）是铬（VI）的氧化物，通常呈暗红色斜方结晶，可溶于水、醇、硫酸和乙醚，但不溶于丙酮（丙酮遇到三氧化鉻会发生剧烈爆炸），容易潮解。溶于水生成铬酸。具强氧化
@@ -2875,6 +3031,52 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [毛渐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0662a98c71.html) — 毛漸（1038年—1096年)，字正仲，北宋衢州江山縣人。
 - [許光凝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4fb87e1af9.html) — 許光凝，字嘉谟，北宋河南府洛阳人。
 
+### 肌肉骨骼系统和结缔组织疾病（44 条）
+- [椎關節病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9567915d9f.html) — 椎關節病（英語：spondylosis）是脊椎退行性病變，典型的特征是韧带肥大、椎间盘退变和骨赘形成，这些变化可能导致神经结构受到撞击或夹挤，引起疼痛或功能障碍，包括力量、协调、感
+- [波特氏病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81e4b6d2fa.html) — 波特氏病（英語：Pott disease 或 英語：Pott's disease）是一種發生在椎骨（肺部以外）的結核菌感染。結核病能影響數種肺部以外的組織，包括脊椎，這是一種結核菌
+- [下背痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f4bf4132a.html) — 下背痛（英語：low back pain，LBP；lumbago）也稱腰痛、下腰痛、腰骶痛，是一种涉及背部肌肉、神经和骨骼的常见疼痛疾病，位于自背后肋缘下方至臀褶之间。疼痛性质，可
+- [椎管狹窄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3ec935c9c.html) — 椎管狹窄（spinal stenosis）是因為椎管或椎間孔不正常狹窄而壓迫到脊髓或神經根的一種狀態。其症狀包括上肢或下肢的疼痛、感覺異常或無力，症狀一般為漸進發展，身體向前彎曲時
+- [希伯登氏結節](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a452dc4a6.html) — 希伯登氏結節（英語：Heberden's nodes）是指遠端指關節（最靠近手指和腳趾末端的關節，DIP）出現的硬的或骨性腫脹。 它是骨關節炎的體徵，是關節反覆損傷造成軟骨受損後，
+- [狄奎凡氏症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-889392e613.html) — 狄奎凡氏症（英語：de Quervain disease）、德凯尔万综合征（de Quervain syndrome），正式醫學名稱為橈骨莖突狹窄性腱鞘炎，俗稱媽媽手，因瑞士外科醫
+- [腱鞘巨细胞瘤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-04c48370af.html) — 腱鞘巨细胞瘤（tenosynovial giant cell tumor, TGCT）是一种非恶性肿瘤，其组织学特征表现为含有“破骨细胞样”多核巨细胞、含铁血黄素及巨噬细胞。该组织
+- [骨質疏鬆症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9fde66a66c.html) — 骨質疏鬆症（英語：osteoporosis）是一种全身性骨骼疾病，其特征是骨量低，骨组织的微架构衰退导致骨贫瘠（bone sterility），并因此增加骨折风险；此为老年人骨折的
+- [重複性勞損](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b82b05984.html) — 重複性勞損（英語：Repetitive strain injury，缩写：RSI），又稱重複使力傷害、勞肌損傷，是指重複使用、振動、壓迫或長期固定姿勢引起肌肉骨骼系統或神經系統的損
+- [手-手臂振動症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-981d4acf31.html) — 手-手臂振動症候群（英語：Hand-arm vibration syndrome或，簡稱HAVS）又稱為振動白指病（vibration white finger），是在1918年所
+- [痛风](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b5de7b96c.html) — 痛風（英語：Gout，學名：metabolic arthritis），又稱代謝性關節炎。當涉及到跖趾關節時也稱為足痛風（Podagra）。經常被描述為週期性發作的刺激性關節炎，造成
+- [落枕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ebd58b43a.html) — 落枕（「落」，拼音：lào，注音：ㄌㄠˋ）是中医学病名，又名失枕、瞓捩頸，西醫上稱作急性頸椎關節周圍炎、颈肩肌筋膜炎或頸部肌肉扭傷等，患者会感到头部转动困难，头歪向一侧，活动明显受
+- [风湿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c4ef9a85a.html) — 風濕（英語：rheumatism）又稱風濕病（rheumatic disease）或風濕症（rheumatic disorder），泛指侵犯“關節”或“關節周圍軟組織”而造成慢性疼
+- [关节镜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca741a9cc4.html) — 關節鏡（英Arthroscopy）是观察關節的状態的内視鏡、相当于胃镜的關節版。
+- [脊柱前凸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1506727570.html) — 脊柱前凸（lordosis）或脊柱腹凸，是脊柱在额面的某一部分向前偏离中线。脊柱前凸常用來形容脊柱向前過度彎曲的畸形，但正常的颈椎或腰椎向前曲度也用此术语，如：颈椎前凸（cervi
+- [氟骨症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5aab46fe7.html) — 氟骨症（skeletal fluorosis）是因摄入过量氟化物而引起的代谢性骨病，主要表现为颈、腰和四肢大关节疼痛、变形，肢体运动功能障碍以及骨和关节 X 射线征象异常。氟骨症是
+- [脊柱後凸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d5b32c4c6.html) — 脊柱後凸（kyphosis）俗稱駝背，粤语寒背，是脊柱在额面的某一部分向后偏离中线的脊柱畸形，属于一種常見的後背隆起的脊柱疾病。有多種原因會導致脊柱後凸，如关节炎，發育不良，坐立姿
+- [膝外翻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b6cfdd708c.html) — 膝外翻（英語：Genu valgum），又名X型腿，是指雙腿伸直時膝關節形成一個角度使兩膝相互接觸。嚴重的外翻畸形通常使得雙腿同時伸直的時候讓兩側足部無法相互接觸。外翻意味著膝關節
+- [疲劳性骨折](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1041bfdecf.html) — 疲劳性骨折（英語：fatigue fracture）又称应力性骨折（stress fracture），是由于长期、反复、较轻微的应力（例如腿或踝持续负重）集中作用于骨骼的某一部位，
+- [背背佳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e163422ecf.html) — 背背佳是天津一品科技发展有限公司开发的一款矫正中小学生坐姿站姿的穿戴式医疗产品，用于治疗弯腰驼背等不正常姿态，基于天津大学物理系袁兵教授设计的「英姿带」，原理是通过弹力带对穿戴者的
+- [關節病變](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fadedd1b14.html) — 關節病變（arthropathy）或关节病（arthrosis），是關節疾病的總稱。若一個或多個關節發炎引起的關節病變稱為關節炎，因此，任何關節的問題，不論是否發炎，均可稱為「關節
+- [多關節炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e901a33fbd.html) — 多關節炎（英語：polyarthritis）是一次有五個或五個以上關節同時發炎的關節炎。自體免疫是常見的病因。多關節炎可能發生在任何年齡，且沒有特別的性別偏向。一次只有一個關節受影
+- [費爾蒂症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8a3fcb6c2.html) — 費爾蒂症候群（英語：Felty's syndrome，縮寫作 FS）是一種罕見的自體免疫性疾病；其特別的三聯徵包括類風濕性關節炎、脾臟腫大和血液的嗜中性白血球太少。它好發於 50-
+- [軟骨鈣質沈積病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e795858ca.html) — 軟骨鈣質沈積病（英語：chondrocalcinosis）又稱為軟骨鈣化是指透明軟骨和／或纖維軟骨的鈣化（鈣鹽沈積）。可以在放射線攝影術或 X 光檢查時發現。
+- [布夏氏結節](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c4846ca16.html) — 布夏氏結節（英語：Bouchard's nodes）是近端指骨關節（手指或腳趾中間的關節）上堅硬的骨頭增生或膠狀囊腫。常見於手部患有骨關節炎的患者，是由關節軟骨鈣化增生）的骨刺形成
+- [關節積血](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41818a9927.html) — 關節積血（英語：Hemarthrosis）是指關節內出血。這是血友病的常見症狀。
+- [軟組織疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5afe091f41.html) — 軟組織疾病（英語：Soft tissue disorder），即軟組織的疾病。
+- [脊椎炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09797e5a06.html) — 脊椎炎（英語：Spondylitis）是一種發炎引起的椎骨疾病。它算是脊椎病變的一類。在許多情況，脊椎炎會同時影響一個或數個脊椎關節，也被稱為脊椎關節病變。
+- [脊椎病變](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a16f78297.html) — 脊椎病變（spondylopathies）是所有影響椎骨疾病的總稱。當有發炎時，被稱為脊椎炎。若影響到脊椎關節時，則稱為脊椎關節病變，但許多疾病會同時合併脊椎-病變（spondyl
+- [薦髂關節炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5df3207bee.html) — 薦髂（qià）關節炎（英語：sacroiliitis）又稱骶髂關節炎，是指薦髂關節的發炎。這是脊椎關節病變的特徵之一，如：中軸脊椎關節炎（包括：僵直性脊椎炎）、乾癬性關節炎、反應性
+- [脊椎椎間盤炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10a665b601.html) — 脊椎椎間盤炎（英語：spondylodiscitis）是指同時合併椎間盤炎（一節或是多節的椎間盤發炎）和脊椎炎（一節或是多節的椎骨發炎），後者通常會侵犯相鄰的椎間盤間隙。
+- [著骨點炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-586c7d9994.html) — 著骨點炎（英語：Enthesitis），過去也稱為接骨點炎、附著部炎，是著骨點（肌腱或韌帶附著在骨頭的部位）的發炎。它是一種著骨點病變，著骨點發生病變。 早期臨床症狀類似「鍛煉過度
+- [著骨點病變](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae79cad581.html) — 著骨點病變（英語：enthesopathy），過去也稱為：接骨點病變、附著部病變，是指著骨點（肌腱肌腱或韌帶連接到骨骼的部位）產生病變。若這樣的病變的病因是發炎，更精確的名字應是著
+- [骨质增生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-770c48a974.html) — 骨質增生（英語：hyperostosis）又称骨肥厚、骨肥大症，泛指人體骨骼的過度生長，其可造成外生骨贅。一般将小梁骨密度升高者，称为骨硬化，皮质骨增厚者称为骨肥厚。此症出現在許多
+- [骨折](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f14ce6c29f.html) — 骨折（英语：bone fracture，fracture）或骨裂，是因外伤、疾病所引发的骨骼或骨小梁连续性的中断与完整性的破坏。例如：腰椎的压缩性骨折、四肢长管状骨的断裂。骨裂口语
+- [骨贅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-342470b57b.html) — 骨贅（英語：osteophytes，由字根：osteo- 「骨」和 -phyte「增生」組成），俗稱骨刺（英語：bony spur），是沿著關節邊緣形成的外生骨贅（骨化突出）。勿與
+- [脊椎側彎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-355c7ab87a.html) — 脊椎側彎（英語：scoliosis）或稱脊柱側彎，是指人的脊柱有側向的彎曲，其形狀可能是S形或是C形。有些人的脊椎側彎情形穩定不會變化，有些則會隨時間日漸加增。輕微的脊椎側彎不會有
+- [腕垂症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a30b3e1920.html) — 腕垂症，又稱垂腕症或垂腕，此病症是手腕和手指的伸張肌局部痲痺。疾病可能輕微或嚴重，可能臨時或永久性的。可能為單側橈神經損傷後的現象，或雙側皆受到影響，如重症肌無力、格林-巴利綜合症
+- [單關節炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92ffe720b1.html) — 單關節炎（英語：monoarthritis）是一次只有一個關節發炎的關節炎。常見的病因包括：外傷、感染或結晶性關節炎。關節炎發作時，若同時影響到五個或五個以上關節的則稱為多關節炎。
+- [結晶性關節病變](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ddbda9bf2.html) — 結晶性關節病變是一種關節疾病（關節變病），特徵是微小晶體沉積在一個或多個關節中。應用偏光顯微鏡和其他晶體學技術協助鑑定各種不同的微晶，包括：尿酸鈉（monosodium urate
+- [關節僵硬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-493b4da6a3.html) — 關節僵硬（英語：joint stiffness）可能是關節活動時產生疼痛的症狀、或運動時活動範圍變小的症狀或關節活動範圍減小的醫學徵象（或簡稱「體徵」）。
+- [骨頭侵蝕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cfe6a0f32.html) — 骨頭侵蝕（英語：bone erosion，簡稱骨侵蝕）是疾病惡化造成的骨骼破壞。侵蝕性關節炎（英語：erosive arthritis）是關節發炎（關節炎）合併骨破壞，造成這種變化
+- [二水合焦磷酸鈣晶體沉積病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9162cdcd90.html) — 二水合焦磷酸鈣（英語：Calcium pyrophosphate dihydrate，縮寫：CPPD）晶體沉積病，又名假性痛風和焦磷酸鹽關節病變，是一種風濕病，是二水焦磷酸鈣晶體異
+- [椎弓解離症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-940e780c70.html) — 椎弓解離症（英語：spondylolysis），又稱椎弓峽部裂，是指椎弓的關節突間部（英語：pars interarticularis）出現骨質缺損或疲勞性骨折的情況。此病變最常見
+
 ### 天文学史（43 条）
 - [历法改革](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57346ca2ac.html) — 曆法改革是一種對日曆系統的重大修正。這個詞有時適用於切換至不同的日曆，以取代現行的日曆。
 - [國際天文學聯合會的行星定義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f45b0bfdc.html) — 在2006年，國際天文聯會為行星下了定義，太陽系內的天體要成為行星的資格是：
@@ -3070,208 +3272,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [黄帝外经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f00f0c1f25.html) — 《黃帝外經》首見於《漢書》卷三十，藝文志第五，方技類之醫經中，惟不見錄經文。相關之書目為：《黃帝外經》三十九卷或三十七卷。另有《扁鵲外經》十二卷。又有《白氏外經》三十六卷，《旁篇》
 - [名醫類案](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80a06d2b55.html) — 名醫類案是一部明代醫案著作。十二卷。江瓘編輯，其子應宿增補。成書于1552年。后經清乾隆年間魏之琇等重校，即今流通本。
 - [湯液經法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3557aa8c16.html) — 《湯液經法》，先秦時代中醫著作，相傳作者為伊尹。
-- [幼幼新書](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2967cb0dce.html) — 《幼幼新書》，劉昉著，40卷，547門。宋代兒科醫療專書。
-- [諸病源候論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb50469851.html) — 《諸病源候論》，又名《巢氏病源》、《巢氏诸病源候论》，共五十卷，古代中國醫學典籍。隋代太醫博士巢元方等人於大業六年（公元610年）奉敕所編著，是現存中國第一本病因学、病理学與證候學
-- [肘後方](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15a017f6a5.html) — 《肘後方》，原名《肘後救卒方》，東晉葛洪編著，又稱《肘後備急方》，共八卷70篇，為中醫方劑學名著。
-- [蘇沈良方](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef8b32e9b1.html) — 《蘇沈良方》又名《蘇沈內翰良方》、《內翰良方》，凡十五卷，是宋人在沈括《良方》基础上，增加蘇軾《醫藥雜說》，合编而成。
-- [輔行訣臟腑用藥法要](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e5d9d0a84.html) — 《輔行訣臟腑用藥法要》，簡稱《輔行訣》。
-- [外科正宗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6262d15fe0.html) — 《外科正宗》是明朝中医学著作，陈实功著，成书于万历四十五年(1617年)。原4卷，经后人增删，改作12卷。
-- [阴阳十一脉灸经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e68b13329.html) — 《阴阳十一脉灸经》按先六阳脉后五阴脉的次序排列，论述十一条经脉的名称、循行路线、病候及部分经脉之灸法，是《灵枢·经脉篇》的前身之一。与《灵枢· 经脉篇》所论十二经脉相比，缺手厥胡心
-- [华氏中藏经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6217bdeba8.html) — 《华氏中藏经》又名《中藏经》，共一卷，约成书于汉代，原托名“汉华佗撰”，后疑为华佗弟子将华佗所授理法方药集腋成裘、自珍自用之作，是一部兼述医学理论与治疗方剂的早期医学著作。学术思想
-- [神农本草经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b05c2c32f.html) — 《神農本草經》，簡稱《本草經》，是现存最早的中药学专著，作者相传为神農氏，约成书于秦汉时期。書內記載的藥物凡365種，分上品、中品和下品三品。原书早已佚失。南朝陶弘景为《神農本草經
-- [素问](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9168281431.html) — 《素問》，是現存最早的中醫理論著作，約成書於戰國時期。釋名：「素者，本也；問者，黃帝問於岐伯也。」
-- [靈樞經](https://feng20100326.github.io/obscure-knowledge/entries/wiki-454d860ef0.html) — 《靈樞經》，與《素問》合稱《黃帝內經》，是現存最早的中醫理論著作，約成書於戰國時期，又稱《靈樞》、《針經》、《九針》。因其共有九卷又稱作《九卷》，在唐朝王冰之前又被稱作《九靈》，到
-- [難經](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e271b55953.html) — 《黃帝八十一難經》，简称《難經》，是中國古代醫學著作，共三卷（亦有分五卷的）。《難經》書名的含義，有二種解釋：以難字作為問難，另以難字做為難易來解讀。難，讀音為“ㄋㄢˋ（nàn）”
-- [金匱要略](https://feng20100326.github.io/obscure-knowledge/entries/wiki-274f83017c.html) — 《金匱要略方論》，簡稱《金匱要略》，中医临床著作，东汉张仲景撰，為《傷寒雜病論》的一部份，主要內容為雜病部份，參雜幾條《傷寒論》部分條文。
-- [证类本草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89c6589937.html) — 《證類本草》，全称《經史證類备急本草》，是宋代的一部重要的醫書。北宋元丰五年至六年间（1082-1083年），唐慎微據《嘉祐補注本草》和《本草圖經》兩書，再參考其他248部醫書總其
-- [針灸甲乙經](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52d42c3837.html) — 《針灸甲乙經》，全名《黃帝三部鍼灸甲乙經》，是現存最早的一部針灸專書，（公元256-282 年）晉皇甫謐（士安）编辑整理《素问》、《针经》、《明堂孔穴针灸治要》，所編著而成《針灸甲
-- [醫林改錯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40ee07dd03.html) — 《醫林改錯》，凡二卷，清代王清任作品。王清任強調“業醫診病，當先明臟腑”，他親自去墳場、刑場觀察屍體。道光十年（1830年）撰成《醫林改錯》二卷，約3萬餘字，並繪有25幅臟腑圖譜。
-- [開寶重定本草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b209a0a631.html) — 《開寶本草》全稱《開寶重定本草》，凡20卷，目录1卷，宋開寶六年尚藥奉御劉翰、道士馬志，翰林醫官翟煦、張素、王從蘊、吳復圭、王光祐、陳昭遇、安自良等九人編著。
-- [青囊書](https://feng20100326.github.io/obscure-knowledge/entries/wiki-24b8f1b14a.html) — 青囊書傳說是華佗所編寫的醫書，記載著華佗一生的醫學心得。
-- [溫熱論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8aee93be4.html) — 溫熱論據傳是葉天士門人顧景文根據其師口授之語錄而成。世所傳本有「華本」和「唐本」。
-- [血證論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5e386c83f.html) — 《血證論》為晚清醫家唐宗海（唐容川）之醫學論著，全書以「血病」證治為綱，共八卷。此論推演王清任《醫林改錯》之活血化瘀治療方法而發揚光大。
-- [饮膳正要](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdafde4732.html) — 饮膳正要是一部描写饮食和营养的书籍，作者为忽思慧，成书并出版于公元1330年（元至顺元年），该书内容包括各种食物原材料，蔬菜，水果的介绍，也包括医疗卫生以及历代名医的药方，全书整版
-- [本草推陳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c37a2dc41.html) — 由名醫葉橘泉（曾名葉覺銓，1896-1989）主編，中國科學院江蘇分院出版，分為《本草推陳正篇》(1960)、《本草推陳續篇》(1963)、《續本草推陳-三輯》、《續本草推陳-四輯
-- [温疫论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6175b32ae2.html) — 《温疫论》亦作《瘟疫论》，中医温病学著作，为现存最早的一部论述急性传染病、温疫病治法的专著。全书分上下两卷，补遗一卷，明朝吴有性（吴又可）著。
-- [三因方](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3dc0b1e53.html) — 《三因方》，全名为《三因极一病证方论》，是一本由陈无择所著的中医书籍。
-- [足臂十一脉灸经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68af35abb1.html) — 医书《足臂十一脉灸经》是中国古代的经脉学专著，用秦篆文字撰写，全面论述人体十一条经脉的名称、循行走向、生理病理和灸法治疗，是中国目前发现最早的经脉学论述文献，也是《灵枢经脉》的祖本
-- [五十二病方](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbdf5da708.html) — 《五十二病方》是中国现存最早的中医学治疗学书籍，其帛书1973年冬在湖南长沙马王堆3号西汉古墓出土。
-- [世医得效方](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80a12887cc.html) — 《世医得效方》，中国元代医学著作，共十九卷，由医学家危亦林辑撰，成书于元统三年（1335年），并于至元六年（1340年）由元代太医院评定刊行。该书是一部集元代临床各科及家传医疗经验
-
-### 度量几何（42 条）
-- [度量空间](https://feng20100326.github.io/obscure-knowledge/entries/wiki-167b6d6d06.html) — 在數學中，賦距空間（英語：Metric space）是具有距離這一個概念的集合，裝配了一個稱為度量的函數，用以表示此集合中任兩個成員間的距離。歷史上是由法国數學家莫里斯·弗雷歇在1
-- [柯西序列](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23bd3dc815.html) — 在数学中，柯西序列、柯西列、柯西数列（英語：Cauchy sequence），也称为基本列，是指一个元素随着序数的增加而愈发靠近的数列，以数学家奥古斯丁·路易·柯西的名字命名。
-- [单位球面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-457ddf94f0.html) — 数学上，单位球面是到固定中心点距离为1的点的集合，其中距离可以是任何推广了的距离概念。单位球是单位球面所包围的区域。通常一个特定的点被表示为所研究的空间的原点，并且单位球面或单位球
-- [切比雪夫距离](https://feng20100326.github.io/obscure-knowledge/entries/wiki-44ae3b0436.html) — 數學上，切比雪夫距离（Chebyshev distance）或是L∞度量是向量空間中的一種度量，二個點之間的距離定義為其各座標數值差的最大值。以(x1,y1)和(x2,y2)二點為
-- [實樹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9490ac3ab8.html) — 數學上，實樹，也稱為R-樹，是指有類似於樹的性質的度量空間(M,d)，：對M中任何兩點x, y，都有唯一的自x至y的弧，而這條弧是測地線。自x至y的弧，是指從區間[a, b]到M中
-- [扩张 (度量空间)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3b6a3551f.html) — 在数学中，扩张（英語：dilation）是从度量空间M映射到M本身的函数f，使得恒等式
-- [压缩映射](https://feng20100326.github.io/obscure-knowledge/entries/wiki-459853b200.html) — 度量空间(M,d)上的压缩映射（英語：Contraction mapping），或压缩，是一个从M到它本身的函数f，存在某个实数0<k<1，使得对于所有M内的x和y，都有：
-- [字度量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67c90ef610.html) — 群論中，字度量是在群上的一種度量，就是一個方法去量度群中兩個元素之間的距離。給出群G的生成集S，每個元素都可以用S寫成很多個不同的字。例如設G是所有整數組成的群(ℤ,+)，取S={
-- [等距同构](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c025260ff9.html) — 在数学中，等距映射（isometric mapping，isometry）简称等距、保距，简言之，是满足距离恒等式的映射；属于一个绝对刚性的搬运过程，也是保持间距不变的变换，映射后
-- [三角不等式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a5ebf1569.html) — 三角不等式是數學上的一個不等式，表示從A到B再到C的距離永不少於從A到C的距離；亦可以說是兩項獨立物件的量之和不少於其和的量。它除了適用於三角形之外，還適用於其他數學範疇及日常生活
-- [豪斯多夫维数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5278e84b25.html) — 豪斯多夫维数又称作豪斯多夫-贝塞科维奇维数（英語：Hausdorff-Besicovitch Dimension）或分形维数，它是由德國数学家费利克斯·豪斯多夫于1918年引入的。
-- [球 (数学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43fb3af554.html) — 球（英語：ball）在數學裡，是指球面內部的空間。球可以是封閉的（包含球面的邊界點，稱為閉球），也可以是開放的（不包含邊界點，稱為開球）。
-- [距离矩阵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25933600dc.html) — 在数学中, 一个距离矩阵是一个各項元素為点之间距离的矩阵（二维数组）。因此给定N个欧几里得空间中的点，其距离矩阵就是一个非负实数作为元素的N×N的对称矩阵距离矩阵和邻接矩阵概念相似
-- [海涅-康托尔定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45ad08824a.html) — 海涅-康托尔定理，以愛德華·海涅和乔治·康托尔命名，说明如果M是一个紧緻度量空间，N是一个度量空间，则每一个连续函数
-- [加倍空間](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de51032bca.html) — 數學上，一個帶有度量d的度量空間X稱為加倍空間，若存在常數M > 0，使得對X中任何點x和任何r > 0，中心為x，半徑為r的球B(x, r) = {y:|d(x, y) < r}
-- [填充維度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e21f569e52.html) — 數學中 ，填充维度是一種可用于定义度量空间中子集之维度的概念。某種程度上，填充維度和郝斯多夫維度是對偶的，因為填充維度是利用「填充」給定的子集來定義，而郝斯多夫維度是利用「覆蓋」給
-- [實值函數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db9d23c0e2.html) — 實值函數是值域為实数的函数，也就是可以為其定義域的每個成員都指定一個實數。
-- [距离](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ec2bba02a.html) — 距離是對兩個物體或位置間相距多遠的數值描述，是個不具方向性的純量，且不為負值。
-- [测地线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-339d1f1f93.html) — 测地线（英语：geodesic）又称大地线或短程线，数学上可视作直线在弯曲空间中的推广；在有度规定义存在之时，测地线可以定义为空间中两点的局域最短路径。测地线（英語：geodesi
-- [欧几里得空间](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9accc1342a.html) — 欧几里得空间是在约公元前300年，由古希腊数学家欧几里得建立的角和空间中距离之间联系的法则。欧几里得首先开发了处理平面上二维物体的“平面几何”，他接着分析三维物体的“立体几何”，所
-- [完备空间](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f332bbfb93.html) — 完备空间，或称完备度量空间（英語：Complete metric space）是具有下述性质的一种度量空间：空间中的任何柯西序列都收敛在该空间之内。
-- [豪斯多夫距离](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81576279d2.html) — 豪斯多夫距离（英語：Hausdorff distance）量度度量空间中紧子集之间的距离。
-- [欧几里得距离](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b87434b537.html) — 在数学中，欧几里得空间中两点之间的欧几里得距离（英語：Euclidean distance）是指连接这两点的线段的长度。通过使用勾股定理，可以根据点的笛卡尔坐标计算这个距离，因此有
-- [范数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-987c41bd86.html) — 范数（英語：Norm），是具有“长度”概念的函数。在线性代数、泛函分析及相关的数学领域，是一个函数，其为向量空间内的所有向量赋予非零的正长度或大小。另一方面，半范数（英語：semi
-- [曼哈頓距離](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14a081d9a5.html) — 計程車幾何（Taxicab geometry）或曼哈頓距離（英語：Manhattan distance/Manhattan length）或方格線距離是由十九世紀的赫尔曼·闵可夫斯
-- [偽度量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b4ced3594.html) — 對於集合X中任意元素x,y，若實值函數d:(X,X)→R符合以下三個條件，稱它為一個偽度量（pseudometric）。
-- [嵌入 (数学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd25e4d2de.html) — 數學上，嵌入是指一個數學結構經映射包含到另一個結構中。某個物件 X 稱為嵌入到另一個物件 Y 中，是指有一個保持結構的單射f:X→Y，這個映射 f 就給出了一個嵌入。上述「保持結構
-- [超度量空间](https://feng20100326.github.io/obscure-knowledge/entries/wiki-780f42ce35.html) — 超度量空间是一种特殊的度量空间，其中三角不等式用d(x,z)≤max⁡{d(x,y),d(y,z)}来代替。有时相关的度量也称为非阿基米德度量或超度量。虽然超度量空间中的一些定理看
-- [巴拿赫不动点定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9bd166de5d.html) — 巴拿赫不动点定理（英語：Banach fixed-point theorem），又称为压缩映射定理（Contraction mapping theorem）或压缩映射原理，是度量空
-- [计盒维数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45009678f1.html) — 在分形几何中, 计盒维数也称为盒维数、闵可夫斯基维数，是一种测量距离空间(X, d)（特别是豪斯多夫空间）比如欧氏空间 Rn 中分形维数的计算方法。
-- [明氏距离](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5be52a7b1f.html) — 明氏距离又叫做明可夫斯基距离，是欧氏空间中的一种测度，被看做是欧氏距离和曼哈顿距离的一种推广。
-- [格羅莫夫積](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2cb49831d.html) — 格羅莫夫(Gromov)積是度量幾何的一個概念，以米哈伊爾·格羅莫夫命名。在一個測地度量空間中，從同一點出來的兩條測地線，格羅莫夫積大概量度這兩條線彼此相近而行的距離。不過，格羅莫
-- [格羅莫夫雙曲空間](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f131f294a.html) — 數學上，設δ≥0為一常數，則一個度量空間X是格羅莫夫(Gromov)δ-雙曲空間，簡稱δ-雙曲空間，如果X中任意四點p,x,y,z都符合不等式
-- [擬等距同構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a8c7e26ec.html) — 擬等距同構是數學上度量空間之間的等價關係，著重在度量空間上的粗結構，而忽略掉小尺寸上的細節。這樣有如從遠處觀看度量空間，看到其大概，而察看不出細處的分別。
-- [施瓦茨-米爾諾引理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-605ba9444f.html) — 施瓦茨－米爾諾（Schwarz–Milnor或Švarc–Milnor）引理，是數學上的一個結果，給出了群和在度量空間上的群作用的關係。阿爾伯特·施瓦茨首先發現這個結果，十數年後約
-- [雙曲群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f9ed49141.html) — 數學的幾何群論上，雙曲群是指一種帶有度量的群，符合雙曲幾何的某些性質。雙曲群是米哈伊爾·格羅莫夫於1980年代初所創的概念。
-- [擬對稱映射](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d121a83dc2.html) — 數學上，度量空間之間的擬對稱映射，是雙利普希茨映射的一個推廣。雙利普希茨映射把一個集合的直徑擴大或縮小不超過某常數倍，而擬對稱映射就適合一個較弱的幾何性質，就是保持了集合的相對大小
-- [超極限](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed6f4446b2.html) — 數學上，超極限是幾何的構造法，對一個度量空間序列Xn指定一個度量空間為其極限。超極限推廣了度量空間的格羅莫夫－豪斯多夫收斂。
-- [Horofunction](https://feng20100326.github.io/obscure-knowledge/entries/wiki-541b093dc8.html) — 數學上，horofunction是定義在一個完備度量空間X上的函數，是X上的距離函數的極限。horofunction是米哈伊爾·格羅莫夫將Busemann function推廣而引
-- [積度量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0daa299f76.html) — 在數學裡，積度量（product metric）是在兩個以上度量空間之笛卡爾積內的度量。n 個度量空間之笛卡爾積的積度量，可視為是將 n 個子空間的範數作為 n 維向量之各分量，取
-- [編輯距離](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa1ed61e5.html) — 編輯距離是針對二個字符串（例如英文字）的差異程度的量化量測，量測方式是看至少需要多少次的處理才能將一個字符串變成另一個字符串。編輯距離可以用在自然语言处理中，例如拼寫檢查可以根據一
-- [Lp范数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56ca0cac62.html) — Lp-范数（英语：Lp-norm，亦称 ℓp-范数、p-范数)是向量空间中的一组范数。Lp-范数与幂平均有一定的联系。它的定义如下：
-
-### 對稱（42 条）
-- [晶体对称要素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51a69a2154.html) — 晶体对称要素（Symmetry Element）中的对称指物体或者图形相同的部分有规律的重复，是晶体基本性质之一。一个物体或图形相同部分要重复必须借助点、线、面等一些几何要素，这些
-- [對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb77948882.html) — 對稱（chèn）是幾何形狀、系統、方程以及其他實際上或概念上之客體的一種特徵－典型地，物件的一半為其另一半的鏡射。
-- [手徵性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68c4837c00.html) — 手徵性（chirality）也称手性，是物理学中的一个概念。以螺旋为例，定义其手性时，可使右手大拇指指向螺旋的轴向，其余四指握拳并据此比较螺旋的旋转的前进方向。如果螺旋是顺着四指（
-- [明顯對稱性破缺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e5b2f596d.html) — 在理論物理學裏，明顯對稱性破缺（explicit symmetry breaking）是對稱性破缺的一種。假若系統的哈密頓量或拉格朗日量本身存在一個或多個違反某種對稱性的項目，導致
-- [晶体学点群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b96214557c.html) — 在晶体学中，晶体学点群是对称操作（例如旋转、反映）的集合。这些操作以固定的中心向其他方向移动能使晶体复原，因此称为对称操作。对于一种真正的晶体（不是准晶体），点群对应的操作必须能够
-- [對稱 (生物學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aece61738.html) — 生物學中的對稱性是指在生物體中觀察到的對稱性，包括植物、動物、真菌和細菌等。 僅通過觀察有機體就可以很容易地看到外部對稱性。 例如，人臉的中心有一個對稱平面，或者有明顯對稱螺旋樣式
-- [對稱多項式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0d3292528.html) — 數學中的對稱多項式（英語：Symmetric polynomial）是一种特殊的多元多项式。假设一个n元多項式P(X1, X2, ..., Xn)，當其中的n個不定元任意交換後，多
-- [希格斯机制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3065300433.html) — 在標準模型裏，希格斯機制（英語：Higgs mechanism）是一種生成質量的機制，能夠使基本粒子獲得質量。為什麼費米子、W玻色子、Z玻色子具有質量，而光子、膠子的質量為零？希格
-- [手性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5b96c4339.html) — 手性，又稱對掌性（英语：chirality、/kaɪˈrælɪtiː/）一词源于希腊语词干“手”χειρ（ch[e]ir），在多种学科中表示一种重要的对称特点。
-- [分子对称性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78970ac2c9.html) — 分子對稱性描述分子的對稱性表現並根據分子的對稱性對分子作分類。分子對稱性在化學中是一項基礎概念，因為它可以預測或解釋許多分子的化學性質，例如分子振動、分子的偶極矩和它的光譜学数据（
-- [希格斯場](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6fc626582b.html) — 希格斯場（英語：Higgs field），以物理學家彼得·希格斯姓氏為名，是一種假定遍佈於全宇宙的量子場。按照標準模型的希格斯機制，某些基本粒子因為與希格斯場之間交互作用而獲得質量
-- [平移对称性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2e83d7f03.html) — 在物理学和数学中，连续平移对称性（Translational symmetry）是指一个方程组在任何平移（无转动）下的不变性。离散平移对称性是指在离散平移下的不变性。
-- [守恒定律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30ccabb02b.html) — 在物理學裏，假若孤立物理系統的某種可觀測性質遵守守恆定律（law of conservation），則隨著系統的演進，這種性質不會改變。
-- [交換律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-784251b007.html) — 交換律（英語：Commutative property）是被普遍使用的一個數學名詞，意指能改變某物的順序而不改變其最終結果。交換律是大多數數學分支中的基本性質，而且許多的數學證明需
-- [对称关系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-089d6a8034.html) — 数学上，给定一个集合 X 和有关它的二元關係 R ，若对于 X 中任意兩元素  a 和 b ，都有「若 aRb ，则 bRa  」，則集合 X 上的二元关系 R 是一個对称關係（英
-- [诺特定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-150ef9bdaf.html) — 诺特定理是理论物理的中心结果之一，它表达了每个连续对称性都有着相应的守恒定律。例如，物理定律不随着时间而改变，这表示它们有关于时间的某种对称性。舉例來說，若現實中重力的强度每天都有
-- [羅夏克墨漬測驗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd6af3001b.html) — 羅夏克墨漬測驗（英語：Rorschach Inkblot Test），簡稱羅夏克測驗（英語：Rorschach Test），是人格測驗之一，由瑞士精神醫生赫曼·羅夏克（Herman
-- [镜像 (几何)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad2815694c.html) — 在几何学中，镜像，顾名思义，就是物体相对于某镜面所成的像。
-- [自同构](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af4830e878.html) — 數學上，自同構（automorphism）是從一個数学对象到自身的同構，可以看為這對象的一個對稱，將這對象映射到自身而保持其全部結構的一個途徑。一個對象的所有自同構的集合是一個群，
-- [李群胚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a35b2765c.html) — 在数学中，李群胚（Lie groupoid）是满足如下条件的群胚：对象集合 Ob 与态射集合 Mor 都是流形，源与靶运算
-- [圓對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd7cc8967f.html) — 在數學物理領域，一個定義域為二維空間的函數，假若只與離某參考點的距離有關，則此函數具有圓對稱性（circular symmetry）。對於一組以此參考點為圓心的同心圓，在同一個同心
-- [楊-米爾斯理論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67acf4808d.html) — 楊-米爾斯理論（英語：Yang–Mills theory）是一種基於SU(N)群的规范场论，在數學和物理學中有很重要的應用。例如，粒子物理學的標準模型是一種楊米論，有G=U(1)×
-- [二阶导数的对称性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85717a5da5.html) — 二阶导数的对称性，也称为混合导数的相等，或杨定理（英語：Young's theorem），指取一个n元函数
-- [CPT對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ec0273d10.html) — CPT對稱（英語：CPT symmetry）是物理定律中一种对称性质，有此性质的物理量在时间（T，time）、电荷（C，Charge）及宇称（P，Parity）一起被反向变换（即正
-- [空间群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b3eedce93.html) — 在数学和物理学中，空间群（space group）是空间中（通常是三维空间）一种形态的空间对称群。在三维空间中有219种不同的类型，或230种不同的手性类型。对超过三维的空间中的空
-- [对称 (数学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4502891844.html) — 对称（chèn）不只出現在幾何學中，也在數學領域的其他分支中出現，对称其實就是不變量，是指某特性不隨數學轉換而變化。
-- [纖維流形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e67c1f7e0.html) — 在數學中，纖維流形（英語：Fibrifold），又稱為纖維形，是一種基底空間為軌形的纖維空間，在2001年時由約翰·何頓·康威、奧拉夫·德爾加多·弗里德里希（Olaf Delgad
-- [龐加萊群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8ac481857.html) — 在物理學與數學上，龐加萊群（英語：Poincaré group）是狹義相對論中閔可夫斯基時空的等距同構群，由赫爾曼·閔可夫斯基引進，龐加萊群是以法國數學家亨利·龐加萊命名。它是一種
-- [電荷共軛宇稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf6b8997cf.html) — 物理學中，電荷共軛宇稱（英語：charge conjugate parity、charge parity或C  parity，可標為CP）是粒子的相乘量子數，用以描述一些粒子在電荷
-- [電荷共軛對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c51c5fa04c.html) — 物理學中, 電荷共軛對稱或稱C對稱（英語：C-symmetry）表示物理定律在電荷共軛轉換中的對稱性。電磁作用、重力作用、強作用等現象都遵守C對稱，但弱作用則違反C對稱。
-- [愛因斯坦群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97c823b37d.html) — 愛因斯坦群（英語：Einstein group），是由美國物理學家孟德爾·薩克斯在其完成阿爾伯特·愛因斯坦未竟的統一場論時所發現的變換群，此一變換群也是愛因斯坦晚年所探求的目標之一
-- [共形對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4dba79bc3.html) — 在数学物理和共形場論中，时空的共形对称包括时空的龐加萊群。
-- [同调镜像对称](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e479464dd2.html) — 同调镜像对称是马克西姆·孔采维奇提出的数学猜想，为研究弦理论的物理学家首次观察到的镜像对称现象寻求一种系统的数学解释。
-- [格鲁吉亚太阳符](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c212f1fde.html) — 格鲁吉亚太陽符（喬治亞語：ბორჯღალი，羅馬化：Borjgali）是一個古老的格魯吉亞符號，其圖樣為一個七道圓形光芒的螺旋形，象徵太陽與永恆，被認為是格魯吉亞文化的重要象徵。
-- [时空对称性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1cf1b226b.html) — 时空对称性是指时空表现出某种形式的对称性的特征。物理学中的对称性在简化许多问题的求解中起着重要作用。时空对称性用于研究广义相对论中爱因斯坦场方程的精确解。时空对称性与内部对称性有所
-- [时间平移对称性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8db8a6000.html) — 时间平移对称性（Time-translation symmetry 或 temporal translation symmetry，TTS）是物理学中的一种数学变换，它将事件的时间
-- [連續對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdae90808b.html) — 在數學裡，連續對稱是觀察如運動等之某些對稱性概念而自然產生出的觀念，和由一個狀態翻轉至另一狀態而不變的鏡射對稱相對。它大量地且成功地被公式化於數學的許多如拓撲群、李群及群作用等概念
-- [对称群 (n次对称群)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01bad44a13.html) — 数学上，集合X上的对称群记作SX或Sym(X)。它的元素是所有X到X自身的双射。由于恒等函数是双射，双射的反函数也是双射，并且两个双射的复合仍是双射，这个集合关于函数的复合成为群，
-- [平面刚体变换](https://feng20100326.github.io/obscure-knowledge/entries/wiki-467f5df367.html) — 平面刚体变换，是一种在平面上进行的几何变换.反射变换和旋转变换等几何变换都有一个共同特点，即所谓“保距性”.也就是说，对于平面内任意两点P、Q，在反射（或某种几何变换）下对应的点是
-- [超對稱破缺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65be57d5ab.html) — 超對稱破缺（supersymmetry breaking）是在粒子物理學中為了滿足精確實驗的超對稱所必需的一個理論程序，以從超對稱理論觀看外觀上非超對稱的物理。這是自發對稱破缺的例
-- [诺特第二定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f36adb464.html) — 在数学和理论物理学中，诺特第二定理把作用量泛函的对称性与微分方程系统联系起来。 物理系统的作用量S是所谓的拉格朗日函数L的积分，从作用量出发，可以通过最小作用量原理确定系统的行为。
-- [滑移反射](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1851441b0f.html) — 滑移反射（英語：Glide reflection）是一种幾何變換，由跨超平面的反射和平行于该超平面的平移（“滑移”）结合为单一变换组成。由于点之间的距离在滑移反射下不会发生变化，因
-
-### 毒理学（42 条）
-- [三氯乙烯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3b79d2b78.html) — 三氯乙烯，或稱1,1,2-三氯乙烯（英語：trichloroethylene, TCE）是工業常用溶劑。它無色，有毒性、透明、粘性低、不燃燒、易揮發，具有芳香味的液體，對神經有麻醉
-- [毒性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5ca6816c4.html) — 毒性（英語：Toxicity）是指化学物质或特定物質的混合物，对生物体造成损害的程度。毒性可指對整個生物體，例如動物、細菌或植物的影響，也可以指對生物體亞結構，例如細胞的影響（即細
-- [光毒性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-88d4817cb1.html) — 光毒性（英語：phototoxicity）是指化學物質在光照下誘發的的皮膚損傷，這類反應與人體免疫系統無關。它是光敏感性的表現之一。
-- [有毒重金屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bd716ed21.html) — 有毒重金屬是一个環境污染領域名詞，对生物有明顯毒性的大密度金屬或類金屬元素就視為重金屬，由於類金屬砷對生物有明顯的毒性，因此也會將砷列在重金屬中。
-- [半最大有效濃度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dfce9bd6e8.html) — 半最大有效濃度（EC50，half maximal effective concentration）是衡量某種藥物、抗體或毒物在特定暴露時間後，能引發介於基線值與最大值之間一半生物
-- [免疫毒理學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc033f8195.html) — 免疫毒理學（英語：Immunotoxicology，有時簡稱為ITOX）是研究稱為異型生物質的外來物質之毒性及其對免疫系統影響的學問。已知會改變人體免疫系統的毒性物質包含有：工業化
-- [关于化学品注册、评估、许可和限制法案](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df8eaa171c.html) — 《关于化学品注册、评估、许可和限制法案》（REACH，Registration, Evaluation, Authorization, and Restriction of Che
-- [毒素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6db01dedae.html) — 毒素（英語：Toxin），是由活细胞或各类生物（包括细菌、植物和动物等）在生长代谢活动过程中所产生对另一种生物体有毒性的天然毒物，包括内毒素和外毒素。它们主要以蛋白质的形式出现，通
-- [庆大霉素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9ead63185.html) — 慶大黴素（INN：gentamicin）或稱健大黴素、見大黴素、紫菌素，是一種氨基糖苷類抗生素，主要抑制或杀灭革兰氏阴性菌（尤假单胞菌属）和少数革兰氏阳性菌种（如金黄色葡萄球菌），
-- [協同效應](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dab010bfee.html) — 協同效應又稱加乘性（英語：synergy）、協助作用（英語：synergism）、協助效應、協同作用或加成作用、加乘作用，指「一加一大於二」的效應。例如商業環境，市場或企業併購，有
-- [毒素 (2009年创刊)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5531267d54.html) — 《毒素》（英語：Toxins）是一本月刊开放获取科学期刊，内容涵盖毒素和毒理学。《毒素》由多学科数字出版研究所（MDPI）每月在线出版。
-- [作用机制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-207ab24bce.html) — 作用机制（英語：mechanism of action，MOA）亦称作用机理，或是作用機轉，在药理学和毒理学中是指一个特定分子（如药物分子、毒物分子）在分子层面上发挥特定药理或毒理
-- [作用方式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4ba7bbf5e.html) — 作用方式（mode of action，MoA）在药理学和毒理学中是指一个特定分子（如药物分子、毒物分子）在细胞层面上发挥特定药理或毒理作用的机理。
-- [三環類抗抑鬱藥藥物過量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3eb928dece.html) — 三環類抗抑鬱藥藥物過量（英語：Tricyclic antidepressant overdose），係指過度攝取三環類抗抑鬱藥（英語：tricyclic antidepressan
-- [污染物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed7ffa9470.html) — 污染物是指直接或间接损害环境或人类健康的物质，污染物有自然界产生的，如火山爆发、森林大火产生的烟尘；也有人类活动产生的，环境科学主要研究和关注人类活动产生的污染物。
-- [氯痤瘡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73d1142d7e.html) — 氯痤疮（英語：chloracne）是由氯化多环芳烃化合物（氯苯酚、多氯联苯等）所致的囊状皮疹，表现与寻常痤疮类似，亦可并发肝毒、神经病变、血脂异常。也有因二噁英引发的病例。
-- [致死量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a054c9666.html) — 致死量（英語：Lethal dose，缩写LD）是指特定物質或是輻射可造成死亡的量。對於不同的動物，或是其他條件差異（如年齡、健康狀態等）而言，同一物質所能致死的量並不一定。
-- [細胞毒性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20bbce038c.html) — 細胞毒性（英語：cytotoxicity）是指化學物質、物理因子或是免疫細胞對活細胞造成損傷或導致其死亡的能力，是藥理學、毒理學與生物醫學研究中的一項關鍵指標。細胞毒性與細胞抑制效
-- [生物濃縮性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e839976a7.html) — 生物濃縮性，因自工業革命之後，人類大量合成各種化學物質應用在生活上，在經過使用之後，其中之化學毒性進入環境當中，在經過食物鏈生產者→初級消費者→次級消費者逐漸累積體內中的化學毒性，
-- [生物累積](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90c6e192f0.html) — 生物累積（英語：Bioaccumulation）是指生物食用或體表吸收生活環境中的某些化學物質，這些物質沒辦法被代謝，便累積於生物體內，經由食物鏈中各階層消費者的食性關係而累積，越
-- [最低危害值](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97778d2b12.html) — 最低危害值(Minimal Risk Level,MRL)又可稱為每日安全劑量、最小風險水平（MRL值）或最大殘留限量。
-- [生物放大作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce34da9b8d.html) — 生物放大作用（biomagnification，biological magnification）又称生物富集作用、生物放大、生物顯聚，是自然环境中的化学物质浓度沿生物链在各级生物
-- [箭毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-058b54f3af.html) — 箭毒（Curare，/kjuːˈrɑːriː/），一种生物碱类骨骼肌松弛药。来源于植物，现代医学中用作全身麻醉的辅助用药，常与环丙烷合用，尤其常用于腹部手术。属于神经肌肉阻断药，注
-- [氧气中毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e40ce36214.html) — 氧氣中毒（英語：Oxygen toxicity），是指吸入高濃度高壓氧氣的不良反應，又稱氧气毒性症，氧气毒性。这种症状历史上曾称以发现及描述此病症的19世纪研究员命名，其對中樞神经
-- [超级抗原](https://feng20100326.github.io/obscure-knowledge/entries/wiki-037e9e971a.html) — 超级抗原（SAgs）是一类导致非特异性免疫的蛋白质。超级抗原非特异性地激活T细胞，导致T细胞克隆激活和大量细胞激素的释放。超级抗原被微生物抗原（包括支原体，细菌，病毒等等）作为可以
-- [香蕉等效劑量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ace80009e.html) — 香蕉等效劑量（Banana Equivalent Dose，BED）是一种非正式的电离辐射暴露剂量单位，旨在向大众比较通常的辐射剂量与吃下一个平均尺寸香蕉所受到的天然放射性核素辐射
-- [劑量成毒藥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d31c31135.html) — 唯剂量成毒药（拉丁語：sola dosis facit venenum）是一个西谚，意在表明毒理学的基本原理之一。這個想法一般被認為由帕拉塞爾蘇斯最早提出：
-- [窒息气体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27499b9e67.html) — 窒息气体又称窒息性气体，是一种无毒或低毒的气体，它能降低空气中正常的氧气浓度。人一旦呼吸到大量窒息性气体，使得吸入體內氣體的氧气浓度不足，會窒息死亡。由于窒息性气体大多相对惰性和无
-- [美國國家毒物計畫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ddb02ece5.html) — 美國國家毒物計畫(National Toxicology Program, NTP)是由美國衛生及公共服務部(HHS)進行的一項跨部門計畫，合作的部門包含：美國國家癌症研究所、美國
-- [醫用活性碳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ab4156c22.html) — 醫用活性炭（英語：Activated charcoal (medication)，也可寫為activated carbon），是一種用於治療經由口服有毒物質而避免中毒的藥物。為能達
-- [毒剂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-822c958ca8.html) — 毒剂（英語：Toxicant，或称有毒物质、有害物质、毒物），是指任何有毒物质，无论是人工的还是天然产生的。 相比之下，毒素（toxin）是生物体（例如植物、动物、昆虫、细菌）自然
-- [狗洞 (那不勒斯)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af6ead5710.html) — 狗洞（義大利語：Grotta del Cane）是位於義大利那不勒斯附近火山區坎皮弗莱格雷的一處天然洞穴，以持續釋放高濃度二氧化碳而聞名。由於二氧化碳密度高於空氣，會在洞穴底部形成
-- [砷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1474641937.html) — 砷（shēn）（英語：arsenic），旧称砒，是一種化學元素，化學符號为As，原子序數为33，原子量為74.921595 u。砷分布在多种矿物中，通常与硫和其它金属元素共存，也有
-- [氨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3561be920c.html) — 氨（ān）（英語：Ammonia，或称氨氣、無水氨，曾音譯作氬、阿摩尼亞，分子式为NH3）是无色气体，有强烈刺激气味（尿味），极易溶於水。常温常压下，1單位体积水可溶解700倍体积
-- [鲨烯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76b0cf029a.html) — 鲨烯（英語：Squalene），又称角鲨烯，是一种开链三萜类化合物。因最初从鲨鱼肝油中提取得到，故得名鲨烯。随后发现鲨鱼卵油及其他鱼中也含有它，现在发现它的分布比预想的要广泛许多，
-- [每日耐受量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4005c76c91.html) — 每日耐受量（英語：Tolerable Daily Intake，簡稱TDI），是指在生物體的體內，每天所能容忍攝入的最大毒物質量，如果超出每日的耐受量，則會對身體造成傷害。
-- [2,4-二硝基苯酚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-264847dc0f.html) — 2,4-二硝基苯酚（英語：2,4-Dinitrophenol，简称DNP），分子式C6H4N2O5，是一种细胞代谢毒素。DNP能够通过运送质子通过线粒体膜使氧化磷酸化解偶联化，使得
-- [毒物兴奋效应](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e3939a438.html) — 毒物兴奋效应或激效反應（英語：Hormesis，源自希腊语hormáein，意为“激活”）是毒理学中用来描述毒物或放射線双相剂量效应的术语，亦即高剂量毒物对生物体有害，但低剂量毒物
-- [一日可接受攝取量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96f2c613d2.html) — 一日可接受攝取量 或 ADI 是指食物或飲用水中特定物質每天不影响健康下口服可攝入量。最初適用於食品添加劑，後來也適用於獸藥或農藥殘留物。ADI通常以每公斤體重每天可摄取毫克表示。
-- [暴露評估](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86a8c3f26f.html) — 暴露評估是環境科學與職業衛生的一個分支領域，其著重於含有污染物環境與生物體之間發生的過程。這是釋放環境污染物的最後步驟，可經由(物質)傳輸而影響生物系統。它試圖去測量已暴露的目標生
-- [氟乙酸钠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8adac3ab4e.html) — 氟乙酸钠是一种有机氟化合物，化学式为FCH2CO2Na。这种无色盐的味道类似于氯化钠，可用作代谢毒物。钠盐和钾盐都是氟乙酸的衍生物。
-- [氨基糖苷類耳毒性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95d337bd79.html) — 胺基醣苷類耳毒性（英語：aminoglycoside‑induced ototoxicity）是指氨基糖苷类抗生素在治療感染時對內耳結構造成的不可逆損傷，導致感音神經性聽力下降及前
-
-### 語言學小作品（42 条）
-- [世界文字学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d61189296b.html) — 文字学，也称世界文字学、人类文字学，是语言学的一个部门。以文字为研究对象，研究文字起源、发展、性质、体系與文字的形，音，义之关系、正寫法以及个别文字演变的情况。文字学知识有助于改进
-- [擦音化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0de5fe4b3f.html) — 擦音化（Spirantization）是一個輔音弱化（lenition）的過程。在這個過程裡，塞音和破擦音慢慢被弱化成為了擦音。在有些時候，例如塞音的弱化過程中，會產生原來語言沒有
-- [元音高度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a350f4168.html) — 在語音學和音位學，元音高度（Vowel closesness）指舌頭相對於口腔上部或兩顎的距離。例如高元音[i]和[u]，舌位為高；低元音如[a]，則舌位低。元音的第一共振峰（F1
-- [语言类型学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-144a2bd626.html) — 语言类型学（linguistic typology），语言学的分支学科，研究不同语言的特征并通过这些特征而对其进行分类的一個科學。其理念是相信只有经过跨语言的比较研究才能了解人类语
-- [反尾形符](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39825e732a.html) — 反尾形符（Ogonek、◌̨）是用于鼻音化的元音。形状为软音符“¸”翻转而成。“Ogonek”這個名稱來自波蘭語，意思為“小尾巴”。
-- [內格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-596b5a28d7.html) — 內格（英語：Inessive case，ine）是一種方位語法格。這個格基本上帶有「在…內」的含意，例如「在房子裡」可對應到芬蘭語的「talo·ssa」、愛沙尼亞語的「maja·s
-- [样格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58033ab2f6.html) — 样格（Essive case），表示在某一状态、样子、机能、环境等的语法格，只在乌拉尔语中存在。
-- [乌克兰语拉丁字母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c7729c427.html) — 乌克兰语拉丁字母（烏克蘭語：Українська латинка，羅馬化：Ukrajins'ka latynka）是以拉丁字母拼写的乌克兰语，因为乌克兰语传统上都是以西里尔字母书写
-- [音段](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0a549472a.html) — 語言學中，音段（Segment）指「任何可以在語音流中以物理或聽覺方式識別的離散單元」。這個術語常在語音學和音韻學中表示「一门語言中的最小元素」，这个意思與音位同義。
-- [中國語文學系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b81fd80ed.html) — 中國文學系，或作中國語言文學系、漢語語文學系和華語語文學系，簡稱中文系、漢語系或華語系，是一個隸屬於文學院的科系，主要是培養中文(漢語)語文應用、創作、文學和研究方面的人才。中文系
-- [古文字学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-980853cac5.html) — 古文字学，也稱古文書學（英語：Paleography） ，為研究古代的文字及手稿，以及書體隨時間變化之学科。古文字学屬於文字學、語言學、歷史或考古的學科。
-- [Ye (語言學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b868c5fa5.html) — Ye（ji:）是中古英語詞「thou」的第二人稱複數主格代詞。
-- [梵汉对音](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed7e9d5b2e.html) — 梵汉对音是指历史上用汉字音译梵语词的材料，現學者可以根據其研究古代汉语的语音。
-- [大人的事情](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8d6ca973a.html) — 大人的事情是為了避免直接傳達真實事情，或是不方便明言時，用來迴避問題的隱語。可能指長輩的行為、成年人的行為。例如「大人的事情，小孩不要管」
-- [金门方言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbfef81368.html) — 金门方言是勉语的一种，属于苗瑶语系瑶语支。说金门方言的人自称“金门”等，共有40万人，其中中国多于22万，越南17万。
-- [区域居民称谓词](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8380c36466.html) — 区域居民称谓词（英语：demonym）指一个认明特定地方的居民或本地人的词汇，通常来源于该地方的名称或族群名称。原本用于指称居住于特定区域之居民的称呼用语，而且在拼写上可视为该区域
-- [N元语法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce426ad368.html) — n元语法（英語：n-gram）指文本中连续出现的n个语词。n元语法模型是基于(n-1)阶马尔可夫链的一种概率语言模型，通过n个语词出现的概率来推断语句的结构。这一模型被广泛应用于概
-- [語系關係](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f420067cb5.html) — 語系關係（英語：Genetic relationship，字面意思爲「基因關係」）是語言學中的一個術語，指同語系下多種語言之間的一種關係。英文當中也會稱這種關係爲「譜系關係」（Ge
-- [拟古主义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fd2f9c597.html) — 在语言的使用中，拟古主义（英語：Archaism），也作仿古主义，是指使用如今不再盛行或者只存在于特殊语境之下的表达方式。这种刻意而为的语言使用方式可细分为文學拟古主义（意图仿照古
-- [語言石化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8829dc3036.html) — 語言石化指的是兩個相近的概念，一是保留了該古老語言發音上的特徵但失去了文法規則，另一則是失去了文法上的使用頻率（例如：詞綴），但某些詞彙仍在使用。该概念于1972年由拉里·塞林格提
-- [副語言學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4ad362610.html) — 副語言學（英語：Paralinguistics，或：Paralanguage expression），亦作周邊語言學或半言語學，是元通信（英語：meta-communication
-- [多爾戈波爾斯基詞表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-695affd06a.html) — 多爾戈波爾斯基詞表是語言學家阿哈龍·多爾戈波爾斯基於1964年所編列的詞表。該詞表列出了15個具有高度語義穩定性的詞項，也就是說，這些詞項在語言發展時較不容易被其他詞所取代。該詞表
-- [自然共通語](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e20a110cb8.html) — 自然共通語（古希臘語：κοινή，羅馬化：koiné，直译：「共同的」），亦稱「共通語」、「折衷共同語」， 是指一種語言中的多個方言經過互相交流後，自然而然演化並且形成一種折中的共
-- [語義場](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6144be2d73.html) — 語義場（英語：semantic field、德語：Wortfeld）指的是一系列以語義分組的詞語的語義類聚，或是具有共同義素的詞語組成的集合。
-- [义素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d04f811950.html) — 义素（英語：Seme）指语义学中可识别的最小意义单位。义位指语义学中能够独立运用的最小意义单位，义位由若干个义素组成。义素与义位的关系类似于音素和音位的关系。
-- [M̐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54d8794545.html) — 字母M̐（小寫字母m̐），是衍生的拉丁字母，用於阿薩姆語、孟加拉語、北印度語、古吉拉特語、馬拉地語、尼泊爾語、奧里亞語和泰盧古語的羅馬化（以標音爲主）。 它由以仰月點修飾的字母M組
-- [人民 (德语)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9ff58e945.html) — Volk（德語發音：[fɔlk]）是一个常见的德语单词，有人民、民族等意思，和英语单词folk（有人们、民俗的意思）同源。在英语或法语里，“Volk”是一个纳粹术语，专门指代纳粹德
-- [塔格巴努瓦字母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-accecde98e.html) — 塔格巴努瓦字母是菲律賓的本土文字之一，被塔格巴努瓦人和巴拉望人作為他們的民族書寫系統。
-- [語言與言語](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f2cab45a7.html) — 言语（法語：parole）是个语言学术语，由费迪南·德·索绪尔创造，是一个与语言（法語：langue）相对立的概念──“语言”指说话者约定俗成而共同使用的语言系统或结构（含语言单位
-- [塞擦音](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d4118f22d.html) — 塞擦音（英語：affricate）、破擦音或破裂摩擦音，輔音發音方法的一種，由塞音及同部位產生的擦音（經常是同部位發出的輔音）構成。
-- [鼻濁音](https://feng20100326.github.io/obscure-knowledge/entries/wiki-574f8fe5a5.html) — 鼻濁音（日語：鼻濁音／びだくおん，羅馬化：bidakuon）是日語濁音子音發音時，由鼻發音所產生的聲音。只有が行（か行濁音）有可能用鼻濁音的方式發音，以國際音標符號為/ŋ/。
-- [俗字](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7d4587f02.html) — 俗字，又稱俗寫，指流行於民間，寫法有別於正字的另一種字體。
-- [康沃尔英语](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4db0e80e03.html) — 康沃尔英语是英语的一个方言，使用者是居住在康沃尔的康沃尔人。该方言一定程度上受康沃尔语影响，经常包括借自康沃尔语的词汇。它不仅在词汇和语法上有特色，还包括了一系列东西南北不同的口音
-- [平安 (希伯来语)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06725e6d13.html) — 平安（希伯來語：שָׁלוֹם，羅馬化：shalom；犹太-罗曼语支／以色列希伯來語： Shalom；阿什肯納茲希伯來語／意第绪语：Sholem、 Shoilem、 Shulem）
-- [西瑙高羅語](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cb581af6d.html) — 西瑙高羅語(Sinaugoro)是一種通行於巴布亞新幾內亞中央省的南島語系語言，與莫图语等同屬西瑙高羅─克阿帕拉語言的一種，使用者約18,000人。
-- [頭韻法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-231a129c41.html) — 頭韻法（Alliteration）是西方詩歌裡的一種押韻形式，它是說一行韻文或一首詩的好幾個詞的頭一個字母輔音不斷重複，這樣形成了一個韻律。像一個有名的英語繞口令:Peter pi
-- [历史现在时](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5308e2fc13.html) — 在语言学与修辞学中，历史现在时（在《牛津英语词典》中为historic present，在《韦氏词典》中为historical present），或称戏剧现在时（英語：dramat
-- [主題 (語言學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9620773d4a.html) — 語言學中，主題（德語：Thema）或話題（英語：topic）是指，句子中用於表示陳述中心的成分。在主題優先語言中，主題往往相比主語更加重要。
-- [拼寫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d0537ea3e.html) — 拼寫狹義上指以一定規則組合字母形成一個詞的過程，以及所組合成的字母列。特定語言依習慣或規範所形成的拼寫的標準，是此語言正字法的重要組成部分。通常一個詞的拼寫是來自於某個時期該語言的
-- [比较格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-afbb49f6f1.html) — 比较格（Comparative case）是对事物标注比较关系的语法格。比较格可用作比较级，还可表达像某种事物、更具有某种事物性质的意义。
-- [限定动词](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cf8203b90.html) — 限定動詞（英語：finite verb）是一種動詞的形式，与句子中主语的人称、数等的一致，并体现在时态上。限定动词与非限定动词（不定式、分词、动名词等）的区别在于，不限定动词不需要
 
 ---
 

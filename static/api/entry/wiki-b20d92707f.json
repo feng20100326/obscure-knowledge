@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b20d92707f",
+  "title": "凸集",
+  "short_answer": "在点集拓扑学與欧几里得空间中，凸集（Convex set）是一個點集合，其中每兩點之間的线段點都落在該點集合中。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「凸集」",
+   "chapter": "凸几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%87%B8%E9%9B%86"
+  },
+  "tags": [
+   "凸几何",
+   "凸分析",
+   "欧几里得几何"
+  ],
+  "body": [
+   "在点集拓扑学與欧几里得空间中，凸集（Convex set）是一個點集合，其中每兩點之間的线段點都落在該點集合中。",
+   "== 凸集實例 ==",
+   "區間是實數的凸集。",
+   "依據定義，中空的圓形稱為圆（circle），它不是凸集；實心的圓形稱為圆盘（disk），它是凸集。",
+   "凸多邊形是歐幾理得平面上的凸集，它們的每隻角都小於180度。",
+   "单纯形是凸集，對於單純形的顶点集合來說，單純形是它們的最小凸集，所以單純形也是一個凸包。"
+  ],
+  "faq": [
+   {
+    "q": "凸集是什么？",
+    "a": "在点集拓扑学與欧几里得空间中，凸集（Convex set）是一個點集合，其中每兩點之間的线段點都落在該點集合中。（本条依据中文维基百科「凸集」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "凸集有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 凸集實例 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%87%B8%E9%9B%86"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b20d92707f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b20d92707f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%87%B8%E9%9B%86"
+ }
+}

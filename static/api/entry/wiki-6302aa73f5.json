@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6302aa73f5",
+  "title": "低影响开发",
+  "short_answer": "低影响开发（Low-impact development，LID，又譯低衝擊開發），也被称为低影响设计（Low Impact Design，LID）或低影响城市设计和开发（Low Impact Urban Design and Development，LIUDD），是一种基于模拟自然水文条件原理，采用源头控制理念实现雨洪控制与利用的一种雨水管理方法。低影响开发强调通过保护与利用当地自然景观特色来确保径流雨水水质。这项方针通过实施小范围的",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「低影响开发」",
+   "chapter": "城市规划",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%BD%8E%E5%BD%B1%E5%93%8D%E5%BC%80%E5%8F%91"
+  },
+  "tags": [
+   "加拿大環境",
+   "城市规划",
+   "水文與都市計畫",
+   "環境工程",
+   "美國環境"
+  ],
+  "body": [
+   "低影响开发（Low-impact development，LID，又譯低衝擊開發），也被称为低影响设计（Low Impact Design，LID）或低影响城市设计和开发（Low Impact Urban Design and Development，LIUDD），是一种基于模拟自然水文条件原理，采用源头控制理念实现雨洪控制与利用的一种雨水管理方法。低影响开发强调通过保护与利用当地自然景观特色来确保径流雨水水质。这项方针通过实施小范围的水文控制，采用渗透、过滤、储存、蒸发、滞留等措施来控制径流流域区的水文情况。",
+   "在广义上，低影响开发包含了英国的可持续城市排水系统（Sustainable urban drainage systems, SUDS）（在此，低影响开发的含义较美国及加拿大有所不同）、澳大利亚的水敏感性城市设计（Water-sensitive urban design, SUDS）、用于美国西雅图及华盛顿的自然排水系统（Nature drainage systems, NDS）等。"
+  ],
+  "faq": [
+   {
+    "q": "低影响开发是什么？",
+    "a": "低影响开发（Low-impact development，LID，又譯低衝擊開發），也被称为低影响设计（Low Impact Design，LID）或低影响城市设计和开发（Low Impact Urban Design and Development，LIUDD），是一种基于模拟自然水文条件原理，采用源头控制理念实现雨洪控制与利用的一种雨水管理方法。低影响开发强调通过保护与利用当地自然景观特色来确保径流雨水水质。这项方针通过实施小范围的（本条依据中文维基百科「低影响开发」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "低影响开发有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：在广义上，低影响开发包含了英国的可持续城市排水系统（Sustainable urban drainage systems, SUDS）（在此，低影响开发的含义较美国及加拿大有所不同）、澳大利亚的水敏感性城市设计（Water-sensitive urban design, SUDS）、用于美国西雅图及华盛顿的自然排水系统（Nature drainage sys 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%BD%8E%E5%BD%B1%E5%93%8D%E5%BC%80%E5%8F%91"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6302aa73f5.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6302aa73f5.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%BD%8E%E5%BD%B1%E5%93%8D%E5%BC%80%E5%8F%91"
+ }
+}

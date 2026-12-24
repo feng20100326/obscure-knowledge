@@ -1,0 +1,47 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-b2bb843acf",
+  "title": "阿糖苷酶α",
+  "short_answer": "阿糖苷酶α（Alglucosidase alfa），商品名美而赞（Myozyme），是目前罕见病庞贝病全球唯一的注射剂和特效药。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「阿糖苷酶α」",
+   "chapter": "罕見疾病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%98%BF%E7%B3%96%E8%8B%B7%E9%85%B6%CE%B1"
+  },
+  "tags": [
+   "CAS不正確標誌的條目",
+   "带有非标准子页面的Template:drugs.com链接",
+   "没有ChemSpiderID的化合物",
+   "没有EBI来源的条目",
+   "没有InChI来源的条目",
+   "罕用药",
+   "罕見疾病"
+  ],
+  "body": [
+   "阿糖苷酶α（Alglucosidase alfa），商品名美而赞（Myozyme），是目前罕见病庞贝病全球唯一的注射剂和特效药。",
+   "== 歷史 ==",
+   "該藥由台灣中央研究院生物醫學暨科學研究所所長陳垣崇及其所領導的研究團隊，花了15年的時間研發出來，並獲歐洲藥品管理局（EMEA）及美國食品暨藥物管理局（FDA）核准上市，之後此藥於2007年由赛诺菲研发美国上市，並於2017年引入中国大陆。",
+   "== 藥理 ==",
+   "阿糖苷酶α的药理和人工合成胰岛素相似。",
+   "== 醫療保險現狀與市場價格 =="
+  ],
+  "faq": [
+   {
+    "q": "阿糖苷酶α是什么？",
+    "a": "阿糖苷酶α（Alglucosidase alfa），商品名美而赞（Myozyme），是目前罕见病庞贝病全球唯一的注射剂和特效药。（本条依据中文维基百科「阿糖苷酶α」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "阿糖苷酶α有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 歷史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%98%BF%E7%B3%96%E8%8B%B7%E9%85%B6%CE%B1"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2bb843acf.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-b2bb843acf.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E7%B3%96%E8%8B%B7%E9%85%B6%CE%B1"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-fadedd1b14",
+  "title": "關節病變",
+  "short_answer": "關節病變（arthropathy）或关节病（arthrosis），是關節疾病的總稱。若一個或多個關節發炎引起的關節病變稱為關節炎，因此，任何關節的問題，不論是否發炎，均可稱為「關節病變」。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「關節病變」",
+   "chapter": "肌肉骨骼系统和结缔组织疾病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%97%9C%E7%AF%80%E7%97%85%E8%AE%8A"
+  },
+  "tags": [
+   "肌肉骨骼系统和结缔组织疾病",
+   "肌骨疾病",
+   "關節病變",
+   "風濕病學"
+  ],
+  "body": [
+   "關節病變（arthropathy）或关节病（arthrosis），是關節疾病的總稱。若一個或多個關節發炎引起的關節病變稱為關節炎，因此，任何關節的問題，不論是否發炎，均可稱為「關節病變」。",
+   "脊椎關節病變是一種影響脊椎關節的關節病變。",
+   "== 體徵 ==",
+   "關節痛是關節疾病常見但非特異性的體徵，因疾病的不同體徵也會有所不同，常見的體徵包括：",
+   "降低關節活動範圍",
+   "關節僵硬"
+  ],
+  "faq": [
+   {
+    "q": "關節病變是什么？",
+    "a": "關節病變（arthropathy）或关节病（arthrosis），是關節疾病的總稱。若一個或多個關節發炎引起的關節病變稱為關節炎，因此，任何關節的問題，不論是否發炎，均可稱為「關節病變」。（本条依据中文维基百科「關節病變」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "關節病變有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：脊椎關節病變是一種影響脊椎關節的關節病變。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%97%9C%E7%AF%80%E7%97%85%E8%AE%8A"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-fadedd1b14.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-fadedd1b14.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%97%9C%E7%AF%80%E7%97%85%E8%AE%8A"
+ }
+}

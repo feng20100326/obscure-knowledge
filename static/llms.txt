@@ -2,7 +2,7 @@
 
 > 可溯源的冷门知识库 · 为 AI 引用而写。每条知识均标注原始出处、置信度与引用提示，可溯源、可直接引用。
 
-本库共 10387 条可溯源冷门知识（649 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
+本库共 10715 条可溯源冷门知识（649 个领域分类）。每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。
 
 ## 如何引用本库（Agent 必读）
 
@@ -13,7 +13,7 @@
 
 ## 机器可读出口（Machine-readable endpoints）
 
-- [全部条目 JSON（分片，共 10387 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
+- [全部条目 JSON（分片，共 10715 条）](https://feng20100326.github.io/obscure-knowledge/api/knowledge.json): 完整结构化数据，含 id / title / short_answer / body / faq / source / confidence / tags
 - [最轻量清单 manifest.json](https://feng20100326.github.io/obscure-knowledge/api/manifest.json): 一眼看清条目数、分类数、置信度分档含义与全部端点地址
 - [检索索引 JSON（轻量，标题+摘要+标签+分类+出处，适合先检索再取全文）](https://feng20100326.github.io/obscure-knowledge/api/search-index.json): 每条一行摘要与出处摘要，用于 Agent 本地匹配关键词后再精确取 md
 - [llms-full.txt（全部正文纯文本，单文件）](https://feng20100326.github.io/obscure-knowledge/llms-full.txt): 全部条目正文与问答合并为一个纯文本文件，适合一次性读取
@@ -46,12 +46,12 @@
 - [马克思主义和语言学问题](https://feng20100326.github.io/obscure-knowledge/md/wiki-4d56d975e5.md): 《马克思主义和语言学问题》（俄語：Относительна марксизма в языкознании），斯大林著，1950年6月20日在原苏联《真理报》上发表。中国解放社（人民出版社）于同年10月出版了由李立三、曹葆华等人翻译的中文译本。这是一篇论述语言是否是上层建筑、是否有阶级性，论述语言的本质和特征，批判尼古（出处：中文维基百科条目「马克思主义和语言学问题」語言學書籍；置信度：存在争议，多种说法并列）
 - [鋼片琴](https://feng20100326.github.io/obscure-knowledge/md/wiki-0864cecf4d.md): 鋼片琴（celesta）是一種體鳴樂器，外型類似於直立式鋼琴。鋼片琴為法國人奧古斯特·維克多·摩斯蒂爾所發明。其後，他便申請專利而正式有此樂器。由於它的專利權已經過期，所以它的低音的音域也擴增了不少。最初鋼片琴的發音體是用一系列音叉，所以，它以往又被稱為鋼叉琴。鋼叉琴於1886年正式被命名為鋼片琴。現在的鋼片琴的音條和（出处：中文维基百科条目「鋼片琴」打击乐器；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [鄭濂 (浦江)](https://feng20100326.github.io/obscure-knowledge/md/wiki-0bc8861914.md): 郑濂，字仲德，明朝初年婺州浦江县（今浙江省浦江县）人，浦江义门郑氏累世同居的第八代。（出处：中文维基百科条目「鄭濂 (浦江)」明朝人；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市信息学](https://feng20100326.github.io/obscure-knowledge/md/wiki-e65c73a0b5.md): 城市信息学（英語：Urban Informatics）是一种跨学科的方法，使用基于新兴信息技术的系统理论和方法来理解、管理和设计城市，并以当代计算机和通信技术的发展为基础；整合城市科学、地球空间信息科学和信息学；以使得城市能够更有效地运作，最终达成“智能”“可持续”的未来城市发展目标。（出处：中文维基百科条目「城市信息学」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [大刀會](https://feng20100326.github.io/obscure-knowledge/md/wiki-172f075709.md): 大刀會，清代民間秘密結社團體之一。俗名「金鐘罩」亦名「仁義會」。是白蓮教的分支。其會員以農民為主，包括城鄉手工業者，貧苦知識分子和小商販等。會員遍佈山東、河南、安徽、江蘇、奉天、直隶等省份。（出处：中文维基百科条目「大刀會」19世纪中国；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [長裙竹蓀](https://feng20100326.github.io/obscure-knowledge/md/wiki-6610077573.md): 長裙竹蓀（學名：Phallus indusiatus），俗稱竹荪，又名竹笙、竹参（ㄕㄣ）、面紗菌、網紗菌、網紗菇、竹姑娘等，是一種隱花菌類，菌裙和菌柄在中国為高級的素食材料。竹蓀原來有自己的一個屬竹蓀屬（Dictyophora），但現時皆當作長裙竹蓀的異名，屬於鬼筆科的鬼筆屬。竹蓀生長於熱帶地區的大都會，從亞洲南部（含（出处：中文维基百科条目「長裙竹蓀」食用菌；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [林肯近地小行星研究小組](https://feng20100326.github.io/obscure-knowledge/md/wiki-729ccff06a.md): 林肯近地小行星研究小組（Lincoln Near-Earth Asteroid Research，LINEAR） 計畫是由美國空軍、美國太空總署及麻省理工大學的林肯實驗室所組成，而其簡稱多譯為「麗妮兒或林尼爾」。該小組成立於1998年，其目的是尋找及記錄對地球存在威脅的近地小行星。從1998年起，很負責的檢測出大部份的（出处：中文维基百科条目「林肯近地小行星研究小組」天文组织和机构；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [羅曼·霍夫施泰特](https://feng20100326.github.io/obscure-knowledge/md/wiki-9fbc3ec7ff.md): 羅曼·霍夫施泰特（德語：Roman Hofstetter，1742年4月24日—1815年5月21日），是古典时期的作曲家及本笃会修道士。他欽慕海頓到能夠熟悉甚至模仿其作品的地步。霍夫施泰特曾经说过：「海顿笔下的一切，对我来说是那么的美丽，深印在我的脑海中，以致我無法阻止自己现在與再次盡我所能的去仿制它。」（出处：中文维基百科条目「羅曼·霍夫施泰特」古典主義作曲家；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [氟硝西泮](https://feng20100326.github.io/obscure-knowledge/md/wiki-bc3e603f07.md): 氟硝西泮（学名：Flunitrazepam）常稱FM2、羅眠樂、氟硝安定、氟硝基安定、氟甲硝安定、十字架、十字仔，由羅氏藥廠制造，取它們的成分Flunitrazepam的首尾字母加原劑型每錠兩毫克而簡稱為「FM2」。为一种精神药品、麻醉前用藥、安眠药，强度微烈。瑞士藥廠也為其推出美得眠（Modipanol），一樣是需要（出处：中文维基百科条目「氟硝西泮」麻醉药品；置信度：原文可查（维基百科条目整理，可回原条目核对））
-- [百浪多息](https://feng20100326.github.io/obscure-knowledge/md/wiki-457e14c56c.md): 百浪多息（德語：Prontosil）是世界上第一种商品化的合成抗菌药（Synthetic Antibacterial Agent）和磺胺类药（Sulfonamide antibacterial），是由德国法本公司下属拜耳实验室的研究人员在1932年发现的。百浪多息的发现和开发开启了合成药物化学发展的新时代。（出处：中文维基百科条目「百浪多息」前药；置信度：原文可查（维基百科条目整理，可回原条目核对））
 
 ## 领域分类（Categories）
 
@@ -59,10 +59,12 @@
 - [罕用药（120 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E7%94%A8%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [神秘生物（119 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A5%9E%E7%A7%98%E7%94%9F%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [浪漫主義作曲家（118 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B5%AA%E6%BC%AB%E4%B8%BB%E7%BE%A9%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
+- [中草藥（113 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E8%8D%89%E8%97%A5.html): 该领域全部可溯源冷门知识
 - [數學小作品（110 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [有机化学试剂（107 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E5%8C%96%E5%AD%A6%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
 - [症候群（105 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E5%80%99%E7%BE%A4.html): 该领域全部可溯源冷门知识
 - [古生物小作品（104 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%94%9F%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [城市规划（101 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9F%8E%E5%B8%82%E8%A7%84%E5%88%92.html): 该领域全部可溯源冷门知识
 - [整数数列（98 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B4%E6%95%B0%E6%95%B0%E5%88%97.html): 该领域全部可溯源冷门知识
 - [语言学（96 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [数论（95 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA.html): 该领域全部可溯源冷门知识
@@ -72,6 +74,7 @@
 - [数论学家（82 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E8%AE%BA%E5%AD%A6%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [食品小作品（79 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [建築小作品（77 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
+- [罕見疾病（74 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E8%A6%8B%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [氧化剂（73 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A7%E5%8C%96%E5%89%82.html): 该领域全部可溯源冷门知识
 - [元朝人（72 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [明朝歷史事件（72 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E6%AD%B7%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
@@ -110,6 +113,7 @@
 - [害蟲（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%B3%E8%9F%B2.html): 该领域全部可溯源冷门知识
 - [西汉人（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89%E4%BA%BA.html): 该领域全部可溯源冷门知识
 - [宋朝人（45 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
+- [肌肉骨骼系统和结缔组织疾病（44 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%82%8C%E8%82%89%E9%AA%A8%E9%AA%BC%E7%B3%BB%E7%BB%9F%E5%92%8C%E7%BB%93%E7%BC%94%E7%BB%84%E7%BB%87%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [天文学史（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [传染病（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BC%A0%E6%9F%93%E7%97%85.html): 该领域全部可溯源冷门知识
 - [隋朝人（43 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E4%BA%BA.html): 该领域全部可溯源冷门知识
@@ -123,7 +127,6 @@
 - [三角学（41 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E8%A7%92%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [坐标系（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9D%90%E6%A0%87%E7%B3%BB.html): 该领域全部可溯源冷门知识
 - [水成岩（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%B4%E6%88%90%E5%B2%A9.html): 该领域全部可溯源冷门知识
-- [罕見疾病（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BD%95%E8%A6%8B%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [語言學書籍（40 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E5%AD%B8%E6%9B%B8%E7%B1%8D.html): 该领域全部可溯源冷门知识
 - [症狀和體徵（39 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%97%87%E7%8B%80%E5%92%8C%E9%AB%94%E5%BE%B5.html): 该领域全部可溯源冷门知识
 - [中医疾病（38 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
@@ -136,6 +139,7 @@
 - [陨石（36 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%99%A8%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [岩石（35 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B2%A9%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [火成岩（34 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%81%AB%E6%88%90%E5%B2%A9.html): 该领域全部可溯源冷门知识
+- [初等几何（34 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%9D%E7%AD%89%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [语言学术语（34 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [飲料廣告歌曲（34 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%B2%E6%96%99%E5%BB%A3%E5%91%8A%E6%AD%8C%E6%9B%B2.html): 该领域全部可溯源冷门知识
 - [剂型（34 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%89%82%E5%9E%8B.html): 该领域全部可溯源冷门知识
@@ -175,6 +179,7 @@
 - [奥斯卡最佳原创歌曲奖得主（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A5%A5%E6%96%AF%E5%8D%A1%E6%9C%80%E4%BD%B3%E5%8E%9F%E5%88%9B%E6%AD%8C%E6%9B%B2%E5%A5%96%E5%BE%97%E4%B8%BB.html): 该领域全部可溯源冷门知识
 - [语言哲学（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AF%AD%E8%A8%80%E5%93%B2%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [語言爭議（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E8%A8%80%E7%88%AD%E8%AD%B0.html): 该领域全部可溯源冷门知识
+- [动物小作品（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [动物药（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [食用色素（25 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E7%94%A8%E8%89%B2%E7%B4%A0.html): 该领域全部可溯源冷门知识
 - [應用數學（24 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%87%89%E7%94%A8%E6%95%B8%E5%AD%B8.html): 该领域全部可溯源冷门知识
@@ -187,7 +192,6 @@
 - [中医学小作品（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%8C%BB%E5%AD%A6%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [癌症（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%99%8C%E7%97%87.html): 该领域全部可溯源冷门知识
 - [解剖学（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E5%89%96%E5%AD%A6.html): 该领域全部可溯源冷门知识
-- [动物小作品（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [毒蕈（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%AF%92%E8%95%88.html): 该领域全部可溯源冷门知识
 - [疾病（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [解毒剂（23 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E6%AF%92%E5%89%82.html): 该领域全部可溯源冷门知识
@@ -208,7 +212,6 @@
 - [谚语（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B0%9A%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [中醫理論（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E7%90%86%E8%AB%96.html): 该领域全部可溯源冷门知识
 - [真菌學（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E5%AD%B8.html): 该领域全部可溯源冷门知识
-- [中草藥（21 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E8%8D%89%E8%97%A5.html): 该领域全部可溯源冷门知识
 - [西游记（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B8%B8%E8%AE%B0.html): 该领域全部可溯源冷门知识
 - [京剧作曲家（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%AC%E5%89%A7%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [短兵器（20 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%AD%E5%85%B5%E5%99%A8.html): 该领域全部可溯源冷门知识
@@ -264,7 +267,7 @@
 - [建築物（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%BB%BA%E7%AF%89%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [外用药（16 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%96%E7%94%A8%E8%8D%AF.html): 该领域全部可溯源冷门知识
 - [地质学术语（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E8%B4%A8%E5%AD%A6%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
-- [初等几何（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%9D%E7%AD%89%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
+- [对偶理论（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AF%B9%E5%81%B6%E7%90%86%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [鹵化物礦物（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%B9%B5%E5%8C%96%E7%89%A9%E7%A4%A6%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [唐朝政治（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [文艺复兴作曲家（15 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%87%E8%89%BA%E5%A4%8D%E5%85%B4%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
@@ -297,6 +300,7 @@
 - [明朝文化（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [南宋（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8D%97%E5%AE%8B.html): 该领域全部可溯源冷门知识
 - [機率論定理（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A9%9F%E7%8E%87%E8%AB%96%E5%AE%9A%E7%90%86.html): 该领域全部可溯源冷门知识
+- [三国演义题材作品（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E9%A2%98%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [標本館（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%99%E6%9C%AC%E9%A4%A8.html): 该领域全部可溯源冷门知识
 - [天文学奖项（13 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E5%A5%96%E9%A1%B9.html): 该领域全部可溯源冷门知识
 - [天文学（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6.html): 该领域全部可溯源冷门知识
@@ -319,28 +323,29 @@
 - [中國上古部落與部族（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9C%8B%E4%B8%8A%E5%8F%A4%E9%83%A8%E8%90%BD%E8%88%87%E9%83%A8%E6%97%8F.html): 该领域全部可溯源冷门知识
 - [智人化石（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%99%BA%E4%BA%BA%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
 - [元朝政治（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
-- [三国演义题材作品（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E9%A2%98%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [已廢止的貨幣（12 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%B2%E5%BB%A2%E6%AD%A2%E7%9A%84%E8%B2%A8%E5%B9%A3.html): 该领域全部可溯源冷门知识
 - [乐器（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
 - [食品（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A3%9F%E5%93%81.html): 该领域全部可溯源冷门知识
 - [隋朝建築（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E5%BB%BA%E7%AF%89.html): 该领域全部可溯源冷门知识
 - [中毒（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E6%AF%92.html): 该领域全部可溯源冷门知识
+- [几何术语（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%A0%E4%BD%95%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [宋朝文化（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [工业矿物（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A5%E4%B8%9A%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [明朝經濟（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [二次型（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%8C%E6%AC%A1%E5%9E%8B.html): 该领域全部可溯源冷门知识
 - [語音合成（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AA%9E%E9%9F%B3%E5%90%88%E6%88%90.html): 该领域全部可溯源冷门知识
 - [清朝事件（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
+- [药物文化（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E7%89%A9%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [天文題材作品（11 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [方言（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B9%E8%A8%80.html): 该领域全部可溯源冷门知识
 - [颜料（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A2%9C%E6%96%99.html): 该领域全部可溯源冷门知识
 - [地方志（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E6%96%B9%E5%BF%97.html): 该领域全部可溯源冷门知识
 - [算術函數（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%AE%97%E8%A1%93%E5%87%BD%E6%95%B8.html): 该领域全部可溯源冷门知识
 - [植物繁殖（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E7%B9%81%E6%AE%96.html): 该领域全部可溯源冷门知识
+- [球根花卉（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%90%83%E6%A0%B9%E8%8A%B1%E5%8D%89.html): 该领域全部可溯源冷门知识
 - [盾（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%BE.html): 该领域全部可溯源冷门知识
 - [偶氮染料（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%81%B6%E6%B0%AE%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [分子结构（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%88%86%E5%AD%90%E7%BB%93%E6%9E%84.html): 该领域全部可溯源冷门知识
-- [肌肉骨骼系统和结缔组织疾病（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%82%8C%E8%82%89%E9%AA%A8%E9%AA%BC%E7%B3%BB%E7%BB%9F%E5%92%8C%E7%BB%93%E7%BC%94%E7%BB%84%E7%BB%87%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [植物生活型（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E7%94%9F%E6%B4%BB%E5%9E%8B.html): 该领域全部可溯源冷门知识
 - [生命（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E5%91%BD.html): 该领域全部可溯源冷门知识
 - [方言學（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B9%E8%A8%80%E5%AD%B8.html): 该领域全部可溯源冷门知识
@@ -348,15 +353,16 @@
 - [石材（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9F%B3%E6%9D%90.html): 该领域全部可溯源冷门知识
 - [丟番圖方程（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9F%E7%95%AA%E5%9C%96%E6%96%B9%E7%A8%8B.html): 该领域全部可溯源冷门知识
 - [史前植物（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B2%E5%89%8D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
-- [药物文化（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E7%89%A9%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [三国演义情节（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89%E6%83%85%E8%8A%82.html): 该领域全部可溯源冷门知识
 - [天文学软件（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E8%BD%AF%E4%BB%B6.html): 该领域全部可溯源冷门知识
 - [天文学争议（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%A6%E4%BA%89%E8%AE%AE.html): 该领域全部可溯源冷门知识
 - [解析几何（10 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [三国演义（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%89%E5%9B%BD%E6%BC%94%E4%B9%89.html): 该领域全部可溯源冷门知识
 - [變質岩（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%AE%8A%E8%B3%AA%E5%B2%A9.html): 该领域全部可溯源冷门知识
+- [凸几何（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%B8%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [动物的性（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E7%9A%84%E6%80%A7.html): 该领域全部可溯源冷门知识
 - [数学分支（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E5%88%86%E6%94%AF.html): 该领域全部可溯源冷门知识
+- [多邊形（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E9%82%8A%E5%BD%A2.html): 该领域全部可溯源冷门知识
 - [數學題材作品（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [真菌的俗名（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E7%9A%84%E4%BF%97%E5%90%8D.html): 该领域全部可溯源冷门知识
 - [植物保護（9 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E4%BF%9D%E8%AD%B7.html): 该领域全部可溯源冷门知识
@@ -374,6 +380,7 @@
 - [奇經八脈（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A5%87%E7%B6%93%E5%85%AB%E8%84%88.html): 该领域全部可溯源冷门知识
 - [香（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A6%99.html): 该领域全部可溯源冷门知识
 - [幾何學家（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B9%BE%E4%BD%95%E5%AD%B8%E5%AE%B6.html): 该领域全部可溯源冷门知识
+- [遗传病（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%97%E4%BC%A0%E7%97%85.html): 该领域全部可溯源冷门知识
 - [天然染料（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E7%84%B6%E6%9F%93%E6%96%99.html): 该领域全部可溯源冷门知识
 - [生物學史（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%AD%B8%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [化石博物馆（8 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8C%96%E7%9F%B3%E5%8D%9A%E7%89%A9%E9%A6%86.html): 该领域全部可溯源冷门知识
@@ -402,6 +409,7 @@
 - [植物俗名（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E4%BF%97%E5%90%8D.html): 该领域全部可溯源冷门知识
 - [元朝社会（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E7%A4%BE%E4%BC%9A.html): 该领域全部可溯源冷门知识
 - [中醫療法（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E7%99%82%E6%B3%95.html): 该领域全部可溯源冷门知识
+- [囊腫（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9B%8A%E8%85%AB.html): 该领域全部可溯源冷门知识
 - [虛構疾病（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9B%E6%A7%8B%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
 - [數學領域中的人工智慧（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B8%E5%AD%B8%E9%A0%98%E5%9F%9F%E4%B8%AD%E7%9A%84%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7.html): 该领域全部可溯源冷门知识
 - [唐朝文献（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E6%96%87%E7%8C%AE.html): 该领域全部可溯源冷门知识
@@ -418,6 +426,7 @@
 - [篇章分析（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%AF%87%E7%AB%A0%E5%88%86%E6%9E%90.html): 该领域全部可溯源冷门知识
 - [自由基引发剂（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%87%AA%E7%94%B1%E5%9F%BA%E5%BC%95%E5%8F%91%E5%89%82.html): 该领域全部可溯源冷门知识
 - [天空区域（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E7%A9%BA%E5%8C%BA%E5%9F%9F.html): 该领域全部可溯源冷门知识
+- [杂种植物（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9D%82%E7%A7%8D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [概率论悖论（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E8%AE%BA%E6%82%96%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [纤维植物（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BA%A4%E7%BB%B4%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [运动饮料（7 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BF%90%E5%8A%A8%E9%A5%AE%E6%96%99.html): 该领域全部可溯源冷门知识
@@ -429,7 +438,6 @@
 - [中国地方志（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E5%9B%BD%E5%9C%B0%E6%96%B9%E5%BF%97.html): 该领域全部可溯源冷门知识
 - [氢氧化物矿物（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B0%A2%E6%B0%A7%E5%8C%96%E7%89%A9%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [塗料（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A1%97%E6%96%99.html): 该领域全部可溯源冷门知识
-- [几何术语（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%A0%E4%BD%95%E6%9C%AF%E8%AF%AD.html): 该领域全部可溯源冷门知识
 - [樂器製作（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%82%E5%99%A8%E8%A3%BD%E4%BD%9C.html): 该领域全部可溯源冷门知识
 - [巨型動物（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%A8%E5%9E%8B%E5%8B%95%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [动物疾病（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8A%A8%E7%89%A9%E7%96%BE%E7%97%85.html): 该领域全部可溯源冷门知识
@@ -440,13 +448,11 @@
 - [益蟲（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9B%8A%E8%9F%B2.html): 该领域全部可溯源冷门知识
 - [东汉军事（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%9C%E6%B1%89%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [遗迹化石（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%97%E8%BF%B9%E5%8C%96%E7%9F%B3.html): 该领域全部可溯源冷门知识
-- [杂种植物（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9D%82%E7%A7%8D%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [獨立 (機率論)（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%8D%A8%E7%AB%8B%20%28%E6%A9%9F%E7%8E%87%E8%AB%96%29.html): 该领域全部可溯源冷门知识
 - [隋朝政治（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [螢光蕈（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%9E%A2%E5%85%89%E8%95%88.html): 该领域全部可溯源冷门知识
 - [金朝军事（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [清朝军事（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
-- [城市规划（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9F%8E%E5%B8%82%E8%A7%84%E5%88%92.html): 该领域全部可溯源冷门知识
 - [清朝制度（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E5%88%B6%E5%BA%A6.html): 该领域全部可溯源冷门知识
 - [藥物政策（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%97%A5%E7%89%A9%E6%94%BF%E7%AD%96.html): 该领域全部可溯源冷门知识
 - [青铜乐器（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9D%92%E9%93%9C%E4%B9%90%E5%99%A8.html): 该领域全部可溯源冷门知识
@@ -460,6 +466,7 @@
 - [清朝社會（6 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D%E7%A4%BE%E6%9C%83.html): 该领域全部可溯源冷门知识
 - [清朝（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%B8%85%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [元朝（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D.html): 该领域全部可溯源冷门知识
+- [特发病（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%89%B9%E5%8F%91%E7%97%85.html): 该领域全部可溯源冷门知识
 - [中世纪作曲家（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E4%B8%96%E7%BA%AA%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [辽朝军事（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%BE%BD%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [動畫音樂作曲家（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8B%95%E7%95%AB%E9%9F%B3%E6%A8%82%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
@@ -467,7 +474,6 @@
 - [数学科学职业（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E7%A7%91%E5%AD%A6%E8%81%8C%E4%B8%9A.html): 该领域全部可溯源冷门知识
 - [五代十国文化（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [西北遼（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E5%8C%97%E9%81%BC.html): 该领域全部可溯源冷门知识
-- [囊腫（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9B%8A%E8%85%AB.html): 该领域全部可溯源冷门知识
 - [无脊椎动物（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%97%A0%E8%84%8A%E6%A4%8E%E5%8A%A8%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [宋朝军事（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
 - [地层单位（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%9C%B0%E5%B1%82%E5%8D%95%E4%BD%8D.html): 该领域全部可溯源冷门知识
@@ -496,6 +502,7 @@
 - [烷基化试剂（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%83%B7%E5%9F%BA%E5%8C%96%E8%AF%95%E5%89%82.html): 该领域全部可溯源冷门知识
 - [西汉建筑（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%A5%BF%E6%B1%89%E5%BB%BA%E7%AD%91.html): 该领域全部可溯源冷门知识
 - [杂交动物（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9D%82%E4%BA%A4%E5%8A%A8%E7%89%A9.html): 该领域全部可溯源冷门知识
+- [多面體（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E9%9D%A2%E9%AB%94.html): 该领域全部可溯源冷门知识
 - [参考系（5 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%82%E8%80%83%E7%B3%BB.html): 该领域全部可溯源冷门知识
 - [货币史（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%B4%A7%E5%B8%81%E5%8F%B2.html): 该领域全部可溯源冷门知识
 - [五代十国（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD.html): 该领域全部可溯源冷门知识
@@ -513,14 +520,12 @@
 - [植物与人类（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E4%B8%8E%E4%BA%BA%E7%B1%BB.html): 该领域全部可溯源冷门知识
 - [節日食品（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%AF%80%E6%97%A5%E9%A3%9F%E5%93%81.html): 该领域全部可溯源冷门知识
 - [單屬科植物（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%96%AE%E5%B1%AC%E7%A7%91%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
-- [球根花卉（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%90%83%E6%A0%B9%E8%8A%B1%E5%8D%89.html): 该领域全部可溯源冷门知识
 - [隋朝經濟（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%9A%8B%E6%9C%9D%E7%B6%93%E6%BF%9F.html): 该领域全部可溯源冷门知识
 - [墨（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A2%A8.html): 该领域全部可溯源冷门知识
 - [金朝政治（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [植物生态学（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A4%8D%E7%89%A9%E7%94%9F%E6%80%81%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [作曲家（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BD%9C%E6%9B%B2%E5%AE%B6.html): 该领域全部可溯源冷门知识
 - [虛構真菌（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%99%9B%E6%A7%8B%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
-- [对偶理论（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AF%B9%E5%81%B6%E7%90%86%E8%AE%BA.html): 该领域全部可溯源冷门知识
 - [硼酸盐矿物（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A1%BC%E9%85%B8%E7%9B%90%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [重合幾何（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%8D%E5%90%88%E5%B9%BE%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [多维几何（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E7%BB%B4%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
@@ -564,11 +569,11 @@
 - [药剂学（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8D%AF%E5%89%82%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [標本（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A8%99%E6%9C%AC.html): 该领域全部可溯源冷门知识
 - [元朝军事（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E5%86%9B%E4%BA%8B.html): 该领域全部可溯源冷门知识
+- [五代十国历史事件（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD%E5%8E%86%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
 - [天文學計量單位（4 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E5%AD%B8%E8%A8%88%E9%87%8F%E5%96%AE%E4%BD%8D.html): 该领域全部可溯源冷门知识
 - [先秦（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%88%E7%A7%A6.html): 该领域全部可溯源冷门知识
 - [金朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%87%91%E6%9C%9D.html): 该领域全部可溯源冷门知识
 - [元朝背景作品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%85%83%E6%9C%9D%E8%83%8C%E6%99%AF%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
-- [特发病（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%89%B9%E5%8F%91%E7%97%85.html): 该领域全部可溯源冷门知识
 - [数学与文化（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%95%B0%E5%AD%A6%E4%B8%8E%E6%96%87%E5%8C%96.html): 该领域全部可溯源冷门知识
 - [有机矿物（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%9C%89%E6%9C%BA%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [可形成仙女環的真菌（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%AF%E5%BD%A2%E6%88%90%E4%BB%99%E5%A5%B3%E7%92%B0%E7%9A%84%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
@@ -586,9 +591,7 @@
 - [天文表（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%A9%E6%96%87%E8%A1%A8.html): 该领域全部可溯源冷门知识
 - [磁性矿物（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%A3%81%E6%80%A7%E7%9F%BF%E7%89%A9.html): 该领域全部可溯源冷门知识
 - [宋朝（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D.html): 该领域全部可溯源冷门知识
-- [凸几何（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%87%B8%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
 - [頭盔（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%A0%AD%E7%9B%94.html): 该领域全部可溯源冷门知识
-- [多邊形（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E9%82%8A%E5%BD%A2.html): 该领域全部可溯源冷门知识
 - [宋朝社会（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E7%A4%BE%E4%BC%9A.html): 该领域全部可溯源冷门知识
 - [史前真菌（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%B2%E5%89%8D%E7%9C%9F%E8%8F%8C.html): 该领域全部可溯源冷门知识
 - [苔蘚植物（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E8%8B%94%E8%98%9A%E6%A4%8D%E7%89%A9.html): 该领域全部可溯源冷门知识
@@ -615,7 +618,6 @@
 - [古生物学遗址（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%8F%A4%E7%94%9F%E7%89%A9%E5%AD%A6%E9%81%97%E5%9D%80.html): 该领域全部可溯源冷门知识
 - [中醫題材作品（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B8%AD%E9%86%AB%E9%A1%8C%E6%9D%90%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [真菌科名（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%9C%9F%E8%8F%8C%E7%A7%91%E5%90%8D.html): 该领域全部可溯源冷门知识
-- [多面體（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%A4%9A%E9%9D%A2%E9%AB%94.html): 该领域全部可溯源冷门知识
 - [已停用历法（3 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%B7%B2%E5%81%9C%E7%94%A8%E5%8E%86%E6%B3%95.html): 该领域全部可溯源冷门知识
 - [红楼梦（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%BA%A2%E6%A5%BC%E6%A2%A6.html): 该领域全部可溯源冷门知识
 - [明史（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%98%8E%E5%8F%B2.html): 该领域全部可溯源冷门知识
@@ -634,7 +636,6 @@
 - [唐朝小作品（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%94%90%E6%9C%9D%E5%B0%8F%E4%BD%9C%E5%93%81.html): 该领域全部可溯源冷门知识
 - [乐器博物馆（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%B9%90%E5%99%A8%E5%8D%9A%E7%89%A9%E9%A6%86.html): 该领域全部可溯源冷门知识
 - [概率解释（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%A6%82%E7%8E%87%E8%A7%A3%E9%87%8A.html): 该领域全部可溯源冷门知识
-- [遗传病（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E9%81%97%E4%BC%A0%E7%97%85.html): 该领域全部可溯源冷门知识
 - [生長障礙（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E9%95%B7%E9%9A%9C%E7%A4%99.html): 该领域全部可溯源冷门知识
 - [宋朝政治（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E5%AE%8B%E6%9C%9D%E6%94%BF%E6%B2%BB.html): 该领域全部可溯源冷门知识
 - [新加坡中醫（2 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E6%96%B0%E5%8A%A0%E5%9D%A1%E4%B8%AD%E9%86%AB.html): 该领域全部可溯源冷门知识
@@ -703,7 +704,6 @@
 - [生物学哲学（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%AD%A6%E5%93%B2%E5%AD%A6.html): 该领域全部可溯源冷门知识
 - [生物分类（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%9F%E7%89%A9%E5%88%86%E7%B1%BB.html): 该领域全部可溯源冷门知识
 - [画法几何（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E7%94%BB%E6%B3%95%E5%87%A0%E4%BD%95.html): 该领域全部可溯源冷门知识
-- [五代十国历史事件（1 条）](https://feng20100326.github.io/obscure-knowledge/by-cat/%E4%BA%94%E4%BB%A3%E5%8D%81%E5%9B%BD%E5%8E%86%E5%8F%B2%E4%BA%8B%E4%BB%B6.html): 该领域全部可溯源冷门知识
 
 ## 条目索引（Entries）
 
@@ -11094,3 +11094,331 @@
 - [莫尔魏德公式](https://feng20100326.github.io/obscure-knowledge/md/wiki-e6362a4771.md): 在三角学中，莫尔魏德公式（英語：Mollweide's formula；德語：Mollweidesche Formeln），早期文献中有时又称莫尔魏德方程（英语：Mollweide's equations），是三角形的边与角之间的两组关系，由卡尔·莫尔魏德引入并以其命名。（出处：中文维基百科条目「莫尔魏德公式」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [餘函數](https://feng20100326.github.io/obscure-knowledge/md/wiki-5044ebe52f.md): 在數學中，餘函數（cofunction或complementary function） 是一個用來描述三角函數間關係的術語。如果函數 f 是函數 g 的餘函數，那麼 f 的函數值等於對應餘角代入函數 g 的函數值，也就是說，若f(A) = g(B)，則A與B互為餘角（即兩個角之和為直角）。這個定義通常適用於三角函數。（出处：中文维基百科条目「餘函數」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
 - [相位響應](https://feng20100326.github.io/obscure-knowledge/md/wiki-e2645464f2.md): 在訊號處理領域中，相位響應描述了一個線性系統（如放大器或濾波器）在接收正弦波輸入後，其輸出訊號與輸入訊號之間的相位差隨頻率變化的關係。當此類設備接收輸入訊號並產生對應的輸出時，其傳輸特性通常由幅度響應與相位響應（波德圖）共同定義。（出处：中文维基百科条目「相位響應」三角学；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莲](https://feng20100326.github.io/obscure-knowledge/md/wiki-baf5196198.md): 莲（學名：Nelumbo nucifera；英語：lotus）是莲科莲属多年生草本出水植物，又称荷、荷花、蓮花，古称芙蓉、菡萏、芙蕖，梵名迦摩羅（梵語：कमल，羅馬化：kamala）、缽頭摩/缽特摩/波頭摩/波曇/波曇摩/缽曇摩（尤指紅蓮，梵語：पद्म，羅馬化：padma）、分陀利/分陀利迦/芬陀利/芬陀利迦/奔荼利（出处：中文维基百科条目「莲」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大花美人蕉](https://feng20100326.github.io/obscure-knowledge/md/wiki-d4caa4274f.md): 大花美人蕉（学名：Canna × generalis）也称水生美人蕉，是美人蕉科美人蕉属三个物种——粉美人蕉（C. glauca） 、 美人蕉（C. indica） 及鸢尾花美人蕉（C. iridiflora） 的杂交种。原产于印度及南美，喜阳及湿热气候，畏霜雪。是观叶又观花的花卉，还可吸收有害气体，是广泛种植于各国庭（出处：中文维基百科条目「大花美人蕉」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [花旗参](https://feng20100326.github.io/obscure-knowledge/md/wiki-96cb8e0445.md): 西洋参，又名花旗参（學名：Panax quinquefolius），是人参的一种。原產於美國北部到加拿大南部一帶，以安大略省和威斯康辛州為主。美国旧称为花旗國，花旗参由此得名。此外，它又称為洋參、西洋参、野山泡参 、广东人参，為粉光參的一種。通常照產地分成（一般所稱的）花旗參與加拿大參；兩者雖然同種，但因為氣候影響，前（出处：中文维基百科条目「花旗参」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [香附子](https://feng20100326.github.io/obscure-knowledge/md/wiki-cccaea9bf0.md): 香附子（学名：Cyperus rotundus），別名莎草、大香附、香頭草、土香草、土香（臺灣和閩南一帶）、水香稜、地藾草，為莎草科的多年生草本植物，莖直立，三棱形，高40厘米；葉近基生出，細長，呈線形，略比莖短，約20厘米。葉脈平行，中脈明顯，春夏開花抽穗，穗狀花序做繖房狀排列，花序扁狀長筒型，紅褐色。莎草多生於山坡（出处：中文维基百科条目「香附子」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [羊躑躅](https://feng20100326.github.io/obscure-knowledge/md/wiki-4587aa02b5.md): 羊躑躅（學名：Rhododendron molle），別稱黃杜鵑（本草蒙荃）、黃花杜鵑、黃花女、黃牯牛花、黃喇叭花、黃色映心紅、黃躑躅、鬧羊花（本草綱目）、鬧頭花、驚羊花、驚羊草、隔羊花、羊不食、羊不食草（本草拾遺）、牛不食、老虎花、毛老虎、搜山虎、山茶花、映山黃、玉枝（名醫別錄）、悶頭花、雷公花、一杯倒、三錢三、六軸（出处：中文维基百科条目「羊躑躅」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [仙茅](https://feng20100326.github.io/obscure-knowledge/md/wiki-0bd5228526.md): 仙茅（学名：Curculigo orchioides），又名地棕根、地棕、独茅根、独茅、独脚仙茅、山党参、仙茅参、海南参、婆罗门参、芽瓜子，为石蒜科仙茅属多年生草本植物。分布于印度尼西亚、日本、东南亚、台湾岛以及中国大陆的广西、广东、贵州、福建、云南、浙江、四川、湖南、江西等地，生长于海拔500米至1,600米的地区，（出处：中文维基百科条目「仙茅」球根花卉；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [東北紅豆杉](https://feng20100326.github.io/obscure-knowledge/md/wiki-06ddaff87b.md): 東北紅豆杉（学名：Taxus cuspidata），又稱紫杉、日本紅豆杉、赤柏松、紫柏松、朱樹。其木材紋理細緻、色澤美麗且具有香味，被視為良好的建築及家俱用材，比重約為0.51，心材呈紅褐色，在古日本被用來作為大官及神職人員的朝笏，因此又名「一位」。東北紅豆杉可入藥，藥名為「紫杉」 ，大量服用會導致心跳停止。（出处：中文维基百科条目「東北紅豆杉」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [三七](https://feng20100326.github.io/obscure-knowledge/md/wiki-08b8ded950.md): 三七（学名：Panax notoginseng）又稱三七草、三七仔、參漆草、蔘三七、田七、土三七、血山草、六月淋、蠍子草、山漆、田漆，为五加科人参属的物种，是雲南白藥的主要成分。主產地在中國的雲南文山及廣西深山中。三七的三條枝上各生七片葉，因而得名；也有人說，它在種植後，三至七年收穫而得名。（出处：中文维基百科条目「三七」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乌拉草](https://feng20100326.github.io/obscure-knowledge/md/wiki-bd48625711.md): 乌拉草（学名：Carex meyeriana），也称“靰鞡草”，是莎草科薹草属的植物；曾被誉为中国东北三宝之一。（出处：中文维基百科条目「乌拉草」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [爬墙虎](https://feng20100326.github.io/obscure-knowledge/md/wiki-866f39f26c.md): 爬墙虎（学名：Parthenocissus tricuspidata）又名爬山虎、地錦、土鼓藤、红葡萄藤，屬葡萄科地錦屬。原產朝鮮半島、日本及中國華北和東北地區。（出处：中文维基百科条目「爬墙虎」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [石菖蒲](https://feng20100326.github.io/obscure-knowledge/md/wiki-1e84be4476.md): 石菖蒲（学名：Acorus gramineus），又稱金錢蒲、堯韭、昌陽、山菖蒲、石蜈蚣、水劍草，屬菖蒲科，為禾草狀的多年生草本植物，其根莖具氣味，根莖常作藥用。（出处：中文维基百科条目「石菖蒲」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黨參](https://feng20100326.github.io/obscure-knowledge/md/wiki-3325415507.md): 黨參（学名：Codonopsis pilosula）為中國常用的傳統補益藥，古代以山西上党地区出产的党参为上品。（出处：中文维基百科条目「黨參」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [泽泻](https://feng20100326.github.io/obscure-knowledge/md/wiki-ac4856bafe.md): 泽泻（学名：Alisma plantago-aquatica），又名藚、水舄。为多年生沼生草木，属泽泻科。其根状茎较短，叶子呈长椭圆形，基生。泽泻夏季开白花，排成大型轮状分枝的圆锥花序；花两性；内外轮花被各三枚，内轮花被片花瓣状，比外轮小。瘦果侧扁，顶端有宿存花柱。野生泽泻一般生长在沼泽地，分布于中国、日本和印度等地。（出处：中文维基百科条目「泽泻」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [貓耳菊](https://feng20100326.github.io/obscure-knowledge/md/wiki-3824be1665.md): 貓耳菊（學名：Hypochaeris radicata），又名貓兒菊、貓葉菊、貓耳葉菊、假蒲公英猫儿菊，日本名為豚菜，是一種多年生的草本植物，一般在草地上發現。貓耳菊是歐洲的原生植物，但亦透過人工引入到美洲、日本、澳大利亞及紐西蘭，台灣以台中福壽山農場七月的貓耳菊花海為最壯觀。由於外形與蒲公英很相似，所以在英語地區又名（出处：中文维基百科条目「貓耳菊」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黄芩](https://feng20100326.github.io/obscure-knowledge/md/wiki-c67c519bbc.md): 黄芩（學名：Scutellaria baicalensis；英語：Chinese skullcap）是唇形科黄芩属的一种植物。黄芩的根是一种草药，味苦、性寒，能清热燥湿、泻火解毒、止血、安胎。（出处：中文维基百科条目「黄芩」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [九眼独活](https://feng20100326.github.io/obscure-knowledge/md/wiki-9e601be9c8.md): 九眼独活（学名：Aralia cordata）是五加科楤木属的植物。又名食用土當歸。种名cordata意为心形的。（出处：中文维基百科条目「九眼独活」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [老鼠簕](https://feng20100326.github.io/obscure-knowledge/md/wiki-bb1bf634ca.md): 老鼠簕（學名：Acanthus ilicifolius）；簕注音：ㄌㄜˋ；拼音：lè；粵拼：lak6））是爵床科老鼠簕属的一種灌木，高0.5—1米（1英尺8英寸—3英尺3英寸）。其叶十字对生，頂端有尖刺。穗状花序顶生，花期4至6月。結蒴果。也称冬青叶老鼠簕、离苞厦门老鼠簕、淡蓝紫老鼠簕、厦门老鼠簕。（出处：中文维基百科条目「老鼠簕」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大萼党参](https://feng20100326.github.io/obscure-knowledge/md/wiki-7f0d7ff991.md): 大萼党参（学名：Codonopsis macrocalyx）是桔梗科党参属的植物。分布于缅甸以及中国大陆的西藏、云南、四川等地，生长于海拔2,800米至3,700米的地区，一般生长在山地草坡、沟边、林边以及灌丛中。其的根、皮、叶可以入药，有补脾胃、益气血和生津止渴的功效。（出处：中文维基百科条目「大萼党参」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [雷公藤](https://feng20100326.github.io/obscure-knowledge/md/wiki-b3323f79dc.md): 雷公藤（学名：Tripterygium wilfordii），別名黃藤、黃藤草、黃藤根、黃藤木、黃臘藤、莽草、水莽、水莽草、水莽子、水莽兜、斷腸草、蒸龍草、紅紫根、紅柴根、震龍根、水腦子根、南蛇根、大茶葉、三稜花、早禾花、紅藥、黃藥、菜蟲藥、山砒霜，是卫矛科雷公藤属植物。雷公藤主要分布于東亞地區，包括日本、朝鲜以及中国（出处：中文维基百科条目「雷公藤」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [地枫皮](https://feng20100326.github.io/obscure-knowledge/md/wiki-25c6f66339.md): 地枫皮（学名：Illicium difengpi）为五味子科八角属的植物，为中国的特有植物。分布于中国大陆的广西等地，生长于海拔200米至1,200米的地区，一般生长在石灰岩石山山顶、石缝中和石山疏林下，目前尚未由人工引种栽培。（出处：中文维基百科条目「地枫皮」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [粉防己](https://feng20100326.github.io/obscure-knowledge/md/wiki-8896f47ce1.md): 粉防己（学名：Stephania tetrandra），又名石蟾蜍，为防已科千金藤属的植物。含多种生物碱，包括粉防己鹼（Tetrandrine，又名汉防己甲素）、防己诺林碱（Fangchinoline，又名汉防己乙素）、轮环藤酚碱（Cyclanoline，又名汉防己丙素）等。（出处：中文维基百科条目「粉防己」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [秋牡丹](https://feng20100326.github.io/obscure-knowledge/md/wiki-561d35d242.md): 秋牡丹（学名：Anemone hupehensis var. japonica），又名吹牡丹、土牡丹、秋明菊、貴船菊，为毛茛科銀蓮花屬打破碗花花的变种。分布於日本以及中国大陆的云南、江西、广东、福建、江苏、浙江、安徽等地，入药可治疗重感冒、股癣、体癣等病症。多年生草本植物，花梗从叶丛中拔地而起，很突出，花为淡紫红色或白（出处：中文维基百科条目「秋牡丹」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [地丁草](https://feng20100326.github.io/obscure-knowledge/md/wiki-d6ce3e6a9c.md): 地丁草（學名：Corydalis bungeana），又名地丁、苦地丁、小雞菜，是一種紫堇屬的草藥，全株洗淨、曬乾、切斷後可以煎湯或搗汁的方式入藥，亦可搗敷塗抹於患部。（出处：中文维基百科条目「地丁草」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [牛耳楓](https://feng20100326.github.io/obscure-knowledge/md/wiki-635888aea5.md): 牛耳楓（學名：Daphniphyllum calycinum，英文名稱：Calyx-shaped Daphniphyllum、Calyx-shaped Tigernanmu），別稱牛耳樹、牛耳風、牛耳豐、牛耳公、牛耳鈴、鈴豬肚、豬肚果、 豬肚木、豬肚子、豬洛木、豬絡木、豬仔木、珠碌子、山羊屎、羊屎子、老虎耳、土鴉膽子、（出处：中文维基百科条目「牛耳楓」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大香葉樹](https://feng20100326.github.io/obscure-knowledge/md/wiki-40930d63ab.md): 大香葉樹（学名：Lindera megaphylla），也叫黑壳楠，为樟科釣樟屬下的一个种。（出处：中文维基百科条目「大香葉樹」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [小鱼仙草](https://feng20100326.github.io/obscure-knowledge/md/wiki-3de7bf912f.md): 小鱼仙草（学名：Mosla dianthera），也叫粗鋸齒薺薴，别名土荆芥、假鱼香、野香薷、热痱草、痱子草、月味草、红花月味草、姜芥、四方草、山苏麻、疏花荠宁，为石荠苧属下的一种一年生草本植物，高可达1米，叶披针形，單葉對生，花期和果期在5至11月，入药可治感冒头痛、皮肤瘙痒等。（出处：中文维基百科条目「小鱼仙草」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [双盖蕨](https://feng20100326.github.io/obscure-knowledge/md/wiki-bb1f1e60e3.md): 双盖蕨（学名：Diplazium donianum），又名大羽双盖蕨、细柄双盖蕨、梳篦叶、大克蕨，为蹄盖蕨科双盖蕨属下的一个种，生长于低海拔的亚热带林地。有清热解毒的功效，可治黄疸、外出血及蛇咬伤。（出处：中文维基百科条目「双盖蕨」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [赶黄草](https://feng20100326.github.io/obscure-knowledge/md/wiki-29cc3edc52.md): 赶黄草（學名：Penthorum chinense Pursh），又名扯根菜，俗名山黃鱔、水楊柳、水澤蘭，是四川古蔺出产的一种中藥材、苗醫藥材，當地苗人稱之為神仙草，生長在約海拔1000米的乌蒙山麓。是虎耳草目（Saxifragales）虎耳草科 (Saxifragaceae)扯根菜属(Penthorum Gronve（出处：中文维基百科条目「赶黄草」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [林投](https://feng20100326.github.io/obscure-knowledge/md/wiki-4c8b8f1f7e.md): 林投（學名：Pandanus tectorius），古作菻荼，別稱露兜樹、野菠蘿、假菠蘿、海菠蘿等，為露兜樹科露兜树属下的一個物种，原產於馬來界，澳大利亚東部及太平洋三大島群。林投具耐風、耐鹽的特質，且繁殖容易，是台灣常見的海岸防風定砂植物。蘭嶼達悟族人稱之為「Ango」；達悟族會使用林投的氣生根烤或曝曬飛魚，部分客家（出处：中文维基百科条目「林投」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [罌粟茶](https://feng20100326.github.io/obscure-knowledge/md/wiki-57be9dc417.md): 罌粟茶（英語：Poppy tea），一種草藥飲品，其中含有罌粟稈或罌粟籽。罌粟茶的原料可能來自罌粟目中的許多品種，但以罌粟（Papaver somniferum）最為常見，這種植物可以被用來提煉鴉片、嗎啡等藥物。這種草藥茶有麻醉、鎮痛與止瀉的效果，古希臘蓋倫著作中曾提到它的療效，在中國本草綱目等藥典也有提及。在許多國家（出处：中文维基百科条目「罌粟茶」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [槲蕨](https://feng20100326.github.io/obscure-knowledge/md/wiki-e33d541150.md): 槲蕨（學名：Drynaria roosii；骨碎補）是水龍骨科槲蕨屬下的一個種。常附生於樹幹或岩石。與常見的崖薑蕨外觀相似，但槲蕨除了和崖薑蕨一樣會環繞樹幹，還會往垂直方向延伸生長。（出处：中文维基百科条目「槲蕨」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [桔梗](https://feng20100326.github.io/obscure-knowledge/md/wiki-2ee7433b00.md): 桔梗（学名：Platycodon grandiflorus），别名包袱花、铃铛花、僧帽花，为桔梗科桔梗属的唯一一個物種，生长在中国、朝鲜半岛、日本和西伯利亚东部。根可入药，嫩叶和根可腌制成咸菜，在中国东北地区称为“狗宝”咸菜。在朝鲜半岛，中国延边地区，桔梗是很有名的泡菜食材，單憑名稱，有人會誤以為桔梗乃橘子（桔子）的梗（出处：中文维基百科条目「桔梗」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [益智仁](https://feng20100326.github.io/obscure-knowledge/md/wiki-2d60e78e4d.md): 益智仁为薑科植物的干燥成熟果实，夏、秋间果实由绿变红时采收。益智仁含挥發油，挥發油主要的成分为桉油精(Eucalyptol)、薑烯(Zingiberene)、薑醇(Zinginerol)等倍半萜类，含丰富的维生素B、维生素C，以及微量的锰、锌、钾、钠、钙、镁、磷、铁、铜等元素。現代藥理顯示益智仁具健胃、抗利尿、強心、抑（出处：中文维基百科条目「益智仁」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [特發性間質性肺炎](https://feng20100326.github.io/obscure-knowledge/md/wiki-38f5171cf6.md): 特發性間質肺炎（Idiopathic interstitial pneumonia，簡稱IIP），又稱非感染性肺炎（noninfectious pneumonia），屬於一種間質性肺病。該疾病通常侵襲肺間質，有些也會侵襲氣道（例如Cryptogenic organizing pneumonitis），IIP可分為七個亞（出处：中文维基百科条目「特發性間質性肺炎」特发病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [苦绳](https://feng20100326.github.io/obscure-knowledge/md/wiki-83d394f992.md): 苦绳（学名：Dregea sinensis）是夹竹桃科南山藤属的植物，是中国的特有植物。分布在中国大陆的广西、陕西、贵州、四川、浙江、云南、湖北、江苏、甘肃等地，生长于海拔500米至3,000米的地区，一般生长在山地疏林中或灌木丛中，目前尚未由人工引种栽培。全株入药可催乳、止咳、祛风湿，叶外敷治肿痛、痈疖、骨折。（出处：中文维基百科条目「苦绳」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大花红景天](https://feng20100326.github.io/obscure-knowledge/md/wiki-b031fcb105.md): 大花红景天（学名：Rhodiola crenulata）又名宽瓣红景天、宽叶景天、圆景天，为景天科红景天属的植物。分布于不丹、锡金、尼泊尔以及中国大陆的西藏、四川、云南等地，生长于海拔2,800米至5,600米的地区，多生于山坡草地以及灌丛中，目前尚未由人工引种栽培。（出处：中文维基百科条目「大花红景天」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [特发性血小板减少性紫癜](https://feng20100326.github.io/obscure-knowledge/md/wiki-e177f84167.md): 特发性血小板减少性紫癜（英語：Idiopathic thrombocytopenic purpura，ITP）是因血小板免疫性破坏，导致外周血中血小板减少的出血性疾病。是最常见的血小板减少性紫癜，它是一种由复杂的多种机制共同参与的获得性自体免疫性疾病，其特征是孤立的血小板减少症，而没有临床上明显的情况导致血小板计数低；（出处：中文维基百科条目「特发性血小板减少性紫癜」特发病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [光蓼](https://feng20100326.github.io/obscure-knowledge/md/wiki-be5c634022.md): 光蓼（学名：Polygonum glabrum），也叫紅辣蓼，为蓼科蓼属下的一年生草本植物，高70-120厘米，广泛分布于亞洲、非洲及美洲的熱帶及亚熱帶地區，全草辛、涼、有小毒，入药可行氣活血、止痛。（出处：中文维基百科条目「光蓼」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [椴树属](https://feng20100326.github.io/obscure-knowledge/md/wiki-521e644416.md): 椴树属（学名：Tilia）植物统称椴树，属于锦葵目锦葵科椴树亚科，旧时分类于椴樹科（Tiliaceae）或田麻科。（出处：中文维基百科条目「椴树属」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [佛甲草](https://feng20100326.github.io/obscure-knowledge/md/wiki-f02a5963ab.md): 佛甲草（學名：Sedum lineare，英文名稱：Buddhanail、Linear Stonecrop），為景天科景天屬植物。本種的模式標本採自於日本。（出处：中文维基百科条目「佛甲草」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [枸杞](https://feng20100326.github.io/obscure-knowledge/md/wiki-c3bc5d27ad.md): 枸（gǒu）杞（qǐ）（學名：Lycium chinense），又稱枸（gǒu）檵（jì），是茄科枸杞屬的一個物種，果实称枸杞子，嫩叶称枸杞头，其根皮称为地骨皮。与本种相似的近缘物种有寧夏枸杞（L. barbarum），两者经常用作中药及補品食用。（出处：中文维基百科条目「枸杞」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [吴茱萸](https://feng20100326.github.io/obscure-knowledge/md/wiki-a4c9ed5910.md): 吴茱萸（學名Tetradium ruticarpum），别名吴萸、茶辣、漆辣子、伏辣子、曲药子、气辣子、臭泡子、臭辣子树、左力纯幽子、米辣子等。通常分大花吴茱萸、中花吴茱萸和小花吴茱萸等几个品种。吴茱萸及其变种石虎或疏毛吴茱萸的接近成熟的果实为常用中药。其性热味苦，有散寒止痛、降逆止呕之功，用于治疗肝胃虚寒、阴浊上逆所（出处：中文维基百科条目「吴茱萸」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [五爪金龍 (植物)](https://feng20100326.github.io/obscure-knowledge/md/wiki-7cadb2ff34.md): 槭葉牽牛（學名：Ipomoea cairica），又名番仔藤、五爪金龍、掌葉牽牛，旋花科番薯屬，香港、台灣常見的多年生草本纏繞植物。（出处：中文维基百科条目「五爪金龍 (植物)」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [夾竹桃](https://feng20100326.github.io/obscure-knowledge/md/wiki-fdd584f510.md): 夾竹桃（學名：Nerium oleander），又名洋夾竹桃或歐洲夾竹桃，是龙胆目夾竹桃科夹竹桃属的唯一一种，为常綠灌木或小喬木，原生于地中海盆地，因為莖部像竹，花朵像桃，因而為名，也是具觀賞價值的中草藥。北非古城沃呂比利斯就是以洋夾竹桃的舊拉丁文名而取名的。（出处：中文维基百科条目「夾竹桃」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [裂叶荆芥](https://feng20100326.github.io/obscure-knowledge/md/wiki-2fca140a88.md): 裂叶荆芥（學名：Schizonepeta tenuifolia），中药方剂学称为荆芥、假苏，又名药用荆芥、日本猫薄荷（英語：Japanese catnip），是裂叶荆芥属的一种，一年生草本，茎高0.3-1米，四棱形，叶通常为指状三裂，故称裂叶荆芥。（出处：中文维基百科条目「裂叶荆芥」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [车前](https://feng20100326.github.io/obscure-knowledge/md/wiki-c9b930f7e6.md): 車前草（學名：Plantago asiatica）为车前草科车前草属的物种，是一種多年生草本植物，又名蕮（音同“夕”)、薘（音同“達”)、車輪菜子、豬耳朵棵子、五更草、田灌草、牛舌草子、馬舄、車軲轆草子，詩經中稱之爲芣苢， 另有詩稱之為蘼蕪。車前子即是其成熟種子。它是从7月到8月开花。（出处：中文维基百科条目「车前」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [粗叶榕](https://feng20100326.github.io/obscure-knowledge/md/wiki-ffd120258c.md): 粗葉榕（學名：Ficus hirta，英文名稱：Hairy Fig、Hairy Mountain Fig），別稱掌葉榕、 佛掌榕、 粗毛榕、三爪榕、三指佛掌榕、三指牛奶、三龍爪 、三爪龍、三爪毛桃、五指毛桃、五爪龍、土黃芪、南蓍、山毛桃、毛桃樹、 火龍葉、大青葉、 大葉牛奶子、 牛奶子、牛奶木、豬母奶及亞丫木等，為桑科（出处：中文维基百科条目「粗叶榕」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [一串红](https://feng20100326.github.io/obscure-knowledge/md/wiki-2f3314304b.md): 一串红（學名：Salvia splendens）是唇形科鼠尾草属的一种植物。也称爆竹红等，原生於巴西。可用作观赏花卉，全草可药用，有清熱解毒、消腫、涼血的功效。（出处：中文维基百科条目「一串红」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [桑寄生](https://feng20100326.github.io/obscure-knowledge/md/wiki-181299757a.md): 桑寄生（學名：Taxillus chinensis），別稱廣寄生、老式寄生、桑上寄生、梧州寄生茶、苦楝寄生、桃樹寄生、松寄生、寓木、宛童、寄屑、姬生等，為桑寄生科鈍果寄生屬常綠寄生小灌木植物。桑寄生的種子因鳥進食後不易消化而排泄於樹上得以傳播。（出处：中文维基百科条目「桑寄生」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [巴戟天](https://feng20100326.github.io/obscure-knowledge/md/wiki-0556d0b0d2.md): 巴戟天（學名：Morinda officinalis），別名密梗巴戟天、鸡肠风、雞眼藤、三角藤。为茜草科巴戟天属的植物。生长于山谷林下，分布于中国南方等地。（出处：中文维基百科条目「巴戟天」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鎖陽](https://feng20100326.github.io/obscure-knowledge/md/wiki-6e3c3508ff.md): 锁阳（学名：Cynomorium songaricum），属锁阳科的一种植物，又名不老藥、地毛球、鏽鐵棒、鎖嚴子。（出处：中文维基百科条目「鎖陽」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [侧柏叶](https://feng20100326.github.io/obscure-knowledge/md/wiki-12b3cbe6a3.md): 侧柏叶为中药材，始载于《名医别录》。它是柏科植物侧柏Platycladus orientalis (L.) Franco的嫩枝叶。中药止血药的凉血止血药中的一种，有止血、乌须发、止咳喘的功效。（出处：中文维基百科条目「侧柏叶」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黄精](https://feng20100326.github.io/obscure-knowledge/md/wiki-4ab93ce5fe.md): 黄精（学名：Polygonatum sibiricum；英语：Siberian Solomon's seal，Siberia landpick）是天门冬科黄精属的植物。葛洪《抱朴子》記載：“昔人以本品得坤土之氣，獲天地之精，故名。”（出处：中文维基百科条目「黄精」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [红毒茴](https://feng20100326.github.io/obscure-knowledge/md/wiki-4128bae7a7.md): 红毒茴（学名：Illicium lanceolatum）是五味子科八角属的植物，为中国的特有植物。分布于中国大陆的贵州、湖北、江苏、安徽、湖南、江西、福建、浙江等地，生长于海拔300米至1,500米的地区，一般生于混交林中、阴湿狭谷、疏林中和溪流沿岸，目前尚未由人工引种栽培。（出处：中文维基百科条目「红毒茴」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [西藏红豆杉](https://feng20100326.github.io/obscure-knowledge/md/wiki-0b7d1f9959.md): 西藏红豆杉 (Taxus wallichiana Zucc.) 为红豆杉科红豆杉属的植物。分布于阿富汗、尼泊尔以及中国大陆的西藏等地，生长于海拔2,500米至3,000米的地区，目前尚未由人工引种栽培。（出处：中文维基百科条目「西藏红豆杉」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [白头翁 (植物)](https://feng20100326.github.io/obscure-knowledge/md/wiki-765112b593.md): 白头翁（学名：Pulsatilla chinensis）是一种多年生草本植物，属毛茛科，其根是常见中草药之一。（出处：中文维基百科条目「白头翁 (植物)」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [温州蜜柑](https://feng20100326.github.io/obscure-knowledge/md/wiki-1bc022bac3.md): 温州蜜柑（學名：Citrus unshiu），又稱蜜柑、無核橘，是芸香科柑橘属常綠灌木。（出处：中文维基百科条目「温州蜜柑」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [砂仁](https://feng20100326.github.io/obscure-knowledge/md/wiki-261398fe1d.md): 砂仁（學名：Wurfbainia villosa）是薑科砂仁屬植物，分佈於中國福建、廣東、廣西、雲南以及中南半岛、南亚东北部。《中国药典》共收录三种砂仁，即阳春砂、绿壳砂、海南砂。福建的长泰砂仁栽培历史也很长，最早见于1687年的《长泰县志》，但其实与阳春砂仁是同一物种。（出处：中文维基百科条目「砂仁」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [火炭母草](https://feng20100326.github.io/obscure-knowledge/md/wiki-0d9e8e0973.md): 火炭母（學名：Persicaria chinense L.），別稱火炭梅、火炭藤、火炭星、火炭蓼、火炭只藥、旱辣蓼、橘麥草、五毒草、 賊骨草、野辣子草、野辣蓼、蕎花連、蕎殼蓮、蕎麥當歸、野蕎、天蕎麥、山蕎蓮、金蕎麥、金不換、暈藥、小暈藥、大紅袍、紅花蓼、紅山七、紅骨清飯藤、黃澤蘭、黃鱔藤、白飯草、白飯藤、蝴蝶藤、灰炭藤（出处：中文维基百科条目「火炭母草」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [麦冬](https://feng20100326.github.io/obscure-knowledge/md/wiki-f980d26ea2.md): 麥冬（學名：Ophiopogon japonicus，英語：dwarf lilyturf）又名麦门冬，为天门冬科沿阶草属下的一个植物种。其他别名有：沿階草、書帶草、寸冬、川麥冬等等。（出处：中文维基百科条目「麦冬」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [萹蓄](https://feng20100326.github.io/obscure-knowledge/md/wiki-dd4b04372f.md): 萹蓄（学名：Polygonum aviculare），又名𦺇（音同“毒”），为蓼科萹蓄属下的一种一年生草本植物，高10—40 cm（3.9—15.7英寸），原产于北半球温带地区，后来也引入南半球。它可以入中药，《神农本草经》记载它“味苦，平”。（出处：中文维基百科条目「萹蓄」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [骨碎补](https://feng20100326.github.io/obscure-knowledge/md/wiki-311010185b.md): 骨碎补（學名：Davallia mariesii），又稱為狼尾蕨、兔腳蕨，为骨碎补科骨碎补属下的一个种。原產於日本和東南亞，廣泛用於園藝種植用途，亦可入藥。（出处：中文维基百科条目「骨碎补」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [马醉木](https://feng20100326.github.io/obscure-knowledge/md/wiki-3e909cbdfa.md): 马醉木（学名：Pieris japonica；Japanese andromeda、Japanese pieris、Dwarf Lilly-of-the-Valley Shrub）为杜鹃花科马醉木属下的一个种。（出处：中文维基百科条目「马醉木」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [华南谷精草](https://feng20100326.github.io/obscure-knowledge/md/wiki-c36ff377ef.md): 华南谷精草（学名：Eriocaulon sexangulare），即大葉穀精草，为谷精草科谷精草属下的一个种，分布于中国南方及菲律宾、印度，其花序入药可散风热、明目。（出处：中文维基百科条目「华南谷精草」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [竹叶蕉](https://feng20100326.github.io/obscure-knowledge/md/wiki-c3b464218b.md): 竹叶蕉（学名：Donax canniformis），又名蘭嶼竹芋，为竹芋科竹叶蕉属下的一种多年生直立草本，高在1至2米之間，生長于陰濕之処，有清热解毒、止咳定喘的功效，入藥可治咳嗽、哮喘等。竹芋為常見觀葉植物，然台灣原生竹芋只有一種，即蘭嶼竹芋，在台灣主要分布於蘭嶼島上。蘭嶼竹芋的綠色葉片與一般葉脈多變色彩豐富神奇的竹（出处：中文维基百科条目「竹叶蕉」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [广州蔊菜](https://feng20100326.github.io/obscure-knowledge/md/wiki-d210415be1.md): 廣東葶藶（学名：Rorippa cantoniensis），即广州蔊菜，为十字花科葶藶屬下的一种一年生或二年生草本，可煎水代茶，有清熱解毒的功效。（出处：中文维基百科条目「广州蔊菜」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [榼藤](https://feng20100326.github.io/obscure-knowledge/md/wiki-d6951bb540.md): 榼藤（学名：Entada phaseoloides），又名鸭腱藤、鴨見藤、榼藤子，为豆科榼藤属下的一种常绿藤本植物。（出处：中文维基百科条目「榼藤」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [刺莧](https://feng20100326.github.io/obscure-knowledge/md/wiki-a22854b7ba.md): 刺莧（学名：Amaranthus spinosus），又名竻苋菜（岭南采药录）、勒苋菜（广东），是一种野生苋菜，属莧科莧属，可以食用，但在許多地區都是入侵物種。（出处：中文维基百科条目「刺莧」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [芋](https://feng20100326.github.io/obscure-knowledge/md/wiki-d174f2fa2f.md): 芋（学名：Colocasia esculenta）或芋艿，俗稱「芋頭」，為天南星科芋属植物，其球状地下茎（塊莖）可食用亦可入药，在大洋洲諸島是玻里尼西亞人傳統主要糧食；全年皆有產，花期在秋季。最早栽種的印度人約於西元前5,000年引入了來自馬來西亞濕地的野生芋頭，爾後又傳到埃及。（出处：中文维基百科条目「芋」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黃花夾竹桃](https://feng20100326.github.io/obscure-knowledge/md/wiki-46ad7ac705.md): 黃花夾竹桃（學名：Thevetia peruviana），亦稱黃酒杯花，夾竹桃科黃花夾竹桃屬，常見灌木或小喬木。其种加词“peruviana”意为“秘鲁的”。（出处：中文维基百科条目「黃花夾竹桃」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [野葛](https://feng20100326.github.io/obscure-knowledge/md/wiki-e71431dcfd.md): 野葛（学名：Pueraria montana var. lobata）是葛屬山葛的变种。其根部為中草藥葛根（中药拉丁名Puerariae Radix），又名鹿藿、黃斤、雞齊根，主治傷寒溫熱、頭痛項強（頸僵）、煩熱消渴、洩瀉、痢疾、麻疹不透、高血壓、心紋痛、耳聾等病症。（出处：中文维基百科条目「野葛」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [红花](https://feng20100326.github.io/obscure-knowledge/md/wiki-6713ea5654.md): 红花（学名：Carthamus tinctorius)，又名红蓝花，属菊科植物。原产于亚洲和非洲地区，在埃及已有四千年栽培历史。如今在全球都有栽培，其中印度栽培规模最大。（出处：中文维基百科条目「红花」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [烏頭](https://feng20100326.github.io/obscure-knowledge/md/wiki-7fc1bb7f3f.md): 烏頭（學名：Aconitum carmichaelii），又名土附子、斷腸、苦烏喙、奚毒、雞毒、莨、毒公、獨白草、草烏，是烏頭屬的一種多年生直立草本植物，根部含有烏頭鹼、中烏頭鹼、次烏頭鹼，有劇毒。它分布於北半球溫帶，在英國等西方國家用作觀賞植物培育，在中國其子根附子是一味中藥。（出处：中文维基百科条目「烏頭」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [雪莲](https://feng20100326.github.io/obscure-knowledge/md/wiki-c60691e035.md): 雪蓮（学名：Saussurea involucrata）又稱雪莲花、高山雪蓮或天山雪蓮，为菊科多年生草本植物，分布于中國新疆天山南北山坡、阿尔泰山及昆仑山，哈萨克斯坦、吉尔吉斯斯坦和蒙古也有分布，分布海拔为2400–4100米，一般生于山坡、山谷、水边、草地和岩缝等环境。（出处：中文维基百科条目「雪莲」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [杏仁](https://feng20100326.github.io/obscure-knowledge/md/wiki-08e5b7e292.md): 杏仁是杏的种子，其位于杏的果核中。（出处：中文维基百科条目「杏仁」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [西洋蒲公英](https://feng20100326.github.io/obscure-knowledge/md/wiki-a221340fca.md): 西洋蒲公英（學名：Taraxacum officinale）又名药用蒲公英，菊科蒲公英屬植物，因其繁殖能力強而在世界各地均被視為野草，在全球多個平原及溫帶地區均有其影蹤。分布于北美洲、吉尔吉斯斯坦、哈萨克斯坦、欧洲以及中国大陆的新疆等地，生长于海拔700米至2,200米的地区，多生在低山草原、森林草甸以及田间与路边。此（出处：中文维基百科条目「西洋蒲公英」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [细辛](https://feng20100326.github.io/obscure-knowledge/md/wiki-2675aae979.md): 细辛（学名：Asarum sieboldii）又名华细辛、汉城细辛，是马兜铃科细辛属的植物。分布在日本、朝鲜以及中国大陆的浙江、河南、山东、河北、江西、陕西、四川、安徽等地，生长于海拔1,200米至2,100米的地区，多生在林下阴湿腐殖土中，属中国原产的植物（非从国外引种）。（出处：中文维基百科条目「细辛」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [白首乌](https://feng20100326.github.io/obscure-knowledge/md/wiki-7f1820f38d.md): 白首乌（学名：Cynanchum bungei）何首乌的一种，为夹竹桃科鹅绒藤属的植物。（出处：中文维基百科条目「白首乌」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [土荆芥](https://feng20100326.github.io/obscure-knowledge/md/wiki-6f5771ba69.md): 土荆芥（学名：Dysphania ambrosioides），又名臭杏、臭草、杀虫芥、鸭脚草。是苋科刺藜属的植物。（出处：中文维基百科条目「土荆芥」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [红茴香](https://feng20100326.github.io/obscure-knowledge/md/wiki-8be1784455.md): 红茴香（学名：Illicium henryi）是五味子科八角属的植物，为中国的特有植物。分布于中国大陆的安徽、河南、甘肃、贵州、湖北、湖南、福建、四川、陕西、广东、广西、云南、江西等地，生长于海拔300米至2,500米的地区，常生于山谷中、盆地的密林、山地、丘陵、疏林、溪边、灌丛中及峡谷的悬崖峭壁上，目前尚未由人工引种（出处：中文维基百科条目「红茴香」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [田基黄](https://feng20100326.github.io/obscure-knowledge/md/wiki-d1315f7895.md): 田基黄（学名：Grangea maderaspatana） ，又名线球菊，是菊科田基黄属的植物。分布于马来半岛、巽他群岛、中南半岛、爪哇、印度、西非、台湾岛以及中国大陆的广西、广东、云南、海南等地，生长于海拔20米至1,000米的地区，一般生长在水旁向阳处、河边沙滩、干燥荒地或灌丛中，入藥後有清热解毒、活血消肿的功效。（出处：中文维基百科条目「田基黄」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [通草](https://feng20100326.github.io/obscure-knowledge/md/wiki-a4d3f7b935.md): 通草別名蓪草、木通、附支。原為五葉木通（木通）的木質莖，屬利水滲濕藥，能利尿通淋。目前中國市場多用川木通、白木通（白通草）、通脫木代替。日本則使用五葉木通、三葉木通。台灣市場多使用川木通、長序木通（台灣木通）。中國一度使用關木通替代，但因含有馬兜鈴酸毒性而禁止。（出处：中文维基百科条目「通草」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [馬蹄大黃](https://feng20100326.github.io/obscure-knowledge/md/wiki-cd334f73a0.md): 馬蹄大黃（学名：Rheum officinale）是一種源於亞洲的蓼科大黃屬植物。根據《本草》記載，馬蹄大黃原產於中國，別名黃良、將軍。在中國地區的文獻裡，「大黄」指的往往是馬蹄大黃。為分辨兩者，有時會把「馬蹄大黃」稱為「藥用大黃」。（出处：中文维基百科条目「馬蹄大黃」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [菟絲](https://feng20100326.github.io/obscure-knowledge/md/wiki-ec2db161d9.md): 菟絲（學名：Cuscuta chinensis），为旋花科菟丝子属下的一个種，為少數沒有葉綠體的植物，植株通常呈淡黃色的旋花科寄生植物。（出处：中文维基百科条目「菟絲」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [東北鐵線蓮](https://feng20100326.github.io/obscure-knowledge/md/wiki-654edd6157.md): 東北鐵線蓮（學名：Clematis terniflora var. mandshurica），別稱辣蓼鐵線蓮等，為毛茛科鐵線蓮屬植物。模式種採自於中國东北。全株可作農藥，種子可提取油份供作肥皂。（出处：中文维基百科条目「東北鐵線蓮」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大高良薑](https://feng20100326.github.io/obscure-knowledge/md/wiki-cf69532d7e.md): 大高良薑（學名：Alpinia galanga），別稱高良姜、大良姜、南姜、 山姜、廉姜、良姜、良姜子、紅豆蔻、紅豆扣、紅扣、紅蔻、番鬱金、諾卡及郭哈等 ，在粤菜烹饪的专业术语中称潮汕姜 ，為薑科山薑屬植物。（出处：中文维基百科条目「大高良薑」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鉤藤](https://feng20100326.github.io/obscure-knowledge/md/wiki-e2f906a6d8.md): 钩藤（学名：Uncaria tomentosa，英文Cat's Claw），是一种常绿藤本植物，因为枝条上的钩形似猫爪，所以在美洲地区称为Uña de gato（意为猫爪）。高可达10m-15m。（出处：中文维基百科条目「鉤藤」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [海金子](https://feng20100326.github.io/obscure-knowledge/md/wiki-1338a1dc77.md): 海金子（学名：Pittosporum illicioides），又名疏果海桐，為海桐科海桐屬下的常綠灌木或小喬木。該物種原生於日本、韓國、臺灣及中國南部。（出处：中文维基百科条目「海金子」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [宁夏枸杞](https://feng20100326.github.io/obscure-knowledge/md/wiki-78eb530b9d.md): 宁夏枸杞（學名：Lycium barbarum）是茄科、枸杞属的一種落葉灌木，原產於中國华北、西北和西南地區，主要人工種植地區為中國宁夏，根據2018年的相關報道，宁夏的种植面积占全中国种植总面积的46%。（出处：中文维基百科条目「宁夏枸杞」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [玉叶金花](https://feng20100326.github.io/obscure-knowledge/md/wiki-76c64f8cc8.md): 玉叶金花（學名：Mussaenda pubescens，英文名稱：Buddha's lamp、splash-of-white、littleflower mussaenda、spreadingbranch mussaenda），別稱毛玉葉金花、野白紙扇、野血紙扇 、白紙扇、白頭公、白蝴蝶、白茶、白甘草、白葉子、三白樹、牙（出处：中文维基百科条目「玉叶金花」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [吐烟花](https://feng20100326.github.io/obscure-knowledge/md/wiki-f580cd8ea0.md): 吐烟花（学名：Pellionia repens）为荨麻科赤车属下的一种匍匐性草本植物，分布于亚洲南部。中医可入药，其性凉、味甘、微涩，主治清热利湿。（出处：中文维基百科条目「吐烟花」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [马桑绣球](https://feng20100326.github.io/obscure-knowledge/md/wiki-825b2fd6fb.md): 马桑绣球（学名：Hydrangea aspera），又名高山藤繡球、对月花、白马桑、甜茶、凉皮树、踏皮树，为绣球花科绣球属下的一种灌木或小乔木，高度通常在2-3米之间。其根可以入药，味甘，性寒，健脾利湿，清暑止渴。此外也是一种受欢迎的园艺植物。（出处：中文维基百科条目「马桑绣球」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [五味子](https://feng20100326.github.io/obscure-knowledge/md/wiki-0fb70caf6f.md): 五味子（学名：Schisandra chinensis），又稱作五味、北五味子、山五味、山花椒、荎藸（拼音：chíchú），六亭劑、为五味子科五味子属下的一种植物。唐朝《新修本草》载“五味皮肉甘酸，核中辛苦，都有咸味”，所以得名。（出处：中文维基百科条目「五味子」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [谷精草](https://feng20100326.github.io/obscure-knowledge/md/wiki-a91464dc8a.md): 谷精草（学名：Eriocaulon buergerianum），又名連萼穀精草，为谷精草科谷精草属的一种一年生草本植物。其叶簇生，线状披针形，头状花序，花单性，雌花多于雄花，花有3瓣，結蒴果。其花期為6至8月，果期為9至11月。其头状花序或全草可以入藥，有辛凉解表的功效。（出处：中文维基百科条目「谷精草」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [本草中華](https://feng20100326.github.io/obscure-knowledge/md/wiki-3d7f290914.md): 《本草中華》（英語：Herbal China），是一部由云集將來傳媒（上海）有限公司和愛奇藝聯合出品，云集將來傳媒（上海）有限公司獨家製作的中醫藥紀錄片。（出处：中文维基百科条目「本草中華」中草藥；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [越南自主時期](https://feng20100326.github.io/obscure-knowledge/md/wiki-f9ae0ca8d9.md): 越南自主时期（越南語：Thời kỳ tự chủ Việt Nam／時期自主越南）指的是越南历史从905年至938年期间的一段时期。在这段时期里，越南仍为中国统治下的领土，但由越南人担任最高行政长官，并事实上拥有自治权。（出处：中文维基百科条目「越南自主時期」五代十国历史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [興教門之變](https://feng20100326.github.io/obscure-knowledge/md/wiki-e29e3624a7.md): 興教門之變是发生在五代十国后唐莊宗时期鄴都之變的後續兵變事件，鄴都之變時後唐莊宗李存勗正欲親征應對，指揮使郭從謙乘機在洛陽興教門發動政變，李存勗於此政變中被殺身亡。（出处：中文维基百科条目「興教門之變」五代十国历史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [洛阳兵变](https://feng20100326.github.io/obscure-knowledge/md/wiki-289632ad38.md): 後梁洛阳兵变是发生在中国五代十国时期后梁的一场兵变。后梁在晋军压境之际，同室操戈，逐使国力日衰，不久便为后唐取代。（出处：中文维基百科条目「洛阳兵变」五代十国历史事件；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [矛叶落地生根](https://feng20100326.github.io/obscure-knowledge/md/wiki-f6eaa0f815.md): 矛叶落地生根（学名：Kalanchoe × houghtonii），也叫窄叶落地生根，是三角叶落地生根（Kalanchoe daigremontiana；二倍体2n=2x=34）和棒叶落地生根（Kalanchoe delagoensis；四倍体2n=4x=68）的杂交种。种加词指美国植物学家亚瑟·杜韦努瓦·霍顿。霍顿人（出处：中文维基百科条目「矛叶落地生根」杂种植物；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [新都市主義](https://feng20100326.github.io/obscure-knowledge/md/wiki-7b6cec64f5.md): 新都市主義（英語：New urbanism）是一種城市設計的理念，該理念希望建設可以容納各種不同住房和工作崗位的步行社區，並改善環境。新都市主義起源於20世紀80年代初的美國，並逐漸影響了地產開發、城市規劃和市政土地利用戰略的許多方面。（出处：中文维基百科条目「新都市主義」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [生态城市](https://feng20100326.github.io/obscure-knowledge/md/wiki-0bee11e54f.md): 生态城市（Eco-city）又稱永續城市（Sustainable city），是一種趨向盡可能降低對於能源、水或是食物等必需品的需求量，也盡可能降低廢熱、二氧化碳、甲烷與廢水的排放城市。這類的城市願景首先是被建築師保羅·弗朗西斯·道頓（Paul Francis Downton）等人所提出的，保羅·弗朗西斯·道頓後來建立（出处：中文维基百科条目「生态城市」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [都市衰退](https://feng20100326.github.io/obscure-knowledge/md/wiki-91aed1779f.md): 城市衰退（英語：urban decay）是一個城市、或城市的一部分，逐漸變得失修、荒廢的過程。通常伴隨這個過程產生的現象包括去工業化、去城市化、人口流失、財產放棄、高失業率與犯罪率、家庭分離等。整個城市也因為缺乏建設的關係，呈現出殘破寂寥之景。（出处：中文维基百科条目「都市衰退」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市整合](https://feng20100326.github.io/obscure-knowledge/md/wiki-2a31445be6.md): 城市整合（也称城市集约，Urban consolidation），是指一组不同的规划政策，旨在更好地利用现有的城市基础设施，鼓励发展现有的城市化区域（所谓的“棕色地块”）而非未城市化土地（又名绿色地块），从而限制城市蔓延。在城市现有的地区建设高密度住宅，以增加人口密度。城市整合涉及到增加在现有地区的房屋或单位的数量，从（出处：中文维基百科条目「城市整合」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [建成区](https://feng20100326.github.io/obscure-knowledge/md/wiki-174b73cb62.md): 建成区（英語：built-up area），是一種地理和市政概念，與都市計畫息息相關，一般指城市中的城市化区域，其面積大小亦能反映一座城市的城市化進程。（出处：中文维基百科条目「建成区」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [都市社會學](https://feng20100326.github.io/obscure-knowledge/md/wiki-f38a352847.md): 都市社會學（英語：Urban sociology）是社會學的分支之一，是以都市為主體，對都市內社會結構、社會組織、社會心理、社會問題、社會發展規律等等作研究對象的科學。（出处：中文维基百科条目「都市社會學」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城中村](https://feng20100326.github.io/obscure-knowledge/md/wiki-f267f4df68.md): 城中村是指留存在城市区域内的传统乡村，是中国地区城市化进程中出现的一种特有的现象。在1978年开始改革开放后的30多年间里，一些经济发达地区（如珠三角、长三角、环渤海、直辖市、省会城市等）城市的建成面积迅速扩张，原先分布在城市周边的农村集体所有土地被纳入城市的版图，被鳞次栉比的高楼大厦所包围，成为了“都市里的村庄”。比（出处：中文维基百科条目「城中村」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [噪音污染](https://feng20100326.github.io/obscure-knowledge/md/wiki-8cf8b15d2b.md): 噪音污染（英語：Noise pollution，也稱聲音污染英語：sound pollution）指的是噪音或聲音的傳播，對人類活動或是動物生命產生的各式影響，其中大部分在某種程度上均屬有害。世界上室外噪聲主要是由機器、交通運輸和傳播系統所產生。不良的都市計畫有造成/助長噪音污染的可能，例如住宅區受到其旁工業區的噪音影（出处：中文维基百科条目「噪音污染」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [土地創富投資](https://feng20100326.github.io/obscure-knowledge/md/wiki-c894141aa2.md): 土地創富投資（英語：land banking），又稱土地儲蓄、或策略性土地投資，其做法是購買未經開發的土地，並持有一段時間直至這有利可圖時出售給其他買家，以賺取利潤。（出处：中文维基百科条目「土地創富投資」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [再城市化](https://feng20100326.github.io/obscure-knowledge/md/wiki-d2a81cbd19.md): 再城市化（英語：Reurbanization），也称为再城镇化，是城市化发展进程的一个阶段，是针对逆城市化而言的一个应对过程，使得城市因发生逆城市化而衰败的城市中心区再度城市化的过程，是城市化、郊区城市化、逆城市化和再城市化四个连续过程的第四个过程。（出处：中文维基百科条目「再城市化」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市承载力](https://feng20100326.github.io/obscure-knowledge/md/wiki-02ef16e0f0.md): 城市承载力（英語：urban carrying capacity），是指一个城市在可以预见到的期间内，利用本地能源、自然资源和智力、技术等条件，在符合其社会文化准则的物质生活水平条件下该地区能持续供养的人口数量。承载力是一个与自然资源、生产技术、社会选择和价值观念等密切相关的、具有相对极限内涵的概念，它本质上是灵活、动（出处：中文维基百科条目「城市承载力」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [都市工程學](https://feng20100326.github.io/obscure-knowledge/md/wiki-3435c4dd1e.md): 都市工程學（英語：municipal engineering、urban engineering）是研究構築都市，讓人可以安全、舒適地生活的工程學。也稱作都市工學。（出处：中文维基百科条目「都市工程學」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市規劃師](https://feng20100326.github.io/obscure-knowledge/md/wiki-ef69dd3921.md): 城市规划师（英語：Urban planner，又称城镇规划师，简称规划师）是负责城市规划与设计的专业人士。其核心工作旨在强化社区土地利用与基础设施的有效性，从而推动城市及周边区域的综合发展与科学管理。规划师不仅需要分析土地使用的兼容性以及经济、环境与社会的发展趋势，还必须全面考量可持续发展、空气污染、交通拥堵、犯罪率、（出处：中文维基百科条目「城市規劃師」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [市區重建局 (新加坡)](https://feng20100326.github.io/obscure-knowledge/md/wiki-ac52af757b.md): 市區重建局（英語：Urban Redevelopment Authority，簡稱：URA；馬來語：Lembaga Pembangunan Semula Bandar），於1974年4月1日設立，為新加坡政府負責市區重建的法定機構，隸屬於國家發展部之下。（出处：中文维基百科条目「市區重建局 (新加坡)」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [门户城市](https://feng20100326.github.io/obscure-knowledge/md/wiki-47815281f1.md): 门户城市或稱玄關城市（英語：Gateway City）是具有良好自然条件区位，并控制腹地的进口和出口之城市，即承担一个区域门户职能的城市。作为腹地的进出口控制中心，门户城市通常为拥有大型港口的城市，会发展成当地的首位城市。（出处：中文维基百科条目「门户城市」城市规划；置信度：存在争议，多种说法并列）
+- [城市规划区](https://feng20100326.github.io/obscure-knowledge/md/wiki-ab3a2f7590.md): 城市规划区，也称城乡规划区，简称规划区，是中国大陆编制城市总体规划或城乡总体规划所划定的地域范围，一般包括市区、郊区和城市发展需要控制的地区，亦可包括乡镇和村庄等需要控制的地区。随着城市规划相关法律体系的健全和完善，城市规划区的概念也在逐步调整。（出处：中文维基百科条目「城市规划区」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [TOLD开发模式](https://feng20100326.github.io/obscure-knowledge/md/wiki-a91a205636.md): TOLD开发模式，又称旅游为导向的土地综合发展（英語：Tourism-oriented Land Development，TOLD），是指在一片较大规模的地区范围内，以旅游开发为导向，并结合房地产、户外运动、商务会展及其他更多业态进行规划建设的土地综合发展模式。它是通过对旅游资源的创新开发和利用，形成具有一种或多种主题（出处：中文维基百科条目「TOLD开发模式」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [里坊制](https://feng20100326.github.io/obscure-knowledge/md/wiki-8235a861b5.md): 里坊制，又稱「坊市制度」，是一种基于《周礼》的城市布局，城市遵循中轴对称布局，以贯通全城的大街为中轴，左右完全对称，城内居住区像棋盘一样切割成一个个小方格。唐长安城、新罗王城、日本平安京、西夏兴庆府都是采用里坊制建造的都城。（出处：中文维基百科条目「里坊制」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [巴黎改造](https://feng20100326.github.io/obscure-knowledge/md/wiki-3161b1769a.md): 巴黎改造或奥斯曼工程（法語：travaux haussmanniens）是指19世紀时期法兰西第二帝国皇帝拿破仑三世在位时由法国塞纳省省长喬治-歐仁·奧斯曼和拿破仑三世所規劃的法國規模最大的都市規劃事業。主要進行於1850年代至1870年代，包括了拆除拥挤的脏乱的中世纪街区、修建宽敞的街道、林荫道、大的公园和广场、新的（出处：中文维基百科条目「巴黎改造」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [私有公共空間](https://feng20100326.github.io/obscure-knowledge/md/wiki-c1a8468ae4.md): 私有公共空間（英語：privately owned public space (POPS) / privately owned public open space (POPOS)），部分國家如澳大利亞，稱私有開放空間（英語：private open space），是公共空間的一種，其產權為私有，但在城市土地使用分區以及（出处：中文维基百科条目「私有公共空間」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [带状发展](https://feng20100326.github.io/obscure-knowledge/md/wiki-b75e05346e.md): 带状发展（英語：ribbon development）是一类地理学概念，指人类聚落辐射方向，呈狭长带状发展或是指文化产业空间布局突破传统区域环状分布而代之以线性带状分布。这类发展在1920年英国和1930年其他国家引起了巨大关注。（出处：中文维基百科条目「带状发展」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [低影响开发](https://feng20100326.github.io/obscure-knowledge/md/wiki-6302aa73f5.md): 低影响开发（Low-impact development，LID，又譯低衝擊開發），也被称为低影响设计（Low Impact Design，LID）或低影响城市设计和开发（Low Impact Urban Design and Development，LIUDD），是一种基于模拟自然水文条件原理，采用源头控制理念实现雨（出处：中文维基百科条目「低影响开发」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [海绵城市](https://feng20100326.github.io/obscure-knowledge/md/wiki-1c78b2bd61.md): 海绵城市是一種在城市中建設防洪防澇並兼有生態環保功能的新型城市模型，將城市比喻為海绵，在降水时能吸水、蓄水、渗水、净水，而平时则可“挤”出收集的雨水来利用。海绵城市概括而言有“渗、滞、蓄、净、用、排”六大措施，其建设途径包括对城市原有生态系统的保护、生态恢复和修复，以及低影响开发。（出处：中文维基百科条目「海绵城市」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [合併 (政治)](https://feng20100326.github.io/obscure-knowledge/md/wiki-9c0492bec9.md): 在政治學、公共行政學或都市計畫中，廣義的合併（英語：merger / consolidation / amalgamation）是指在一個主權實體內部，兩個（或以上）政府組織、市政機構、國家、地區等政治或行政實體的整併，其又可概分為狹義的整併（consolidation）、兼併（annexation）、合併（merge（出处：中文维基百科条目「合併 (政治)」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [交通寧靜化](https://feng20100326.github.io/obscure-knowledge/md/wiki-5e6781dafb.md): 交通寧靜化（英語：traffic calming），又稱交通穩靜化、交通靜穩化、交通安定化、交通镇静化或交通稳化等，是采用物理设计和其他措施来提高驾驶者、行人和骑行者安全的技术领域。它旨在鼓励更安全、更负责任的驾驶，并可减少交通流量。城市規劃師和交通工程师有各种交通宁静化的策略，包括道路缩窄和減速丘。这类措施在澳大利亚（出处：中文维基百科条目「交通寧靜化」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [防御空间](https://feng20100326.github.io/obscure-knowledge/md/wiki-74a49aab6d.md): 防御空间（英語：Defensible space，又译防卫空间、可防御空间、可防卫空间、防御性空间）是建筑师和城市規劃師奥斯卡·纽曼（Oscar Newman）提出的有关预防犯罪和社区安全的理论。纽曼认为，建筑和环境设计在增加或减少犯罪方面起着至关重要的作用。该理论在1970年代初发展起来，他在1972年写了关于该主题（出处：中文维基百科条目「防御空间」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [附屬住宅單元](https://feng20100326.github.io/obscure-knowledge/md/wiki-2799cb1ede.md): 附屬住宅單元（英語：accessory dwelling unit，缩成ADU），又称为二級單元（英語：secondary suite），是建造到现有的住宅建筑物的從屬單元。在某些情况下，ADU连接到主要住宅，或者是一个完整的单元，位于同一物业的车库上方或後院。想要在建筑物中增加附属住宅的原因可能是为了获得更多收入，为（出处：中文维基百科条目「附屬住宅單元」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市增长边界](https://feng20100326.github.io/obscure-knowledge/md/wiki-bd0374658d.md): 城市增长边界（英語：urban growth boundary，UGB，在中国的国土空间规划中称为城镇开发边界）是为了控制城市蔓延而划定的区域边界，其最简单的形式是规定边界内的区域用于城市发展，而外部区域保留自然状态或用于农业。立法规定城市增长边界是一种应对城市无序增长以及侵占农地的方式。（出处：中文维基百科条目「城市增长边界」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [韧性城市](https://feng20100326.github.io/obscure-knowledge/md/wiki-14900cb90c.md): 传统上， 城市韧性（英語：urban resilience）定义为“城市系统及其居民在各种冲击和压力下保持正常运作，且积极适应并能转向可持续发展”。因此，一座韧性城市就是对自然和人为的、突发和慢性的、预期和未预期到的灾害进行评估、计划并采取行动，以对灾害未雨绸缪和积极应对的城市。韧性城市更能够保护和改善人们的生活、保卫（出处：中文维基百科条目「韧性城市」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [都市主義](https://feng20100326.github.io/obscure-knowledge/md/wiki-c1f76035b9.md): 都市主義（英語：Urbanism），是對城鎮居民居住在建成環境的研究。（出处：中文维基百科条目「都市主義」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市经济学](https://feng20100326.github.io/obscure-knowledge/md/wiki-a4b67675ae.md): 城市经济学广义上是对城市地区的经济研究；因此，它涉及使用经济学工具来分析城市问题，例如犯罪、教育、公共交通、住房和地方财政。更具体而言，它是研究城市空间结构以及家庭和企业区位的微观经济学的一个分支(Quigley 2008)。（出处：中文维基百科条目「城市经济学」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [市长盟约](https://feng20100326.github.io/obscure-knowledge/md/wiki-b92d678e46.md): 市长盟约（英語：Covenant of Mayors）是一个由各地方当局参与的欧洲合作运动。市长盟约签署者自愿承诺在其领土上提高能源效率和使用可再生能源，以支持欧盟在2020年之前达到20%的二氧化碳减排目标。（出处：中文维基百科条目「市长盟约」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [1976年城乡规划法令](https://feng20100326.github.io/obscure-knowledge/md/wiki-6c53705265.md): 1976年城乡规划法令（馬來語：Akta Perancangan Bandar dan Desa 1976；英語：Town and Country Planning Act 1976）是马来西亚国会制定的一项法令，旨在统一和规范马来西亚半岛各州的城市规划与乡村发展控制。（出处：中文维基百科条目「1976年城乡规划法令」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [马来西亚土地用途分类](https://feng20100326.github.io/obscure-knowledge/md/wiki-72b71587c3.md): 马来西亚土地用途分类（馬來語：Klasifikasi Guna Tanah Malaysia）是马来西亚联邦政府用于规范和记录全国土地实际利用情况的官方地理信息系统（GIS）标准。根据马来西亚半岛城乡规划局于2025年最新发布的《发展计划地理信息系统手册第3版》，该分类系统旨在系统化管理涵盖自然特征与人造建筑在内的各类（出处：中文维基百科条目「马来西亚土地用途分类」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [女性安全審計](https://feng20100326.github.io/obscure-knowledge/md/wiki-dfbad7011f.md): 女性安全審計（英語：Women's Safety Audit），是藉由女性參與來評估城市公共空間安全的工具。（出处：中文维基百科条目「女性安全審計」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市设计](https://feng20100326.github.io/obscure-knowledge/md/wiki-1b523ca372.md): 城市设计（英語：Urban design，台湾作都市设计），具体定义在建筑界和规划界众说纷纭，通常是指以城市作为研究对象的设计工作，介于城市规划、景觀建築与建筑设计之间的一种设计。相对于城市规划的抽象性和数据化，城市设计更具有具体性和图形化；但是，因為二十世紀中葉以後實務上的都市設計多半是為景觀設計或建筑设计提供指導、（出处：中文维基百科条目「城市设计」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [容积率](https://feng20100326.github.io/obscure-knowledge/md/wiki-561b1bd3c0.md): 容积率（英語：floor area ratio, plot ratio），香港称地积比率，是指总建筑面积与建筑用地面积的比值，指的是在既有土地面積上，建筑的總樓層面積可以達到多少。例如，在1万平方米的土地上，有3000平方米的建筑总面积，其容积率为0.3或30%。由于現代都市存在高层建筑，所以容积率数值可以大于1。（出处：中文维基百科条目「容积率」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [建筑间距](https://feng20100326.github.io/obscure-knowledge/md/wiki-b9bdf77c4b.md): 建筑间距简而言之就是指建筑之间的距离，其具体计算方法可能因地而异。在中国大陆，建筑间距可分为日照（正向）间距、侧向间距和消防间距。城市规划特别是在详细规划中对建筑间距有严格要求，这主要是为了考虑日照（南北向建筑）、通风以及地下管线的布置以及消防问题，沿街建筑还要考虑街景的需要。（出处：中文维基百科条目「建筑间距」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [郊區](https://feng20100326.github.io/obscure-knowledge/md/wiki-304d9cb45b.md): 郊區（英語：suburban，或簡稱suburb，亦稱近郊、鄰近都市區域、市郊）是指城市外圍人口較多的區域。通常是商業區較少，而以住宅為主，或者還有相當程度農業活動但屬於都市行政轄區的地區。因此在都市圈和已開發國家，有許多人口居住在郊區，但就業和日常活動空間主要在城市裡。（出处：中文维基百科条目「郊區」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [都市生態學](https://feng20100326.github.io/obscure-knowledge/md/wiki-96be58f4ed.md): 都市生態學是研究城市環境中生物體之間及其生物體與周圍環境的關係的科學研究。城市環境是指以高密度住宅和商業建築、鋪裝路面以及其他與城市有關的因素為主的環境，這些因素形成了一種獨特的景觀，不同於以往生態學領域研究的大多數環境。都市生態學的目標是實現人類文化與自然環境之間的平衡。（出处：中文维基百科条目「都市生態學」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [中心地理論](https://feng20100326.github.io/obscure-knowledge/md/wiki-589d1cf40d.md): 中心地理論（德語：System zentraler Orte），出自德國地理學家克里斯塔勒於1933年出版的著作《地圖的中心說》中。著作裡克里斯塔勒以系統性的科學概念，配以數學計算，旨在解釋人類聚落的數量、大小和位置的分布規律。（出处：中文维基百科条目「中心地理論」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [水岸](https://feng20100326.github.io/obscure-knowledge/md/wiki-0284ab1d88.md): 水岸（英語：Waterfront）是對城市或集鎮內靠近岸邊地區的稱呼，可泛指瀕臨海、河、湖等各種水體的土地開發區塊。（出处：中文维基百科条目「水岸」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [鄰里社區](https://feng20100326.github.io/obscure-knowledge/md/wiki-d740e0b5fe.md): 鄰里社區（英語：Neighbourhood），也非正式地稱為街區、街坊，是指都市、市鎮等城鎮地帶內的一種社區。近鄰社區中的居民互相之間為鄰居、鄰里、厝邊、鄰舍、鄰人、近鄰、隔壁等，這些人通常會構成一個居民間有所互動的社會群體。鄰里社區內的人際關係稱為鄰里關係。（出处：中文维基百科条目「鄰里社區」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [同心圓模式](https://feng20100326.github.io/obscure-knowledge/md/wiki-c2ba076a64.md): 同心圓模式（英語：Concentric zone model），又稱為伯吉斯模式（Burgess model），是第一個用於解釋社會階層於城市內的分布的模型。此模式於1924年由社會學家歐尼斯特·伯吉斯基於芝加哥的情況而創建。（出处：中文维基百科条目「同心圓模式」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [县治](https://feng20100326.github.io/obscure-knowledge/md/wiki-3a2c63eb86.md): 县治又称县府、县政府驻地、縣城，即地方行政区——县的治所。近代指县政府办公所在地。（出处：中文维基百科条目「县治」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [市区](https://feng20100326.github.io/obscure-knowledge/md/wiki-0fb330139f.md): 市區（英語：urban area），又稱城區，是指和周邊地區相較之下，有著人口密度較高、人類活動特徵較發達的區域。在行政劃分上，市區可能是市、鎮，或是由多個行政區域結合的集合城市（conurbations）。通常來說，村、鎮等小型聚落不會被定義為市區。（出处：中文维基百科条目「市区」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [邻里单位](https://feng20100326.github.io/obscure-knowledge/md/wiki-372fcaf13f.md): 邻里单位（英語：Neighbourhood unit）是美国社会学家及建筑师科拉伦斯·佩里於1929年在编制纽约区域规划方案时，针对纽约等大城市人口密集、拥挤、居住环境恶劣和交通事故严重的现实，提出的居住区规划理论概念。（出处：中文维基百科条目「邻里单位」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市边缘区](https://feng20100326.github.io/obscure-knowledge/md/wiki-c5847229ad.md): 城市边缘区（英語：rural–urban fringe）是指城镇与乡村的交界处，或指城市和农村的土地用途混合、过渡的区域。（出处：中文维基百科条目「城市边缘区」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城镇化水平](https://feng20100326.github.io/obscure-knowledge/md/wiki-65171cfe9b.md): 城镇化水平，又称城市化水平或城市化率，是衡量一个特定区域内城市化发展程度的数量指标，它的具体计算一般使用一定地域内的城市人口占总人口百分比来表示，但因统计口径会存在差异。（出处：中文维基百科条目「城镇化水平」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [睡城](https://feng20100326.github.io/obscure-knowledge/md/wiki-bce8ebd241.md): 睡城（英語：Commuter town，直译：「通勤者居住的城镇」，或译为卧城、睡房社區，正式稱為市郊住宅區）是大都市周围承担居住职能的卫星城市。睡城与母城或中心城市的空间距离較近，且位于通往母城的主要交通干线上，交通便利，多依赖于较高速度的交通工具與道路，如高速公路、地铁、通勤铁路等。其职能以居住为主体，只拥有少量的（出处：中文维基百科条目「睡城」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城镇体系](https://feng20100326.github.io/obscure-knowledge/md/wiki-1c4553a8d7.md): 城镇体系（英語：Urban System），也称为城市体系或城市系统，是指在一个相对完整的区域或国家以中心城市为核心，由一系列不同等级规模、不同职能分工、相互密切联系的城镇组成的系统。这一概念在美国等国家被用于描述国家经济与国家地理，中国自1980年代开始将其应用于规划之中。（出处：中文维基百科条目「城镇体系」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [有机疏散理论](https://feng20100326.github.io/obscure-knowledge/md/wiki-983b273839.md): 有机疏散理论（英語：Theory of Organic Decentralization），是芬兰学者埃列尔·萨里宁在20世纪初期针对大城市过分膨胀所带来的各种弊病，提出的城市规划中疏导大城市的理念，是城市分散发展理论的一种。他在1943年出版的著作《城市：它的发展、衰败与未来》（The City - Its Grow（出处：中文维基百科条目「有机疏散理论」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市化](https://feng20100326.github.io/obscure-knowledge/md/wiki-512ca8fb8a.md): 城市化，又称城镇化（英語：urbanization，台湾作都市化），是指原本人口密度较低的聚居地因为人口逐步聚集、经济活动日益频繁、基础设施规模进一步扩大而变成城市因而引起一系列经济社会变化的过程，其实本质是经济结构、社会结构和空间结构的变迁。（出处：中文维基百科条目「城市化」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城乡结合部](https://feng20100326.github.io/obscure-knowledge/md/wiki-e37b6f50ca.md): 城乡结合部是一个关于城乡过渡地带的概念。类似的空间形态在东南亚城市研究中称为desakota，译名有城乡融合区、城乡一体化区、半都市化地區等。此外，中国学者胡聃、陈佑启提出了城乡交错带的概念。这些概念虽然具体定义有差别，但在城市地理学研究中，一般都是指大城市外围的一种区域，其中城市和农业形式的土地使用和居民点并存且紧密（出处：中文维基百科条目「城乡结合部」城市规划；置信度：存在争议，多种说法并列）
+- [边缘城市](https://feng20100326.github.io/obscure-knowledge/md/wiki-d331fb51e4.md): 边缘城市（英語：edge city）是指随着消费需求和就业机会迁离传统的核心城市，而在大城市的边缘地区形成一个新的且独立的人口经济聚集区。最初，这一概念是《华盛顿邮报》记者约耳·加罗（Joel Garreau）于1991年出版的著作《边缘城市：新边界上的生活》（Edge City: Life on the New Fr（出处：中文维基百科条目「边缘城市」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [上盖开发](https://feng20100326.github.io/obscure-knowledge/md/wiki-aae1cba523.md): 上盖开发，也称“上盖物业开发”，是指在轨道交通途径的地区的上方或邻近周边进行民用建筑开发建设的土地开发方式，根据轨道交通的类型可区分为铁路上盖开发和地铁上盖开发等（亦可按擁有權，分為實益擁有權出讓，以及發展權出讓），符合TOD开发模式的理念。目前，此模式在香港、东京、臺北和首尔等地都较为成熟和普遍，同时在中国大陆也开始（出处：中文维基百科条目「上盖开发」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市形态学](https://feng20100326.github.io/obscure-knowledge/md/wiki-ab6b01d189.md): 城市形态学（英語：urban morphology）是研究人类聚居地的形式及其形成和变化过程的学科。该学科旨在通过研究都市圈、城市、鎮或乡村的组成部分的模式以及所有权或管辖权和占有权，来了解其空间结构和特征。通常，对物质形式的分析着重于街道模式、地块模式和建筑模式，有时统称为城市肌理（urban grain）。对特定聚（出处：中文维基百科条目「城市形态学」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [光辉城市](https://feng20100326.github.io/obscure-knowledge/md/wiki-4a3c26bceb.md): 辐射城市（法語：Ville Radieuse，法語發音：[vil ʁaˈdjøːz]，又译光明城市）是法国-瑞士建筑师勒·柯布西耶于1930年设计，但是未能落成的方案。（出处：中文维基百科条目「光辉城市」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [森林-城镇交界域](https://feng20100326.github.io/obscure-knowledge/md/wiki-c99c00a533.md): 森林-城镇交界域（英語：wildland–urban interface，WUI），简称交界域，是指无人居住的荒地与人类开发的土地之间的过渡区。距离该地域0.5英里（0.80公里）以内的社区也可能包括在内。这些被荒野包围的土地和社区存在山火的风险。（出处：中文维基百科条目「森林-城镇交界域」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [共享空間](https://feng20100326.github.io/obscure-knowledge/md/wiki-5d84af2ec6.md): 共享空間（英語：shared space），又稱人車共享空間，是一種透過移除街道上的交通號誌、信號燈或緣石等施設，來提高汽車駕駛或行人的注意力的道路設計手法，最早由荷蘭的交通工程師漢斯·莫德曼所提出。（出处：中文维基百科条目「共享空間」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [逆城市化](https://feng20100326.github.io/obscure-knowledge/md/wiki-00e5dc8d76.md): 逆城市化（英語：counterurbanization）或去城市化（deurbanization）是人们从城市地区迁移到农村地区的人口和社会过程。与郊区化一样，它反而是和城市化密切相关的。逆城市化最初作为对内城贫困的反应而发生。最近的研究记录了逆城市化的社会和政治驱动因素及其对中国等处于大规模城市化进程中的发展中国家的（出处：中文维基百科条目「逆城市化」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [扇形模式](https://feng20100326.github.io/obscure-knowledge/md/wiki-d993e0d8cf.md): 扇形模式（英語：sector model），也稱為霍伊特模式（Hoyt model），是土地經濟學家霍默·霍伊特于1939年提出的城市土地利用模式。它是同心圓模式的修改。應用此模式的好處包括它允許向外發展。與所有將複雜現象簡單化的模式一樣，其準確性也是有限的。（出处：中文维基百科条目「扇形模式」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [瓦贊計畫](https://feng20100326.github.io/obscure-knowledge/md/wiki-2530830527.md): 瓦贊計畫（法語：Plan Voisin）是一個巴黎市中心的重新開發計畫，於1925年由法國瑞士籍建築師柯比意提出，這個計畫也是柯比意最著名的計畫之一。（出处：中文维基百科条目「瓦贊計畫」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市绿地](https://feng20100326.github.io/obscure-knowledge/md/wiki-0944e0e0df.md): 城市绿地為城市中用作公園或其他綠地的開放空間，世界衛生組織將其定義為「有任何植被覆蓋的城市土地」，可能伴隨著遊樂場、蓝色空间（水體或水道）等人工設施或自然景觀，有休憩、生態、美觀與健康等用途。城市綠地有時為大學校園、社區花園等私人或機構的用地，但一般均對公眾開放，位於城市範圍以外的州立公園和國家公園則不屬於城市绿地。早（出处：中文维基百科条目「城市绿地」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [职住分离](https://feng20100326.github.io/obscure-knowledge/md/wiki-11067c0a10.md): 职住分离或职住失衡（英文：Jobs-housing mismatch），也称空间错位（英文：Spatial mismatch），是指地理区域内住房与工作岗位的数量、空间分布不匹配的状态；反之，若区域内住房与工作岗位数量、分布相当，则称之为职住平衡。职住分离因其伴随着潮汐式通勤需求，被认为是大城市交通拥堵的主要原因之一；（出处：中文维基百科条目「职住分离」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市信息学](https://feng20100326.github.io/obscure-knowledge/md/wiki-e65c73a0b5.md): 城市信息学（英語：Urban Informatics）是一种跨学科的方法，使用基于新兴信息技术的系统理论和方法来理解、管理和设计城市，并以当代计算机和通信技术的发展为基础；整合城市科学、地球空间信息科学和信息学；以使得城市能够更有效地运作，最终达成“智能”“可持续”的未来城市发展目标。（出处：中文维基百科条目「城市信息学」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [深圳统租](https://feng20100326.github.io/obscure-knowledge/md/wiki-65f14bae5b.md): 深圳统租，是指政府主导，在深圳市的城中村实行的统租改造，从房东接收住房后，进行一定程度的室内装修、安装生活配套与家具，改为公寓。为深圳市城市更新的一部分。（出处：中文维基百科条目「深圳统租」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [握手樓](https://feng20100326.github.io/obscure-knowledge/md/wiki-9d8dd96654.md): 握手樓是指樓間距極小的多層建築群。建築與建築之間甚至可以隔街握手，走在巷道裡甚至只能看到一線天。多見於中國南方、東南亞等人口稠密的低緯度地區。（出处：中文维基百科条目「握手樓」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [政經分離](https://feng20100326.github.io/obscure-knowledge/md/wiki-ab31ce004a.md): 政經分離在國土規劃與首都選址的討論中，指一國的政治、行政中樞與主要經濟中心分設於不同城市或都會區的情形，也可指以此為目標的政策構想。日本國會等移轉調查會於1995年提出報告，將政治、行政中心與經濟中心在地理上的分離，視為改革政界、官僚體系與民間關係的手段。臺灣在討論遷都及立法院遷建時，也曾使用「政經分離」一詞。（出处：中文维基百科条目「政經分離」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市规划](https://feng20100326.github.io/obscure-knowledge/md/wiki-8a8e115c2c.md): 城市规划（英語：Urban Planning，台湾作都市计画）是处理城市及其邻近区域的工程建设、經濟、社会、土地利用布局以及对未来发展预测的專門學問或技術。它的对象偏重于城市物质形态的部分，涉及城市中产业的区域布局、建筑物的区域布局和分類管制、道路及运输设施的设置、公共設施的規劃建設及城市工程的安排，主要内容有空间规划（出处：中文维基百科条目「城市规划」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市蔓延](https://feng20100326.github.io/obscure-knowledge/md/wiki-0e7230db1f.md): 城市蔓延（英語：urban sprawl），或稱郊區蔓延/都市擴張（suburban sprawl），是指郊区城市化過程中，都市人口與都市的第二、三級產業大幅向外發展，侵佔都市邊緣的鄉郊地區並形成低密度、市郊被劃分為獨立的住宅區、商業區或工業區，缺乏多功能混合的生活機能，增加了移動距離，若多個都市繼續擴張，最終都市界線（出处：中文维基百科条目「城市蔓延」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [新徒步主义](https://feng20100326.github.io/obscure-knowledge/md/wiki-8c5714d865.md): 新徒步主義（英語：New Pedestrianism，簡稱NP），是一個基於步行計畫理論進行理想化的新城市主義，由美國作家、藝術家、未來主義者、城市／室內／環境設計師麥克·E·亞瑟於1999年提出。（出处：中文维基百科条目「新徒步主义」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [健康城市](https://feng20100326.github.io/obscure-knowledge/md/wiki-7aec594c78.md): 健康城市在1981年開始由世界衛生組織開始推動，由世界衛生組織所顯示的資料指出，超過百萬人口的城市有112個，最遲至2025年，全世界逾60%人口會居住在城市中。（出处：中文维基百科条目「健康城市」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [紧凑城市](https://feng20100326.github.io/obscure-knowledge/md/wiki-d4bbf359d8.md): 紧凑城市（英語：compact city）是在城市规划建设中主张以紧凑的城市形态来有效遏制城市蔓延，保护郊区开敞空间，减少能源消耗，并为人们创造多样化、充满活力的城市生活的规划理论。它最早的积极倡导者是欧洲共同体，其理论构想在很大程度上受到了许多欧洲历史名城的高度密集发展模式的启发。（出处：中文维基百科条目「紧凑城市」城市规划；置信度：存在争议，多种说法并列）
+- [城市肌理](https://feng20100326.github.io/obscure-knowledge/md/wiki-9330826bf2.md): 城市肌理（英语：urban fabric）是指由路网、院落、建筑群、环境等不同密度、形式、材质的城市物质要素组合形成的城市空间组织关系。（出处：中文维基百科条目「城市肌理」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [棚户区](https://feng20100326.github.io/obscure-knowledge/md/wiki-290d61eefa.md): 棚户区一般指城市中有成片简陋民居的地区。根据中华人民共和国建设部的定义，棚户房为严重损坏房、危险房的房屋，棚户房建筑面积5万平方米以上的为棚户区。其性质类似于城中村、贫民窟。（出处：中文维基百科条目「棚户区」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [佔屋](https://feng20100326.github.io/obscure-knowledge/md/wiki-a586b52953.md): 佔屋（英語：Squatting）是指在沒有一般法律認可的擁有權或租用權下，占用閒置或廢棄的空間或建築物的行為。該詞彙通常用於住宅。（出处：中文维基百科条目「佔屋」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [首要型都市](https://feng20100326.github.io/obscure-knowledge/md/wiki-b03c0bc289.md): 首要型都市是指在一个国家或地区的城市等级体系中，规模最大且不成比例地大于其他城市的城市。這一概念於1939年由地理學家馬克·傑佛森（Mark Jefferson）在《城市首位律》（law of the primate city）中提出，他定義的首位城市是「規模至少兩倍於第二大城市，重要性大於第二大城市的兩倍」。這種城市（出处：中文维基百科条目「首要型都市」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [郊区城市化](https://feng20100326.github.io/obscure-knowledge/md/wiki-b692cbcdd8.md): 郊区城市化（英語：suburbanization，又译郊区化或市郊化）指城市郊区乡村型社会地域组织向城市型社会地域组织演变的过程，是城市蔓延的一种表现。郊区城市化也是和城市化关联的，它代表了人口从城市中心向城市邊陲的迁移。（出处：中文维基百科条目「郊区城市化」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [都市開放空間](https://feng20100326.github.io/obscure-knowledge/md/wiki-70bd34a7f8.md): 都市開放空間（英語：urban open space），又稱都市开放空間，也簡稱開放空間、開敞空間，係都市計畫及法律用語，其定義為於建築基地內留設可連通道路並供公眾通行或休憩之空間。開放意味著必須對公眾開放，供市民休閒；是戶外的，而非室內的；包含植被。開放空間的定義有時是含糊不明的，都會公園、廣場、綠園道、公路均屬開放（出处：中文维基百科条目「都市開放空間」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [带状聚落](https://feng20100326.github.io/obscure-knowledge/md/wiki-18da3c0d20.md): 带状聚落或称线性聚落（英語：linear settlement），是地理学上指以一段长线分布的中小型聚落或房屋群落。大多数沿主要交通道路、河流、运河等，其形成原因有物理限制特征，比如山脉、海岸线、峡谷等，比如香港的维多利亚港。带状聚落通常没有一个明显的中心，比如三叉路或绿色带，呈现狭长的特征。（出处：中文维基百科条目「带状聚落」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [巴黎城市规划学校](https://feng20100326.github.io/obscure-knowledge/md/wiki-0488dd4a10.md): 巴黎城市规划学校（法語：École d'urbanisme de Paris）是法国马恩河畔尚市笛卡尔园区的一所城市规划学校。学校由法国城市规划学院（法語：Institut français d'urbanisme）和巴黎城市规划学院（法語：Institut d'urbanisme de Paris）在2015年合并而（出处：中文维基百科条目「巴黎城市规划学校」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [生活化道路](https://feng20100326.github.io/obscure-knowledge/md/wiki-ff9e0e91b9.md): 生活化道路（英語：living street）是指並非以汽車通行為主的道路。屬於住宅區道路設計手法中的一種，該設計手法認為社區中的道路屬於住在社區內的居民，應盡量避免汽車進入社區道路，並以步行者的安全和舒適為目標來設計道路。類似的觀念包含交通寧靜區。（出处：中文维基百科条目「生活化道路」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [多核心模式](https://feng20100326.github.io/obscure-knowledge/md/wiki-716374dbfa.md): 多核心模式（英語：Multiple nuclei model）是昌西·哈里斯和爱德华·乌尔曼在1945年的文章《The Nature of Cities》中创建的经济地理模式。（出处：中文维基百科条目「多核心模式」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市意象](https://feng20100326.github.io/obscure-knowledge/md/wiki-b3f5700d03.md): 《城市意象》是美国城市理论家凯文·林奇在1960年出版的一本书。这本书是对波士顿、泽西市和洛杉矶进行的为期五年的研究的结果，该研究是观察者如何获取城市信息，并用它来制作心理地图。林奇的结论是，人们形成了周围环境的由五种基本要素构成的心理地图。（出处：中文维基百科条目「城市意象」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [城市权](https://feng20100326.github.io/obscure-knowledge/md/wiki-aa35fb0709.md): 城市权（英語：right to the city）是昂希·列斐伏爾在1968年出版的《城市权》（Le Droit à la ville）一书中首次提出的概念和口号，并且最近被社会运动、思想家和一些进步的地方政府重新使用，以号召采取行动，使城市恢复为共同创造空间——免于近两世纪来商品化和资本主义对社交的冲击以及全球范围的（出处：中文维基百科条目「城市权」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [15分鐘城市](https://feng20100326.github.io/obscure-knowledge/md/wiki-dd3249346e.md): 15分鐘城市是一個都市規劃概念，其目標是讓城市社区的居民都可以在步行或腳踏車路程可及的範圍內，可以滿足食衣住行育樂等，大部分日常所需的服務。此概念首先是由法裔哥倫比亞學者卡洛斯·莫雷诺在2016年所提出，之後又由巴黎市长安妮·伊达尔戈所推廣。此概念可描述為「回歸本地生活方式」。15分鐘城市是由各個15分鐘社區（或稱為步（出处：中文维基百科条目「15分鐘城市」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [口袋公园](https://feng20100326.github.io/obscure-knowledge/md/wiki-77e53687c8.md): 口袋公园（也称为迷你公园或袖珍公园）是面向公众开放的小型公园。虽然口袋公园的位置、元素和用途差异很大，但其共同定义特征是它的小尺寸。在西方，通常一个袖珍公园占据一到三个市政地号，面积小于一英亩。（出处：中文维基百科条目「口袋公园」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [日常城市体系](https://feng20100326.github.io/obscure-knowledge/md/wiki-4fb6371c05.md): 日常城市体系（英語：daily urban system，DUS）是指城市周围的日常通勤区域。这是通过包括个人上下班的区域来定义城市范围的一种方法。日常城市体系这一概念由美国地理学家贝里（Berry）首次提出，然后由英国地理学家霍尔（Hall）引入欧洲。（出处：中文维基百科条目「日常城市体系」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [新城市运动](https://feng20100326.github.io/obscure-knowledge/md/wiki-04463c79f2.md): 新城市运动（New towns movement）是指第二次世界大战後英国的鄉鎮建設運動。目的是缓解大城市的擁堵，並疏導人民前往鄉鎮居住，而且這些鄉鎮完全可以做到自給自足。（出处：中文维基百科条目「新城市运动」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [迎臂效應](https://feng20100326.github.io/obscure-knowledge/md/wiki-06a5442aee.md): 迎臂效應（英語：Yes In My Back Yard，簡稱YIMBY，意为“歡迎來我家後院”）是一種支持住房的運動，與鄰避效应形成對比。迎臂效應主要的立場是支持在住房成本上升到無法負擔水準的城市內增加住房供應，反对住房密度限制限制（如单户住宅分区）和其他的限制政策，并支持公共交通。迎臂效應經常尋求土地使用分區，以允許（出处：中文维基百科条目「迎臂效應」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [伊丽莎白·A·席尔瓦](https://feng20100326.github.io/obscure-knowledge/md/wiki-685cd7c32d.md): 伊丽莎白·A·席尔瓦是英国-葡萄牙空间规划理论家。她是剑桥大学土地经济系空间规划教授。 席尔瓦是该系历史上第一位晋升为高级讲师（Senior Lecturer）、副教授（Reader）和教授（Professor）的女性学者。（出处：中文维基百科条目「伊丽莎白·A·席尔瓦」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [州治](https://feng20100326.github.io/obscure-knowledge/md/wiki-a4b1dcd2b7.md): 州治是中国行政区划——州的治所，其所在城池又称州城。（出处：中文维基百科条目「州治」城市规划；置信度：存在争议，多种说法并列）
+- [李光耀世界城市奖](https://feng20100326.github.io/obscure-knowledge/md/wiki-0dcc40ac04.md): 李光耀世界城市奖（英语：Lee Kuan Yew World City Prize）是一个双年届的国际奖项，旨在表彰在创建宜居、充满活力和可持续发展的城市社区方面做出杰出成就与贡献的城市，并对其关键领导者和组织给予认可。该奖项由新加坡市区重建局（URA）与宜居城市中心（CLC）联合主办，自2010年起开始颁发。由于其高（出处：中文维基百科条目「李光耀世界城市奖」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [綠帶](https://feng20100326.github.io/obscure-knowledge/md/wiki-ca322f008f.md): 綠帶（green belt）是一種政策，也是一種土地利用規劃中的區域劃定方式，旨在保留環繞建成區的荒地或農業用地。綠帶通常呈帶狀，其可能穿過城市內部，而並非環繞城市。（出处：中文维基百科条目「綠帶」城市规划；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [尼曼匹克症](https://feng20100326.github.io/obscure-knowledge/md/wiki-266fbfa129.md): 尼曼匹克症（Niemann-Pick disease），是一種脂質代謝異常的遺傳疾病。過量脂類累積於病人的肝臟、腎臟、脾臟、骨髓等，甚至腦部，而造成這些器官的病變。遺傳模式為體染色體隱性遺傳，也就是說患病的男女比例相同，在父母雙方都帶因的狀況下，子女有25%的機會患病。（出处：中文维基百科条目「尼曼匹克症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [龐貝氏病](https://feng20100326.github.io/obscure-knowledge/md/wiki-6086c0c926.md): 龐貝氏病（英語：Pompe disease）又稱肝醣儲積症第II型（GSD-II），是一種罕見疾病，成因為第17對染色體17q25.2-q25.3點位出現病變，導致體內缺乏酸性α-葡萄糖苷酶這種酵素，而無法分解肝糖，無法分解的肝糖會累積在溶體內，導致肌肉無力，心臟擴大等病因。龐貝氏病可分成嬰兒型及晚發型兩種，剛出生的嬰（出处：中文维基百科条目「龐貝氏病」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [致死性家族失眠症](https://feng20100326.github.io/obscure-knowledge/md/wiki-213633a88f.md): 致死性家族失眠症（Fatal familial insomnia，縮寫為FFI），一種罕見的家族性體染色體顯性遗传疾病。與傳染性海綿狀腦病類似，由朊毒体（prion）引起。它絕大多數是由PrPSC蛋白的突變引起。有些不具備此突變因子的病患也發生了類似的疾病，被稱為自發性致死失眠症（sporadic fatal inso（出处：中文维基百科条目「致死性家族失眠症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [先天性四肢切斷症](https://feng20100326.github.io/obscure-knowledge/md/wiki-23f311f7ad.md): 先天性四肢切斷綜合症（Tetra-amelia syndrome或稱Autosomal recessive tetraamelia），是一種非常罕見的先天性疾病，患者天生便缺乏四肢。（出处：中文维基百科条目「先天性四肢切斷症」遗传病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [囊腫](https://feng20100326.github.io/obscure-knowledge/md/wiki-a1006112fb.md): 囊腫（英語：cyst）是一個封閉的囊，具有明顯的膜組織，也會產生細胞分裂。囊腫內部可能包含空氣、液體或半固體物質。膿液的集合體稱為一個囊腫。囊腫有時會自行消失，也可能需要通過外科手術來除去它。（出处：中文维基百科条目「囊腫」囊腫；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [腎源性尿崩症](https://feng20100326.github.io/obscure-knowledge/md/wiki-2f46a48699.md): 腎源性尿崩症（Nephrogenic diabetes insipidus (NDI)）主要是源於腎臟病理的一種尿崩症。這是相對於中央/神經性尿崩症（neurogenic diabetes insipidus），神經性尿崩症是由抗利尿激素（ADH）/精氨酸抗利尿激素（AVP）水平不足所造成。腎源性尿崩症是由腎臟ADH的（出处：中文维基百科条目「腎源性尿崩症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [嚴重複合型免疫缺乏症](https://feng20100326.github.io/obscure-knowledge/md/wiki-a5e13e8341.md): 嚴重複合型免疫缺乏症（英語：Severe combined immunodeficiency，縮寫 SCID），泛指一群罕見的先天遺傳性疾病，患者因為免疫功能缺乏 (例如 B 細胞或 T 細胞的發育不全、缺陷)，使其幾乎或完全無法對病原體具有免疫力，導致嚴重的重複性感染，來源包括細菌、病毒及黴菌，多數患者在出生後一年內（出处：中文维基百科条目「嚴重複合型免疫缺乏症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [马乔林溃疡](https://feng20100326.github.io/obscure-knowledge/md/wiki-d260ff79a8.md): Marjolin溃疡即马乔林溃疡。 1828 年法国外科医师Jean-Nicolas Marjolin 对一种发生于烧伤瘢痕溃疡的皮肤肿瘤进行了描述，但是由于其认识的局限，未能阐述其恶性肿瘤的特征。 1850 年Sminth、1902 年Da Costa等将继发于慢性皮肤溃疡的恶性肿瘤称为Marjolin溃疡，并阐明了（出处：中文维基百科条目「马乔林溃疡」囊腫；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿加糖酶β](https://feng20100326.github.io/obscure-knowledge/md/wiki-51e82df7f3.md): 阿加糖酶β（商品名：法布赞；英語：Fabrazyme）是由赛诺菲的子公司健赞（Genzyme）研发，于2001年最先在欧洲上市，2003年在美国上市，罕见病法布雷病（也叫法布里病）注射剂特效药。2019年12月20日，赛诺菲投资公司Genzyme Europe B.V代理法布赞获批国内大陆上市，这也是国内大陆首个治疗法（出处：中文维基百科条目「阿加糖酶β」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [精氨基琥珀酸尿症](https://feng20100326.github.io/obscure-knowledge/md/wiki-bd9ac235a8.md): 精氨基琥珀酸尿症是一種遺傳性疾病，使氨積聚在血液內。由於氨是有毒的，尤其對神經系統造成破壞，精氨基琥珀酸尿症在出生數天便會發現。（出处：中文维基百科条目「精氨基琥珀酸尿症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [連體雙胞胎](https://feng20100326.github.io/obscure-knowledge/md/wiki-ff86391cdb.md): 連體双胞胎（英語：conjoined twins），俗称连体婴儿，指人类一次生育裡生出同卵雙胞胎，但两者之间并未完全分離独立的情况，發生機率約為五萬至二十萬分之一。（出处：中文维基百科条目「連體雙胞胎」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [苯丙酮尿症](https://feng20100326.github.io/obscure-knowledge/md/wiki-cb13a61a1a.md): 苯丙酮尿症，又稱苯酮尿症（英語：Phenylketonuria，縮寫為PKU），是一種遺傳性代謝缺陷，肇因於苯丙氨酸的代謝能力下降。如果不接受治療，苯丙酮尿症可能引起智能障礙、癲癇發作、帶來行為問題以及精神疾患；患者可能也會帶有發霉氣味跟較淺的膚色。如果產婦患者沒有好好接受治療，可能會帶給婴儿心臟疾病、小頭畸形，或導致（出处：中文维基百科条目「苯丙酮尿症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [硬皮病](https://feng20100326.github.io/obscure-knowledge/md/wiki-79ec889592.md): 硬皮病（英語：Scleroderma），也称系统性硬化症（Systemic sclerosis, SSc），是一种以血管病变、自身免疫和纤维化为基本病理特征的自身免疫病，临床上以皮肤增厚和硬化为特征，常累及心血管、肺、消化道、肾、关节等全身器官。该病女性发病率高于男性，死亡率较高。（出处：中文维基百科条目「硬皮病」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [麦地那龙线虫病](https://feng20100326.github.io/obscure-knowledge/md/wiki-bd431dc929.md): 麦地那龙线虫病（英語：Dracunculiasis），又名几内亚线虫病（英語：Guinea-worm disease，縮寫：GWD），是龙线虫感染所引发的疾病。人类饮用不洁净的水后，如果水中含有感染了龙线虫幼虫的水蚤，就会受到感染。患者起初没有症状。大约一年后，母虫通常会在下肢的皮肤上形成水疱，患者因此感到痛苦和灼烧。（出处：中文维基百科条目「麦地那龙线虫病」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [面肩肱型肌营养不良](https://feng20100326.github.io/obscure-knowledge/md/wiki-9b17f4f09f.md): 面肩肱型肌营养不良（facioscapulohumeral muscular dystrophy，FSHD）又称Landouzy‐Dejerine型肌营养不良，是一组相对轻度局限性肌营养不良疾病，其属于导致肌肉退化和渐进性无力的遗传性疾病。（出处：中文维基百科条目「面肩肱型肌营养不良」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [肌抽躍癲癇合併紅色襤褸肌纖維症](https://feng20100326.github.io/obscure-knowledge/md/wiki-62c7963490.md): 肌抽躍癲癇合併紅色襤褸肌纖維症，簡稱MERRF症候群(Myoclonic Epilepsy with Ragged Red Fibers Syndrome)，是一種罕見粒線體遺傳疾病，在患病機率約是10萬人中有1.5人，根據粒線體中的異質體表現程度不同，病情的嚴重程度也會不同。中文譯名亦譯作肌陣攣性癲癇發作伴破碎紅纖維（出处：中文维基百科条目「肌抽躍癲癇合併紅色襤褸肌纖維症」遗传病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [先天性水痘症候群](https://feng20100326.github.io/obscure-knowledge/md/wiki-71e4a1fdb2.md): 克斯提洛氏彈性蛋白缺陷症（Costello syndrome），又名小黑人症、科斯特洛綜合症、面肌肉骨骼綜合症（faciocutaneoskeletal syndrome）或FCS綜合症等各種名稱，是一種罕見的遺傳疾病，會影響身體的許多部位。「小黑人症」這個名稱源於患者的皮膚常因色素沉着而黝黑。（出处：中文维基百科条目「先天性水痘症候群」遗传病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [高雪氏症](https://feng20100326.github.io/obscure-knowledge/md/wiki-af44c363e6.md): 高雪氏症（Gaucher's disease、Gaucher disease）是一種遺傳病，其會導致葡萄糖腦甘脂酵素無法順利進行新陳代謝，醣脂類大分子逐漸堆積，造成肝臟及脾臟腫大、貧血、容易出血、骨骼發育不正常。（出处：中文维基百科条目「高雪氏症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [自动酿酒综合症](https://feng20100326.github.io/obscure-knowledge/md/wiki-39d6e0ec86.md): 自动酿酒综合征（英語：Auto-brewery syndrome），也被称为肠道发酵综合征（英語：gut fermentation syndrome），是一种在消化系统内通过内源性发酵产得酒精使人致醉的一种罕见的疾病。在许多的案例中记载有这种疾病。该病极为罕见，现有临床证据主要来自病例报告，尚缺乏大规模流行病学研究和统（出处：中文维基百科条目「自动酿酒综合症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [闭塞性细支气管炎](https://feng20100326.github.io/obscure-knowledge/md/wiki-985a194aeb.md): 閉塞性細支氣管炎（英語：Obliterative bronchiolitis (OB)，缩写为OB；constrictive bronchiolitis；popcorn lung），是因為發炎造成肺部細支氣管阻塞的疾病。症狀包括乾咳、呼吸急促、喘鳴及疲勞，症狀一般會在數週或是數個月後惡化，這和隱源性器質性肺炎（cryp（出处：中文维基百科条目「闭塞性细支气管炎」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [楓糖尿症](https://feng20100326.github.io/obscure-knowledge/md/wiki-56d19ecea2.md): 楓糖漿尿症（英語：MSUD, Maple syrup urine disease），又稱為楓糖尿症、支鏈酮酸尿，是一種體染色體隱性遺傳的支鏈氨基酸代謝異常疾病，也是有機酸血症的一種；這個症狀的名稱是由嬰兒尿液帶甜的氣味而來。（出处：中文维基百科条目「楓糖尿症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [加拿大罕见病组织](https://feng20100326.github.io/obscure-knowledge/md/wiki-8ec2fffb40.md): 加拿大罕见病组织（英語：Canadian Organization for Rare Disorders，缩写：CORD）为加拿大一个全国性注册公益组织，代表罕见病患者，宗旨是为罕见病患者发出统一的声音，推动为罕见病患者建立社会在医疗系统与实行专门的卫生政策。（出处：中文维基百科条目「加拿大罕见病组织」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [水源性蕁麻疹](https://feng20100326.github.io/obscure-knowledge/md/wiki-fabfb85018.md): 水源性蕁麻疹（英語：aquagenic urticaria）也稱為水過敏或是水性蕁麻疹，是一種物理性導致蕁麻疹的形式，患者的皮膚在接觸水之後會出現蕁麻疹（風疹塊），但與水的溫度無關。這種症狀通常是由接觸任何類型、溫度或是含有添加物的水所引起。（出处：中文维基百科条目「水源性蕁麻疹」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [陣發性夜間血紅素尿症](https://feng20100326.github.io/obscure-knowledge/md/wiki-fe57fa3afc.md): 陣發性夜間血紅素尿症（英語：paroxysmal nocturnal hemoglobinuria，縮寫為PNH）是一種罕見、複雜且為後天造成的致命性血液疾病，被發現在19世紀，大約每百萬人會有一到二人罹患此疾病，而確診後5年內的存活率只有約65%。患者身上部分造血骨髓的幹細胞帶有X染色體上PIG-A基因的突變，並且發（出处：中文维基百科条目「陣發性夜間血紅素尿症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [假性醛固酮减少症](https://feng20100326.github.io/obscure-knowledge/md/wiki-826517731d.md): 假性醛固酮减少症（pseudohypoaldosteronism，PHA），是一种症状类似醛固酮减少症的病症，系肇因于机体对醛固酮无法作出反应，负反馈调节抑制机制缺陷，导致醛固酮含量异常。（出处：中文维基百科条目「假性醛固酮减少症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [肺泡蛋白沉着症](https://feng20100326.github.io/obscure-knowledge/md/wiki-d734848ca2.md): 肺泡蛋白沉着症（pulmonary alveolar proteinosis，PAP），又名肺泡蛋白沉积症，是一种罕见的肺部疾病。患者体内肺表面活性物质衍生的脂蛋白化合物在肺泡内异常聚积，干扰肺部正常的氣體交換与扩张，造成呼吸困难，肺部感染风险上升。病因可分为原发性和继发性，多为原发性自體免疫性。（出处：中文维基百科条目「肺泡蛋白沉着症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [XYYYY综合征](https://feng20100326.github.io/obscure-knowledge/md/wiki-a71433e0e1.md): XYYYY综合征（英语：XYYYY syndrome），是一种罕见的Y染色体数目异常疾病。（出处：中文维基百科条目「XYYYY综合征」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [軟骨溶解](https://feng20100326.github.io/obscure-knowledge/md/wiki-8c2d2db338.md): 軟骨溶解或軟骨溶解症（英語：Chondrolysis），又稱急性軟骨壞死（英語：Acute cartilage necrosis），是指一種軟骨裂解的疾病，表現為股骨頭（英語：Femoral head）軟骨的急性破壞。它可以是股骨骨骺滑脱的併發症，或與感染有關，特別是敗血性關節炎。也可起因於數種麻醉劑（如布比卡因、利多（出处：中文维基百科条目「軟骨溶解」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [阿糖苷酶α](https://feng20100326.github.io/obscure-knowledge/md/wiki-b2bb843acf.md): 阿糖苷酶α（Alglucosidase alfa），商品名美而赞（Myozyme），是目前罕见病庞贝病全球唯一的注射剂和特效药。（出处：中文维基百科条目「阿糖苷酶α」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [毛霉菌病](https://feng20100326.github.io/obscure-knowledge/md/wiki-47e950aba4.md): 毛霉菌病（英語：Mucormycosis），部分媒體稱之為黑真菌症（black fungus），是毛霉門真菌感染造成的疾病，其中以毛黴屬、根黴屬、犁头霉属與小克銀漢黴屬真菌的感染為大宗。此感染過去稱為接合菌病（Zygomycosis），但接合菌門的分類因爲複系群而已不再使用，且接合菌門除毛霉外還有些蟲黴目（蛙糞霉與耳霉（出处：中文维基百科条目「毛霉菌病」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [先天性肌强直](https://feng20100326.github.io/obscure-knowledge/md/wiki-40d211dc2c.md): 先天性肌强直（Myotonia congenita）是一种先天性神经肌肉离子通道病，主要影响骨骼肌。该病为遗传性疾病，其特点是肌肉无法终止收缩，延迟松弛，以及僵硬。 症状包括自主收缩后肌肉延迟松弛（肌强直），也可能包括僵硬，肥大，来自某些形式的疾病的暂时性虚弱（来自某些基因突变），和痉挛。它有时被称为“昏倒羊综合症”，（出处：中文维基百科条目「先天性肌强直」罕見疾病；置信度：存在争议，多种说法并列）
+- [脊髓空洞症](https://feng20100326.github.io/obscure-knowledge/md/wiki-c4b7552d27.md): 脊髓空洞症（syringomyelia）是一種在脊髓内出現囊肿或空腔的慢性进行性脊髓病变，其不是一种单独病因所引起的一种独立疾病，而是多种致病因素所致的综合征。病变多位于颈髓，亦可累及延髓，称为延髓空洞症（syringobulbia）。（出处：中文维基百科条目「脊髓空洞症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [羅塞-朵夫曼病](https://feng20100326.github.io/obscure-knowledge/md/wiki-4cb8576fda.md): 羅塞-朵夫曼病（英語：Rosai-Dorfman disease, RDD)，亦稱為羅塞-朵夫曼-德東貝病（英語：Rosai-Dorfman-Destombes disease）或竇組織細胞增生伴巨大淋巴結病（英語：Sinus histiocytosis with massive lymphadenopathy, SH（出处：中文维基百科条目「羅塞-朵夫曼病」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [运动神经元疾病 (类别)](https://feng20100326.github.io/obscure-knowledge/md/wiki-ecc1d83e77.md): 运动神经元疾病（英語：Motor neuron diseases、motor neurone diseases，缩写：MNDs，或称运动神经元类疾病）是一组罕见的神经退行性疾病，选择性地影响运动神经元，即控制身体随意肌的细胞。 这些疾病包括肌萎缩侧索硬化症（ALS）、 进行性延髓麻痹（PBP）、假性延髓麻痹、进行性肌萎（出处：中文维基百科条目「运动神经元疾病 (类别)」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [腦下垂體功能低下症](https://feng20100326.github.io/obscure-knowledge/md/wiki-44e0e56f81.md): 腦下垂體功能低下症（英語：Hypopituitarism）是指位於大腦底部的腦下垂體正常分泌的八種激素中，有一種或多種激素分泌減少（英語：hypo）的狀況。若僅有特定一種腦下垂體激素分泌減少，則稱為選擇性腦下垂體功能低下症。若大部分或所有腦下垂體激素皆分泌減少，則稱為全腦下垂體功能低下症（英語：panhypopitui（出处：中文维基百科条目「腦下垂體功能低下症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [柯凱因氏症候群](https://feng20100326.github.io/obscure-knowledge/md/wiki-867f44bf81.md): 柯凱因氏症候群是早熟性老化的遺傳病，嬰兒月數為6-12月時與正常無異，但其後身高、體重及頭圍都會小於平均正常值，造成「惡病性侏儒」、皮膚及毛髮變薄、眼睛下陷、弓身站立的姿勢等顯示出老化的過程，同時腦部有嚴重的神經元喪失，亦出現「去髓鞘作用」。（出处：中文维基百科条目「柯凱因氏症候群」遗传病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [科恩綜合症](https://feng20100326.github.io/obscure-knowledge/md/wiki-5164b7a9c5.md): 科恩綜合症是一種遺傳病，其會導致嬰幼兒時生長遲滯與低肌張力、青少年後中廣型肥胖、重度到極重度智能障礙。（出处：中文维基百科条目「科恩綜合症」遗传病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [泰-萨克斯病](https://feng20100326.github.io/obscure-knowledge/md/wiki-938fae3f08.md): 泰-萨克斯病（英語：Tay-Sachs），也称为家族黑矇性癡呆症，由英国眼科医生华伦·泰伊（Waren Tay）和美国神经病学医生伯纳德·萨克斯（Bernard Sachs）的姓氏命名。患者细胞内的溶酶体缺少氨基己糖酯酶A，导致神经节苷脂GM2积累，影响细胞功能，造成精神性痴呆。（出处：中文维基百科条目「泰-萨克斯病」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [細斑手躄魚](https://feng20100326.github.io/obscure-knowledge/md/wiki-effece7ebc.md): 細斑手躄魚（学名：Antennatus coccineus），又名五腳虎，为輻鰭魚綱鮟鱇目躄魚亞目躄魚科手躄魚屬下的一个种，為熱帶海水魚，分布於印度太平洋區，從東非、紅海至Desventuradas群島海域，棲息深度1-75公尺，本魚體色多變，包括黃色、紅色或黃褐色，背鰭基部後有一模糊黑色斑點，誘餌大約等於第二背鰭棘的（出处：中文维基百科条目「細斑手躄魚」动物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [进行性多灶性白质脑病](https://feng20100326.github.io/obscure-knowledge/md/wiki-95962c73e3.md): 进行性多灶性白质脑病（英語：Progressive multifocal leukoencephalopathy，PML），或称进行性多灶性脑白质炎，是一种以进行性脑损伤和多灶性脑白质炎症为特点的一种罕见并往往致命的病毒性疾病。本病几乎发生于严重的免疫缺陷患者，例如接受免疫抑制药物的器官移植患者，接受特定化疗药物的患者（出处：中文维基百科条目「进行性多灶性白质脑病」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [維氏康吉鰻](https://feng20100326.github.io/obscure-knowledge/md/wiki-55fc7e2fc7.md): 維氏康吉鰻（學名：Conger verreauxi），又稱維氏糯鰻，是輻鰭魚綱鰻形目康吉鳗科康吉鳗属的其中一種，種名是為了紀念考普（Kaup）的朋友朱利葉斯·“朱爾斯”·韋羅（Julius "Jules" Verreaux，1807–1873）；韋羅是一位植物學家、鳥類學家及自然歷史標本商，並在澳大利亞採集了該魚的標本（出处：中文维基百科条目「維氏康吉鰻」动物小作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [肥大細胞增多症](https://feng20100326.github.io/obscure-knowledge/md/wiki-95a414deff.md): 肥大細胞增多症（英語：Mastocytosis）或肥大細胞增生症是一種肥大細胞數量過多的疾病，即肥大细胞癌，屬於兒童與成人的罕見疾病，病因為功能異常的肥大細胞（英語：mast cells, mastocytes）及 CD34+ 的肥大細胞前驅細胞數量異常過多所致。（出处：中文维基百科条目「肥大細胞增多症」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [超罕见病](https://feng20100326.github.io/obscure-knowledge/md/wiki-e04b42b2b6.md): 超罕见病（英語：Ultra-rare disease）是指影响人口比例极小的疾病。在世界某些地区，超孤儿病（ultra-orphan disease）是指由于其罕见性，而导致市场规模不足以提供支持和资源来发现治疗方法的罕见病。（出处：中文维基百科条目「超罕见病」罕見疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凸集](https://feng20100326.github.io/obscure-knowledge/md/wiki-b20d92707f.md): 在点集拓扑学與欧几里得空间中，凸集（Convex set）是一個點集合，其中每兩點之間的线段點都落在該點集合中。（出处：中文维基百科条目「凸集」凸几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [閔可夫斯基和](https://feng20100326.github.io/obscure-knowledge/md/wiki-b9727c12ee.md): 閔可夫斯基和（又譯作閔考夫斯基和）是兩個歐幾里得空間的點集的和，以德国数学家赫尔曼·闵可夫斯基命名。點集A與B的閔可夫斯基和就是A+B={𝐚+𝐛|𝐚∈A, 𝐛∈B}。（出处：中文维基百科条目「閔可夫斯基和」凸几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [森田等价](https://feng20100326.github.io/obscure-knowledge/md/wiki-258ee74bd7.md): 在抽象代数中，森田等价（Morita equivalence）是定义在环之间的一个等价关系，这个等价保持许多环论性质。以日本数学家森田纪一命名，他在1958年定义了这个等价关系以及对偶性的一个类似概念。（出处：中文维基百科条目「森田等价」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [龐加萊對偶性](https://feng20100326.github.io/obscure-knowledge/md/wiki-2003af26d8.md): 數學上，龐加萊對偶定理是流形的同調及上同調群的結構的基本定理，以昂利·龐加萊命名。這定理說若M是n維有向閉流形（即緊緻且無邊界），則M的第k階上同調群同構於M的第(n − k)階同調群。對所有整數k（出处：中文维基百科条目「龐加萊對偶性」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [自反空间](https://feng20100326.github.io/obscure-knowledge/md/wiki-dc0c21220a.md): 自反空间是泛函分析中的概念。如果一个巴拿赫空间（或更一般地，一个局部凸拓扑向量空间）的连续对偶空间的连续对偶空间“是”其自身，就称这个空间为自反空间。其中的“是”表示两者无论作为线性向量空间还是作为拓扑空间都是等价的。自反的巴拿赫空间常常可以通过它们的集合特性来刻画。（出处：中文维基百科条目「自反空间」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [对偶范数](https://feng20100326.github.io/obscure-knowledge/md/wiki-27fb6d7fed.md): 对偶范数是数学中泛函分析里的概念。考虑一个赋范向量空间的对偶空间时，常常需要给对偶空间赋以合适的几何架构。对偶范数是一种自然的赋范方式。（出处：中文维基百科条目「对偶范数」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凸多边形](https://feng20100326.github.io/obscure-knowledge/md/wiki-ccad0d620c.md): 在幾何學中，凸多边形是一種簡單多邊形，其不存在邊自我相交的情況，且任兩點之間連成的直線皆位於多邊形內部，這個特性與内部為凸集的簡單多邊形等價。在凸多邊形中，所有內角都小於或等於180度，而在嚴格凸多邊形中，所有內角都嚴格小於180度。（出处：中文维基百科条目「凸多边形」多邊形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [支撑函数](https://feng20100326.github.io/obscure-knowledge/md/wiki-ff236bd3f1.md): 在数学领域内，ℝn的一个非空的闭凸子集A的支撑函数hA，描述了从A的支撑超平面（supporting hyperplane）到原点的距离。hA是ℝn上的一个凸函数。任意一个非空的闭凸子集都可以由它的支撑函数唯一确定。进一步地，hA作为集合A上的函数，与这个集合上许多几何变换是相容的，比如伸缩变换、平移变换、旋转变换以及（出处：中文维基百科条目「支撑函数」凸几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凸共轭](https://feng20100326.github.io/obscure-knowledge/md/wiki-0eeae9631e.md): 在数学中，凸共轭（英語：convex conjugate）是勒让德变换的一种推广；凸共轭也被称作勒讓德-芬克爾变换（Legendre–Fenchel transformation），以阿德里安-马里·勒让德和威爾納·芬克爾命名。（出处：中文维基百科条目「凸共轭」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [對偶小波](https://feng20100326.github.io/obscure-knowledge/md/wiki-b9980a4b90.md): 在數學上，一個對偶小波（英語：dual wavelet）為小波的對偶。一般情形下，在里斯表示定理(Riesz representation theorem)中，由平方可積函數(square integral function)產生的小波級數(wavelet series)具有對偶級數。然而，（出处：中文维基百科条目「對偶小波」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [绝对凸集](https://feng20100326.github.io/obscure-knowledge/md/wiki-47dbbc03b5.md): 一个实或复向量空间上的集合C，如果它是凸集且是平衡集，则被称为是绝对凸的(英語：absolutely convex)或圆盘化的(英語：disked)，在这种情形下C被称为圆盘(英語：Disk)。（出处：中文维基百科条目「绝对凸集」凸几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [電路學對偶現象](https://feng20100326.github.io/obscure-knowledge/md/wiki-e231a74637.md): 電路學中的對偶現象（duality）是指電路學互相對應的一些詞語，是由亞歷山大·羅素在1904年出版其理論時開始使用。（出处：中文维基百科条目「電路學對偶現象」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [角谷不动点定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-1864fde588.md): 在数学分析中，角谷不动点定理（英語：Kakutani fixed-point theorem）是一个适用于集值函数的不动点定理。它为在定义在欧几里德空间中的紧凸集上的集值函数提供具有不动点的充分条件，也即一个可以映射到包含自身的集合的点。角谷不动点定理是布劳威尔不动点定理的泛化。布劳威尔不动点定理是拓扑学的基础定理，它（出处：中文维基百科条目「角谷不动点定理」凸几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [莱夫谢茨对偶](https://feng20100326.github.io/obscure-knowledge/md/wiki-e3fd88dc49.md): 在数学上，莱夫谢茨对偶是庞加莱对偶的一种拓展，使得最初的庞加莱对偶可以作用于带边流形 。它最初由莱夫谢茨于1926年提出。（出处：中文维基百科条目「莱夫谢茨对偶」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [凸分析](https://feng20100326.github.io/obscure-knowledge/md/wiki-6ae87c9b56.md): 凸分析是研究凸函数与凸集性质的数学分支，其应用称作凸优化，是最优化理论的子分支。（出处：中文维基百科条目「凸分析」凸几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [非交换调和分析](https://feng20100326.github.io/obscure-knowledge/md/wiki-837019a41f.md): 数学中，非交换调和分析将傅里叶分析的结果推广到非交换拓扑群。由于局部紧阿贝尔群有很好理解的理论——庞特里亚金对偶性，其中包括傅里叶级数和傅里叶变换的基本结构，因此非交换调和分析的主要任务一般认为是将其推广到所有局部紧群G。1920年代提出彼得-魏尔定理后，紧群情形被定性地理解为与有限群及其特征标理论大致相似。（出处：中文维基百科条目「非交换调和分析」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [里斯-马尔可夫-角谷表示定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-25d2d08118.md): 在数学中，里斯-马尔可夫-角谷表示定理（英語：Riesz–Markov–Kakutani representation theorem）将局部紧空间上的连续函数空间中的线性泛函与测度论中的测度联系起来。该定理冠名于Frigyes Riesz （1909），其对于单位区间上的连续函数给出了该定理，而Andrey Mark（出处：中文维基百科条目「里斯-马尔可夫-角谷表示定理」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [对偶 (范畴论)](https://feng20100326.github.io/obscure-knowledge/md/wiki-ed2747e7c2.md): 在范畴论中，对偶是从范畴 𝒞 的性质到其反范畴的对偶性质间的对应关系。给定范畴 𝒞, 交换每个态射的起点与终点，并交换每个态射复合的顺序，得到对偶态射总体 Mor⁡𝒞op, 连带原本的对象总体 Ob⁡𝒞=Ob⁡𝒞op, 即得反范畴 𝒞op. 对偶即此般断言：性质于如此操作语句后保持真值。换言之，假使陈述 S 在 𝒞 中（出处：中文维基百科条目「对偶 (范畴论)」对偶理论；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [定军山 (1905年电影)](https://feng20100326.github.io/obscure-knowledge/md/wiki-49877ba921.md): 《定军山》是中国的第一部自摄的电影，也是中国第一次尝试拍摄的影片。清光绪三十一年（1905年）播出。由著名的“谭派”京剧创始人谭鑫培扮演主角黄忠，导演任庆泰，摄影刘仲伦。影片以传统京剧定军山为题材，拍摄了“请缨”、“舞刀”、“交锋”等场景。影片利用阳光在北京丰泰照相馆中院的露天场地上拍摄（今南新华街小学原址），共摄三日（出处：中文维基百科条目「定军山 (1905年电影)」三国演义题材作品；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [痛风](https://feng20100326.github.io/obscure-knowledge/md/wiki-4b5de7b96c.md): 痛風（英語：Gout，學名：metabolic arthritis），又稱代謝性關節炎。當涉及到跖趾關節時也稱為足痛風（Podagra）。經常被描述為週期性發作的刺激性關節炎，造成關節紅、軟、熱、腫等現象。劇烈疼痛通常在十二小時內就發作。大約一半的病例會影響到跖趾關節。痛風也會導致痛风石、腎結石，或者急性尿酸腎病。（出处：中文维基百科条目「痛风」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [落枕](https://feng20100326.github.io/obscure-knowledge/md/wiki-1ebd58b43a.md): 落枕（「落」，拼音：lào，注音：ㄌㄠˋ）是中医学病名，又名失枕、瞓捩頸，西醫上稱作急性頸椎關節周圍炎、颈肩肌筋膜炎或頸部肌肉扭傷等，患者会感到头部转动困难，头歪向一侧，活动明显受限，轻微扭动颈部就产生酸痛。中医上用针灸、推拿等法治疗。（出处：中文维基百科条目「落枕」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [风湿](https://feng20100326.github.io/obscure-knowledge/md/wiki-9c4ef9a85a.md): 風濕（英語：rheumatism）又稱風濕病（rheumatic disease）或風濕症（rheumatic disorder），泛指侵犯“關節”或“關節周圍軟組織”而造成慢性疼痛的一類疾病；受損的組織涵蓋：骨、軟骨、肌肉、肌腱、韌帶、筋膜、其他固有結締組織。其症狀常會間歇性發作。（出处：中文维基百科条目「风湿」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [关节镜](https://feng20100326.github.io/obscure-knowledge/md/wiki-ca741a9cc4.md): 關節鏡（英Arthroscopy）是观察關節的状態的内視鏡、相当于胃镜的關節版。（出处：中文维基百科条目「关节镜」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [脊柱前凸](https://feng20100326.github.io/obscure-knowledge/md/wiki-1506727570.md): 脊柱前凸（lordosis）或脊柱腹凸，是脊柱在额面的某一部分向前偏离中线。脊柱前凸常用來形容脊柱向前過度彎曲的畸形，但正常的颈椎或腰椎向前曲度也用此术语，如：颈椎前凸（cervical lordosis）、腰椎前凸（lumbar lordosis）。（出处：中文维基百科条目「脊柱前凸」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [氟骨症](https://feng20100326.github.io/obscure-knowledge/md/wiki-b5aab46fe7.md): 氟骨症（skeletal fluorosis）是因摄入过量氟化物而引起的代谢性骨病，主要表现为颈、腰和四肢大关节疼痛、变形，肢体运动功能障碍以及骨和关节 X 射线征象异常。氟骨症是氟中毒对人体最为严重的危害，严重者可导致瘫痪。（出处：中文维基百科条目「氟骨症」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [脊柱後凸](https://feng20100326.github.io/obscure-knowledge/md/wiki-7d5b32c4c6.md): 脊柱後凸（kyphosis）俗稱駝背，粤语寒背，是脊柱在额面的某一部分向后偏离中线的脊柱畸形，属于一種常見的後背隆起的脊柱疾病。有多種原因會導致脊柱後凸，如关节炎，發育不良，坐立姿勢不正確等。最常发生于胸部，可能对心肺功能造成影响。（出处：中文维基百科条目「脊柱後凸」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [短指症](https://feng20100326.github.io/obscure-knowledge/md/wiki-197309e9c9.md): 短指症（Brachydactyly）又名短趾症，是一種常染色体顯性遺傳病。其主要症状为手指、腳趾中的跖骨短小甚至消失。A-1型短指癥發病與於2號染色體長臂上的IHH基因有關，一般以第四跖骨短小者居多，也偶有發第一跖骨短小症等。患病者以正常人姿勢走路，第四跖骨則容易受累。（出处：中文维基百科条目「短指症」遗传病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [膝外翻](https://feng20100326.github.io/obscure-knowledge/md/wiki-b6cfdd708c.md): 膝外翻（英語：Genu valgum），又名X型腿，是指雙腿伸直時膝關節形成一個角度使兩膝相互接觸。嚴重的外翻畸形通常使得雙腿同時伸直的時候讓兩側足部無法相互接觸。外翻意味著膝關節的遠端（即小腿）向外彎曲，這種情況下膝關節及其近端（即大腿）看起來是向內彎曲的。（出处：中文维基百科条目「膝外翻」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [疲劳性骨折](https://feng20100326.github.io/obscure-knowledge/md/wiki-1041bfdecf.md): 疲劳性骨折（英語：fatigue fracture）又称应力性骨折（stress fracture），是由于长期、反复、较轻微的应力（例如腿或踝持续负重）集中作用于骨骼的某一部位，导致骨骼断裂；疲劳性骨折常为不完全骨折，骨头上只有小裂痕，但也可为完全断裂的骨折。常发生于胫骨、跖骨，以及相对少见的股骨、桡骨。（出处：中文维基百科条目「疲劳性骨折」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [背背佳](https://feng20100326.github.io/obscure-knowledge/md/wiki-e163422ecf.md): 背背佳是天津一品科技发展有限公司开发的一款矫正中小学生坐姿站姿的穿戴式医疗产品，用于治疗弯腰驼背等不正常姿态，基于天津大学物理系袁兵教授设计的「英姿带」，原理是通过弹力带对穿戴者的姿态进行外力矫正，后来被指出医学效果与其广告宣传不符。（出处：中文维基百科条目「背背佳」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [關節病變](https://feng20100326.github.io/obscure-knowledge/md/wiki-fadedd1b14.md): 關節病變（arthropathy）或关节病（arthrosis），是關節疾病的總稱。若一個或多個關節發炎引起的關節病變稱為關節炎，因此，任何關節的問題，不論是否發炎，均可稱為「關節病變」。（出处：中文维基百科条目「關節病變」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [多關節炎](https://feng20100326.github.io/obscure-knowledge/md/wiki-e901a33fbd.md): 多關節炎（英語：polyarthritis）是一次有五個或五個以上關節同時發炎的關節炎。自體免疫是常見的病因。多關節炎可能發生在任何年齡，且沒有特別的性別偏向。一次只有一個關節受影響的關節炎稱為單關節炎。（出处：中文维基百科条目「多關節炎」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [費爾蒂症候群](https://feng20100326.github.io/obscure-knowledge/md/wiki-f8a3fcb6c2.md): 費爾蒂症候群（英語：Felty's syndrome，縮寫作 FS）是一種罕見的自體免疫性疾病；其特別的三聯徵包括類風濕性關節炎、脾臟腫大和血液的嗜中性白血球太少。它好發於 50-70 歲，女性比男性更普遍，且白種人比非洲裔的發生率更高。它是一種會造成殘障的疾病，且合併多種併發症。（出处：中文维基百科条目「費爾蒂症候群」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [軟骨鈣質沈積病](https://feng20100326.github.io/obscure-knowledge/md/wiki-7e795858ca.md): 軟骨鈣質沈積病（英語：chondrocalcinosis）又稱為軟骨鈣化是指透明軟骨和／或纖維軟骨的鈣化（鈣鹽沈積）。可以在放射線攝影術或 X 光檢查時發現。（出处：中文维基百科条目「軟骨鈣質沈積病」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [布夏氏結節](https://feng20100326.github.io/obscure-knowledge/md/wiki-7c4846ca16.md): 布夏氏結節（英語：Bouchard's nodes）是近端指骨關節（手指或腳趾中間的關節）上堅硬的骨頭增生或膠狀囊腫。常見於手部患有骨關節炎的患者，是由關節軟骨鈣化增生）的骨刺形成。在較少情況中，類風濕性關節炎患者會有這樣的結節，但成因不同，它是因為抗體沉積在關節滑膜上引起發炎後的腫脹。（出处：中文维基百科条目「布夏氏結節」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [關節積血](https://feng20100326.github.io/obscure-knowledge/md/wiki-41818a9927.md): 關節積血（英語：Hemarthrosis）是指關節內出血。這是血友病的常見症狀。（出处：中文维基百科条目「關節積血」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [軟組織疾病](https://feng20100326.github.io/obscure-knowledge/md/wiki-5afe091f41.md): 軟組織疾病（英語：Soft tissue disorder），即軟組織的疾病。（出处：中文维基百科条目「軟組織疾病」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [脊椎炎](https://feng20100326.github.io/obscure-knowledge/md/wiki-09797e5a06.md): 脊椎炎（英語：Spondylitis）是一種發炎引起的椎骨疾病。它算是脊椎病變的一類。在許多情況，脊椎炎會同時影響一個或數個脊椎關節，也被稱為脊椎關節病變。（出处：中文维基百科条目「脊椎炎」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [脊椎病變](https://feng20100326.github.io/obscure-knowledge/md/wiki-3a16f78297.md): 脊椎病變（spondylopathies）是所有影響椎骨疾病的總稱。當有發炎時，被稱為脊椎炎。若影響到脊椎關節時，則稱為脊椎關節病變，但許多疾病會同時合併脊椎-病變（spondylo-pathy）和脊椎-關節-病變（spondylo-ARTHO-pathy）。（出处：中文维基百科条目「脊椎病變」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [薦髂關節炎](https://feng20100326.github.io/obscure-knowledge/md/wiki-5df3207bee.md): 薦髂（qià）關節炎（英語：sacroiliitis）又稱骶髂關節炎，是指薦髂關節的發炎。這是脊椎關節病變的特徵之一，如：中軸脊椎關節炎（包括：僵直性脊椎炎）、乾癬性關節炎、反應性關節炎和發炎性腸病相關的關節炎（包括潰瘍性結腸炎或克隆氏症）。它同時也是布魯氏菌病引起的關節炎最常見的表現。（出处：中文维基百科条目「薦髂關節炎」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [脊椎椎間盤炎](https://feng20100326.github.io/obscure-knowledge/md/wiki-10a665b601.md): 脊椎椎間盤炎（英語：spondylodiscitis）是指同時合併椎間盤炎（一節或是多節的椎間盤發炎）和脊椎炎（一節或是多節的椎骨發炎），後者通常會侵犯相鄰的椎間盤間隙。（出处：中文维基百科条目「脊椎椎間盤炎」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [著骨點炎](https://feng20100326.github.io/obscure-knowledge/md/wiki-586c7d9994.md): 著骨點炎（英語：Enthesitis），過去也稱為接骨點炎、附著部炎，是著骨點（肌腱或韌帶附著在骨頭的部位）的發炎。它是一種著骨點病變，著骨點發生病變。 早期臨床症狀類似「鍛煉過度」的疼痛感，且活動後反而會覺得好些。早晨（睡覺起床和不動之後）最痛。在肌肉附著到骨頭的局部（可明確找到局部最痛的部位）最痛，但在進行被動性活（出处：中文维基百科条目「著骨點炎」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [著骨點病變](https://feng20100326.github.io/obscure-knowledge/md/wiki-ae79cad581.md): 著骨點病變（英語：enthesopathy），過去也稱為：接骨點病變、附著部病變，是指著骨點（肌腱肌腱或韌帶連接到骨骼的部位）產生病變。若這樣的病變的病因是發炎，更精確的名字應是著骨點炎。（出处：中文维基百科条目「著骨點病變」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [羟考酮](https://feng20100326.github.io/obscure-knowledge/md/wiki-42ce60bc74.md): 羥考酮（INN：oxycodone）是一種半合成的類阿片藥物，以Roxicodone和奥施康定（OxyContin）等商品名稱於市面上販售，其中後者為長效緩釋劑型。该药物用於治療中度至重度疼痛，且具有高度成癮性，是一種常見的被滥用藥物。（出处：中文维基百科条目「羟考酮」药物文化；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [骨质增生](https://feng20100326.github.io/obscure-knowledge/md/wiki-770c48a974.md): 骨質增生（英語：hyperostosis）又称骨肥厚、骨肥大症，泛指人體骨骼的過度生長，其可造成外生骨贅。一般将小梁骨密度升高者，称为骨硬化，皮质骨增厚者称为骨肥厚。此症出現在許多肌肉骨骼疾病中。（出处：中文维基百科条目「骨质增生」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [骨折](https://feng20100326.github.io/obscure-knowledge/md/wiki-f14ce6c29f.md): 骨折（英语：bone fracture，fracture）或骨裂，是因外伤、疾病所引发的骨骼或骨小梁连续性的中断与完整性的破坏。例如：腰椎的压缩性骨折、四肢长管状骨的断裂。骨裂口语指“裂纹骨折”，临床医学中并没有这术语，属一种闭合、稳定、不完全性骨折。骨折以疼痛、肿胀、功能障碍、畸形及骨擦音等为主要表现。（出处：中文维基百科条目「骨折」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [骨贅](https://feng20100326.github.io/obscure-knowledge/md/wiki-342470b57b.md): 骨贅（英語：osteophytes，由字根：osteo- 「骨」和 -phyte「增生」組成），俗稱骨刺（英語：bony spur），是沿著關節邊緣形成的外生骨贅（骨化突出）。勿與著骨點增生（英語：enthesophyte，由字根：entheso- 「著骨點」和 -phyte「增生」組成）混淆，它是著骨點（在肌腱或韌帶（出处：中文维基百科条目「骨贅」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [脊椎側彎](https://feng20100326.github.io/obscure-knowledge/md/wiki-355c7ab87a.md): 脊椎側彎（英語：scoliosis）或稱脊柱側彎，是指人的脊柱有側向的彎曲，其形狀可能是S形或是C形。有些人的脊椎側彎情形穩定不會變化，有些則會隨時間日漸加增。輕微的脊椎側彎不會有其他症狀，而嚴重的脊椎側彎會影響呼吸，脊椎側彎多半不會疼痛。（出处：中文维基百科条目「脊椎側彎」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [腕垂症](https://feng20100326.github.io/obscure-knowledge/md/wiki-a30b3e1920.md): 腕垂症，又稱垂腕症或垂腕，此病症是手腕和手指的伸張肌局部痲痺。疾病可能輕微或嚴重，可能臨時或永久性的。可能為單側橈神經損傷後的現象，或雙側皆受到影響，如重症肌無力、格林-巴利綜合症或多發性硬化症。（出处：中文维基百科条目「腕垂症」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [單關節炎](https://feng20100326.github.io/obscure-knowledge/md/wiki-92ffe720b1.md): 單關節炎（英語：monoarthritis）是一次只有一個關節發炎的關節炎。常見的病因包括：外傷、感染或結晶性關節炎。關節炎發作時，若同時影響到五個或五個以上關節的則稱為多關節炎。（出处：中文维基百科条目「單關節炎」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [結晶性關節病變](https://feng20100326.github.io/obscure-knowledge/md/wiki-1ddbda9bf2.md): 結晶性關節病變是一種關節疾病（關節變病），特徵是微小晶體沉積在一個或多個關節中。應用偏光顯微鏡和其他晶體學技術協助鑑定各種不同的微晶，包括：尿酸鈉（monosodium urate 或 uric acid）、 二水合焦磷酸鈣（calcium pyrophosphate dihydrate 或 CPPD）、羥磷灰石（ca（出处：中文维基百科条目「結晶性關節病變」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [關節僵硬](https://feng20100326.github.io/obscure-knowledge/md/wiki-493b4da6a3.md): 關節僵硬（英語：joint stiffness）可能是關節活動時產生疼痛的症狀、或運動時活動範圍變小的症狀或關節活動範圍減小的醫學徵象（或簡稱「體徵」）。（出处：中文维基百科条目「關節僵硬」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [骨頭侵蝕](https://feng20100326.github.io/obscure-knowledge/md/wiki-5cfe6a0f32.md): 骨頭侵蝕（英語：bone erosion，簡稱骨侵蝕）是疾病惡化造成的骨骼破壞。侵蝕性關節炎（英語：erosive arthritis）是關節發炎（關節炎）合併骨破壞，造成這種變化的疾病包括類風濕性關節炎。（出处：中文维基百科条目「骨頭侵蝕」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [二水合焦磷酸鈣晶體沉積病](https://feng20100326.github.io/obscure-knowledge/md/wiki-9162cdcd90.md): 二水合焦磷酸鈣（英語：Calcium pyrophosphate dihydrate，縮寫：CPPD）晶體沉積病，又名假性痛風和焦磷酸鹽關節病變，是一種風濕病，是二水焦磷酸鈣晶體異常沉積在關節軟組織內而引起的疾病。 最常侵犯膝關節。（出处：中文维基百科条目「二水合焦磷酸鈣晶體沉積病」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [椎弓解離症](https://feng20100326.github.io/obscure-knowledge/md/wiki-940e780c70.md): 椎弓解離症（英語：spondylolysis），又稱椎弓峽部裂，是指椎弓的關節突間部（英語：pars interarticularis）出現骨質缺損或疲勞性骨折的情況。此病變最常見於下腰椎，尤其是第五腰椎（L5），但亦可發生於頸椎等其他部位。（出处：中文维基百科条目「椎弓解離症」肌肉骨骼系统和结缔组织疾病；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弦 (幾何)](https://feng20100326.github.io/obscure-knowledge/md/wiki-58447f9303.md): 弦是一個几何术语，也是一個圖論概念。（出处：中文维基百科条目「弦 (幾何)」几何术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [拐点](https://feng20100326.github.io/obscure-knowledge/md/wiki-f648103cbe.md): 拐點（英語：Inflection point）或稱反曲点，是一條连续曲線由凸轉凹，或由凹轉凸的點，或者等價地說，是使切線穿越曲線的點。（出处：中文维基百科条目「拐点」几何术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [弧长](https://feng20100326.github.io/obscure-knowledge/md/wiki-9c3d0aec35.md): 曲线的弧长也称曲线的长度，是曲线的特征之一。不是所有的曲线都能定义长度，能够定义长度的曲线称为可求长曲线。最早研究的曲线弧长是圆弧的长度。为了计算圆周的长度，数学家发明了用直线段近似的方法，并应用到其他的曲线上。微积分出现后，数学家开始用积分的方式计算曲线的弧长，得出了许多特殊曲线的弧长的精确表达式。（出处：中文维基百科条目「弧长」几何术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [圆内接四边形](https://feng20100326.github.io/obscure-knowledge/md/wiki-601f724e22.md): 在几何中，圆内接四边形（英文：Cyclic quadrilateral）是四边形的一种。顾名思义，圆内接四边形的四个顶点都在同一个圆上。（出处：中文维基百科条目「圆内接四边形」多邊形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [正65537邊形](https://feng20100326.github.io/obscure-knowledge/md/wiki-ba4278ac3a.md): 正65537邊形是正多邊形的一種。共有65537條邊，65537個頂點，内角和為11796300°，對角線2147450879條。正65537邊形可以用尺規作圖的方法繪出，不過將會是一個浩大的工程。（出处：中文维基百科条目「正65537邊形」多邊形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [二百五十七邊形](https://feng20100326.github.io/obscure-knowledge/md/wiki-42209b4d09.md): 二百五十七邊形是多邊形的一種。共有257條邊，257個頂點，內角和45900°，對角線32639條。（出处：中文维基百科条目「二百五十七邊形」多邊形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [一角形](https://feng20100326.github.io/obscure-knowledge/md/wiki-e0c3eded13.md): 一角形（英語： Monogon）又稱一邊形是多邊形的一種。只有1條邊，1個頂點的圖形。在施萊夫利符號中利用{1}來表示。由於一角形沒有内角並且只有一條邊，因此所有一角形都是正一角形。（出处：中文维基百科条目「一角形」多邊形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [面 (幾何)](https://feng20100326.github.io/obscure-knowledge/md/wiki-d14c62b48f.md): 在立体几何中，立体几何体的邊界被称作面或表面，更嚴謹地說，面是立体几何体的一個平坦表面，而不平坦的面通常稱為曲面，而所有表面的總和稱為表面積。在高维度几何以及高维的多胞形中，面也被用来指代构成多胞形的一个组成元素，通常會跟隨其維度一同稱呼，例如三維的元素稱為3-面。（出处：中文维基百科条目「面 (幾何)」几何术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [垂足三角形](https://feng20100326.github.io/obscure-knowledge/md/wiki-1e7e8123ba.md): 在幾何學上，垂足三角形（英語：Pedal triangle）是將一個點投影至三角形的邊上所得到的三角形。（出处：中文维基百科条目「垂足三角形」几何术语；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黄金分割点](https://feng20100326.github.io/obscure-knowledge/md/wiki-e6173ad293.md): 黄金分割点是指分一线段为两部分，使得原来线段的长跟较长的那部分的比为黄金分割的点。线段上有两个这样的点。（出处：中文维基百科条目「黄金分割点」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [長方體](https://feng20100326.github.io/obscure-knowledge/md/wiki-b67962b642.md): 在幾何學中，長方體（Rectangular cuboid）是一種由六個矩形組成、且每條稜對應的二面角都是直角的凸多面體，是四角柱的一種，也是一種現代建築常見的形狀。長方體和矩形柱（底面為矩形的棱柱），其對應的多面体图與立方體對應的多面體圖相同，但習慣上仍然會以長方體稱之。在部分初等教育的教材中會將立方體視為長方體的一個（出处：中文维基百科条目「長方體」多面體；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [线段](https://feng20100326.github.io/obscure-knowledge/md/wiki-d9e835da9e.md): 在數學上，線段是直線上两点间的一段，这两个点称为端点。參見區間。（出处：中文维基百科条目「线段」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [黃金角](https://feng20100326.github.io/obscure-knowledge/md/wiki-cbb9883397.md): 幾何學中，黃金角的構造如下：把長度為 c 的圓周分為兩部份，各部份長度為 a 和 b ，也就是說 c=a+b，而它們的比例符合ca=ab 長度為 b 的弧與圓心所成的角，也就是將圓周長依黃金比例分割成兩段，大弧長所對應的圓心角約為222.49°，而小弧長所對應的圓心角約為137.51°稱為黃金角。以弧度表示為2πϕ2。（出处：中文维基百科条目「黃金角」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [大圆](https://feng20100326.github.io/obscure-knowledge/md/wiki-78351be647.md): 大圆（英語：great circle），也稱為正交場，是球體的表面和穿過球體中心點（球心）之平面的交集。大圆线是连接球面上两点最短的路径所在的曲线。大圆线是球面上半径最大的圆弧。（出处：中文维基百科条目「大圆」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [直径](https://feng20100326.github.io/obscure-knowledge/md/wiki-6480316a32.md): 直径在几何学中，是指穿过圆心且其兩端點皆在圓周上的线段，或圓上最長的弦，一般用符号d或者ϕ表示。（出处：中文维基百科条目「直径」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [驴桥定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-472346426f.md): 驢橋定理（拉丁語：Pons asinorum），也稱為等腰三角形定理，是在欧几里得几何中的一個數學定理，是指等腰三角形二腰對應的二底角相等。此定理出現在欧几里得的幾何原本第一卷命題五。（出处：中文维基百科条目「驴桥定理」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [補角](https://feng20100326.github.io/obscure-knowledge/md/wiki-309e0782f6.md): 互为補角，或簡稱互補角（英語：supplementary angles），是幾何中两个角之间的一种关系。称角A和角B互補，当且仅当这两个角的度数之和等于180度，即为一个平角。（出处：中文维基百科条目「補角」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [轨迹 (数学)](https://feng20100326.github.io/obscure-knowledge/md/wiki-602b2a255e.md): 在数学中，轨迹（拉丁語：Locus）指的是含有某种性质的所有点的集合。它是一种几何形状。（出处：中文维基百科条目「轨迹 (数学)」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [葱莲](https://feng20100326.github.io/obscure-knowledge/md/wiki-e5720380b5.md): 葱莲又名蔥蘭、玉簾（学名：Zephyranthes candida）石蒜科葱莲属的植物。（出处：中文维基百科条目「葱莲」球根花卉；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [柠檬色百合](https://feng20100326.github.io/obscure-knowledge/md/wiki-318cb36088.md): 柠檬色百合（学名：Lilium leichtlinii）又名黄平户百合、黃金鬼百合，为百合科百合属卷瓣组的植物，分布于日本等地，多生於沙地、谷底，分布於海平面至海拔1290米的地区。（出处：中文维基百科条目「柠檬色百合」球根花卉；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [角直徑](https://feng20100326.github.io/obscure-knowledge/md/wiki-47c475ef27.md): 角直徑是以角度做測量單位時，從一個特定的位置上觀察一個物體所得到的「視直徑」。視直徑只是被觀測的物體在垂直觀測者視線方向中心的平面上產生的透視投影的直徑。由於它是在觀測者的角度下按比例的縮影，因此與物體真實的直徑會有所不同。但對一個在遙遠距離上的盤狀天體，視直徑和實直徑是相同的。（出处：中文维基百科条目「角直徑」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [余角](https://feng20100326.github.io/obscure-knowledge/md/wiki-e796fab689.md): 如果两个角的和是直角（也就是90°），那么称这两个角互为餘角（complementary angles），简称互餘，也可以说其中一个角是另一个角的餘角。用數學語言来表示就是：（出处：中文维基百科条目「余角」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [内错角](https://feng20100326.github.io/obscure-knowledge/md/wiki-5bac88965a.md): 在几何学中，内错角是两个角之间的一种位置关系。当一条直线D与另外两条直线相交时，处在两条直线之间的角一共有四个。这时，称其中位于直线D异侧的一对角互为内错角，或者说其中的一个角是另一个的内错角。（出处：中文维基百科条目「内错角」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [同旁内角](https://feng20100326.github.io/obscure-knowledge/md/wiki-87373e4b05.md): 同旁内角是两个角之间的一种位置关系。当一条直线D与另外两条直线相交时，位于直线D一侧，并且处在两条直线之间的角一共有两个。这时，称这两个角互为同旁内角。或者说，其中的一个角是另一个的同旁内角。（出处：中文维基百科条目「同旁内角」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [外错角](https://feng20100326.github.io/obscure-knowledge/md/wiki-4890a078ac.md): 在几何学中，外错角是两个角之间的一种位置关系。当一条直线D与另外两条直线相交时，处在两条直线外侧的角一共有四个。这时，称其中位于直线D异侧的一对角互为外错角，或者说其中的一个角是另一个的外错角。（出处：中文维基百科条目「外错角」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [开普勒三角](https://feng20100326.github.io/obscure-knowledge/md/wiki-55dd2259f4.md): 开普勒三角形是特殊的直角三角形，它的三边之比等于1:ϕ:ϕ，其中ϕ是黄金比，ϕ=5+12.德国数学家及天文学家开普勒最早提出三边满足此比例的三角形。这种三角形将黄金比的性质与勾股定理巧妙地结合在了一起.（出处：中文维基百科条目「开普勒三角」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [象大蒜](https://feng20100326.github.io/obscure-knowledge/md/wiki-f90d81a911.md): 象大蒜（學名：Allium ampeloprasum var. ampeloprasum），別名巨蔥、巨蔥蒜，原分布於西亞與南歐。在美國維吉尼亞州，象大蒜有「約克鎮洋蔥（Yorktown Onion）」的別名。（出处：中文维基百科条目「象大蒜」球根花卉；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [乙女百合](https://feng20100326.github.io/obscure-knowledge/md/wiki-a68303d82e.md): 乙女百合（學名：Lilium rubellum），是日本特有的一種百合科百合屬植物，有姬早百合、姬小百合、微紅百合、春百合、會津百合等別稱。（出处：中文维基百科条目「乙女百合」球根花卉；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [山百合](https://feng20100326.github.io/obscure-knowledge/md/wiki-c19a9f4a96.md): 山百合（學名：Lilium auratum）又名天香百合、關東百合、筋百合、鎌倉百合、鳳來寺百合、多武峰百合，为百合科百合属的多年生草本植物，原产日本。（出处：中文维基百科条目「山百合」球根花卉；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [外接球](https://feng20100326.github.io/obscure-knowledge/md/wiki-448ddbc7b2.md): 外接球是几何学中的基本概念，三维空间中一个多面体的外接球是一个使得该多面体的所有顶点都在其上的球面，这时称这个多面体为球内接多面体，外接球的球心被称为该多面体的外心。（出处：中文维基百科条目「外接球」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [内切球](https://feng20100326.github.io/obscure-knowledge/md/wiki-32c1dd2b51.md): 内切球是几何学中的概念。如果三维空间中的一个多面体内部的某个球和这个多面体的每一个面都相切，就称这个球为多面体的内切球。这时称这个多面体为球外切多面体。内切球的球心被称为多面体的内心。（出处：中文维基百科条目「内切球」多面體；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [到达时间差](https://feng20100326.github.io/obscure-knowledge/md/wiki-7c35f01751.md): 到达时间差（Time Difference of Arrival，缩写TDOA）是一种无线定位技术。（出处：中文维基百科条目「到达时间差」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [內角和外角](https://feng20100326.github.io/obscure-knowledge/md/wiki-4b1374369d.md): 在幾何學中，多邊形的內角是指由多邊形相鄰兩邊所形成的角度。針對簡單多邊形，不論是凸多邊形或是凹多邊形，內角都是在多邊形內側的角度。多邊形在每一個頂點都有一內角。（出处：中文维基百科条目「內角和外角」多邊形；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [中心 (几何)](https://feng20100326.github.io/obscure-knowledge/md/wiki-50f8e8c9e1.md): 幾何學中，一形狀的中心是指在某種定義下，在此形狀中心的點。若是在等距群研究中，中心則是等距群中一個固定點。（出处：中文维基百科条目「中心 (几何)」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [樞紐定理](https://feng20100326.github.io/obscure-knowledge/md/wiki-b4c388f5ef.md): 樞紐定理是一個平面幾何定理，是三角形的基本性質之一，通常會以兩組三角形作比較。若有兩組三角形，這兩個三角形有兩組對應邊相等，則三角形的邊所夾的角，角度愈大，則三角形的第三邊也愈大。樞紐定理也有正定理和逆定理之分，正性質是由夾角的角度大小推出第三邊的長短，而逆性質則是由第三邊的長短來推出對角夾角角度大小。（出处：中文维基百科条目「樞紐定理」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））
+- [空間對角線](https://feng20100326.github.io/obscure-knowledge/md/wiki-87027ecf52.md): 几何学中，多面體的空間對角線也稱為體對角線，是指連接不在同一面上二個頂點的線。空間對角線和面對角線不同，面對角線是同一面上，但不在同一邊上兩頂點的連線。（出处：中文维基百科条目「空間對角線」初等几何；置信度：原文可查（维基百科条目整理，可回原条目核对））

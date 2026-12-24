@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-40930d63ab",
+  "title": "大香葉樹",
+  "short_answer": "大香葉樹（学名：Lindera megaphylla），也叫黑壳楠，为樟科釣樟屬下的一个种。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「大香葉樹」",
+   "chapter": "中草藥",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%A6%99%E8%91%89%E6%A8%B9"
+  },
+  "tags": [
+   "中草藥",
+   "山胡椒属"
+  ],
+  "body": [
+   "大香葉樹（学名：Lindera megaphylla），也叫黑壳楠，为樟科釣樟屬下的一个种。",
+   "== 特征 ==",
+   "黑壳楠为常绿乔木，叶互生，呈革质，倒披针状矩圆形至倒卵状矩圆形，上面深绿色，有光泽，下面带绿苍白色，具羽状脉。其花蕊雌雄异株，伞形花序腋生，花序有9-16朵花。果实呈椭圆形至卵形，种子为椭圆状卵形。主要生长在山地阔叶林中、石灰岩山地，分布于中国的西北及长江以南各地。因为其叶和果皮含芳香油，可供制肥皂原料。",
+   "其根部、枝干、叶均含有右旋荷苞牡丹碱。枝干、叶含有去甲荷包牡丹碱、右旋木兰箭毒碱等。叶片含有黑壳楠碱（英語：lindoldhamine）。其成分有镇痛镇静作用。",
+   "== 参考资料 ==",
+   "大香叶树 Lindera megaphylla Hemsl., 1891. 台湾物种名录. 台湾: 中央研究院生物多样性研究中心.   [2013-01-24] （中文（台湾））."
+  ],
+  "faq": [
+   {
+    "q": "大香葉樹是什么？",
+    "a": "大香葉樹（学名：Lindera megaphylla），也叫黑壳楠，为樟科釣樟屬下的一个种。（本条依据中文维基百科「大香葉樹」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "大香葉樹有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 特征 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%A6%99%E8%91%89%E6%A8%B9"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-40930d63ab.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-40930d63ab.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%A6%99%E8%91%89%E6%A8%B9"
+ }
+}

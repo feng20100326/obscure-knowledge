@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ec2db161d9",
+  "title": "菟絲",
+  "short_answer": "菟絲（學名：Cuscuta chinensis），为旋花科菟丝子属下的一个種，為少數沒有葉綠體的植物，植株通常呈淡黃色的旋花科寄生植物。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「菟絲」",
+   "chapter": "中草藥",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%8F%9F%E7%B5%B2"
+  },
+  "tags": [
+   "中草藥",
+   "入侵植物种",
+   "寄生植物",
+   "爬藤植物",
+   "菟丝子属",
+   "藥用植物"
+  ],
+  "body": [
+   "菟絲（學名：Cuscuta chinensis），为旋花科菟丝子属下的一个種，為少數沒有葉綠體的植物，植株通常呈淡黃色的旋花科寄生植物。",
+   "== 別名 ==",
+   "台灣稱無根草，一名豆虎；種子稱菟絲子、菟絲草。",
+   "中國東北地區：種子曬乾，稱菟絲子、菟絲、吐絲、絲子。",
+   "== 形態 ==",
+   "莖呈黃色，直徑約一毫米。"
+  ],
+  "faq": [
+   {
+    "q": "菟絲是什么？",
+    "a": "菟絲（學名：Cuscuta chinensis），为旋花科菟丝子属下的一个種，為少數沒有葉綠體的植物，植株通常呈淡黃色的旋花科寄生植物。（本条依据中文维基百科「菟絲」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "菟絲有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 別名 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%8F%9F%E7%B5%B2"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec2db161d9.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ec2db161d9.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%8F%9F%E7%B5%B2"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-309e0782f6",
+  "title": "補角",
+  "short_answer": "互为補角，或簡稱互補角（英語：supplementary angles），是幾何中两个角之间的一种关系。称角A和角B互補，当且仅当这两个角的度数之和等于180度，即为一个平角。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「補角」",
+   "chapter": "初等几何",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%A3%9C%E8%A7%92"
+  },
+  "tags": [
+   "初等几何",
+   "角"
+  ],
+  "body": [
+   "互为補角，或簡稱互補角（英語：supplementary angles），是幾何中两个角之间的一种关系。称角A和角B互補，当且仅当这两个角的度数之和等于180度，即为一个平角。",
+   "公式為：∠A+∠B=180∘。",
+   "若两个角有一条公共边以及共同的顶点，那么这两个角被称作一对邻补角，也可以将其中的一个角称为另一个角的邻补角。邻补角是一种特殊的互补角。邻补角的两条非公共边构成一条直线。",
+   "== 性质 ==",
+   "两条平行的直线被第三条直线所截，其同旁内角互为补角。",
+   "圆内接四边形的两对对角都是互为补角。"
+  ],
+  "faq": [
+   {
+    "q": "補角是什么？",
+    "a": "互为補角，或簡稱互補角（英語：supplementary angles），是幾何中两个角之间的一种关系。称角A和角B互補，当且仅当这两个角的度数之和等于180度，即为一个平角。（本条依据中文维基百科「補角」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "補角有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：公式為：∠A+∠B=180∘。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%A3%9C%E8%A7%92"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-309e0782f6.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-309e0782f6.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%A3%9C%E8%A7%92"
+ }
+}

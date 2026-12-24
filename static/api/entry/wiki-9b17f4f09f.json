@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9b17f4f09f",
+  "title": "面肩肱型肌营养不良",
+  "short_answer": "面肩肱型肌营养不良（facioscapulohumeral muscular dystrophy，FSHD）又称Landouzy‐Dejerine型肌营养不良，是一组相对轻度局限性肌营养不良疾病，其属于导致肌肉退化和渐进性无力的遗传性疾病。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「面肩肱型肌营养不良」",
+   "chapter": "罕見疾病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%9D%A2%E8%82%A9%E8%82%B1%E5%9E%8B%E8%82%8C%E8%90%A5%E5%85%BB%E4%B8%8D%E8%89%AF"
+  },
+  "tags": [
+   "罕見疾病",
+   "肌肉萎缩症"
+  ],
+  "body": [
+   "面肩肱型肌营养不良（facioscapulohumeral muscular dystrophy，FSHD）又称Landouzy‐Dejerine型肌营养不良，是一组相对轻度局限性肌营养不良疾病，其属于导致肌肉退化和渐进性无力的遗传性疾病。",
+   "顾名思义，面肩肱肌营养不良会依次削弱面部肌肉、覆盖在肩胛骨上的肌肉和覆盖在上臂肱骨上的肌肉。在疾病的晚期，几乎所有骨骼肌都可能受到影响。身体两侧受影响的程度往往不一样。FSHD还可能导致听力损失和眼球后部血管异常。一般认为它是第三大骨骼肌遗传病。2008年进行的一项罕见疾病分析表明FSHD是最常见的肌肉萎缩症，发病率7/100,000。",
+   "=== DUX4 ===",
+   "双同源异型框4（DUX4）基因在肌肉细胞异常表达会导致面肩肱型肌营养不良。",
+   "== 影视表现 ==",
+   "在亚马逊视频系列剧的高堡奇人中，副总指挥约翰·史密斯的儿子，托马斯，被诊断患有Landouzy-Dejerine综合征。 在本剧轴心国赢得第二次世界大战的另一个历史中，纳粹的政策是安乐死那些受这种和其他严重条件影响的人，以排除他们“拖累社会”。"
+  ],
+  "faq": [
+   {
+    "q": "面肩肱型肌营养不良是什么？",
+    "a": "面肩肱型肌营养不良（facioscapulohumeral muscular dystrophy，FSHD）又称Landouzy‐Dejerine型肌营养不良，是一组相对轻度局限性肌营养不良疾病，其属于导致肌肉退化和渐进性无力的遗传性疾病。（本条依据中文维基百科「面肩肱型肌营养不良」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "面肩肱型肌营养不良有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：顾名思义，面肩肱肌营养不良会依次削弱面部肌肉、覆盖在肩胛骨上的肌肉和覆盖在上臂肱骨上的肌肉。在疾病的晚期，几乎所有骨骼肌都可能受到影响。身体两侧受影响的程度往往不一样。FSHD还可能导致听力损失和眼球后部血管异常。一般认为它是第三大骨骼肌遗传病。2008年进行的一项罕见疾病分析表明FSHD是最常见的肌肉萎缩症，发病率7/100,000。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%9D%A2%E8%82%A9%E8%82%B1%E5%9E%8B%E8%82%8C%E8%90%A5%E5%85%BB%E4%B8%8D%E8%89%AF"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9b17f4f09f.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9b17f4f09f.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%9D%A2%E8%82%A9%E8%82%B1%E5%9E%8B%E8%82%8C%E8%90%A5%E5%85%BB%E4%B8%8D%E8%89%AF"
+ }
+}

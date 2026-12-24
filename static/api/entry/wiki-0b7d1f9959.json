@@ -1,0 +1,46 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-0b7d1f9959",
+  "title": "西藏红豆杉",
+  "short_answer": "西藏红豆杉 (Taxus wallichiana Zucc.) 为红豆杉科红豆杉属的植物。分布于阿富汗、尼泊尔以及中国大陆的西藏等地，生长于海拔2,500米至3,000米的地区，目前尚未由人工引种栽培。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「西藏红豆杉」",
+   "chapter": "中草藥",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%97%8F%E7%BA%A2%E8%B1%86%E6%9D%89"
+  },
+  "tags": [
+   "IUCN紅色名錄瀕危物種",
+   "中国国家一级保护植物",
+   "中草藥",
+   "云南植物",
+   "巴基斯坦植物",
+   "有毒植物"
+  ],
+  "body": [
+   "西藏红豆杉 (Taxus wallichiana Zucc.) 为红豆杉科红豆杉属的植物。分布于阿富汗、尼泊尔以及中国大陆的西藏等地，生长于海拔2,500米至3,000米的地区，目前尚未由人工引种栽培。",
+   "== 名稱 ==",
+   "別名：喜马拉雅红豆杉（植物分类学报）。",
+   "學名中種小名以丹麥籍外科醫師及植物學家瓦立池命名，以茲紀念其對印度、孟加拉等地植物學的貢獻。",
+   "== 注釋 ==",
+   "== 参考文献 =="
+  ],
+  "faq": [
+   {
+    "q": "西藏红豆杉是什么？",
+    "a": "西藏红豆杉 (Taxus wallichiana Zucc.) 为红豆杉科红豆杉属的植物。分布于阿富汗、尼泊尔以及中国大陆的西藏等地，生长于海拔2,500米至3,000米的地区，目前尚未由人工引种栽培。（本条依据中文维基百科「西藏红豆杉」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "西藏红豆杉有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 名稱 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%97%8F%E7%BA%A2%E8%B1%86%E6%9D%89"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b7d1f9959.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-0b7d1f9959.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E8%97%8F%E7%BA%A2%E8%B1%86%E6%9D%89"
+ }
+}

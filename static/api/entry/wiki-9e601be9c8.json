@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-9e601be9c8",
+  "title": "九眼独活",
+  "short_answer": "九眼独活（学名：Aralia cordata）是五加科楤木属的植物。又名食用土當歸。种名cordata意为心形的。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「九眼独活」",
+   "chapter": "中草藥",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E4%B9%9D%E7%9C%BC%E7%8B%AC%E6%B4%BB"
+  },
+  "tags": [
+   "中草藥",
+   "五加科",
+   "楤木属"
+  ],
+  "body": [
+   "九眼独活（学名：Aralia cordata）是五加科楤木属的植物。又名食用土當歸。种名cordata意为心形的。",
+   "== 别名 ==",
+   "土当归（中国药用植物志、中国高等植物图鉴）、食用楤木（经济植物手册）",
+   "== 形态 ==",
+   "多年生大草本，被毛；根粗大；二至三回羽状复叶，卵形至卵状椭圆形小叶，有锯齿；夏季开白色花，由伞形花序集成大圆锥花序；紫黑色球形果实。",
+   "== 分布地域 =="
+  ],
+  "faq": [
+   {
+    "q": "九眼独活是什么？",
+    "a": "九眼独活（学名：Aralia cordata）是五加科楤木属的植物。又名食用土當歸。种名cordata意为心形的。（本条依据中文维基百科「九眼独活」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "九眼独活有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 别名 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E4%B9%9D%E7%9C%BC%E7%8B%AC%E6%B4%BB"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e601be9c8.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-9e601be9c8.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E7%9C%BC%E7%8B%AC%E6%B4%BB"
+ }
+}

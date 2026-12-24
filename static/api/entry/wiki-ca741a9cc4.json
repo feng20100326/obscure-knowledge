@@ -1,0 +1,44 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-ca741a9cc4",
+  "title": "关节镜",
+  "short_answer": "關節鏡（英Arthroscopy）是观察關節的状態的内視鏡、相当于胃镜的關節版。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「关节镜」",
+   "chapter": "肌肉骨骼系统和结缔组织疾病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%B3%E8%8A%82%E9%95%9C"
+  },
+  "tags": [
+   "內視鏡",
+   "肌肉骨骼系统和结缔组织疾病",
+   "醫療設備",
+   "骨骼"
+  ],
+  "body": [
+   "關節鏡（英Arthroscopy）是观察關節的状態的内視鏡、相当于胃镜的關節版。",
+   "== 历史 ==",
+   "实用的關節鏡于1950年代在東京递信病院由整形外科部長渡边正毅等开发而在全世界范围推广开来。",
+   "== 構造 ==",
+   "直径达到4mm，前端附有很小的透镜，通过它对關節内部进行观察。",
+   "關節鏡连接大屏幕电视，可以一边观察一边进行手术。"
+  ],
+  "faq": [
+   {
+    "q": "关节镜是什么？",
+    "a": "關節鏡（英Arthroscopy）是观察關節的状態的内視鏡、相当于胃镜的關節版。（本条依据中文维基百科「关节镜」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "关节镜有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 历史 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%B3%E8%8A%82%E9%95%9C"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca741a9cc4.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-ca741a9cc4.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%B3%E8%8A%82%E9%95%9C"
+ }
+}

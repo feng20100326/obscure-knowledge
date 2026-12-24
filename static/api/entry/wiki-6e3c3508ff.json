@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-6e3c3508ff",
+  "title": "鎖陽",
+  "short_answer": "锁阳（学名：Cynomorium songaricum），属锁阳科的一种植物，又名不老藥、地毛球、鏽鐵棒、鎖嚴子。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「鎖陽」",
+   "chapter": "中草藥",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%8E%96%E9%99%BD"
+  },
+  "tags": [
+   "中草藥",
+   "寄生植物",
+   "鎖陽属"
+  ],
+  "body": [
+   "锁阳（学名：Cynomorium songaricum），属锁阳科的一种植物，又名不老藥、地毛球、鏽鐵棒、鎖嚴子。",
+   "锁阳是一种寄生植物，寄生於白刺（Nitraria sibirica）的根部。",
+   "== 形态 ==",
+   "暗红色圆柱状的茎，无叶绿素；地下茎粗短，有多数瘤突状吸收根；叶子退化为鳞片状。夏季开暗紫色花，穗状花序顶生，矩圆形棒状，生密集的花和鳞片状苞片。",
+   "== 分布 ==",
+   "分布于地中海地区和亚洲中部，中国甘肃河西走廊、內蒙阿拉善盟、新疆阿勒泰、青海海西等地均产。"
+  ],
+  "faq": [
+   {
+    "q": "鎖陽是什么？",
+    "a": "锁阳（学名：Cynomorium songaricum），属锁阳科的一种植物，又名不老藥、地毛球、鏽鐵棒、鎖嚴子。（本条依据中文维基百科「鎖陽」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "鎖陽有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：锁阳是一种寄生植物，寄生於白刺（Nitraria sibirica）的根部。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%8E%96%E9%99%BD"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e3c3508ff.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-6e3c3508ff.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%8E%96%E9%99%BD"
+ }
+}

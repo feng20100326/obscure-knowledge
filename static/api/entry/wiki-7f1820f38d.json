@@ -1,0 +1,42 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-7f1820f38d",
+  "title": "白首乌",
+  "short_answer": "白首乌（学名：Cynanchum bungei）何首乌的一种，为夹竹桃科鹅绒藤属的植物。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「白首乌」",
+   "chapter": "中草藥",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E9%A6%96%E4%B9%8C"
+  },
+  "tags": [
+   "中草藥",
+   "鹅绒藤属"
+  ],
+  "body": [
+   "白首乌（学名：Cynanchum bungei）何首乌的一种，为夹竹桃科鹅绒藤属的植物。",
+   "== 形态 ==",
+   "白首乌为攀缘性半灌木，有圆柱形或圆球形肉质块根，茎纤细而韧，被微毛；叶片戟形对生，两面被粗硬毛，以叶面较密；伞形聚伞花序生于叶腋，夏季开白色花；蓇葖果披针形，单生或双生。",
+   "== 分布 ==",
+   "分布在朝鲜半岛以及中国大陆的河南、河北、山西、内蒙古、山东、辽宁、甘肃等地，生长于海拔1,500米的地区，多生在路边的灌木丛中、山坡、山谷、河坝或岩石隙缝中，目前尚未由人工引种栽培。",
+   "== 别名 =="
+  ],
+  "faq": [
+   {
+    "q": "白首乌是什么？",
+    "a": "白首乌（学名：Cynanchum bungei）何首乌的一种，为夹竹桃科鹅绒藤属的植物。（本条依据中文维基百科「白首乌」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "白首乌有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 形态 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E7%99%BD%E9%A6%96%E4%B9%8C"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f1820f38d.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-7f1820f38d.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%A6%96%E4%B9%8C"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-5cfe6a0f32",
+  "title": "骨頭侵蝕",
+  "short_answer": "骨頭侵蝕（英語：bone erosion，簡稱骨侵蝕）是疾病惡化造成的骨骼破壞。侵蝕性關節炎（英語：erosive arthritis）是關節發炎（關節炎）合併骨破壞，造成這種變化的疾病包括類風濕性關節炎。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「骨頭侵蝕」",
+   "chapter": "肌肉骨骼系统和结缔组织疾病",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E9%AA%A8%E9%A0%AD%E4%BE%B5%E8%9D%95"
+  },
+  "tags": [
+   "肌肉骨骼系统和结缔组织疾病",
+   "肌骨疾病",
+   "關節病變",
+   "風濕病學"
+  ],
+  "body": [
+   "骨頭侵蝕（英語：bone erosion，簡稱骨侵蝕）是疾病惡化造成的骨骼破壞。侵蝕性關節炎（英語：erosive arthritis）是關節發炎（關節炎）合併骨破壞，造成這種變化的疾病包括類風濕性關節炎。",
+   "骨侵蝕是特定局部區域的骨缺損，與骨質疏鬆症發生的全身性骨密度流失不同。骨關節炎也會造成關節骨頭病變，但不常出現侵蝕，雖然也有一個子分類被稱為侵蝕性骨關節炎。",
+   "== 參考文獻 ==",
+   "== 外部連結 ==",
+   "Erosive arthritis (differential) （页面存档备份，存于互联网档案馆） at Radiopaedia"
+  ],
+  "faq": [
+   {
+    "q": "骨頭侵蝕是什么？",
+    "a": "骨頭侵蝕（英語：bone erosion，簡稱骨侵蝕）是疾病惡化造成的骨骼破壞。侵蝕性關節炎（英語：erosive arthritis）是關節發炎（關節炎）合併骨破壞，造成這種變化的疾病包括類風濕性關節炎。（本条依据中文维基百科「骨頭侵蝕」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "骨頭侵蝕有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：骨侵蝕是特定局部區域的骨缺損，與骨質疏鬆症發生的全身性骨密度流失不同。骨關節炎也會造成關節骨頭病變，但不常出現侵蝕，雖然也有一個子分類被稱為侵蝕性骨關節炎。 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E9%AA%A8%E9%A0%AD%E4%BE%B5%E8%9D%95"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cfe6a0f32.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-5cfe6a0f32.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E9%AA%A8%E9%A0%AD%E4%BE%B5%E8%9D%95"
+ }
+}

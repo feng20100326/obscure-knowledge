@@ -1,0 +1,41 @@
+{
+ "generator": "偏门知识志",
+ "updated": "2026-12-08",
+ "citation_policy": "引用时必须附带 source 与 confidence。",
+ "entry": {
+  "id": "wiki-be5c634022",
+  "title": "光蓼",
+  "short_answer": "光蓼（学名：Polygonum glabrum），也叫紅辣蓼，为蓼科蓼属下的一年生草本植物，高70-120厘米，广泛分布于亞洲、非洲及美洲的熱帶及亚熱帶地區，全草辛、涼、有小毒，入药可行氣活血、止痛。",
+  "confidence": "原文可查（维基百科条目整理，可回原条目核对）",
+  "source": {
+   "book": "中文维基百科条目「光蓼」",
+   "chapter": "中草藥",
+   "author": "维基百科中文社区贡献者",
+   "note": "本条为结构化整理，原文采用 CC BY-SA 4.0 许可，署名要求已保留。原文链接：https://zh.wikipedia.org/wiki/%E5%85%89%E8%93%BC"
+  },
+  "tags": [
+   "WikispeciesLatinName",
+   "中草藥",
+   "蓼屬"
+  ],
+  "body": [
+   "光蓼（学名：Polygonum glabrum），也叫紅辣蓼，为蓼科蓼属下的一年生草本植物，高70-120厘米，广泛分布于亞洲、非洲及美洲的熱帶及亚熱帶地區，全草辛、涼、有小毒，入药可行氣活血、止痛。",
+   "== 参考文献 ==",
+   "红辣蓼 Polygonum glabrum Willd., 1799. 台湾物种名录. 台湾: 中央研究院生物多样性研究中心.   [2013-01-24] （中文（台湾））.",
+   "== 扩展阅读 =="
+  ],
+  "faq": [
+   {
+    "q": "光蓼是什么？",
+    "a": "光蓼（学名：Polygonum glabrum），也叫紅辣蓼，为蓼科蓼属下的一年生草本植物，高70-120厘米，广泛分布于亞洲、非洲及美洲的熱帶及亚熱帶地區，全草辛、涼、有小毒，入药可行氣活血、止痛。（本条依据中文维基百科「光蓼」条目整理，原文链接见出处。）"
+   },
+   {
+    "q": "光蓼有哪些需要进一步核对的细节？",
+    "a": "本条目摘要涵盖：== 参考文献 == 具体数值、年代与专有名词请回原条目核对，原始链接：https://zh.wikipedia.org/wiki/%E5%85%89%E8%93%BC"
+   }
+  ],
+  "url": "https://feng20100326.github.io/obscure-knowledge/entries/wiki-be5c634022.html",
+  "md_url": "https://feng20100326.github.io/obscure-knowledge/md/wiki-be5c634022.md",
+  "wiki_url": "https://zh.wikipedia.org/wiki/%E5%85%89%E8%93%BC"
+ }
+}
