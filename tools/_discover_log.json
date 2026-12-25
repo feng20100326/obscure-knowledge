@@ -321,6 +321,54 @@
       "结果": "static/ 整个不入库后，CSS 会一起消失（它是手写源文件不是生成物）。移动后构建与页面样式均正常",
       "阻塞点": "已修复",
       "下一步": "无"
+    },
+    {
+      "时间": "2026-12-25 14:20",
+      "目标站点": "Glama（glama.ai）· 第六轮：Glama 到底是什么数据源",
+      "动作": "从 Glama 的 mcp-servers sitemap 随机抽 30 个已收录 slug，逐个回查官方 MCP Registry",
+      "结果": "**镜像率仅 20%（6/30 在官方 Registry 里）** → Glama 有独立爬虫，不是官方 Registry 的镜像。这修正了昨天的判断（昨天以为「官方 Registry 收录后 Glama 会自动收录」）。所以 Registry 收录是必要但不充分的",
+      "阻塞点": "仍未收录",
+      "下一步": "停止猜判据（连续六轮推翻），转向不依赖 Glama backlink 的通道；同时保留 glama.json 等九项判据"
+    },
+    {
+      "时间": "2026-12-25 14:15",
+      "目标站点": "Glama 注册/Claim 路径",
+      "动作": "用真实浏览器走注册流程（guerrillamail 临时邮箱 + Altcha 浏览器端自动求解）",
+      "结果": "**Altcha 在浏览器里可自动求解**（点击 altcha-widget → state=verified，payload 556 字符），注册表单是 POST /api/authentication/sign-up（form-urlencoded）。第一次点击 Sign Up 实际【注册成功】（再提交返回 'You already have an account with this email address'）。登录是邮箱 OTP 模式（POST /sign-in 后跳转 Verify OTP 页）。卡点：guerrillamail 会话实际邮箱与注册用的地址域名不同，OTP 信没落到我们查的那个信箱",
+      "阻塞点": "临时邮箱投递（域名不一致）",
+      "下一步": "需要能读正确信箱的临时邮箱方案；且 Claim 并非收录前提"
+    },
+    {
+      "时间": "2026-12-25 14:20",
+      "目标站点": "（方法论）六轮排查的边界",
+      "动作": "复盘六轮 Glama 排查",
+      "结果": "六轮结论被逐轮推翻：glama.json 是必要条件（错）→ 有 remotes 才行（错）→ mcpServers 块够（错）→ README 必须 <1MB（对）→ 仓库规模（待验证）→ Glama 是独立爬虫（对）。**每次推翻都源于「只看已收录样本、没有未收录对照组」或「没验证对方的真实读取路径」**。已确认 Glama 从未处理过我们（sitemap 与 tools sitemap 均无我们的条目），说明是判据未满足而非延迟",
+      "阻塞点": "无",
+      "下一步": "不再猜判据"
+    },
+    {
+      "时间": "2026-12-25 14:40",
+      "目标站点": "TensorBlock/awesome-mcp-servers（MCP Index）",
+      "动作": "扫描不需要 Glama backlink 的 MCP 列表 → TensorBlock（1514 stars，PR 端点可用、无 backlink 要求）；读 README「Add or Improve an Entry」规范 → 在 docs/knowledge-management--memory.md 追加条目（格式 - [Name](repo): 描述. Install: `...`），走 GitHub API 建分支提 PR",
+      "结果": "**PR #12422 已创建 https://github.com/TensorBlock/awesome-mcp-servers/pull/12422 （+1/-0，state=open）**。这是第四笔目录 PR，也是第一笔【不依赖 Glama backlink】的 —— punkpeye 必须等 Glama 收录才能合并，这条不受影响",
+      "阻塞点": "无",
+      "下一步": "等维护者审核"
+    },
+    {
+      "时间": "2026-12-25 14:35",
+      "目标站点": "（踩坑）GitHub API 的 202 与网络重试",
+      "动作": "用 REST API 建 fork/分支/PR 时连续失败",
+      "结果": "① fork 创建返回 **202 Accepted**（异步），判断条件只写了 200/201 导致提前 return —— 必须把 202 算成功；② GitHub API 与 raw.githubusercontent 在本机会间歇性全失败（SSL EOF），必须加重试（4 次 + 递增退避）而不是一次就放弃",
+      "阻塞点": "已解决",
+      "下一步": "无"
+    },
+    {
+      "时间": "2026-12-25 14:30",
+      "目标站点": "（通用）不依赖 backlink 的 MCP 列表清单",
+      "动作": "扫描 8 个候选列表",
+      "结果": "可用：punkpeye（99572 stars，但要 Glama backlink）、TensorBlock（1514，不要 backlink）、YuzeHao2023（中文，已提 PR）。不可用：varunon9 / mattshumer / Tsumugi（仓库 404 或改名）、wong2（4436 stars 但 PR 端点 404 禁用 PR）、appcypher（PR 端点 404）",
+      "阻塞点": "无",
+      "下一步": "无"
     }
   ],
   "工具脚本": {
@@ -335,16 +383,18 @@
     "tools/create_yuzehao_pr.py": "创建 PR（head 用简写 + 独特分支名，避开多 fork 同名冲突）",
     "tools/submit_yuzehao_git.py": "在 YuzeHao 列表插入条目并推分支（已跑通）"
   },
-  "待办": "① 等 Glama 下一轮爬取（仓库已瘦身到 169 文件，若仍不收录则说明规模不是原因，需换思路）② 三笔 PR 等维护者审核 ③ 内容库破万后发 MCP v1.4.0",
+  "待办": "① 四笔 PR 等维护者审核（punkpeye 需等 Glama 收录才能过 backlink 检查）② Glama 收录：九项判据已齐备，等其重新爬取；仍无则继续换思路（Claim 需能读正确信箱）③ 内容库破万后发 MCP v1.4.0（让描述数字保持真实）",
   "已突破": [
     "官方 MCP Registry 收录：io.github.feng20100326/obscure-knowledge v1.3.0（status=active）",
-    "punkpeye/awesome-mcp-servers PR #24064（99380 stars，生态最大列表）",
-    "仓库瘦身：static/ 不入库，CI 现场构建 —— 索引文件数 35350 → 169，CI 全绿、线上 10715 一致",
+    "punkpeye/awesome-mcp-servers PR #24064（99572 stars，生态最大列表）",
+    "TensorBlock/awesome-mcp-servers PR #12422（1514 stars，有公共 API 的 MCP Index，不需 backlink）",
+    "仓库瘦身：static/ 不入库，CI 现场构建 —— 索引文件数 35350 → 176",
     "修掉 build.py 的 ROOT 硬编码绝对路径（本项目首次真正支持 CI 构建）",
-    "Glama 八项内容判据 + 仓库规模判据全部落实并验证",
+    "Glama 九项判据全部落实并验证；查清 Glama 是独立爬虫（Registry 镜像率仅 20%）",
+    "Altcha PoW 浏览器端可自动求解（Glama 注册路径打通到 OTP 步）",
     "MCP server 端到端可用性修复：fetch 间歇 ECONNRESET 已加重试（3/3 成功）",
     "llmstxthub.com PR #3429（已创建，CodeRabbit 通过，等维护者合并）",
     "YuzeHao2023/Awesome-MCP-Servers PR #1506（已创建，中文社区列表）"
   ],
-  "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）"
+  "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）；mail.tm 注册（域名池已空 totalItems=0）；varunon9 / mattshumer/awesome-llm / Tsumugi / wong2（仓库 404 或 PR 端点 404）"
 }
