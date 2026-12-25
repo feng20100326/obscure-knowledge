@@ -85,12 +85,13 @@ def probe_with_retry(name, args, tries=3):
     """带重试的探测：网络瞬时失败（NETWORK）与服务端瞬时错误（API_ERROR）都重试。
     12-17 实测：user favorites / video list 第一次报 EOF、另一次报 API_ERROR，
     第 3 次即 OK —— 都是本机链路或抖音服务端的抖动，不是接口状态变化。
-    不加重试会把抖动误报成「接口状态变化」，白打扰用户。"""
+    12-25 实测：还出现过单次 AUTH（随后立即恢复 OK），属同类抖动，
+    故 AUTH 也加入重试列表，避免把一次抖动误报成「接口状态变化」。"""
     last = 'TIMEOUT'
     for i in range(tries):
         r = classify(run(args))
         last = r
-        if r not in ('NETWORK', 'TIMEOUT', 'ERR:API_ERROR'):
+        if r not in ('NETWORK', 'TIMEOUT', 'ERR:API_ERROR', 'AUTH'):
             return r
         if i < tries - 1:
             time.sleep(4)
