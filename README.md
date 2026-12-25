@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **11234** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **11295** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -60,7 +60,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 651 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 63 个分类。
+完整分类索引（全部 654 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 63 个分类。
 
 ### 中药（163 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -166,7 +166,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [閉鞘薑科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd130e805a.html) — 閉鞘薑科是單子葉植物薑目的一科。閉鞘薑科有4屬，約200種，原產於熱帶地區。多年生草本。
 - [旋花科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ddce7edc2.html) — 旋花科（學名：Convolvulaceae）是真雙子葉植物茄目的一個科。
 
-### 罕用药（121 条）
+### 罕用药（122 条）
 - [亚硝酸钠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ec7ee254d.html) — 亚硝酸钠（NaNO2）常用于鱼类、肉类等食品的染色和防腐。纯净的亚硝酸钠是一种白色至浅黄色晶体。它有非常好的水溶性和吸湿性，水溶液呈弱碱性，pH约为9，易溶于液氨，微溶于乙醇、甲醇
 - [孤儿药](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7de8513e1.html) — 孤兒藥（英語：orphan drug）是一種藥品，用於治療疾病，因為患者為數不多，如果沒有政府出面協助的話，生產這類藥品就不可能獲利。受到治療的病症被稱為孤兒疾病（請參考罕見病中的
 - [二氟甲基鳥氨酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0cd1e52cc1.html) — 二氟甲基鳥氨酸（英語：Eflornithine，也可譯為鹽酸依氟鳥氨酸），是一種用於治療非洲人類錐蟲病（又稱昏睡病，商品名為Ornidyl）、女性面部毛髮過度生長（商品名為Vani
@@ -218,7 +218,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [武特里西蘭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96968ce263.html) — 武特里西蘭（INN：英語：vutrisiran）是一種治療多發性神經病變的藥品，特別是成人遺傳性轉甲狀腺素蛋白類澱粉沉積症（英語：hereditary transthyretin-
 - [盧馬西蘭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-161951b8da.html) — 盧馬西蘭（INN：英語：lumasiran）是一種治療第1型原發性高草酸尿症（英語：primary hyperoxaluria type 1, PH1）的藥品。
 
-### 神秘生物（119 条）
+### 神秘生物（120 条）
 - [食人樹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c7996b318.html) — 食人樹指不同傳說中的大型食肉植物，其體型龐大得能夠殺死甚至吞噬一個人類或其它大型動物。縱使有著各種不能肯定的有關報告記載，目前為止沒有此類植物的具體存在證據。
 - [两趾的汤姆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ddc2129b0b.html) — 两趾的汤姆（英语：Two-Toed Tom）是美国南部一只传说中的鳄鱼，它的存在威胁了亚拉巴马州-佛罗里达州沿线的居民。它的名字来源于一个事实，它的两个脚趾被捕兽夹抓到了。它袭击居
 - [德卢瓦猿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9af36f6d46.html) — 德卢瓦猿（英語：De Loys' Ape，旧译：德洛巨猿）是指地质学家弗朗索瓦·德·卢瓦于1920年在哥伦比亚与委内瑞拉边境塔拉河发现的神秘灵长类动物。目前关于德卢瓦猿普遍认为是蜘
@@ -634,7 +634,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [中鱟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9a210cbf4.html) — 中鱟（學名：Mesolimulus）是一屬已滅絕的鱟，生存於晚侏羅世，為現存鱟的祖先。其化石分布於英格蘭、西班牙、西伯利亞和摩洛哥等地，最著名的樣本被發現於德國巴伐利亞州索倫霍芬石
 - [網孔貝屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d31e7d753.html) — 網孔貝屬（學名：Dictyothyris）是網孔貝科下已滅絕的一個屬，生存於侏羅紀至早白堊紀，牠們生活在海底鬆軟的泥質沉積物中，附著在貝殼碎片上。
 
-### 城市规划（103 条）
+### 城市规划（104 条）
 - [敷地計畫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-081c697b57.html) — 敷地計畫（英語：site planning）是在土地安排結構物，並用來形成其間空間樣式的一種藝術，為結合建築學、工程學、景園建築學與都市計畫學的一門藝術。
 - [代謝運動](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa1ad8d913.html) — 代謝運動（日語：メタボリズム）是1950年代末至1970年代初期興起於日本的戰後建築運動，由一群日本建築師、城市規劃師及設計師共同倡議。該運動以生物學中的「新陳代謝」概念為名，主張
 - [建築修復](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21972c920c.html) — 建築修復是指對不可移動的建築物的修理與維護。它廣義上包括對所有非臨時建築的保養、維修；狹義上指保護、修復重要歷史建築或其他具有代表性的建築，以延長其壽命，延續其實用功能和文化價值，
@@ -1934,7 +1934,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [格拉斯曼流形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2694d7c561.html) — 在数学中，格拉斯曼流形是一个向量空间 V 的给定维数的所有线性子空间。例如，格拉斯曼流形 Gr1(V) 是 V 中过原点直线的空间，从而与射影空间 PV 相同。格拉斯曼流形以赫尔曼
 - [紧化 (物理学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f4c8e10e1.html) — 紧致化（或紧化；compactification），在物理学中指改变时空中某些维度的拓扑结构，使其从展开的无限大尺度，变成有限大的周期性结构。
 
-### 宝石（58 条）
+### 宝石（59 条）
 - [奥长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9c796a923.html) — 奥长石（英語：Oligoclase），又称更长石，旧称钠钙长石，是一种属于斜长石的造岩矿物，其化学成分、晶体和物理特征方面介于钠长石（NaAlSi3O8）和钙长石（CaAl2Si2
 - [倍长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77f3245d26.html) — 倍长石（英語：Bytownite）是斜长石固溶体系列中一种富含钙的长石矿物，其成分介于钙长石和富拉玄武岩之间。通常将其定义为含有70%至90%的钙长石（化学式：(Ca0.7-0.9
 - [珊瑚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8f637e682.html) — 珊瑚，在生物分類學上被泛指为屬於刺絲胞動物門（學名：Cnidaria）珊瑚纲（學名：Anthozoa）的一類海生無脊椎動物，其涵蓋现代的海葵、石珊瑚、红珊瑚以及已灭绝的四射珊瑚、横
@@ -1985,6 +1985,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [伐諾伊焰熔法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a784ba438c.html) — 伐諾伊焰熔法（Verneuil process），又稱為火焰合成法，是由法國化學家奧古斯德·維多·路易·伐諾伊所發明史上第一種取得商業成功的合成寶石製造法。伐諾伊焰熔法最主要是用來
 - [榍石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ff9bd5d50.html) — 榍石（英語：Titanite或Sphene）是一种钙钛硅酸盐矿物，主要成分为CaTiSiO5，一般含痕量的铁杂质或铝杂质，铈和钇之类的稀土金属也时常出现；部分钙元素有时会被置换成钍
 - [仿製金剛石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab8ab8dfd2.html) — 仿製金剛石（Rhinestone；直譯為萊茵石），中文俗稱水鑽，粵語稱為閃石。原本指用萊茵河石英仿製的假鑽石，現指用鉛玻璃、塑膠等製做的仿造鑽石。
+
+### 礦物小作品（59 条）
+- [安山岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4850b85d18.html) — 安山岩（英語：andesite）密度約為2.5 - 2.8g/cm3，是一种中性火山喷出岩，是造山带最普通的火山岩，其中含有斑晶，斑晶是中性斜长石，深色矿物有辉石、角闪石，基质为隐
+- [合紋石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dee6e5f612.html) — 合紋石是在八面體隕鐵的鐵隕石內發現的由鎳紋石和錐紋石混合的細小顆粒狀礦物，它經常出現在較大的錐紋石和鎳紋石構成的魏德曼花紋的空隙中。
+- [脆硫锑铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-142fe8f097.html) — 脆硫锑铅矿（英語：Jamesonite）是一种含铅，铁，锑的硫盐矿物，化学组成为Pb4FeSb6S14。如果有锰部分替换了铁，则称脆硫锰铅矿（benavidesite）。有灰黑色金
+- [红锑镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee1cb8e8cb.html) — 红锑镍是镍锑矿物之一，其化学式为NiSb。红锑镍是一个铜红色且不透明的金属，它以六方 - 双六方双锥体晶系的。它通常以巨型肾形形成，但被观察为片状晶体。它的摩氏硬度为3.5-4，其
+- [硬柱石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34cb2b8862.html) — 硬柱石（英語：lawsonite）是一種礦物，化學式為CaAl2Si2O7(OH)2•H2O.，屬正交晶系。硬度8，比重3.09。
+- [沸石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e8a0f8fa1.html) — 沸石相（英語：zeolite facies）是一種在低度變質作用下的礦物組合。通常被認為是沈積物的成岩過程與葡萄石-绿纤石相之間的過渡相。後者這是中洋脊擴張中心周圍洋殼海底變質的標
+- [硅铈石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7523bb7021.html) — 硅铈石（英語：Cerite）是一种含铈的复杂硅酸盐矿物族，化学式为(Ce,La,Ca)9(Mg,Fe3+)(SiO4)6(SiO3OH)(OH)3.铈和镧的含量随富铈品种（铈硅铈石
+- [硼酸鹽礦物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4520442e3.html) — 硼酸鹽礦物是含有硼酸根陰離子團的礦物。硼酸鹽（BO3）單元可以聚合，類似於矽酸鹽礦物類的SiO4單元。這會產生B2O5、B3O6、B2O4陰離子以及更複雜的結構，包括氫氧根或鹵素陰
+- [白硒铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca81a7306c.html) — 白硒鐵礦（英語：Ferroselite）又稱斜方鐵硒礦為一種硒化物礦物，是等軸晶系Dzharkenite的同質異形體，化學式同為FeSe2。白硒鐵礦於1955年在西伯利亞圖瓦Ust
+- [白鈹石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2cf14ac99.html) — 白鈹石（英語：Leucophanite）是一種鏈矽酸鹽礦物，化學式為(Na,Ca)2BeSi2(O.OH.F)7。 其中可能會有可取代鈣的鈰。
+- [輝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ded91d311.html) — 輝銅礦（Chalcocite）是一種黑色到灰色的礦物，分子式為Cu2S，通常可以在沉積岩中發現。輝銅礦是煉銅主要的礦砂，因為銅佔它的成分比例很高(在輝銅礦礦裡有67%的原子是銅原子
+- [靛铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22f4f5146.html) — 靛銅礦（英語：Covellite）是一種稀有的含銅硫化物礦物，化學式為CuS。這種靛藍色礦物通常是一種含量有限的次生礦物，雖然本身並不是重要的銅礦石，但它為礦物收藏家所知。
+- [黝锡矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13b06bcece.html) — 黝锡矿（又称黄锡矿）是一種含硫、銅、鐵、錫的礦物，分子式為Cu2FeSnS4。它的要用途是用來煉錫和銅。黝錫礦中，錫佔了所有重量的28%，鐵13%，銅30% ，硫30%。它存在于热
+- [砷黃鐵礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-691d33b467.html) — 砷黄铁矿（英語：Arsenopyrite），也称毒砂，是一种复合硫化物矿物，属于毒砂亚族。它的化学式为Fe(AsS)，高温形成的毒砂富含砷，低温形成的富含硫。通常毒砂为锡白色至钢灰
+- [硫铜银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c544c4dc0.html) — 硫铜银矿（英語：Stromeyerite）是一种铜和銀的硫化物矿物，化学式为AgCuS。它是不透明的正交晶系晶体，颜色在蓝灰色至深蓝色之间。
+- [孔賽石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-009140ba00.html) — 孔賽石（英語：Kunzite）屬鋰輝石的變種，由地質學家George Frederick Kunz最先鑑別出，因此以他的姓氏Kunz作為孔賽石的名稱Kunzite。
+- [紫铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-649b2b2d05.html) — 紫铁矾（英語：Quenstedtite）是一种少见的硫酸铁矿物，化学式为Fe2(SO4)3·11H2O。它是白色或紫色的三斜晶系晶体。在富含黄铁矿的矿体氧化带中发现，特别是在干旱气
+- [水锌矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f65ff1196.html) — 水锌矾（英語：Gunningite）是水镁矾族的一种矿物，化学式为(Zn,Mn)SO4·H2O，其名称來自加拿大地质调查局暨不列颠哥伦比亚大学的教授亨利·塞西尔·冈宁（1901—1
+- [铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a09fb35e1a.html) — 铁矾（英語：Siderotil）是一种水合硫酸亚铁矿物，化学式为FeSO4·5H2O，由水绿矾风化失水形成。铜通常代替结构中的铁。它通常以纤维状或粉状结壳的形式出现，但也可能以针状
+- [草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9fd4a2c0d.html) — 草酸鈣石（英語：Weddellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·2H2O。因在南極洲附近的威德爾海底部沉積物中發現的毫米大小的晶體而得名。有時，草酸鈣石會部分脫
+- [水草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4b92bf88.html) — 水草酸鈣石（英語：Whewellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·H2O。由於其有機成分，它被認為具有間接的生物來源，這一假設在煤和沈積岩結核中的存在而得到支持
+- [黝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5924a024b4.html) — 黝銅礦是一種銅、銻的硫盐礦物，分子式為(Cu,Fe)12Sb4S13，通常與銅、銀、鉛和鋅的礦物共生，雖然黝銅礦的主要成分是銅，但有的時候會被銀、鋅、汞、鐵等物質置換，例如如銀黝銅
+- [珍珠石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a25b8f818b.html) — 珍珠石（英語：Nacrite）是一種頁矽酸鹽礦物，屬於黏土礦物的一種，其化學是為Al2(Si2O5)(OH)4，與高嶺石、禾樂石、狄克石為同質異形體。屬於單斜晶系，需要透過X射线衍
+- [马氏体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ab4abaa8e.html) — 麻田散鐵 (英語：Martensite)，若母相元素為鐵，則可稱為麻田散鐵。其為纯金属或合金从某一固相转变成另一固相时的产物；在转变过程中，原子不扩散，化学成分不改变，但晶格发生变
+- [橄榄铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07a923d7fc.html) — 橄榄铜矿（英語：Olivenite）是一種砷酸銅礦物，化學式為Cu2(AsO4)(OH)，結晶型態屬於單斜晶系（假斜方晶系），為熱液銅礦床氧化帶中很常見的次生砷酸銅礦物。
+- [淡红银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be8578c830.html) — 淡红银矿（英語：Proustite）是一种含银、砷的硫盐矿物，组成为Ag3AsS3，是一种重要的银矿石。与浓红银矿类质同晶但罕见共生。
+- [砷铁镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6a19c835d.html) — 砷铁镍（英語：Oregonite），分子式为Ni2FeAs2，此名称是由美国俄勒冈州的Josephine Creek对包含镍+铁+砷化物矿物的矿物的第一次描述。
+- [藩市杂岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ecb050b7a1.html) — 藩市杂岩（英語：Franciscan complex）
+- [蓝闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c96dfce96.html) — 蓝闪石（英語：Glaucophane）是一種雙鏈矽酸鹽礦物，属于角闪石族的单斜角闪石亚族，化學式為 □Na2(Mg3Al2)Si8O22(OH)2，屬單斜晶系。硬度6~6.5，比重
+- [硫砷铊铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-182999b909.html) — 硫砷铊铅矿（英語：Hutchinsonite），也稱紅鉈鉛礦，是一種含砷、铊和鉛的硫代酸鹽礦物，化学式為(Tl,Pb)2As5S9。硫砷铊铅矿是一種稀有的熱液礦物。
+- [鎳華](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fa75e7025.html) — 鎳華（英語：Annabergite）是一種含鎳砷酸鹽礦物，化學式為Ni3(AsO4)2·8H2O，與藍鐵礦和鈷華同構。晶體通常很微小且呈現毛細管狀，不過非常罕見，多數以軟土塊和結殼
+- [鉻鉀礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d63f209b92.html) — 鉻鉀礦（英語：Lópezite）是重鉻酸鉀的礦物形式，化學式為K2Cr2O7。它以三斜晶系結晶。
+- [异剥辉石橄榄岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7c68b665f.html) — 异剥辉石橄榄岩（英語：Wehrlite） 是一種超基性岩石，是橄欖石和單斜輝石的混合物。 它是橄欖岩的一種， 含
+- [塊矽鎂石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e712940e6.html) — 塊矽鎂石（英語：Norbergite）是一種岛硅酸盐礦物，分子式為 Mg3(SiO4)(F,OH)2。 它是矽鎂石組的成員。
+- [鎂菱鐵閃石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d22d5e4d72.html) — 鎂菱鐵閃石（英語：Magnesiocummingtonite）是角閃石礦物系列的菱鐵閃石-鐵閃石固溶系列的富含鎂的終礦物，具成分為：(Mg)7Si8O22(OH)2。
+- [铁云母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e2c8029e8.html) — 鐵雲母（英語：Annite）又稱羥鐵雲母為頁矽酸鹽礦物雲母族中的一種礦物，化學式為KFe2+3(AlSi3O10)(OH)2。作為黑雲母固溶體系列鐵的端元礦物，相對於富含鎂的金雲母
+- [鎂膨潤石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0986814ee.html) — 鎂膨潤石（英語：Saponite）又稱皂石，是一種頁矽酸鹽礦物，也是黏土礦物的一種。該礦物於1840年首次被瑞典化學家Lars Fredrik Svanberg描述。由於表面油脂光
+- [硫钌矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf4915d1b3.html) — 硫钌矿（英語：Laurite）是一种黑色不透明矿物，为金属钌的硫化物矿物，化学式为RuS2，晶体属立方晶系黄铁矿族结构。在世界各地均有分布，但十分稀少。
+- [車輪礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a9af62778.html) — 車輪礦（英語：Bournonite）是一种硫代酸盐矿物，是铅和铜的三硫代锑酸盐，化学式为PbCuSbS3。
+- [碲银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adfdf89de7.html) — 碲银矿（Hessite）是一种柔软的灰色矿物，化学组成是碲化银（Ag2Te），结构上属单斜晶系。其学名以化学家杰迈因·亨利·盖斯(1802–1850)命名，因他本人研究过这种矿物。
+- [銀星石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-567b9e5b08.html) — 銀星石（英語：Wavellite），是一種磷酸鹽礦物，是由磷灰石所變化而成的二次礦石。切面有放射形和球形等多種形態，橫切面會顯示放射性的光亮色彩。
+- [葡萄石-绿纤石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff94f58d95.html) — 葡萄石-绿纤石相（英語：prehnite-pumpellyite facies）是海洋地殼在中洋脊擴張中心周圍的變質岩相。它是介於沸石相和綠片岩相之間的過渡變質產物，溫度範圍為 2
+- [砷鈷鎂鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-694f5ec28f.html) — 砷鈷鎂鈣石（英語：Wendwilsonite）又稱水砷鎂鈣石，為一種砷酸鹽礦物，其化學式為Ca2Mg(AsO4)2 · 2H2O，與砷鎂鈣石為同質異形體，其中鎂的部分常常被鈷取代，
+- [鈉紅沸石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f9b185ae7.html) — 鈉紅沸石（英語：Barrerite）是一種網矽酸鹽礦物沸石族的一種礦物，也是稀有的沸石之一。其化學是為Na2(Si7Al2)O18 · 6H2O，通常不會很純，其中部分的鈉容易被鉀
+- [块砷镍矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4c94bd316.html) — 块砷镍矿（英语：Aerugite）是一种罕见的复杂砷酸镍矿物，分子式为Ni9(AsO4)2AsO6。它形成绿色至深蓝绿色的三方晶体。莫氏硬度为4，比重为5.85至5.95。
+- [矽線石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90ac0f1810.html) — 矽线石（英語：Sillimanite）是一種鋁矽酸鹽，化學式是Al2SiO5。矽線石的命名是為了紀念美國化學家班傑明·西利曼（Benjamin Silliman, 1779-186
+- [矽鎂石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6573fcc121.html) — 矽鎂石（Humite），是棕橙色的半透明玻璃光澤寶石，它在義大利西南部的維蘇威火山群裏被發現。這個含有鐵、鎂和氟與氫的寶石化學公式為(Mg,Fe)7(SiO4)3(F,OH)2
+- [虎眼石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-362d58a6c7.html) — 虎眼石（Tigerite或Tiger's eye），或稱虎睛石，是一種具有貓眼效果的寶石，多呈黃棕色，寶石內帶有仿絲質的光紋。虎眼石是石英的其中一個品種，這種寶石可以利用青石棉纖維
+- [蓝纹蕾丝玛瑙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef1ab29a88.html) — 蓝纹玛瑙是一种玛瑙品种，其特征是浅蓝色和白色相间的蕾丝状条纹。直到2017年，其主要产地是纳米比亚一座现已关闭的矿山，尽管在其他地方也发现了类似的材料。蓝纹玛瑙属于脉状玛瑙；在纳米
+- [透闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4550410e9f.html) — 透闪石（英語：Tremolite）为一種鏈硅酸盐礦物，屬於角闪石族，通常由富含白云石和石英的沉積物經過變質作用後形成。晶体常以辐射状或柱状排列。透閃石与阳起石（actinolite
 
 ### 飲料小作品（58 条）
 - [印度滴漏咖啡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0fa58c887.html) — 印度滴漏咖啡（Indian filter coffee）是印度一種甜牛奶咖啡，在南印度特別風行，例如坦米爾納德邦、卡納塔克邦、安得拉邦。
@@ -2246,59 +2298,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [彈匏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-050b76a1cd.html) — 彈匏（越南語：Đàn bầu），又稱獨弦琴（越南語：độc huyền cầm）；是越南的一種傳統樂器，使用棍子或彈撥弦產生的聲音。根據共鳴箱的結構，葫蘆分為竹身和木箱兩種。彈匏在
 - [磬 (法器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bbe741648.html) — 磬（拼音：qìng，注音：ㄑㄧㄥˋ，粵拼：hing3，古同「罄」），佛教寺院中所使用的一种乐器和法器，也叫做法磬、僧磬。
 
-### 建築構件（55 条）
-- [走火通道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-beb145c284.html) — 走火通道發生火災時的緊急逃生通道。通道內不應有任何物件阻塞，牆及天花、地板、樓級以防火物料建築，緊急出口的設置是經常掩蔽的防煙門。
-- [楼梯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95a6af547b.html) — 樓梯是用於連接較大垂直距離的建築設計，原理是將此垂直距離切分為小段的垂直距離，稱為一級或一階樓梯，或稱為踏步。樓梯可能是直線的、螺旋形的，或可以由兩個以上的樓梯以某個角度連接而成。
-- [叫拜樓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14b5669243.html) — 宣礼塔（波斯語：مناره menare、阿塞拜疆語：minarə、土耳其語：minare；源自阿拉伯語：منارة manāra，燈塔的意思），又稱光塔或是喚拜塔，是清真寺常有的
-- [結構構件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ab7673bd6.html) — 結構構件（structural components）或结构元件、结构要素（structural elements），是建築結構系統的主要元素之一，也是建築物型態最主要的視覺元件。
-- [米哈拉布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af57f86c8d.html) — 米哈拉布（阿拉伯文：محراب，复数：محاريب）是阿拉伯语音译，意为“凹壁”、“窑殿”，西方译为“壁龛”，是伊斯兰教清真寺礼拜殿的设施之一，设于礼拜殿后墙正中处的小拱门，朝向伊
-- [屋簷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6ed429bce.html) — 屋簷，是屋頂邊凸出引雨水滴落地面的上蓋，也能起到调节日光射入的作用。英语中的屋檐一词“eaves”源自古英语的“efes”一词，意指边缘。
-- [三角楣饰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51b1347f82.html) — 三角楣，又称山花、山頭，是希腊罗马时代和文艺复兴时期常用的建筑横梁上一种三角形的装饰形式，由柱子或壁柱支撑。它起源于迈锡尼时代的狮门形式，希腊时代在神庙上的这一三角形空间中刻上浮雕
-- [飞扶壁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e522a6609.html) — 飞扶壁（英語：Flying buttresses）是一种起支撑作用的建筑结构部件，凌空跨越下层附属空间（如走道、小祈祷室等）连接到顶部高墙上肋架券的起脚部位，用于平衡肋架拱顶对墙面
-- [烟囱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-631464eb26.html) — 煙囱，又叫「煙囪」、「煙通」、「煙筒」，指經爐排放烟雾、熱氣至大氣的結構，外形多屬垂直或近垂直。
-- [外遮陽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49675436c5.html) — 外遮陽，是在戶外設置百葉窗、捲簾等遮陽設備。
-- [簷口](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98e1e2d7ff.html) — 簷口（Cornice）是指建筑物外墻的上部與建築物屋顶的相接之處。簷口凸出於建築物外墻牆面或柱列之外，具有保護牆面，使雨水不直接打在牆面上的作用，同時助於宣洩屋面的雨水。簷口被視為
-- [棚樓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a1d2704bc.html) — 棚樓或樓棚、敵棚是在城牆或敵臺、馬面上所搭建用來保護守城士兵的建築。搭建在馬面（城牆突出的部分）上的棚樓叫敵樓，在甕城上的叫戰棚，在城牆邊角上的叫團樓。以木柱、立牌、石灰泥、濡氈等
-- [守门天](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c0234311a.html) — 守门天（梵文：dvārapāla）是印度教与佛教中的门神，通常以手持金刚杵，面目狰狞的巨型阿修罗形象出现。作为宗教元素，在许多地区（诸如爪哇）的建筑中都有它的雕像存在。
-- [过梁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e226116e70.html) — 过梁或楣板是跨越两个垂直支撑件之间的空间或开口的结构水平块。 它可以用来装饰建筑元素，或结合装饰结构项目。它经常用在门户、门、窗和壁炉等地方。现代门楣使用预应力混凝土，也被称为梁和
-- [聖壇屏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5da3853beb.html) — 聖壇屏（英語：rood screen，或称choir screen、chancel screen或jube）也称十字架屏、十字架屏飾，是中世纪晚期教堂建筑的一个共有特征。它通常是圣
-- [鐘乳石簷口](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e99e7355ff.html) — 鐘乳石簷口（波斯語：مقرنس，羅馬化：moqarnas, 阿拉伯語：مقرنص，羅馬化：muqarnaṣ）或称穆喀纳斯、穆卡纳斯、钟乳拱、钟乳形饰、蜂巢钟乳、蜂窝状突角拱等，是伊
-- [車寄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-317f7e80c2.html) — 車寄（源自日語：車寄せ／くるまよせ，羅馬化：kurumayose），或稱馬車門廊（porte-cochère，法語：[pɔʁt.kɔ.ʃɛʁ]，最早出現於17世紀晚期，複數形式寫作
-- [中梃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0bbde10820.html) — 中梃是在窗或幕墙的单元之间形成分隔或装饰的一种垂直结构构件。其主要目的是为相邻的窗户玻璃提供刚性支撑。它的次要目的是为窗户开口上方的拱门或过梁提供结构支撑。
-- [地腳線](https://feng20100326.github.io/obscure-knowledge/entries/wiki-196820e6dd.html) — 踢脚线，亦称踢脚（skirt）、地腳線、踢腳板等，是一种加装在室内墙脚处的装饰层，通常高6至20厘米，可能采用木条、瓷砖、金属或水泥条等制成。其功能包括遮挡墙面与地面之间的界线，遮
-- [透視錯覺天頂畫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c559cf132.html) — 天頂畫，又稱作頂棚畫、天井畫、天花板畫、穹頂畫，是一種繪於天花板的繪畫形式，文藝復興、巴洛克和洛可可藝術傳統盛行使用錯視畫法（Trompe-l'œil）、透視法（perspecti
-- [捕风塔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-00f8708862.html) — 捕风塔（阿拉伯語：ملقف；波斯語：بادگیر），也叫风塔，是一种广泛见于北非、西亚和印度的传统建筑元素，用于给建筑通风、制冷。不同地区形制差异很大，这主要取决于当地的盛行风风向
-- [外廊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adfd961af2.html) — 外廊（英語：veranda、verandah）是一种有顶的开放式走廊或门廊，附于建筑物的外部。外廊通常局部以扶手封闭，常延伸至建筑物的正面和侧面。
-- [太陽能煙囪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-232e61c3c4.html) — 太陽能煙囪（通常稱為熱能煙囪）是一種利用被动式太阳能加熱的空氣對流來改善建筑物自然通風的方式。太陽能煙囪的簡單描述是一個垂直豎井，利用太陽能來加強建築物的自然通風。
-- [足台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54d69afd92.html) — 足台（拉丁語：podium）是一种用于将物体提升至高于周围环境一小段距离的平台。在建筑学中，一个建筑物可以被置于大型足台之上。足台也可以用于站人，例如，管弦乐队的指挥和许多公众演讲
-- [格狀天花板](https://feng20100326.github.io/obscure-knowledge/entries/wiki-316c0881c3.html) — 格狀天花板（英語：coffer或coffering）於建築學上是指天花板、拱腹、或拱頂中，成系列正方形、長方形、或八邊形的沉陷式面板。  這些沉陷式面板通常用以裝飾天花板或拱頂，也
-- [雨水管](https://feng20100326.github.io/obscure-knowledge/entries/wiki-845bdc1fef.html) — 雨水管是建筑排水系统的组成部分。其核心作用是引导屋顶雨水，具体功能包括：防止雨水侵蚀墙体、避免雨水淋湿楼下行人或渗入建筑内部，并将水引导至合适排放点，以保护建筑地基不受破坏。对于平
-- [日晷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22375965c6.html) — 日晷（guǐ）是一種視太陽位置來得知每天時間的裝置。狹義而言，它包含一個平面（盤面）和將影子投影在平面上以指示時間的日規（gnomon）組成。當太陽移動著劃過天際，陰影邊緣會與不同
-- [立面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-629cfd664a.html) — 立面（源自法語：façade，经義大利語：facciata，最初源自拉丁語：facies，意为“面容/脸庞”）是指建筑物可见外围护结构中经过设计、通常具有代表性的一部分。
-- [天花板](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e9f7c4aee.html) — 天花板（Ceiling），是建築物室內頂部表面的地方。在室內設計中，天花板可以繪畫、油漆美化室內環境，及安裝吊燈、光管、吊扇、開天窗、裝空調，改變室內照明及空氣流通的效用。有些建物
-- [奠基石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ac116324c.html) — 奠基石是一種在建築物奠基時安放在外牆上的石塊，上面刻有紀念奠基的銘文。有些奠基石並不是實心，而是內藏一個空間放置時間囊，待建築物拆卸時，時間囊才得以重見天日。
-- [领奖台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a18a4092b.html) — 领奖台是在体育赛事中用来表彰前三名运动员的一种阶梯状平台，以奥林匹克运动会为例，金牌获得者站在中央的最高阶上，银牌获得者站在其右比较低的一阶上，铜牌获得者站在其左更低的一阶上。在体
-- [郵管](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa81fa73d2.html) — 郵管（英語：Mail chute）是一種以管槽方式，接通大廈各樓層並設置投信口，信件因著地心吸力往下運送到最低層由郵政局設立的中央存放處（通常在地面）收集，供郵差收集信件。 這是為
-- [退台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b6bb6a63dc.html) — 退台是建筑外墙上的阶梯状后退。退台最初是出于结构上的原因而出现的，但现在常出于土地利用法规的强制要求或审美原因而使用。在人口密集的地区，退台还有助于使更多的日光和新鲜空气进入街道。
-- [龕楣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0d1a71f54.html) — 龛楣（英语：Tympanum）是一种建筑元素，位于门楣或窗楣的上方，起到装饰和协调建筑物立面比例的作用。与三角楣（Pediment）相比龛楣的尺寸较小，而且比例和形状使用更加灵活。
-- [侧翼 (建筑)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19f1da3538.html) — 侧翼，又称翼楼，是主楼的附属部分。各个侧翼可以直接与主楼相邻，也可以单独建造，然后通过列柱或凉棚等连接结构与主楼相连。新建筑可以始建时就包含侧翼，也可以在之后的扩建或改建中加入侧翼
-- [高台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7d2c1eac2.html) — 高台（Tribune）是一个含义模糊的建筑术语，经常被误用，含义不明。该词如今通常被用于指代主席台或类似舞台的平台，或者更模糊地指代任何可以显目地发表演讲的凸起平台。
-- [圣龛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d54b12c0b.html) — 在古罗马宗教中，圣龛（拉丁語：aedicula）是指一种小型的灵所；在古典建筑中，指用三角楣饰或柱顶饰覆盖并由一对柱子支撑的壁龛，通常用于为雕像立框，在早期基督教中有时也用于放置骨
-- [桩基础](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1c19d5992.html) — 桩基础简称桩基（英語：Pile foundation），是一种基础类型，主要用于地质条件较差或者建筑要求较高的情况。
-- [天盖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc6df91280.html) — 天盖（英語：baldachin、baldaquin，来自義大利語：baldacchino），又称华盖、頂篷、蓬罩，是通常放置在祭坛或王座上的国家顶篷。它最初是布制顶篷，但在其他情况
-- [门环](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c2f92caf3.html) — 门环，俗称响器，是安装在房屋大门上的拉手，并供叩门之用，中国门环也常被称为铺首或门钹，但严格说来铺首和门钹只是门环不同形式的底座。
-- [露臺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37a35762e6.html) — 露台，又稱陽台、陰台，是一種從大廈牆壁「外壁」突出，由圓柱或托架支撐平台，其邊沿則建欄杆，以防止物件和人落出平台範圍，是為建築物的延伸。儘管露台和陽台泛指同一種建築物，但其實兩者有
-- [悬臂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0734fa83c4.html) — 悬臂（英語：Cantilever）是只有一端锚固的樑，将荷载以弯矩和剪力的形式传递到支座。其施工時允许悬垂结构不需要外部支撑，结构也可以用桁架和预制板来建造。
-- [玄關](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f78f37b1a.html) — 玄關，又稱門廳，是指建築物入門處到正廳之間一段轉折空間，東亞傳統建築中具有「藏」的概念，玄關是屋外、屋內的緩衝，使屋外、屋內有一定隔開。
-- [屋頂花園](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c89d02b405.html) — 屋頂花園是指在屋頂種植植物，成為庭園，天台花園、空中花園都是屋頂花園的類型。屋頂花園不僅在視覺上帶來綠美化的環境，也有減緩城市熱島效應、調節微氣候、增加保水性能、建築節能、綠化屋頂
-- [桁架 (工程)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fdb1001f8.html) — 桁架（英語：Truss），為建築工程名詞，是指「只由二力元件組成，組裝後如同單一物體」的結構。二力元件（two-force member）是指只在二個端點上有受力的結構元件。在此嚴
-- [跨度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dfc584388.html) — 跨度（Span）也稱為跨距，是結構構件（例如樑或是橋樑）中兩個相鄰支撐點（例如橋墩）之間的距離。
-- [柱座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-772331fda6.html) — 柱座（英語：stylobate，希臘語：στυλοβάτης)，不同于柱础，是一个专用于描述古希腊/罗马柱式中，位于台阶式基础顶部，柱子底部平台的名词(柱座底与神殿内地面呈同一平面
-- [夹层](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3fd5d98350.html) — 夹层（mezzanine）指一座建筑中两层主楼面之间的部分楼层，常见于大型厂房、大型公用建筑和高层建筑中。如果一栋建筑从外部看是N层，从内部看局部是N+M层，那么M层这部分就是夹层
-- [拱顶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6385a645e0.html) — 拱顶石又稱拱心石（英語：Keystone），是指砖石拱顶最高點的楔形或者圆形石头。拱心石是施工过程中最后一块安放的石頭，能将所有的磚石固定在位置上，並使拱形結構或拱頂能夠承重。此外
-- [骨架 (外壳)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ead9787d8b.html) — 骨架(skeleton)在物體內部起支撐作用的架子。用於大型物體，如船、飛機等，為支承外殼板并保證強度和剛性，用鋼或別種材料構成的格子形框架。
-
-### 軍刀（54 条）
+### 軍刀（55 条）
 - [朴刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e36197a24b.html) — 朴（pō）刀也写成博刀、泼刀、或钹刀，是中国古代的一种冷兵器。
 - [刀 (中國)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2445d140c.html) — 在中國，刀泛指所有刃体细长、單邊开锋的格斗冷兵器，以青铜或鋼鐵等金屬材料製成，用單手或雙手舞動，以砍劈方式對敵人造成傷害，在中國武術中有"百兵之膽"的美譽。而與刀形似但雙邊開刃的兵
 - [戰鐮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc7e19d71e.html) — 戰鐮（War scythe）是一種長柄武器，由大鐮（Scythe）演變而來。大鐮的鐮身與鐮柄垂直，而戰鐮則是與鐮柄平行，鐮身如同柄的延伸，類似逆刃的長柄刀，戰鐮的樣式比大鐮更適合用
@@ -2350,57 +2350,57 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [KM2000](https://feng20100326.github.io/obscure-knowledge/entries/wiki-483014ee56.html) — KM2000（德語：Kampfmesser 2000，直译：「戰鬥刀 2000」）為德國Eickhorn-Solingen GmbH製造的戰鬥刀。
 - [6KH9刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3309e856af.html) — 6KH9刺刀（俄語：6Х9）是俄罗斯KAMPO公司所生產的制式多用途刺刀。
 
-### 礦物小作品（53 条）
-- [安山岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4850b85d18.html) — 安山岩（英語：andesite）密度約為2.5 - 2.8g/cm3，是一种中性火山喷出岩，是造山带最普通的火山岩，其中含有斑晶，斑晶是中性斜长石，深色矿物有辉石、角闪石，基质为隐
-- [合紋石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dee6e5f612.html) — 合紋石是在八面體隕鐵的鐵隕石內發現的由鎳紋石和錐紋石混合的細小顆粒狀礦物，它經常出現在較大的錐紋石和鎳紋石構成的魏德曼花紋的空隙中。
-- [脆硫锑铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-142fe8f097.html) — 脆硫锑铅矿（英語：Jamesonite）是一种含铅，铁，锑的硫盐矿物，化学组成为Pb4FeSb6S14。如果有锰部分替换了铁，则称脆硫锰铅矿（benavidesite）。有灰黑色金
-- [红锑镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee1cb8e8cb.html) — 红锑镍是镍锑矿物之一，其化学式为NiSb。红锑镍是一个铜红色且不透明的金属，它以六方 - 双六方双锥体晶系的。它通常以巨型肾形形成，但被观察为片状晶体。它的摩氏硬度为3.5-4，其
-- [硬柱石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34cb2b8862.html) — 硬柱石（英語：lawsonite）是一種礦物，化學式為CaAl2Si2O7(OH)2•H2O.，屬正交晶系。硬度8，比重3.09。
-- [沸石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e8a0f8fa1.html) — 沸石相（英語：zeolite facies）是一種在低度變質作用下的礦物組合。通常被認為是沈積物的成岩過程與葡萄石-绿纤石相之間的過渡相。後者這是中洋脊擴張中心周圍洋殼海底變質的標
-- [硅铈石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7523bb7021.html) — 硅铈石（英語：Cerite）是一种含铈的复杂硅酸盐矿物族，化学式为(Ce,La,Ca)9(Mg,Fe3+)(SiO4)6(SiO3OH)(OH)3.铈和镧的含量随富铈品种（铈硅铈石
-- [硼酸鹽礦物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4520442e3.html) — 硼酸鹽礦物是含有硼酸根陰離子團的礦物。硼酸鹽（BO3）單元可以聚合，類似於矽酸鹽礦物類的SiO4單元。這會產生B2O5、B3O6、B2O4陰離子以及更複雜的結構，包括氫氧根或鹵素陰
-- [白硒铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca81a7306c.html) — 白硒鐵礦（英語：Ferroselite）又稱斜方鐵硒礦為一種硒化物礦物，是等軸晶系Dzharkenite的同質異形體，化學式同為FeSe2。白硒鐵礦於1955年在西伯利亞圖瓦Ust
-- [白鈹石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2cf14ac99.html) — 白鈹石（英語：Leucophanite）是一種鏈矽酸鹽礦物，化學式為(Na,Ca)2BeSi2(O.OH.F)7。 其中可能會有可取代鈣的鈰。
-- [輝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ded91d311.html) — 輝銅礦（Chalcocite）是一種黑色到灰色的礦物，分子式為Cu2S，通常可以在沉積岩中發現。輝銅礦是煉銅主要的礦砂，因為銅佔它的成分比例很高(在輝銅礦礦裡有67%的原子是銅原子
-- [靛铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22f4f5146.html) — 靛銅礦（英語：Covellite）是一種稀有的含銅硫化物礦物，化學式為CuS。這種靛藍色礦物通常是一種含量有限的次生礦物，雖然本身並不是重要的銅礦石，但它為礦物收藏家所知。
-- [黝锡矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13b06bcece.html) — 黝锡矿（又称黄锡矿）是一種含硫、銅、鐵、錫的礦物，分子式為Cu2FeSnS4。它的要用途是用來煉錫和銅。黝錫礦中，錫佔了所有重量的28%，鐵13%，銅30% ，硫30%。它存在于热
-- [砷黃鐵礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-691d33b467.html) — 砷黄铁矿（英語：Arsenopyrite），也称毒砂，是一种复合硫化物矿物，属于毒砂亚族。它的化学式为Fe(AsS)，高温形成的毒砂富含砷，低温形成的富含硫。通常毒砂为锡白色至钢灰
-- [硫铜银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c544c4dc0.html) — 硫铜银矿（英語：Stromeyerite）是一种铜和銀的硫化物矿物，化学式为AgCuS。它是不透明的正交晶系晶体，颜色在蓝灰色至深蓝色之间。
-- [孔賽石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-009140ba00.html) — 孔賽石（英語：Kunzite）屬鋰輝石的變種，由地質學家George Frederick Kunz最先鑑別出，因此以他的姓氏Kunz作為孔賽石的名稱Kunzite。
-- [紫铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-649b2b2d05.html) — 紫铁矾（英語：Quenstedtite）是一种少见的硫酸铁矿物，化学式为Fe2(SO4)3·11H2O。它是白色或紫色的三斜晶系晶体。在富含黄铁矿的矿体氧化带中发现，特别是在干旱气
-- [水锌矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f65ff1196.html) — 水锌矾（英語：Gunningite）是水镁矾族的一种矿物，化学式为(Zn,Mn)SO4·H2O，其名称來自加拿大地质调查局暨不列颠哥伦比亚大学的教授亨利·塞西尔·冈宁（1901—1
-- [铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a09fb35e1a.html) — 铁矾（英語：Siderotil）是一种水合硫酸亚铁矿物，化学式为FeSO4·5H2O，由水绿矾风化失水形成。铜通常代替结构中的铁。它通常以纤维状或粉状结壳的形式出现，但也可能以针状
-- [草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9fd4a2c0d.html) — 草酸鈣石（英語：Weddellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·2H2O。因在南極洲附近的威德爾海底部沉積物中發現的毫米大小的晶體而得名。有時，草酸鈣石會部分脫
-- [水草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4b92bf88.html) — 水草酸鈣石（英語：Whewellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·H2O。由於其有機成分，它被認為具有間接的生物來源，這一假設在煤和沈積岩結核中的存在而得到支持
-- [黝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5924a024b4.html) — 黝銅礦是一種銅、銻的硫盐礦物，分子式為(Cu,Fe)12Sb4S13，通常與銅、銀、鉛和鋅的礦物共生，雖然黝銅礦的主要成分是銅，但有的時候會被銀、鋅、汞、鐵等物質置換，例如如銀黝銅
-- [珍珠石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a25b8f818b.html) — 珍珠石（英語：Nacrite）是一種頁矽酸鹽礦物，屬於黏土礦物的一種，其化學是為Al2(Si2O5)(OH)4，與高嶺石、禾樂石、狄克石為同質異形體。屬於單斜晶系，需要透過X射线衍
-- [马氏体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ab4abaa8e.html) — 麻田散鐵 (英語：Martensite)，若母相元素為鐵，則可稱為麻田散鐵。其為纯金属或合金从某一固相转变成另一固相时的产物；在转变过程中，原子不扩散，化学成分不改变，但晶格发生变
-- [橄榄铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07a923d7fc.html) — 橄榄铜矿（英語：Olivenite）是一種砷酸銅礦物，化學式為Cu2(AsO4)(OH)，結晶型態屬於單斜晶系（假斜方晶系），為熱液銅礦床氧化帶中很常見的次生砷酸銅礦物。
-- [淡红银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be8578c830.html) — 淡红银矿（英語：Proustite）是一种含银、砷的硫盐矿物，组成为Ag3AsS3，是一种重要的银矿石。与浓红银矿类质同晶但罕见共生。
-- [砷铁镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6a19c835d.html) — 砷铁镍（英語：Oregonite），分子式为Ni2FeAs2，此名称是由美国俄勒冈州的Josephine Creek对包含镍+铁+砷化物矿物的矿物的第一次描述。
-- [藩市杂岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ecb050b7a1.html) — 藩市杂岩（英語：Franciscan complex）
-- [蓝闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c96dfce96.html) — 蓝闪石（英語：Glaucophane）是一種雙鏈矽酸鹽礦物，属于角闪石族的单斜角闪石亚族，化學式為 □Na2(Mg3Al2)Si8O22(OH)2，屬單斜晶系。硬度6~6.5，比重
-- [硫砷铊铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-182999b909.html) — 硫砷铊铅矿（英語：Hutchinsonite），也稱紅鉈鉛礦，是一種含砷、铊和鉛的硫代酸鹽礦物，化学式為(Tl,Pb)2As5S9。硫砷铊铅矿是一種稀有的熱液礦物。
-- [鎳華](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fa75e7025.html) — 鎳華（英語：Annabergite）是一種含鎳砷酸鹽礦物，化學式為Ni3(AsO4)2·8H2O，與藍鐵礦和鈷華同構。晶體通常很微小且呈現毛細管狀，不過非常罕見，多數以軟土塊和結殼
-- [鉻鉀礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d63f209b92.html) — 鉻鉀礦（英語：Lópezite）是重鉻酸鉀的礦物形式，化學式為K2Cr2O7。它以三斜晶系結晶。
-- [异剥辉石橄榄岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7c68b665f.html) — 异剥辉石橄榄岩（英語：Wehrlite） 是一種超基性岩石，是橄欖石和單斜輝石的混合物。 它是橄欖岩的一種， 含
-- [塊矽鎂石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e712940e6.html) — 塊矽鎂石（英語：Norbergite）是一種岛硅酸盐礦物，分子式為 Mg3(SiO4)(F,OH)2。 它是矽鎂石組的成員。
-- [鎂菱鐵閃石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d22d5e4d72.html) — 鎂菱鐵閃石（英語：Magnesiocummingtonite）是角閃石礦物系列的菱鐵閃石-鐵閃石固溶系列的富含鎂的終礦物，具成分為：(Mg)7Si8O22(OH)2。
-- [铁云母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e2c8029e8.html) — 鐵雲母（英語：Annite）又稱羥鐵雲母為頁矽酸鹽礦物雲母族中的一種礦物，化學式為KFe2+3(AlSi3O10)(OH)2。作為黑雲母固溶體系列鐵的端元礦物，相對於富含鎂的金雲母
-- [鎂膨潤石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0986814ee.html) — 鎂膨潤石（英語：Saponite）又稱皂石，是一種頁矽酸鹽礦物，也是黏土礦物的一種。該礦物於1840年首次被瑞典化學家Lars Fredrik Svanberg描述。由於表面油脂光
-- [硫钌矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf4915d1b3.html) — 硫钌矿（英語：Laurite）是一种黑色不透明矿物，为金属钌的硫化物矿物，化学式为RuS2，晶体属立方晶系黄铁矿族结构。在世界各地均有分布，但十分稀少。
-- [車輪礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a9af62778.html) — 車輪礦（英語：Bournonite）是一种硫代酸盐矿物，是铅和铜的三硫代锑酸盐，化学式为PbCuSbS3。
-- [碲银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adfdf89de7.html) — 碲银矿（Hessite）是一种柔软的灰色矿物，化学组成是碲化银（Ag2Te），结构上属单斜晶系。其学名以化学家杰迈因·亨利·盖斯(1802–1850)命名，因他本人研究过这种矿物。
-- [銀星石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-567b9e5b08.html) — 銀星石（英語：Wavellite），是一種磷酸鹽礦物，是由磷灰石所變化而成的二次礦石。切面有放射形和球形等多種形態，橫切面會顯示放射性的光亮色彩。
-- [葡萄石-绿纤石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff94f58d95.html) — 葡萄石-绿纤石相（英語：prehnite-pumpellyite facies）是海洋地殼在中洋脊擴張中心周圍的變質岩相。它是介於沸石相和綠片岩相之間的過渡變質產物，溫度範圍為 2
-- [砷鈷鎂鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-694f5ec28f.html) — 砷鈷鎂鈣石（英語：Wendwilsonite）又稱水砷鎂鈣石，為一種砷酸鹽礦物，其化學式為Ca2Mg(AsO4)2 · 2H2O，與砷鎂鈣石為同質異形體，其中鎂的部分常常被鈷取代，
-- [鈉紅沸石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f9b185ae7.html) — 鈉紅沸石（英語：Barrerite）是一種網矽酸鹽礦物沸石族的一種礦物，也是稀有的沸石之一。其化學是為Na2(Si7Al2)O18 · 6H2O，通常不會很純，其中部分的鈉容易被鉀
-- [块砷镍矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4c94bd316.html) — 块砷镍矿（英语：Aerugite）是一种罕见的复杂砷酸镍矿物，分子式为Ni9(AsO4)2AsO6。它形成绿色至深蓝绿色的三方晶体。莫氏硬度为4，比重为5.85至5.95。
-- [矽線石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90ac0f1810.html) — 矽线石（英語：Sillimanite）是一種鋁矽酸鹽，化學式是Al2SiO5。矽線石的命名是為了紀念美國化學家班傑明·西利曼（Benjamin Silliman, 1779-186
-- [矽鎂石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6573fcc121.html) — 矽鎂石（Humite），是棕橙色的半透明玻璃光澤寶石，它在義大利西南部的維蘇威火山群裏被發現。這個含有鐵、鎂和氟與氫的寶石化學公式為(Mg,Fe)7(SiO4)3(F,OH)2
-- [虎眼石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-362d58a6c7.html) — 虎眼石（Tigerite或Tiger's eye），或稱虎睛石，是一種具有貓眼效果的寶石，多呈黃棕色，寶石內帶有仿絲質的光紋。虎眼石是石英的其中一個品種，這種寶石可以利用青石棉纖維
-- [蓝纹蕾丝玛瑙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef1ab29a88.html) — 蓝纹玛瑙是一种玛瑙品种，其特征是浅蓝色和白色相间的蕾丝状条纹。直到2017年，其主要产地是纳米比亚一座现已关闭的矿山，尽管在其他地方也发现了类似的材料。蓝纹玛瑙属于脉状玛瑙；在纳米
-- [透闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4550410e9f.html) — 透闪石（英語：Tremolite）为一種鏈硅酸盐礦物，屬於角闪石族，通常由富含白云石和石英的沉積物經過變質作用後形成。晶体常以辐射状或柱状排列。透閃石与阳起石（actinolite
+### 建築構件（55 条）
+- [走火通道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-beb145c284.html) — 走火通道發生火災時的緊急逃生通道。通道內不應有任何物件阻塞，牆及天花、地板、樓級以防火物料建築，緊急出口的設置是經常掩蔽的防煙門。
+- [楼梯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95a6af547b.html) — 樓梯是用於連接較大垂直距離的建築設計，原理是將此垂直距離切分為小段的垂直距離，稱為一級或一階樓梯，或稱為踏步。樓梯可能是直線的、螺旋形的，或可以由兩個以上的樓梯以某個角度連接而成。
+- [叫拜樓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14b5669243.html) — 宣礼塔（波斯語：مناره menare、阿塞拜疆語：minarə、土耳其語：minare；源自阿拉伯語：منارة manāra，燈塔的意思），又稱光塔或是喚拜塔，是清真寺常有的
+- [結構構件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ab7673bd6.html) — 結構構件（structural components）或结构元件、结构要素（structural elements），是建築結構系統的主要元素之一，也是建築物型態最主要的視覺元件。
+- [米哈拉布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af57f86c8d.html) — 米哈拉布（阿拉伯文：محراب，复数：محاريب）是阿拉伯语音译，意为“凹壁”、“窑殿”，西方译为“壁龛”，是伊斯兰教清真寺礼拜殿的设施之一，设于礼拜殿后墙正中处的小拱门，朝向伊
+- [屋簷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6ed429bce.html) — 屋簷，是屋頂邊凸出引雨水滴落地面的上蓋，也能起到调节日光射入的作用。英语中的屋檐一词“eaves”源自古英语的“efes”一词，意指边缘。
+- [三角楣饰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51b1347f82.html) — 三角楣，又称山花、山頭，是希腊罗马时代和文艺复兴时期常用的建筑横梁上一种三角形的装饰形式，由柱子或壁柱支撑。它起源于迈锡尼时代的狮门形式，希腊时代在神庙上的这一三角形空间中刻上浮雕
+- [飞扶壁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e522a6609.html) — 飞扶壁（英語：Flying buttresses）是一种起支撑作用的建筑结构部件，凌空跨越下层附属空间（如走道、小祈祷室等）连接到顶部高墙上肋架券的起脚部位，用于平衡肋架拱顶对墙面
+- [烟囱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-631464eb26.html) — 煙囱，又叫「煙囪」、「煙通」、「煙筒」，指經爐排放烟雾、熱氣至大氣的結構，外形多屬垂直或近垂直。
+- [外遮陽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49675436c5.html) — 外遮陽，是在戶外設置百葉窗、捲簾等遮陽設備。
+- [簷口](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98e1e2d7ff.html) — 簷口（Cornice）是指建筑物外墻的上部與建築物屋顶的相接之處。簷口凸出於建築物外墻牆面或柱列之外，具有保護牆面，使雨水不直接打在牆面上的作用，同時助於宣洩屋面的雨水。簷口被視為
+- [棚樓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a1d2704bc.html) — 棚樓或樓棚、敵棚是在城牆或敵臺、馬面上所搭建用來保護守城士兵的建築。搭建在馬面（城牆突出的部分）上的棚樓叫敵樓，在甕城上的叫戰棚，在城牆邊角上的叫團樓。以木柱、立牌、石灰泥、濡氈等
+- [守门天](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c0234311a.html) — 守门天（梵文：dvārapāla）是印度教与佛教中的门神，通常以手持金刚杵，面目狰狞的巨型阿修罗形象出现。作为宗教元素，在许多地区（诸如爪哇）的建筑中都有它的雕像存在。
+- [过梁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e226116e70.html) — 过梁或楣板是跨越两个垂直支撑件之间的空间或开口的结构水平块。 它可以用来装饰建筑元素，或结合装饰结构项目。它经常用在门户、门、窗和壁炉等地方。现代门楣使用预应力混凝土，也被称为梁和
+- [聖壇屏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5da3853beb.html) — 聖壇屏（英語：rood screen，或称choir screen、chancel screen或jube）也称十字架屏、十字架屏飾，是中世纪晚期教堂建筑的一个共有特征。它通常是圣
+- [鐘乳石簷口](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e99e7355ff.html) — 鐘乳石簷口（波斯語：مقرنس，羅馬化：moqarnas, 阿拉伯語：مقرنص，羅馬化：muqarnaṣ）或称穆喀纳斯、穆卡纳斯、钟乳拱、钟乳形饰、蜂巢钟乳、蜂窝状突角拱等，是伊
+- [車寄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-317f7e80c2.html) — 車寄（源自日語：車寄せ／くるまよせ，羅馬化：kurumayose），或稱馬車門廊（porte-cochère，法語：[pɔʁt.kɔ.ʃɛʁ]，最早出現於17世紀晚期，複數形式寫作
+- [中梃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0bbde10820.html) — 中梃是在窗或幕墙的单元之间形成分隔或装饰的一种垂直结构构件。其主要目的是为相邻的窗户玻璃提供刚性支撑。它的次要目的是为窗户开口上方的拱门或过梁提供结构支撑。
+- [地腳線](https://feng20100326.github.io/obscure-knowledge/entries/wiki-196820e6dd.html) — 踢脚线，亦称踢脚（skirt）、地腳線、踢腳板等，是一种加装在室内墙脚处的装饰层，通常高6至20厘米，可能采用木条、瓷砖、金属或水泥条等制成。其功能包括遮挡墙面与地面之间的界线，遮
+- [透視錯覺天頂畫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c559cf132.html) — 天頂畫，又稱作頂棚畫、天井畫、天花板畫、穹頂畫，是一種繪於天花板的繪畫形式，文藝復興、巴洛克和洛可可藝術傳統盛行使用錯視畫法（Trompe-l'œil）、透視法（perspecti
+- [捕风塔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-00f8708862.html) — 捕风塔（阿拉伯語：ملقف；波斯語：بادگیر），也叫风塔，是一种广泛见于北非、西亚和印度的传统建筑元素，用于给建筑通风、制冷。不同地区形制差异很大，这主要取决于当地的盛行风风向
+- [外廊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adfd961af2.html) — 外廊（英語：veranda、verandah）是一种有顶的开放式走廊或门廊，附于建筑物的外部。外廊通常局部以扶手封闭，常延伸至建筑物的正面和侧面。
+- [太陽能煙囪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-232e61c3c4.html) — 太陽能煙囪（通常稱為熱能煙囪）是一種利用被动式太阳能加熱的空氣對流來改善建筑物自然通風的方式。太陽能煙囪的簡單描述是一個垂直豎井，利用太陽能來加強建築物的自然通風。
+- [足台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54d69afd92.html) — 足台（拉丁語：podium）是一种用于将物体提升至高于周围环境一小段距离的平台。在建筑学中，一个建筑物可以被置于大型足台之上。足台也可以用于站人，例如，管弦乐队的指挥和许多公众演讲
+- [格狀天花板](https://feng20100326.github.io/obscure-knowledge/entries/wiki-316c0881c3.html) — 格狀天花板（英語：coffer或coffering）於建築學上是指天花板、拱腹、或拱頂中，成系列正方形、長方形、或八邊形的沉陷式面板。  這些沉陷式面板通常用以裝飾天花板或拱頂，也
+- [雨水管](https://feng20100326.github.io/obscure-knowledge/entries/wiki-845bdc1fef.html) — 雨水管是建筑排水系统的组成部分。其核心作用是引导屋顶雨水，具体功能包括：防止雨水侵蚀墙体、避免雨水淋湿楼下行人或渗入建筑内部，并将水引导至合适排放点，以保护建筑地基不受破坏。对于平
+- [日晷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22375965c6.html) — 日晷（guǐ）是一種視太陽位置來得知每天時間的裝置。狹義而言，它包含一個平面（盤面）和將影子投影在平面上以指示時間的日規（gnomon）組成。當太陽移動著劃過天際，陰影邊緣會與不同
+- [立面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-629cfd664a.html) — 立面（源自法語：façade，经義大利語：facciata，最初源自拉丁語：facies，意为“面容/脸庞”）是指建筑物可见外围护结构中经过设计、通常具有代表性的一部分。
+- [天花板](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e9f7c4aee.html) — 天花板（Ceiling），是建築物室內頂部表面的地方。在室內設計中，天花板可以繪畫、油漆美化室內環境，及安裝吊燈、光管、吊扇、開天窗、裝空調，改變室內照明及空氣流通的效用。有些建物
+- [奠基石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ac116324c.html) — 奠基石是一種在建築物奠基時安放在外牆上的石塊，上面刻有紀念奠基的銘文。有些奠基石並不是實心，而是內藏一個空間放置時間囊，待建築物拆卸時，時間囊才得以重見天日。
+- [领奖台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a18a4092b.html) — 领奖台是在体育赛事中用来表彰前三名运动员的一种阶梯状平台，以奥林匹克运动会为例，金牌获得者站在中央的最高阶上，银牌获得者站在其右比较低的一阶上，铜牌获得者站在其左更低的一阶上。在体
+- [郵管](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa81fa73d2.html) — 郵管（英語：Mail chute）是一種以管槽方式，接通大廈各樓層並設置投信口，信件因著地心吸力往下運送到最低層由郵政局設立的中央存放處（通常在地面）收集，供郵差收集信件。 這是為
+- [退台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b6bb6a63dc.html) — 退台是建筑外墙上的阶梯状后退。退台最初是出于结构上的原因而出现的，但现在常出于土地利用法规的强制要求或审美原因而使用。在人口密集的地区，退台还有助于使更多的日光和新鲜空气进入街道。
+- [龕楣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0d1a71f54.html) — 龛楣（英语：Tympanum）是一种建筑元素，位于门楣或窗楣的上方，起到装饰和协调建筑物立面比例的作用。与三角楣（Pediment）相比龛楣的尺寸较小，而且比例和形状使用更加灵活。
+- [侧翼 (建筑)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19f1da3538.html) — 侧翼，又称翼楼，是主楼的附属部分。各个侧翼可以直接与主楼相邻，也可以单独建造，然后通过列柱或凉棚等连接结构与主楼相连。新建筑可以始建时就包含侧翼，也可以在之后的扩建或改建中加入侧翼
+- [高台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7d2c1eac2.html) — 高台（Tribune）是一个含义模糊的建筑术语，经常被误用，含义不明。该词如今通常被用于指代主席台或类似舞台的平台，或者更模糊地指代任何可以显目地发表演讲的凸起平台。
+- [圣龛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d54b12c0b.html) — 在古罗马宗教中，圣龛（拉丁語：aedicula）是指一种小型的灵所；在古典建筑中，指用三角楣饰或柱顶饰覆盖并由一对柱子支撑的壁龛，通常用于为雕像立框，在早期基督教中有时也用于放置骨
+- [桩基础](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1c19d5992.html) — 桩基础简称桩基（英語：Pile foundation），是一种基础类型，主要用于地质条件较差或者建筑要求较高的情况。
+- [天盖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc6df91280.html) — 天盖（英語：baldachin、baldaquin，来自義大利語：baldacchino），又称华盖、頂篷、蓬罩，是通常放置在祭坛或王座上的国家顶篷。它最初是布制顶篷，但在其他情况
+- [门环](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c2f92caf3.html) — 门环，俗称响器，是安装在房屋大门上的拉手，并供叩门之用，中国门环也常被称为铺首或门钹，但严格说来铺首和门钹只是门环不同形式的底座。
+- [露臺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37a35762e6.html) — 露台，又稱陽台、陰台，是一種從大廈牆壁「外壁」突出，由圓柱或托架支撐平台，其邊沿則建欄杆，以防止物件和人落出平台範圍，是為建築物的延伸。儘管露台和陽台泛指同一種建築物，但其實兩者有
+- [悬臂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0734fa83c4.html) — 悬臂（英語：Cantilever）是只有一端锚固的樑，将荷载以弯矩和剪力的形式传递到支座。其施工時允许悬垂结构不需要外部支撑，结构也可以用桁架和预制板来建造。
+- [玄關](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f78f37b1a.html) — 玄關，又稱門廳，是指建築物入門處到正廳之間一段轉折空間，東亞傳統建築中具有「藏」的概念，玄關是屋外、屋內的緩衝，使屋外、屋內有一定隔開。
+- [屋頂花園](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c89d02b405.html) — 屋頂花園是指在屋頂種植植物，成為庭園，天台花園、空中花園都是屋頂花園的類型。屋頂花園不僅在視覺上帶來綠美化的環境，也有減緩城市熱島效應、調節微氣候、增加保水性能、建築節能、綠化屋頂
+- [桁架 (工程)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fdb1001f8.html) — 桁架（英語：Truss），為建築工程名詞，是指「只由二力元件組成，組裝後如同單一物體」的結構。二力元件（two-force member）是指只在二個端點上有受力的結構元件。在此嚴
+- [跨度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dfc584388.html) — 跨度（Span）也稱為跨距，是結構構件（例如樑或是橋樑）中兩個相鄰支撐點（例如橋墩）之間的距離。
+- [柱座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-772331fda6.html) — 柱座（英語：stylobate，希臘語：στυλοβάτης)，不同于柱础，是一个专用于描述古希腊/罗马柱式中，位于台阶式基础顶部，柱子底部平台的名词(柱座底与神殿内地面呈同一平面
+- [夹层](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3fd5d98350.html) — 夹层（mezzanine）指一座建筑中两层主楼面之间的部分楼层，常见于大型厂房、大型公用建筑和高层建筑中。如果一栋建筑从外部看是N层，从内部看局部是N+M层，那么M层这部分就是夹层
+- [拱顶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6385a645e0.html) — 拱顶石又稱拱心石（英語：Keystone），是指砖石拱顶最高點的楔形或者圆形石头。拱心石是施工过程中最后一块安放的石頭，能将所有的磚石固定在位置上，並使拱形結構或拱頂能夠承重。此外
+- [骨架 (外壳)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ead9787d8b.html) — 骨架(skeleton)在物體內部起支撐作用的架子。用於大型物體，如船、飛機等，為支承外殼板并保證強度和剛性，用鋼或別種材料構成的格子形框架。
 
 ### 天文小作品（52 条）
 - [NEODyS](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83c536fa18.html) — NEODyS（Near Earth Objects Dynamic Site，近地天体动态网站）是一个位于意大利的跟踪所有近地小行星，包括计算轨道数据和评估撞击威胁的服务。加上NA

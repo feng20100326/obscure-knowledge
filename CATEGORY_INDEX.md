@@ -1,6 +1,6 @@
 # 偏门知识志 · 完整分类索引
 
-共 651 个分类、11234 条知识。本文件由 tools/build.py 自动生成。
+共 654 个分类、11295 条知识。本文件由 tools/build.py 自动生成。
 
 ### 中药（163 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事實上，四物湯只要有血虛症狀，男女都可以喝，血虛症狀是中醫名詞
@@ -302,7 +302,7 @@
 - [核果木科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-483fd67949.html) — 核果木科又名核果茄科，只有一属唯一一种，生长在巴西的热带地区，是当地的特有种。
 - [离花科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9fb0febceb.html) — 离花科（学名：Apodanthaceae），又名无柄花科、风生花科，包含了22至30种的内寄生草本植物，产于热带美洲、非洲东部、澳大利亚西部。本科植物不进行光合作用，是一类全寄生植物，平时以类似菌丝体的形态隐蔽地寄生在宿主的根、茎内，只有开
 
-### 罕用药（121 条）
+### 罕用药（122 条）
 - [亚硝酸钠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ec7ee254d.html) — 亚硝酸钠（NaNO2）常用于鱼类、肉类等食品的染色和防腐。纯净的亚硝酸钠是一种白色至浅黄色晶体。它有非常好的水溶性和吸湿性，水溶液呈弱碱性，pH约为9，易溶于液氨，微溶于乙醇、甲醇、乙醚等有机溶剂。在空气中，亚硝酸钠会被缓慢氧化成硝酸钠（N
 - [孤儿药](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7de8513e1.html) — 孤兒藥（英語：orphan drug）是一種藥品，用於治療疾病，因為患者為數不多，如果沒有政府出面協助的話，生產這類藥品就不可能獲利。受到治療的病症被稱為孤兒疾病（請參考罕見病中的英文部分#Relationship to orphan di
 - [二氟甲基鳥氨酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0cd1e52cc1.html) — 二氟甲基鳥氨酸（英語：Eflornithine，也可譯為鹽酸依氟鳥氨酸），是一種用於治療非洲人類錐蟲病（又稱昏睡病，商品名為Ornidyl）、女性面部毛髮過度生長（商品名為Vaniqa）及神經母細胞瘤（商品名為Iwilfin）的藥物。針對昏
@@ -424,8 +424,9 @@
 - [布羅舒單抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a765094df.html) — 布羅舒單抗或布羅索尤單抗（INN：英語：Burosumab），是一種人類單株抗體藥物，於2018年獲准用於治療X連鎖低磷酸鹽血症及腫瘤誘發的骨軟化症。
 - [玛伐凯泰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4f4b9cc33.html) — 玛伐凯泰（英語：Mavacamten，商品名：Camzyos，开发代号：MYK-461）是一种含氮有机化合物，化学式C15H19N3O2，可用作治疗肥厚型心肌病的药物。
 - [托珠单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0b5357d87.html) — 托珠单抗（INN药名 tocilizumab；又名 atlizumab ；商品名 雅美罗、Actemra）是一种主要治疗类风湿关节炎和幼年特发性关节炎的免疫抑制药。本药是针对白细胞介素-6受体（IL-6R）的人源单克隆抗体。白细胞介素-6（
+- [泽布替尼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-120d2ba883.html) — 泽布替尼（英語：Zanubrutinib，商品名：百悦泽，英語：Brukinsa）是一種治療被套細胞淋巴瘤的藥物，它被定義為一種布魯頓氏酪氨酸激酶（BTK）抑制劑，並被製作成膠囊，患者通過口服方式服用此藥品。
 
-### 神秘生物（119 条）
+### 神秘生物（120 条）
 - [食人樹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c7996b318.html) — 食人樹指不同傳說中的大型食肉植物，其體型龐大得能夠殺死甚至吞噬一個人類或其它大型動物。縱使有著各種不能肯定的有關報告記載，目前為止沒有此類植物的具體存在證據。
 - [两趾的汤姆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ddc2129b0b.html) — 两趾的汤姆（英语：Two-Toed Tom）是美国南部一只传说中的鳄鱼，它的存在威胁了亚拉巴马州-佛罗里达州沿线的居民。它的名字来源于一个事实，它的两个脚趾被捕兽夹抓到了。它袭击居民和动物，尽管使用了枪支和炸药，居民仍然不能杀死它。20世纪
 - [德卢瓦猿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9af36f6d46.html) — 德卢瓦猿（英語：De Loys' Ape，旧译：德洛巨猿）是指地质学家弗朗索瓦·德·卢瓦于1920年在哥伦比亚与委内瑞拉边境塔拉河发现的神秘灵长类动物。目前关于德卢瓦猿普遍认为是蜘蛛猴误认或为一场骗局。
@@ -545,6 +546,7 @@
 - [普雷斯帕湖怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-263e0e4a90.html) — 普雷斯帕湖怪物（英文：Prespa Lake Monster）是指出没于欧洲巴尔干半岛普雷斯帕湖的湖怪。普雷斯帕湖怪物在当地一直有所传闻，其被描述为类似长颈尼斯湖怪的动物。2012年，一对夫妇在阿尔巴尼亚尼维察（Nivica）附近希腊湖区目
 - [希巴贡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5e8421d8b.html) — 希巴贡（日语：ヒバゴン）是一种传闻中出没于日本疑似野人的神秘动物，1970年7月20日在广岛县比婆郡西城町油木（现广岛县庄原市）的比婆山首次被目击到。对于希巴贡，已有数种理论被提出，比如亚洲黑熊、日本獼猴或是被走私到日本的大猩猩。
 - [斯坦因号怪物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30c1464373.html) — 斯坦因号怪物（英语：USS Stein Monster）是指美国海军诺克斯级护航驱逐舰斯坦因号遭遇的不明生物。1978年，斯坦因号在太平洋执行任务时遭遇不明生物攻击，并且舰艇搭载的AN/SQS-26声纳同时故障。当斯坦因号返回港口后，维修人
+- [提克峡谷巨兔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3223e40e42.html) — 提克峡谷巨兔（英文：Tick Canyon Giant Rabbit）是指在美国加利福尼亚州洛杉矶县提克峡谷出没的一种神秘动物。提克峡谷巨兔首次记录来自地质学家斯蒂芬·阿尔珀特（Stephen Alpert）在1969年的一次目击，此后陆续
 
 ### 浪漫主義作曲家（118 条）
 - [小约翰·施特劳斯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-75bdf833b8.html) — 约翰·巴普蒂斯特·施特劳斯二世（德語：Johann Baptist Strauß Ⅱ，1825年10月25日—1899年6月3日），因与其父同名，故通常称为小约翰·施特劳斯，奥地利作曲家，以圆舞曲作品最为著名，如《蓝色多瑙河》。
@@ -1323,7 +1325,7 @@
 - [海笔 (棘皮动物)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5d6bef919.html) — 海笔（Cinctans）是一类已灭绝的棘皮动物，化石只发现于中寒武纪，分佈於歐洲及北非摩洛哥。海笔的分類地位尚有爭議，一般認為屬於棘皮動物幹群。其身體缺乏對稱性，外觀類似球拍，可分為兩部分，分別為由不规则骨板構成的勺狀萼（theca），以及
 - [異兔屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0149ca22c.html) — 異兔屬（Alilepus）是一屬已滅絕的兔科物種，生活在中新世至上新世的北美到歐亞大陸。模式種為Aililepus annectens，一種在1924年化石被命名為Lepus annectens的物種。異兔屬可能是現代紋兔屬 （Nesola
 
-### 城市规划（103 条）
+### 城市规划（104 条）
 - [敷地計畫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-081c697b57.html) — 敷地計畫（英語：site planning）是在土地安排結構物，並用來形成其間空間樣式的一種藝術，為結合建築學、工程學、景園建築學與都市計畫學的一門藝術。
 - [代謝運動](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa1ad8d913.html) — 代謝運動（日語：メタボリズム）是1950年代末至1970年代初期興起於日本的戰後建築運動，由一群日本建築師、城市規劃師及設計師共同倡議。該運動以生物學中的「新陳代謝」概念為名，主張建築與城市應如同有機體般，隨著社會變遷、人口增長及環境需求持
 - [建築修復](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21972c920c.html) — 建築修復是指對不可移動的建築物的修理與維護。它廣義上包括對所有非臨時建築的保養、維修；狹義上指保護、修復重要歷史建築或其他具有代表性的建築，以延長其壽命，延續其實用功能和文化價值，而後一種工作往往需要非工程人員介入。
@@ -1427,6 +1429,7 @@
 - [綠帶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca322f008f.html) — 綠帶（green belt）是一種政策，也是一種土地利用規劃中的區域劃定方式，旨在保留環繞建成區的荒地或農業用地。綠帶通常呈帶狀，其可能穿過城市內部，而並非環繞城市。
 - [批判性重建](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d93176d7f.html) — 批判性重建（德語：kritischer Rekonstruktion）是一種建築和城市规划理論，最初由柏林建築師約瑟夫·保羅·克萊休斯提出。它於1980年代首次應用於柏林的國際建築展覽會，隨後在1991年由柏林參議院建築總監漢斯·史提曼的領
 - [拿破崙時期的巴黎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d08cc37d37.html) — 1800年2月19日，法蘭西共和國第一执政拿破仑·波拿巴迁入杜樂麗宮，并立即着手在法国大革命多年的动荡和恐怖统治之后重建平静和秩序。他与天主教会达成和解；巴黎圣母院再次举行弥撒，神父们被允许再次穿教士服，教堂也再次敲响钟声。为了恢复这座混乱
+- [汽車依賴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb58077c96.html) — 汽車依賴（英語：Car dependency）是一種都市計畫格局導致汽車比其他交通工具（如自行車、大眾運輸和步行）更受青睞的概念。
 
 ### 整数数列（98 条）
 - [斐波那契数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e05fb05c85.html) — 斐波那契数（意大利语：Numero di Fibonacci），又譯為菲波拿契數、菲波那西數、斐氏數、黃金分割數、費氏數列。所形成的數列稱為斐波那契数列（意大利语：Successione di Fibonacci），又譯為菲波拿契數列、菲波
@@ -3265,7 +3268,7 @@
 - [伪全纯曲线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c428ea7034.html) — 拓扑学与几何学中，伪全纯曲线（或J-全纯曲线）是黎曼曲面到殆复流形的光滑映射，并满足柯西-黎曼方程。伪全纯曲线在1985年由米哈伊尔·格罗莫夫提出，自此彻底改变了辛流形研究。特别是，它们导致了格罗莫夫–威滕不变量与弗洛尔同调，并在弦理论中发
 - [格罗滕迪克伽罗瓦理论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e80fed5ff0.html) — 数学中，格罗滕迪克伽罗瓦理论（Grothendieck's Galois theory）是域的伽罗瓦理论的一种抽象方法，为代数几何背景下研究代数拓扑的基本群提供了一种方法，大约发展于1960年前后。格罗滕迪克伽罗瓦理论在经典域论背景下提供了
 
-### 宝石（58 条）
+### 宝石（59 条）
 - [奥长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9c796a923.html) — 奥长石（英語：Oligoclase），又称更长石，旧称钠钙长石，是一种属于斜长石的造岩矿物，其化学成分、晶体和物理特征方面介于钠长石（NaAlSi3O8）和钙长石（CaAl2Si2O8）之间，奥长石的钠长石/钙长石摩尔比范围为 90:10 
 - [倍长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77f3245d26.html) — 倍长石（英語：Bytownite）是斜长石固溶体系列中一种富含钙的长石矿物，其成分介于钙长石和富拉玄武岩之间。通常将其定义为含有70%至90%的钙长石（化学式：(Ca0.7-0.9,Na0.3-0.1)[Al(Al,Si)Si2O8])。与
 - [珊瑚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8f637e682.html) — 珊瑚，在生物分類學上被泛指为屬於刺絲胞動物門（學名：Cnidaria）珊瑚纲（學名：Anthozoa）的一類海生無脊椎動物，其涵蓋现代的海葵、石珊瑚、红珊瑚以及已灭绝的四射珊瑚、横板珊瑚等，故为珊瑚纲物种的總稱。而這個由整个珊瑚族群所構成的
@@ -3324,6 +3327,68 @@
 - [乳砷铅铜石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45b90b32f7.html) — 乳砷铅铜石（英語：Bayldonite）是一種稀有的次生礦物，化學式為 PbCu3(AsO4)2(OH)2。最初是在英國英格蘭康沃爾的Penberthy Croft礦中發現的。礦物名是以其發現者John Bayldon（1837年－1872
 - [綠銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f775b5c51a.html) — 綠銅礦（英語：Dioptase），又稱翠銅礦、透視石，是一種翠綠色至藍綠色含銅環矽酸鹽礦物。化學式為Cu6Si6O18·6H2O（也稱CuSiO2(OH)2）。它的硬度為5，比重3.28-3.35，透明至半透明，玻璃至半金剛光澤，有一组{1
 - [阿钙霞石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6a98cdb27.html) — 阿钙霞石或阿富汗石（英语：Afghanite），化学式为(Na,K)22Ca10[Si24Al24O96](SO4)6Cl6，是一种水合钠、钙、钾、硫酸盐、氯化物、碳酸盐铝硅酸盐矿物。阿钙霞石是钙霞石族的似长石，通常与方钠石族矿物一起出现。
+- [立方氧化鋯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09722ff4cd.html) — 立方氧化鋯（英語：Cubic Zirconia，簡稱CZ），亦稱作鋯立晶、方晶鋯石、高碳鑽、泛美鑽、碳鑽、Sona鑽、蘇聯鑽或蘇聯石，是二氧化鋯（Zirconia，ZrO2）晶體的一種。氧化鋯天然存在時大部份為單斜晶體（mono-clini
+
+### 礦物小作品（59 条）
+- [安山岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4850b85d18.html) — 安山岩（英語：andesite）密度約為2.5 - 2.8g/cm3，是一种中性火山喷出岩，是造山带最普通的火山岩，其中含有斑晶，斑晶是中性斜长石，深色矿物有辉石、角闪石，基质为隐晶质，由斜长石和极少量正长石或石英组成。主要含有的矿物是铁、
+- [合紋石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dee6e5f612.html) — 合紋石是在八面體隕鐵的鐵隕石內發現的由鎳紋石和錐紋石混合的細小顆粒狀礦物，它經常出現在較大的錐紋石和鎳紋石構成的魏德曼花紋的空隙中。
+- [脆硫锑铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-142fe8f097.html) — 脆硫锑铅矿（英語：Jamesonite）是一种含铅，铁，锑的硫盐矿物，化学组成为Pb4FeSb6S14。如果有锰部分替换了铁，则称脆硫锰铅矿（benavidesite）。有灰黑色金属光泽，是少见的形成纤维状或针状晶体的硫盐矿物。也可见菱形晶
+- [红锑镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee1cb8e8cb.html) — 红锑镍是镍锑矿物之一，其化学式为NiSb。红锑镍是一个铜红色且不透明的金属，它以六方 - 双六方双锥体晶系的。它通常以巨型肾形形成，但被观察为片状晶体。它的摩氏硬度为3.5-4，其比重为8.23。
+- [硬柱石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34cb2b8862.html) — 硬柱石（英語：lawsonite）是一種礦物，化學式為CaAl2Si2O7(OH)2•H2O.，屬正交晶系。硬度8，比重3.09。
+- [沸石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e8a0f8fa1.html) — 沸石相（英語：zeolite facies）是一種在低度變質作用下的礦物組合。通常被認為是沈積物的成岩過程與葡萄石-绿纤石相之間的過渡相。後者這是中洋脊擴張中心周圍洋殼海底變質的標誌。由於不需要區域造山變質作用，沸石相和葡萄石-绿纤石相被認
+- [硅铈石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7523bb7021.html) — 硅铈石（英語：Cerite）是一种含铈的复杂硅酸盐矿物族，化学式为(Ce,La,Ca)9(Mg,Fe3+)(SiO4)6(SiO3OH)(OH)3.铈和镧的含量随富铈品种（铈硅铈石，英語：cerite-(Ce)）和富镧品种（镧硅铈石，英語：
+- [硼酸鹽礦物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4520442e3.html) — 硼酸鹽礦物是含有硼酸根陰離子團的礦物。硼酸鹽（BO3）單元可以聚合，類似於矽酸鹽礦物類的SiO4單元。這會產生B2O5、B3O6、B2O4陰離子以及更複雜的結構，包括氫氧根或鹵素陰離子。[B(O,OH)4]−陰離子也存在。
+- [白硒铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca81a7306c.html) — 白硒鐵礦（英語：Ferroselite）又稱斜方鐵硒礦為一種硒化物礦物，是等軸晶系Dzharkenite的同質異形體，化學式同為FeSe2。白硒鐵礦於1955年在西伯利亞圖瓦Ust' Uyuk的鈾礦床首次被記錄。其英文名稱跟該礦物的成分有關
+- [白鈹石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2cf14ac99.html) — 白鈹石（英語：Leucophanite）是一種鏈矽酸鹽礦物，化學式為(Na,Ca)2BeSi2(O.OH.F)7。 其中可能會有可取代鈣的鈰。
+- [輝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ded91d311.html) — 輝銅礦（Chalcocite）是一種黑色到灰色的礦物，分子式為Cu2S，通常可以在沉積岩中發現。輝銅礦是煉銅主要的礦砂，因為銅佔它的成分比例很高(在輝銅礦礦裡有67%的原子是銅原子，而幾乎佔了80%的重量。)而且很容易就可以把銅和硫分開。目
+- [靛铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22f4f5146.html) — 靛銅礦（英語：Covellite）是一種稀有的含銅硫化物礦物，化學式為CuS。這種靛藍色礦物通常是一種含量有限的次生礦物，雖然本身並不是重要的銅礦石，但它為礦物收藏家所知。
+- [黝锡矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13b06bcece.html) — 黝锡矿（又称黄锡矿）是一種含硫、銅、鐵、錫的礦物，分子式為Cu2FeSnS4。它的要用途是用來煉錫和銅。黝錫礦中，錫佔了所有重量的28%，鐵13%，銅30% ，硫30%。它存在于热液脉型矿床，与黄铜矿，闪锌矿，黝铜矿，砷黄铁矿，黄铁矿，锡石
+- [砷黃鐵礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-691d33b467.html) — 砷黄铁矿（英語：Arsenopyrite），也称毒砂，是一种复合硫化物矿物，属于毒砂亚族。它的化学式为Fe(AsS)，高温形成的毒砂富含砷，低温形成的富含硫。通常毒砂为锡白色至钢灰色，表面常带浅黄的锖色，具金属光泽。灼烧后具磁性，锤击后散发
+- [硫铜银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c544c4dc0.html) — 硫铜银矿（英語：Stromeyerite）是一种铜和銀的硫化物矿物，化学式为AgCuS。它是不透明的正交晶系晶体，颜色在蓝灰色至深蓝色之间。
+- [孔賽石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-009140ba00.html) — 孔賽石（英語：Kunzite）屬鋰輝石的變種，由地質學家George Frederick Kunz最先鑑別出，因此以他的姓氏Kunz作為孔賽石的名稱Kunzite。
+- [紫铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-649b2b2d05.html) — 紫铁矾（英語：Quenstedtite）是一种少见的硫酸铁矿物，化学式为Fe2(SO4)3·11H2O。它是白色或紫色的三斜晶系晶体。在富含黄铁矿的矿体氧化带中发现，特别是在干旱气候下。它最初于1888年在智利阿塔卡马大区的科皮亞波省内的T
+- [水锌矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f65ff1196.html) — 水锌矾（英語：Gunningite）是水镁矾族的一种矿物，化学式为(Zn,Mn)SO4·H2O，其名称來自加拿大地质调查局暨不列颠哥伦比亚大学的教授亨利·塞西尔·冈宁（1901—1991）。
+- [铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a09fb35e1a.html) — 铁矾（英語：Siderotil）是一种水合硫酸亚铁矿物，化学式为FeSO4·5H2O，由水绿矾风化失水形成。铜通常代替结构中的铁。它通常以纤维状或粉状结壳的形式出现，但也可能以针状三斜晶体的形式出现。
+- [草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9fd4a2c0d.html) — 草酸鈣石（英語：Weddellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·2H2O。因在南極洲附近的威德爾海底部沉積物中發現的毫米大小的晶體而得名。有時，草酸鈣石會部分脫水成水草酸鈣石，在草酸鈣石的短四方雙錐體之後形成粒狀水草酸鈣
+- [水草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4b92bf88.html) — 水草酸鈣石（英語：Whewellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·H2O。由於其有機成分，它被認為具有間接的生物來源，這一假設在煤和沈積岩結核中的存在而得到支持。然而它在熱液礦床中，這種生物來源似乎不可能的地方也能被發現
+- [黝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5924a024b4.html) — 黝銅礦是一種銅、銻的硫盐礦物，分子式為(Cu,Fe)12Sb4S13，通常與銅、銀、鉛和鋅的礦物共生，雖然黝銅礦的主要成分是銅，但有的時候會被銀、鋅、汞、鐵等物質置換，例如如銀黝銅礦、黑黝銅礦（含汞）。銀黝銅礦的銀含量高達18%，所以有的时
+- [珍珠石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a25b8f818b.html) — 珍珠石（英語：Nacrite）是一種頁矽酸鹽礦物，屬於黏土礦物的一種，其化學是為Al2(Si2O5)(OH)4，與高嶺石、禾樂石、狄克石為同質異形體。屬於單斜晶系，需要透過X射线衍射仪（XRD）分析來進行鑑定。
+- [马氏体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ab4abaa8e.html) — 麻田散鐵 (英語：Martensite)，若母相元素為鐵，則可稱為麻田散鐵。其為纯金属或合金从某一固相转变成另一固相时的产物；在转变过程中，原子不扩散，化学成分不改变，但晶格发生变化，同时新旧相间维持一定的位向关系并且具有切变共格的特征。
+- [橄榄铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07a923d7fc.html) — 橄榄铜矿（英語：Olivenite）是一種砷酸銅礦物，化學式為Cu2(AsO4)(OH)，結晶型態屬於單斜晶系（假斜方晶系），為熱液銅礦床氧化帶中很常見的次生砷酸銅礦物。
+- [淡红银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be8578c830.html) — 淡红银矿（英語：Proustite）是一种含银、砷的硫盐矿物，组成为Ag3AsS3，是一种重要的银矿石。与浓红银矿类质同晶但罕见共生。
+- [砷铁镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6a19c835d.html) — 砷铁镍（英語：Oregonite），分子式为Ni2FeAs2，此名称是由美国俄勒冈州的Josephine Creek对包含镍+铁+砷化物矿物的矿物的第一次描述。
+- [藩市杂岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ecb050b7a1.html) — 藩市杂岩（英語：Franciscan complex）
+- [蓝闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c96dfce96.html) — 蓝闪石（英語：Glaucophane）是一種雙鏈矽酸鹽礦物，属于角闪石族的单斜角闪石亚族，化學式為 □Na2(Mg3Al2)Si8O22(OH)2，屬單斜晶系。硬度6~6.5，比重3.1~3.2。
+- [硫砷铊铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-182999b909.html) — 硫砷铊铅矿（英語：Hutchinsonite），也稱紅鉈鉛礦，是一種含砷、铊和鉛的硫代酸鹽礦物，化学式為(Tl,Pb)2As5S9。硫砷铊铅矿是一種稀有的熱液礦物。
+- [鎳華](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fa75e7025.html) — 鎳華（英語：Annabergite）是一種含鎳砷酸鹽礦物，化學式為Ni3(AsO4)2·8H2O，與藍鐵礦和鈷華同構。晶體通常很微小且呈現毛細管狀，不過非常罕見，多數以軟土塊和結殼的形式出現。顏色呈現蘋果是其最大特徵之一。鎳華的英文名稱有很
+- [鉻鉀礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d63f209b92.html) — 鉻鉀礦（英語：Lópezite）是重鉻酸鉀的礦物形式，化學式為K2Cr2O7。它以三斜晶系結晶。
+- [异剥辉石橄榄岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7c68b665f.html) — 异剥辉石橄榄岩（英語：Wehrlite） 是一種超基性岩石，是橄欖石和單斜輝石的混合物。 它是橄欖岩的一種， 含
+- [塊矽鎂石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e712940e6.html) — 塊矽鎂石（英語：Norbergite）是一種岛硅酸盐礦物，分子式為 Mg3(SiO4)(F,OH)2。 它是矽鎂石組的成員。
+- [鎂菱鐵閃石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d22d5e4d72.html) — 鎂菱鐵閃石（英語：Magnesiocummingtonite）是角閃石礦物系列的菱鐵閃石-鐵閃石固溶系列的富含鎂的終礦物，具成分為：(Mg)7Si8O22(OH)2。
+- [铁云母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e2c8029e8.html) — 鐵雲母（英語：Annite）又稱羥鐵雲母為頁矽酸鹽礦物雲母族中的一種礦物，化學式為KFe2+3(AlSi3O10)(OH)2。作為黑雲母固溶體系列鐵的端元礦物，相對於富含鎂的金雲母的富鐵類比物。鐵雲母為單斜晶系，具有板狀晶體和假六邊形輪廓的
+- [鎂膨潤石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0986814ee.html) — 鎂膨潤石（英語：Saponite）又稱皂石，是一種頁矽酸鹽礦物，也是黏土礦物的一種。該礦物於1840年首次被瑞典化學家Lars Fredrik Svanberg描述。由於表面油脂光澤加上如同肥皂的外觀，因此英文名稱來自拉丁文sap，意思為肥
+- [硫钌矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf4915d1b3.html) — 硫钌矿（英語：Laurite）是一种黑色不透明矿物，为金属钌的硫化物矿物，化学式为RuS2，晶体属立方晶系黄铁矿族结构。在世界各地均有分布，但十分稀少。
+- [車輪礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a9af62778.html) — 車輪礦（英語：Bournonite）是一种硫代酸盐矿物，是铅和铜的三硫代锑酸盐，化学式为PbCuSbS3。
+- [碲银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adfdf89de7.html) — 碲银矿（Hessite）是一种柔软的灰色矿物，化学组成是碲化银（Ag2Te），结构上属单斜晶系。其学名以化学家杰迈因·亨利·盖斯(1802–1850)命名，因他本人研究过这种矿物。
+- [銀星石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-567b9e5b08.html) — 銀星石（英語：Wavellite），是一種磷酸鹽礦物，是由磷灰石所變化而成的二次礦石。切面有放射形和球形等多種形態，橫切面會顯示放射性的光亮色彩。
+- [葡萄石-绿纤石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff94f58d95.html) — 葡萄石-绿纤石相（英語：prehnite-pumpellyite facies）是海洋地殼在中洋脊擴張中心周圍的變質岩相。它是介於沸石相和綠片岩相之間的過渡變質產物，溫度範圍為 250 至 350 °C，壓力範圍約為 2 至 7 千巴。礦物
+- [砷鈷鎂鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-694f5ec28f.html) — 砷鈷鎂鈣石（英語：Wendwilsonite）又稱水砷鎂鈣石，為一種砷酸鹽礦物，其化學式為Ca2Mg(AsO4)2 · 2H2O，與砷鎂鈣石為同質異形體，其中鎂的部分常常被鈷取代，並與砷鈷鈣石形成固溶體系列。
+- [鈉紅沸石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f9b185ae7.html) — 鈉紅沸石（英語：Barrerite）是一種網矽酸鹽礦物沸石族的一種礦物，也是稀有的沸石之一。其化學是為Na2(Si7Al2)O18 · 6H2O，通常不會很純，其中部分的鈉容易被鉀或鈣取代，因此有時候寫成(Na,K,Ca)2(Si7Al2)
+- [块砷镍矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4c94bd316.html) — 块砷镍矿（英语：Aerugite）是一种罕见的复杂砷酸镍矿物，分子式为Ni9(AsO4)2AsO6。它形成绿色至深蓝绿色的三方晶体。莫氏硬度为4，比重为5.85至5.95。
+- [矽線石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90ac0f1810.html) — 矽线石（英語：Sillimanite）是一種鋁矽酸鹽，化學式是Al2SiO5。矽線石的命名是為了紀念美國化學家班傑明·西利曼（Benjamin Silliman, 1779-1864）。
+- [矽鎂石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6573fcc121.html) — 矽鎂石（Humite），是棕橙色的半透明玻璃光澤寶石，它在義大利西南部的維蘇威火山群裏被發現。這個含有鐵、鎂和氟與氫的寶石化學公式為(Mg,Fe)7(SiO4)3(F,OH)2
+- [虎眼石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-362d58a6c7.html) — 虎眼石（Tigerite或Tiger's eye），或稱虎睛石，是一種具有貓眼效果的寶石，多呈黃棕色，寶石內帶有仿絲質的光紋。虎眼石是石英的其中一個品種，這種寶石可以利用青石棉纖維硅製作進行假晶替代。硅化的未完成過程所產生的藍色變異種，則稱
+- [蓝纹蕾丝玛瑙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef1ab29a88.html) — 蓝纹玛瑙是一种玛瑙品种，其特征是浅蓝色和白色相间的蕾丝状条纹。直到2017年，其主要产地是纳米比亚一座现已关闭的矿山，尽管在其他地方也发现了类似的材料。蓝纹玛瑙属于脉状玛瑙；在纳米比亚，它形成于侏罗纪时期的辉绿岩中。在宝石加工中，它被用作半
+- [透闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4550410e9f.html) — 透闪石（英語：Tremolite）为一種鏈硅酸盐礦物，屬於角闪石族，通常由富含白云石和石英的沉積物經過變質作用後形成。晶体常以辐射状或柱状排列。透閃石与阳起石（actinolite）、铁阳起石（ferro-actinolite）構成矿物系列
+- [黃銻華](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e851a4a8a8.html) — 黄锑華（英語：Stibiconite）是一种含锑氧化物矿物，化学式为Sb3O6OH。其英文名称来源与希腊语的"stibi"（锑）和"konis"（粉末）。它是烧绿石族的成员。
+- [铋华](https://feng20100326.github.io/obscure-knowledge/entries/wiki-610fb0df2a.html) — 铋华（英語：Bismite）是铋的氧化物矿物三氧化二铋（Bi2O3）天然存在的矿物。矿物一般呈块状或粘土状，不形成宏观晶体。颜色呈绿色至黄色。 它具有8.5至9.5的比重，在非天然金属矿物中是相当高的。
+- [砷华](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e92a09b4d.html) — 砷华（英語：Arsenolite），又称砒石、信石，是一种含砷矿物，化学式为As4O6。它是硫化砷的氧化产物。它通常发现为白色的小八面体，但雄黄或雌黄的杂质可能使其呈粉红色或黄色。它可以与其同质異形体白砷石（As2O3的单斜晶型）以及雄黄、
+- [水绿矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39e3577201.html) — 水绿矾（英語：Melanterite）是水合硫酸亚铁的矿物形式，化学式为FeSO4·7H2O，是胆矾的铁类似物。它会因风化而变成铁矾。它是一种次生硫酸盐矿物，由黄铁矿和白铁矿等原生硫化物矿物在近地表环境中氧化形成。它通常作为旧地下矿井表面上
+- [解理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f77e9c11d.html) — 解理（英語：cleavage）又稱劈理，是礦物學和宝石学的常见术语，指的是礦物或宝石晶体在外力的作用下，沿一定的结晶学方向裂开成光滑平面的性质。这些光滑的平面称为解理面或劈理面。常用与解理平行发育或可能发育的单型符号表示。
+- [石灰華](https://feng20100326.github.io/obscure-knowledge/entries/wiki-057c318ff6.html) — 石灰華，又稱「鈣華」（tufa），是碳酸鈣含量較多的河流、湖泊或泉水所形成的碳酸鈣沉積物。
+- [浓红银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11b2415053.html) — 浓红银矿（英語：Pyrargyrite）是一种含銀和锑的硫盐矿物，组成为Ag3SbS3，是一种重要的银矿石。该矿通常存在于方解石，以及含金方铅矿，天然银，天然砷的矿脉中。
+- [鈾鈦磁鐵礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32cf0b2bb5.html) — 鈾鈦磁鐵礦（Davidite），是一種氧化的稀土礦物，目前它有含鑭元素及含鈰元素兩種形態：
+- [砷鈷鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dcf55b7316.html) — 砷鈷鈣石（英語：Roselite）是一種罕見的砷酸鹽礦物，化學式為Ca2Co(AsO4)2 · 2H2O，其中鈷的部份可能被少量的鎂取代，與砷鈷鎂鈣石形成固溶體系列。
 
 ### 飲料小作品（58 条）
 - [印度滴漏咖啡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0fa58c887.html) — 印度滴漏咖啡（Indian filter coffee）是印度一種甜牛奶咖啡，在南印度特別風行，例如坦米爾納德邦、卡納塔克邦、安得拉邦。
@@ -3617,6 +3682,63 @@
 - [牛腿琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e213ddb40d.html) — 牛腿琴，又称牛巴腿或二弦琴，按其音色也称为“给以”，是侗族的一种传统弓弦乐器，因琴体下端粗大上端纤细，形似牛腿而得名。流行于贵州、广西和湖南等地区。传统上用于侗族民歌和侗戏伴奏，也可用来独奏。
 - [高胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c1dcce43e.html) — 高胡，高音二胡的簡稱，又叫粵胡，是一種弓弦樂器，於1920年代由司徒夢巖及其學生呂文成創制，取代了二弦的位置，成為廣東音樂和粵劇的主要伴奏樂器。
 
+### 軍刀（55 条）
+- [朴刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e36197a24b.html) — 朴（pō）刀也写成博刀、泼刀、或钹刀，是中国古代的一种冷兵器。
+- [刀 (中國)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2445d140c.html) — 在中國，刀泛指所有刃体细长、單邊开锋的格斗冷兵器，以青铜或鋼鐵等金屬材料製成，用單手或雙手舞動，以砍劈方式對敵人造成傷害，在中國武術中有"百兵之膽"的美譽。而與刀形似但雙邊開刃的兵器，稱為劍。
+- [戰鐮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc7e19d71e.html) — 戰鐮（War scythe）是一種長柄武器，由大鐮（Scythe）演變而來。大鐮的鐮身與鐮柄垂直，而戰鐮則是與鐮柄平行，鐮身如同柄的延伸，類似逆刃的長柄刀，戰鐮的樣式比大鐮更適合用來對抗步兵與騎兵。
+- [Wz. 34 佩劍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5637f2b592.html) — wz. 34佩劍（波蘭語：Szabla wz. 34，直译：「34式佩劍」），又稱「盧多維卡」（波蘭語：Ludwikówka）是波蘭開發及生產的佩劍。
+- [瑞士軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-765d062934.html) — 瑞士刀 (英語：Swiss Army knife，直译：「瑞士軍用小刀」；德語：Schweizer Taschenmesser)，又稱為「萬用刀」是一種折疊小刀及多用途工具，最大的特點就是刀身上含有許多工具；由于瑞士军方为士兵配备这类工具刀
+- [佩刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c257d10f1.html) — 佩刀（美國英語：saber；英国英語：sabre；匈牙利語：Szablya），又有不同名稱，宮廷劍、細劍、花劍、銳劍、西洋劍、軍刀，為彎曲刀身與單面刀鋒的西方軍刀。
+- [刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6907d21e60.html) — 刺刀（英語：Bayonet），又稱「槍刺」、「銃劍」或者「銃刀」，为安裝或捆绑在枪管上的匕首、小刀式武器，作为远距武器的近距离防御使用。
+- [費賽二氏戰鬥刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73eb4fd884.html) — 費爾貝恩-賽克斯戰鬥刀（英語：Fairbairn-Sykes Fighting Knife），簡稱費賽二氏戰鬥刀（英語：F-S Fighting Knife）是一種具備雙面刃的匕首。
+- [彈道戰術刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74790443b4.html) — 彈道戰術刀（英語：Ballistic Knife）是一种擁有可拆卸式氣體或彈簧推動刀片的特殊戰術刀。
+- [環刃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89caf3c749.html) — 環刃（天城文：चक्रं；英語：Chakram），又可稱為飛輪、輪刃、戰輪、偃月輪、圓月輪或圓刃，是一種圓環型或半月型鋒刃武器，可以用來砍殺或投擲的武器。
+- [M9刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-63f049cedc.html) — M9刺刀（英語：M9 Bayonet；又稱「M9 MPBS」，英語：M9 Multi Purpose Bayonet System，直译：「多用途刺刀系統」；國家庫藏編號：1095-00-073-9238）是美軍在1984年正式採用的戰場多
+- [格洛克刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0573b97c51.html) — 格洛克刺刀（德語：GLOCK Feldmesser；英語：GLOCK Field Knife）是由格洛克生產的戰場多用途刀和刺刀。
+- [95式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a27992338a.html) — 95式刺刀（英語：QNL-95，全稱「95式多用途刺刀」）是一款中国研製的战场多用途刀和刺刀。
+- [求生刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90e91ab8a4.html) — 求生刀是用于野外环境以生存为主要目的的刀，常使用於失去主要装备的紧急情况。军方将求生刀发给飞行员，以应对飞机被击落的情况。求生刀可以用作诱捕、剥皮、木材切割、木雕等用途。猎人、登山者及户外活动爱好者也会使用求生刀。一些求生刀具有厚重的刀刃，
+- [KCB77刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31424f0fc6.html) — KCB77刺刀（英語：KCB77 Bayonet，北約庫藏編號：1095-12-353-9348）是一款由德国艾克霍恩—索林根公司所生產的多用途刺刀。
+- [81式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b59c033fc0.html) — 81式刺刀是一款中国人民解放军随81式自动步枪同时配用的刺刀。
+- [91式匕首槍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-884644fdc7.html) — 91式匕首槍（英語：QSB-91）是一款由中国国营974厂（九七四厂）研製和生產的自卫用途求生匕首。
+- [NRS匕首槍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d4e3a8828.html) — NRS （俄語：Нож Разведчика Специальный，羅馬化：特殊偵察刀[Нож Разведчика Специальный]） 是一款由前蘇聯（今俄罗斯）中央研究精密機械製造局为特种作战人员在敌后执行特殊任务中近距离内歼
+- [06式水下刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51f74421ff.html) — 06式水下刺刀（英語：QNL-06，全稱「06式水下多功能刺刀」）是一款战场多用途刀、刺刀和潜水刀。
+- [科爾科匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-455cfe21c3.html) — 科爾科匕首（西班牙語：Corvo）是源於智利的刀具。
+- [Mark 3 軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfb9dbca47.html) — Mark 3 軍刀（英語：Ontario Mark 3 Navy (MKIII)），又稱「美國海軍特種作戰開發群Mark 3 Mod 0」，是美國安大略刀具公司設計及生產的多用途戰鬥刀。
+- [Strider SMF](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a0433f125.html) — Strider SMF 是美國的Strider Knives為美國海軍陸戰隊專門研發的折疊刀。
+- [SARK求生刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-547c8b7a3d.html) — SARK求生刀 （英語：Search and Rescue Knife）是美國的Emerson Knives, Inc.專門研發的折疊刀。
+- [空勤人員救生及撤離刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69ce292411.html) — 空勤人員救生及撤離刀（英語：Aircrew Survival Egress Knife）是美國的安大略刀具公司專門研發及生產的軍用刀。
+- [T91刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d757b44735.html) — T91刺刀是中華民國國军所使用的战场多用途刀和刺刀，為T91戰鬥步槍的配件之一。
+- [191式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3ae2b6f7c.html) — 191式刺刀（英語：QNL-191）為一款中国研製的战场多用途刀和刺刀。
+- [NR-40匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89eceee7fd.html) — NR-40（俄語：нож разведчика 40，羅馬化：Nozh razvedchika 40，直译：「40型偵察兵匕首」）為蘇聯在二戰期間生產及配備的戰鬥刀。
+- [V-42細刃匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-860a549bcd.html) — V-42細刃匕首（英語：V-42 stiletto）是美國曾經使用及生產的匕首。
+- [美國海軍陸戰隊突襲兵細刃匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-843242e676.html) — 美國海軍陸戰隊突襲兵細刃匕首（英語：United States Marine Raider stiletto）是美國曾經使用及生產的格鬥軍刀。
+- [Wz. 98軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6a5a82fd8.html) — wz. 98軍刀 （波蘭語：Nóż wojskowy wz. 98，直译：「98式軍刀」) 是波蘭開發及使用的匕首。
+- [SG 2000 WC-F刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f623550da4.html) — SG 2000 WC-F是德國Eickhorn-Solingen GmbH開發的刺刀。
+- [Extrema Ratio Fulcrum](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aec76f0e03.html) — Extrema Ratio Fulcrum是意大利極端武力開發及生產的匕首。
+- [92式三軍儀仗指揮刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8b1b68620.html) — 92式三軍儀仗指揮刀，亦稱「92式指揮刀」或「天下第一刀」，是中華人民共和國研製的佩劍，主要作儀仗用途。
+- [56式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5584172f34.html) — 56式刺刀為中華人民共和國在6KH2刺刀的基礎上改進的刺刀。
+- [T112刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9495d4685a.html) — T112刺刀是中華民國國軍所使用的战场多用途刀和刺刀之一。
+- [UN/BN 805刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce2cb07f9e.html) — UN/BN 805是捷克兵工廠研發及生產的多用途刺刀。
+- [99式傘刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c48e1b4e8b.html) — 99式傘刀是中華人民共和國設計及研製的格鬥軍刀，以取代舊款、功能單一的65式傘兵刀。
+- [M1942刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34e6e3c52b.html) — M1942刺刀（英語：M1942 Bayonet）是美國在二戰時開發及使用的刺刀。
+- [警用制式刀具](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfa5f699c3.html) — 警用制式刀具是由中華人民共和國研製及生產的多用途刀，為中华人民共和国人民警察的制式裝備之一。
+- [卡巴刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c019911fca.html) — 卡巴刀（英語：KA-BAR）是美國多用途戰鬥刀的品牌，由卡巴刀具製造公司（英語：KA-BAR Knives, Inc）製造。
+- [布伊刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-924e2ec090.html) — 布伊刀（英語：Bowie knife），是一種特殊風格的美國匕首，在十九世紀時出現，由上校詹姆斯·布伊（James Bowie）設計，刀匠詹姆斯·布拉克（James Black）製造。後來有許多製造者，繼承它的風格，使得這個類型的刀具，都被
+- [史懷哲軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dcce72656.html) — 史懷哲軍刀（Schweizersäbel），軍刀之一種，出現於16世紀的瑞士，為歐洲最早使用的軍刀之一。
+- [OKC-3S刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd17895e0f.html) — OKC-3S是由安大略刀具公司（英語：Ontario Knife Company）研發及生產的多用途刀和刺刀。
+- [87式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3853b45e70.html) — 87式刺刀（英語：QNL-87，全稱「87式多用途刺刀」）是一款由中国人民解放军随87式自动步枪同时配用的战场多用途刀和刺刀。
+- [M3格鬥刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-215f6274a9.html) — M3格鬥刀（英語：M3 fighting knife，又稱：M3戰壕刀）是一款由美國於1943年3月首度發配的美國軍用格鬥軍刀。
+- [82-2式匕首槍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-29f2b6d9ca.html) — 82-2式匕首槍是由中国华东工程学院为特種警察研製，由972厂生產的自卫用途求生匕首。
+- [11式匕首枪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-93f39e10bc.html) — 11式匕首槍（英語：QSB-11）是一款由中华人民共和国国营974厂（九七四厂）研製和生產、內建4發式击發机构的自卫用途求生匕首。
+- [CAN 2000式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa539a146d.html) — CAN2000/2005式刺刀（英語：CAN Bayonet 2000/2005）是加拿大武装部队现役装备的多用途步兵刺刀。
+- [KM2000](https://feng20100326.github.io/obscure-knowledge/entries/wiki-483014ee56.html) — KM2000（德語：Kampfmesser 2000，直译：「戰鬥刀 2000」）為德國Eickhorn-Solingen GmbH製造的戰鬥刀。
+- [6KH9刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3309e856af.html) — 6KH9刺刀（俄語：6Х9）是俄罗斯KAMPO公司所生產的制式多用途刺刀。
+- [Wz. 92軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16c940378c.html) — wz. 92軍刀（波蘭語：Nóż wojskowy wz. 92，直译：「92式軍刀」）是波蘭開發及使用的匕首。
+- [NR-43匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-08a668baaf.html) — NR-43（俄語：нож разведчика 43，羅馬化：Nozh razvedchika 43，直译：「43型偵察兵匕首」），又稱「櫻桃」（俄語：Вишня，羅馬化：Vishnya），為蘇聯在NR-40匕首的基礎上改進的戰鬥刀，並且配
+- [65式傘兵刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d708d52e74.html) — 65式傘兵刀是中華人民共和國的格鬥軍刀。
+- [53式偵察兵匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-63ee0646bc.html) — 53式偵察兵匕首是中華人民共和國研製的格鬥軍刀。
+- [Gerber Mark II](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2956df1a52.html) — Gerber Mark II是美國的Gerber Legendary Blades研發及生產的匕首。
+
 ### 建築構件（55 条）
 - [走火通道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-beb145c284.html) — 走火通道發生火災時的緊急逃生通道。通道內不應有任何物件阻塞，牆及天花、地板、樓級以防火物料建築，緊急出口的設置是經常掩蔽的防煙門。
 - [楼梯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95a6af547b.html) — 樓梯是用於連接較大垂直距離的建築設計，原理是將此垂直距離切分為小段的垂直距離，稱為一級或一階樓梯，或稱為踏步。樓梯可能是直線的、螺旋形的，或可以由兩個以上的樓梯以某個角度連接而成。特殊類型的樓梯包含電動扶梯以及摺梯，有著與樓梯相同功能的設計
@@ -3673,117 +3795,6 @@
 - [陽臺式窗欄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e4c1883fd.html) — 陽臺式窗欄（英語：balconet、balconette）是一个建築術語，意指假阳台，用於描述落地窗外的欄杆，並且在窗戶打開時具有陽台的外觀。這種欄杆在法國、葡萄牙、西班牙和義大利是常見的建築形式。受威廉·莎士比亚的《罗密欧与朱丽叶》中的場
 - [观景楼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-943c9bbbab.html) — 观景楼（義大利語：Belvidere，意为“美丽的景色”；法語：Belvédère）是一种建筑结构，用于一览全景。该术语既可用于建筑物上部的房间或屋顶上的结构，也可用于花园或公园中的独立亭子。其可以为任何形式或风格，包括角楼、圓頂或露天平台
 - [書庫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a424396fec.html) — 书库通常指图书馆建筑内的用于存放书籍的区域，与阅览区相对。書庫區域通道狭窄，而且具有多個以及多层结构的铁制或钢制书架系统，该系统于19世纪逐渐发展起来，以满足日益增长的藏书空间需求。开放式书库允许读者进入书库自行浏览藏书；封閉式书库则意味着
-
-### 軍刀（54 条）
-- [朴刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e36197a24b.html) — 朴（pō）刀也写成博刀、泼刀、或钹刀，是中国古代的一种冷兵器。
-- [刀 (中國)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2445d140c.html) — 在中國，刀泛指所有刃体细长、單邊开锋的格斗冷兵器，以青铜或鋼鐵等金屬材料製成，用單手或雙手舞動，以砍劈方式對敵人造成傷害，在中國武術中有"百兵之膽"的美譽。而與刀形似但雙邊開刃的兵器，稱為劍。
-- [戰鐮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc7e19d71e.html) — 戰鐮（War scythe）是一種長柄武器，由大鐮（Scythe）演變而來。大鐮的鐮身與鐮柄垂直，而戰鐮則是與鐮柄平行，鐮身如同柄的延伸，類似逆刃的長柄刀，戰鐮的樣式比大鐮更適合用來對抗步兵與騎兵。
-- [Wz. 34 佩劍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5637f2b592.html) — wz. 34佩劍（波蘭語：Szabla wz. 34，直译：「34式佩劍」），又稱「盧多維卡」（波蘭語：Ludwikówka）是波蘭開發及生產的佩劍。
-- [瑞士軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-765d062934.html) — 瑞士刀 (英語：Swiss Army knife，直译：「瑞士軍用小刀」；德語：Schweizer Taschenmesser)，又稱為「萬用刀」是一種折疊小刀及多用途工具，最大的特點就是刀身上含有許多工具；由于瑞士军方为士兵配备这类工具刀
-- [佩刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c257d10f1.html) — 佩刀（美國英語：saber；英国英語：sabre；匈牙利語：Szablya），又有不同名稱，宮廷劍、細劍、花劍、銳劍、西洋劍、軍刀，為彎曲刀身與單面刀鋒的西方軍刀。
-- [刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6907d21e60.html) — 刺刀（英語：Bayonet），又稱「槍刺」、「銃劍」或者「銃刀」，为安裝或捆绑在枪管上的匕首、小刀式武器，作为远距武器的近距离防御使用。
-- [費賽二氏戰鬥刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73eb4fd884.html) — 費爾貝恩-賽克斯戰鬥刀（英語：Fairbairn-Sykes Fighting Knife），簡稱費賽二氏戰鬥刀（英語：F-S Fighting Knife）是一種具備雙面刃的匕首。
-- [彈道戰術刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74790443b4.html) — 彈道戰術刀（英語：Ballistic Knife）是一种擁有可拆卸式氣體或彈簧推動刀片的特殊戰術刀。
-- [環刃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89caf3c749.html) — 環刃（天城文：चक्रं；英語：Chakram），又可稱為飛輪、輪刃、戰輪、偃月輪、圓月輪或圓刃，是一種圓環型或半月型鋒刃武器，可以用來砍殺或投擲的武器。
-- [M9刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-63f049cedc.html) — M9刺刀（英語：M9 Bayonet；又稱「M9 MPBS」，英語：M9 Multi Purpose Bayonet System，直译：「多用途刺刀系統」；國家庫藏編號：1095-00-073-9238）是美軍在1984年正式採用的戰場多
-- [格洛克刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0573b97c51.html) — 格洛克刺刀（德語：GLOCK Feldmesser；英語：GLOCK Field Knife）是由格洛克生產的戰場多用途刀和刺刀。
-- [95式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a27992338a.html) — 95式刺刀（英語：QNL-95，全稱「95式多用途刺刀」）是一款中国研製的战场多用途刀和刺刀。
-- [求生刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90e91ab8a4.html) — 求生刀是用于野外环境以生存为主要目的的刀，常使用於失去主要装备的紧急情况。军方将求生刀发给飞行员，以应对飞机被击落的情况。求生刀可以用作诱捕、剥皮、木材切割、木雕等用途。猎人、登山者及户外活动爱好者也会使用求生刀。一些求生刀具有厚重的刀刃，
-- [KCB77刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31424f0fc6.html) — KCB77刺刀（英語：KCB77 Bayonet，北約庫藏編號：1095-12-353-9348）是一款由德国艾克霍恩—索林根公司所生產的多用途刺刀。
-- [81式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b59c033fc0.html) — 81式刺刀是一款中国人民解放军随81式自动步枪同时配用的刺刀。
-- [91式匕首槍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-884644fdc7.html) — 91式匕首槍（英語：QSB-91）是一款由中国国营974厂（九七四厂）研製和生產的自卫用途求生匕首。
-- [NRS匕首槍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d4e3a8828.html) — NRS （俄語：Нож Разведчика Специальный，羅馬化：特殊偵察刀[Нож Разведчика Специальный]） 是一款由前蘇聯（今俄罗斯）中央研究精密機械製造局为特种作战人员在敌后执行特殊任务中近距离内歼
-- [06式水下刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51f74421ff.html) — 06式水下刺刀（英語：QNL-06，全稱「06式水下多功能刺刀」）是一款战场多用途刀、刺刀和潜水刀。
-- [科爾科匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-455cfe21c3.html) — 科爾科匕首（西班牙語：Corvo）是源於智利的刀具。
-- [Mark 3 軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfb9dbca47.html) — Mark 3 軍刀（英語：Ontario Mark 3 Navy (MKIII)），又稱「美國海軍特種作戰開發群Mark 3 Mod 0」，是美國安大略刀具公司設計及生產的多用途戰鬥刀。
-- [Strider SMF](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a0433f125.html) — Strider SMF 是美國的Strider Knives為美國海軍陸戰隊專門研發的折疊刀。
-- [SARK求生刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-547c8b7a3d.html) — SARK求生刀 （英語：Search and Rescue Knife）是美國的Emerson Knives, Inc.專門研發的折疊刀。
-- [空勤人員救生及撤離刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69ce292411.html) — 空勤人員救生及撤離刀（英語：Aircrew Survival Egress Knife）是美國的安大略刀具公司專門研發及生產的軍用刀。
-- [T91刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d757b44735.html) — T91刺刀是中華民國國军所使用的战场多用途刀和刺刀，為T91戰鬥步槍的配件之一。
-- [191式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3ae2b6f7c.html) — 191式刺刀（英語：QNL-191）為一款中国研製的战场多用途刀和刺刀。
-- [NR-40匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89eceee7fd.html) — NR-40（俄語：нож разведчика 40，羅馬化：Nozh razvedchika 40，直译：「40型偵察兵匕首」）為蘇聯在二戰期間生產及配備的戰鬥刀。
-- [V-42細刃匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-860a549bcd.html) — V-42細刃匕首（英語：V-42 stiletto）是美國曾經使用及生產的匕首。
-- [美國海軍陸戰隊突襲兵細刃匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-843242e676.html) — 美國海軍陸戰隊突襲兵細刃匕首（英語：United States Marine Raider stiletto）是美國曾經使用及生產的格鬥軍刀。
-- [Wz. 98軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6a5a82fd8.html) — wz. 98軍刀 （波蘭語：Nóż wojskowy wz. 98，直译：「98式軍刀」) 是波蘭開發及使用的匕首。
-- [SG 2000 WC-F刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f623550da4.html) — SG 2000 WC-F是德國Eickhorn-Solingen GmbH開發的刺刀。
-- [Extrema Ratio Fulcrum](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aec76f0e03.html) — Extrema Ratio Fulcrum是意大利極端武力開發及生產的匕首。
-- [92式三軍儀仗指揮刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8b1b68620.html) — 92式三軍儀仗指揮刀，亦稱「92式指揮刀」或「天下第一刀」，是中華人民共和國研製的佩劍，主要作儀仗用途。
-- [56式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5584172f34.html) — 56式刺刀為中華人民共和國在6KH2刺刀的基礎上改進的刺刀。
-- [T112刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9495d4685a.html) — T112刺刀是中華民國國軍所使用的战场多用途刀和刺刀之一。
-- [UN/BN 805刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce2cb07f9e.html) — UN/BN 805是捷克兵工廠研發及生產的多用途刺刀。
-- [99式傘刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c48e1b4e8b.html) — 99式傘刀是中華人民共和國設計及研製的格鬥軍刀，以取代舊款、功能單一的65式傘兵刀。
-- [M1942刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34e6e3c52b.html) — M1942刺刀（英語：M1942 Bayonet）是美國在二戰時開發及使用的刺刀。
-- [警用制式刀具](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfa5f699c3.html) — 警用制式刀具是由中華人民共和國研製及生產的多用途刀，為中华人民共和国人民警察的制式裝備之一。
-- [卡巴刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c019911fca.html) — 卡巴刀（英語：KA-BAR）是美國多用途戰鬥刀的品牌，由卡巴刀具製造公司（英語：KA-BAR Knives, Inc）製造。
-- [布伊刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-924e2ec090.html) — 布伊刀（英語：Bowie knife），是一種特殊風格的美國匕首，在十九世紀時出現，由上校詹姆斯·布伊（James Bowie）設計，刀匠詹姆斯·布拉克（James Black）製造。後來有許多製造者，繼承它的風格，使得這個類型的刀具，都被
-- [史懷哲軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dcce72656.html) — 史懷哲軍刀（Schweizersäbel），軍刀之一種，出現於16世紀的瑞士，為歐洲最早使用的軍刀之一。
-- [OKC-3S刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd17895e0f.html) — OKC-3S是由安大略刀具公司（英語：Ontario Knife Company）研發及生產的多用途刀和刺刀。
-- [87式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3853b45e70.html) — 87式刺刀（英語：QNL-87，全稱「87式多用途刺刀」）是一款由中国人民解放军随87式自动步枪同时配用的战场多用途刀和刺刀。
-- [M3格鬥刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-215f6274a9.html) — M3格鬥刀（英語：M3 fighting knife，又稱：M3戰壕刀）是一款由美國於1943年3月首度發配的美國軍用格鬥軍刀。
-- [82-2式匕首槍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-29f2b6d9ca.html) — 82-2式匕首槍是由中国华东工程学院为特種警察研製，由972厂生產的自卫用途求生匕首。
-- [11式匕首枪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-93f39e10bc.html) — 11式匕首槍（英語：QSB-11）是一款由中华人民共和国国营974厂（九七四厂）研製和生產、內建4發式击發机构的自卫用途求生匕首。
-- [CAN 2000式刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa539a146d.html) — CAN2000/2005式刺刀（英語：CAN Bayonet 2000/2005）是加拿大武装部队现役装备的多用途步兵刺刀。
-- [KM2000](https://feng20100326.github.io/obscure-knowledge/entries/wiki-483014ee56.html) — KM2000（德語：Kampfmesser 2000，直译：「戰鬥刀 2000」）為德國Eickhorn-Solingen GmbH製造的戰鬥刀。
-- [6KH9刺刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3309e856af.html) — 6KH9刺刀（俄語：6Х9）是俄罗斯KAMPO公司所生產的制式多用途刺刀。
-- [Wz. 92軍刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16c940378c.html) — wz. 92軍刀（波蘭語：Nóż wojskowy wz. 92，直译：「92式軍刀」）是波蘭開發及使用的匕首。
-- [NR-43匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-08a668baaf.html) — NR-43（俄語：нож разведчика 43，羅馬化：Nozh razvedchika 43，直译：「43型偵察兵匕首」），又稱「櫻桃」（俄語：Вишня，羅馬化：Vishnya），為蘇聯在NR-40匕首的基礎上改進的戰鬥刀，並且配
-- [65式傘兵刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d708d52e74.html) — 65式傘兵刀是中華人民共和國的格鬥軍刀。
-- [53式偵察兵匕首](https://feng20100326.github.io/obscure-knowledge/entries/wiki-63ee0646bc.html) — 53式偵察兵匕首是中華人民共和國研製的格鬥軍刀。
-
-### 礦物小作品（53 条）
-- [安山岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4850b85d18.html) — 安山岩（英語：andesite）密度約為2.5 - 2.8g/cm3，是一种中性火山喷出岩，是造山带最普通的火山岩，其中含有斑晶，斑晶是中性斜长石，深色矿物有辉石、角闪石，基质为隐晶质，由斜长石和极少量正长石或石英组成。主要含有的矿物是铁、
-- [合紋石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dee6e5f612.html) — 合紋石是在八面體隕鐵的鐵隕石內發現的由鎳紋石和錐紋石混合的細小顆粒狀礦物，它經常出現在較大的錐紋石和鎳紋石構成的魏德曼花紋的空隙中。
-- [脆硫锑铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-142fe8f097.html) — 脆硫锑铅矿（英語：Jamesonite）是一种含铅，铁，锑的硫盐矿物，化学组成为Pb4FeSb6S14。如果有锰部分替换了铁，则称脆硫锰铅矿（benavidesite）。有灰黑色金属光泽，是少见的形成纤维状或针状晶体的硫盐矿物。也可见菱形晶
-- [红锑镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee1cb8e8cb.html) — 红锑镍是镍锑矿物之一，其化学式为NiSb。红锑镍是一个铜红色且不透明的金属，它以六方 - 双六方双锥体晶系的。它通常以巨型肾形形成，但被观察为片状晶体。它的摩氏硬度为3.5-4，其比重为8.23。
-- [硬柱石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34cb2b8862.html) — 硬柱石（英語：lawsonite）是一種礦物，化學式為CaAl2Si2O7(OH)2•H2O.，屬正交晶系。硬度8，比重3.09。
-- [沸石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e8a0f8fa1.html) — 沸石相（英語：zeolite facies）是一種在低度變質作用下的礦物組合。通常被認為是沈積物的成岩過程與葡萄石-绿纤石相之間的過渡相。後者這是中洋脊擴張中心周圍洋殼海底變質的標誌。由於不需要區域造山變質作用，沸石相和葡萄石-绿纤石相被認
-- [硅铈石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7523bb7021.html) — 硅铈石（英語：Cerite）是一种含铈的复杂硅酸盐矿物族，化学式为(Ce,La,Ca)9(Mg,Fe3+)(SiO4)6(SiO3OH)(OH)3.铈和镧的含量随富铈品种（铈硅铈石，英語：cerite-(Ce)）和富镧品种（镧硅铈石，英語：
-- [硼酸鹽礦物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4520442e3.html) — 硼酸鹽礦物是含有硼酸根陰離子團的礦物。硼酸鹽（BO3）單元可以聚合，類似於矽酸鹽礦物類的SiO4單元。這會產生B2O5、B3O6、B2O4陰離子以及更複雜的結構，包括氫氧根或鹵素陰離子。[B(O,OH)4]−陰離子也存在。
-- [白硒铁矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca81a7306c.html) — 白硒鐵礦（英語：Ferroselite）又稱斜方鐵硒礦為一種硒化物礦物，是等軸晶系Dzharkenite的同質異形體，化學式同為FeSe2。白硒鐵礦於1955年在西伯利亞圖瓦Ust' Uyuk的鈾礦床首次被記錄。其英文名稱跟該礦物的成分有關
-- [白鈹石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2cf14ac99.html) — 白鈹石（英語：Leucophanite）是一種鏈矽酸鹽礦物，化學式為(Na,Ca)2BeSi2(O.OH.F)7。 其中可能會有可取代鈣的鈰。
-- [輝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ded91d311.html) — 輝銅礦（Chalcocite）是一種黑色到灰色的礦物，分子式為Cu2S，通常可以在沉積岩中發現。輝銅礦是煉銅主要的礦砂，因為銅佔它的成分比例很高(在輝銅礦礦裡有67%的原子是銅原子，而幾乎佔了80%的重量。)而且很容易就可以把銅和硫分開。目
-- [靛铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22f4f5146.html) — 靛銅礦（英語：Covellite）是一種稀有的含銅硫化物礦物，化學式為CuS。這種靛藍色礦物通常是一種含量有限的次生礦物，雖然本身並不是重要的銅礦石，但它為礦物收藏家所知。
-- [黝锡矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13b06bcece.html) — 黝锡矿（又称黄锡矿）是一種含硫、銅、鐵、錫的礦物，分子式為Cu2FeSnS4。它的要用途是用來煉錫和銅。黝錫礦中，錫佔了所有重量的28%，鐵13%，銅30% ，硫30%。它存在于热液脉型矿床，与黄铜矿，闪锌矿，黝铜矿，砷黄铁矿，黄铁矿，锡石
-- [砷黃鐵礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-691d33b467.html) — 砷黄铁矿（英語：Arsenopyrite），也称毒砂，是一种复合硫化物矿物，属于毒砂亚族。它的化学式为Fe(AsS)，高温形成的毒砂富含砷，低温形成的富含硫。通常毒砂为锡白色至钢灰色，表面常带浅黄的锖色，具金属光泽。灼烧后具磁性，锤击后散发
-- [硫铜银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c544c4dc0.html) — 硫铜银矿（英語：Stromeyerite）是一种铜和銀的硫化物矿物，化学式为AgCuS。它是不透明的正交晶系晶体，颜色在蓝灰色至深蓝色之间。
-- [孔賽石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-009140ba00.html) — 孔賽石（英語：Kunzite）屬鋰輝石的變種，由地質學家George Frederick Kunz最先鑑別出，因此以他的姓氏Kunz作為孔賽石的名稱Kunzite。
-- [紫铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-649b2b2d05.html) — 紫铁矾（英語：Quenstedtite）是一种少见的硫酸铁矿物，化学式为Fe2(SO4)3·11H2O。它是白色或紫色的三斜晶系晶体。在富含黄铁矿的矿体氧化带中发现，特别是在干旱气候下。它最初于1888年在智利阿塔卡马大区的科皮亞波省内的T
-- [水锌矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f65ff1196.html) — 水锌矾（英語：Gunningite）是水镁矾族的一种矿物，化学式为(Zn,Mn)SO4·H2O，其名称來自加拿大地质调查局暨不列颠哥伦比亚大学的教授亨利·塞西尔·冈宁（1901—1991）。
-- [铁矾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a09fb35e1a.html) — 铁矾（英語：Siderotil）是一种水合硫酸亚铁矿物，化学式为FeSO4·5H2O，由水绿矾风化失水形成。铜通常代替结构中的铁。它通常以纤维状或粉状结壳的形式出现，但也可能以针状三斜晶体的形式出现。
-- [草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9fd4a2c0d.html) — 草酸鈣石（英語：Weddellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·2H2O。因在南極洲附近的威德爾海底部沉積物中發現的毫米大小的晶體而得名。有時，草酸鈣石會部分脫水成水草酸鈣石，在草酸鈣石的短四方雙錐體之後形成粒狀水草酸鈣
-- [水草酸鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4b92bf88.html) — 水草酸鈣石（英語：Whewellite）是草酸鈣的一種礦物形式，化學式為CaC2O4·H2O。由於其有機成分，它被認為具有間接的生物來源，這一假設在煤和沈積岩結核中的存在而得到支持。然而它在熱液礦床中，這種生物來源似乎不可能的地方也能被發現
-- [黝銅礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5924a024b4.html) — 黝銅礦是一種銅、銻的硫盐礦物，分子式為(Cu,Fe)12Sb4S13，通常與銅、銀、鉛和鋅的礦物共生，雖然黝銅礦的主要成分是銅，但有的時候會被銀、鋅、汞、鐵等物質置換，例如如銀黝銅礦、黑黝銅礦（含汞）。銀黝銅礦的銀含量高達18%，所以有的时
-- [珍珠石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a25b8f818b.html) — 珍珠石（英語：Nacrite）是一種頁矽酸鹽礦物，屬於黏土礦物的一種，其化學是為Al2(Si2O5)(OH)4，與高嶺石、禾樂石、狄克石為同質異形體。屬於單斜晶系，需要透過X射线衍射仪（XRD）分析來進行鑑定。
-- [马氏体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ab4abaa8e.html) — 麻田散鐵 (英語：Martensite)，若母相元素為鐵，則可稱為麻田散鐵。其為纯金属或合金从某一固相转变成另一固相时的产物；在转变过程中，原子不扩散，化学成分不改变，但晶格发生变化，同时新旧相间维持一定的位向关系并且具有切变共格的特征。
-- [橄榄铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07a923d7fc.html) — 橄榄铜矿（英語：Olivenite）是一種砷酸銅礦物，化學式為Cu2(AsO4)(OH)，結晶型態屬於單斜晶系（假斜方晶系），為熱液銅礦床氧化帶中很常見的次生砷酸銅礦物。
-- [淡红银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be8578c830.html) — 淡红银矿（英語：Proustite）是一种含银、砷的硫盐矿物，组成为Ag3AsS3，是一种重要的银矿石。与浓红银矿类质同晶但罕见共生。
-- [砷铁镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6a19c835d.html) — 砷铁镍（英語：Oregonite），分子式为Ni2FeAs2，此名称是由美国俄勒冈州的Josephine Creek对包含镍+铁+砷化物矿物的矿物的第一次描述。
-- [藩市杂岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ecb050b7a1.html) — 藩市杂岩（英語：Franciscan complex）
-- [蓝闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c96dfce96.html) — 蓝闪石（英語：Glaucophane）是一種雙鏈矽酸鹽礦物，属于角闪石族的单斜角闪石亚族，化學式為 □Na2(Mg3Al2)Si8O22(OH)2，屬單斜晶系。硬度6~6.5，比重3.1~3.2。
-- [硫砷铊铅矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-182999b909.html) — 硫砷铊铅矿（英語：Hutchinsonite），也稱紅鉈鉛礦，是一種含砷、铊和鉛的硫代酸鹽礦物，化学式為(Tl,Pb)2As5S9。硫砷铊铅矿是一種稀有的熱液礦物。
-- [鎳華](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fa75e7025.html) — 鎳華（英語：Annabergite）是一種含鎳砷酸鹽礦物，化學式為Ni3(AsO4)2·8H2O，與藍鐵礦和鈷華同構。晶體通常很微小且呈現毛細管狀，不過非常罕見，多數以軟土塊和結殼的形式出現。顏色呈現蘋果是其最大特徵之一。鎳華的英文名稱有很
-- [鉻鉀礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d63f209b92.html) — 鉻鉀礦（英語：Lópezite）是重鉻酸鉀的礦物形式，化學式為K2Cr2O7。它以三斜晶系結晶。
-- [异剥辉石橄榄岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7c68b665f.html) — 异剥辉石橄榄岩（英語：Wehrlite） 是一種超基性岩石，是橄欖石和單斜輝石的混合物。 它是橄欖岩的一種， 含
-- [塊矽鎂石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e712940e6.html) — 塊矽鎂石（英語：Norbergite）是一種岛硅酸盐礦物，分子式為 Mg3(SiO4)(F,OH)2。 它是矽鎂石組的成員。
-- [鎂菱鐵閃石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d22d5e4d72.html) — 鎂菱鐵閃石（英語：Magnesiocummingtonite）是角閃石礦物系列的菱鐵閃石-鐵閃石固溶系列的富含鎂的終礦物，具成分為：(Mg)7Si8O22(OH)2。
-- [铁云母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e2c8029e8.html) — 鐵雲母（英語：Annite）又稱羥鐵雲母為頁矽酸鹽礦物雲母族中的一種礦物，化學式為KFe2+3(AlSi3O10)(OH)2。作為黑雲母固溶體系列鐵的端元礦物，相對於富含鎂的金雲母的富鐵類比物。鐵雲母為單斜晶系，具有板狀晶體和假六邊形輪廓的
-- [鎂膨潤石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0986814ee.html) — 鎂膨潤石（英語：Saponite）又稱皂石，是一種頁矽酸鹽礦物，也是黏土礦物的一種。該礦物於1840年首次被瑞典化學家Lars Fredrik Svanberg描述。由於表面油脂光澤加上如同肥皂的外觀，因此英文名稱來自拉丁文sap，意思為肥
-- [硫钌矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf4915d1b3.html) — 硫钌矿（英語：Laurite）是一种黑色不透明矿物，为金属钌的硫化物矿物，化学式为RuS2，晶体属立方晶系黄铁矿族结构。在世界各地均有分布，但十分稀少。
-- [車輪礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a9af62778.html) — 車輪礦（英語：Bournonite）是一种硫代酸盐矿物，是铅和铜的三硫代锑酸盐，化学式为PbCuSbS3。
-- [碲银矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adfdf89de7.html) — 碲银矿（Hessite）是一种柔软的灰色矿物，化学组成是碲化银（Ag2Te），结构上属单斜晶系。其学名以化学家杰迈因·亨利·盖斯(1802–1850)命名，因他本人研究过这种矿物。
-- [銀星石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-567b9e5b08.html) — 銀星石（英語：Wavellite），是一種磷酸鹽礦物，是由磷灰石所變化而成的二次礦石。切面有放射形和球形等多種形態，橫切面會顯示放射性的光亮色彩。
-- [葡萄石-绿纤石相](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff94f58d95.html) — 葡萄石-绿纤石相（英語：prehnite-pumpellyite facies）是海洋地殼在中洋脊擴張中心周圍的變質岩相。它是介於沸石相和綠片岩相之間的過渡變質產物，溫度範圍為 250 至 350 °C，壓力範圍約為 2 至 7 千巴。礦物
-- [砷鈷鎂鈣石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-694f5ec28f.html) — 砷鈷鎂鈣石（英語：Wendwilsonite）又稱水砷鎂鈣石，為一種砷酸鹽礦物，其化學式為Ca2Mg(AsO4)2 · 2H2O，與砷鎂鈣石為同質異形體，其中鎂的部分常常被鈷取代，並與砷鈷鈣石形成固溶體系列。
-- [鈉紅沸石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f9b185ae7.html) — 鈉紅沸石（英語：Barrerite）是一種網矽酸鹽礦物沸石族的一種礦物，也是稀有的沸石之一。其化學是為Na2(Si7Al2)O18 · 6H2O，通常不會很純，其中部分的鈉容易被鉀或鈣取代，因此有時候寫成(Na,K,Ca)2(Si7Al2)
-- [块砷镍矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4c94bd316.html) — 块砷镍矿（英语：Aerugite）是一种罕见的复杂砷酸镍矿物，分子式为Ni9(AsO4)2AsO6。它形成绿色至深蓝绿色的三方晶体。莫氏硬度为4，比重为5.85至5.95。
-- [矽線石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90ac0f1810.html) — 矽线石（英語：Sillimanite）是一種鋁矽酸鹽，化學式是Al2SiO5。矽線石的命名是為了紀念美國化學家班傑明·西利曼（Benjamin Silliman, 1779-1864）。
-- [矽鎂石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6573fcc121.html) — 矽鎂石（Humite），是棕橙色的半透明玻璃光澤寶石，它在義大利西南部的維蘇威火山群裏被發現。這個含有鐵、鎂和氟與氫的寶石化學公式為(Mg,Fe)7(SiO4)3(F,OH)2
-- [虎眼石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-362d58a6c7.html) — 虎眼石（Tigerite或Tiger's eye），或稱虎睛石，是一種具有貓眼效果的寶石，多呈黃棕色，寶石內帶有仿絲質的光紋。虎眼石是石英的其中一個品種，這種寶石可以利用青石棉纖維硅製作進行假晶替代。硅化的未完成過程所產生的藍色變異種，則稱
-- [蓝纹蕾丝玛瑙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef1ab29a88.html) — 蓝纹玛瑙是一种玛瑙品种，其特征是浅蓝色和白色相间的蕾丝状条纹。直到2017年，其主要产地是纳米比亚一座现已关闭的矿山，尽管在其他地方也发现了类似的材料。蓝纹玛瑙属于脉状玛瑙；在纳米比亚，它形成于侏罗纪时期的辉绿岩中。在宝石加工中，它被用作半
-- [透闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4550410e9f.html) — 透闪石（英語：Tremolite）为一種鏈硅酸盐礦物，屬於角闪石族，通常由富含白云石和石英的沉積物經過變質作用後形成。晶体常以辐射状或柱状排列。透閃石与阳起石（actinolite）、铁阳起石（ferro-actinolite）構成矿物系列
-- [黃銻華](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e851a4a8a8.html) — 黄锑華（英語：Stibiconite）是一种含锑氧化物矿物，化学式为Sb3O6OH。其英文名称来源与希腊语的"stibi"（锑）和"konis"（粉末）。它是烧绿石族的成员。
-- [铋华](https://feng20100326.github.io/obscure-knowledge/entries/wiki-610fb0df2a.html) — 铋华（英語：Bismite）是铋的氧化物矿物三氧化二铋（Bi2O3）天然存在的矿物。矿物一般呈块状或粘土状，不形成宏观晶体。颜色呈绿色至黄色。 它具有8.5至9.5的比重，在非天然金属矿物中是相当高的。
-- [砷华](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e92a09b4d.html) — 砷华（英語：Arsenolite），又称砒石、信石，是一种含砷矿物，化学式为As4O6。它是硫化砷的氧化产物。它通常发现为白色的小八面体，但雄黄或雌黄的杂质可能使其呈粉红色或黄色。它可以与其同质異形体白砷石（As2O3的单斜晶型）以及雄黄、
 
 ### 天文小作品（52 条）
 - [NEODyS](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83c536fa18.html) — NEODyS（Near Earth Objects Dynamic Site，近地天体动态网站）是一个位于意大利的跟踪所有近地小行星，包括计算轨道数据和评估撞击威胁的服务。加上NASA喷气推进实验室的近地小行星跟踪项目，这是获得关于近地天体
@@ -6283,6 +6294,39 @@
 - [屋顶长生草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67caa6145c.html) — 屋顶长生草（学名：Sempervivum tectorum），又称长生草、观音莲，是景天科长生草属的一种多年生肉质植物，常作为观赏植物栽培，原产于欧洲，北美洲部分地区有逸生或归化。
 - [柑橘属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53d7206ea8.html) — 柑橘属（学名：Citrus）是芸香科的一个属，其下物种有乔木和灌木。一些重要的水果属于该属，如橙、柠檬、葡萄柚、柚、柑、橘、枳、金柑和青柠等。柑橘属原产于南亚、东亚、东南亚、美拉尼西亚和澳大利亚。这些地区原住民文明有悠久的驯化和种植各类柑橘
 
+### 毒品（31 条）
+- [海洛因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7d489d3a3.html) — 海洛因（英語：heroin）即二乙酰吗啡（diacetylmorphine），俗稱白粉，是一種阿片类物质。因其能帶來欣快感，而被當作娛樂性用藥使用。某些國家將其作為醫療用藥，用來緩解疼痛或鴉片類藥物替代療法。常見的給藥方式為靜脈注射，但也可
+- [派對用精神科藥物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68901081d5.html) — 派對用精神科藥物（英語：Party Pills）是一種從2000年代開始興起的混合型精神科藥物，由摇头丸（ecstasy，即MDMA或香港俗稱「E仔」的毒品）发展而来，现主要在澳大利亞、紐西蘭等曾允许使用「娛樂性藥物」来「助興」的地區泛濫。
+- [浴鹽 (毒品)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d729f7378.html) — 浴鹽，也稱為PABS，在英國又稱猴屑（Monkey dust），是一類娛樂用的狡詐家藥物。此名源自毒販為販賣此藥物用浴鹽名稱模仿浴鹽性質，以達到使用者在用此毒品淋浴時，不知不覺產生興奮作用的效果。 白粉末、顆粒、和晶體外觀和埃普索鹽（Eps
+- [毒品](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5eee6d08fb.html) — 毒品（英語：illegal drug）指可以出于娱乐用途等非醫療目的，使人产生依赖性、反复使用、成瘾的精神活性药物或麻醉药物。毒品是一个在中文语境中特有的词汇，其他语言如英文称为禁药（英語：prohibited drug）。砒霜、二氯松、氰
+- [可卡因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-165dd4a1a7.html) — 可卡因（英語：cocaine，C₆H₅COOC₇(COOCH₃)H₁₀N(CH₃)，其中-COOCH₃位于莨菪烷官能团C₇H₁₀N的2位），又譯為古柯碱，学名苯甲酰芽子碱甲酯，是古柯含有的多种芽子碱衍生生物碱之一。芽子碱衍生物属于莨菪烷類生
+- [毒枭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0e4f7aa8c.html) — 毒梟（drug lord、drug baron、kingpin、lord of drugs）或毒王是贩毒集团的犯罪头目。
+- [霹雳可卡因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb4ce68bb2.html) — 霹雳可卡因（英語：Crack cocaine），又称快客可卡因、快克古柯碱 ，克拉克可卡因，是可卡因的游离碱形式，也是吸食可卡因时的一种常见形式。它是由可卡因盐酸盐用碱如碳酸氢钠、氨或氢氧化钠处理、再将水蒸发而得，纯品为泛白色、带有锯齿状边
+- [煙館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e79f5983c.html) — 烟馆，是提供吸食鸦片烟服务的场所。最初出现在中国沿海开放城市，如广州、上海。在清朝雍正时期，就有关于烟馆的记载。
+- [福尔可定](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a5a9d761f.html) — 福尔可定，英文名Pholcodine，别名吗啉吗啡、福可定。是一种中枢性镇咳药，有中枢性镇咳作用，亦有镇静和镇痛的作用。
+- [老鼠樂園](https://feng20100326.github.io/obscure-knowledge/entries/wiki-748eef2632.html) — 老鼠樂園（Rat Park）是1970年由加拿大西門菲莎大學心理學教授布魯斯·K·亞歷山大及其同事針對藥物成癮現象進行的動物實驗，其成果於1980年發表。
+- [合成大麻素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc527778e4.html) — 合成大麻素（英語：Synthetic cannabinoids），是多種非大麻植物製作的合成化學毒品。该化学物質與在大麻植物中發現的大麻素不同，但也可與大麻素受體結合。它們是策劃藥，通常灑在植物性產品上用以吸食，但自2016年以來在美國和英
+- [濫用精神藥物者輔導中心](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05098de304.html) — 濫用精神藥物者輔導中心（英文：Counselling Centre for Psychotropic Substance Abusers，CCPSA），旨在為間歇/慣性吸食危害精神毒品人士和邊緣青少年提供輔導、協助及相關資訊，並適時給予輔導
+- [1-甲基-4-苯基-4-哌啶丙酸酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f1f7e8076.html) — 1-甲基-4-苯基-4-哌啶丙酸酯（MPPP）是一种在1940年代由罗氏的研发人员研制出来的阿片类止痛药。 MPPP后来在医学上并没有被使用，不过却被作为一种毒品而非法生产。它是一种哌替啶的类似物，但由于在医学上没有用途，美国缉毒局的受控物
+- [硝甲西泮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d1fad00a8.html) — 硝甲西泮（Nimetazepam），又译硝甲氮平，其作用為中樞神經抑制劑。俗称一粒眠（Erimine），属中华民国三級管制性藥品，又稱「紅豆」、「五仔」、「K它命5號」、「Give me Five」。
+- [藥物戒斷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3aac4c4ed.html) — 藥物戒斷（英語：Drug withdrawal，也稱為藥物戒斷症候群（drug withdrawal syndrome），或是物質戒斷症候群（substance withdrawal syndrome） 是在突然停止或是減少攝取治療用藥品或
+- [策划药](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5bdc5d09b.html) — 策劃藥（英語：designer drug）又稱合成毒品、新型毒品，舊稱狡诈药，是指利用化学修饰现有管制药物或管制物質分子结构，以得到的一系列与原来的药物结构不同，效果却差不多甚至更强的药物。策劃藥的發展，可以被視為是藥物設計下的一個特定領域
+- [雙獅地球牌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bc1401801.html) — 雙獅地球牌或雙獅地球標，又称双狮踏地球、双狮抱地球、双狮地球等，诞生于1960年代末期，為東南亞金三角地區的一個毒品品牌，产品为高纯度的四號海洛因。其為方便運輸則均壓製成長方體磚狀。其商標為紅色圓形剪紙狀圖案，不同時代略有變化；商標中間為兩
+- [Happy粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd6572cd3a.html) — Happy粉（英語：Happy powder）是一種新型的毒品，最早見於2013年。主要成份為氯胺酮及簡稱PMMA的对甲氧基甲基安非他命，混有水果味，一般用於在約會時迷姦受害者。由於這些毒品的乾燥形態如同砂糖，所以受害者難以察覺。服食後身體
+- [毒品貿易](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df1e1e7ef8.html) — 毒品貿易，又稱作毒品販運，是一個全球性的黑市，專門種植、製造、分銷和銷售受禁止的毒品。除了在有許可證的情况下，大多数司法管辖区通过禁止毒品的法律禁止许多种类的毒品交易。
+- [強迫吸毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1aeb99e2c.html) — 強迫吸毒，是在違反個人意志下，使用強制方式（如暴力、恐嚇、威脅、非法禁錮、或其他強制手段），強迫他人吸毒。
+- [芬太尼类物质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-59844b11ab.html) — 芬太尼类物质（fentanyl analogs，fentalogs）是指芬太尼的类似物，满足以下条件之一：
+- [联邦麻醉品局](https://feng20100326.github.io/obscure-knowledge/entries/wiki-439035909b.html) — 联邦麻醉品局（Federal Bureau of Narcotics，FBN）是美国财政部的一个机构，具有追查与持有、分销和贩运所列麻醉品（包括大麻、鸦片、可卡因及其衍生物）有关的犯罪的法定权力。  FBN 总部位于华盛顿特区，在世界各地开
+- [咔哇潮飲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7437096ac6.html) — 咔哇潮飲是一種曾在中華人民共和國娛樂場所流行的一款飲料，由四川省拾藏实业有限公司研發，廣東省佛山市南海區維爾樂飲料品有限公司生產，該產品宣稱其不含酒精，因此在中國的KTV，酒吧流行，但後來經公安機關檢測，該飲料含有γ-羥基丁酸和γ-丁內酯成
+- [搖頭丸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a754040bc7.html) — 摇头丸（ecstasy tablets）是一种毒品，属于致幻型苯丙胺类中枢神经兴奋剂，因吸食后容易出现随音乐剧烈摆动头部无法自控的现象而得名。
+- [金新月](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ce1e109e3.html) — 金新月（英語：Golden Crescent），世界三大毒品产地之一，其地域位于西南亚，从土耳其东部，经伊朗、阿富汗一直延伸到巴基斯坦一带，金新月的毒品最大产地是阿富汗。因其形状好像一弯新月，故称“金新月”。金新月和金三角、银三角等地并称为
+- [麻古](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97357508f1.html) — 麻古也称麻谷、谷子、麻果，缅甸等地区也称雅巴、疯药、马药，是毒品的一种，属于冰毒的加工品。名称来自该毒品的泰语音译。其主要成分为甲基苯丙胺（冰毒）、咖啡因等。多为药片状，添加色素香料程不同颜色和香味。麻谷是用制造冰毒的废料制作，因此其毒性逊
+- [無毒世界基金會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dd1e8464b.html) — 無毒世界基金會（Foundation for a Drug-Free World），也稱無毒世界協會（Drug-Free World Organization）是由山達基教會於2006年設立並贊助的一個反毒宣傳組織，總部位於美國加州洛杉磯。
+- [依托咪酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a43e2b775.html) — 依托咪酯（英語：etomidate；别名乙苄咪唑、甲苄（biàn​）咪酯）是一种麻醉药品，在一些国家和地区被列為毒品，醫療上則用于诱导全身麻醉。
+- [赛拉嗪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b880d1b0c.html) — 赛拉嗪（INN：xylazine）又称二甲苯胺噻嗪、甲苄噻嗪、甲苯噻嗪，是一种常见的兽用镇静药或麻醉药，其药理属于α2-肾上腺素受体激动剂，具有镇痛、镇静、肌肉松弛和抗惊厥作用。
+- [甲基苯丙胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a9ff89b055.html) — 甲基苯丙胺（USAN：methamphetamine，INN：metamfetamine），由N-甲基苯丙胺（N-methylamphetamine）简化而来，又称甲基安非他明、去氧麻黄碱，是一种強效中樞神經系統興奮劑，主要用作毒品，較少情
+- [物質濫用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4ace6570c.html) — 物質濫用（英語：Substance abuse），也稱藥物濫用（Drug abuse），物質使用疾患（substance use disorder, 或是substance misuse disorder），是指使用藥物的數量，或者方法，對
+
 ### 中止研发的药物（31 条）
 - [阿西维辛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d8a986156.html) — 阿西维辛是一种有机化合物，化学式为C5H7ClN2O3，它是谷氨酰胺的类似物，是γ-谷氨酰转移酶的抑制剂。它在1972年被发现，并用于抗癌药物研究，但因为其毒性，试验未成功。
 - [他仑帕奈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a15ad98860.html) — 他仑帕奈（INN：Talampanel；研发代号：GYKI 537773和LY300164）是一种已被研究用于治疗癫痫、恶性神经胶质瘤和肌萎缩侧索硬化的药物。
@@ -6442,37 +6486,6 @@
 - [褶皺與逆衝斷層帶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0431c9a2c.html) — 褶皺與逆衝斷層帶（英語：fold and thrust belt）（FTB）是坐落在造山帶前緣的一系列山地丘陵，主要是由造山帶相鄰的前陸盆地構成。盆地地層因受收縮構造力影響，變形成一系列相聯的褶皺和逆衝斷層。
 - [剪切 (地質)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96bfc5c638.html) — 剪切（英語：shear）是岩石對壓縮應力引起的變形的反應，並形成特定的紋理。 剪切可以是均質的或非均質的，並且可分爲純剪切或簡單剪切。 在地質科學的剪切研究與構造地質學、岩石微觀結構或岩石質地和斷層力學的研究有關。
 - [洋底深度與地質年代](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b9b4925d8.html) — 洋底深度與地質年代（英語：Seafloor depth vs age）是指大洋中脊兩側的海底深度和大洋岩石圈的年齡有關； 即較老的海底更深。 在海底擴張過程中，隨著年齡的增長，岩石圈和地幔冷卻、收縮和地殼均衡調整導致海底加深。 自 1969
-
-### 毒品（29 条）
-- [海洛因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7d489d3a3.html) — 海洛因（英語：heroin）即二乙酰吗啡（diacetylmorphine），俗稱白粉，是一種阿片类物质。因其能帶來欣快感，而被當作娛樂性用藥使用。某些國家將其作為醫療用藥，用來緩解疼痛或鴉片類藥物替代療法。常見的給藥方式為靜脈注射，但也可
-- [派對用精神科藥物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68901081d5.html) — 派對用精神科藥物（英語：Party Pills）是一種從2000年代開始興起的混合型精神科藥物，由摇头丸（ecstasy，即MDMA或香港俗稱「E仔」的毒品）发展而来，现主要在澳大利亞、紐西蘭等曾允许使用「娛樂性藥物」来「助興」的地區泛濫。
-- [浴鹽 (毒品)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d729f7378.html) — 浴鹽，也稱為PABS，在英國又稱猴屑（Monkey dust），是一類娛樂用的狡詐家藥物。此名源自毒販為販賣此藥物用浴鹽名稱模仿浴鹽性質，以達到使用者在用此毒品淋浴時，不知不覺產生興奮作用的效果。 白粉末、顆粒、和晶體外觀和埃普索鹽（Eps
-- [毒品](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5eee6d08fb.html) — 毒品（英語：illegal drug）指可以出于娱乐用途等非醫療目的，使人产生依赖性、反复使用、成瘾的精神活性药物或麻醉药物。毒品是一个在中文语境中特有的词汇，其他语言如英文称为禁药（英語：prohibited drug）。砒霜、二氯松、氰
-- [可卡因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-165dd4a1a7.html) — 可卡因（英語：cocaine，C₆H₅COOC₇(COOCH₃)H₁₀N(CH₃)，其中-COOCH₃位于莨菪烷官能团C₇H₁₀N的2位），又譯為古柯碱，学名苯甲酰芽子碱甲酯，是古柯含有的多种芽子碱衍生生物碱之一。芽子碱衍生物属于莨菪烷類生
-- [毒枭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0e4f7aa8c.html) — 毒梟（drug lord、drug baron、kingpin、lord of drugs）或毒王是贩毒集团的犯罪头目。
-- [霹雳可卡因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb4ce68bb2.html) — 霹雳可卡因（英語：Crack cocaine），又称快客可卡因、快克古柯碱 ，克拉克可卡因，是可卡因的游离碱形式，也是吸食可卡因时的一种常见形式。它是由可卡因盐酸盐用碱如碳酸氢钠、氨或氢氧化钠处理、再将水蒸发而得，纯品为泛白色、带有锯齿状边
-- [煙館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e79f5983c.html) — 烟馆，是提供吸食鸦片烟服务的场所。最初出现在中国沿海开放城市，如广州、上海。在清朝雍正时期，就有关于烟馆的记载。
-- [福尔可定](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a5a9d761f.html) — 福尔可定，英文名Pholcodine，别名吗啉吗啡、福可定。是一种中枢性镇咳药，有中枢性镇咳作用，亦有镇静和镇痛的作用。
-- [老鼠樂園](https://feng20100326.github.io/obscure-knowledge/entries/wiki-748eef2632.html) — 老鼠樂園（Rat Park）是1970年由加拿大西門菲莎大學心理學教授布魯斯·K·亞歷山大及其同事針對藥物成癮現象進行的動物實驗，其成果於1980年發表。
-- [合成大麻素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc527778e4.html) — 合成大麻素（英語：Synthetic cannabinoids），是多種非大麻植物製作的合成化學毒品。该化学物質與在大麻植物中發現的大麻素不同，但也可與大麻素受體結合。它們是策劃藥，通常灑在植物性產品上用以吸食，但自2016年以來在美國和英
-- [濫用精神藥物者輔導中心](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05098de304.html) — 濫用精神藥物者輔導中心（英文：Counselling Centre for Psychotropic Substance Abusers，CCPSA），旨在為間歇/慣性吸食危害精神毒品人士和邊緣青少年提供輔導、協助及相關資訊，並適時給予輔導
-- [1-甲基-4-苯基-4-哌啶丙酸酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f1f7e8076.html) — 1-甲基-4-苯基-4-哌啶丙酸酯（MPPP）是一种在1940年代由罗氏的研发人员研制出来的阿片类止痛药。 MPPP后来在医学上并没有被使用，不过却被作为一种毒品而非法生产。它是一种哌替啶的类似物，但由于在医学上没有用途，美国缉毒局的受控物
-- [硝甲西泮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d1fad00a8.html) — 硝甲西泮（Nimetazepam），又译硝甲氮平，其作用為中樞神經抑制劑。俗称一粒眠（Erimine），属中华民国三級管制性藥品，又稱「紅豆」、「五仔」、「K它命5號」、「Give me Five」。
-- [藥物戒斷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3aac4c4ed.html) — 藥物戒斷（英語：Drug withdrawal，也稱為藥物戒斷症候群（drug withdrawal syndrome），或是物質戒斷症候群（substance withdrawal syndrome） 是在突然停止或是減少攝取治療用藥品或
-- [策划药](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5bdc5d09b.html) — 策劃藥（英語：designer drug）又稱合成毒品、新型毒品，舊稱狡诈药，是指利用化学修饰现有管制药物或管制物質分子结构，以得到的一系列与原来的药物结构不同，效果却差不多甚至更强的药物。策劃藥的發展，可以被視為是藥物設計下的一個特定領域
-- [雙獅地球牌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bc1401801.html) — 雙獅地球牌或雙獅地球標，又称双狮踏地球、双狮抱地球、双狮地球等，诞生于1960年代末期，為東南亞金三角地區的一個毒品品牌，产品为高纯度的四號海洛因。其為方便運輸則均壓製成長方體磚狀。其商標為紅色圓形剪紙狀圖案，不同時代略有變化；商標中間為兩
-- [Happy粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd6572cd3a.html) — Happy粉（英語：Happy powder）是一種新型的毒品，最早見於2013年。主要成份為氯胺酮及簡稱PMMA的对甲氧基甲基安非他命，混有水果味，一般用於在約會時迷姦受害者。由於這些毒品的乾燥形態如同砂糖，所以受害者難以察覺。服食後身體
-- [毒品貿易](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df1e1e7ef8.html) — 毒品貿易，又稱作毒品販運，是一個全球性的黑市，專門種植、製造、分銷和銷售受禁止的毒品。除了在有許可證的情况下，大多数司法管辖区通过禁止毒品的法律禁止许多种类的毒品交易。
-- [強迫吸毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1aeb99e2c.html) — 強迫吸毒，是在違反個人意志下，使用強制方式（如暴力、恐嚇、威脅、非法禁錮、或其他強制手段），強迫他人吸毒。
-- [芬太尼类物质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-59844b11ab.html) — 芬太尼类物质（fentanyl analogs，fentalogs）是指芬太尼的类似物，满足以下条件之一：
-- [联邦麻醉品局](https://feng20100326.github.io/obscure-knowledge/entries/wiki-439035909b.html) — 联邦麻醉品局（Federal Bureau of Narcotics，FBN）是美国财政部的一个机构，具有追查与持有、分销和贩运所列麻醉品（包括大麻、鸦片、可卡因及其衍生物）有关的犯罪的法定权力。  FBN 总部位于华盛顿特区，在世界各地开
-- [咔哇潮飲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7437096ac6.html) — 咔哇潮飲是一種曾在中華人民共和國娛樂場所流行的一款飲料，由四川省拾藏实业有限公司研發，廣東省佛山市南海區維爾樂飲料品有限公司生產，該產品宣稱其不含酒精，因此在中國的KTV，酒吧流行，但後來經公安機關檢測，該飲料含有γ-羥基丁酸和γ-丁內酯成
-- [搖頭丸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a754040bc7.html) — 摇头丸（ecstasy tablets）是一种毒品，属于致幻型苯丙胺类中枢神经兴奋剂，因吸食后容易出现随音乐剧烈摆动头部无法自控的现象而得名。
-- [金新月](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ce1e109e3.html) — 金新月（英語：Golden Crescent），世界三大毒品产地之一，其地域位于西南亚，从土耳其东部，经伊朗、阿富汗一直延伸到巴基斯坦一带，金新月的毒品最大产地是阿富汗。因其形状好像一弯新月，故称“金新月”。金新月和金三角、银三角等地并称为
-- [麻古](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97357508f1.html) — 麻古也称麻谷、谷子、麻果，缅甸等地区也称雅巴、疯药、马药，是毒品的一种，属于冰毒的加工品。名称来自该毒品的泰语音译。其主要成分为甲基苯丙胺（冰毒）、咖啡因等。多为药片状，添加色素香料程不同颜色和香味。麻谷是用制造冰毒的废料制作，因此其毒性逊
-- [無毒世界基金會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dd1e8464b.html) — 無毒世界基金會（Foundation for a Drug-Free World），也稱無毒世界協會（Drug-Free World Organization）是由山達基教會於2006年設立並贊助的一個反毒宣傳組織，總部位於美國加州洛杉磯。
-- [依托咪酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a43e2b775.html) — 依托咪酯（英語：etomidate；别名乙苄咪唑、甲苄（biàn​）咪酯）是一种麻醉药品，在一些国家和地区被列為毒品，醫療上則用于诱导全身麻醉。
-- [赛拉嗪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b880d1b0c.html) — 赛拉嗪（INN：xylazine）又称二甲苯胺噻嗪、甲苄噻嗪、甲苯噻嗪，是一种常见的兽用镇静药或麻醉药，其药理属于α2-肾上腺素受体激动剂，具有镇痛、镇静、肌肉松弛和抗惊厥作用。
 
 ### 中国天文史（29 条）
 - [中国天文学史](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66fb7e81ae.html) — 中国天文学史是天文学史的一个分支，也是中国科学史的一个组成部分。中國的古天文学是非常發達的，自秦漢以來，所頒佈的曆法有一百多種。
@@ -6714,6 +6727,35 @@
 - [約翰·傳奇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e4d63c7246.html) — 約翰·羅傑·史提芬斯（英語：John Roger Stephens，1978年12月28日—），藝名為「約翰·傳奇」（英語：John Legend），美國男歌手、詞曲作家、唱片製作人及演員。首張專輯《神采飛揚》(Get Lifted) 在2
 - [安妮·蓝妮克丝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3efd9ffd90.html) — 安妮·蓝妮克丝，OBE（Annie Lennox，1954年12月25日—），苏格兰女歌手。
 
+### 岩石学（27 条）
+- [岩相学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80103043e7.html) — 岩象学（英語：Petrography）是岩石学的一个分支，专注于岩石的详细描述。研究岩相学的人被称为岩象学家（英語：petrographer）。岩石中的矿物含量和組織(texture)的关系被详细的描述。
+- [岩石地层学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a74038b3de.html) — 岩石地层学（Lithostratigraphy）是地层学的一个分支学科，是研究地层或岩层的地质科学， 主要聚集于地质年代学、比较地质学和岩石学。
+- [异形晶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fa5a9aad9.html) — 异形晶（英語：Xenomorph）是指一種礦物，其結晶時期比其他同存在一起的礦物較晚，因此沒有空間形成其典型的晶體形式
+- [岩性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-791190feda.html) — 岩性（lithology）是对露头、手边、岩芯样本或低倍显微镜下岩石单元物理特征的描述，岩石的物理特性包括颜色、质地、粒径和成分。岩性可指所有这些特征的详细描述，或岩石总体物理特征的概括；第二种意义上的岩性包括砂岩、板岩、玄武岩或石灰岩。
+- [变嵌晶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0317e95157.html) — 变嵌晶（英語：poikiloblast），是一種含有包裹體的斑状变晶礦物。
+- [冰島石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1c20ce27d.html) — 冰島石（英語：Icelandite）
+- [油母質](https://feng20100326.github.io/obscure-knowledge/entries/wiki-407cb55d55.html) — 油母質（英語：Kerogen）又音譯做乾酪根或依外觀稱為油田瀝青，是存在於沉積岩（尤其是頁岩）之中由有機物經過複雜的化石化作用所形成的混合有機物物質。它不溶于普通的有机溶剂是因为其成分化合物的高分子量（最高可达1000）。可溶部分被称为沥青
+- [条纹长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a04b4d4c5.html) — 条纹长石（英語：Perthite） 是指兩種長石的交錯共生。它的主體通常是富鉀鹼長石顆粒（接近鉀長石，KAlSi3O8），含片狀晶體或不規則形狀的共生鈉鹼長石（接近鈉長石，NaAlSi3O8）。一般主體礦物是是正長石或微斜長石，片狀晶體是鈉
+- [压溶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f65681ef97.html) — 在构造地质学和成岩作用中，压溶（英語：pressure solution）指由于压力的作用，岩石中的一些礦物（通常是方解石或石英）在高压应力区发生溶解，通过流体迁移，而在低压应力区沉淀，从而造成塑性变形。压容是固体扩散作用的一个代表。
+- [缝合线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15d8d7def5.html) — 缝合线（英語：Stylolite）是压溶作用在岩體中所造成的鋸齒狀紋理。压溶是將岩石中的一些礦物（通常是方解石或石英）在高压应力区中被溶解，經过流体迁移，在低压应力区沉淀 。在這個變形過程中，岩石的總體積會減少。 其中若有不溶於水的礦物質，
+- [環狀岩脈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1dd0bb40f.html) — 環狀岩脈，或稱為環狀岩牆（Ring dike或Ring dyke），是地質學上一種侵入火成岩體。它的化學、岩石學、外表狀態和岩脈或岩床相同，但卻是繞著火山活動區域中心呈現同心圓或徑向分布，這代表它是次火山活動形成的。
+- [自形晶與它形晶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b84949aa0e.html) — 自形晶與它形晶（英語：Euhedral and Anhedral），自形晶是那些形狀良好、具有清晰、易於識別表面的晶體。相反的是它形晶。具有它形晶的岩石由礦物顆粒組成，但沒有良好的晶面或橫截面形狀。它形晶是生長在沒有自由空間内形成晶體。礦物
+- [基质 (地质)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc44197076.html) — 基质（英语：matrix或groundmass）是混杂在较大岩石颗粒（称为“斑晶”）和晶体中的细小颗粒。也称石基。
+- [鮑氏反應系列](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b15d08d617.html) — 鮑氏反應系列（英語：Bowen's reaction series）在地質學中用於描述岩漿冷卻時各種礦物在不同溫度、壓力下結晶的情況。鮑氏反應系列由岩石學家诺曼·L·鲍温提出，以解釋為何火成岩中某些種類的礦物常一起出現，其他的則不會。在19
+- [葉理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-920c623c9f.html) — 葉理（Foliation）是在岩石中的纖維狀(此形容詞需要表明文獻，與普通地質不符）平面組織，常作為變質岩鑑定特徵的依據。
+- [岩芯樣本](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7bd92e3a3f.html) — 岩芯，為圓柱狀岩石、沉積物或是土壤片段。藉由研究岩心樣本可以幫助科學家瞭解研究區域的地質、岩石、水文以及生地化特性。
+- [70017号月球玄武岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-609e1806d9.html) — 70017号月球玄武岩是1972年阿波罗17号任务期间，由宇航员尤金·塞尔南和哈里森·施密特在陶拉斯-利特罗谷中的阿波罗登月舱附近采集的一块月球岩石，并被切分成1.1克的小块。
+- [火山礫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d4273bf6f1.html) — 火山礫（英語：lapilli）是火山噴發碎屑的一種。它通常指火山噴發或隕石撞擊中噴射入空中的物質 。火山礫的英語lapilli來源於拉丁語lapilli（單數：lapillus），意思是“小石頭”。
+- [捕虏岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c03cdec16.html) — 捕虏岩（英語：Xenolith）又稱捕獲岩或擄獲岩，是指主体岩石（母岩）在形成过程中被包裹并固结在母岩内的岩石碎块。
+- [QAPF分類圖表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c62fc694c.html) — QAPF分類圖表（英語：QAPF diagram）是一種雙三元圖，用於根據岩石中，石英、鹼長石、斜長石、似长石四種礦物成分對火成岩進行分類。 字母QAPF 就代表這四種礦物 的縮寫。 用時，將這些礦物的 百分比被歸化，使它們的總和為 100
+- [片状紋理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a4233a41e.html) — 片状紋理（英語：Schistosity）是由變質作用產生的岩石薄層結構，使岩石很容易分裂成小於 5 至 10 毫米（0.2 至 0.4 英寸）厚的薄片 。具片状紋理的變質岩，稱爲片岩。片麻岩，片状紋理發育不良，層狀較厚。
+- [解理面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e895a4d60.html) — 在構造地質學和岩石學中，解理面或解理（英語：Cleavage）是指一種由於變形和變質作用而在岩石形成的平面。解理面的特徵和類型根據變形和變質程度而定，通常解理面在細粒岩石並具壓融礦物的岩石中容易形成。
+- [構造階段](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7e8c99e81.html) — 構造階段（英語：Tectonic phase）在構造地質學和岩石學中是發生構造運動或變質作用的階段。構造階段本質上可以是伸展的或壓縮的。
+- [石英二长岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b93d91dbed.html) — 石英二长岩（英語：Quartz monzonite）是一種長英質深成岩，具有大致相等比例的正長石和斜長石。 它通常是淺色顯晶石質（粗粒）至斑狀花崗岩。 斜長石的成分通常介於中长石（Andesine）和奥长石 之間。 含石英。所含黑色礦物為黑
+- [等變質度綫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12b308c145.html) — 等變質度綫 （英語：isograd）是研究變質岩的一種概念。是對岩石所經歷的變質程度的粗略衡量，根據其含的指標礦物為依据。等變質度綫是一個理論上的表面，由變質程度相同的點組成的連綫面。根據不同指標礦物而分離了不同變質帶的岩石。
+- [紅岩谷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51737beb4c.html) — 紅岩谷（英語：Red Rock Canyon）是位於美國內華達州的一個旅游勝地，離拉斯維加斯以西約24公里。每年有超過 300 萬人造訪該地區。顧名思義，該區出露了由一組紅色岩層組成的山峰和岩壁，高達910米。成為徒步旅行和攀岩著目的地。
+- [岩石紋理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6b5f11dc4.html) — 岩石紋理（英語：texture）或岩石微觀結構 是指岩石中的組成物質之間的關係。 最普通的紋理分類是：晶體（交錯生長或互鎖的晶體）、碎片、隱晶質（晶體肉眼看不到）和玻璃狀（非晶質小顆粒）。 晶體圖形學是研究岩石中顆粒或晶體之間的幾何方面結構
+
 ### 長兵器（27 条）
 - [長柄刀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f4c657e67.html) — 長柄刀是有長握柄的刀，是一種長武器。起源可追溯到中國西漢傳說中的偃月刀等，可信至少在宋代之後成為軍隊常用的武器，宋代的《武經總要》中介紹了七種屬於長柄刀的刀具，如掉刀、屈刀、偃月刀、戟刀、眉尖刀、鳳嘴刀、筆刀，其中偃月刀就是一種只用於訓練的
 - [戈 (武器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0f65cda3f.html) — 戈，又稱雞鳴、擁頸，在中國商代以前就出現的長柄兵器，前端有一柄橫刃，以勾擊為主要攻擊方式，可能自鐮刀演變而成。戈主要盛行於馬拉戰車盛行的年代，在秦代時戈的戰術地位已經有下降，到了西漢由於已轉為步兵與騎兵戰，戈已經不是實戰兵器，到東漢時戈已經
@@ -6742,6 +6784,35 @@
 - [草鐵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd41a24762.html) — 草鐵，或稱割草鐵（法語：guisarme，英語：gisarme）是長柄武器，在歐洲使用於11世紀到15世紀。此名詞可能起源於日耳曼語getīsarn，字面上的意思就是「割草鐵」。如同中世紀大部分的長柄武器一樣，其確切的早期外型很難從現有文獻
 - [鴉喙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e63db9fd00.html) — 鴉喙，或稱渡鴉喙（bec de corbin），是一種流行於中世紀歐洲的長柄戰鎚。鴉喙外型與琉森鎚相似，上端同樣是由鎚與錐組成。但鴉喙主要是使用外形像喙的錐部來攻擊，而非鎚部，用來平衡喙部的鎚部通常較鈍，不像琉森鎚的鎚部那樣分岔成多股。鴉喙
 - [波希米亚挖耳勺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b35fb9bd9.html) — 波希米亚挖耳勺（德语： Böhmischer Ohrlöffel 或Knebelspiess ，捷克语： ušatá sudlice  ）是一种长柄武器，其矛头长且宽，有套筒，矛头底部有两个外翻的矛耳  ，形成类似野猪矛的护圈。
+
+### 语言哲学（27 条）
+- [约翰·瑟尔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b709b952b.html) — 约翰·罗杰斯·瑟尔（英語：John Rogers Searle，1932年7月31日—2025年9月17日），出生于美国科羅拉多州丹佛是美國哲學家。曾任加州大学伯克利分校的哲学教授。他对语言哲学、心灵哲学、社會本體論、形而上學和理智等问题的
+- [相对](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ddea41072.html) — 相对是一个非常日常的概念，同时也是一个非常哲学性的概念。相对一词表示在描述一个物体时对它的属性的描述无法仅仅从这个物体本身出发，而必须使用其它物体来做比较。相对这个概念最日常的用法是对一个事件发生的时间的描述，往往在描述一个事件的发生时间时
+- [命题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b14d5dd4b0.html) — 命题（英語：proposition），在逻辑学、哲学、语言学中，是一个陈述句所表达的判断，具有真值，即不是真的就是假的。例如，“雪是白色的”。命题不等同于句子，例如，“雪是白色的”和“白色是雪的颜色”是不同的句子，但它们判断相同的事，是相同
+- [人类思维字母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc874a6c27.html) — 人类思维字母这一构想起源于17世纪，时代背景正处于关于人类共同使用的通用语言首次被提交讨论的年代。
+- [情態動詞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-450f6283a0.html) — 情态动词 （英語：Modal verb）是一个语法学术语，用来表达可能、意愿、必要的动词。
+- [原型理論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7d4b97632.html) — 原型理論（prototype theory）在認知科學中，是一種分級歸類的模式。在這種模式中，在同一個範疇中，某些項目會比其他項目更為核心。例如，當我們想到家具這個概念的時候，椅子會比起板凳更常常被提起。
+- [情态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33c52404a7.html) — 情态(modality)是一个语法学术语，是用来体现说话者对其所言的主观态度的句法语义范畴。
+- [語義三角](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8616224baa.html) — 語義三角（英語：Ogden and Richards's meaning triangle）是一個由奧古登和理查茲在1923年提出來的理論，特別強調符號的表徵性。二人在意義的意義一書中提出這個理論來解釋語言學裡的符號如何與它所代表的客體產生
+- [綠藍悖論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2e2f64e29.html) — 綠藍悖論（英語：Grue Paradox），又稱古德曼悖論、新歸納之謎，由納爾遜·古德曼於1954年在《事實、虛構和預測》一書中正式提出。該悖論提出之後在科學哲學和關係語義等領域引起廣泛而持久的爭論，沿著方法學、邏輯語和貝氏機率等路徑提出了
+- [從屬差異定義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d9c07dae4.html) — 從屬差異定义是内涵定义的一种 ，它由两部分组成：
+- [文字中心主義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68691b38a1.html) — 文字中心主義、圖文中心主義或書寫主義（Graphocentrism / scriptism）是指認為文字或符號天生優於口語語音或較之更為穩定或高效的觀點。
+- [概念](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b59c9e0fa6.html) — 概念（英語：Concept）是抽象的构想，以為更具體的原則、思想和信念打造基礎。概念是充当指明实体、事件、关系的范畴／类的实体。在它们的外延中忽略事物的差异，如同它们是同一的去处理它们，所以概念是抽象的。它们等同的适用于在它们外延中的所有事
+- [直陈条件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fed8b431ce.html) — 直陈条件是对普通英语（或类似的自然语言）中形如“如果A那么B”的陈述给出的逻辑运算。不像实质条件，直陈条件没有规定的定义。关于这种运算的哲学文献是广泛的，但没有达成明确的一致意见。
+- [日常語言哲學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77c07d73ed.html) — 日常語言哲學（Ordinary language philosophy），指對於日常用語的深入分析，是語言哲學及分析哲學的主要分支之一。主要受到后期维特根斯坦思想的影响。分为剑桥学派和牛津学派两大派别。剑桥学派始于20世纪30年代中叶，以剑
+- [語言相對論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-704ab99033.html) — 語言相對論（英語：linguistic relativity），有時也被稱為沙皮爾-沃夫假說（英語：Sapir–Whorf hypothesis）認為語言結構影響其使用者的世界觀或認知，因此人類的感知與思考模式與其所使用的語言相關。
+- [迷因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8b6ac599f.html) — 模因（英語：meme，发音：/miːm/，港台稱為迷因），又译媒因、覓母、米姆、瀰、文化基因等。目前比较公认的定义是通过模仿在人与人之间传播的思想、行为或风格，通常是为了传达模因所代表的特定现象、主题或意义。這個詞是在1976年，由理查·道
+- [理性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd8d5c577c.html) — 在哲學中，理性（英語：Rationality）是指人類能夠運用理智的能力。相對於感性的概念，它通常指人類在審慎思考各項客觀的證據後，以推理方式，推導出合理的結論。這種思考方式稱為理性。
+- [自指](https://feng20100326.github.io/obscure-knowledge/entries/wiki-993410a9fc.html) — 自指（英語：Self-reference）是一种概念，涉及对自身或自身的属性、特征、行为进行指称。自指现象可以出现在语言、逻辑、数学、哲学、计算机程序设计、二阶控制论、语言学及幽默等多个领域。
+- [含糊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9cb0a5974.html) — 含糊（英語：vagueness），又作模糊，是语义学、哲学用語。一个谓词如果存在边界情形（borderline case），即难以明确判断某些对象是否属于该谓词的外延，则称该谓词是模糊的。例如，「高个子」一词是模糊的，因为对于一个中等身高的
+- [一詞多義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50c3f0abc2.html) — 一词多义（英語：polysemy），指一个词语能表达多种相关义项的现象，一词多义的词语称为多义词。一词多义与同形词（homonymy）不同：同形词是两个或多个词之间偶然的语音或书写相似（如英文中表示动物的bear和表示承受的动词bear），
+- [孿生地球](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a623060a7.html) — 孿生地球（英語：Twin Earth），一個哲學上的思想實驗，最早由哲學家希拉里·普特南在1973年及1975年的論文提出。用來說明語意外在論（semantic externalism）的論點。在普特南之後，許多哲學家也利用這個思想實驗來建
+- [心理空間](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef1b1fe69c.html) — 心理空間是吉勒·福科尼耶提出的一种理論結構，对应于真值條件語義學中的可能世界 。 心理空间与可能世界之间的主要区别在于，心理空间並非容納对現實性的忠實表徵，而是容納理想化的认知模型。建立心理空間以及建立介於這些心理空間的映射是意義構建的兩個
+- [译不准原理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f78d3fc6ae.html) — 译不准原理（英语：Indeterminacy of translation）又称翻译的不确定性，由20世纪美国分析哲学家威拉德·范奥曼·蒯因提出。该理论最早见于其1960年的Word and Object一书中，该书也汇集并完善了蒯因之前关
+- [語音中心主義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fe6876e4b.html) — 語音中心主義是指認為聲音與言語天生優於或較文字或手語更為根本的觀點，与文字中心主义相对。持語音中心觀點者主張，口語是最主要且最根本的溝通方式，而書寫只是捕捉言語的衍生方法。欧洲語言通常比中文更加語音中心。
+- [逻辑形式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9eb4aba0d0.html) — 在逻辑中，逻辑形式（英語：logical form）是一个陈述在形式系统中的精确定义语义版本。非正式地说，逻辑形式试图将一个可能有歧义的陈述形式化为一个在形式系统中具有精确、无歧义的逻辑解释的陈述。在一个理想的形式语言中，逻辑形式的含义可以
+- [杜恒-蒯因论题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ae368c659.html) — 杜恒-蒯因论题（英語：Duhem–Quine thesis），也有人认为应当称为“杜恒-纽拉特-蒯因”或“迪昂-纽拉特-奎因”论题（Duhem-Neurath-Quine Thesis），是一种科学整体论的观点。其表述的一种是“我们的观察材
+- [範疇錯誤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc9b29d88e.html) — 範疇錯誤（category mistake）、範疇失誤、範疇謬誤，是指將既有的屬性歸屬到不可能應該擁有該屬性的對象上，為语义学或存在論的錯誤。
 
 ### 地球的结构（27 条）
 - [地球地幔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f6e14edb1.html) — 地球的地幔層位於地殼之下，地核之上，和地殼以莫氏不連續面為界，和地核間則以古氏不連續面為界。厚度约2900公里。化学成分主要是含铁、镁的矽酸鹽，平均密度是3.3–5.5 g/cm3。地函含石榴子石、輝石、橄欖石及其他類型的岩石。占地球體積的
@@ -6827,34 +6898,6 @@
 - [鹽舐磚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85666384af.html) — 鹽舐磚是供动物舔食盐和其他礦物沉积物並获取必需礦物質营养的地方。鹽舐磚可以是自然形成的，也可以是人工设置的（例如农民放置在放牧場供家畜舔食的盐块）。天然的鹽舐磚很常见，它们为植食性动物提供骨、肌肉及其他生长所必需的磷和生物金属（钠、钙、铁、
 - [斜黝簾石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c829779d86.html) — 斜黝簾石（英語：Clinozoisite），是一種複雜的鈣鋁雙矽酸鹽礦物，為綠簾石族的成員，可與綠簾石形成固溶體系列，當斜黝簾石中M3位點上的鋁離子被三價鐵離子取代就會變成綠簾石，同時斜黝簾石也是黝簾石的同質異形體。
 - [麦饭石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef5a38bdd7.html) — 麦饭石是一种中药，在李时珍著的《本草纲目》中就有记载。其主要成分包括斑岩、花岗岩、花岗闪长岩。
-
-### 岩石学（26 条）
-- [岩相学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80103043e7.html) — 岩象学（英語：Petrography）是岩石学的一个分支，专注于岩石的详细描述。研究岩相学的人被称为岩象学家（英語：petrographer）。岩石中的矿物含量和組織(texture)的关系被详细的描述。
-- [岩石地层学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a74038b3de.html) — 岩石地层学（Lithostratigraphy）是地层学的一个分支学科，是研究地层或岩层的地质科学， 主要聚集于地质年代学、比较地质学和岩石学。
-- [异形晶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fa5a9aad9.html) — 异形晶（英語：Xenomorph）是指一種礦物，其結晶時期比其他同存在一起的礦物較晚，因此沒有空間形成其典型的晶體形式
-- [岩性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-791190feda.html) — 岩性（lithology）是对露头、手边、岩芯样本或低倍显微镜下岩石单元物理特征的描述，岩石的物理特性包括颜色、质地、粒径和成分。岩性可指所有这些特征的详细描述，或岩石总体物理特征的概括；第二种意义上的岩性包括砂岩、板岩、玄武岩或石灰岩。
-- [变嵌晶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0317e95157.html) — 变嵌晶（英語：poikiloblast），是一種含有包裹體的斑状变晶礦物。
-- [冰島石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1c20ce27d.html) — 冰島石（英語：Icelandite）
-- [油母質](https://feng20100326.github.io/obscure-knowledge/entries/wiki-407cb55d55.html) — 油母質（英語：Kerogen）又音譯做乾酪根或依外觀稱為油田瀝青，是存在於沉積岩（尤其是頁岩）之中由有機物經過複雜的化石化作用所形成的混合有機物物質。它不溶于普通的有机溶剂是因为其成分化合物的高分子量（最高可达1000）。可溶部分被称为沥青
-- [条纹长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a04b4d4c5.html) — 条纹长石（英語：Perthite） 是指兩種長石的交錯共生。它的主體通常是富鉀鹼長石顆粒（接近鉀長石，KAlSi3O8），含片狀晶體或不規則形狀的共生鈉鹼長石（接近鈉長石，NaAlSi3O8）。一般主體礦物是是正長石或微斜長石，片狀晶體是鈉
-- [压溶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f65681ef97.html) — 在构造地质学和成岩作用中，压溶（英語：pressure solution）指由于压力的作用，岩石中的一些礦物（通常是方解石或石英）在高压应力区发生溶解，通过流体迁移，而在低压应力区沉淀，从而造成塑性变形。压容是固体扩散作用的一个代表。
-- [缝合线](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15d8d7def5.html) — 缝合线（英語：Stylolite）是压溶作用在岩體中所造成的鋸齒狀紋理。压溶是將岩石中的一些礦物（通常是方解石或石英）在高压应力区中被溶解，經过流体迁移，在低压应力区沉淀 。在這個變形過程中，岩石的總體積會減少。 其中若有不溶於水的礦物質，
-- [環狀岩脈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1dd0bb40f.html) — 環狀岩脈，或稱為環狀岩牆（Ring dike或Ring dyke），是地質學上一種侵入火成岩體。它的化學、岩石學、外表狀態和岩脈或岩床相同，但卻是繞著火山活動區域中心呈現同心圓或徑向分布，這代表它是次火山活動形成的。
-- [自形晶與它形晶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b84949aa0e.html) — 自形晶與它形晶（英語：Euhedral and Anhedral），自形晶是那些形狀良好、具有清晰、易於識別表面的晶體。相反的是它形晶。具有它形晶的岩石由礦物顆粒組成，但沒有良好的晶面或橫截面形狀。它形晶是生長在沒有自由空間内形成晶體。礦物
-- [基质 (地质)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc44197076.html) — 基质（英语：matrix或groundmass）是混杂在较大岩石颗粒（称为“斑晶”）和晶体中的细小颗粒。也称石基。
-- [鮑氏反應系列](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b15d08d617.html) — 鮑氏反應系列（英語：Bowen's reaction series）在地質學中用於描述岩漿冷卻時各種礦物在不同溫度、壓力下結晶的情況。鮑氏反應系列由岩石學家诺曼·L·鲍温提出，以解釋為何火成岩中某些種類的礦物常一起出現，其他的則不會。在19
-- [葉理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-920c623c9f.html) — 葉理（Foliation）是在岩石中的纖維狀(此形容詞需要表明文獻，與普通地質不符）平面組織，常作為變質岩鑑定特徵的依據。
-- [岩芯樣本](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7bd92e3a3f.html) — 岩芯，為圓柱狀岩石、沉積物或是土壤片段。藉由研究岩心樣本可以幫助科學家瞭解研究區域的地質、岩石、水文以及生地化特性。
-- [70017号月球玄武岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-609e1806d9.html) — 70017号月球玄武岩是1972年阿波罗17号任务期间，由宇航员尤金·塞尔南和哈里森·施密特在陶拉斯-利特罗谷中的阿波罗登月舱附近采集的一块月球岩石，并被切分成1.1克的小块。
-- [火山礫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d4273bf6f1.html) — 火山礫（英語：lapilli）是火山噴發碎屑的一種。它通常指火山噴發或隕石撞擊中噴射入空中的物質 。火山礫的英語lapilli來源於拉丁語lapilli（單數：lapillus），意思是“小石頭”。
-- [捕虏岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c03cdec16.html) — 捕虏岩（英語：Xenolith）又稱捕獲岩或擄獲岩，是指主体岩石（母岩）在形成过程中被包裹并固结在母岩内的岩石碎块。
-- [QAPF分類圖表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c62fc694c.html) — QAPF分類圖表（英語：QAPF diagram）是一種雙三元圖，用於根據岩石中，石英、鹼長石、斜長石、似长石四種礦物成分對火成岩進行分類。 字母QAPF 就代表這四種礦物 的縮寫。 用時，將這些礦物的 百分比被歸化，使它們的總和為 100
-- [片状紋理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a4233a41e.html) — 片状紋理（英語：Schistosity）是由變質作用產生的岩石薄層結構，使岩石很容易分裂成小於 5 至 10 毫米（0.2 至 0.4 英寸）厚的薄片 。具片状紋理的變質岩，稱爲片岩。片麻岩，片状紋理發育不良，層狀較厚。
-- [解理面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e895a4d60.html) — 在構造地質學和岩石學中，解理面或解理（英語：Cleavage）是指一種由於變形和變質作用而在岩石形成的平面。解理面的特徵和類型根據變形和變質程度而定，通常解理面在細粒岩石並具壓融礦物的岩石中容易形成。
-- [構造階段](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7e8c99e81.html) — 構造階段（英語：Tectonic phase）在構造地質學和岩石學中是發生構造運動或變質作用的階段。構造階段本質上可以是伸展的或壓縮的。
-- [石英二长岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b93d91dbed.html) — 石英二长岩（英語：Quartz monzonite）是一種長英質深成岩，具有大致相等比例的正長石和斜長石。 它通常是淺色顯晶石質（粗粒）至斑狀花崗岩。 斜長石的成分通常介於中长石（Andesine）和奥长石 之間。 含石英。所含黑色礦物為黑
-- [等變質度綫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12b308c145.html) — 等變質度綫 （英語：isograd）是研究變質岩的一種概念。是對岩石所經歷的變質程度的粗略衡量，根據其含的指標礦物為依据。等變質度綫是一個理論上的表面，由變質程度相同的點組成的連綫面。根據不同指標礦物而分離了不同變質帶的岩石。
-- [紅岩谷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51737beb4c.html) — 紅岩谷（英語：Red Rock Canyon）是位於美國內華達州的一個旅游勝地，離拉斯維加斯以西約24公里。每年有超過 300 萬人造訪該地區。顧名思義，該區出露了由一組紅色岩層組成的山峰和岩壁，高達910米。成為徒步旅行和攀岩著目的地。
 
 ### 决策论（26 条）
 - [秘書問題](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90d18b28d4.html) — 在機率及賽局理論上，秘书问题（Secretary problem），类似的名称有37%法則、麥穗理論、相亲问题、止步问题、见好就收问题、苏丹的嫁妆问题、挑剔的求婚者问题等，屬於最佳停止問題。内容是这样的：要聘请一名秘书，有 n 个应聘者。每
@@ -7019,33 +7062,6 @@
 - [牛顿分形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65e42d1914.html) — 牛顿分形（英語：Newton fractal）是将牛顿法应用于一给定多项式p(Z) ∈ ℂ[Z]或超越函数而得到的复平面上的一个边界集。它是由牛顿法所定义的亚纯函数z ↦ z − p(z)/p′(z)的朱利亚集。当不存在吸引循环（阶数大于1
 - [布朗面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ffd693286c.html) — 布朗面是分形高程函数形成的分形面。
 - [霍夫施塔特蝴蝶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee0593e598.html) — 在凝聚态物理学中，霍夫施塔特蝴蝶（英語：Hofstadter's butterfly），又称霍夫斯塔特蝴蝶，侯世达蝴蝶，指的是在周期性势能和外部磁场的共同作用下，二维晶格中电子的能量谱所表现出的蝴蝶状图案。1976年，侯世達在他的博士论文中
-
-### 语言哲学（25 条）
-- [约翰·瑟尔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b709b952b.html) — 约翰·罗杰斯·瑟尔（英語：John Rogers Searle，1932年7月31日—2025年9月17日），出生于美国科羅拉多州丹佛是美國哲學家。曾任加州大学伯克利分校的哲学教授。他对语言哲学、心灵哲学、社會本體論、形而上學和理智等问题的
-- [相对](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ddea41072.html) — 相对是一个非常日常的概念，同时也是一个非常哲学性的概念。相对一词表示在描述一个物体时对它的属性的描述无法仅仅从这个物体本身出发，而必须使用其它物体来做比较。相对这个概念最日常的用法是对一个事件发生的时间的描述，往往在描述一个事件的发生时间时
-- [命题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b14d5dd4b0.html) — 命题（英語：proposition），在逻辑学、哲学、语言学中，是一个陈述句所表达的判断，具有真值，即不是真的就是假的。例如，“雪是白色的”。命题不等同于句子，例如，“雪是白色的”和“白色是雪的颜色”是不同的句子，但它们判断相同的事，是相同
-- [人类思维字母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc874a6c27.html) — 人类思维字母这一构想起源于17世纪，时代背景正处于关于人类共同使用的通用语言首次被提交讨论的年代。
-- [情態動詞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-450f6283a0.html) — 情态动词 （英語：Modal verb）是一个语法学术语，用来表达可能、意愿、必要的动词。
-- [原型理論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7d4b97632.html) — 原型理論（prototype theory）在認知科學中，是一種分級歸類的模式。在這種模式中，在同一個範疇中，某些項目會比其他項目更為核心。例如，當我們想到家具這個概念的時候，椅子會比起板凳更常常被提起。
-- [情态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33c52404a7.html) — 情态(modality)是一个语法学术语，是用来体现说话者对其所言的主观态度的句法语义范畴。
-- [語義三角](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8616224baa.html) — 語義三角（英語：Ogden and Richards's meaning triangle）是一個由奧古登和理查茲在1923年提出來的理論，特別強調符號的表徵性。二人在意義的意義一書中提出這個理論來解釋語言學裡的符號如何與它所代表的客體產生
-- [綠藍悖論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2e2f64e29.html) — 綠藍悖論（英語：Grue Paradox），又稱古德曼悖論、新歸納之謎，由納爾遜·古德曼於1954年在《事實、虛構和預測》一書中正式提出。該悖論提出之後在科學哲學和關係語義等領域引起廣泛而持久的爭論，沿著方法學、邏輯語和貝氏機率等路徑提出了
-- [從屬差異定義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d9c07dae4.html) — 從屬差異定义是内涵定义的一种 ，它由两部分组成：
-- [文字中心主義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68691b38a1.html) — 文字中心主義、圖文中心主義或書寫主義（Graphocentrism / scriptism）是指認為文字或符號天生優於口語語音或較之更為穩定或高效的觀點。
-- [概念](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b59c9e0fa6.html) — 概念（英語：Concept）是抽象的构想，以為更具體的原則、思想和信念打造基礎。概念是充当指明实体、事件、关系的范畴／类的实体。在它们的外延中忽略事物的差异，如同它们是同一的去处理它们，所以概念是抽象的。它们等同的适用于在它们外延中的所有事
-- [直陈条件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fed8b431ce.html) — 直陈条件是对普通英语（或类似的自然语言）中形如“如果A那么B”的陈述给出的逻辑运算。不像实质条件，直陈条件没有规定的定义。关于这种运算的哲学文献是广泛的，但没有达成明确的一致意见。
-- [日常語言哲學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77c07d73ed.html) — 日常語言哲學（Ordinary language philosophy），指對於日常用語的深入分析，是語言哲學及分析哲學的主要分支之一。主要受到后期维特根斯坦思想的影响。分为剑桥学派和牛津学派两大派别。剑桥学派始于20世纪30年代中叶，以剑
-- [語言相對論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-704ab99033.html) — 語言相對論（英語：linguistic relativity），有時也被稱為沙皮爾-沃夫假說（英語：Sapir–Whorf hypothesis）認為語言結構影響其使用者的世界觀或認知，因此人類的感知與思考模式與其所使用的語言相關。
-- [迷因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8b6ac599f.html) — 模因（英語：meme，发音：/miːm/，港台稱為迷因），又译媒因、覓母、米姆、瀰、文化基因等。目前比较公认的定义是通过模仿在人与人之间传播的思想、行为或风格，通常是为了传达模因所代表的特定现象、主题或意义。這個詞是在1976年，由理查·道
-- [理性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd8d5c577c.html) — 在哲學中，理性（英語：Rationality）是指人類能夠運用理智的能力。相對於感性的概念，它通常指人類在審慎思考各項客觀的證據後，以推理方式，推導出合理的結論。這種思考方式稱為理性。
-- [自指](https://feng20100326.github.io/obscure-knowledge/entries/wiki-993410a9fc.html) — 自指（英語：Self-reference）是一种概念，涉及对自身或自身的属性、特征、行为进行指称。自指现象可以出现在语言、逻辑、数学、哲学、计算机程序设计、二阶控制论、语言学及幽默等多个领域。
-- [含糊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9cb0a5974.html) — 含糊（英語：vagueness），又作模糊，是语义学、哲学用語。一个谓词如果存在边界情形（borderline case），即难以明确判断某些对象是否属于该谓词的外延，则称该谓词是模糊的。例如，「高个子」一词是模糊的，因为对于一个中等身高的
-- [一詞多義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50c3f0abc2.html) — 一词多义（英語：polysemy），指一个词语能表达多种相关义项的现象，一词多义的词语称为多义词。一词多义与同形词（homonymy）不同：同形词是两个或多个词之间偶然的语音或书写相似（如英文中表示动物的bear和表示承受的动词bear），
-- [孿生地球](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a623060a7.html) — 孿生地球（英語：Twin Earth），一個哲學上的思想實驗，最早由哲學家希拉里·普特南在1973年及1975年的論文提出。用來說明語意外在論（semantic externalism）的論點。在普特南之後，許多哲學家也利用這個思想實驗來建
-- [心理空間](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef1b1fe69c.html) — 心理空間是吉勒·福科尼耶提出的一种理論結構，对应于真值條件語義學中的可能世界 。 心理空间与可能世界之间的主要区别在于，心理空间並非容納对現實性的忠實表徵，而是容納理想化的认知模型。建立心理空間以及建立介於這些心理空間的映射是意義構建的兩個
-- [译不准原理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f78d3fc6ae.html) — 译不准原理（英语：Indeterminacy of translation）又称翻译的不确定性，由20世纪美国分析哲学家威拉德·范奥曼·蒯因提出。该理论最早见于其1960年的Word and Object一书中，该书也汇集并完善了蒯因之前关
-- [語音中心主義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fe6876e4b.html) — 語音中心主義是指認為聲音與言語天生優於或較文字或手語更為根本的觀點，与文字中心主义相对。持語音中心觀點者主張，口語是最主要且最根本的溝通方式，而書寫只是捕捉言語的衍生方法。欧洲語言通常比中文更加語音中心。
-- [逻辑形式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9eb4aba0d0.html) — 在逻辑中，逻辑形式（英語：logical form）是一个陈述在形式系统中的精确定义语义版本。非正式地说，逻辑形式试图将一个可能有歧义的陈述形式化为一个在形式系统中具有精确、无歧义的逻辑解释的陈述。在一个理想的形式语言中，逻辑形式的含义可以
 
 ### 語言爭議（25 条）
 - [公元](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d2ad5fa11.html) — 西元（英語：Common Era，縮寫為CE），又稱作西历纪元、公历纪元、西元，是當今國際社會最為廣泛使用的紀年標準。其源於西方國家使用的基督纪年，以當時認定的耶穌出生之后的一年為紀年的開始，尽管目前学界普遍认为耶穌並非出生于如今所说的西元
@@ -7844,6 +7860,29 @@
 - [七衝門](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a9475d6a1.html) — 飲食從進入人體內到排出體外，共需經過七個主要部位，這七個部位在人體飲食的代謝過程中就如七個關卡，在中醫中稱作「七衝門」。《難經》中描述這「七衝門」為：
 - [瘴气](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e5a50af38.html) — 瘴气，亦称瘴毒、瘴疠，中文中瘴氣為中医名词，疾病地理學之概念，是指中国南方山林間湿热环境下因某种原因（如动植物腐败等）而产生的一种能致病的有毒气体。由瘴气引起的疾病被称为瘴气病或瘴病。瘴病是多种疾病（流行病或部分热带病）的总称，多数情况下指
 - [相火](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cdb051700b.html) — 相火，中醫術語，與君火相對。一般來說，君火指的是心火，而相火指的是肝火或腎火。但在中醫中，不同醫家、流派，對於這個概念始終爭論不休。
+
+### 變質岩（21 条）
+- [变质岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a5b21869e.html) — 變質岩（英語：Metamorphic rock）是由變質礦物所組成的岩石，具有變質葉理。原岩受到熱（溫度高於150〜200℃）和壓力（1000巴）與長時間的作用，其內部的物理和化學性質逐漸變化 (產生新礦物)。原岩可以是沉積岩、火成岩或是變
+- [片麻岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d51395401.html) — 片麻岩（英語：gneiss）是一种变质岩，而且变质程度深，具有片麻状构造或条带状构造，有鳞片粒状变晶，主要由长石、石英、云母等组成，其中长石和石英含量大于50%，且长石佔比多于石英。如果石英佔比多于长石，就叫做“片岩”。片麻岩在前寒武纪结晶
+- [石英岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-964b62542a.html) — 石英岩是石英含量大于85%的一种变质岩，一般是由砂岩或其他硅质岩石经过区域变质作用，重结晶而形成的。在岩浆附近，也可能是硅质岩石经过热接触变质作用而形成石英岩。
+- [矽卡岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-48cfbe56d2.html) — 矽卡岩（英語：Skarn）是中性的侵入岩和碳酸盐类岩石，在接触带经气化高温热液交代作用形成的一种变质岩，如果原岩为石灰岩，形成的富钙硅酸盐矿物为钙质矽卡岩；如果原岩为白云岩，形成的富镁硅酸盐矿物为镁质矽卡岩；围岩中的矽卡岩统称外矽卡岩；有时
+- [片岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-909bf21ecf.html) — 片岩（英語：schist）是一種具有明顯「片理（Schistosity）」的变质岩，其变质程度比千枚岩高，几乎所有的原岩物质都已经重新结晶，所以礦物颗粒較大。片柱状矿物含量较高，常大于30％。其組成的粒狀礦物主要是石英和长石，石英含量一般比
+- [烟煤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a0fd655e3.html) — 烟煤（英語：Bituminous coal），是一种相对软的煤，包含类似焦油的沥青物质。燃燒品質优于褐煤但低于无烟煤。一般为褐色，有的为暗褐色，经常有亮-暗相间的材质。
+- [构造岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-419644982c.html) — 构造岩指自身组构能反映变形过程或具有明显协调几何特征的变质岩或构造变形岩石，这些特征一般说明岩石在形成过程中经历了连续的固体（韧性）流动。平面褶皱来自硅酸盐矿物或石墨等板状矿物相的平移。角闪石等纤细棱柱晶体则会产生线理，柱状晶体会沿这纹理整
+- [撞擊石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92aeea4bda.html) — 撞擊石是描述岩石被隕石撞擊所創造或地形修改的非正式術語 。這個名詞包括目標岩石的融化（例如：隕磺礫岩、隕擊角礫岩或衝擊凝灰角礫岩）和衝擊變質作用，或是兩者的混合，以及作為受到撞擊重大影響的元件（受到撞擊的礦物顆粒、熔融石、異常的地球化學特徵
+- [碳酸滑石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21c4f2cd42.html) — 碳酸滑石（英語：Talc carbonate）是指在變質的超基性岩石中的岩石和礦物組合。
+- [蛇紋岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4373d8a81a.html) — 蛇紋岩（英语：Serpentinite），主要由蛇紋石（Serpentine）礦物組成，為變質超基性岩，由富含鎂之矽酸鹽礦物，如長石等經熱水蝕變或變質作用，将超基性岩石中的橄榄石和辉石與水作用发生蛇纹石化，从而形成的一种变质岩。蛇纹岩质软，
+- [混合岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4205bc785.html) — 混合岩是经过强烈混合岩化作用而变质的岩石，脉体非常多，但脉体和基体之间的界限一般不太明显，有时模糊不清，外观已经失去原变质岩的基本特征，具有混合的特点，普遍发育出交代结构，最强烈的混合岩化常见于隆起区背斜褶皱的核部以及断裂带中。
+- [麻粒岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-183fff7e8c.html) — 麻粒岩（英語：granulite）又名粒变岩，是一种变质岩，变质程度较深，颗粒较粗，具有粒状变晶结构，有不明显的片麻状结构或块状构造，其特点是没有含水矿物，如云母、角闪石等，常含有斜长石、铁铝榴石或辉石。
+- [无烟煤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65a9b1c511.html) — 无烟煤（英語：anthracite），也稱為黑煤、硬煤（英語：black coal, hard coal），是一种坚硬、致密且高光泽的煤矿品种。在所有的煤品种中，变质作用的程度最高，具有高的熱含量和碳含量，以及最少的雜質。
+- [超基性岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5075d3f168.html) — 超基性岩石（也稱為超鎂鐵質岩，儘管這些術語並不完全相同）屬於火成岩和变质岩，其中二氧化矽的含量非常低（低於45％）、氧化鎂多半會超過18%、高濃度氧化铁、鉀含量低，並且其中90％會由鐵鎂質礦物組成（深色，高鎂和鐵含量）。地球的地幔就是由超基
+- [角岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a68622796f.html) — 角岩（英語：Hornfels）又稱角頁岩是一組接觸變質岩的組名，是和火成岩接觸而造成的高溫變質岩。具堅硬、易碎，堅韌和耐用特點。這些特性是由於片狀或棱柱狀細粒晶體呈無規則排列  。
+- [壓碎岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e86cb6c286.html) — 壓碎岩或碎裂岩（英語：Cataclasite）是一種被固結的粒狀斷層岩
+- [岩香腸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-63813a61f8.html) — 岩香腸（英語：Boudinage）
+- [霓长岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d4ce3e243b.html) — 霓长岩（英語：Fenite）是一種與火成碳酸岩侵入體相關的交代變質作用所造成的變質岩，也可能由二氧化碳蝕變（碳化）的長英質和鎂鐵質岩石所造成的。霓长岩分佈非常局限，在高溫變質滑石碳酸鹽周圍，形成在超鎂鐵質岩石的周圍環帶。 例如在富含黑雲母的
+- [鋸齒狀紋理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d49338469.html) — 鋸齒狀紋理（英語：Crenulation）是在千枚岩、片岩和一些片麻岩等變質岩中通過兩個或多個應力方向形成的岩石紋理，它通常是由疊合多方向葉理面組成的。
+- [花岗变晶状](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc1d31c12b.html) — 花岗变晶状（英語：Granoblastic）是指變質岩的一種紋理，具等顆粒，它形晶和顯晶石特徵。 是石英岩、大理岩、紫苏花岗岩(charnockites)和其他，沒有葉理和缺失斑状变晶的典型變質岩。 通常其顆粒肉眼可見、且顆粒之間為彌合邊界
+- [花岗变晶岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8c922e4e0.html) — 花岗变晶岩（英語：Granofels）是指中到粗粒變質岩，具有等顆粒，它形晶和顯晶石特徵的紋理。典型變質岩例如石英岩、大理岩、紫苏花岗岩和其他，沒有葉理和缺失斑状变晶的變質岩，均屬花岗变晶岩。 這些變質岩通常其顆粒肉眼可見、且顆粒之間為彌合
 
 ### 真菌學（21 条）
 - [子實體 (真菌)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-18dc1a73c8.html) — 在真菌學中，子實體（英語：Sporocarp、fruiting body）是高等真菌產生的多細胞的有性產孢結構，其上附有產孢的子囊、擔子等構造。子實體是真菌生活史中的有性階段；相對地，菌絲體則是真菌生活史中的無性階段，行營養生長、可產無性孢
@@ -9072,6 +9111,24 @@
 - [鬼臼毒素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e4a332716c.html) — 鬼臼毒素，也称普达非洛，是一种非生物碱类木脂素类毒素，提取自鬼臼的根茎。其乙醇溶液和软膏的商品名分别为慷定来和化疣敵，可作为外用药物，用于治疗由人类乳头瘤病毒引起的尖锐湿疣。鬼臼毒素及其合成衍生物（如依托泊苷和替尼泊苷等）在抗病毒和抗肿瘤制
 - [磺胺醋酰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aeb895f780.html) — 磺胺醋酰（Sulfacetamide），是一种磺胺类人工合成抗菌药，主要通过局部用药治疗局部感染，也可以口服用于治疗泌尿道感染。
 
+### 转写系统（16 条）
+- [ISO 233](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27906b0880.html) — 國際標準化組織的 ISO 233 是一个把阿拉伯语罗马化的系统。
+- [ISO 259](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cca52c5203.html) — 國際標準化組織的 ISO 259 是一个把希伯来语罗马化的系统，在1984年建立。新版本 ISO 259-2 是在1994年建立的简化版，不理会数个元音符号，以及 ISO 259-3（1996年 pointed script）。
+- [皇家泰語轉寫通用系統](https://feng20100326.github.io/obscure-knowledge/entries/wiki-edaa7cb9f6.html) — 皇家泰語轉寫通用系統（泰語：การถอดอักษรไทยเป็นอักษรโรมัน，英語：Royal Thai General System of Transcription，簡稱：RTGS），泰國政府官方將泰文音譯為歐洲語言的系統，由泰
+- [梵文藏文轉寫體系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adb6db1a7f.html) — 梵文藏文轉寫體系，是指用藏文字母書寫的梵文。多用於轉寫梵文咒語。與梵文字母能做到一一對應。而這些用於轉寫的字母，已經收錄至Unicode國際編碼。
+- [ISO 15919](https://feng20100326.github.io/obscure-knowledge/entries/wiki-acddeb2d79.html) — ISO 15919（轉換天城文和有關的婆羅米系文字為拉丁字符）是2001年由國際標準化組織確立的把印度文字轉寫為拉丁字母的國際標準。它使用變音符號來把更大字符集的婆羅米文字輔音和元音映射到拉丁文上。
+- [當字](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8bf46fc53.html) — 當字（日語：当て字、宛字、充て字／あてじ，羅馬化：Ateji）是日語中用漢字書寫詞語的一種方式，可以借用漢字的音讀或訓讀，也可以用一組漢字表達詞義。
+- [语言本地化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c55e05cbe7.html) — 语言在地化，是指将一个国家、地域的产品进行翻译和调整，使之克服语言使用和文化背景的障碍，可供另一个国家、地域的人使用，让他们觉得该产品来自当地。语言在地化是产品国际化和在地化的第二个阶段，为的是吸引更多来自不同市场的当地用户。
+- [字母转写](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2429568c3.html) — 字母转写（英語：transliteration）是将一个拼音文字系统的字符，按照一个字符对照表，对号入座地转换成另一个拼音文字系统的字符的过程（包括基础字符的附加符号和用双字符表示的单音素），转写在文字系统之间进行。
+- [ISO 9](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94593a5c75.html) — 國際標準化組織的 ISO 9 是一个把西里尔字母罗马化的系统，在1968年建立，并在1995年推出新版。
+- [ISO 9984](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1abaafc7b5.html) — 國際標準化組織的 ISO 9984 是一个把现代格鲁吉亚语罗马化的系统。
+- [ISO 9985](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ae154ea2b.html) — 国际标准化组织的ISO 9985是一个把亚美尼亚语转写为拉丁字母的系统。
+- [阿拉伯语聊天字母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f380ee558.html) — 阿拉伯語聊天字母（Arabic Chat Alphabets，ACA）是一種在網路上或行動電話簡訊中使用的阿拉伯語字母。由於技術上的理由，正常的阿拉伯語字母並不能正常在上述環境中使用。基本上它是把阿拉伯字母對譯為拉丁字母，而用者亦發展特殊用
+- [天城文轉寫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e10889477a.html) — 在天城文轉寫為拉丁字母（Devanagari transliteration）的各種方法中，最廣泛使用的方法是 IAST(用於印刷)和 ITRANS(用於電子文本)。還有其他一些可選擇的方案如Harvard-Kyoto、Velthuis。
+- [中蒙联合转写](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e581130c1.html) — 中国—蒙古国联合蒙文转写是用来将蒙古文（传统蒙古文、托忒文、满文、锡伯文、达斡尔文、鄂温克文）转写为拉丁字母的一系列转写方案。
+- [威利转写](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51bc86d844.html) — 威利转写（英語：Wylie transliteration）方案是一种藏文转写系统，于1959年由特瑞尔·威利（Turrell V. Wylie）精炼了原有的转写方案形成，只使用基本的26个拉丁字母，而不需添加字母和添加變音符號。在此之后，
+- [ISO 11940](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d39a94df47.html) — ISO 11940 是國際標準化組織制訂的一套泰文羅馬化轉寫標準，於1998發布，於2003年9月更新，並於2008年確立。 而由此標準延伸的ISO 11940-2是以此版本為底進而簡化的版本。
+
 ### 地质学术语（15 条）
 - [冰期](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31e16dc97a.html) — 冰期，又称小冰期、亚冰期（英語：glacial period），是指在一个“大冰期”（其时间跨度是几千万年甚至2、3亿年）之中，一段持续的全球低温、大陆冰盖大幅度向赤道延伸的时期。间冰期是指两次冰期之间，全球温度较高，大陆冰盖大幅度消融退缩
 - [地幔楔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35d4ad801f.html) — 地幔楔（mantle wedge)，是大洋板块在海沟（板块汇聚边界）处向地幔俯冲时与上盘的大陆板块（非潜没板块）之间夹杂的三角楔形的地幔舌部。可用地震波速成像来辨识。
@@ -9173,6 +9230,22 @@
 - [落葉植物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54d9077360.html) — 落葉植物，是植物學中一個概念，與常綠植物相對，在一年中有一段時間葉片將完全脫落，枝幹將變得光禿禿的沒有葉子。落葉性出現的原因如季節及氣候有明顯關係。由於在秋冬季節溫度一般較低，氣候亦較乾旱及易有缺水情況，致使植物生長停止，葉全部脫落，於翌年
 - [千种植物项目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9858bb4dc1.html) — 千种植物项目（英語：1KP project）是由加拿大科学家在2008年11月发起，由深圳华大基因研究院负责对1000多种植物包括藻类、陆地及水生植物进行测序。目前已有多个科研团体参与这个项目。项目的所有测序数据将会通过公共渠道公开，尤其是
 - [植物修復](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ddc63c751.html) — 植物修复（英語：phytoremediation）又称植生復育，是指利用植物修复受污染土壤的过程，或使环境無害化之整治方法。其英语语源为古希臘語：φυτό（phyto-，plant）以及拉丁語：remedium（restoring bala
+
+### 古代兵器（14 条）
+- [焙烙火矢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d1eb51607.html) — 焙烙火矢是日本戰國時代所使用兵器。類似現在的手榴彈。焙烙狀似陶壺，引爆後會延燒附近的木造結構，導致船隻解體。可是這種武器燃燒威力受限於當時技術而偏低，所以最主要還是以殺傷敵兵為目的。
+- [呂公車](https://feng20100326.github.io/obscure-knowledge/entries/wiki-99f5d779d4.html) — 呂公車，是中國古代的攻城武器，如一幢可活動的碉堡，高過城橋，每一層內都藏有若干士兵。當接近城牆之後，車內士兵即居高臨下躍上城頭，進行攻殺，類似簡化的攻城塔。
+- [戰斧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcbe4ebdb1.html) — 战斧，指专为近距离作战使用的斧头。根据使用方式分为短柄斧和长柄斧。在中国古文中，斧以“戉”称呼，后逐渐被“戚”所代替。而比较重的斧头则称之为钺。
+- [云梯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7808086aa4.html) — 云梯是攀援登高工具的一种，古代属于战争器械，用于攀越城墙攻城。
+- [印第安戰斧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9fa1943d02.html) — 印第安戰斧（英語：tomahawk）是一種原產於美洲的斧，傳統的戰斧與直柄的短柄小斧類似。在17世紀時， 印第安戰斧的英語譯名源於波瓦坦（維珍尼亞州的東阿爾基戈語）文字。
+- [蒺藜 (武器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40aba6a351.html) — 蒺藜，又稱鐵蒺藜、鐵刺蒺藜，是一種用於阻礙人員、騎兵及其他動物通行的軍用障礙物。其名稱源於具有尖刺的蒺藜植物。典型的蒺藜由四個朝向不同方向的尖刺構成，無論如何拋置於地面，通常都有三個尖刺支撐本體，另一個尖刺朝上，可刺傷經過者的腳部或馬蹄。
+- [袖箭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-517fb22eed.html) — 袖箭，也称为袖中箭、袖里箭，是机括类暗器的一种，平时藏在衣袖之中，用时只需按动机括，就可以将箭发出。袖箭的种类有单筒袖箭、双筒袖箭、三才袖箭、四象袖箭、梅花袖箭、七煞袖箭等。
+- [魚叉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-736f02d7df.html) — 魚叉（Harpoon）或銛（音“先”）是一种形似矛的漁具，常用於捕魚、捕鲸或捕杀其它海洋哺乳动物（比如海豹和海牛），由叉刺、叉柄等部分组成，作業時操縱叉柄，利用鋒利的叉尖刺杀捕撈對象。
+- [轒轀車](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dacf3b6570.html) — 轒轀（fénwēn）車，又稱木牛車、尖頭木驢、鉤撞車，是古中國時的攻城武器，是在車上裝如房屋的掩體，尖頂以减少炮石的破坏力，外蒙生牛皮，車底挖空，用以運送士兵安抵城下、挖掘洞道，或進行其他攻堅作業。
+- [羅馬重標槍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef8df84930.html) — 羅馬重標槍（單數型拉丁語：pilum，複數型為pila）是被古羅馬軍隊廣為使用的一種標槍。一支這種標槍大約有2公尺長，鐵桿的直徑有7公釐，鐵桿包含菱形的槍尖則有60公分長。鐵桿會再插到一個木製握桿上。
+- [弗朗奇斯卡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-713152eb93.html) — 弗朗奇斯卡（Francisca）或稱弗朗西斯科（Francesca），是一种法兰克人使用的用来投掷的斧头，在5世纪至8世纪被广泛使用。
+- [攻城塔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-696cab7ff5.html) — 攻城塔（英語：siege tower / breaching tower / belfry）是一种特殊化的攻城兵器，修建攻城塔的目的是为了在接近防御工事的城墙时保护攻击者和梯子。此塔通常在底部的直角处装有四个轮子，其高度大致与城墙相等，有时
+- [投矛器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70cba4bb07.html) — 投矛器、投矛槓桿或atlatl 是一種利用槓桿原理，使標槍或飛鏢獲得更高速度的工具，並具有承托表面，使使用者能在投擲過程中儲存能量。
+- [床弩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be16483d51.html) — 床弩，又稱床子弩、牀弩、牀子弩（Arcuballista），最早出現於戰國時代，是把弩大型化或有多個弩翼（弓身），裝在發射台或車輛上的一種大型的特殊弩。床弩的主要使用目的是攻城或海戰。據《武經總要》記載宋朝軍隊中共有六種床弩。典型的中國床子
 
 ### 完全数（14 条）
 - [完全数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aaf9990b0b.html) — 完全数（perfect number），又稱完美數或完備數，是一些特殊的自然数：它所有的真因子（即除了自身以外的约数）的和，恰好等於它本身，完全数不可能是楔形數、平方數、佩爾數或費波那契數。
@@ -9445,21 +9518,6 @@
 - [拓跋國家](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1004adb615.html) — 拓跋國家，為歷史上由鮮卑拓跋部建立的國家統稱，在中國歷史上分屬於一系列王朝與王國，這個學說最早由日本學者杉山正明提出。
 - [常达](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d4b4c8006e.html) — 常达（?—?），陕人，隋代时官至鹰扬郎将，唐代官至陇州刺史，不久便辞世。
 
-### 古代兵器（13 条）
-- [焙烙火矢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d1eb51607.html) — 焙烙火矢是日本戰國時代所使用兵器。類似現在的手榴彈。焙烙狀似陶壺，引爆後會延燒附近的木造結構，導致船隻解體。可是這種武器燃燒威力受限於當時技術而偏低，所以最主要還是以殺傷敵兵為目的。
-- [呂公車](https://feng20100326.github.io/obscure-knowledge/entries/wiki-99f5d779d4.html) — 呂公車，是中國古代的攻城武器，如一幢可活動的碉堡，高過城橋，每一層內都藏有若干士兵。當接近城牆之後，車內士兵即居高臨下躍上城頭，進行攻殺，類似簡化的攻城塔。
-- [戰斧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcbe4ebdb1.html) — 战斧，指专为近距离作战使用的斧头。根据使用方式分为短柄斧和长柄斧。在中国古文中，斧以“戉”称呼，后逐渐被“戚”所代替。而比较重的斧头则称之为钺。
-- [云梯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7808086aa4.html) — 云梯是攀援登高工具的一种，古代属于战争器械，用于攀越城墙攻城。
-- [印第安戰斧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9fa1943d02.html) — 印第安戰斧（英語：tomahawk）是一種原產於美洲的斧，傳統的戰斧與直柄的短柄小斧類似。在17世紀時， 印第安戰斧的英語譯名源於波瓦坦（維珍尼亞州的東阿爾基戈語）文字。
-- [蒺藜 (武器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40aba6a351.html) — 蒺藜，又稱鐵蒺藜、鐵刺蒺藜，是一種用於阻礙人員、騎兵及其他動物通行的軍用障礙物。其名稱源於具有尖刺的蒺藜植物。典型的蒺藜由四個朝向不同方向的尖刺構成，無論如何拋置於地面，通常都有三個尖刺支撐本體，另一個尖刺朝上，可刺傷經過者的腳部或馬蹄。
-- [袖箭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-517fb22eed.html) — 袖箭，也称为袖中箭、袖里箭，是机括类暗器的一种，平时藏在衣袖之中，用时只需按动机括，就可以将箭发出。袖箭的种类有单筒袖箭、双筒袖箭、三才袖箭、四象袖箭、梅花袖箭、七煞袖箭等。
-- [魚叉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-736f02d7df.html) — 魚叉（Harpoon）或銛（音“先”）是一种形似矛的漁具，常用於捕魚、捕鲸或捕杀其它海洋哺乳动物（比如海豹和海牛），由叉刺、叉柄等部分组成，作業時操縱叉柄，利用鋒利的叉尖刺杀捕撈對象。
-- [轒轀車](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dacf3b6570.html) — 轒轀（fénwēn）車，又稱木牛車、尖頭木驢、鉤撞車，是古中國時的攻城武器，是在車上裝如房屋的掩體，尖頂以减少炮石的破坏力，外蒙生牛皮，車底挖空，用以運送士兵安抵城下、挖掘洞道，或進行其他攻堅作業。
-- [羅馬重標槍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef8df84930.html) — 羅馬重標槍（單數型拉丁語：pilum，複數型為pila）是被古羅馬軍隊廣為使用的一種標槍。一支這種標槍大約有2公尺長，鐵桿的直徑有7公釐，鐵桿包含菱形的槍尖則有60公分長。鐵桿會再插到一個木製握桿上。
-- [弗朗奇斯卡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-713152eb93.html) — 弗朗奇斯卡（Francisca）或稱弗朗西斯科（Francesca），是一种法兰克人使用的用来投掷的斧头，在5世纪至8世纪被广泛使用。
-- [攻城塔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-696cab7ff5.html) — 攻城塔（英語：siege tower / breaching tower / belfry）是一种特殊化的攻城兵器，修建攻城塔的目的是为了在接近防御工事的城墙时保护攻击者和梯子。此塔通常在底部的直角处装有四个轮子，其高度大致与城墙相等，有时
-- [投矛器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70cba4bb07.html) — 投矛器、投矛槓桿或atlatl 是一種利用槓桿原理，使標槍或飛鏢獲得更高速度的工具，並具有承托表面，使使用者能在投擲過程中儲存能量。
-
 ### 太陽系發現與探索（13 条）
 - [火星探测](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a606749d48.html) — 火星探測是指人類透過向火星發射空間探測器，對該行星系统（火星与火卫一、火卫二）進行科學探測的活動。這項科學探索始於17世紀初期，當時天文學家首次透過望遠鏡對火星進行系統性觀測。隨著太空時代的來臨，火星探測進入實質性階段。
 - [月球探测](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97a81eda62.html) — 月球探索，指人類對月球的科學探查與觀測活動。物理探索始於1959年9月14日蘇聯發射的「月球2號」探測器撞擊月表，成為首個抵達地外天體的人造物體。此前人類僅能透過地球進行遠程觀測，而光學望遠鏡的發明標誌著月球觀測的第一次飛躍——伽利略於16
@@ -9534,6 +9592,21 @@
 - [根尾谷斷層](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b83c14aff.html) — 根尾谷斷層（日語：根尾谷断層／ねおだにだんそう）是一条位于日本岐阜縣本巢市的活断层。日本地質百選。1891年濃尾地震的地震斷層。
 - [嚴美溪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40e6d965fd.html) — 嚴美溪（日語：厳美渓、げんびけい）是位於岩手縣一關市磐井川中流的溪谷，以栗駒山為水源，全長2公里。嚴美溪在1927年被指定為名勝及天然記念物。一關市東部還有同樣被列為名勝的溪谷猊鼻溪，兩者日文發音相近。1877年8月，明治天皇曾到訪此地。
 - [平尾台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74c8d90057.html) — 平尾台（日語：平尾台／ひらおだい）位于福冈县东北部，是一片由结晶质石灰岩构成的喀斯特高原，横跨北九州市小仓南区、行桥市、田川郡香春町、京都郡苅田町和京都町，海拔370～710米，面积约12平方公里。不过，东北部地区并非喀斯特地带，而是由花岗
+
+### 真菌類小作品（13 条）
+- [烟曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43cb6b7d6c.html) — 烟曲霉（学名：Aspergillus fumigatus）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、空气、谷物、污染的食品、霉腐物等基物上。该种分布于中国、澳大利亚、比利时、加拿大、加纳、丹麦、德国、希腊、荷兰、印度、以色列、巴基
+- [伞型束梗孢菌纲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d4874760c.html) — 伞型束梗孢菌纲（学名：Agaricostilbomycetes）是担子菌门柄锈菌亚门下的一个纲。该纲共包含2个目、3个科、10个属、47个种。
+- [四孢蘑菇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-838f2796d0.html) — 四孢蘑菇（学名：Agaricus campestris）又稱為野蘑菇，是一種可食菌類，分布於全世界，與俗稱洋菇的雙孢蘑菇（Agaricus bisporus）為近缘種。
+- [聚多曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95d366c4c1.html) — 聚多曲霉（学名：Aspergillus sydowii），又叫喜多氏麴黴，是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、粪、酒曲、食品及各种材料的基物上。该种分布于中国、阿根廷、澳大利亚、奥地利、加拿大、塞浦路斯、埃及、加纳、荷兰、印
+- [杂色曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39af94c1db.html) — 杂色曲霉（学名：Aspergillus versicolor）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、空气、酒曲、食品及各种材料的基物上。该种分布于全世界。
+- [温特曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17cfc27f9a.html) — 温特曲霉（学名：Aspergillus wentii）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、空气、药材、玉米种子、小豆、茶叶、霉玉米杆等基物上。该种分布于中国、印度尼西亚、阿根廷、巴哈马、孟加拉国、巴西、智利、埃及、法国、印度
+- [寄生曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a09bc93f0a.html) — 寄生曲霉（学名：Aspergillus parasiticus）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、稻谷等基物上。该种分布于中国、美国、阿根廷、巴西、荷兰、印度、印度尼西亚、日本、约旦、波兰、斯里兰卡、土耳其、乌干达等地。
+- [黑曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-010f8e14d1.html) — 黑曲霉（学名：Aspergillus niger）是属于散囊菌目曲菌科曲霉属的一种真菌，可生长在土壤、粮食、药材、虫体、枯枝落叶、动物粪便、地下电缆麻、猕猴桃汁、霉腐物及各种材料的基物上。该种分布于中国、美国等地。
+- [赭色鵝膏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3877c8606f.html) — 赭色鵝膏 (學名：Amanita rubescens，英文稱為blusher) 是一種鵝膏菌屬的真菌。當它的子實體被切開時，菌蓋內側會迅速氧化變為粉紅色。這是少數幾種非常美味的鵝膏菌，辨認它的方式為觀察菌托的顏色；若為粉紅色，則為赭色鵝膏。
+- [肉色曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c522c942b6.html) — 肉色曲霉（学名：Aspergillus carneus）是一種快速生長的絲狀真菌，在世界各地的碎屑和肥沃土壤中都有發現。它的特徵是黃色、厚壁的菌絲和雙列的小梗。  此真菌產生橘霉素和5種獨特的縮肽，即橘霉素A-E。
+- [日本曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eee923484e.html) — 日本曲霉（学名：Aspergillus japonicus var. japonicus）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、霉腐物、牛粪、羊粪、白蚁等基物上。该种分布于中国、日本、巴西、哥斯达黎加、加纳、印度、巴拿马、巴基
+- [赭曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a39fe6a00.html) — 赭曲霉（学名：Aspergillus ochraceus）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、药材、虫草、蚂蚁、羊粪、野果、霉腐物等基物上。该种分布于中国、荷兰、阿根廷、澳大利亚、巴哈马、巴西、加拿大、埃及、法国、加纳、海地
+- [傘菌亞綱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f0e3c976a.html) — 傘菌亞綱（学名：Agaricomycetidae）是担子菌门傘菌綱底下的一個亞綱，包含许多常见的蕈類。此亞綱的MycoBank編號為MB501298。傘菌亞綱這個名詞也被Locquin（1984年）拿來使用並命名過，但是因為其出版的文章沒有
 
 ### 唐朝军事（13 条）
 - [屯門軍鎮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-75d7e36424.html) — 屯門軍鎮，是唐朝時期為保護海上貿易而設立的一個軍港，舊日屬於廣州的外港，為重要的交通樞紐。設置時間為公元736 年，該軍鎮當時隸屬安南都護府，其確實位置並無文獻記載。史學界對古之屯門的位置主要説法有二，分別是「屯門即屯門說」與「屯門即南頭說
@@ -9738,20 +9811,6 @@
 - [曼加雷瓦舌头菊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e060108fe.html) — 曼加雷瓦舌头菊（学名：Fitchia mangarevensis），是法属波利尼西亚特有及灭绝的一种菊科植物。曼加雷瓦舌头菊是一种小型的树木或灌木，它们仅被发现于甘比尔群岛的塔拉瓦伊岛。
 - [阿森松蛇舌草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-585c764d74.html) — 阿森松蛇舌草（学名：Oldenlandia adscensionis），是南大西洋阿森松岛特有及灭绝的一种植物。
 - [考艾变豆菜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2573d626b.html) — 考艾变豆菜（学名：Sanicula kauaiensis），是夏威夷群岛考艾岛特有及灭绝的一种植物。历史上考艾变豆菜仅有两次标本采集记录，其模式标本采集于怀厄莱阿莱山，另一个标本则来自卡拉劳山谷。自1950年代后该物种便再未被见到过，外来的
-
-### 真菌類小作品（12 条）
-- [烟曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43cb6b7d6c.html) — 烟曲霉（学名：Aspergillus fumigatus）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、空气、谷物、污染的食品、霉腐物等基物上。该种分布于中国、澳大利亚、比利时、加拿大、加纳、丹麦、德国、希腊、荷兰、印度、以色列、巴基
-- [伞型束梗孢菌纲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d4874760c.html) — 伞型束梗孢菌纲（学名：Agaricostilbomycetes）是担子菌门柄锈菌亚门下的一个纲。该纲共包含2个目、3个科、10个属、47个种。
-- [四孢蘑菇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-838f2796d0.html) — 四孢蘑菇（学名：Agaricus campestris）又稱為野蘑菇，是一種可食菌類，分布於全世界，與俗稱洋菇的雙孢蘑菇（Agaricus bisporus）為近缘種。
-- [聚多曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95d366c4c1.html) — 聚多曲霉（学名：Aspergillus sydowii），又叫喜多氏麴黴，是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、粪、酒曲、食品及各种材料的基物上。该种分布于中国、阿根廷、澳大利亚、奥地利、加拿大、塞浦路斯、埃及、加纳、荷兰、印
-- [杂色曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39af94c1db.html) — 杂色曲霉（学名：Aspergillus versicolor）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、空气、酒曲、食品及各种材料的基物上。该种分布于全世界。
-- [温特曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17cfc27f9a.html) — 温特曲霉（学名：Aspergillus wentii）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、空气、药材、玉米种子、小豆、茶叶、霉玉米杆等基物上。该种分布于中国、印度尼西亚、阿根廷、巴哈马、孟加拉国、巴西、智利、埃及、法国、印度
-- [寄生曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a09bc93f0a.html) — 寄生曲霉（学名：Aspergillus parasiticus）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、稻谷等基物上。该种分布于中国、美国、阿根廷、巴西、荷兰、印度、印度尼西亚、日本、约旦、波兰、斯里兰卡、土耳其、乌干达等地。
-- [黑曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-010f8e14d1.html) — 黑曲霉（学名：Aspergillus niger）是属于散囊菌目曲菌科曲霉属的一种真菌，可生长在土壤、粮食、药材、虫体、枯枝落叶、动物粪便、地下电缆麻、猕猴桃汁、霉腐物及各种材料的基物上。该种分布于中国、美国等地。
-- [赭色鵝膏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3877c8606f.html) — 赭色鵝膏 (學名：Amanita rubescens，英文稱為blusher) 是一種鵝膏菌屬的真菌。當它的子實體被切開時，菌蓋內側會迅速氧化變為粉紅色。這是少數幾種非常美味的鵝膏菌，辨認它的方式為觀察菌托的顏色；若為粉紅色，則為赭色鵝膏。
-- [肉色曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c522c942b6.html) — 肉色曲霉（学名：Aspergillus carneus）是一種快速生長的絲狀真菌，在世界各地的碎屑和肥沃土壤中都有發現。它的特徵是黃色、厚壁的菌絲和雙列的小梗。  此真菌產生橘霉素和5種獨特的縮肽，即橘霉素A-E。
-- [日本曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eee923484e.html) — 日本曲霉（学名：Aspergillus japonicus var. japonicus）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、霉腐物、牛粪、羊粪、白蚁等基物上。该种分布于中国、日本、巴西、哥斯达黎加、加纳、印度、巴拿马、巴基
-- [赭曲霉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a39fe6a00.html) — 赭曲霉（学名：Aspergillus ochraceus）是属于散囊菌目发菌科曲霉属的一种真菌，可生长在土壤、药材、虫草、蚂蚁、羊粪、野果、霉腐物等基物上。该种分布于中国、荷兰、阿根廷、澳大利亚、巴哈马、巴西、加拿大、埃及、法国、加纳、海地
 
 ### 染色着色剂（12 条）
 - [孔雀石綠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7d314a277.html) — 孔雀石綠（malachite green，aniline green）又稱孔雀绿，IUPAC名稱 4-[(4-dimethylaminophenyl)-phenyl-methyl]-N,N-dimethyl-aniline，是一種有毒的三苯
@@ -10374,17 +10433,6 @@
 - [乱世妖后](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c843db925.html) — 《乱世·妖后》是一部以西晋时期为历史背景的古装电视剧，主要描写了皇后贾南风一生的故事。该剧于1996年12月30日在河南焦作影视城开机拍摄，1998年正式发行，总投资约550万元，分为上下两部，上部乱世，下部妖后，共28集。本剧改编自吴荫循
 - [毛宗崗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ebea48dae4.html) — 毛宗崗（gāng）（1632年或1633年—1709年），榜名宗岡，又作宗淵，字序始，號孑庵、孑叟、天谷老人，南直隸蘇州府長洲縣（今江蘇蘇州）人。推測出生於明代崇禎五年（1632年）或六年（1633年），清代初年文學批評家。毛宗崗在《讀三國
 
-### 變質岩（9 条）
-- [变质岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a5b21869e.html) — 變質岩（英語：Metamorphic rock）是由變質礦物所組成的岩石，具有變質葉理。原岩受到熱（溫度高於150〜200℃）和壓力（1000巴）與長時間的作用，其內部的物理和化學性質逐漸變化 (產生新礦物)。原岩可以是沉積岩、火成岩或是變
-- [片麻岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d51395401.html) — 片麻岩（英語：gneiss）是一种变质岩，而且变质程度深，具有片麻状构造或条带状构造，有鳞片粒状变晶，主要由长石、石英、云母等组成，其中长石和石英含量大于50%，且长石佔比多于石英。如果石英佔比多于长石，就叫做“片岩”。片麻岩在前寒武纪结晶
-- [石英岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-964b62542a.html) — 石英岩是石英含量大于85%的一种变质岩，一般是由砂岩或其他硅质岩石经过区域变质作用，重结晶而形成的。在岩浆附近，也可能是硅质岩石经过热接触变质作用而形成石英岩。
-- [矽卡岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-48cfbe56d2.html) — 矽卡岩（英語：Skarn）是中性的侵入岩和碳酸盐类岩石，在接触带经气化高温热液交代作用形成的一种变质岩，如果原岩为石灰岩，形成的富钙硅酸盐矿物为钙质矽卡岩；如果原岩为白云岩，形成的富镁硅酸盐矿物为镁质矽卡岩；围岩中的矽卡岩统称外矽卡岩；有时
-- [片岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-909bf21ecf.html) — 片岩（英語：schist）是一種具有明顯「片理（Schistosity）」的变质岩，其变质程度比千枚岩高，几乎所有的原岩物质都已经重新结晶，所以礦物颗粒較大。片柱状矿物含量较高，常大于30％。其組成的粒狀礦物主要是石英和长石，石英含量一般比
-- [烟煤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a0fd655e3.html) — 烟煤（英語：Bituminous coal），是一种相对软的煤，包含类似焦油的沥青物质。燃燒品質优于褐煤但低于无烟煤。一般为褐色，有的为暗褐色，经常有亮-暗相间的材质。
-- [构造岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-419644982c.html) — 构造岩指自身组构能反映变形过程或具有明显协调几何特征的变质岩或构造变形岩石，这些特征一般说明岩石在形成过程中经历了连续的固体（韧性）流动。平面褶皱来自硅酸盐矿物或石墨等板状矿物相的平移。角闪石等纤细棱柱晶体则会产生线理，柱状晶体会沿这纹理整
-- [撞擊石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92aeea4bda.html) — 撞擊石是描述岩石被隕石撞擊所創造或地形修改的非正式術語 。這個名詞包括目標岩石的融化（例如：隕磺礫岩、隕擊角礫岩或衝擊凝灰角礫岩）和衝擊變質作用，或是兩者的混合，以及作為受到撞擊重大影響的元件（受到撞擊的礦物顆粒、熔融石、異常的地球化學特徵
-- [碳酸滑石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21c4f2cd42.html) — 碳酸滑石（英語：Talc carbonate）是指在變質的超基性岩石中的岩石和礦物組合。
-
 ### 无脊椎动物（9 条）
 - [帚虫动物门](https://feng20100326.github.io/obscure-knowledge/entries/wiki-944ebc749b.html) — 帚虫动物门（Phoronida，台湾作帚形动物门）是动物界的一个门，其中所有动物的成虫均体态修长，生活于浅海的海床上，以触手冠滤食，长度约12厘米。大部分物种生活于几丁质构成的虫管中。帚虫消化道为U型，肛门位于触手冠外侧。其血液循环依靠肌肉
 - [苔蘚動物門](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c53e1a1d49.html) — 苔藓动物门（學名：Bryozoa），又名外肛动物门（Ectoprocta），是动物界的一个门，其下的物種通稱苔蘚蟲（moss animals）。苔藓动物门过去是外肛动物與内肛动物的合称，目前所称的苔藓动物已专指外肛动物。苔蘚動物自奥陶纪（也
@@ -10439,6 +10487,17 @@
 - [一加一等於阿儀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7be6ec2e0.html) — 《一加一等於阿儀》是一首香港粵語流行曲，由Monsterz怪獸作歌及填詞；Mux Ryzor編曲；郭文翰監製；薛影儀演唱，歌曲於2023年4月5日由亞洲心動娛樂在YouTube網站推出，截至2024年2月21日，官方平台的觀看次數衝破200
 - [費馬的料理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bce1eb2f19.html) — 《費馬的料理》（日語：フェルマーの料理）是由日本漫畫家小林有吾創作的料理漫畫，自2018年9月起在漫畫雜誌《月刊少年Magazine》上連載。
 - [美麗青年心靈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fdb9b058d6.html) — 《美麗青年心靈》（英語：Beautiful Young Minds）是一部2007年的英國紀錄片，以數學競賽參賽學生為題材。本片由摩根·馬修斯執導。摩根·馬修斯其後也執導了受片中主角之一李軼睿的故事啟發的電影《數造天才》。
+
+### 拋射兵器（9 条）
+- [投石機](https://feng20100326.github.io/obscure-knowledge/entries/wiki-919b365733.html) — 投石機或稱拋石機、砲或炮，是遠古時代與中古時代出現的攻城武器，可把石彈、巨石或爆裂物投到敵方的城牆、城內或者兵陣內而造成破壞。
+- [弹弓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4eba02a75c.html) — 弹弓可作為冷兵器或玩具。傳統的弹弓（Pebble bow）外形和普通的弓一样，但是使用双弦，用泥陶做弹丸，主要用来活捉鸟雀。中國传说中的禄神送子张仙就是使用弹弓的好手。歐洲的達文西亦曾建議用彈弓來發射臭氣彈。元清武器管制嚴苛，民間不許有弓，
+- [催淚彈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f94d9bd08d.html) — 催淚彈（英語：Tear gas），又稱催淚瓦斯、催淚氣體、催淚煙、催淚性毒氣，是一種裝載催淚性非毒氣的刺激劑或非致命性化學武器。目前常用的催淚劑主要有2-氯苯乙酮（西恩、CN）、鄰-氯代苯亞甲基丙二腈（西埃斯、CS）、二苯並[b,f][1,
+- [机弦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1bd1a0270.html) — 机弦（sling）也被稱做投石索、投石带、投石器、撂抛子，是一种投石工具，是人类最早使用的远射武器之一，在兵器分類上屬於冷兵器。最簡易的製作方式是用一條繩子（皮帶），中間縫上一個盛裝飛石的兜囊，材質不同與盛裝物的不同都會影響投擲的距離與殺傷
+- [手持投射機](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46be0edf01.html) — 手持投射機或稱扭力弩（希臘語：χειροβαλλίστρα，羅馬化：cheiroballistra，拉丁語：manuballista），是一種利用扭转弹力发射抛射物的远射武器，主要部件由金屬所製，由亞歷山卓亞的希羅所設計。扭力弩相当于縮小到
+- [手裏劍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc89cf3ca6.html) — 手裏劍（日語：手裏剣／しゅりけん，羅馬化：Shuriken）是一种主要由日本忍者所使用的投射类武器，常见用途是在自己發生危險時丢向遠方的敵人，以便产生伤敌、毙敌的作用而使自身脫困。
+- [苦無](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2867460d06.html) — 苦無（日語：くない，另稱苦內）是一種日本小型冷兵器，多以鐵製。其本為民間工匠用以木工及鑿物的扁鑽，既有偽裝不易啟人疑竇，尺寸短小（約10至15厘米）亦方便攜帶及藏匿，再加上可用作鑿壁攀登之用，故常為身份必須保密及時常需要飛簷走壁的忍者所使用
+- [重力拋石機](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c23f583fca.html) — 重力投石機，又稱配重拋石機、回回砲、襄陽砲，伊斯蘭学者拉施德丁在《史集》中稱作法兰克砲，是一种大型投石机。本投石機主要結構為一槓桿，其一端為砲彈，一端為配重物。先用人力或獸力拉下砲彈端同時使配重端上升至高處來蓄能。發射時，放開槓桿使配重端下
+- [血滴子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe5fb7f64d.html) — 血滴子，一種傳說中的兵器，據說是清朝雍正帝所製，雖尚未能證明其真實性，但卻散見於各類稗官野史與民間傳奇中，近世也常作為電影與戲劇的題材而登上螢光幕。
 
 ### 真菌的俗名（9 条）
 - [半知菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cee7fde365.html) — 半知菌（Deuteromycota，希臘語，意思是「第二種真菌」）是一種已廢止的生物分類，指因未发现有性生殖阶段而在分类学中位置不明的真菌，也包括了子囊菌门和担子菌门物种的无性生殖阶段。一些无性阶段很发达，有性阶段已发现但不常见的子囊菌和担
@@ -10915,6 +10974,15 @@
 - [陰滋病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-348e8e0c75.html) — 陰滋病是一種在2011年4月開始由媒體報導的懷疑傳染病，据报道称患者出現於中國大陸6個省市，有達千人懷疑感染。报道称其病徵與愛滋病類似，包括手腳麻木、免疫力下降、舌苔厚白、淋巴腫脹、头晕乏力、肌肉酸痛、肌肉跳动、低烧、皮下出血等，懷疑經口水
 - [人面疮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcf7c13e75.html) — 人面疮，是传说中的一种妖怪病，像个有人脸的疮口，记载于《御伽婢子》。另外据《繪本百物語》中對「二口女」的描述，二口女可能也是其惡行而長出人面瘡的女性变成的妖怪。
 - [K症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45c982c639.html) — K症候群（義大利語：Morbo di K）是一種由義大利羅馬法泰貝內弗拉泰利醫院（今奧斯佩代萊伊索拉泰韋里納—傑梅利伊索拉醫院）醫師喬瓦尼·博羅梅奧於1943年虛構的疾病，據稱具有致命性且高度傳染性。該疾病被用作掩護，在1943年10月16
+
+### 岩層（7 条）
+- [奇形岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43378ca4e1.html) — 奇形岩（Hoodoo，亦称岩柱、仙人烟囱、石林柱或土塔）是一种由侵蚀作用形成的高耸、细长的岩石尖塔。
+- [風動石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2121e7cfa.html) — 風動石是一種自然奇观，通指是倾斜悬立在崖邊上的巨石，與地面接觸面積小，風吹则石動而搖搖欲墜，卻又難以跌落懸崖。
+- [仙人掌島](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9fe54ea59a.html) — 仙人掌島（Isla Incahuasi）是乌尤尼盐湖的旅遊景點。
+- [平洲組](https://feng20100326.github.io/obscure-knowledge/entries/wiki-622747d3f3.html) — 平洲組（Ping Chau Formation）為一套於香港東平洲（Ping Chau）及其周邊海域出露的沉積岩層，於1943年被命名為平洲組。從地質歷史的角度來看，平洲組是香港最年輕的岩石，約於5000-6500萬年前形成。
+- [孤山](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1d695c3d6.html) — 孤山或殘山（Inselberg  ），在平原上孤獨聳立的山體，可以是山丘或巨大的岩石，是經過千百萬年的侵蝕作用殘存下來的地貌。因為看似海上的孤島，又被譯作島山或島狀山。
+- [蕈狀岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd6130a639.html) — 蕈狀岩，又被稱為蕈岩、擎柱石、蘑菇岩，是一種由自然形成的岩石，這些岩石的形成涉及多種過程，包括受天候、差異侵蝕、風蝕、冰川或突發的外力干擾。雖與雅丹地貌有一定的相似之處，但兩者在形態上有所區別。
+- [杜魯皮納爾地層](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f4e10fc41.html) — 杜魯皮納爾地層（土耳其語：Durupınar formasyonu），又稱「杜魯皮納爾遺址」，是一地處海拔1,966至2,004米（6,450至6,575英尺），位於土耳其東部安那托利亞區阿勒省滕迪雷克山上，長164米（538英尺）的褐鐵礦
 
 ### 唐朝文献（7 条）
 - [刊謬補缺切韻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac1b2c031b.html) — 《刊謬補缺切韻》（706年）是對隋陸法言《切韻》的增訂本韻書，也是中国现存最早的韵书。由唐朝王仁昫所撰，後世簡稱《王韻》。北京故宫博物院藏唐寫本《王韻》，自宋至清藏於內府。除了敦煌遺書外，今人獲見的傳世唐寫本甚爲稀少，此故宫藏唐寫本《王韻》
@@ -11486,13 +11554,6 @@
 - [谷氨酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f339fae888.html) — 谷氨酸（英語：Glutamic acid，符號 Glu或E，陰離子英文寫作 glutamate），学名α-氨基戊二酸，属 α-氨基酸，是组成生物体内各种蛋白质的20種氨基酸之一。它是人類的非必需氨基酸，這意味著人體可以合成足夠的營養素來供其
 - [麦芽酚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-859363f1cc.html) — 麥芽醇（英語：Maltol）是一種天然存在的有機化合物，主要用作香料。它存在於落葉松的樹皮、松針和烤麥芽中，由此得名。它是一種可溶於熱水、氯仿和其他極性溶劑的白色結晶粉末。由于麥芽醇具有棉花糖和焦糖的氣味，其可賦予香水甜味。麥芽酚的甜味可增
 
-### 拋射兵器（5 条）
-- [投石機](https://feng20100326.github.io/obscure-knowledge/entries/wiki-919b365733.html) — 投石機或稱拋石機、砲或炮，是遠古時代與中古時代出現的攻城武器，可把石彈、巨石或爆裂物投到敵方的城牆、城內或者兵陣內而造成破壞。
-- [弹弓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4eba02a75c.html) — 弹弓可作為冷兵器或玩具。傳統的弹弓（Pebble bow）外形和普通的弓一样，但是使用双弦，用泥陶做弹丸，主要用来活捉鸟雀。中國传说中的禄神送子张仙就是使用弹弓的好手。歐洲的達文西亦曾建議用彈弓來發射臭氣彈。元清武器管制嚴苛，民間不許有弓，
-- [催淚彈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f94d9bd08d.html) — 催淚彈（英語：Tear gas），又稱催淚瓦斯、催淚氣體、催淚煙、催淚性毒氣，是一種裝載催淚性非毒氣的刺激劑或非致命性化學武器。目前常用的催淚劑主要有2-氯苯乙酮（西恩、CN）、鄰-氯代苯亞甲基丙二腈（西埃斯、CS）、二苯並[b,f][1,
-- [机弦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1bd1a0270.html) — 机弦（sling）也被稱做投石索、投石带、投石器、撂抛子，是一种投石工具，是人类最早使用的远射武器之一，在兵器分類上屬於冷兵器。最簡易的製作方式是用一條繩子（皮帶），中間縫上一個盛裝飛石的兜囊，材質不同與盛裝物的不同都會影響投擲的距離與殺傷
-- [手持投射機](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46be0edf01.html) — 手持投射機或稱扭力弩（希臘語：χειροβαλλίστρα，羅馬化：cheiroballistra，拉丁語：manuballista），是一種利用扭转弹力发射抛射物的远射武器，主要部件由金屬所製，由亞歷山卓亞的希羅所設計。扭力弩相当于縮小到
-
 ### 隋朝（5 条）
 - [隋书](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e65114cba.html) — 《隋书》，唐魏徵等撰。隋文帝時，王劭已撰成《隋書》八十卷。唐高祖武德四年（621年），令狐德棻首先提出修齊、梁、陳、周、隋等五朝史的建議，隔年，唐朝廷命史臣编修，数年仍未成书。唐太宗贞观三年（629年）命房玄龄监修隋史，另纪传部分监修的还有
 - [租庸調制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dfdc6801cb.html) — 租庸调制是隋唐时期一度实行的赋稅和徭役制度，以征收穀物、布匹或者为政府服役为主。租庸调制需要均田制的配合，一旦均田破坏，租庸调法便无法施行。
@@ -11583,6 +11644,13 @@
 - [花窗玻璃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-830fe19fb3.html) — 彩繪玻璃（英語：Stained glass），又譯教堂玻璃、鑲嵌玻璃，指的是一種專門用於窗的特殊裝飾，利用帶顏色的玻璃製品進行二次加工，常見於西方建築，尤其在主教教堂之中。
 - [神庙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0248e77e28.html) — 神廟，或称为寺庙、圣殿、神殿、寺院、神院（英語：Temple），是指供奉神明或宗教人物的建築，以供信士進行祭祀、祈禱、禮拜等宗教儀式，不同宗教有不同的神廟，很多邪教也将会所称为神殿。
 - [講台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8aeb1ce248.html) — 講台（英語：Bema）是一种供演说家使用的高台。该词亦可被用于指代圣所中特定的凸起平台。例如在犹太会堂中，礼拜期间用于诵读《妥拉》的講台被称为“ bima”或“bimah”。
+
+### 建築理論（5 条）
+- [忠於質材](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cb8439f82.html) — 忠於質材（英語：Truth to materials，又譯忠於材質、忠於原材料等）是现代主义建筑的一項主要原則（與后现代主义建筑相對），該原則認為任何材料都應用在最合適的地方，並且其性質不應被隐藏。因此，不應該對混凝土進行塗漆，並且應該展現
+- [仙納度屋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17d1dfcfcd.html) — 仙纳度屋（英文：Xanadu Houses，又稱上都屋）是一系列建構在美國的實驗性家居住宅，以電腦與自動化技術為設計主體。這個建築計畫從1979年動工，直至到1980年代初期就已經有三間房子蓋好，分別坐落於科羅拉多州的基西米、威斯康辛州的威
+- [形式追随功能](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6af1ef266b.html) — 形式追随功能（英語：Form follows function，又译“形式服从功能”“形式跟随功能”“形隨機能”等）是一项与19世纪末至20世纪初的建筑和工业设计相关的原则，它意味着建筑物或物体的形状应基本与其预期的功能或目的相关。
+- [理性主義 (建築)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05fb40369b.html) — 在建築領域，理性主義（義大利語：razionalismo）是一種主要於1920年代和30年代在義大利發展的建築思潮。維特魯威在其著作《建築十書》中提出，建築是一門可以通過理性來理解的藝術。這一論點在文藝復興時期的建築論著中得到了承襲與發展。
+- [现代主义建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-687c0ff7d5.html) — 现代主义建筑（英語：Modernist Architecture）或稱現代建築，是指一种建築運動或建筑风格，其基礎是以創新的建築技術，特別是玻璃、鋼材和鋼筋混凝土的使用，形式應遵循功能的思想（功能主義）上。以極簡主義、沒有装饰的建築物，曾經
 
 ### 烷基化试剂（5 条）
 - [1-溴丁烷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ecf20e1f1.html) — 1-溴丁烷（1-Bromobutane）化学式CH3(CH2)3Br，是一种饱和一元溴代烃，外观为无色液体，不溶于水，但溶于乙醇和乙醚。作为一种伯卤代烃，1-溴丁烷的亲核取代反应通常为SN2机理。它通常用作烷基化试剂，或在合成中与镁生成格氏
@@ -11936,12 +12004,6 @@
 - [紮鐵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-938dd7412e.html) — 紮鐵（英語：Reinforcement Fixing），建造業議會稱紮鐵工人為鋼筋屈紮工，是土木工程的一個專項工序，工作內容是在待建的建築物之混凝土牆內，先建一個由鋼筋及鐵線紮成的架（粵語俗稱「花籠」），給予這些建築物重力牆有更強的承重能力
 - [鳶職](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c701cd52e.html) — 鳶職（日語：鳶職／とびしょく，羅馬化：Tobishoku），又稱鳶、鳶之者（鳶の者）或鳶人足，是日本傳統與現代建築及土木工程領域中，專門負責搭設鷹架、高空作業、鋼骨組裝與搬運重物等工作的技術人員。其名稱的由來，一說源自工匠工作時常用的長柄彎
 
-### 建築理論（4 条）
-- [忠於質材](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cb8439f82.html) — 忠於質材（英語：Truth to materials，又譯忠於材質、忠於原材料等）是现代主义建筑的一項主要原則（與后现代主义建筑相對），該原則認為任何材料都應用在最合適的地方，並且其性質不應被隐藏。因此，不應該對混凝土進行塗漆，並且應該展現
-- [仙納度屋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17d1dfcfcd.html) — 仙纳度屋（英文：Xanadu Houses，又稱上都屋）是一系列建構在美國的實驗性家居住宅，以電腦與自動化技術為設計主體。這個建築計畫從1979年動工，直至到1980年代初期就已經有三間房子蓋好，分別坐落於科羅拉多州的基西米、威斯康辛州的威
-- [形式追随功能](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6af1ef266b.html) — 形式追随功能（英語：Form follows function，又译“形式服从功能”“形式跟随功能”“形隨機能”等）是一项与19世纪末至20世纪初的建筑和工业设计相关的原则，它意味着建筑物或物体的形状应基本与其预期的功能或目的相关。
-- [理性主義 (建築)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05fb40369b.html) — 在建築領域，理性主義（義大利語：razionalismo）是一種主要於1920年代和30年代在義大利發展的建築思潮。維特魯威在其著作《建築十書》中提出，建築是一門可以通過理性來理解的藝術。這一論點在文藝復興時期的建築論著中得到了承襲與發展。
-
 ### 辽朝族群（4 条）
 - [熟女真](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca63e8d6eb.html) — 熟女真是指编入辽帝国户籍的女真人，与生女真相对应，分布于辽境东南一带，东至日本海沿岸，契丹设置大王府统治该地区的属部。《金史》记载：“其南者籍契丹，号熟女真；其在北者不在契丹籍，号生女真。”。
 - [生女真](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34b071e1b7.html) — 生女真是指没有编入辽帝国户籍的女真人，与熟女真相对应，《金史》记载：“其南者籍契丹，号熟女真；其在北者不在契丹籍，号生女真。生女真地有混同江、长白山，混同江亦号黑龙江，所谓‘白山黑水’是也”。出自生女真的完颜部祖居曷懒甸，位于今天朝鲜咸镜南
@@ -12102,6 +12164,11 @@
 - [普魯士星曆表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-517ec44665.html) — 普魯士星曆表（拉丁語：Tabulae prutenicae，來自普魯特尼亞，意思是 "普魯士"），是天文學家伊拉斯謨·賴因霍爾德於1551年出版的星曆表（於1562年、1571年和1585年再版）。因為是在普魯士公爵阿爾伯特一世的資助下出版
 - [托雷多星曆表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37144c6f38.html) — 托雷多星曆表（英語：Toledan Tables或Tables of Toledo）是用來預測太陽、月球和行星相對於恆星運動的天文表。它們是一組數學表格，描述了宇宙的不同方面，包括行事曆日期、宇宙事件時間和宇宙運動的預測。
 - [Zij](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c096c41b9.html) — zij (波斯語：زيج，羅馬化：zīj)是一本伊斯蘭天文學書，將參數製成表格，用於天文學計算太陽、月球、恆星和行星的位置。
+
+### 攀岩（3 条）
+- [攀岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2db12f9f7.html) — 攀岩是從登山衍生出的一項運動。在約1970年前攀岩一直屬於登山的一部分，目的只是為了克服登山過程中的困難。直到1970年之後，在法國，攀岩真正變成一項獨立運動。
+- [世界运动攀岩联合会](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3772b191b0.html) — 世界运动攀岩联合会（World Climbing），简称世界攀岩，原名國際運動攀岩總會（International Federation of Sport Climbing，IFSC）是一個成立於2007年，專門管轄國際運動攀登事務的組織，
+- [残疾人攀岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19a161bfd1.html) — 残疾人攀岩即残疾运动员参加的运动攀岩项目。赛事分级系统规定了参加该赛事的要求，并将合资格者按残疾影响程度进行分类。
 
 ### 宋朝（3 条）
 - [宋朝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-821e80e20a.html) — 宋朝（中古漢語IPA读音：/suoŋH/，960年2月4日—1279年3月19日）是中国历史上的一个重要朝代。根据首都及疆域的变迁，可细分為北宋與南宋，合稱兩宋，共經歷18任皇帝的統治，國祚共歷319年。宋朝是中國建立皇帝制度後，國祚延續最
@@ -12266,10 +12333,6 @@
 ### 初等数论（2 条）
 - [整数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5f1a7cd15.html) — 整數（英語：integer）在電腦應用上也稱為整型，是負整數、零（0）與正整數的統稱。所有整數所構成的集合稱為整數集，通常記作粗體的𝐙或黑板粗體ℤ（U+2124），即ℤ={…,−2,−1,0,1,2,…}。
 - [欧拉四平方和恒等式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e12b14863.html) — 欧拉四平方和恒等式说明，如果两个数都能表示为四个平方数的和，则这两个数的积也能表示为四个平方数的和。等式为：
-
-### 攀岩（2 条）
-- [攀岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2db12f9f7.html) — 攀岩是從登山衍生出的一項運動。在約1970年前攀岩一直屬於登山的一部分，目的只是為了克服登山過程中的困難。直到1970年之後，在法國，攀岩真正變成一項獨立運動。
-- [世界运动攀岩联合会](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3772b191b0.html) — 世界运动攀岩联合会（World Climbing），简称世界攀岩，原名國際運動攀岩總會（International Federation of Sport Climbing，IFSC）是一個成立於2007年，專門管轄國際運動攀登事務的組織，
 
 ### 硝酸鹽礦物（2 条）
 - [硝石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35d84230a9.html) — 硝石，也称消石、火硝、牙硝（古書上又稱茫消或北帝玄珠，焰硝等），是一种天然矿物，主要成分为硝酸钾。
@@ -12463,6 +12526,10 @@
 - [花粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc1c9ab081.html) — 花粉（pollen），是種子植物的微小孢子堆，成熟的花粉粒實為其小配子體，能產生雄性配子。花粉由雄蕊中的花葯產生，由各種方法到達雌蕊，使胚珠授粉。
 - [胚珠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a4833552f.html) — 胚珠（ovule）是种子植物由一或二層珠被所包覆的大孢子囊，每個大孢子囊會形成一枚（鮮為二枚以上）的大孢子，並在稍後形成雌配子體或者發育成胚囊，且在受精後會發育成為一枚種子。(內含一個卵細胞)
 
+### 西汉作品（2 条）
+- [三略](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc4dabfbd0.html) — 《三略》又称《黄石公三略》，是中国古代的一本著名兵书。
+- [蜀王本纪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45455f1cd8.html) — 蜀王本纪又稱蜀本紀、蜀紀、蜀記，是據稱揚雄編撰的一本蜀地編年史著作，不過《漢書·藝文志》沒有提及，《隋書·經籍志》有提及。徐中舒認為該書作者並未是揚雄而是後人偽作，並提出譙周可能是實際作者。也有人認為作者是祝元靈。
+
 ### 昆虫（1 条）
 - [蝉在地下待的时间，最长可达十七年](https://feng20100326.github.io/obscure-knowledge/entries/dianji-jiuyue.html) — 《昆虫记》中记录了蝉的若虫期极长：蝉在土中靠吸食树根汁液生活，出土羽化后寿命仅约两到三周；其中周期长达十七年的种类，学界称其为“十七年蝉”。
 
@@ -12483,9 +12550,6 @@
 
 ### 食品擬人化（1 条）
 - [烤焦麵包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b33785468.html) — 烤焦麵包（日語：こげぱん，羅馬化：Kogepan）是San-X公司的動畫角色，在系列漫畫、動畫和書籍中登場。該角色是一個住在一家日本麵包店的被烤焦的紅豆麵包，它在一次烤製中跌落烤爐而成爲烤焦麵包。它不斷嘗試與麵包店中的其他糕點交朋友并保持來
-
-### 岩層（1 条）
-- [奇形岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43378ca4e1.html) — 奇形岩（Hoodoo，亦称岩柱、仙人烟囱、石林柱或土塔）是一种由侵蚀作用形成的高耸、细长的岩石尖塔。
 
 ### 丢番图逼近（1 条）
 - [丟番圖逼近](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3bf3f26d4.html) — 丢番图分析（英語：Diophantine approximation）是数论的一个分支。最经典的丢番图逼近主要用於有理数逼近实数，亦即实数的有理逼近相关问题。其中有理数一般用分数形式表达，且一律要求分子为整数，分母为正整数，通常要求是既约分
@@ -12537,3 +12601,6 @@
 
 ### 画法几何（1 条）
 - [地图投影](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8bf43d1702.html) — 在地图学中，地图投影（英語：map projection）是一种将地球表面展平的方法，以便制作地图，这就需要一种方法将球面上的点转换为平面上的点。 将球体投影到平面上，球面必然会有一定程度的变形，根据地图的目的，有些变形是可以接受的，有些则
+
+### 西汉经济（1 条）
+- [贵粟政策](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1aec4d2547.html) — 贵粟政策，汉文帝时推行的经济政策，由政论家晁错提出。
