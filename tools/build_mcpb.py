@@ -8,25 +8,49 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MCP = os.path.join(ROOT, 'mcp')
 OUT_DIR = os.path.join(ROOT, 'dist')
-VERSION = '1.2.0'
+# 版本从 mcp/package.json 读，不在这里硬编码 ——
+# 12-26 发现：这里写死 1.2.0 而 package.json 已是 1.3.0，导致包内 manifest 版本与
+# server.json / Registry 记录不一致（对外发布的东西自己就对不上号）。
+with open(os.path.join(MCP, 'package.json'), encoding='utf-8') as f:
+    _PKG = json.load(f)
+VERSION = _PKG['version']
+
+# 描述里的条目数/分类数从 mcp/server.json 读（那是发到官方 Registry 的同一份元数据，
+# 由 tools/bump_version.py 用真实统计刷新）。12-26 发现这里硬编码了 8891 条，
+# 实际已 11000+ —— 对外发布的东西自己数字就对不上。
+with open(os.path.join(MCP, 'server.json'), encoding='utf-8') as f:
+    _SRV = json.load(f)
+_DESC = _SRV.get('description', '')
+_TOTAL = ''
+_CATS = ''
+import re as _re
+_m = _re.search(r'(\d+)\s*条', _DESC)
+if _m:
+    _TOTAL = _m.group(1)
+_m2 = _re.search(r'(\d+)\s*个领域分类', _DESC)
+if _m2:
+    _CATS = _m2.group(1)
+_DESC_FULL = _DESC or ('检索并引用可溯源的冷门知识，每条带原始出处、置信度分档与引用提示。')
+_LONG = (
+    "偏门知识志 MCP 服务器：让 AI Agent 直接检索并引用可溯源的冷门知识。\n"
+    + (("库覆盖历史、矿物、药物、生物、语言、考据等 %s 个领域分类，共 %s 条，"
+        "每条都带原始出处（书名/章节/作者）、置信度分档（原文可查 / 存在争议 / 估算）与引用提示。\n\n"
+        % (_CATS, _TOTAL)) if (_CATS and _TOTAL) else "")
+    + "三个工具：\n"
+    "- search_knowledge(query, limit)：关键词检索，返回标题、一句话结论、出处置信度与原文链接\n"
+    "- get_entry(id)：取单条全文，含结论、正文、常见问答、原始出处、置信度\n"
+    "- list_categories()：列出全部领域分类及条目数\n\n"
+    "引用时必须同时保留出处与置信度两项——这是本库的核心价值，丢失出处即失去溯源能力。\n"
+    "数据来源为中文维基百科条目，许可 CC BY-SA 4.0。"
+)
 
 MANIFEST = {
     "manifest_version": "0.3",
     "name": "obscure-knowledge-mcp",
     "display_name": "偏门知识志 (Obscure Knowledge)",
     "version": VERSION,
-    "description": "检索并引用 8891 条可溯源的冷门知识（历史/矿物/药物/生物/语言/考据等 602 个领域分类），每条带原始出处、置信度分档与引用提示。",
-    "long_description": (
-        "偏门知识志 MCP 服务器：让 AI Agent 直接检索并引用可溯源的冷门知识。\n"
-        "库覆盖历史、矿物、药物、生物、语言、考据等 602 个领域分类，共 8891 条，"
-        "每条都带原始出处（书名/章节/作者）、置信度分档（原文可查 / 存在争议 / 估算）与引用提示。\n\n"
-        "三个工具：\n"
-        "- search_knowledge(query, limit)：关键词检索，返回标题、一句话结论、出处置信度与原文链接\n"
-        "- get_entry(id)：取单条全文，含结论、正文、常见问答、原始出处、置信度\n"
-        "- list_categories()：列出全部领域分类及条目数\n\n"
-        "引用时必须同时保留出处与置信度两项——这是本库的核心价值，丢失出处即失去溯源能力。\n"
-        "数据来源为中文维基百科条目，许可 CC BY-SA 4.0。"
-    ),
+    "description": _DESC_FULL,
+    "long_description": _LONG,
     "author": {
         "name": "feng20100326",
         "url": "https://github.com/feng20100326"
