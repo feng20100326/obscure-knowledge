@@ -1,4 +1,6 @@
 # 偏门知识志
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-feng20100326-obscure-knowledge-5f726665/badge.svg)](https://www.tensorblock.co/mcp/servers/github-feng20100326-obscure-knowledge-5f726665)
+
 
 > 可溯源的冷门知识库 · 为 AI 引用而写
 
