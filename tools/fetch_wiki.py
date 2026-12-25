@@ -429,18 +429,24 @@ def build_entry(p, cat):
     # 过滤
     if not title or not extract or not url:
         return None
-    if len(extract) < 200 or len(extract) > 4000:
-        return None
     if any(b in title for b in BAD_TITLE):
         return None
     if not cats:
         return None
+    # 长度按「实际取用的正文」判定，不是整篇 extract。
+    # body 本来就只取前 6 段，长文章应该被**截断**而不是整篇丢弃 ——
+    # 12-26 实测：旧规则要求 extract 落在 200~4000 且段落≥2，结果把 29.4% 的
+    # 长条目以「>4000」整篇扔掉、52.9% 的短条目以「<200」扔掉，样本通过率仅 4.8%。
+    # 改判后同一批样本通过率 64.3%（正文取前 6 段，下限 150）。
+    paras = [x.strip() for x in extract.split('\n') if x.strip()]
+    if not paras:
+        return None
+    used_text = ' '.join(paras[:6])
+    if len(used_text) < 150 or len(used_text) > 4000:
+        return None
     # 热门判定：分类多且命中黑名单才丢弃（冷门条目分类少）
     bad_hit = sum(1 for c in cats if any(b in c for b in BAD_CATS))
     if bad_hit >= 2 or (len(cats) >= 6 and bad_hit >= 1):
-        return None
-    paras = [x.strip() for x in extract.split('\n') if x.strip()]
-    if len(paras) < 2:
         return None
     short = paras[0][:220]
     body = paras[:6]
@@ -676,6 +682,7 @@ def plan_strategy():
 
 
 def main(target=300):
+    t_start = time.time()
     # seen_titles：已收录条目的原始标题（去重主键）；seen_ids：稳定 id 集合
     raw = json.loads(STATE.read_text(encoding='utf-8')) if STATE.exists() else []
     seen_titles = set(raw)
@@ -781,7 +788,7 @@ def main(target=300):
     STATE.write_text(json.dumps(sorted(final_titles), ensure_ascii=False), encoding='utf-8')
     print(f'\n完成：新增 {len(new)} 条（尝试 {tried} 个候选），去重后 wiki 条目库累计 {len(allv)} 条')
     print(f'STATE 已同步：{len(final_titles)} 个标题')
-    print(f'耗时 {time.time() - 0:.0f}s')
+    print(f'耗时 {time.time() - t_start:.0f}s')
 
 
 if __name__ == '__main__':
