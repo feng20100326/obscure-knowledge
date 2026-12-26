@@ -67,6 +67,10 @@ def build_body(data):
         mark = '已收录' if e.get('收录') else '未收录'
         extra = e.get('条数数') or e.get('命中数') or e.get('条数') or ''
         lines.append(f"  {e.get('引擎'):<12} {mark}  {extra}")
+        if e.get('条数说明'):
+            lines.append(f"      {e.get('条数说明')}")
+        if e.get('错误'):
+            lines.append(f"      采集受限：{str(e.get('错误'))[:70]}")
     baidu = data.get('百度收录量') or {}
     if baidu.get('状态'):
         lines.append(f"  百度说明：{baidu.get('状态')}")

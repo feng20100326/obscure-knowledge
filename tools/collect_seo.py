@@ -117,6 +117,12 @@ def indexed_by(query, engine_name):
         res['条数数'] = len(hits)
         res['收录'] = len(hits) > 0
         res['样例'] = sorted(hits)[:5]
+        # 12-26 修正：Bing 对 site: 查询经常忽略过滤条件，sb_count 是全站结果计数
+        # （实测出现 "14,000,000 results"），与本站收录量无关。
+        # 未命中站点时把它当收录量展示＝误导，必须清掉并说明。
+        if res.get('条数') and not res.get('收录'):
+            res['条数说明'] = 'Bing 未按 site: 过滤，该计数与本站无关，已不作为收录量展示'
+            res['条数'] = ''
     elif engine_name == '百度':
         url = 'https://www.baidu.com/s?wd=' + up.quote(f'site:feng20100326.github.io {query}')
         html, code = get(url)
