@@ -71,38 +71,88 @@ def probe_zhihu():
     return {'status': f'ERR{c}', 'hits': 0, 'text': ''}
 
 
+def _parse_snapshot_text(txt):
+    """从纯文本快照里解析仓库名 + 日期。
+    12-26 修复：原来只提名字、不提日期 → 走文本兜底时 `dated` 为空，
+    而新增判定要求「日期 >= 基线日期阈值」，于是**文本兜底永远报不出新增**。
+    快照的卡片结构是：仓库名 / 描述 / 参数 / 框架标签 / 归属 / 日期 / 下载量 / 点赞数，
+    日期在仓库名之后 5~7 行。
+    """
+    lines = [l.strip() for l in txt.split('\n')]
+    names, dated = [], {}
+    repo_re = re.compile(r'^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$')
+    date_re = re.compile(r'^20\d{2}\.\d{2}\.\d{2}$')
+    for i, l in enumerate(lines):
+        if not repo_re.match(l):
+            continue
+        if l in names:
+            continue
+        names.append(l)
+        for j in range(i + 1, min(i + 9, len(lines))):
+            if date_re.match(lines[j]):
+                dated[l] = lines[j]
+                break
+    return names, dated
+
+
+def _fresh(path, max_hours=20):
+    """快照文件是否够新。
+    **12-26 修复**：`_ms_full.json` 一旦生成就长期存在，原逻辑只看 `exists()`，
+    没有新鲜度校验 —— 12-20 生成的文件被之后的每一次运行照读不误，
+    ModelScope 探测因此**连续 6 天读同一份陈旧数据**（新增模型全部看不见）。
+    加了 20 小时上限：超过就当作没有，退回下一个来源。"""
+    if not path.exists():
+        return False
+    try:
+        age_h = (time.time() - path.stat().st_mtime) / 3600.0
+        return age_h <= max_hours
+    except OSError:
+        return False
+
+
 def probe_modelscope():
     """ModelScope 是 JS 渲染，纯 HTTP 拿不到内容。
     优先用 tools/_ms_full.json（由 ego-browser 的 _ms_full.mjs 生成，
     DOM 选择器直接取仓库名/日期/下载量，比纯文本回溯可靠）；
-    其次退回 _ms_snapshot.txt；最后退回 HTTP 判定 JS_ONLY。"""
+    其次退回 _ms_snapshot.txt；最后退回 HTTP 判定 JS_ONLY。
+    **12-26 修复**：两个快照源都必须新鲜（见 _fresh），陈旧数据一律不采信。"""
+    stale = []
     full = ROOT / 'tools' / '_ms_full.json'
     if full.exists():
-        try:
-            d = json.loads(full.read_text(encoding='utf-8'))
-            ms = d.get('models') or []
-            names = [m['repo'] for m in ms if m.get('repo')]
-            dated = {m['repo']: (m.get('date') or '') for m in ms if m.get('repo')}
-            if names:
-                return {'status': 'OK', 'models': names, 'text': '',
-                        'total_shown': d.get('total'), 'count': len(names),
-                        'dated': dated,
-                        'date_max': max([v for v in dated.values() if v] or [''])}
-        except Exception:
-            pass
+        if not _fresh(full):
+            stale.append('_ms_full.json')
+        else:
+            try:
+                d = json.loads(full.read_text(encoding='utf-8'))
+                ms = d.get('models') or []
+                names = [m['repo'] for m in ms if m.get('repo')]
+                dated = {m['repo']: (m.get('date') or '') for m in ms if m.get('repo')}
+                if names:
+                    return {'status': 'OK', 'models': names, 'text': '',
+                            'total_shown': d.get('total'), 'count': len(names),
+                            'dated': dated, 'source': '_ms_full.json',
+                            'stale': stale,
+                            'date_max': max([v for v in dated.values() if v] or [''])}
+            except Exception:
+                pass
     snap = ROOT / 'tools' / '_ms_snapshot.txt'
     if snap.exists():
-        txt = snap.read_text(encoding='utf-8', errors='ignore')
-        links = re.findall(r'([\w\-]+/Ming-Image[\w\-\.]*)', txt)
-        uniq = list(dict.fromkeys(links))
-        if uniq:
-            return {'status': 'OK', 'models': uniq, 'text': txt[:2000]}
+        if not _fresh(snap):
+            stale.append('_ms_snapshot.txt')
+        else:
+            txt = snap.read_text(encoding='utf-8', errors='ignore')
+            names, dated = _parse_snapshot_text(txt)
+            if names:
+                return {'status': 'OK', 'models': names, 'text': txt[:2000],
+                        'dated': dated, 'source': '_ms_snapshot.txt', 'stale': stale}
     c, b = get(SITE)
     if c != 200:
-        return {'status': f'ERR{c}', 'models': [], 'text': ''}
+        return {'status': f'ERR{c}', 'models': [], 'text': '', 'dated': {},
+                'source': 'http', 'stale': stale}
     links = re.findall(r'/models/([\w\-]+/Ming-Image[\w\-\.]*)', b)
     uniq = list(dict.fromkeys(links))
-    return {'status': 'OK' if uniq else 'JS_ONLY', 'models': uniq, 'text': ''}
+    return {'status': 'OK' if uniq else 'JS_ONLY', 'models': uniq, 'text': '',
+            'dated': {}, 'source': 'http', 'stale': stale}
 
 
 def probe_hf():
@@ -176,12 +226,19 @@ def main():
     base_dated = dict(prev.get('modelscope_dated') or {})
     cur_models = ms['models']
     cur_dated = ms.get('dated') or {}
-    if incomplete and base_models:
+    stale = ms.get('stale') or []
+    # 数据陈旧 → 绝不覆盖基线（12-26 修复）：否则会用旧数据把新基线冲掉，
+    # 下一次再比更乱。基线保持原样，并把陈旧情况如实报出去。
+    if stale and not cur_models:
+        pass
+    elif incomplete and base_models:
         base_models = list(dict.fromkeys(base_models + cur_models))
         base_dated = {**base_dated, **cur_dated}
     else:
         base_models = cur_models
-        base_dated = cur_dated
+        # 这次没解析出日期（http 兜底或文本解析不到）时，不要清掉已有日期
+        if cur_dated or not base_dated:
+            base_dated = cur_dated
     date_max = max([v for v in base_dated.values() if v] or
                    [prev.get('modelscope_date_max') or ''])
 
@@ -199,6 +256,8 @@ def main():
         'time': now, 'zhihu': zh['status'], 'modelscope': ms['status'],
         'modelscope_count': len(ms['models']), 'first_run': first_run,
         'incomplete': incomplete, 'new_models': new_models,
+        'modelscope_source': ms.get('source'),
+        'modelscope_stale': ms.get('stale') or [],
         'hf': hf['status'], 'hf_count': len(hf['models']),
         'major': major, 'zhihu_changed': bool(zh_new),
     }, ensure_ascii=False, indent=1))
