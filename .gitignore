@@ -57,3 +57,5 @@ node_modules/
 # 是 MCP 目录站已收录样本（9-281 文件）的百倍量级，爬虫极可能因此跳过我们。
 # 改为在 .github/workflows/deploy.yml 里跑 tools/build.py 现场构建。
 static/
+
+_fetch.lock

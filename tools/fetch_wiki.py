@@ -518,24 +518,36 @@ def fetch_members_parallel(cats, pages=3, workers=3, time_budget=420):
     out = []
     t0 = time.time()
     ex = ThreadPoolExecutor(max_workers=workers)
+    from concurrent.futures import TimeoutError as FuturesTimeoutError
     try:
         futs = {ex.submit(one, c): c for c in cats}
         done = 0
-        for fut in as_completed(futs, timeout=None):
-            done += 1
-            try:
-                c, m = fut.result()
-            except Exception:
-                c, m = futs[fut], []
-            if m:
-                out.append((c, m))
-            if done % 50 == 0:
-                print(f'  成员列表 {done}/{len(cats)}，有货分类 {len(out)}，'
-                      f'已用 {int(time.time()-t0)}s', flush=True)
-            if time.time() - t0 > time_budget:
-                print(f'  ! 阶段1 超出时间预算 {time_budget}s，'
-                      f'用已取到的 {len(out)} 个分类继续', flush=True)
-                break
+        over = False
+        try:
+            # 【12-27 修复·关键】预算必须交给 as_completed 的 timeout，
+            # 不能只在循环体内检查 `time.time()-t0 > budget`——
+            # 上游一旦卡住导致**没有任何 future 完成**，循环体一次都不执行，
+            # 预算检查永远不会触发，整轮无限挂起（12-27 04:00 实测挂 30 分钟零产出，
+            # CPU 不涨、6 个连接挂着，进程还活着但永远不出结果）。
+            for fut in as_completed(futs, timeout=time_budget):
+                done += 1
+                try:
+                    c, m = fut.result()
+                except Exception:
+                    c, m = futs[fut], []
+                if m:
+                    out.append((c, m))
+                if done % 50 == 0:
+                    print(f'  成员列表 {done}/{len(cats)}，有货分类 {len(out)}，'
+                          f'已用 {int(time.time()-t0)}s', flush=True)
+                if time.time() - t0 > time_budget:
+                    over = True
+                    break
+        except FuturesTimeoutError:
+            over = True
+        if over:
+            print(f'  ! 阶段1 超出时间预算 {time_budget}s，'
+                  f'用已取到的 {len(out)} 个分类继续', flush=True)
     finally:
         # 硬取消：不等在途任务
         ex.shutdown(wait=False, cancel_futures=True)
@@ -566,26 +578,47 @@ def fetch_details_parallel(titles, workers=3, time_budget=900):
     pages = []
     t0 = time.time()
     ex = ThreadPoolExecutor(max_workers=workers)
+    from concurrent.futures import TimeoutError as FuturesTimeoutError
     try:
         futs = [ex.submit(one, b) for b in batches]
         done = 0
-        for fut in as_completed(futs):
-            done += 1
-            try:
-                res = fut.result()
-            except Exception:
-                res = []
-            pages.extend(res)
-            if done % 10 == 0:
-                print(f'  详情 {done}/{len(batches)} 批，已取 {len(pages)} 条，'
-                      f'已用 {int(time.time()-t0)}s', flush=True)
-            if time.time() - t0 > time_budget:
-                print(f'  ! 阶段2 超出时间预算 {time_budget}s，'
-                      f'用已取到的 {len(pages)} 条继续', flush=True)
-                break
+        over = False
+        try:
+            # 【12-27 修复·关键】同阶段1：预算必须用 as_completed(timeout=) 硬熔断。
+            # 只在循环体内检查时间，上游全卡住时循环体不执行 → 预算失效 → 无限挂起。
+            for fut in as_completed(futs, timeout=time_budget):
+                done += 1
+                try:
+                    res = fut.result()
+                except Exception:
+                    res = []
+                pages.extend(res)
+                if done % 10 == 0:
+                    print(f'  详情 {done}/{len(batches)} 批，已取 {len(pages)} 条，'
+                          f'已用 {int(time.time()-t0)}s', flush=True)
+                if time.time() - t0 > time_budget:
+                    over = True
+                    break
+        except FuturesTimeoutError:
+            over = True
+        if over:
+            print(f'  ! 阶段2 超出时间预算 {time_budget}s，'
+                  f'用已取到的 {len(pages)} 条继续', flush=True)
     finally:
         ex.shutdown(wait=False, cancel_futures=True)
     return pages
+
+
+def _atomic_write(path, text):
+    """原子写文件：先写临时文件再 os.replace。
+    12-27 新增：增量落盘原本是 `OUT.write_text(...)`，写入过程中若被另一个进程
+    （比如并行的 build.py）读到，会拿到**被截断的 JSON**，静默损坏数据。
+    os.replace 在同一文件系统内是原子 rename，读者要么看到旧文件、要么看到完整新文件。"""
+    import os as _os
+    tmp = str(path) + '.tmp'
+    with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(text)
+        _os.replace(tmp, str(path))
 
 
 def _append_to_disk(new_entries):
@@ -609,8 +642,7 @@ def _append_to_disk(new_entries):
         elif len(' '.join(e.get('body') or [])) > len(' '.join(by_title[k].get('body') or [])):
             merged[merged.index(by_title[k])] = e
             by_title[k] = e
-    OUT.write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding='utf-8')
-
+    _atomic_write(OUT, json.dumps(merged, ensure_ascii=False, indent=1))
 
 def probe_health(n=6):
     """探测维基 API 当前健康度：连打 n 个请求看成功率与平均耗时。
@@ -775,7 +807,7 @@ def main(target=300):
             merged[merged.index(by_title[k])] = e
             by_title[k] = e
     allv = merged
-    OUT.write_text(json.dumps(allv, ensure_ascii=False, indent=1), encoding='utf-8')
+    _atomic_write(OUT, json.dumps(allv, ensure_ascii=False, indent=1))
     # STATE 必须与 wiki_entries.json 完全一致（12-14 修复）：
     # 直接从最终文件反推所有标题，而不是写 seen_titles ——
     # seen_titles 少了合并进来的旧标题，会导致 STATE 再次落后，
@@ -785,7 +817,7 @@ def main(target=300):
         t = (e.get('wiki_title') or e.get('title') or '').strip()
         if t:
             final_titles.add(t)
-    STATE.write_text(json.dumps(sorted(final_titles), ensure_ascii=False), encoding='utf-8')
+    _atomic_write(STATE, json.dumps(sorted(final_titles), ensure_ascii=False))
     print(f'\n完成：新增 {len(new)} 条（尝试 {tried} 个候选），去重后 wiki 条目库累计 {len(allv)} 条')
     print(f'STATE 已同步：{len(final_titles)} 个标题')
     print(f'耗时 {time.time() - t_start:.0f}s')
@@ -793,5 +825,40 @@ def main(target=300):
 
 if __name__ == '__main__':
     import sys
+    import os as _os
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 300
-    main(n)
+
+    # 【12-27 新增·原子锁】抓取全程独占写 content/wiki_entries.json 与 _seen_ids.json。
+    # 之前只有 nightly_resume.py 有锁，而 04:45 那一轮是**直接调 fetch_wiki.py**，
+    # 不受锁保护 → 04:00 与 04:45 两轮若重叠，两个进程会同时读改写同一个
+    # wiki_entries.json，后写的把先写的覆盖掉（数据静默丢失）。
+    # 锁放在 fetch_wiki 自己身上，所有入口（脚本直调 / nightly_resume）都受保护。
+    _lock = ROOT / '_fetch.lock'
+    _got = False
+    try:
+        for _try in range(2):
+            try:
+                _fd = _os.open(str(_lock), _os.O_CREAT | _os.O_EXCL | _os.O_WRONLY)
+                _os.close(_fd)
+                _got = True
+                break
+            except FileExistsError:
+                try:
+                    if time.time() - _lock.stat().st_mtime > 3600:
+                        _lock.unlink()          # 陈旧锁（超过 1 小时）清掉重试
+                        continue
+                except OSError:
+                    pass
+                print('FETCH: skipped（已有另一个抓取在跑，锁 %s；'
+                      '超过 1 小时的陈旧锁会被自动清理）' % _lock)
+                raise SystemExit(0)
+    except SystemExit:
+        raise
+    try:
+        main(n)
+    finally:
+        if _got:
+            try:
+                _lock.unlink()
+            except OSError:
+                pass
