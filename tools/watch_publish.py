@@ -3,9 +3,13 @@
 import json
 import ssl
 import subprocess
+import sys
 import time
 import urllib.request as u
 import urllib.error
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
 
 CTX = ssl.create_default_context()
 CTX.check_hostname = False
@@ -87,6 +91,17 @@ def main():
 
     print()
     print('=== Registry 收录验证 ===')
+    # 12-26 修复：原来硬编码盯 '1.3.0'，无论发的是哪个版本都去查 1.3.0，
+    # 打印的「>>> v1.3.0 已收录 ✓」其实是**旧版本早就收录过**，
+    # 会给出「新版发布成功」的假象。改成盯本次实际发布的版本。
+    want = (sys.argv[1] if len(sys.argv) > 1 else '') or ''
+    if not want:
+        try:
+            sj = json.loads((ROOT / 'mcp' / 'server.json').read_text(encoding='utf-8'))
+            want = sj.get('version') or ''
+        except Exception:
+            want = ''
+    print('  盯版本：%s' % (want or '(未知)'))
     for _ in range(6):
         c, b = get('https://registry.modelcontextprotocol.io/v0.1/servers/'
                    'io.github.feng20100326%2Fobscure-knowledge/versions')
@@ -101,11 +116,14 @@ def main():
                 pk = srv.get('packages', [{}])[0]
                 print('  package:', pk.get('registryType'), '|', (pk.get('identifier') or '')[-70:])
                 print('  desc:', (srv.get('description') or '')[:70])
-            if any(s['server'].get('version') == '1.3.0' for s in j.get('servers', [])):
-                print('  >>> v1.3.0 已收录 ✓')
+            if want and any(s['server'].get('version') == want for s in j.get('servers', [])):
+                print('  >>> v%s 已收录 ✓' % want)
+                return
+            if not want and any(s['server'].get('version') for s in j.get('servers', [])):
+                print('  >>> Registry 有版本记录（未指定目标版本）')
                 return
         time.sleep(15)
-    print('  v1.3.0 暂未出现在 Registry')
+    print('  v%s 暂未出现在 Registry' % (want or '?'))
 
 
 if __name__ == '__main__':

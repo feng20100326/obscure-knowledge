@@ -1,0 +1,495 @@
+{
+ "candidates": 71,
+ "viable": [
+  {
+   "repo": "agmmnn/awesome-blender",
+   "stars": 8168,
+   "desc": "🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP tools — with a web app & MCP ser",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "punkpeye/awesome-mcp-clients",
+   "stars": 6677,
+   "desc": "A collection of MCP clients.",
+   "pushed": "2026-06-07",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 0
+  },
+  {
+   "repo": "ai-boost/awesome-harness-engineering",
+   "stars": 5444,
+   "desc": "Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 356,
+   "has_mcp_section": true,
+   "readme_len": 388006
+  },
+  {
+   "repo": "chatmcp/mcpso",
+   "stars": 2130,
+   "desc": "directory for Awesome MCP Servers",
+   "pushed": "2026-10-25",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 1066
+  },
+  {
+   "repo": "composio-community/awesome-claude-plugins",
+   "stars": 2038,
+   "desc": "A curated list of Plugins that let you extend Claude Code with custom commands, agents, hooks, and MCP servers",
+   "pushed": "2026-11-05",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "alexgaoth/awesome-reverse-engineered",
+   "stars": 1969,
+   "desc": "Don't reverse engineer it twice. 17,000+ open-source tools built by reverse engineering closed apps, APIs, dev",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 111,
+   "has_mcp_section": true,
+   "readme_len": 21004
+  },
+  {
+   "repo": "jaw9c/awesome-remote-mcp-servers",
+   "stars": 1262,
+   "desc": "Remote MCP Servers",
+   "pushed": "2026-12-16",
+   "our_prs": 0,
+   "entries_approx": 5,
+   "has_mcp_section": true,
+   "readme_len": 50714
+  },
+  {
+   "repo": "LLMQuant/awesome-trading-agents",
+   "stars": 1119,
+   "desc": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and ex",
+   "pushed": "2026-11-28",
+   "our_prs": 0,
+   "entries_approx": 140,
+   "has_mcp_section": true,
+   "readme_len": 39508
+  },
+  {
+   "repo": "ccplugins/awesome-claude-code-plugins",
+   "stars": 1050,
+   "desc": "Awesome Claude Code plugins — a curated list of slash commands, subagents, MCP servers, and hooks for Claude C",
+   "pushed": "2026-08-12",
+   "our_prs": 0,
+   "entries_approx": 97,
+   "has_mcp_section": true,
+   "readme_len": 32928
+  },
+  {
+   "repo": "rohitg00/awesome-devops-mcp-servers",
+   "stars": 1034,
+   "desc": "A curated list of awesome MCP servers focused on DevOps tools and capabilities.",
+   "pushed": "2026-05-12",
+   "our_prs": 0,
+   "entries_approx": 221,
+   "has_mcp_section": true,
+   "readme_len": 55122
+  },
+  {
+   "repo": "Sagargupta16/awesome-mcp-servers",
+   "stars": 920,
+   "desc": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+   "pushed": "2026-12-26",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "Puliczek/awesome-mcp-security",
+   "stars": 758,
+   "desc": "🔥🔒 Awesome MCP (Model Context Protocol) Security 🖥️",
+   "pushed": "2026-12-23",
+   "our_prs": 0,
+   "entries_approx": 77,
+   "has_mcp_section": true,
+   "readme_len": 49766
+  },
+  {
+   "repo": "ai-boost/awesome-a2a",
+   "stars": 728,
+   "desc": "Agent2Agent (A2A) – awesome A2A agents, tools, servers & clients, all in one place.",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 1226,
+   "has_mcp_section": true,
+   "readme_len": 303949
+  },
+  {
+   "repo": "marianfoo/sap-ai-mcp-servers",
+   "stars": 640,
+   "desc": "A complete list of SAP MCP Servers and SAP AI Skills",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "demcp/awesome-web3-mcp-servers",
+   "stars": 618,
+   "desc": "DeMCP is the first Decentralized MCP network, offering SSE proxies for MCP services and mainstream LLMs, tackl",
+   "pushed": "2025-05-22",
+   "our_prs": 0,
+   "entries_approx": 96,
+   "has_mcp_section": true,
+   "readme_len": 21389
+  },
+  {
+   "repo": "Code-and-Sorts/awesome-copilot-agents",
+   "stars": 608,
+   "desc": "✨ A curated list of awesome GitHub instructions, prompt, skills, MCPs and agent markdown files for enhancing y",
+   "pushed": "2026-04-29",
+   "our_prs": 0,
+   "entries_approx": 54,
+   "has_mcp_section": true,
+   "readme_len": 17153
+  },
+  {
+   "repo": "soxoj/awesome-osint-mcp-servers",
+   "stars": 592,
+   "desc": "🔌 A curated list of OSINT MCP servers. Pull requests are welcomed!",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "openbnb-org/mcp-server-airbnb",
+   "stars": 583,
+   "desc": "MCP server for searching Airbnb listings. Runs locally; hosted version at openbnb.ai",
+   "pushed": "2026-12-23",
+   "our_prs": 0,
+   "entries_approx": 2,
+   "has_mcp_section": true,
+   "readme_len": 15097
+  },
+  {
+   "repo": "Dominic789654/awesome-deepseek-harness",
+   "stars": 470,
+   "desc": "A curated list of plugins, skills, MCP servers, patch/profile layers, orchestrators & UIs for DeepSeek Harness",
+   "pushed": "2026-12-26",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 0
+  },
+  {
+   "repo": "tolkonepiu/best-of-mcp-servers",
+   "stars": 446,
+   "desc": "🏆  A ranked list of MCP servers. Updated weekly.",
+   "pushed": "2026-12-26",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "RichardHan/mssql_mcp_server",
+   "stars": 407,
+   "desc": "A Model Context Protocol (MCP) server for Microsoft SQL Server that enables secure database interactions throu",
+   "pushed": "2026-12-26",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "glincker/awesome-selfhosted-ai",
+   "stars": 352,
+   "desc": "Curated list of self-hosted open-source AI: local LLMs, chat UIs, agents, MCP servers, RAG, speech and image g",
+   "pushed": "2026-12-21",
+   "our_prs": 0,
+   "entries_approx": 332,
+   "has_mcp_section": true,
+   "readme_len": 54651
+  },
+  {
+   "repo": "wh000wh000/awesome-jev-live",
+   "stars": 347,
+   "desc": "Awesome Jev — evidence-graded index of TypeSafe System One: SDKs, MCP tools, agents, apps and open models. 20 ",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 588,
+   "has_mcp_section": true,
+   "readme_len": 274376
+  },
+  {
+   "repo": "kleneway/awesome-cursor-mpc-server",
+   "stars": 339,
+   "desc": "Example of an MCP server with custom tools that can be called directly from cursor",
+   "pushed": "2025-02-05",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 3422
+  },
+  {
+   "repo": "JSONbored/awesome-claude",
+   "stars": 312,
+   "desc": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP server",
+   "pushed": "2026-12-23",
+   "our_prs": 0,
+   "entries_approx": 2,
+   "has_mcp_section": true,
+   "readme_len": 471466
+  },
+  {
+   "repo": "sparkgeo/geo-mcp-servers",
+   "stars": 284,
+   "desc": "A curated, tracked list of Model Context Protocol (MCP) servers for geospatial, GIS, mapping, and earth-observ",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 0
+  },
+  {
+   "repo": "Untru/1c-mcp",
+   "stars": 282,
+   "desc": "Curated list of MCP servers for 1C:Enterprise ecosystem | Каталог MCP-серверов для экосистемы 1С:Предприятие",
+   "pushed": "2026-12-21",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "BlockRunAI/awesome-finance-mcp",
+   "stars": 278,
+   "desc": "A curated list of MCP servers for AI finance agents",
+   "pushed": "2026-12-14",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 0
+  },
+  {
+   "repo": "darjeeling/awesome-mcp-korea",
+   "stars": 275,
+   "desc": "A curated list of MCP servers for the Korean market, including legal, commerce, public data, and local service",
+   "pushed": "2026-05-13",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "biTQ-m/awesome-antigravity-plugins",
+   "stars": 256,
+   "desc": "🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles,",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 310,
+   "has_mcp_section": true,
+   "readme_len": 114588
+  },
+  {
+   "repo": "YosefHayim/ebay-mcp",
+   "stars": 233,
+   "desc": "Local MCP server that connects AI assistants to the eBay seller APIs: listings, orders and marketing, with OAu",
+   "pushed": "2026-12-25",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "cursor/mcp-servers",
+   "stars": 225,
+   "desc": "A list of MCP (Model Context Protocol) servers for developer tools and services",
+   "pushed": "2026-03-19",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 207
+  },
+  {
+   "repo": "mcpHQ/awesome-mcp-servers",
+   "stars": 209,
+   "desc": "A curated catalog of Model Context Protocol (MCP) servers for discovering and integrating AI tools, data sourc",
+   "pushed": "2026-12-20",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 0
+  },
+  {
+   "repo": "taskade/awesome-vibe-coding",
+   "stars": 153,
+   "desc": "Awesome vibe coding: a curated list of tools and resources, with AI app builders, AI coding agents, AI code ed",
+   "pushed": "2026-12-24",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 0
+  },
+  {
+   "repo": "badkk/awesome-crypto-mcp-servers",
+   "stars": 147,
+   "desc": "A collection of crypto MCP servers.",
+   "pushed": "2025-03-27",
+   "our_prs": 0,
+   "entries_approx": 15,
+   "has_mcp_section": true,
+   "readme_len": 3596
+  },
+  {
+   "repo": "jihoo-kim/awesome-context-engineering",
+   "stars": 113,
+   "desc": "A curated list of awesome open-source libraries for context engineering (Long-term memory, MCP: Model Context ",
+   "pushed": "2025-07-03",
+   "our_prs": 0,
+   "entries_approx": 35,
+   "has_mcp_section": true,
+   "readme_len": 8898
+  },
+  {
+   "repo": "WagnerAgent/awesome-mcp-servers-devops",
+   "stars": 102,
+   "desc": "A curated, DevOps-focused list of Model Context Protocol (MCP) servers—covering source control, IaC, Kubernete",
+   "pushed": "2026-11-12",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "lirantal/awesome-mcp-best-practices",
+   "stars": 88,
+   "desc": "Build Awesome MCPs with Awesome Best Practices for MCP Servers and MCP Clients",
+   "pushed": "2026-11-05",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "sunanhe/awesome-medical-mcp-servers",
+   "stars": 70,
+   "desc": "A collection of Medical MCP servers.",
+   "pushed": "2026-12-21",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "bh-rat/context-awesome",
+   "stars": 70,
+   "desc": "awesome-lists now available as CLI & MCP server for your agent.",
+   "pushed": "2026-06-10",
+   "our_prs": 0,
+   "entries_approx": 4,
+   "has_mcp_section": true,
+   "readme_len": 11229
+  },
+  {
+   "repo": "lobstercare/mcp-hub",
+   "stars": 64,
+   "desc": "A curated list of awesome Model Context Protocol (MCP) servers.",
+   "pushed": "2026-08-19",
+   "our_prs": 0,
+   "entries_approx": 170,
+   "has_mcp_section": true,
+   "readme_len": 53251
+  },
+  {
+   "repo": "beriberikix/awesome-mcp-hardware",
+   "stars": 62,
+   "desc": "Awesome list of MCP servers for interacting with hardware and the physical world.",
+   "pushed": "2026-04-17",
+   "our_prs": 0,
+   "entries_approx": 22,
+   "has_mcp_section": true,
+   "readme_len": 4025
+  },
+  {
+   "repo": "royyannick/awesome-blockchain-mcps",
+   "stars": 39,
+   "desc": "🔗 A curated list of Blockchain & Crypto Model Context Protocol (MCP) servers. Enabling AI Agents to interact w",
+   "pushed": "2026-03-17",
+   "our_prs": 0,
+   "entries_approx": 22,
+   "has_mcp_section": true,
+   "readme_len": 7061
+  },
+  {
+   "repo": "0xBabatunde/awesome-seo-mcp",
+   "stars": 37,
+   "desc": "A project focused on Model Context Protocol (MCP) and its applications in Search Engine Optimization (SEO).",
+   "pushed": "2026-11-18",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "notedit/awesome-mcp-list",
+   "stars": 28,
+   "desc": "Awesome Model Context Protocol Service List",
+   "pushed": "2024-11-27",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 63
+  },
+  {
+   "repo": "hireblackout/awesome-mcp-servers",
+   "stars": 28,
+   "desc": "Comprehensive curated list of top MCP (Model Context Protocol) servers for AI development. Includes rankings f",
+   "pushed": "2026-07-31",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": false,
+   "readme_len": 0
+  },
+  {
+   "repo": "wundercorp/awesome-mcp",
+   "stars": 26,
+   "desc": "Curated directory of Model Context Protocol servers, tools, transports, categories, and contribution-ready MCP",
+   "pushed": "2026-11-14",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 2293
+  },
+  {
+   "repo": "michoelchaikin/awesome-netsuite-ai",
+   "stars": 26,
+   "desc": "A curated list of awesome NetSuite AI resources, tools, articles, and community contributions focused on the N",
+   "pushed": "2025-09-09",
+   "our_prs": 0,
+   "entries_approx": 2,
+   "has_mcp_section": true,
+   "readme_len": 10389
+  },
+  {
+   "repo": "habitoai/awesome-mcp-servers",
+   "stars": 25,
+   "desc": "A curated list of Model Context Protocol (MCP) servers and tools. Discover and explore various MCP implementat",
+   "pushed": "2026-12-05",
+   "our_prs": 0,
+   "entries_approx": 0,
+   "has_mcp_section": true,
+   "readme_len": 0
+  }
+ ]
+}
