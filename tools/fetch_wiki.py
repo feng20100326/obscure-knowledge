@@ -611,15 +611,29 @@ def fetch_details_parallel(titles, workers=3, time_budget=900):
 
 def _atomic_write(path, text):
     """原子写文件：先写临时文件再 os.replace。
-    12-27 新增：增量落盘原本是 `OUT.write_text(...)`，写入过程中若被另一个进程
-    （比如并行的 build.py）读到，会拿到**被截断的 JSON**，静默损坏数据。
-    os.replace 在同一文件系统内是原子 rename，读者要么看到旧文件、要么看到完整新文件。"""
+    12-27 新增：增量落盘原本是 OUT.write_text(...)，写入过程中若被另一个进程
+    （比如并行的 build.py）读到，会拿到被截断的 JSON，静默损坏数据。
+    os.replace 在同一文件系统内是原子 rename，读者要么看到旧文件、要么看到完整新文件。
+
+    12-27 二次修复：Windows 上 os.replace 会因目标文件被其它句柄占用而报
+    WinError 32（另一个程序正在使用此文件）—— 哪怕那个句柄只是读着它
+    （Python 的 open() 默认不带 FILE_SHARE_DELETE）。
+    实测 04:35 抓取在第一次增量落盘就因此崩掉，30 条已抓到的条目全丢。
+    修法：临时文件名带 pid（避免多进程互撞）+ replace 带重试退避（最多等 10 秒）。
+    """
     import os as _os
-    tmp = str(path) + '.tmp'
+    tmp = '%s.%d.tmp' % (str(path), _os.getpid())
     with open(tmp, 'w', encoding='utf-8', newline='\n') as f:
         f.write(text)
-        _os.replace(tmp, str(path))
-
+    last = None
+    for _ in range(20):
+        try:
+            _os.replace(tmp, str(path))
+            return
+        except PermissionError as e:
+            last = e
+            time.sleep(0.5)
+    raise last
 
 def _append_to_disk(new_entries):
     """增量落盘：把新增条目合并进 wiki_entries.json（按标题去重）。
