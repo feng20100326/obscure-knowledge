@@ -438,9 +438,9 @@
    "时间": "2026-12-26 14:20",
    "目标站点": "tolkonepiu/best-of-mcp-servers",
    "动作": "star 仓库（其 CONTRIBUTING 要求 AI agent 先 star）→ fork → projects.yaml 加条目 → 提 PR #1407",
-   "结果": "✅ PR #1407 已创建（447 stars，+9/-0，mergeable=true，yamllint/prettier/仓库校验三道 CI 运行中）",
+   "结果": "✅ PR #1407 已创建（447 stars，+8/-0，mergeable_state=clean）。首次提交 CI 两道挂：yamllint 报行超 80 字符 + 多余空行，prettier 报折行不符 printWidth。改用仓库自带的 .prettierrc.yaml（printWidth 80 / proseWrap always）本地跑 prettier --write 生成规范格式后，三项 CI 全绿",
    "阻塞点": "无",
-   "下一步": "等 CI；若合并，best-of 生成器会自动收录并进入其衍生列表"
+   "下一步": "等维护者合并；合并后 best-of 生成器会自动收录并进入其衍生列表。另：cursor/mcp-servers 已废弃，新入口是 cursor.directory/plugins/new"
   },
   {
    "时间": "2026-12-26 14:22",
@@ -482,5 +482,5 @@
   "scan_lists3.py 自动发现 MCP 列表：手写候选已穷尽，改用 GitHub 搜索 API 发现 → 71 候选 / 49 可攻",
   "仓库补 LICENSE（代码 MIT + 条目内容 CC BY-SA 4.0），目录站要 SPDX 许可时不再缺件"
  ],
- "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）；mail.tm 注册（域名池已空 totalItems=0）；varunon9 / mattshumer/awesome-llm / Tsumugi / wong2（仓库 404 或 PR 端点 404）；cursor/mcp-servers 仓库已废弃（README 指向 cursor.directory），不再向其提 PR"
+ "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）；mail.tm 注册（域名池已空 totalItems=0）；varunon9 / mattshumer/awesome-llm / Tsumugi / wong2（仓库 404 或 PR 端点 404）；cursor/mcp-servers 仓库已废弃（README 指向 cursor.directory），不再向其提 PR；往 best-of-mcp-servers 提 PR 必须先 star 仓库（其 CONTRIBUTING 明确要求 AI agent 先 star），且 projects.yaml 必须通过其 .prettierrc.yaml（printWidth 80 + proseWrap always）与 yamllint 80 列限制"
 }
