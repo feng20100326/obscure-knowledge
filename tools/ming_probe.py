@@ -182,11 +182,17 @@ def main():
     new_models = []
     old_models = set(prev.get('modelscope_models') or [])
     first_run = not prev.get('modelscope_models')
-    # 护栏：ModelScope 是懒加载，本次解析到的数量可能少于基线（页面没滚到底）。
-    # 若本次解析数明显少于基线，说明数据不完整，此时不做"新增"判定，避免误报。
+    # 护栏：ModelScope 是懒加载，本次解析到的数量可能少于上一次（页面没滚到底/综合排序变了）。
+    # 若本次解析数明显少于**上一次实际观测到的条数**，说明数据不完整，此时不做"新增"判定，避免误报。
+    #
+    # 【12-27 修复】这里比较的对象必须换成 modelscope_last_count（上次实际观测数），
+    # 不能用基线集合大小：基线已改为「见过即保留」的**并集**（只增不减），
+    # 并集涨到 40 而每次只解析到 30 时，用并集比会永远判定为"残缺"，
+    # 于是新增判定被彻底关掉。
     incomplete = False
-    if ms['models'] and old_models:
-        if len(ms['models']) < len(old_models) * 0.8:
+    last_count = prev.get('modelscope_last_count') or len(prev.get('modelscope_models') or [])
+    if ms['models'] and last_count:
+        if len(ms['models']) < last_count * 0.8:
             incomplete = True
     # **按日期判定新增，不能用集合差集**（12-15 实测的重要修正）：
     # ModelScope 的列表排序是"综合排序"，不是按日期固定排序 —— 同一批模型在不同时间
@@ -231,14 +237,15 @@ def main():
     # 下一次再比更乱。基线保持原样，并把陈旧情况如实报出去。
     if stale and not cur_models:
         pass
-    elif incomplete and base_models:
+    else:
+        # 【12-27 修复·关键】基线取**并集**，名字与日期都只增不减。
+        # 原来这里是 `base_models = cur_models`（覆盖）：ModelScope 列表是"综合排序"，
+        # 每次渲染出来的 30 个不完全相同 —— 某个模型今天没进渲染窗口，
+        # 明天又出现时，名字不在基线里 → 被误判成"新增"（12-27 误报实例：
+        # Xylolabs/Ming-Image-0.2-Design-GGUF，12-13 就发布了，12-14 我们已收录过）。
+        # 「见过即保留」才能让新增判定真正只反映"第一次出现"。
         base_models = list(dict.fromkeys(base_models + cur_models))
         base_dated = {**base_dated, **cur_dated}
-    else:
-        base_models = cur_models
-        # 这次没解析出日期（http 兜底或文本解析不到）时，不要清掉已有日期
-        if cur_dated or not base_dated:
-            base_dated = cur_dated
     date_max = max([v for v in base_dated.values() if v] or
                    [prev.get('modelscope_date_max') or ''])
 
@@ -248,6 +255,9 @@ def main():
         'modelscope_models': base_models,
         'modelscope_dated': base_dated,
         'modelscope_date_max': date_max,
+        # 上一次实际观测到的条数（与「见过即保留」的并集分开存，
+        # 用来判断本次解析是否残缺 —— 见 main() 里的 incomplete 判定）
+        'modelscope_last_count': len(cur_models),
         'hf_models': hf['models'],
         'zhihu_text': zh['text'][:600],
     }, ensure_ascii=False, indent=1), encoding='utf-8')
