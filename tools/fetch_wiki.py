@@ -143,10 +143,11 @@ SEED_CATS = [
 
 # 自动扩池：按分类树向下发现子分类（维持日增的关键，手写列表会枯竭）
 # 每个种子只下钻一层，取成员数适中的子分类
-EXPAND_DEPTH = 1
+EXPAND_DEPTH = 2
+EXPAND_MAX_TOTAL = 2000         # 单次扩池新增分类上限（12-28 从 400 放宽）
+EXPAND_PARENTS_L2 = 500         # 二层下钻时，最多对多少个一层子分类再取子分类（控成本）
 EXPAND_MIN_MEMBERS = 3
 EXPAND_MAX_MEMBERS = 60
-EXPAND_MAX_TOTAL = 400          # 单次扩池新增分类上限
 # 扩池时排除的方向（太热门或与内容无关）
 EXPAND_SKIP = ('消歧义', '列表', '模板', '维基', '年份', '电影', '电视', '游戏',
                '动漫', '流行', '体育', '明星', '歌手', '条目', '使用', '含有',
@@ -230,7 +231,11 @@ def expand_cats(seeds):
     if cache.exists():
         try:
             c = json.loads(cache.read_text(encoding='utf-8'))
-            if time.time() - c.get('ts', 0) < 86400 and c.get('seeds') == len(seeds):
+            # 【12-28】缓存必须与当前扩池参数（深度/上限）绑定：
+            # 参数变了就重新发现，否则改了 EXPAND_DEPTH 也仍在用旧的一层清单。
+            if (time.time() - c.get('ts', 0) < 86400 and c.get('seeds') == len(seeds)
+                    and c.get('depth') == EXPAND_DEPTH
+                    and c.get('max_total') == EXPAND_MAX_TOTAL):
                 extra = c.get('cats', [])
                 print(f'  扩池（缓存）: 复用 {len(extra)} 个已采纳子分类', flush=True)
                 return seeds + extra
@@ -255,6 +260,32 @@ def expand_cats(seeds):
             seen.add(s)
             found.append(s)
         time.sleep(0.2)
+    # 【12-28 新增·第二层下钻】只扩一层时，能发现的子分类就那么多（实测发现 400 → 采纳 297），
+    # 这 297 个分类里的条目 12-28 已基本挖完（未收录只剩 976 条，pages=8 也只有 1,933 条）。
+    # 而中文维基的分类树很深，**二层的子分类成员从未被采集过** —— 续航只能从这里来。
+    # 成本控制：只对前 EXPAND_PARENTS_L2 个一层子分类再取一次子分类。
+    if EXPAND_DEPTH >= 2:
+        parents = list(found)
+        n2 = 0
+        for p in parents:
+            if len(found) >= EXPAND_MAX_TOTAL or n2 >= EXPAND_PARENTS_L2:
+                break
+            n2 += 1
+            try:
+                subs2 = subcategories(p)
+            except Exception:
+                continue
+            for s in subs2:
+                if len(found) >= EXPAND_MAX_TOTAL:
+                    break
+                if s in seen:
+                    continue
+                if any(k in s for k in EXPAND_SKIP):
+                    continue
+                seen.add(s)
+                found.append(s)
+            time.sleep(0.1)
+        print(f'  二层下钻：{n2} 个一层子分类 → 候选池累计 {len(found)}', flush=True)
     # 过滤掉成员数不合的（太冷=没内容，太热=不冷门）——并发请求，避免上百次串行等待
     good = []
     if found:
@@ -264,14 +295,15 @@ def expand_cats(seeds):
                 return s, len(cat_members(s, limit=60, pages=1))
             except Exception:
                 return s, -1
-        with ThreadPoolExecutor(max_workers=8) as ex:
+        with ThreadPoolExecutor(max_workers=12) as ex:
             for s, n in ex.map(count_members, found):
                 if EXPAND_MIN_MEMBERS <= n <= EXPAND_MAX_MEMBERS:
                     good.append(s)
     print(f'  扩池：{len(seeds)} 种子 → 发现 {len(found)} 子分类 → 采纳 {len(good)}', flush=True)
     try:
-        cache.write_text(json.dumps({'ts': time.time(), 'seeds': len(seeds), 'cats': good},
-                                    ensure_ascii=False), encoding='utf-8')
+        cache.write_text(json.dumps({'ts': time.time(), 'seeds': len(seeds),
+                                     'depth': EXPAND_DEPTH, 'max_total': EXPAND_MAX_TOTAL,
+                                     'cats': good}, ensure_ascii=False), encoding='utf-8')
     except Exception:
         pass
     return seeds + good
