@@ -95,6 +95,7 @@ def main():
     # 打印的「>>> v1.3.0 已收录 ✓」其实是**旧版本早就收录过**，
     # 会给出「新版发布成功」的假象。改成盯本次实际发布的版本。
     want = (sys.argv[1] if len(sys.argv) > 1 else '') or ''
+    want = want.strip().lstrip('vV')      # 「v1.6.0」与「1.6.0」都接受（Registry 里不带 v）
     if not want:
         try:
             sj = json.loads((ROOT / 'mcp' / 'server.json').read_text(encoding='utf-8'))
