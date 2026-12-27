@@ -319,13 +319,88 @@ def pick_score(e):
 featured = sorted(ENTRIES, key=pick_score, reverse=True)[:30]
 for e in featured:
     ll.append(llms_link(e))
+
+# ---------------------------------------------------------------------------
+# 【12-27】llms.txt 主索引体积上限
+# 目录站（llms-txt-hub 等）要求主索引 < 1 MiB，否则校验直接判不合格：
+# 12-26 我们的 PR #3429 被维护者关闭，原话是「still reports 6,164,201 bytes
+# for the main guide ... Please resubmit with a compact primary index under 1 MiB,
+# links to the volumes」。
+# 完整条目清单改由 /api/search-index.json 与 llms-full 分册承担（本来就是 Agent 的
+# 检索路径），主索引只留「分类覆盖的代表性条目 + 精选 + 分类目录 + 分册链接」。
+# 这里加**硬断言**：超过上限直接让构建失败，不允许再悄悄涨回去。
+# ---------------------------------------------------------------------------
+LLMS_MAX_BYTES = 1000000
+FULL_PER = 200                      # 与下方 llms-full 分卷大小保持一致
+
+ll += ["", "## 全文分册（llms-full volumes）", "",
+       f"全部 {len(ENTRIES)} 条的正文与问答，按 {FULL_PER} 条一册共 "
+       f"{max(1, (len(ENTRIES) + FULL_PER - 1) // FULL_PER)} 册：", ""]
+_nparts = max(1, (len(ENTRIES) + FULL_PER - 1) // FULL_PER)
+for _p in range(_nparts):
+    _a = _p * FULL_PER + 1
+    _b = min(len(ENTRIES), (_p + 1) * FULL_PER)
+    _fn = 'llms-full.txt' if _nparts == 1 else f'llms-full-{_p}.txt'
+    ll.append(f"- [第 {_p + 1} 册 · 条目 {_a}-{_b}]({site_url(_fn)}): 纯文本全文，含结论、正文、问答、出处与置信度")
+
 ll += ["", "## 领域分类（Categories）", ""]
 for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])):
     ll.append(f"- [{c}（{len(es)} 条）]({site_url('by-cat/' + quote(safe_name(c) + '.html', safe=''))}): 该领域全部可溯源冷门知识")
-ll += ["", "## 条目索引（Entries）", ""]
-for e in ENTRIES:
-    ll.append(llms_link(e))
-(STATIC / 'llms.txt').write_text('\n'.join(ll) + '\n', encoding='utf-8')
+
+# 条目索引：每个分类取 1 条代表条目（保证主题覆盖），再按分数在体积预算内补足。
+# 全部按体积预算**优雅降级**：预算不够就少放几条，绝不因为超限让整个构建失败
+# （构建失败 = 整个站点发不出去，代价比主索引不完整大得多）。
+# 只有「连最小骨架都超限」才报错，那说明站点结构出了问题。
+_seen = set()
+_per_cat = []
+for c, es in sorted(cats.items(), key=lambda kv: -len(kv[1])):
+    for e in sorted(es, key=pick_score, reverse=True)[:1]:
+        if e['id'] not in _seen:
+            _seen.add(e['id'])
+            _per_cat.append(e)
+_core = list(ll)
+_core.append("")
+_core.append("## 条目索引（Entries · 分类覆盖抽样）")
+_core.append("")
+_core.append(f"每个领域分类至少 1 条代表条目；**完整 {len(ENTRIES)} 条清单**见 "
+              f"[api/search-index.json]({site_url('api/search-index.json')})"
+              f"（标题+摘要+标签+出处，轻量可检索）与上面的全文分册。")
+_core.append("")
+_skel = len('\n'.join(_core).encode('utf-8'))
+if _skel > LLMS_MAX_BYTES:
+    raise SystemExit('llms.txt 骨架就超过 %d 字节（实际 %d），站点结构异常'
+                     % (LLMS_MAX_BYTES, _skel))
+
+
+def _fit(base_lines, cand, reserve=30000):
+    """在体积预算内往 base_lines 追加候选条目链接，返回 (追加后的行, 追加条数)。"""
+    out = list(base_lines)
+    used = len('\n'.join(out).encode('utf-8'))
+    n = 0
+    for e in cand:
+        line = llms_link(e)
+        b = len(line.encode('utf-8')) + 1
+        if used + b + reserve > LLMS_MAX_BYTES:
+            break
+        out.append(line)
+        used += b
+        n += 1
+    return out, n
+
+
+# 先放「每分类 1 条」（主题覆盖优先），再按分数补足
+_ll, _n1 = _fit(_core, _per_cat)
+_ll, _n2 = _fit(_ll, [e for e in sorted(ENTRIES, key=pick_score, reverse=True)
+                       if e['id'] not in set(x['id'] for x in _per_cat)])
+ll = _ll
+_text = '\n'.join(ll) + '\n'
+_bytes = len(_text.encode('utf-8'))
+if _bytes > LLMS_MAX_BYTES:
+    raise SystemExit('llms.txt 超过 %d 字节（实际 %d），必须压缩主索引'
+                     % (LLMS_MAX_BYTES, _bytes))
+(STATIC / 'llms.txt').write_text(_text, encoding='utf-8', newline='\n')
+print('llms.txt: %d 条抽样（%d 分类代表 + %d 补足）/ %d 字节（上限 %d）'
+      % (_n1 + _n2, _n1, _n2, _bytes, LLMS_MAX_BYTES))
 
 # llms-full.txt：全部正文纯文本合并版，供 Agent 一次性读取（分卷避免单文件过大）
 full = [f"# {SITE['name']} — 全文合订本", "",

@@ -60,8 +60,10 @@ def main():
 
     print()
     print('########## B. 全部 PR 状态 ##########')
+    # 【12-27 新增】best-of-mcp-servers PR #1407（447 stars，2026-12-26 提出）
     for repo, num in (('punkpeye/awesome-mcp-servers', 24064),
                       ('TensorBlock/awesome-mcp-servers', 12422),
+                      ('tolkonepiu/best-of-mcp-servers', 1407),
                       ('thedaviddias/llms-txt-hub', 3429),
                       ('YuzeHao2023/Awesome-MCP-Servers', 1506)):
         p = api('/repos/%s/pulls/%d' % (repo, num), tok)
