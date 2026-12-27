@@ -586,7 +586,11 @@ def fetch_members_parallel(cats, pages=3, workers=3, time_budget=420):
     return out
 
 
-def fetch_details_parallel(titles, workers=3, time_budget=900):
+def fetch_details_parallel(titles, workers=3, time_budget=1400):
+    # 【12-28】阶段2 预算 900s → 1400s：扩池后候选从 1282 涨到 2469，
+    # 900s 只够取回 1480 条详情（打满 400 的目标），剩余候选白白浪费。
+    # 1400s ≈ 2300 条详情，配合 40% 左右的通过率，正好覆盖 700 的目标。
+    # 整轮仍在 04:00-09:00 的重活窗口内（两轮合计约 70 分钟）。
     """并发取条目详情（每次 40 个标题一批）。
     workers 保持较低（3）：经代理访问维基时并发过高会随机返回空 extract。
     **时间预算（12-14 实测必需）**：详情量可达 2000+ 条，上游慢时单个批次可能卡几分钟，
