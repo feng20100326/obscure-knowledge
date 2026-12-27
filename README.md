@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **12701** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **13101** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -60,7 +60,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 659 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 62 个分类。
+完整分类索引（全部 694 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 62 个分类。
 
 ### 中药（176 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -738,6 +738,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [數值進位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff9e009b1a.html) — Isopsephy（源自希臘文，意譯「相等鵝卵石」）意思是「把數值相加而湊成一個數字」，是進制的核心概念。早期希臘人把鵝卵石排成樣式以學習數學的算術和幾何學。鵝卵石的拉丁文「cal
 - [多重复数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f360d5bf4.html) — 在数学中，多重复数系Cn定义如下:
 
+### 症候群（108 条）
+- [持續性性興奮症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94962c0d29.html) — 持續性性興奮症候群（英語：Persistent genital arousal disorder，縮寫：PGAD），患者會在沒有任何外來性刺激或者存有性需要的情況下，持續而不由自主
+- [多器官功能障碍综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cb5753d03.html) — 多器官功能障碍综合征（multiple organ dysfunction syndrome，MODS）是机体遭受严重感染、创伤（包括烧伤、外科大手术）、失血、休克等急性损害24小
+- [不寧腿綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13afad63f4.html) — 不寧腿綜合症（restless legs syndrome, RLS）是一種神经系统感觉运动障碍性疾病，其表现为夜间睡眠时或处于安静状态下，双下肢反复出现极度不适感，迫使病患反复不
+- [拉撒路综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b07cc85737.html) — 拉撒路综合症（Lazarus syndrome）是指在心肺复苏失败之后人体循环系统自发地恢复运作。自1982年以来，它已在医学文献中至少有了40-50次记载。又被称为拉撒路现象（L
+- [抗磷脂症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b687724e63.html) — 抗磷脂症候群（antiphospholipid syndrome，APS，APLS）又称抗磷脂抗體症候群（antiphospholipid antibody syndrome），是
+- [心脸皮肤综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3033776672.html) — 心脸皮肤综合征（英語：Cardiofaciocutaneous syndrome），簡稱CFC症候群，是一種遺傳病，其會導致心臟及皮膚出現問題，如肺動脈狹窄、瓣膜發育不良、心室中膈
+- [云南猝死综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb5d51ac15.html) — 云南猝死综合征（英語：Yunnan sudden death syndrome）是发生于中国云南省的一种长期不明原因的猝死疾病。该病大多发生于盛夏雨季（六至八月），发病地区则多位于
+- [上气道咳嗽综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e5f503aa1.html) — 上气道咳嗽综合征（英語：upper airway cough syndrome），旧称鼻后滴漏综合征（英語：post-nasal drip syndrome），俗称鼻涕倒流，是由于
+- [反芻症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af583453f6.html) — 反芻症候群，又稱為反芻障礙或反芻症，是一種慢性蠕動障礙，其特徵是在進食後，腹部周圍的肌肉因不自主的收縮，而導致大多數食物都會不費力的從體內逆流出來。與典型嘔吐不同，這種反芻過程並不
+- [前胸疼痛症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-247fe7289a.html) — 前胸疼痛症候群（Precordial catch syndrome，PCS）是一种前胸部剧烈刺痛的問題，但並不严重。症状常会隨呼吸而恶化，且只发生在一小块区域内。疼痛通常持续不到几
+- [兒童性虐待適應症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d33e14901.html) — 兒童性虐待適應症候群（英語：Child Sexual Abuse Accommodation Syndrome，CSAAS）是1983年，由罗兰·C·萨米特提出的症候群概念，用以描
+- [乾眼症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e890f50d6e.html) — 乾眼症（英語：Dry eye syndrome, DES），又名乾性角結膜炎（keratoconjunctivitis sicca, KCS），是一種眼睛乾澀的狀態。其他的症狀包括
+- [愛德華氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76e304661e.html) — 愛德華氏综合征（亦稱18-三體症）是一種遺傳疾病，是（所有或是部份）18號染色體中出現第三個染色體。身體許多部位都會受到影響。有愛德華氏症候群的嬰兒常會有宫内生长受限及先天性心臟病
+- [X染色體易裂症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66315318b6.html) — X染色體易裂症（Fragile X syndrome (FXS)），或譯X染色體脆折症、染色體易脆症、脆性X染色体综合征等，是一種可能造成智能障礙的病症。患病以男性為主，相較女性嚴
+- [急性呼吸窘迫症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2667d0e699.html) — 急性呼吸窘迫综合征（英語：Acute respiratory distress syndrome，ARDS），又称湿肺（wet lung）是由多种肺内因素（肺炎、误吸等）或肺外因素
+- [新生儿呼吸窘迫综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-399a767fa8.html) — 新生儿呼吸窘迫综合征（英語：Infant respiratory distress syndrome，IRDS、NRDS），之前稱為肺透明膜病（hyaline membrane d
+- [橫貫性脊髓炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30a22fc4b8.html) — 橫貫性脊髓炎（transverse myelitis，TM）或稱橫斷性脊髓炎，是脊髓的一种非特异性炎性病变。多发生在感染之后，炎症常累及几个脊髓节段的灰白质及其周围的脊膜，并以胸髓
+- [乳碱综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92a05527a7.html) — 乳鹼症候群（英語：milk-alkali syndrome，簡稱MAS，也稱為鈣鹼症候群 - 英語：calcium-alkali syndrome），是導致血液中鈣濃度升高（高血鈣
+- [短腸症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7dd4f02139.html) — 短腸症候群（簡稱SBS）是由於小腸較短，功能較弱所引起的吸收異常。主要症狀是腹瀉，其可導致脫水，營養不良和體重減輕。其他症狀可能包括腹脹，胃灼熱，感覺疲倦，乳糖不耐症和惡臭味的糞便
+- [X连锁淋巴细胞增生性疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-825f9afd91.html) — X连锁淋巴细胞增生性疾病（X-linked lymphoproliferative disease），又名邓肯病（Duncan's disease）或珀蒂洛综合征（Purtilo 
+- [XY性腺發育不全](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3fd341fee.html) — XY性腺发育不全（英語：XY gonadal dysgenesis），也称为斯威爾症候群（英語：Swyer syndrome），是第23對染色體為XY的人的一种性腺机能减退症。由於
+- [夜食症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8c7db9ded.html) — 夜食症（night eating syndrome，NES，台湾译夜食症候群）是一種進食障礙，某種程度上算是暴食症的併發症，特徵是進食的生理時鐘延後。與暴食症的差異在於，夜食症患者
+- [大麻劇吐症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0352c95a8e.html) — 大麻劇吐症（Cannabinoid hyperemesis syndrome，CHS）是一种因使用大麻而引起的反复恶心、呕吐和痉挛性腹痛。沖或泡個热水澡可能会暂时改善症状。并发症包
+- [抗抑鬱藥停藥症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab72c24441.html) — 抗抑鬱藥停藥症候群或戒断症候群（Antidepressant discontinuation syndrome 或 withdrawal syndrome），是指中断、减少或停止连
+- [斯德哥爾摩症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96a2563bef.html) — 斯德哥爾摩症候群（英語：Stockholm syndrome；瑞典語：Stockholmssyndromet）又稱為人質情結、人质综合症，是一種被提出過的心理學理論，是指被害者對於
+- [慢性疲勞症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef8d665c54.html) — 慢性疲勞症候群（chronic fatigue syndrome，CFS）又稱肌痛性腦脊髓炎（myalgic encephalomyelitis，ME），現合稱肌痛性脑脊髓炎/慢性
+- [反刍综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27469443dd.html) — 反芻症候群或梅毒現像是一種移動性運動障礙，其特徵是由於腹部周圍肌肉的不自主收縮，大多數食物在進食後會毫不費力地反流。 與典型嘔吐一樣，不會出現與反流相關的乾嘔、噁心、胃灼熱、異味或
+- [埃勒斯-當洛二氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b8a1e7d06.html) — 埃勒斯-當洛斯症候群（英語：Ehlers-Danlos Syndrome，縮寫為 EDS），又稱皮膚彈力過度症（英語：Cutis hyperelastica）、鬆皮症、先天性結締組
+- [心律失常性猝死综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2f32a883e.html) — 心律失常性猝死综合征（sudden arrhythmic death syndrome，SADS）旧名突发性猝死综合征（sudden unexpected death syndro
+- [小腸細菌過度生長](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d55284692.html) — 小腸細菌過度生長（Small intestine bacterial overgrowth）簡稱SIBO，是小肠內細菌過度生長的疾病。小肠和大腸不同，大腸內含有大量的細菌，而正常情
+- [無手足畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4db31a8f9e.html) — 無手足畸形（Acheiropodia/Acheiropody，ACHP），亦稱為Horn-Kolb綜合徵（Horn-Kolb Syndrome）是一種常染色體隱性遺傳病，目前已知會
+- [排卵痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34f4294ca0.html) — 排卵痛（Mittelschmerz，德語：[ˈmɪtl̩ʃmɛʁt͡s] ）是指因排卵而引起的疼痛。发生在月經前约 14 天，持续数分钟至 2 天。疼痛只影响下腹部單侧，可能是钝痛
+- [Cantrell五联症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74551263a3.html) — Cantrell五联症（英語：pentalogy of Cantrell, PC），又称Cantrell综合征（英語：Cantrell syndrome）、坎特雷尔综合症，是一种罕
+- [挤压综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a130a34f2.html) — 挤压综合征（crush syndrome），是指大范围的肌肉受到挤压伤害，因為組織的壞死，會由壞死的組織中釋出肌紅素（myoglobin）、蛋白、鉀等有毒物質進入血液循環系統，造成
+- [創傷後壓力症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d41a73295b.html) — 創傷後壓力症（英語：Post-traumatic stress disorder，PTSD）是指人在經歷過情感、戰爭、交通事故或任何嚴重事故等創傷事件後產生的精神障碍。其症狀包括出
+- [多囊卵巢綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1255aca25f.html) — 多囊性卵巢綜合症（英語：Polycystic ovary syndrome，簡稱PCOS），又稱斯-李二氏症（Stein-Leventhal syndrome），是女性因為雄性激素
+- [科芬-勞里症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f49dc9bc7.html) — 科芬－劳里症候群（Coffin–Lowry syndrome）是一種遺傳病，其會導致肌肉張力低下和關節過於鬆弛、亦有可能觀測到纖細的手指和顏面外觀異常，其通常見於重度或極重度智能障
+- [反应性关节炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-502757106c.html) — 反應性關節炎（英語：Reactive arthritis），历史上曾稱為萊特氏症候群（英語：Reiter's syndrome），是一種發炎性關節病變，是一種無菌性的關節炎。身體某
+- [胸廓出口症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e1a27a766.html) — 胸廓出口症候群（Thoracic outlet syndrome）簡稱TOS，是位於胸廓入口（下頸到腋窩的通道，臨床上會稱為「胸廓出口」）的神經血管束（包括臂神經叢、鎖骨下動脈或鎖
+- [膽囊切除術後症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21ab78c1d4.html) — 膽囊切除術後症候群（Postcholecystectomy syndrome）是描述在膽囊切除術之後出現的一系列腹部症狀。
+- [姿勢性心博過速症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af11ce3704.html) — 姿勢性心博過速症候群（ 英語：Postural orthostatic tachycardia syndrome，英語：POTS ）是指姿態由仰卧变成站立時，心率异常大幅增加的情況
+- [梨狀肌症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e700b13741.html) — 梨狀肌症候群（英語：Piriformis Syndrome）是梨状肌压迫到坐骨神经導致的疾病 。症状包括可能臀部和腿部疼痛和麻木 。通常在坐下或跑步时症状会恶化。
+- [46,XX男性症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9b02baf9d.html) — XX男性症候群（英語：XX male syndrome），也稱為德拉夏佩爾症候群（De la Chapelle syndrome），是一種罕見的間性狀況，指具有46,XX染色體核型
+- [胎便吸入症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8bb41c860.html) — 胎便吸入症候群（meconium aspiration syndrome，MAS ）又名新生儿胎便吸入症（neonatal aspiration of meconium），是指在分
+- [二尖瓣脫垂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb96fbff54.html) — 二尖瓣脫垂或僧帽瓣脫垂（英語：Mitral valve prolapse, MVP）是一種瓣膜性心臟病，特徵是異常增厚的二尖瓣瓣葉在收縮期向左心房突出。 它是瓣膜黏液狀變性的一種主
+- [布魯格達氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c0d22fb1d2.html) — 布魯蓋達氏症候群（英語：Brugada syndrome，BrS）也稱為「突然猝死症」，是一種心臟遺傳病。由於心臟電流出現異常，嚴重的能夠引致心臟衰竭或猝死。此症是泰國和寮國當地年
+- [魯賓斯坦-泰必氏綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed7c8573c1.html) — 魯賓斯坦-泰必氏綜合症（英語：Rubinstein-Taybi Syndrome；縮寫作RTS），亦作魯賓斯坦綜合症、鲁-塔二氏综合症，俗稱大拇指症，是一種從人類孟德爾遺傳學（OM
+- [學者症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36fd753b90.html) — 學者症候群（英語：Savant syndrome）是指僅在某個很有限的領域有超出常人的表現，然而卻廣泛地在其他方面有明顯的心智障礙。這樣的突出表現有多種不同形式，包括演奏樂器、繪畫
+- [長QT綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bfc12258ee.html) — 長QT症又名長QT綜合症（Long QT syndrome），全稱是QT間期延長綜合症，簡稱LQTS，是一種跟心律或心血管有關的心臟病。這一種病可能是先天的，也有可能是因為治療其他
+- [巴林氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57edd1341c.html) — 巴林氏症候群（Balint's syndrome）由奧匈帝國的神經學家Rezső (Rudolf) Bálint在1909年發現，其典型症狀包括無法準確地拿取物品（optic at
+
 ### 食用菌（106 条）
 - [平菇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aeb71aa8ba.html) — 秀珍菇（學名：Pleurotus ostreatus，另名側耳、糙皮側耳、蠔菇、黑牡丹菇、北風菌、鮑魚菇或天喜菇）為側耳科側耳屬一个物種，亦是種相當常見的灰色食用菇，其白變種有白玉
 - [石耳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eaae8f3d3c.html) — 石耳（學名：Umbilicaria esculenta），又名石壁花、岩茸或石茸，是子囊菌门石耳科菌類。多生長於岩石之上，岩壁需湿润，体扁平，呈不规则圆形，像人耳一般。
@@ -789,58 +841,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [大肥蘑菇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a2c7c487b.html) — 大肥蘑菇 (Agaricus bitorquis) 是蘑菇属的一种白色可食真菌，类似于市售的双孢蘑菇。其曾被命名为Agaricus rodmani 。
 - [紫丁香蘑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e19bb3c0e.html) — 紫丁香蘑（學名：Collybia nuda）是金錢菌屬的一種蕈類，原產於歐洲與北美洲，並已被引入澳洲，常見於針葉林與落葉林，可形成仙女環。本種最早於1790年由皮埃尔·比利亚尔發表
 - [美味羊肚菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69faea5142.html) — 美味羊肚菌（學名：Morchella esculenta），又稱普通羊肚菌、羊肚菌、黃羊肚菌、真羊肚菌、羊肚菇和海綿羊肚菌，是子囊菌門羊肚菌科的一種真菌。
-
-### 症候群（105 条）
-- [持續性性興奮症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94962c0d29.html) — 持續性性興奮症候群（英語：Persistent genital arousal disorder，縮寫：PGAD），患者會在沒有任何外來性刺激或者存有性需要的情況下，持續而不由自主
-- [多器官功能障碍综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cb5753d03.html) — 多器官功能障碍综合征（multiple organ dysfunction syndrome，MODS）是机体遭受严重感染、创伤（包括烧伤、外科大手术）、失血、休克等急性损害24小
-- [不寧腿綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13afad63f4.html) — 不寧腿綜合症（restless legs syndrome, RLS）是一種神经系统感觉运动障碍性疾病，其表现为夜间睡眠时或处于安静状态下，双下肢反复出现极度不适感，迫使病患反复不
-- [拉撒路综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b07cc85737.html) — 拉撒路综合症（Lazarus syndrome）是指在心肺复苏失败之后人体循环系统自发地恢复运作。自1982年以来，它已在医学文献中至少有了40-50次记载。又被称为拉撒路现象（L
-- [抗磷脂症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b687724e63.html) — 抗磷脂症候群（antiphospholipid syndrome，APS，APLS）又称抗磷脂抗體症候群（antiphospholipid antibody syndrome），是
-- [心脸皮肤综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3033776672.html) — 心脸皮肤综合征（英語：Cardiofaciocutaneous syndrome），簡稱CFC症候群，是一種遺傳病，其會導致心臟及皮膚出現問題，如肺動脈狹窄、瓣膜發育不良、心室中膈
-- [云南猝死综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb5d51ac15.html) — 云南猝死综合征（英語：Yunnan sudden death syndrome）是发生于中国云南省的一种长期不明原因的猝死疾病。该病大多发生于盛夏雨季（六至八月），发病地区则多位于
-- [上气道咳嗽综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e5f503aa1.html) — 上气道咳嗽综合征（英語：upper airway cough syndrome），旧称鼻后滴漏综合征（英語：post-nasal drip syndrome），俗称鼻涕倒流，是由于
-- [反芻症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af583453f6.html) — 反芻症候群，又稱為反芻障礙或反芻症，是一種慢性蠕動障礙，其特徵是在進食後，腹部周圍的肌肉因不自主的收縮，而導致大多數食物都會不費力的從體內逆流出來。與典型嘔吐不同，這種反芻過程並不
-- [前胸疼痛症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-247fe7289a.html) — 前胸疼痛症候群（Precordial catch syndrome，PCS）是一种前胸部剧烈刺痛的問題，但並不严重。症状常会隨呼吸而恶化，且只发生在一小块区域内。疼痛通常持续不到几
-- [兒童性虐待適應症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d33e14901.html) — 兒童性虐待適應症候群（英語：Child Sexual Abuse Accommodation Syndrome，CSAAS）是1983年，由罗兰·C·萨米特提出的症候群概念，用以描
-- [乾眼症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e890f50d6e.html) — 乾眼症（英語：Dry eye syndrome, DES），又名乾性角結膜炎（keratoconjunctivitis sicca, KCS），是一種眼睛乾澀的狀態。其他的症狀包括
-- [愛德華氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76e304661e.html) — 愛德華氏综合征（亦稱18-三體症）是一種遺傳疾病，是（所有或是部份）18號染色體中出現第三個染色體。身體許多部位都會受到影響。有愛德華氏症候群的嬰兒常會有宫内生长受限及先天性心臟病
-- [X染色體易裂症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66315318b6.html) — X染色體易裂症（Fragile X syndrome (FXS)），或譯X染色體脆折症、染色體易脆症、脆性X染色体综合征等，是一種可能造成智能障礙的病症。患病以男性為主，相較女性嚴
-- [急性呼吸窘迫症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2667d0e699.html) — 急性呼吸窘迫综合征（英語：Acute respiratory distress syndrome，ARDS），又称湿肺（wet lung）是由多种肺内因素（肺炎、误吸等）或肺外因素
-- [新生儿呼吸窘迫综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-399a767fa8.html) — 新生儿呼吸窘迫综合征（英語：Infant respiratory distress syndrome，IRDS、NRDS），之前稱為肺透明膜病（hyaline membrane d
-- [橫貫性脊髓炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30a22fc4b8.html) — 橫貫性脊髓炎（transverse myelitis，TM）或稱橫斷性脊髓炎，是脊髓的一种非特异性炎性病变。多发生在感染之后，炎症常累及几个脊髓节段的灰白质及其周围的脊膜，并以胸髓
-- [乳碱综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92a05527a7.html) — 乳鹼症候群（英語：milk-alkali syndrome，簡稱MAS，也稱為鈣鹼症候群 - 英語：calcium-alkali syndrome），是導致血液中鈣濃度升高（高血鈣
-- [短腸症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7dd4f02139.html) — 短腸症候群（簡稱SBS）是由於小腸較短，功能較弱所引起的吸收異常。主要症狀是腹瀉，其可導致脫水，營養不良和體重減輕。其他症狀可能包括腹脹，胃灼熱，感覺疲倦，乳糖不耐症和惡臭味的糞便
-- [X连锁淋巴细胞增生性疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-825f9afd91.html) — X连锁淋巴细胞增生性疾病（X-linked lymphoproliferative disease），又名邓肯病（Duncan's disease）或珀蒂洛综合征（Purtilo 
-- [XY性腺發育不全](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3fd341fee.html) — XY性腺发育不全（英語：XY gonadal dysgenesis），也称为斯威爾症候群（英語：Swyer syndrome），是第23對染色體為XY的人的一种性腺机能减退症。由於
-- [夜食症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8c7db9ded.html) — 夜食症（night eating syndrome，NES，台湾译夜食症候群）是一種進食障礙，某種程度上算是暴食症的併發症，特徵是進食的生理時鐘延後。與暴食症的差異在於，夜食症患者
-- [大麻劇吐症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0352c95a8e.html) — 大麻劇吐症（Cannabinoid hyperemesis syndrome，CHS）是一种因使用大麻而引起的反复恶心、呕吐和痉挛性腹痛。沖或泡個热水澡可能会暂时改善症状。并发症包
-- [抗抑鬱藥停藥症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab72c24441.html) — 抗抑鬱藥停藥症候群或戒断症候群（Antidepressant discontinuation syndrome 或 withdrawal syndrome），是指中断、减少或停止连
-- [斯德哥爾摩症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96a2563bef.html) — 斯德哥爾摩症候群（英語：Stockholm syndrome；瑞典語：Stockholmssyndromet）又稱為人質情結、人质综合症，是一種被提出過的心理學理論，是指被害者對於
-- [慢性疲勞症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef8d665c54.html) — 慢性疲勞症候群（chronic fatigue syndrome，CFS）又稱肌痛性腦脊髓炎（myalgic encephalomyelitis，ME），現合稱肌痛性脑脊髓炎/慢性
-- [反刍综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27469443dd.html) — 反芻症候群或梅毒現像是一種移動性運動障礙，其特徵是由於腹部周圍肌肉的不自主收縮，大多數食物在進食後會毫不費力地反流。 與典型嘔吐一樣，不會出現與反流相關的乾嘔、噁心、胃灼熱、異味或
-- [埃勒斯-當洛二氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b8a1e7d06.html) — 埃勒斯-當洛斯症候群（英語：Ehlers-Danlos Syndrome，縮寫為 EDS），又稱皮膚彈力過度症（英語：Cutis hyperelastica）、鬆皮症、先天性結締組
-- [心律失常性猝死综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2f32a883e.html) — 心律失常性猝死综合征（sudden arrhythmic death syndrome，SADS）旧名突发性猝死综合征（sudden unexpected death syndro
-- [小腸細菌過度生長](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d55284692.html) — 小腸細菌過度生長（Small intestine bacterial overgrowth）簡稱SIBO，是小肠內細菌過度生長的疾病。小肠和大腸不同，大腸內含有大量的細菌，而正常情
-- [無手足畸形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4db31a8f9e.html) — 無手足畸形（Acheiropodia/Acheiropody，ACHP），亦稱為Horn-Kolb綜合徵（Horn-Kolb Syndrome）是一種常染色體隱性遺傳病，目前已知會
-- [排卵痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34f4294ca0.html) — 排卵痛（Mittelschmerz，德語：[ˈmɪtl̩ʃmɛʁt͡s] ）是指因排卵而引起的疼痛。发生在月經前约 14 天，持续数分钟至 2 天。疼痛只影响下腹部單侧，可能是钝痛
-- [Cantrell五联症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74551263a3.html) — Cantrell五联症（英語：pentalogy of Cantrell, PC），又称Cantrell综合征（英語：Cantrell syndrome）、坎特雷尔综合症，是一种罕
-- [挤压综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a130a34f2.html) — 挤压综合征（crush syndrome），是指大范围的肌肉受到挤压伤害，因為組織的壞死，會由壞死的組織中釋出肌紅素（myoglobin）、蛋白、鉀等有毒物質進入血液循環系統，造成
-- [創傷後壓力症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d41a73295b.html) — 創傷後壓力症（英語：Post-traumatic stress disorder，PTSD）是指人在經歷過情感、戰爭、交通事故或任何嚴重事故等創傷事件後產生的精神障碍。其症狀包括出
-- [多囊卵巢綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1255aca25f.html) — 多囊性卵巢綜合症（英語：Polycystic ovary syndrome，簡稱PCOS），又稱斯-李二氏症（Stein-Leventhal syndrome），是女性因為雄性激素
-- [科芬-勞里症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f49dc9bc7.html) — 科芬－劳里症候群（Coffin–Lowry syndrome）是一種遺傳病，其會導致肌肉張力低下和關節過於鬆弛、亦有可能觀測到纖細的手指和顏面外觀異常，其通常見於重度或極重度智能障
-- [反应性关节炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-502757106c.html) — 反應性關節炎（英語：Reactive arthritis），历史上曾稱為萊特氏症候群（英語：Reiter's syndrome），是一種發炎性關節病變，是一種無菌性的關節炎。身體某
-- [胸廓出口症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e1a27a766.html) — 胸廓出口症候群（Thoracic outlet syndrome）簡稱TOS，是位於胸廓入口（下頸到腋窩的通道，臨床上會稱為「胸廓出口」）的神經血管束（包括臂神經叢、鎖骨下動脈或鎖
-- [膽囊切除術後症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21ab78c1d4.html) — 膽囊切除術後症候群（Postcholecystectomy syndrome）是描述在膽囊切除術之後出現的一系列腹部症狀。
-- [姿勢性心博過速症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af11ce3704.html) — 姿勢性心博過速症候群（ 英語：Postural orthostatic tachycardia syndrome，英語：POTS ）是指姿態由仰卧变成站立時，心率异常大幅增加的情況
-- [梨狀肌症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e700b13741.html) — 梨狀肌症候群（英語：Piriformis Syndrome）是梨状肌压迫到坐骨神经導致的疾病 。症状包括可能臀部和腿部疼痛和麻木 。通常在坐下或跑步时症状会恶化。
-- [46,XX男性症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9b02baf9d.html) — XX男性症候群（英語：XX male syndrome），也稱為德拉夏佩爾症候群（De la Chapelle syndrome），是一種罕見的間性狀況，指具有46,XX染色體核型
-- [胎便吸入症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8bb41c860.html) — 胎便吸入症候群（meconium aspiration syndrome，MAS ）又名新生儿胎便吸入症（neonatal aspiration of meconium），是指在分
-- [二尖瓣脫垂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb96fbff54.html) — 二尖瓣脫垂或僧帽瓣脫垂（英語：Mitral valve prolapse, MVP）是一種瓣膜性心臟病，特徵是異常增厚的二尖瓣瓣葉在收縮期向左心房突出。 它是瓣膜黏液狀變性的一種主
-- [布魯格達氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c0d22fb1d2.html) — 布魯蓋達氏症候群（英語：Brugada syndrome，BrS）也稱為「突然猝死症」，是一種心臟遺傳病。由於心臟電流出現異常，嚴重的能夠引致心臟衰竭或猝死。此症是泰國和寮國當地年
-- [魯賓斯坦-泰必氏綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed7c8573c1.html) — 魯賓斯坦-泰必氏綜合症（英語：Rubinstein-Taybi Syndrome；縮寫作RTS），亦作魯賓斯坦綜合症、鲁-塔二氏综合症，俗稱大拇指症，是一種從人類孟德爾遺傳學（OM
-- [學者症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36fd753b90.html) — 學者症候群（英語：Savant syndrome）是指僅在某個很有限的領域有超出常人的表現，然而卻廣泛地在其他方面有明顯的心智障礙。這樣的突出表現有多種不同形式，包括演奏樂器、繪畫
-- [長QT綜合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bfc12258ee.html) — 長QT症又名長QT綜合症（Long QT syndrome），全稱是QT間期延長綜合症，簡稱LQTS，是一種跟心律或心血管有關的心臟病。這一種病可能是先天的，也有可能是因為治療其他
-- [巴林氏症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57edd1341c.html) — 巴林氏症候群（Balint's syndrome）由奧匈帝國的神經學家Rezső (Rudolf) Bálint在1909年發現，其典型症狀包括無法準確地拿取物品（optic at
 
 ### 飲料小作品（105 条）
 - [印度滴漏咖啡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0fa58c887.html) — 印度滴漏咖啡（Indian filter coffee）是印度一種甜牛奶咖啡，在南印度特別風行，例如坦米爾納德邦、卡納塔克邦、安得拉邦。
@@ -3234,41 +3234,39 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [泊松试验](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe85f6ab26.html) — Poisson試驗是每次只有兩種可能結果，但各次結果概率可以不同的多次隨機試驗，即對于一系列獨立的隨机變量X1,...,Xn而言，對1≤i≤n有Pr[Xi=1]=pi以及Pr[Xi
 - [歐文–賀爾分佈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f676287ac.html) — 歐文–賀爾分佈（英語：Irwin–Hall distribution）是一種概率分佈，n個服從區間[0,1]上面的均勻分佈的隨機變量的總和服從參數為n的歐文–賀爾分佈。
 
-### 對稱（49 条）
-- [晶体对称要素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51a69a2154.html) — 晶体对称要素（Symmetry Element）中的对称指物体或者图形相同的部分有规律的重复，是晶体基本性质之一。一个物体或图形相同部分要重复必须借助点、线、面等一些几何要素，这些
-- [對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb77948882.html) — 對稱（chèn）是幾何形狀、系統、方程以及其他實際上或概念上之客體的一種特徵－典型地，物件的一半為其另一半的鏡射。
-- [手徵性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68c4837c00.html) — 手徵性（chirality）也称手性，是物理学中的一个概念。以螺旋为例，定义其手性时，可使右手大拇指指向螺旋的轴向，其余四指握拳并据此比较螺旋的旋转的前进方向。如果螺旋是顺着四指（
-- [明顯對稱性破缺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e5b2f596d.html) — 在理論物理學裏，明顯對稱性破缺（explicit symmetry breaking）是對稱性破缺的一種。假若系統的哈密頓量或拉格朗日量本身存在一個或多個違反某種對稱性的項目，導致
-- [晶体学点群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b96214557c.html) — 在晶体学中，晶体学点群是对称操作（例如旋转、反映）的集合。这些操作以固定的中心向其他方向移动能使晶体复原，因此称为对称操作。对于一种真正的晶体（不是准晶体），点群对应的操作必须能够
-- [對稱 (生物學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aece61738.html) — 生物學中的對稱性是指在生物體中觀察到的對稱性，包括植物、動物、真菌和細菌等。 僅通過觀察有機體就可以很容易地看到外部對稱性。 例如，人臉的中心有一個對稱平面，或者有明顯對稱螺旋樣式
-- [對稱多項式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0d3292528.html) — 數學中的對稱多項式（英語：Symmetric polynomial）是一种特殊的多元多项式。假设一个n元多項式P(X1, X2, ..., Xn)，當其中的n個不定元任意交換後，多
-- [希格斯机制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3065300433.html) — 在標準模型裏，希格斯機制（英語：Higgs mechanism）是一種生成質量的機制，能夠使基本粒子獲得質量。為什麼費米子、W玻色子、Z玻色子具有質量，而光子、膠子的質量為零？希格
-- [手性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5b96c4339.html) — 手性，又稱對掌性（英语：chirality、/kaɪˈrælɪtiː/）一词源于希腊语词干“手”χειρ（ch[e]ir），在多种学科中表示一种重要的对称特点。
-- [分子对称性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78970ac2c9.html) — 分子對稱性描述分子的對稱性表現並根據分子的對稱性對分子作分類。分子對稱性在化學中是一項基礎概念，因為它可以預測或解釋許多分子的化學性質，例如分子振動、分子的偶極矩和它的光譜学数据（
-- [希格斯場](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6fc626582b.html) — 希格斯場（英語：Higgs field），以物理學家彼得·希格斯姓氏為名，是一種假定遍佈於全宇宙的量子場。按照標準模型的希格斯機制，某些基本粒子因為與希格斯場之間交互作用而獲得質量
-- [平移对称性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2e83d7f03.html) — 在物理学和数学中，连续平移对称性（Translational symmetry）是指一个方程组在任何平移（无转动）下的不变性。离散平移对称性是指在离散平移下的不变性。
-- [守恒定律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30ccabb02b.html) — 在物理學裏，假若孤立物理系統的某種可觀測性質遵守守恆定律（law of conservation），則隨著系統的演進，這種性質不會改變。
-- [交換律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-784251b007.html) — 交換律（英語：Commutative property）是被普遍使用的一個數學名詞，意指能改變某物的順序而不改變其最終結果。交換律是大多數數學分支中的基本性質，而且許多的數學證明需
-- [对称关系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-089d6a8034.html) — 数学上，给定一个集合 X 和有关它的二元關係 R ，若对于 X 中任意兩元素  a 和 b ，都有「若 aRb ，则 bRa  」，則集合 X 上的二元关系 R 是一個对称關係（英
-- [诺特定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-150ef9bdaf.html) — 诺特定理是理论物理的中心结果之一，它表达了每个连续对称性都有着相应的守恒定律。例如，物理定律不随着时间而改变，这表示它们有关于时间的某种对称性。舉例來說，若現實中重力的强度每天都有
-- [羅夏克墨漬測驗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd6af3001b.html) — 羅夏克墨漬測驗（英語：Rorschach Inkblot Test），簡稱羅夏克測驗（英語：Rorschach Test），是人格測驗之一，由瑞士精神醫生赫曼·羅夏克（Herman
-- [镜像 (几何)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad2815694c.html) — 在几何学中，镜像，顾名思义，就是物体相对于某镜面所成的像。
-- [自同构](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af4830e878.html) — 數學上，自同構（automorphism）是從一個数学对象到自身的同構，可以看為這對象的一個對稱，將這對象映射到自身而保持其全部結構的一個途徑。一個對象的所有自同構的集合是一個群，
-- [李群胚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a35b2765c.html) — 在数学中，李群胚（Lie groupoid）是满足如下条件的群胚：对象集合 Ob 与态射集合 Mor 都是流形，源与靶运算
-- [圓對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd7cc8967f.html) — 在數學物理領域，一個定義域為二維空間的函數，假若只與離某參考點的距離有關，則此函數具有圓對稱性（circular symmetry）。對於一組以此參考點為圓心的同心圓，在同一個同心
-- [楊-米爾斯理論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67acf4808d.html) — 楊-米爾斯理論（英語：Yang–Mills theory）是一種基於SU(N)群的规范场论，在數學和物理學中有很重要的應用。例如，粒子物理學的標準模型是一種楊米論，有G=U(1)×
-- [二阶导数的对称性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85717a5da5.html) — 二阶导数的对称性，也称为混合导数的相等，或杨定理（英語：Young's theorem），指取一个n元函数
-- [CPT對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ec0273d10.html) — CPT對稱（英語：CPT symmetry）是物理定律中一种对称性质，有此性质的物理量在时间（T，time）、电荷（C，Charge）及宇称（P，Parity）一起被反向变换（即正
-- [空间群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b3eedce93.html) — 在数学和物理学中，空间群（space group）是空间中（通常是三维空间）一种形态的空间对称群。在三维空间中有219种不同的类型，或230种不同的手性类型。对超过三维的空间中的空
-- [对称 (数学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4502891844.html) — 对称（chèn）不只出現在幾何學中，也在數學領域的其他分支中出現，对称其實就是不變量，是指某特性不隨數學轉換而變化。
-- [纖維流形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e67c1f7e0.html) — 在數學中，纖維流形（英語：Fibrifold），又稱為纖維形，是一種基底空間為軌形的纖維空間，在2001年時由約翰·何頓·康威、奧拉夫·德爾加多·弗里德里希（Olaf Delgad
-- [龐加萊群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8ac481857.html) — 在物理學與數學上，龐加萊群（英語：Poincaré group）是狹義相對論中閔可夫斯基時空的等距同構群，由赫爾曼·閔可夫斯基引進，龐加萊群是以法國數學家亨利·龐加萊命名。它是一種
-- [電荷共軛宇稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf6b8997cf.html) — 物理學中，電荷共軛宇稱（英語：charge conjugate parity、charge parity或C  parity，可標為CP）是粒子的相乘量子數，用以描述一些粒子在電荷
-- [電荷共軛對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c51c5fa04c.html) — 物理學中, 電荷共軛對稱或稱C對稱（英語：C-symmetry）表示物理定律在電荷共軛轉換中的對稱性。電磁作用、重力作用、強作用等現象都遵守C對稱，但弱作用則違反C對稱。
-- [愛因斯坦群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97c823b37d.html) — 愛因斯坦群（英語：Einstein group），是由美國物理學家孟德爾·薩克斯在其完成阿爾伯特·愛因斯坦未竟的統一場論時所發現的變換群，此一變換群也是愛因斯坦晚年所探求的目標之一
-- [共形對稱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4dba79bc3.html) — 在数学物理和共形場論中，时空的共形对称包括时空的龐加萊群。
-- [同调镜像对称](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e479464dd2.html) — 同调镜像对称是马克西姆·孔采维奇提出的数学猜想，为研究弦理论的物理学家首次观察到的镜像对称现象寻求一种系统的数学解释。
-- [格鲁吉亚太阳符](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c212f1fde.html) — 格鲁吉亚太陽符（喬治亞語：ბორჯღალი，羅馬化：Borjgali）是一個古老的格魯吉亞符號，其圖樣為一個七道圓形光芒的螺旋形，象徵太陽與永恆，被認為是格魯吉亞文化的重要象徵。
+### 星官（50 条）
+- [華蓋 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2eb4c3239.html) — 華蓋是中国古代星官名，属三垣之中的紫微垣，共七星，形似傘狀，象征為帝王或貴官所用的傘形遮蔽物，西方天文學中則屬仙后座。在紫微斗數中，華蓋星代表孤傲、孤寂、超然的命象，適合僧道中人。
+- [天牢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d867c26d9c.html) — 天牢是古代中國星官之一，位於紫微垣中，共有六星，主天子疾病(諸說)。《史記·天官書》：「赤帝行德，天牢為之空。蒼帝行德，天門為之開。又天理四星在斗魁中，為貴人之牢。有句圜十五星，屬
+- [太乙 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66e4276d83.html) — 太乙是中國古代星官之一，又名太一，主承天運化，使太乙十六神，屬於紫微垣，位在紫微右垣的右樞附近，旁邊有天乙一星，與太乙同為天帝之神，亦用於式占。
+- [女史 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b5d2a10b5.html) — 女史是中国古代星官名，属三垣之中的紫微垣的左垣。指掌管有关王后礼仪等事的女官，也可能是指主铜壶漏刻和时间的女官。女史星官由一星组成，在现在通用的88星座中属于天龙座。
+- [太微左垣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e72196fcdb.html) — 太微左垣是中国古代星官名，属三垣之中的太微垣，意为“太微垣的左城墙”，太微左垣共由五星组成，每颗星都由文官武将的官职命名，在现在通用的88星座中分别属于室女座和后发座。
+- [太微右垣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97f115e61e.html) — 太微右垣是中国古代星官名，属三垣之中的太微垣，意为“太微垣的右城墙”，太微右垣共由五星组成，每颗星都由文官武将的官职命名，在现在通用的88星座中分别属于室女座和狮子座。
+- [六甲 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6e5bf4f32.html) — 六甲是中国古代星官名，属三垣之中的紫微垣，可能指天干地支相配中的甲子、甲戌、甲申、甲午、甲辰、甲寅，六甲共由六星组成，在现在通用的88星座中分别属于鹿豹座和仙王座。
+- [柱史](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50c495dab7.html) — 柱史是中国古代星官名，属三垣之中的紫微垣，柱史是古代中国史官名，亦名柱下史 ，因常在殿柱下工作故名，柱史共由一星组成，在现在通用的88星座中属于天龙座。
+- [杠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-00782fdd69.html) — 杠（gāng）是中国古代星官名，属三垣之中的紫微垣，共九星，象征华盖的柄，在现在通用的88星座中分别属于鹿豹座和仙后座。
+- [五帝座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5a7b6a982.html) — 五帝座是中国古代星官名，属三垣的太微垣。五帝座由五颗星组成，排列呈十字状，指天上五方之帝：東方蒼帝靈威仰；南方赤帝赤熛怒；中央黃帝含樞紐；西方白帝白招拒；北方黑帝汁光紀（汁音協），
+- [內屏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4625442cd3.html) — 內屏是中国古代星官名，属三垣之中的太微垣。內屏是古代諸侯宅第在大門內作为屏障的竹小墙，这里指五帝座的屏障。內屏星官由四颗星组成，在现在通用的88星座中属于室女座。
+- [九卿 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-654b52c445.html) — 九卿是中国古代星官名，属三垣之中的太微垣。九卿是中国秦汉时期的主要官职，通常也以此来表示整个朝廷，这里是指天庭的九位高官。九卿星官由三颗星组成，在现在通用的88星座中属于室女座。
+- [車肆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-abc5cece29.html) — 车肆是中国古代星官名，属三垣之中的天市垣，指車或百貨市場，也可指天市中的車馬人物，车肆星官共由二星组成，在现在通用的88星座中属于蛇夫座。
+- [列肆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-88c006aa89.html) — 列肆是中国古代星官名，属三垣之中的天市垣，意为“寶玉或珍珠貴物品市場”，列肆星官共由二星组成，在现在通用的88星座中分别属于巨蛇座和蛇夫座。
+- [屠肆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8a8ad8794.html) — 屠肆是中国古代星官名，属三垣之中的天市垣，意为“屠畜市場”，屠肆星官共由二星组成，在现在通用的88星座中属于武仙座。
+- [宗正 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52ef4e07c8.html) — 宗正是中国古代星官名，属三垣之中的天市垣，指的是皇族的小宗，也可能是指西周至戰國設立的掌管皇族事務的官員。，宗正星官共由二星组成，在现在通用的88星座中属于蛇夫座。
+- [宗 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d186a7b75.html) — 宗是中国古代星官名，属三垣之中的天市垣，指的是執政的皇族，也可能是指舜時設置的主祭祀官員「秩宗」或「宗伯」的簡稱，宗星官共由二星组成，在现在通用的88星座中属于武仙座。
+- [天床](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45a89fbcef.html) — 天床 是中国古代星官名，属三垣之中的紫微垣的左垣，天床六星，當閶闔門外，主天子寢舍，解息燕休之處。星正大吉，君有慶；傾則人主不安。一云在宮門外，聽政之象也，為寢舍也，暗兇。 意为“
+- [輔 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db5485d21b.html) — 辅是中国古代星官名，属三垣之中的紫微垣，意为“辅助北斗的大臣”，辅只有一颗星，在现在通用的88星座中属于大熊座。
+- [福祿壽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-60e0ee99c9.html) — 福祿壽在道教經典記載中，是福星、祿星、壽星三位星君的合稱。又稱財子壽、福祿壽三星、福祿壽三仙、上清福祿壽三老星君、福祿壽真君、上清福祿壽三星真君，象徵財富、事業、健康。
+- [积尸 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ccb32c27f9.html) — 积尸是中国古代星官，有2座，分别处于胃宿和鬼宿。
+- [紫微右垣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f6a9cde37.html) — 紫微右垣是中国古代星官名，属三垣之中的紫微垣，意为“紫微垣的右城墙”，紫微右垣共由七星组成，每颗星都由文官武将的官职命名，在现在通用的88星座中分别属于天龙座、大熊座和鹿豹座。
+- [天市右垣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65afc0d2a9.html) — 天市右垣是中国古代星官名，属三垣之中的天市垣，意为“天市垣的右城墙”，天市右垣共由十一星组成，每颗星都由诸侯国或王国命名，在现在通用的88星座中分别属于武仙座、巨蛇座和蛇夫座。
+- [內階](https://feng20100326.github.io/obscure-knowledge/entries/wiki-369f2be9eb.html) — 内阶是中国古代星官名，属三垣之中的紫微垣，是指連接紫宮和文昌宮的天梯，内阶共由六星组成，在现在通用的88星座中属于大熊座。
+- [三公 (紫微垣)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f63a79b445.html) — 三公是中国古代的星官名，属三垣之中的紫微垣，三公是輔佐天子治理國政的三位最重要的大臣，指司馬（太尉、大司馬）、司徒（宰相、大司徒）、司空（御史大夫、大司空），在太微垣內也有一个三公
+- [貫索](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4cf9c19537.html) — 贯索是中国古代星官名，属三垣之中的天市垣，指的是平民百姓的牢狱，或是绳索市场，贯索星官共由九星组成，在现在通用的88星座中属于北冕座。《春秋緯》曰：「貫索，賊人之牢。中星實，則囚多
+- [七公](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78659f0d3e.html) — 七公是中国古代星官名，属三垣之中的天市垣，指的是七位高级政府官员，七公星官共由七星组成，在现在通用的88星座中分别属于武仙座和牧夫座。增補恆星中文名稱用最接近的星官名字，按照國際天
+- [五帝內座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80378ddbbf.html) — 五帝內座為中國古代星名，是歸屬於紫微垣的星官之一，位置在華蓋與北極星（勾陳一）之間，五顆星排列呈十字狀。五帝內座指的是天上五方之帝：即東方蒼帝靈威仰；南方赤帝赤熛怒；中央黃帝含樞紐
+- [勾陳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25f79f0684.html) — 勾陳屬紫微垣，共六星，呈勾狀。在現在通用的88星座分別屬於小熊座與仙王座。勾陳一因為是目前最接近北極點的亮星（二等星），故為現任的北極星。
+- [祿星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-009f949891.html) — 祿星，或稱子星、祿仙、祿德星君、天祿星君、天佑星君、上清祿德星君、祿星天佑星君等，與福星、壽星並稱為「福祿壽」的天神，與壽星皆立於福星之側。
+- [四輔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2820553988.html) — 四輔是中國古代星官之一，属三垣之中的紫微垣，共有四顆星，圍著北極五星之一的天樞。其象徵著北極這星空皇帝的輔臣，在现在通用的88星座中属于鹿豹座。
+- [北極 (星官)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff00b6d436.html) — 北極是中國古代星官之一，是一個由五顆星所組成的星官，每顆星又有各自的名字。位於紫微垣之中，在中國占星術中是皇帝的象徵。
 
 ---
 
