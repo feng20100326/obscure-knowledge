@@ -449,6 +449,38 @@
    "结果": "README 明确写「This repository is deprecated. Use cursor.directory instead」，新插件提交入口变为 cursor.directory/plugins/new",
    "阻塞点": "未测试该表单是否需要登录/验证码",
    "下一步": "下一轮可试 cursor.directory/plugins/new"
+  },
+  {
+   "时间": "2026-12-27 14:05",
+   "目标站点": "tolkonepiu/best-of-mcp-servers",
+   "动作": "PR #1407 状态复查",
+   "结果": "✅ 已合并（state=closed merged=True）。projects.yaml 里已含我们的条目，README 由其生成器重跑后收录",
+   "阻塞点": "无",
+   "下一步": "无"
+  },
+  {
+   "时间": "2026-12-27 14:06",
+   "目标站点": "thedaviddias/llms-txt-hub",
+   "动作": "查 PR #3429 被关闭原因",
+   "结果": "维护者给了四条明确要求：①主索引 < 1 MiB（我们当时 6,164,201 字节）②主索引要链到分册 ③分类用 international ④描述更新为真实条目数",
+   "阻塞点": "无",
+   "下一步": "按四条要求改完后重提（见下条）"
+  },
+  {
+   "时间": "2026-12-27 14:20",
+   "目标站点": "thedaviddias/llms-txt-hub",
+   "动作": "压缩 llms.txt 后重提 PR #3818",
+   "结果": "✅ PR #3818 已创建（+26/-0，CodeRabbit 通过）。llms.txt 由 6,164,201 字节压到 969,698 字节：保留用法规则、机器可读出口、30 条精选、659 个分类链接、1408 条分类覆盖抽样条目，并新增 64 册全文链接段；完整清单改由 api/search-index.json 与 llms-full 分册承担；build.py 加了 1,000,000 字节硬上限（超限直接失败）与优雅降级",
+   "阻塞点": "无",
+   "下一步": "等维护者审核；若再被提要求，按其原话逐条对"
+  },
+  {
+   "时间": "2026-12-27 14:10",
+   "目标站点": "cursor/mcp-servers → grok-build.directory",
+   "动作": "查废弃后的新入口与收录机制",
+   "结果": "cursor/mcp-servers 已废弃，指向 grok-build.directory（原 cursor.directory）。该站有公开的 /mcp-servers 目录（1.18 万插件）与 /plugins/new 提交表单（需 GitHub OAuth 登录）；收录机制是扫用户仓库里的 .cursor-plugin/plugin.json + mcp.json，本地配置要求 command 是 npx/uvx/bunx/pnpx/pipx/docker 之一，否则只能人工复核",
+   "阻塞点": "我们没有 npm 包（npm 注册被封），本地 command 是 node mcp/server.mjs，不满足\"包运行器\"要求 → 需人工复核路径",
+   "下一步": "给仓库加 .cursor-plugin/plugin.json 与 mcp.json（内容真实），再用仓库 issue 请求人工收录（该仓库的既有模式就是 issue 驱动）"
   }
  ],
  "工具脚本": {
@@ -464,7 +496,7 @@
   "tools/submit_yuzehao_git.py": "在 YuzeHao 列表插入条目并推分支（已跑通）",
   "tools/scan_lists3.py": "用 GitHub 搜索 API 自动发现 MCP 列表候选，逐个验证 pulls 端点可用性、是否要求 Glama 背书、是否已提过 PR，输出可攻清单"
  },
- "待办": "① 目录 PR 等维护者审核：TensorBlock #12422 ✅已合并；tolkonepiu/best-of-mcp-servers #1407（447 stars，CI 中）；punkpeye #24064（99572 stars，需等 Glama 收录才能过 backlink 检查）；llms-txt-hub #3429；YuzeHao2023 #1506 ② Glama：判据排查收官（七轮已推翻七次），改为主动等收录 + 攻不需 backlink 的通道 ③ 下一批目标（scan_lists3.py 自动发现）：cursor.directory/plugins/new（cursor/mcp-servers 废弃后的新入口）；mcpHQ/awesome-mcp-servers（209 stars + mcphq.org 网站，但要求新条目必须有 install 命令或远程端点，我们只能如实写 stdio+MCPB，不能假称有 npx 包，且需读完其对自动化 PR 的说明）；wundercorp/awesome-mcp（JSON 目录模型，可脚本化校验，适合做批量通道）；lobstercare/mcp-hub（需同时维护中英/法双份 README） ④ 下一版 MCP 包随内容库增长滚动更新",
+ "待办": "① 目录 PR 状态：TensorBlock #12422 ✅已合并；best-of-mcp-servers #1407 ✅已合并；llms-txt-hub #3818（新提，待审核）；punkpeye #24064（99572 stars，需等 Glama 收录才能过 backlink 检查）；YuzeHao2023 #1506 ② Glama：判据排查七轮已收官，不再猜；等其自行收录 ③ 下一批目标：cursor/community-plugins（grok-build.directory，4034 stars）——需先给仓库加 .cursor-plugin/plugin.json + mcp.json（真实内容），再用仓库 issue 请求人工收录（该仓库既有模式就是 issue 驱动，如 #649/#650）；mcpHQ/awesome-mcp-servers（209 stars + mcphq.org，需 install 或远程端点，我们只能如实写 stdio+MCPB）；wundercorp/awesome-mcp（JSON 目录模型，可脚本化校验）；lobstercare/mcp-hub（需维护中法双份 README） ④ 下一版 MCP 包随内容库增长滚动更新",
  "已突破": [
   "punkpeye/awesome-mcp-servers PR #24064（99572 stars，含 Glama 判据说明评论）",
   "TensorBlock/awesome-mcp-servers PR #12422 ✅已合并（1514 stars，不需 backlink；条目已进 main 的 docs/knowledge-management--memory.md）",
@@ -479,7 +511,9 @@
   "官方 MCP Registry 收录到 v1.6.0（12657 条 / 659 分类，status=active、isLatest=true；历史版本 v1.5.0/v1.4.0/v1.3.0/v1.2.0 均 active）",
   "tolkonepiu/best-of-mcp-servers PR #1407 已创建（447 stars，按其规则先 star 再改 projects.yaml）",
   "scan_lists3.py 自动发现 MCP 列表：手写候选已穷尽，改用 GitHub 搜索 API 发现 → 71 候选 / 49 可攻",
-  "仓库补 LICENSE（代码 MIT + 条目内容 CC BY-SA 4.0），目录站要 SPDX 许可时不再缺件"
+  "仓库补 LICENSE（代码 MIT + 条目内容 CC BY-SA 4.0），目录站要 SPDX 许可时不再缺件",
+  "llms.txt 主索引压缩到 969,698 字节并链到全部 64 册（build.py 硬上限 1,000,000 字节，超限即构建失败）",
+  "llms-txt-hub PR #3818 已按维护者四条要求重提（<1MiB 主索引 / 链分册 / international 分类 / 更新描述）"
  ],
  "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）；mail.tm 注册（域名池已空 totalItems=0）；varunon9 / mattshumer/awesome-llm / Tsumugi / wong2（仓库 404 或 PR 端点 404）；cursor/mcp-servers 仓库已废弃（README 指向 cursor.directory），不再向其提 PR；往 best-of-mcp-servers 提 PR 必须先 star 仓库（其 CONTRIBUTING 明确要求 AI agent 先 star），且 projects.yaml 必须通过其 .prettierrc.yaml（printWidth 80 + proseWrap always）与 yamllint 80 列限制"
 }
