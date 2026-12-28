@@ -64,7 +64,7 @@ def main():
     for repo, num in (('punkpeye/awesome-mcp-servers', 24064),
                       ('TensorBlock/awesome-mcp-servers', 12422),
                       ('tolkonepiu/best-of-mcp-servers', 1407),
-                      ('thedaviddias/llms-txt-hub', 3429),
+                      ('thedaviddias/llms-txt-hub', 3818),
                       ('YuzeHao2023/Awesome-MCP-Servers', 1506)):
         p = api('/repos/%s/pulls/%d' % (repo, num), tok)
         print('  %-44s #%-6s %-6s merged=%-6s %s' % (

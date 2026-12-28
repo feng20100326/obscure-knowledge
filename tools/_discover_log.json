@@ -481,6 +481,22 @@
    "结果": "cursor/mcp-servers 已废弃，指向 grok-build.directory（原 cursor.directory）。该站有公开的 /mcp-servers 目录（1.18 万插件）与 /plugins/new 提交表单（需 GitHub OAuth 登录）；收录机制是扫用户仓库里的 .cursor-plugin/plugin.json + mcp.json，本地配置要求 command 是 npx/uvx/bunx/pnpx/pipx/docker 之一，否则只能人工复核",
    "阻塞点": "我们没有 npm 包（npm 注册被封），本地 command 是 node mcp/server.mjs，不满足\"包运行器\"要求 → 需人工复核路径",
    "下一步": "给仓库加 .cursor-plugin/plugin.json 与 mcp.json（内容真实），再用仓库 issue 请求人工收录（该仓库的既有模式就是 issue 驱动）"
+  },
+  {
+   "时间": "2026-12-28 14:20",
+   "目标站点": "cursor/community-plugins（grok-build.directory）",
+   "动作": "读扫描器源码确认收录机制 → 给仓库补 .cursor-plugin/plugin.json → 按其 issue 范式请求收录",
+   "结果": "✅ 已开 issue #651（https://github.com/cursor/community-plugins/issues/651）。扫描器认的清单路径是 .plugin/plugin.json / .cursor-plugin/plugin.json / .claude-plugin/plugin.json，MCP 配置读根目录 .mcp.json 或 mcp.json；清单字段 name/displayName/description/version/author/homepage/repository/license/keywords",
+   "阻塞点": "本地配置的 command 必须是 npx/uvx/bunx/pnpx/pipx/docker 之一（包运行器），我们没有 npm 包（本机 npm 注册被 Datadome 拦）也没有容器镜像（本机无 Docker）→ 只能走人工复核，issue 里已如实说明",
+   "下一步": "等维护者处理；顺便观察他们的人工复核要什么证据，再补"
+  },
+  {
+   "时间": "2026-12-28 14:15",
+   "目标站点": "自己仓库（grok-build.directory 收录前置）",
+   "动作": "新增 .cursor-plugin/plugin.json 生成器",
+   "结果": "✅ build.py 从 mcp/server.json 生成清单（版本/描述/关键词自动跟随，不会漂移）；手改会被下次 build 覆盖，所以同样固化在生成脚本里",
+   "阻塞点": "无",
+   "下一步": "无"
   }
  ],
  "工具脚本": {
@@ -496,7 +512,7 @@
   "tools/submit_yuzehao_git.py": "在 YuzeHao 列表插入条目并推分支（已跑通）",
   "tools/scan_lists3.py": "用 GitHub 搜索 API 自动发现 MCP 列表候选，逐个验证 pulls 端点可用性、是否要求 Glama 背书、是否已提过 PR，输出可攻清单"
  },
- "待办": "① 目录 PR 状态：TensorBlock #12422 ✅已合并；best-of-mcp-servers #1407 ✅已合并；llms-txt-hub #3818（新提，待审核）；punkpeye #24064（99572 stars，需等 Glama 收录才能过 backlink 检查）；YuzeHao2023 #1506 ② Glama：判据排查七轮已收官，不再猜；等其自行收录 ③ 下一批目标：cursor/community-plugins（grok-build.directory，4034 stars）——需先给仓库加 .cursor-plugin/plugin.json + mcp.json（真实内容），再用仓库 issue 请求人工收录（该仓库既有模式就是 issue 驱动，如 #649/#650）；mcpHQ/awesome-mcp-servers（209 stars + mcphq.org，需 install 或远程端点，我们只能如实写 stdio+MCPB）；wundercorp/awesome-mcp（JSON 目录模型，可脚本化校验）；lobstercare/mcp-hub（需维护中法双份 README） ④ 下一版 MCP 包随内容库增长滚动更新",
+ "待办": "① 目录 PR 状态：TensorBlock #12422 ✅已合并；best-of-mcp-servers #1407 ✅已合并；llms-txt-hub #3818（在途）；punkpeye #24064（99572 stars，需等 Glama 收录才能过 backlink 检查）；YuzeHao2023 #1506；cursor/community-plugins issue #651（请求收录，在途） ② Glama：判据排查七轮已收官，不再猜；等其自行收录 ③ 下一批目标（scan_lists3.py 自动发现 49 个可攻目标）：mcpHQ/awesome-mcp-servers（209 stars + mcphq.org，需 install 或远程端点，我们只能如实写 stdio + MCPB 包，不能假称有 npx 包）；wundercorp/awesome-mcp（JSON 目录模型，可脚本化校验）；lobstercare/mcp-hub（需维护中法双份 README） ④ 下一版 MCP 包随内容库增长滚动更新",
  "已突破": [
   "punkpeye/awesome-mcp-servers PR #24064（99572 stars，含 Glama 判据说明评论）",
   "TensorBlock/awesome-mcp-servers PR #12422 ✅已合并（1514 stars，不需 backlink；条目已进 main 的 docs/knowledge-management--memory.md）",
@@ -513,7 +529,9 @@
   "scan_lists3.py 自动发现 MCP 列表：手写候选已穷尽，改用 GitHub 搜索 API 发现 → 71 候选 / 49 可攻",
   "仓库补 LICENSE（代码 MIT + 条目内容 CC BY-SA 4.0），目录站要 SPDX 许可时不再缺件",
   "llms.txt 主索引压缩到 969,698 字节并链到全部 64 册（build.py 硬上限 1,000,000 字节，超限即构建失败）",
-  "llms-txt-hub PR #3818 已按维护者四条要求重提（<1MiB 主索引 / 链分册 / international 分类 / 更新描述）"
+  "llms-txt-hub PR #3818 已按维护者四条要求重提（<1MiB 主索引 / 链分册 / international 分类 / 更新描述）",
+  "cursor/community-plugins issue #651 已提交（请求收录我们的 MCP 服务器，附清单与配置证据）",
+  ".cursor-plugin/plugin.json 由 build.py 生成（grok-build.directory 扫描器的清单文件）"
  ],
  "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）；mail.tm 注册（域名池已空 totalItems=0）；varunon9 / mattshumer/awesome-llm / Tsumugi / wong2（仓库 404 或 PR 端点 404）；cursor/mcp-servers 仓库已废弃（README 指向 cursor.directory），不再向其提 PR；往 best-of-mcp-servers 提 PR 必须先 star 仓库（其 CONTRIBUTING 明确要求 AI agent 先 star），且 projects.yaml 必须通过其 .prettierrc.yaml（printWidth 80 + proseWrap always）与 yamllint 80 列限制"
 }
