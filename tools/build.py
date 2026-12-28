@@ -971,4 +971,35 @@ if DIRECTORY_LINKS:
 # 来生成安装配置与工具列表的 —— 没有这个代码块，目录就抓不到我们。
 (ROOT / 'README.md').write_text('\n'.join(readme), encoding='utf-8')
 
+# ---------------------------------------------------------------------------
+# .cursor-plugin/plugin.json（12-28 新增）
+# 目录站 grok-build.directory（原 cursor.directory）的扫描器会读仓库根的
+#   .plugin/plugin.json / .cursor-plugin/plugin.json / .claude-plugin/plugin.json
+# 以及根部的 .mcp.json / mcp.json，据此生成 MCP 服务器列表项。
+# 与 README/AGENTS.md 同理：**手改会被下一次 build 覆盖**，所以由 build.py 生成，
+# 字段全部取自 mcp/server.json（版本/描述/许可/关键词的唯一真相源），杜绝漂移。
+# ---------------------------------------------------------------------------
+try:
+    _srv = json.loads((ROOT / 'mcp' / 'server.json').read_text(encoding='utf-8'))
+    _manifest = {
+        "name": "obscure-knowledge",
+        "displayName": _srv.get("title") or SITE["name"],
+        "version": _srv.get("version", "1.0.0"),
+        "description": _srv.get("description", ""),
+        "author": {"name": _srv.get("author", "feng20100326")},
+        "homepage": _srv.get("homepage") or site_url(''),
+        "repository": (_srv.get("repository") or {}).get("url")
+                      or "https://github.com/feng20100326/obscure-knowledge",
+        "license": _srv.get("license", "MIT"),
+        "keywords": _srv.get("keywords", []),
+    }
+    _plug_dir = ROOT / '.cursor-plugin'
+    _plug_dir.mkdir(exist_ok=True)
+    (_plug_dir / 'plugin.json').write_text(
+        json.dumps(_manifest, ensure_ascii=False, indent=2) + '\n',
+        encoding='utf-8', newline='\n')
+    print('已生成 .cursor-plugin/plugin.json（version=%s）' % _manifest['version'])
+except Exception as e:
+    print('生成 .cursor-plugin/plugin.json 失败：%s' % e)
+
 print(f'生成完成: {len(ENTRIES)} 条目 / {len(cats)} 分类 / {len(shards)} sitemap分片 / {len(urls)} URL（含.md）')
