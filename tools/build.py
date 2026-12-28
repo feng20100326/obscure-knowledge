@@ -991,7 +991,7 @@ try:
         "repository": (_srv.get("repository") or {}).get("url")
                       or "https://github.com/feng20100326/obscure-knowledge",
         "license": _srv.get("license", "MIT"),
-        "keywords": _srv.get("keywords", []),
+        "keywords": (["mcp"] + [k for k in _srv.get("keywords", []) if k != "mcp"]),
     }
     _plug_dir = ROOT / '.cursor-plugin'
     _plug_dir.mkdir(exist_ok=True)
