@@ -26,6 +26,10 @@
 ### 安装
 
 ```bash
+# 方式一：容器（无需本机装任何东西，镜像已发布到 GitHub Container Registry）
+docker run -i --rm ghcr.io/feng20100326/obscure-knowledge-mcp:1.8.0
+
+# 方式二：源码
 git clone https://github.com/feng20100326/obscure-knowledge.git
 cd obscure-knowledge && npm install
 ```
@@ -3261,7 +3265,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [王遂 (汉朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc5b557617.html) — 王遂（?—?），字伯纪，济南郡东平陵县（今山东省章丘市西）人，西汉政治人物。
 - [邓平](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b62930d56.html) — 邓平（?—?），西汉汉武帝时天文学家。武帝时邓平任历官。汉武帝元封七年（前104年），公孙卿司马迁等鉴于当时所用《顓頊曆》不准确，朔晦月见，建议另造汉历。汉武帝命唐都、落下闳、射姓
 - [田子春](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05cd8c00d4.html) — 田生（?—?），字子春。西汉吕后时齐国（治今山东淄博市临淄区）人，策士。
-- [董偃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64ebdf196b.html) — 董偃（?—?），西汉政治人物。
 
 ---
 

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "obscure-knowledge": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/feng20100326/obscure-knowledge-mcp:1.8.0"
+      ],
+      "env": {
+        "OBSCURE_SITE": "https://feng20100326.github.io/obscure-knowledge"
+      }
+    }
+  }
+}

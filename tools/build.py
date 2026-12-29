@@ -18,6 +18,14 @@ _wf = ROOT / 'content' / 'wiki_entries.json'
 if _wf.exists():
     WIKI = json.loads(_wf.read_text(encoding='utf-8'))
 
+# MCP 服务器清单（版本/描述/关键词的唯一真相源）——
+# README 安装块、.cursor-plugin/plugin.json、根目录 mcp.json 三处都从这里取值，
+# 免得三处各写一份、版本与描述互相漂移。
+try:
+    _srv = json.loads((ROOT / 'mcp' / 'server.json').read_text(encoding='utf-8'))
+except Exception:
+    _srv = {'version': '1.0.0', 'title': SITE['name'], 'description': ''}
+
 # 【12-29】清洗正文里的裸 HTML 标签。
 # 起因：维基 explaintext 摘要偶尔仍带模板残留（如「字位<a>，无论任何字体…」、
 # 「梅塔博斯<Metaverse>」），10 个条目中招。llms-txt-hub 的维护者因此关掉了我们的
@@ -896,6 +904,10 @@ readme += [
     "Node.js 18+ 即可运行，无需 API Key。", "",
     "### 安装", "",
     "```bash",
+    "# 方式一：容器（无需本机装任何东西，镜像已发布到 GitHub Container Registry）",
+    f"docker run -i --rm ghcr.io/feng20100326/obscure-knowledge-mcp:{_srv.get('version', 'latest')}",
+    "",
+    "# 方式二：源码",
     "git clone https://github.com/feng20100326/obscure-knowledge.git",
     "cd obscure-knowledge && npm install",
     "```", "",
@@ -1020,7 +1032,6 @@ if DIRECTORY_LINKS:
 # 字段全部取自 mcp/server.json（版本/描述/许可/关键词的唯一真相源），杜绝漂移。
 # ---------------------------------------------------------------------------
 try:
-    _srv = json.loads((ROOT / 'mcp' / 'server.json').read_text(encoding='utf-8'))
     _manifest = {
         "name": "obscure-knowledge",
         "displayName": _srv.get("title") or SITE["name"],
@@ -1041,5 +1052,34 @@ try:
     print('已生成 .cursor-plugin/plugin.json（version=%s）' % _manifest['version'])
 except Exception as e:
     print('生成 .cursor-plugin/plugin.json 失败：%s' % e)
+
+# ---------------------------------------------------------------------------
+# 根目录 mcp.json（12-29 新增）：**包运行器形态**的 MCP 配置。
+# 为什么需要它：多个目录站（grok-build.directory、mcpHQ 等）要求安装命令必须是
+# npx / uvx / bunx / pnpx / pipx / docker 这类包运行器，否则只能走人工复核。
+# 我们发不了 npm 包（本机 npm 注册被 Datadome 按出口 IP 判为机器人拦下），
+# 但可以用 GitHub Actions 构建容器镜像推到 ghcr.io（本机没有 Docker，走 CI 构建），
+# 于是 `docker run -i --rm ghcr.io/...` 就是一条**真实可用**的包运行器命令。
+# 根目录 .mcp.json 保留 node 形态（本地开发者用，Glama 也读它）；
+# 这个 mcp.json 是包运行器形态，两者并存，按需取用。
+# ---------------------------------------------------------------------------
+try:
+    _ver = _srv.get('version', 'latest')
+    _mcp_cfg = {
+        "mcpServers": {
+            "obscure-knowledge": {
+                "command": "docker",
+                "args": ["run", "-i", "--rm",
+                         "ghcr.io/feng20100326/obscure-knowledge-mcp:" + _ver],
+                "env": {"OBSCURE_SITE": site_url('')}
+            }
+        }
+    }
+    (ROOT / 'mcp.json').write_text(
+        json.dumps(_mcp_cfg, ensure_ascii=False, indent=2) + '\n',
+        encoding='utf-8', newline='\n')
+    print('已生成 mcp.json（docker 包运行器形态，tag=%s）' % _ver)
+except Exception as e:
+    print('生成 mcp.json 失败：%s' % e)
 
 print(f'生成完成: {len(ENTRIES)} 条目 / {len(cats)} 分类 / {len(shards)} sitemap分片 / {len(urls)} URL（含.md）')
