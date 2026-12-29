@@ -497,6 +497,54 @@
    "结果": "✅ build.py 从 mcp/server.json 生成清单（版本/描述/关键词自动跟随，不会漂移）；手改会被下次 build 覆盖，所以同样固化在生成脚本里",
    "阻塞点": "无",
    "下一步": "无"
+  },
+  {
+   "时间": "2026-12-29 14:05",
+   "目标站点": "thedaviddias/llms-txt-hub",
+   "动作": "PR #3818 被维护者关闭，查原因",
+   "结果": "两条明确要求：① hosted 字位条目含裸 <a>（第 2010 行）导致他们的短索引生成失败；② 条目描述里不要写精确字节数",
+   "阻塞点": "无",
+   "下一步": "按两条要求整改后重提（见下条）"
+  },
+  {
+   "时间": "2026-12-29 14:10",
+   "目标站点": "自己内容管线（裸标签根因）",
+   "动作": "定位裸标签来源 → 抓取端 + 渲染端双向清洗",
+   "结果": "根因：维基 explaintext 摘要偶尔带模板残留（「字位<a>，…」「梅塔博斯<Metaverse>」），10 个条目中招，标签一路进 llms.txt。已在 fetch_wiki.py 入库前清洗、build.py 渲染前统一清洗（覆盖 llms.txt/md/HTML/JSON），并把生成文本里的 <id> 占位符改成 {id}。⚠️ 清洗正则必须是「< + 字母」形态：早期用 <[^<>]{0,200}> 会把数学表达式当标签删掉（实测 R0<1，傳染病將會逐漸消失 整段被吃）——属于数据丢失。线上校验：llms.txt 残留标签 0、knowledge.json 残留标签 0、数学表达式保留",
+   "阻塞点": "无",
+   "下一步": "无"
+  },
+  {
+   "时间": "2026-12-29 14:15",
+   "目标站点": "thedaviddias/llms-txt-hub",
+   "动作": "按两条要求重提 PR #3996",
+   "结果": "✅ PR #3996 已创建（描述去掉精确字节数，条目数更新为 14,501 条 / 795 分类，category=international 保持）",
+   "阻塞点": "无",
+   "下一步": "等审核"
+  },
+  {
+   "时间": "2026-12-29 14:20",
+   "目标站点": "GitHub Container Registry（自己发布）",
+   "动作": "新增 Dockerfile + .github/workflows/publish-mcp-docker.yml，用 CI 构建并推送镜像",
+   "结果": "✅ 镜像已发布且匿名可拉取：ghcr.io/feng20100326/obscure-knowledge-mcp:1.8.0 与 :latest。意义：多个目录站要求安装命令是包运行器（npx/uvx/docker…），我们发不了 npm 包（注册被拦）、本机也无 Docker，但 CI 可以构建并推送镜像 → docker run -i --rm ghcr.io/... 成为**真实可用**的包运行器命令",
+   "阻塞点": "无",
+   "下一步": "根目录 mcp.json 已生成 docker 形态配置（由 build.py 从 mcp/server.json 生成）"
+  },
+  {
+   "时间": "2026-12-29 14:25",
+   "目标站点": "mcpHQ/awesome-mcp-servers（209 stars + mcphq.org 网站）",
+   "动作": "查其收录路径 → 走 add-server issue 表单提交",
+   "结果": "✅ issue #2344 已创建（按表单字段逐项填写，含 docker 安装命令、官方 Registry 记录、.cursor-plugin 清单、证据链与自查勾选）。⚠️ 重要拓扑事实：mcpHQ/awesome-mcp-servers 本身是 appcypher/awesome-mcp-servers 的 fork，我们 fork 进去会落在 appcypher 网络里（基线只有 3 个文件）→ 直接提 PR 不可行，**issue 表单才是他们期望的路径**",
+   "阻塞点": "无",
+   "下一步": "等机器人把 issue 转成 PR"
+  },
+  {
+   "时间": "2026-12-29 14:30",
+   "目标站点": "cursor/community-plugins",
+   "动作": "在 issue #651 补充：镜像已发布，安装命令现为 docker 包运行器",
+   "结果": "✅ 评论已发（含镜像地址、mcp.json 的 docker 配置、说明 .mcp.json 仍保留 node 形态），并请对方指定以哪个文件为准",
+   "阻塞点": "无",
+   "下一步": "等维护者回应"
   }
  ],
  "工具脚本": {
@@ -512,7 +560,7 @@
   "tools/submit_yuzehao_git.py": "在 YuzeHao 列表插入条目并推分支（已跑通）",
   "tools/scan_lists3.py": "用 GitHub 搜索 API 自动发现 MCP 列表候选，逐个验证 pulls 端点可用性、是否要求 Glama 背书、是否已提过 PR，输出可攻清单"
  },
- "待办": "① 目录 PR 状态：TensorBlock #12422 ✅已合并；best-of-mcp-servers #1407 ✅已合并；llms-txt-hub #3818（在途）；punkpeye #24064（99572 stars，需等 Glama 收录才能过 backlink 检查）；YuzeHao2023 #1506；cursor/community-plugins issue #651（请求收录，在途） ② Glama：判据排查七轮已收官，不再猜；等其自行收录 ③ 下一批目标（scan_lists3.py 自动发现 49 个可攻目标）：mcpHQ/awesome-mcp-servers（209 stars + mcphq.org，需 install 或远程端点，我们只能如实写 stdio + MCPB 包，不能假称有 npx 包）；wundercorp/awesome-mcp（JSON 目录模型，可脚本化校验）；lobstercare/mcp-hub（需维护中法双份 README） ④ 下一版 MCP 包随内容库增长滚动更新",
+ "待办": "① 目录 PR / issue 状态：TensorBlock #12422 ✅已合并；best-of-mcp-servers #1407 ✅已合并；llms-txt-hub #3996（在途）；punkpeye #24064（99572 stars，需等 Glama 收录才能过 backlink 检查）；YuzeHao2023 #1506；cursor/community-plugins issue #651（已补 docker 评论）；mcpHQ issue #2344（等机器人转 PR） ② Glama：判据排查七轮已收官，不再猜；等其自行收录 ③ 下一批目标：wundercorp/awesome-mcp（JSON 目录模型，可脚本化校验）；lobstercare/mcp-hub（需维护中法双份 README）；以及给 grok-build.directory 的 .mcp.json 换成 docker 形态（等 #651 里的维护者确认） ④ 下一版 MCP 包随内容库增长滚动更新",
  "已突破": [
   "punkpeye/awesome-mcp-servers PR #24064（99572 stars，含 Glama 判据说明评论）",
   "TensorBlock/awesome-mcp-servers PR #12422 ✅已合并（1514 stars，不需 backlink；条目已进 main 的 docs/knowledge-management--memory.md）",
@@ -531,7 +579,10 @@
   "llms.txt 主索引压缩到 969,698 字节并链到全部 64 册（build.py 硬上限 1,000,000 字节，超限即构建失败）",
   "llms-txt-hub PR #3818 已按维护者四条要求重提（<1MiB 主索引 / 链分册 / international 分类 / 更新描述）",
   "cursor/community-plugins issue #651 已提交（请求收录我们的 MCP 服务器，附清单与配置证据）",
-  ".cursor-plugin/plugin.json 由 build.py 生成（grok-build.directory 扫描器的清单文件）"
+  ".cursor-plugin/plugin.json 由 build.py 生成（grok-build.directory 扫描器的清单文件）",
+  "llms.txt / knowledge.json 的裸 HTML 标签清零（抓取端 + 渲染端双向清洗，数学表达式不受影响）",
+  "容器镜像发布到 ghcr.io 并公开可拉取（docker 成为可用包运行器安装命令）",
+  "mcpHQ/awesome-mcp-servers issue #2344 已提交（走其 add-server issue 表单）"
  ],
  "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）；mail.tm 注册（域名池已空 totalItems=0）；varunon9 / mattshumer/awesome-llm / Tsumugi / wong2（仓库 404 或 PR 端点 404）；cursor/mcp-servers 仓库已废弃（README 指向 cursor.directory），不再向其提 PR；往 best-of-mcp-servers 提 PR 必须先 star 仓库（其 CONTRIBUTING 明确要求 AI agent 先 star），且 projects.yaml 必须通过其 .prettierrc.yaml（printWidth 80 + proseWrap always）与 yamllint 80 列限制"
 }
