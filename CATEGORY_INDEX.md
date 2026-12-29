@@ -5213,7 +5213,7 @@
 - [半數致死量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a29924f707.html) — 在毒理學中，半数致死量（英語：Median lethal dose）簡稱LD50（即致死剂量，lethal dose，50%的缩写）、LC50（致死浓度，lethal concentration，50%）或LCt50（致死浓度毒性，leth
 - [神經毒性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17daf5c77b.html) — 神經毒性（英語：neurotoxicity）是一種毒性形式，指生物、化學或是物理因素對中樞和/或周圍神經系統的結構或是功能產生不利影響。當暴露於某種物質時 - 特別是神經毒素（或稱神經毒性物質 - Neurotoxicant）- 會改變神經
 - [半數中毒量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d33db6d60.html) — 半數中毒量（median toxic dose，TD50）為毒理學名詞，是指一藥物或是毒素造成50%比例中毒的劑量。不過若要數值有意義或是可以用在實際應用上，需說明其中毒的種類。半數中毒量的劑量一般會比半數有效量 （ED50）要大，但是比半
-- [药物代谢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e31237ac3e.html) — 药物代谢（英語：Drug metabolism）是生物对药物进行的代谢分解，通常这一过程通过生命体内的特定酵素系统完成。广而言之，外源物质代谢 （英語：Xenobiotic Metabolism ，其中外源物質<Xenobiotic>语源自
+- [药物代谢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e31237ac3e.html) — 药物代谢（英語：Drug metabolism）是生物对药物进行的代谢分解，通常这一过程通过生命体内的特定酵素系统完成。广而言之，外源物质代谢 （英語：Xenobiotic Metabolism ，其中外源物質语源自希腊语词汇xenos“陌
 - [交叉耐药性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55f4605218.html) — 交叉耐药性（英语：Cross-resistance）也称交叉抗药性，是指某物对几种具有相似作用机制的物质产生耐药性的现象。例如，如果某种类型的细菌对一种抗生素产生耐药性，那么该细菌也会对针对相同蛋白质或使用相同途径进入细菌的其他几种抗生素产
 - [生物分析](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94f4268f12.html) — 生物分析是分析化学的一个子学科，這一學科主要涉及对生物系統中异型生物质（药物及其代謝產物）和生物分子（高分子、蛋白质、DNA、大分子药物、代谢物）的定量测量。
 - [热稳定性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e56167a68.html) — 热稳定性是指物质在相對較高的温度下阻止其化學或物理結構被破壞或出現變化的能力。如果一個物質熱穩定性好，它遇到高溫時就不容易出現分解反应或與其他物質聚合。這些熱穩定性好的物質被視為耐热材料，他們是阻燃剂的原料。热稳定性也是一些蛋白质的特性。热
@@ -7712,7 +7712,7 @@
 ### 语言学术语（36 条）
 - [屈折语](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0eaeb422dd.html) — 屈折語（英語：fusional language，或稱inflectional language）為綜合語（synthetic language）之一種。屈折語和同为综合语的黏著語之間的分別在於屈折语的詞素趨向連在一起，較為難以分割，意即屈
 - [黏着语](https://feng20100326.github.io/obscure-knowledge/entries/wiki-172a6e63fb.html) — 黏着（Nián zhuó）語（英語：agglutinative language），為綜合語的一種，具有詞形變化的一種語言類型。黏著語透過在名詞、動詞等詞根粘加上不同的詞尾來表達語法功能。
-- [字位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e28ac37ded.html) — 字位（英語：grapheme）又稱形素、字素，是最小的有意义书写符号单位；此術語是由语音学里的“音位”（音素）类推到文字学的。在拼音文字系统当中，“字位”是最小且数量最少的区别性单位，也是一个抽象单位。例如：字位<a>，无论任何字体的字形是
+- [字位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e28ac37ded.html) — 字位（英語：grapheme）又稱形素、字素，是最小的有意义书写符号单位；此術語是由语音学里的“音位”（音素）类推到文字学的。在拼音文字系统当中，“字位”是最小且数量最少的区别性单位，也是一个抽象单位。例如：字位，无论任何字体的字形是A，a
 - [孤立语](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec1b53c895.html) — 孤立語（Isolating language）是一种语言类型。特点是没有或很少有詞形變化，构词上，語素單詞比接近一比一，即一个词等于一个（自由）语素，常用語序或助词表示语法關係。与綜合語（其中又分為黏著語、屈折語、多式綜合語）形成对比。
 - [攝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dfcd9b8431.html) — 攝，又稱韻攝，是聲韻學將韻歸類的方式，尤其指中古音《廣韻》十六攝。凡聲韻學講的攝，通常即為十六攝之一。
 - [語感](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95c37e72c6.html) — 语感并非严谨的语言学术语，而是语言教育中的一种高度概括而抽象的表述。
@@ -15294,7 +15294,7 @@
 
 ### 語言學網站（4 条）
 - [民族語](https://feng20100326.github.io/obscure-knowledge/entries/wiki-840e428895.html) — 「民族語：全世界的語言」（Ethnologue: Languages of the World），又譯為「民族語言網」，是一個語言學的相關網站，是基督教以傳教為目的的少數語言研究服務機構「世界少数民族语文研究院」（简称SIL国际，先前稱為「
-- [Zompist.com](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e06ea3856.html) — Zompist.com(也被稱為梅塔博斯<Metaverse>)，是由一位人工語言創建者(conlanger)馬克·羅日菲爾德(Mark Rosenfelder、又名榮皮斯特<Zompist>)所創建的一個網站。它包括有漫画、政治、語言，及
+- [Zompist.com](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e06ea3856.html) — Zompist.com(也被稱為梅塔博斯)，是由一位人工語言創建者(conlanger)馬克·羅日菲爾德(Mark Rosenfelder、又名榮皮斯特)所創建的一個網站。它包括有漫画、政治、語言，及科学等之特色的文章，以及羅日菲爾德的人工
 - [Glottolog](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07cd9eff9f.html) — Glottolog是紀錄世界上鲜有人知的语言的一个目录学数据库，起初由位于德国莱比锡的马克斯·普朗克进化人类学研究所創建，2015年起改由位於耶拿的馬克斯·普朗克人類歷史科學研究所（德語：Max-Planck-Institut für Me
 - [巴別圖書館 (網站)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58fd996f8f.html) — 巴別圖書館（英語：The Library of Babel）是一個由布魯克林作家兼程式設計師喬納森·巴塞爾（Jonathan Basile）建立的網站，靈感來自豪爾赫·路易斯·博爾赫斯（Jorge Luis Borges）1941年的短篇小
 

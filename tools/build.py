@@ -17,6 +17,46 @@ WIKI = []
 _wf = ROOT / 'content' / 'wiki_entries.json'
 if _wf.exists():
     WIKI = json.loads(_wf.read_text(encoding='utf-8'))
+
+# 【12-29】清洗正文里的裸 HTML 标签。
+# 起因：维基 explaintext 摘要偶尔仍带模板残留（如「字位<a>，无论任何字体…」、
+# 「梅塔博斯<Metaverse>」），10 个条目中招。llms-txt-hub 的维护者因此关掉了我们的
+# PR（原话：the hosted 字位 entry still contains a bare <a> ... which prevents the
+# short index from passing）—— 他们解析我们的 llms.txt，裸标签会让索引生成失败。
+# 这里在**渲染前统一清洗**，一次性覆盖 llms.txt / md / HTML / JSON 全部出口；
+# 同时 fetch_wiki.py 侧也已加同样的清洗，防止新条目再带进来。
+#
+# ⚠️ 正则必须**只认真正的标签形态**：`<` + 字母开头 + 可选属性 + `>`。
+# 早期版本用的 `<[^<>]{0,200}>` 会把数学表达式当标签删掉 ——
+# 实测 `R0<1，傳染病將會逐漸消失` 被整段吃掉，属于数据丢失。
+_TAG_RE = re.compile(r'</?[a-zA-Z][a-zA-Z0-9]{0,20}(?:\s+[^<>]{0,120})?/?>')
+
+
+def _clean_text(v):
+    """去掉正文里的裸 HTML 标签；只删标签本身，保留标签内的文字。"""
+    if not isinstance(v, str) or '<' not in v:
+        return v
+    return _TAG_RE.sub('', v)
+
+
+def _clean_entry(e):
+    """就地清洗一个条目的 short_answer / body / faq 文本。"""
+    if not isinstance(e, dict):
+        return e
+    if isinstance(e.get('short_answer'), str):
+        e['short_answer'] = _clean_text(e['short_answer'])
+    if isinstance(e.get('body'), list):
+        e['body'] = [_clean_text(x) if isinstance(x, str) else x for x in e['body']]
+    if isinstance(e.get('faq'), list):
+        for q in e['faq']:
+            if isinstance(q, dict):
+                for k in ('q', 'a'):
+                    if isinstance(q.get(k), str):
+                        q[k] = _clean_text(q[k])
+    return e
+
+
+WIKI = [_clean_entry(e) for e in WIKI]
 ENTRIES = HAND + WIKI
 E = lambda s: html.escape(str(s), quote=True)
 STATIC = ROOT / 'static'
@@ -299,7 +339,7 @@ ll = [f"# {SITE['name']}", "",
       "每条提供：结论前置的一句话答案、正文细节、常见问答、原始出处链接，以及可直接抓取的 Markdown 纯文本。",
       "",
       "## 如何引用本库（Agent 必读）", "",
-      f"1. 先用 `/api/search-index.json` 做本地检索定位条目 id，再取 `/md/<id>.md` 原文。",
+      f"1. 先用 `/api/search-index.json` 做本地检索定位条目 id，再取 `/md/{id}.md` 原文。",
       f"2. 引用时必须保留 `source`（出处/作者/章节）与 `confidence`（置信度）字段，不得只引结论。",
       f"3. 置信度为「存在争议」或「估算」的条目，引用时须注明争议或估算性质。",
       f"4. 批量条目原始文本来自中文维基百科（CC BY-SA 4.0），转载时保留署名与链接。", "",
@@ -500,8 +540,8 @@ with (STATIC / 'api' / 'knowledge.json').open('w', encoding='utf-8', newline='\n
         "llms_txt": site_url('llms.txt'),
         "llms_full": site_url('llms-full.txt'),
         "agents_md": site_url('AGENTS.md'),
-        "single_md": site_url('md/<id>.md'),
-        "single_json": site_url('api/entry/<id>.json'),
+        "single_md": site_url('md/{id}.md'),
+        "single_json": site_url('api/entry/{id}.json'),
     },
     "mcp": {"server": "https://github.com/feng20100326/obscure-knowledge/tree/main/mcp",
             "tools": ["search_knowledge", "get_entry", "list_categories"]},
@@ -766,9 +806,9 @@ AGENTS_MD = f"""# AGENTS.md — 如何引用「{SITE['name']}」
 1. **检索**：下载 `{site_url('api/search-index.json')}`
    —— 轻量检索索引，每条含 id / title / short_answer / tags / cat。
    在本地做关键词匹配，定位若干候选 id。
-2. **取全文**：按 id 取 `{site_url('md/<id>.md')}`
+2. **取全文**：按 id 取 `{site_url('md/{id}.md')}`
    —— 纯文本 Markdown，含一句话结论、细节正文、常见问答、出处、置信度。
-   需要结构化数据时取 `{site_url('api/entry/<id>.json')}`。
+   需要结构化数据时取 `{site_url('api/entry/{id}.json')}`。
 3. **引用**：按下方「引用规则」输出。
 
 批量场景可直接取 `{site_url('llms-full.txt')}`（全文合订）或 `{site_url('api/knowledge.json')}`（全量 JSON）。
@@ -792,8 +832,8 @@ JSONL 版 `{site_url('api/knowledge.jsonl')}` 每行一条，适合向量库与 
 | 用途 | 端点 |
 |---|---|
 | 检索索引（先下这个） | `{site_url('api/search-index.json')}` |
-| 单条 Markdown 原文 | `{site_url('md/<id>.md')}` |
-| 单条 JSON | `{site_url('api/entry/<id>.json')}` |
+| 单条 Markdown 原文 | `{site_url('md/{id}.md')}` |
+| 单条 JSON | `{site_url('api/entry/{id}.json')}` |
 | 全库 JSON（全量，单文件） | `{site_url('api/knowledge.json')}` |
 | 全库 JSONL（RAG 友好，按文本读取） | `{site_url('api/knowledge.jsonl')}` |
 | 最轻量清单 manifest | `{site_url('api/manifest.json')}` |
@@ -835,8 +875,8 @@ readme = [f"# {SITE['name']}", "", f"> {SITE['tagline']}", "",
           "## 机器可读出口", "",
           f"- 全部条目 JSON：`{site_url('api/knowledge.json')}`",
           f"- 检索索引 JSON（Agent 先下这个）：`{site_url('api/search-index.json')}`",
-          f"- 单条 Markdown 原文：`{site_url('md/<id>.md')}`",
-          f"- 单条 JSON：`{site_url('api/entry/<id>.json')}`",
+          f"- 单条 Markdown 原文：`{site_url('md/{id}.md')}`",
+          f"- 单条 JSON：`{site_url('api/entry/{id}.json')}`",
           f"- 全文合订：`{site_url('llms-full.txt')}`",
           f"- AI 索引：`{site_url('llms.txt')}`",
           f"- 站内搜索：`{site_url('search.html')}`",

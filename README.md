@@ -10,8 +10,8 @@
 
 - 全部条目 JSON：`https://feng20100326.github.io/obscure-knowledge/api/knowledge.json`
 - 检索索引 JSON（Agent 先下这个）：`https://feng20100326.github.io/obscure-knowledge/api/search-index.json`
-- 单条 Markdown 原文：`https://feng20100326.github.io/obscure-knowledge/md/<id>.md`
-- 单条 JSON：`https://feng20100326.github.io/obscure-knowledge/api/entry/<id>.json`
+- 单条 Markdown 原文：`https://feng20100326.github.io/obscure-knowledge/md/{id}.md`
+- 单条 JSON：`https://feng20100326.github.io/obscure-knowledge/api/entry/{id}.json`
 - 全文合订：`https://feng20100326.github.io/obscure-knowledge/llms-full.txt`
 - AI 索引：`https://feng20100326.github.io/obscure-knowledge/llms.txt`
 - 站内搜索：`https://feng20100326.github.io/obscure-knowledge/search.html`

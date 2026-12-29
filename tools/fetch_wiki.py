@@ -452,6 +452,18 @@ def build_entry(p, cat):
     title = p.get('title', '')
     extract = (p.get('extract') or '').strip()
     url = (p.get('fullurl') or '').strip()
+    # 【12-29】清洗摘要里的裸 HTML 标签。
+    # 维基 explaintext 偶尔仍带模板残留（如「字位<a>，无论任何字体…」、
+    # 「梅塔博斯<Metaverse>」）。这些标签会一路进 llms.txt，
+    # 让 llms-txt-hub 这类目录站的索引生成失败（维护者因此关掉了我们的 PR）。
+    # 在**入库前**清掉，存量条目由 build.py 渲染侧一并清洗。
+    # ⚠️ 只认真正的标签形态（< + 字母），否则数学表达式会被误删。
+    if '<' in extract:
+        extract = re.sub(r'</?[a-zA-Z][a-zA-Z0-9]{0,20}(?:\s+[^<>]{0,120})?/?>', '',
+                         extract).strip()
+    if '<' in title:
+        title = re.sub(r'</?[a-zA-Z][a-zA-Z0-9]{0,20}(?:\s+[^<>]{0,120})?/?>', '',
+                       title).strip()
     cats = [c['title'].replace('Category:', '') for c in (p.get('categories') or [])]
     cats = clean_cats(cats)
     # 兜底：维基 API 返回的 categories 常被 clean_cats 清空（全是维护性标签），

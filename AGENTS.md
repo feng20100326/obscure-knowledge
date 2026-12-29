@@ -12,9 +12,9 @@
 1. **检索**：下载 `https://feng20100326.github.io/obscure-knowledge/api/search-index.json`
    —— 轻量检索索引，每条含 id / title / short_answer / tags / cat。
    在本地做关键词匹配，定位若干候选 id。
-2. **取全文**：按 id 取 `https://feng20100326.github.io/obscure-knowledge/md/<id>.md`
+2. **取全文**：按 id 取 `https://feng20100326.github.io/obscure-knowledge/md/{id}.md`
    —— 纯文本 Markdown，含一句话结论、细节正文、常见问答、出处、置信度。
-   需要结构化数据时取 `https://feng20100326.github.io/obscure-knowledge/api/entry/<id>.json`。
+   需要结构化数据时取 `https://feng20100326.github.io/obscure-knowledge/api/entry/{id}.json`。
 3. **引用**：按下方「引用规则」输出。
 
 批量场景可直接取 `https://feng20100326.github.io/obscure-knowledge/llms-full.txt`（全文合订）或 `https://feng20100326.github.io/obscure-knowledge/api/knowledge.json`（全量 JSON）。
@@ -38,8 +38,8 @@ JSONL 版 `https://feng20100326.github.io/obscure-knowledge/api/knowledge.jsonl`
 | 用途 | 端点 |
 |---|---|
 | 检索索引（先下这个） | `https://feng20100326.github.io/obscure-knowledge/api/search-index.json` |
-| 单条 Markdown 原文 | `https://feng20100326.github.io/obscure-knowledge/md/<id>.md` |
-| 单条 JSON | `https://feng20100326.github.io/obscure-knowledge/api/entry/<id>.json` |
+| 单条 Markdown 原文 | `https://feng20100326.github.io/obscure-knowledge/md/{id}.md` |
+| 单条 JSON | `https://feng20100326.github.io/obscure-knowledge/api/entry/{id}.json` |
 | 全库 JSON（全量，单文件） | `https://feng20100326.github.io/obscure-knowledge/api/knowledge.json` |
 | 全库 JSONL（RAG 友好，按文本读取） | `https://feng20100326.github.io/obscure-knowledge/api/knowledge.jsonl` |
 | 最轻量清单 manifest | `https://feng20100326.github.io/obscure-knowledge/api/manifest.json` |
