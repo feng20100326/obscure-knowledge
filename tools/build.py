@@ -998,11 +998,16 @@ if SISTER_SITES:
 # README 由本脚本整体重写，此处必须固化，否则下次 build 会覆盖掉。
 DIRECTORY_LINKS = [
     ("llms.txt hub", "https://llmstxthub.com/websites/obscure-knowledge-llms-txt",
-     "本站在 llms.txt hub 的目录条目。"),
+     "本站在 llms.txt hub 的目录条目（PR #3996 已合并）。"),
     ("官方 MCP Registry", "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.feng20100326%2Fobscure-knowledge/versions/latest",
      "本库 MCP 服务器在官方 MCP Registry 的收录页（`io.github.feng20100326/obscure-knowledge`）。"),
+    ("TensorBlock MCP Index", "https://github.com/TensorBlock/awesome-mcp-servers/blob/main/docs/knowledge-management--memory.md",
+     "本站在 TensorBlock MCP Index 目录条目里（PR #12422 已合并，条目在 "
+     "`docs/knowledge-management--memory.md`；站点 tensorblock.co/mcp）。"),
+    ("best-of-mcp-servers", "https://github.com/tolkonepiu/best-of-mcp-servers/blob/main/projects.yaml",
+     "本站在 best-of-mcp-servers 列表里的条目（PR #1407 已合并，条目在 `projects.yaml`）。"),
     ("Glama 目录", "https://glama.ai/mcp/servers/feng20100326/obscure-knowledge",
-     "本库 MCP 服务器在 Glama 目录的收录页。"),
+     "本库 MCP 服务器在 Glama 目录的收录页（尚在收录中）。"),
 ]
 if DIRECTORY_LINKS:
     readme += ["", "---", "", "## 目录收录", ""]

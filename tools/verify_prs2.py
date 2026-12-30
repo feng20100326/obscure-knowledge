@@ -1,5 +1,5 @@
-# -*- coding: utf-8 -*-
-"""验证 TensorBlock PR #12422 的 diff 内容与状态，并复查所有 PR。"""
+﻿# -*- coding: utf-8 -*-
+"""楠岃瘉 TensorBlock PR #12422 鐨?diff 鍐呭涓庣姸鎬侊紝骞跺鏌ユ墍鏈?PR銆?""
 import json
 import ssl
 import subprocess
@@ -59,12 +59,11 @@ def main():
             print('  PATCH:', (f.get('patch') or '')[:900])
 
     print()
-    print('########## B. 全部 PR 状态 ##########')
-    # 【12-27 新增】best-of-mcp-servers PR #1407（447 stars，2026-12-26 提出）
-    for repo, num in (('punkpeye/awesome-mcp-servers', 24064),
+    print('########## B. 鍏ㄩ儴 PR 鐘舵€?##########')
+    # 銆?2-27 鏂板銆慴est-of-mcp-servers PR #1407锛?47 stars锛?026-12-26 鎻愬嚭锛?    for repo, num in (('punkpeye/awesome-mcp-servers', 24064),
                       ('TensorBlock/awesome-mcp-servers', 12422),
                       ('tolkonepiu/best-of-mcp-servers', 1407),
-                      ('thedaviddias/llms-txt-hub', 3818),
+                      ('thedaviddias/llms-txt-hub', 3996),
                       ('YuzeHao2023/Awesome-MCP-Servers', 1506)):
         p = api('/repos/%s/pulls/%d' % (repo, num), tok)
         print('  %-44s #%-6s %-6s merged=%-6s %s' % (
@@ -73,3 +72,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
