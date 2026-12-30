@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.feng20100326/obscure-knowledge",
   "title": "偏门知识志 (Obscure Knowledge)",
-  "description": "检索并引用 14501 条可溯源的冷门知识（历史/矿物/药物/生物/语言/考据等 795 个领域分类）。每条带原始出处（书名/章节/作者）、置信度分档与引用提示，支持 Agent 规范引用与溯源。",
-  "version": "1.8.0",
+  "description": "检索并引用 15901 条可溯源的冷门知识（历史/矿物/药物/生物/语言/考据等 911 个领域分类）。每条带原始出处（书名/章节/作者）、置信度分档与引用提示，支持 Agent 规范引用与溯源。",
+  "version": "1.9.0",
   "license": "MIT",
   "author": "feng20100326",
   "homepage": "https://feng20100326.github.io/obscure-knowledge/",
@@ -39,8 +39,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/feng20100326/obscure-knowledge/releases/download/v1.8.0/obscure-knowledge-mcp.mcpb",
-      "fileSha256": "f9b8f28d6c7aea311ceeb3d60feca97be33c33ec845b695af9217625f1278d95",
+      "identifier": "https://github.com/feng20100326/obscure-knowledge/releases/download/v1.9.0/obscure-knowledge-mcp.mcpb",
+      "fileSha256": "594e63edd39a5ca4e6e9829dbd0740b53abc0da7a7c9e486b2c35a26fb7a7d5a",
       "transport": {
         "type": "stdio"
       }
