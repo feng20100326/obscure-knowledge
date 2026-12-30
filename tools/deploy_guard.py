@@ -75,11 +75,24 @@ def latest_run():
     return runs[0] if runs else None
 
 
+def redispatch():
+    """重新触发一次部署工作流（workflow_dispatch）。
+    12-27 实测：run 长时间卡在 queued 时（账号级 Actions 额度/预算被拦、
+    或 runner 暂时拿不到），取消旧 run 再重新 dispatch 一个新的，
+    额度一放开新 run 就能直接跑起来，不必等人工干预。"""
+    st, j = gh('POST', f'/repos/{REPO}/actions/workflows/deploy.yml/dispatches',
+               {'ref': 'main'})
+    return st
+
+
 def main():
     expect = int(sys.argv[1]) if len(sys.argv) > 1 else 0
     deadline = time.time() + 900
     rerun_count = 0
     MAX_RERUN = 3        # 允许多次重跑（12-15：连续两次异常时一次不够）
+    MAX_REDISPATCH = 3   # 卡在 queued 时的重新调度次数
+    queued_since = None
+    last_run_id = None
     while time.time() < deadline:
         run = latest_run()
         if run:
@@ -109,8 +122,34 @@ def main():
                 rerun_count += 1
                 time.sleep(30)
                 continue
+            # 【12-31 新增】run 长时间卡在 queued：账号级 Actions 预算/额度被拦时就是这个症状
+            # （12-31 实测：账号的 Actions 预算规则额度 $0.00 → 100% → "Usage blocked"，
+            #   所有 run 无限排队；对照实验：不使用 environment 的工作流同样卡住 → 账号级）。
+            # 这里主动取消旧 run 并重新 dispatch 一个新的：额度放开后新 run 能直接跑起来。
+            if st == 'queued':
+                if run['id'] != last_run_id:
+                    last_run_id = run['id']
+                    queued_since = time.time()
+                    print('  → run 卡在 queued（账号级额度/预算被拦时的典型症状），'
+                          '将在 8 分钟后取消并重新调度')
+                elif time.time() - queued_since > 480 and rerun_count < MAX_REDISPATCH:
+                    print('  → queued 超 8 分钟：取消旧 run 并重新 dispatch')
+                    gh('POST', f'/repos/{REPO}/actions/runs/{run["id"]}/cancel')
+                    time.sleep(8)
+                    print('  → dispatch ->', redispatch())
+                    rerun_count += 1
+                    last_run_id = None
+                    queued_since = None
+                    time.sleep(30)
+                    continue
         else:
             print('  暂无工作流记录')
+            if rerun_count < MAX_REDISPATCH:
+                print('  → 主动 dispatch 一次')
+                print('  → dispatch ->', redispatch())
+                rerun_count += 1
+                time.sleep(30)
+                continue
         time.sleep(20)
     print('DEPLOY_TIMEOUT', json.dumps({'expect': expect, 'live': live_total()}, ensure_ascii=False))
     return 1

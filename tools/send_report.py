@@ -32,6 +32,21 @@ def build_body(data):
     lines.append('【一】内容资产（核心：供 AI Agent 引用）')
     ca = data.get('内容资产', {})
     hist = data.get('增长历史') or []
+    # 部署积压提示：本地已抓到的条目若还没上线（GitHub Actions 排队 / 账号额度被拦），
+    # 邮件里要**如实说明**，否则读者会以为「提交了却没增长」是数据丢了。
+    try:
+        import json as _json
+        from pathlib import Path as _Path
+        _root = _Path(__file__).resolve().parent.parent
+        _wiki = _json.loads((_root / 'content' / 'wiki_entries.json').read_text(encoding='utf-8'))
+        _hand = _json.loads((_root / 'content' / 'knowledge.json').read_text(encoding='utf-8'))
+        _local = len(_wiki) + len(_hand.get('entries') or [])
+        _live = ca.get('total') or 0
+        if _local > _live:
+            lines.append(f"  ⚠ 部署积压：本地已累积 {_local} 条，线上仍是 {_live} 条"
+                         f"（GitHub Actions 排队中，额度放开后自动上线；数据未丢失）")
+    except Exception:
+        pass
     if ca:
         lines.append(f"  条目总数：{ca.get('total')}（唯一标题 {ca.get('唯一标题')}，必须相等）")
         lines.append(f"  领域分类：{ca.get('分类数')}")
