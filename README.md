@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **15901** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **16601** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -64,7 +64,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 911 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 62 个分类。
+完整分类索引（全部 980 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 62 个分类。
 
 ### 中药（176 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -1210,6 +1210,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [生态平衡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02520604fc.html) — 生态平衡指的是一段长时间内在一个生态系统裡面个体，物种和小生境的数目恒定或者是以某一个值作小幅度震动。正是有这样的震动，人们将这种平衡称作生态平衡。生態系統發展到成熟的階段，它的結
 - [生態氣候圖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46589442ee.html) — 生態氣候圖（climate diagram）是Heirich Walter1985年發展出用以呈現地域植被與氣候關係的一種工具。指以某地的氣溫及降水資料，依月份繪製之長期曲線圖。由
 
+### 元朝人（99 条）
+- [朱世珍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d2eb74c70.html) — 朱世珍（1281年—1344年），明太祖朱元璋父亲。原名朱五四，妻子陈氏。句容（今江苏句容）人，父亲朱初一渡淮迁居泗州（今江苏盱眙淮河镇一带），朱世珍又迁居濠州钟离（今安徽凤阳）。
+- [扈鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39bb021e99.html) — 扈鐸，元朝汴梁路蘭陽縣（今河南省兰考县）人。
+- [崔敏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77c543d868.html) — 崔敏，字好学，明朝襄陵县（今山西省襄汾县）人。
+- [周古象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f967c8239a.html) — 周古象，元朝蕲水县人。
+- [仇成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de84c05fe8.html) — 仇成（1325年—1388年8月10日），和州含山县铜城乡（现称铜闸镇）人，1355年投奔驻军和州的朱元璋，曾參與攻克采石、太平，又随大将徐达攻克江苏的溧水、溧阳，每次作戰都勇冠三
+- [張閏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb4fc7b08a.html) — 张闰，元朝延安延长县人，隶属于军籍。
+- [孫秀實](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a72a830a1b.html) — 孙秀实，元朝大宁（今内蒙古自治区宁城县西北大明城）人。
+- [段义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37497fa8ac.html) — 段义（?—?），又名段信苴义。元朝辖下的第八位世袭大理总管。
+- [夏庭芝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d260065d9.html) — 夏庭芝（1325年—1386年），字伯和，一作百和，號雪蓑釣翁，華亭人，元末明初詞曲作家、戲曲史家。
+- [史彥斌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16d8a1194c.html) — 史彦斌，元朝邳州（今江苏省邳州市西南）人。
+- [丘鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a54a04c9e.html) — 丘铎，字文振，明朝开封府祥符县（今河南省开封市）人。
+- [李国同](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ededde29f5.html) — 李国同，元朝初年登州人。
+- [朱初一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d4717225a.html) — 朱初一（1256年—1327年），江东句容朱家巷（今江苏句容）人，明懿祖朱四九之长子；明仁祖朱世珍的父親，明太祖朱元璋的祖父，朱初一渡淮迁居泗州（今江苏盱眙淮河镇一带）。
+- [张介福](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67b43c2593.html) — 张介福，字子祺，元朝末年、明朝初年怀庆（今河南省沁阳市）人。
+- [姚玭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-032e06a6fb.html) — 姚玭，明朝松江府（今上海市松江区）人。
+- [徐允讓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b420eeef4b.html) — 徐允让，明朝浙江绍兴府山阴县（今浙江省绍兴市）人。
+- [孙潼发](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7f7026c4d.html) — 孙潼发（1244年—1310年），字帝锡，南宋末年、元朝初年睦州人。
+- [郭狗狗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3afafcd08.html) — 郭狗狗，中國元朝平陽翼城人，因為幼年時勇敢保護家人而被記載到《元史》中。
+- [段光](https://feng20100326.github.io/obscure-knowledge/entries/wiki-590a7f1cea.html) — 段光（？—1344年），亦称段信苴光，段隆之子（一作段义之子），是蒙古轄下的第九位大理總管，同時元朝也授他為承務郞、蒙化州知州，時值蕃兵作亂，段光以大將高蓬于河尾关（今下关）擊破蕃
+- [段实](https://feng20100326.github.io/obscure-knowledge/entries/wiki-254fffce16.html) — 段實（？—1282年）是段興智之弟，又叫段信苴日、段日、信苴实。蒙古轄下的第二位大理总管。1253年，蒙古军南下侵大理，围攻国都羊苴咩城。其随段兴智出城投降，蒙古将军兀良哈台释而不
+- [郭道卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d95568a9e2.html) — 郭道卿，元朝兴化莆田人。
+- [田改住](https://feng20100326.github.io/obscure-knowledge/entries/wiki-478981bdf6.html) — 田改住，元朝东平路汶上县（今山东省汶上县）人。
+- [李心道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22db92aa5.html) — 李心道（1246年—1312年1月27日），字聖傳，自號疏懶翁，室號旹（shí）軒，饒州浮梁（今江西省景德鎮市浮梁縣）人，元代初期地方士紳、儒學者，曾受邀主管浮梁縣糧倉事務（司庾事
+- [朱五一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e51016dfe7.html) — 朱五一（13世纪?—?），元朝濠州钟离（今安徽省凤阳县东）人。是明朝开国皇帝朱元璋的大伯，朱初一与王氏長子。朱五一有四个儿子。洪武元年（1368年），明朝建立后，朱五一被追封寿春王
+- [张恭 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec9cbdef61.html) — 张恭，河南府偃师县人，元朝人物。
+- [赵一德 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f447abcdda.html) — 赵一德，元朝龙兴新建（今江西省南昌市新建区）人。
+- [沈万三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df00bbd257.html) — 沈萬三（？—？），傳說為明初富商，一名秀（一說，沈秀是沈壽二）、富，字仲荣，小名万三，又號万山，本浙江乌程县南潯鎮（今湖州）人，父親沈佑，始徙居平江路（明改苏州府）長洲县（今江蘇蘇
+- [周达观](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58b3a2cac2.html) — 周达观（约1266年—？），字草庭，号草庭逸民，漢族，南人，元朝浙江温州永嘉人，通曉高棉語或其他語言。在元朝政府擔任事務官，曾出使真臘國並短期居留吳哥城一年。
+- [冷謙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f57eda242a.html) — 冷謙，元末明初武陵人，字啟敬，道號龍陽子，初為僧人，後習儒，入道隱杭州吳山，博學，精通易經。著有琴书《琴声十六法》、養生學著作《修齡要指》。明朝協律郎。據說與劉秉忠相交，擔任協律郎
+- [廖永安](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8c81c95a4.html) — 廖永安（1320年—1366年），字彦敬，安徽巢縣人，元朝末年军事人物。
+- [段功](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14fdd6904e.html) — 段功（？—1365年），亦称段信苴功，《明史》作段得功，段隆之子，段光之弟，是蒙古轄下的第十位大理總管。
+- [王艮 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca875e153a.html) — 王艮（？—？），字止善，齋名止止齋，人稱王止齋，浙江諸暨人，元朝政治人物。
+- [傣蚌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85f16ff3fe.html) — 傣蚌（傣那語：ᥖᥭᥰ ᥙᥨᥒ，Tai Pong），《元史》作带邦、绐邦。元朝时期木邦土官。
+- [丁文忠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d09be0f066.html) — 丁文忠，元朝许州偃城（今河南省郾城县）人。
+- [賴祿孫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aae7e87666.html) — 赖禄孙，元朝汀州宁化（今福建省宁化县）人。
+- [孙瑾 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b76281443.html) — 孙瑾，元朝镇江丹徒（今江苏省镇江市市区）人。
+- [王士弘 (黄陵)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-495eb8a4f0.html) — 王士弘，元朝延安路中部县（今陕西省黄陵县西北）人。
+- [何从义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa880ed459.html) — 何从义，元朝延安洛川（今陕西省洛川县）人。
+- [魏璠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5643305f96.html) — 魏璠，字邦彦，金朝弘州顺圣（今河北阳原县）人，一作浑源人。
+- [李茂 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a94de5ddc.html) — 李茂，大名（今河北大名县）人，后迁居扬州，元朝政治人物。
+- [楊皞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4ca09906e.html) — 杨皞，元朝扶风（今陕西省扶风县）人。
+- [魏敬益](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4b2a53f4a.html) — 魏敬益，字士友，元朝雄州容城（今安徽省容城县）人。
+- [高必達](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e7c3e5378.html) — 高必达，元朝建昌（今江西永修县西北）人。
+- [郭佐卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25ab13e363.html) — 郭佐卿，南宋至元朝兴化莆田（今福建莆田市）人。
+- [赵应祥 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c715b7d16.html) — 赵应祥，元朝庐陵县（今江西省吉安县）人。
+- [郑德璋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b409855e5f.html) — 郑德璋（1244年—1305年），南宋末年元朝初年浦江县（今浙江省浦江县）人，浦江义门郑氏累世同居的第五代，鄭綺的玄孙。
+- [錢瑛 (吉水)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a572ca7b9.html) — 钱瑛，字可大，明朝初年江西承宣布政使司吉安府吉水县人。
+- [张时起](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca39db57c1.html) — 张时起，字才英，元代东平(今山东东平)人。生卒不详，活跃与元文宗年间。元代著名杂剧作家。据《录鬼簿》和《东平府新学记》等记载，张时起曾就学于东平府学。《录鬼簿》录其作品有：“《昭君
+- [陈俊 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f13398636c.html) — 陈俊（公元881年？—1324年），字克明，福建永泰人。《永泰县志》中聲稱陳俊是福建永嘉县山区汤泉村（今永泰县梧桐乡汤埕村）人，生于唐朝僖宗中和辛丑年（公元881年），死于元朝。泰
+- [馬慶祥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b1b549afd.html) — 马庆祥（1178年—1223年），字瑞宁，本名习礼吉思，元史作锡里吉思。
+
 ### 火星小作品（98 条）
 - [沃斯托克撞擊坑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b05509b9e.html) — 沃斯托克撞擊坑（英語：Vostok）是火星珍珠湾区（MC-19）一座直径约20米的小陨坑。
 - [弹跳岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-702e0a1735.html) — 弹跳岩（Bounce Rock）是在火星珍珠湾区（MC-19）发现的一块主要为辉石的橄榄球大小的岩石。2004年4月，火星探测漫游者 “机遇号”发现并观测到了这块岩石，该岩石也因机
@@ -1366,57 +1418,57 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [切触几何](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5326b442a1.html) — 数学上，切触几何(英語：Contact geometry)是研究流形上的完全不可积超平面的几何。根据弗洛比尼斯定理，这个（大致来讲）可以通过叶状结构的不成立来识别。作为它的姐妹，辛
 - [活动标架法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d396adc251.html) — 数学上，光滑流形上的标架可以理解为从一点到一点变化的标架。给定一个这样的流形M和一个其中的点P，在P点的一个标架表示一个M在P点的切空间的向量空间基底。也就是说，若M维数为n，我们
 
-### 元朝人（93 条）
-- [朱世珍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d2eb74c70.html) — 朱世珍（1281年—1344年），明太祖朱元璋父亲。原名朱五四，妻子陈氏。句容（今江苏句容）人，父亲朱初一渡淮迁居泗州（今江苏盱眙淮河镇一带），朱世珍又迁居濠州钟离（今安徽凤阳）。
-- [扈鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39bb021e99.html) — 扈鐸，元朝汴梁路蘭陽縣（今河南省兰考县）人。
-- [崔敏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77c543d868.html) — 崔敏，字好学，明朝襄陵县（今山西省襄汾县）人。
-- [周古象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f967c8239a.html) — 周古象，元朝蕲水县人。
-- [仇成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de84c05fe8.html) — 仇成（1325年—1388年8月10日），和州含山县铜城乡（现称铜闸镇）人，1355年投奔驻军和州的朱元璋，曾參與攻克采石、太平，又随大将徐达攻克江苏的溧水、溧阳，每次作戰都勇冠三
-- [張閏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb4fc7b08a.html) — 张闰，元朝延安延长县人，隶属于军籍。
-- [孫秀實](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a72a830a1b.html) — 孙秀实，元朝大宁（今内蒙古自治区宁城县西北大明城）人。
-- [段义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37497fa8ac.html) — 段义（?—?），又名段信苴义。元朝辖下的第八位世袭大理总管。
-- [夏庭芝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d260065d9.html) — 夏庭芝（1325年—1386年），字伯和，一作百和，號雪蓑釣翁，華亭人，元末明初詞曲作家、戲曲史家。
-- [史彥斌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16d8a1194c.html) — 史彦斌，元朝邳州（今江苏省邳州市西南）人。
-- [丘鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a54a04c9e.html) — 丘铎，字文振，明朝开封府祥符县（今河南省开封市）人。
-- [李国同](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ededde29f5.html) — 李国同，元朝初年登州人。
-- [朱初一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d4717225a.html) — 朱初一（1256年—1327年），江东句容朱家巷（今江苏句容）人，明懿祖朱四九之长子；明仁祖朱世珍的父親，明太祖朱元璋的祖父，朱初一渡淮迁居泗州（今江苏盱眙淮河镇一带）。
-- [张介福](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67b43c2593.html) — 张介福，字子祺，元朝末年、明朝初年怀庆（今河南省沁阳市）人。
-- [姚玭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-032e06a6fb.html) — 姚玭，明朝松江府（今上海市松江区）人。
-- [徐允讓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b420eeef4b.html) — 徐允让，明朝浙江绍兴府山阴县（今浙江省绍兴市）人。
-- [孙潼发](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7f7026c4d.html) — 孙潼发（1244年—1310年），字帝锡，南宋末年、元朝初年睦州人。
-- [郭狗狗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3afafcd08.html) — 郭狗狗，中國元朝平陽翼城人，因為幼年時勇敢保護家人而被記載到《元史》中。
-- [段光](https://feng20100326.github.io/obscure-knowledge/entries/wiki-590a7f1cea.html) — 段光（？—1344年），亦称段信苴光，段隆之子（一作段义之子），是蒙古轄下的第九位大理總管，同時元朝也授他為承務郞、蒙化州知州，時值蕃兵作亂，段光以大將高蓬于河尾关（今下关）擊破蕃
-- [段实](https://feng20100326.github.io/obscure-knowledge/entries/wiki-254fffce16.html) — 段實（？—1282年）是段興智之弟，又叫段信苴日、段日、信苴实。蒙古轄下的第二位大理总管。1253年，蒙古军南下侵大理，围攻国都羊苴咩城。其随段兴智出城投降，蒙古将军兀良哈台释而不
-- [郭道卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d95568a9e2.html) — 郭道卿，元朝兴化莆田人。
-- [田改住](https://feng20100326.github.io/obscure-knowledge/entries/wiki-478981bdf6.html) — 田改住，元朝东平路汶上县（今山东省汶上县）人。
-- [李心道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a22db92aa5.html) — 李心道（1246年—1312年1月27日），字聖傳，自號疏懶翁，室號旹（shí）軒，饒州浮梁（今江西省景德鎮市浮梁縣）人，元代初期地方士紳、儒學者，曾受邀主管浮梁縣糧倉事務（司庾事
-- [朱五一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e51016dfe7.html) — 朱五一（13世纪?—?），元朝濠州钟离（今安徽省凤阳县东）人。是明朝开国皇帝朱元璋的大伯，朱初一与王氏長子。朱五一有四个儿子。洪武元年（1368年），明朝建立后，朱五一被追封寿春王
-- [张恭 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec9cbdef61.html) — 张恭，河南府偃师县人，元朝人物。
-- [赵一德 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f447abcdda.html) — 赵一德，元朝龙兴新建（今江西省南昌市新建区）人。
-- [沈万三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df00bbd257.html) — 沈萬三（？—？），傳說為明初富商，一名秀（一說，沈秀是沈壽二）、富，字仲荣，小名万三，又號万山，本浙江乌程县南潯鎮（今湖州）人，父親沈佑，始徙居平江路（明改苏州府）長洲县（今江蘇蘇
-- [周达观](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58b3a2cac2.html) — 周达观（约1266年—？），字草庭，号草庭逸民，漢族，南人，元朝浙江温州永嘉人，通曉高棉語或其他語言。在元朝政府擔任事務官，曾出使真臘國並短期居留吳哥城一年。
-- [冷謙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f57eda242a.html) — 冷謙，元末明初武陵人，字啟敬，道號龍陽子，初為僧人，後習儒，入道隱杭州吳山，博學，精通易經。著有琴书《琴声十六法》、養生學著作《修齡要指》。明朝協律郎。據說與劉秉忠相交，擔任協律郎
-- [廖永安](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8c81c95a4.html) — 廖永安（1320年—1366年），字彦敬，安徽巢縣人，元朝末年军事人物。
-- [段功](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14fdd6904e.html) — 段功（？—1365年），亦称段信苴功，《明史》作段得功，段隆之子，段光之弟，是蒙古轄下的第十位大理總管。
-- [王艮 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca875e153a.html) — 王艮（？—？），字止善，齋名止止齋，人稱王止齋，浙江諸暨人，元朝政治人物。
-- [傣蚌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85f16ff3fe.html) — 傣蚌（傣那語：ᥖᥭᥰ ᥙᥨᥒ，Tai Pong），《元史》作带邦、绐邦。元朝时期木邦土官。
-- [丁文忠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d09be0f066.html) — 丁文忠，元朝许州偃城（今河南省郾城县）人。
-- [賴祿孫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aae7e87666.html) — 赖禄孙，元朝汀州宁化（今福建省宁化县）人。
-- [孙瑾 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b76281443.html) — 孙瑾，元朝镇江丹徒（今江苏省镇江市市区）人。
-- [王士弘 (黄陵)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-495eb8a4f0.html) — 王士弘，元朝延安路中部县（今陕西省黄陵县西北）人。
-- [何从义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa880ed459.html) — 何从义，元朝延安洛川（今陕西省洛川县）人。
-- [魏璠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5643305f96.html) — 魏璠，字邦彦，金朝弘州顺圣（今河北阳原县）人，一作浑源人。
-- [李茂 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a94de5ddc.html) — 李茂，大名（今河北大名县）人，后迁居扬州，元朝政治人物。
-- [楊皞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4ca09906e.html) — 杨皞，元朝扶风（今陕西省扶风县）人。
-- [魏敬益](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4b2a53f4a.html) — 魏敬益，字士友，元朝雄州容城（今安徽省容城县）人。
-- [高必達](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e7c3e5378.html) — 高必达，元朝建昌（今江西永修县西北）人。
-- [郭佐卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25ab13e363.html) — 郭佐卿，南宋至元朝兴化莆田（今福建莆田市）人。
-- [赵应祥 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c715b7d16.html) — 赵应祥，元朝庐陵县（今江西省吉安县）人。
-- [郑德璋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b409855e5f.html) — 郑德璋（1244年—1305年），南宋末年元朝初年浦江县（今浙江省浦江县）人，浦江义门郑氏累世同居的第五代，鄭綺的玄孙。
-- [錢瑛 (吉水)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a572ca7b9.html) — 钱瑛，字可大，明朝初年江西承宣布政使司吉安府吉水县人。
-- [张时起](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca39db57c1.html) — 张时起，字才英，元代东平(今山东东平)人。生卒不详，活跃与元文宗年间。元代著名杂剧作家。据《录鬼簿》和《东平府新学记》等记载，张时起曾就学于东平府学。《录鬼簿》录其作品有：“《昭君
-- [陈俊 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f13398636c.html) — 陈俊（公元881年？—1324年），字克明，福建永泰人。《永泰县志》中聲稱陳俊是福建永嘉县山区汤泉村（今永泰县梧桐乡汤埕村）人，生于唐朝僖宗中和辛丑年（公元881年），死于元朝。泰
-- [馬慶祥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b1b549afd.html) — 马庆祥（1178年—1223年），字瑞宁，本名习礼吉思，元史作锡里吉思。
+### 东汉政治人物（94 条）
+- [陈宫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5682692d5d.html) — 陳宮（2世纪—199年2月7日），字公臺，兗州東郡武陽縣（位於山東省與河南省之間）人，剛直烈壯，年少與海內知名之士皆連結。東漢末年天下大亂，為曹操的麾下，後叛投到呂布帳下。為呂布出
+- [黃權](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d726cb7827.html) — 黃權（?年—240年），字公衡，巴西郡阆中县（今四川省南充市阆中市）人，漢末三國時蜀漢將領，因夷陵之戰劉備戰敗沒有退路後無奈投降曹魏，歷仕劉璋、蜀漢及曹魏三股勢力。本是劉璋的部下，
+- [盧植](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a21c2a68b.html) — 盧植（2世紀？—192年），字子幹，涿郡涿县（今河北省涿州市）人，東漢末年政治家、軍事家、經學家，著有《尚書章句》、《三禮解詁》、《冀州風土記》等今皆失佚。華北名將公孫瓚，以及後來
+- [馬騰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3deb91930.html) — 馬騰（2世紀—212年），字壽成，中國東漢末年之武將及軍閥，是東漢初名將馬援之後人，父親馬平任蘭干縣尉，後因失官而留在隴西。马腾之父马平最初因家貧而無妻，其後與羌人女性结婚生下马腾
+- [吉丕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2058f210f2.html) — 吉丕（192年前？—218年），冯翊郡池阳县（治今陕西省泾阳县西北）人，或因字形相近誤作吉本，又一說是避魏文帝曹丕名諱，東漢末年太醫令。
+- [呂虔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd8e8861a1.html) — 呂虔（生卒年不詳），字子恪，兗州任城人氏。三國時期曹魏将领，歷任泰山太守、騎都尉、裨將軍，最後官至威虜將軍，封為萬年亭侯。
+- [范滂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-553deb3dda.html) — 范滂（137年—169年），字孟博，汝南郡征羌县（今河南省周口市商水县）人，以抑制豪強，反對十常侍知名於時，但也因此在黨錮之禍中罹難。
+- [董昭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c4e3807ef.html) — 董昭（156年—236年7月4日），字公仁，濟陰定陶人，東漢末年人物。先後事奉袁紹、張楊、曹操、曹丕、曹叡。
+- [廉范](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d27398e65f.html) — 廉范（?—?），字叔度，京兆杜陵人，東漢政治人物。趙國名將廉頗的後裔子孫。為人重情重義，曾從學於博士薛漢門下，日後薛漢因捲入楚王劉英謀反案獲罪而死時，他的故舊門生之中，僅有廉范勇於
+- [胡質](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4bc784a6fa.html) — 胡質（2世紀—250年），字文德，壽春人，東漢末及三國時曹魏官員。
+- [繆襲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0dbff9a905.html) — 繆襲（186年—245年），字熙伯，東海郡蘭陵縣人。東漢末及三國時曹魏官員。東漢儒士繆斐之子。
+- [第五元先](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f4a97aee2.html) — 第五元先（?—?），京兆人，曾任兖州刺史。
+- [陈温](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e1444a05d.html) — 陈温（？—193年），一名禕，字元悌，東漢汝南人。
+- [服虔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aab29e214d.html) — 服虔（？—？），字子慎，初名重，又名祇，後改名虔。滎陽（今河南省滎陽縣）人，东汉经学家。
+- [桓焉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-afe5d3b252.html) — 桓焉（？—143年），字叔元，沛郡龙亢人，东汉大臣。桓荣之孙，桓郁的儿子。
+- [范式 (汉朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ddc39df9d.html) — 范式（？—？），字巨卿，山陽金鄉（今山東省濟寧市金鄉縣雞黍鎮）人。東漢名士，以其重友情，講信義著稱。曾任郡功曹、荆州刺史、廬江太守等職。
+- [刘先 (东汉)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-112fb15a89.html) — 劉先（？年—？年），字始宗，零陵郡人，原劉表帳下別駕。
+- [沈友](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c587556b3.html) — 沈友（176年—204年），字子正，揚州吴郡（今江苏省苏州市）人。中国东漢末期人物。
+- [董卓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4cf0ba609b.html) — 董卓（139年？—192年5月22日），字仲穎，涼州陇西临洮（今甘肅岷县）人，东汉与羌的战争中崛起的汉军将领。董卓长期参与汉羌战争，先后跟过张奂、段颎两位汉军高级将领。董卓于汉灵帝
+- [韓馥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05cc4ce6f9.html) — 韓馥（？—約192年），字文節，潁川郡（今河南省）人，東漢末年軍閥。
+- [阚泽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5d056eda1.html) — 阚泽（208年前—243年），字德潤，會稽山陰人，東漢末及三國时期的学者。
+- [李儒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e960e40d51.html) — 李儒（？—？），字文优，袁崧《后汉书》作李孝儒，東漢末期的博士，司隶左馮翊郃阳人。
+- [高幹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6d66ad8cc.html) — 高幹（gàn）（2世紀？—206年），字元才，东汉末年軍事人物，陳留圉（yǔ）縣（今河南杞县圉鎮）人，軍閥袁绍的外甥、袁尚的表哥。出身陳留高氏，祖父和父親兩代為官，其本人亦曾擔任并
+- [麋竺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd972189ce.html) — 麋竺（2世紀—221年），字子仲，徐州東海朐（今江苏省连云港市）人，三國時期蜀漢官吏，官至安漢將軍，在世時是蜀漢地位及待遇最高的官員。
+- [李固](https://feng20100326.github.io/obscure-knowledge/entries/wiki-785624cfb2.html) — 李固（93年—147年），字子堅，漢中郡南鄭縣人，東漢太尉，司徒李郃之子。少有奇表，好學交賢，后数次以恩信平叛，推举良臣。于皇储之争上，两次反对外戚大将军梁冀立幼不立长，被梁冀陷害
+- [程昱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c41d21f599.html) — 程昱（141年—220年），字仲德，兗州東郡東阿（今山東省聊城市東阿縣）人，三國時代曹魏將領和政治家。原名程立，因夢中於泰山捧日，被曹操更名程昱，諡肅侯。
+- [黄香](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e8c7ad0ef.html) — 黃香（68年—122年）（汉明帝永平十一年至延光元年），字文强，江夏云梦人（今湖北省孝感市云梦縣）。東漢大臣，歷任尚書郎、左丞、尚書令，官至魏郡太守，後被免官。為《二十四孝》中扇枕
+- [韓玄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c76a30cb1.html) — 韓玄（？—？），東漢末年至三國時期人，在漢末擔任荊州的長沙太守。
+- [滕延](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4406f3b1b.html) — 滕延，字伯行，漢桓帝時北海郡人，後來曾任京兆尹，有政績，世人稱之為長者。
+- [逄纪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69974bd248.html) — 逄（páng）紀（？—202年9月），字元圖，東漢末南陽郡人。
+- [李孚 (三国)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dacf7b8ee9.html) — 李孚，字子憲，本姓馮，冀州巨鹿人，東漢末年人物。袁尚部下，冀州主簿。
+- [牽招](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e3f4a6ff2.html) — 牽招（？—？），字子經，安平郡觀津縣人，東漢末年人物。早年侍奉於刘备、何苗、袁紹、袁尚、後侍奉曹操、曹丕、曹叡三代。與三国志本传同卷的田豫齊名為北疆大將（詳見評價）。
+- [田疇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-861d6b6845.html) — 田疇（169年—214年），字子泰，右北平郡无终县（今天津市蓟州区）人，东汉官员。
+- [黄昌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9bdc5b115d.html) — 黄昌。字圣真，会稽余姚（今浙江省宁波市余姚）人，东汉大臣。
+- [陈珪 (东汉)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2860b9185c.html) — 陳珪（2世紀—？），字漢瑜，徐州下邳郡淮浦縣（今江蘇省漣水縣）人。東漢末年的官僚，廣漢太守陳亹之孫，太尉陳球侄子，吳郡太守陳瑀、汝陰太守陳琮的堂兄，陳登、陳應之父。曾任沛相。
+- [劉岱 (兗州刺史)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8cfce0a80.html) — 劉岱（2世紀—192年），字公山，東漢東萊郡牟平縣（今山東省煙台市福山區西北）人。他是出自西漢太祖劉邦庶長子齊王劉肥一脈，齊孝王劉將閭之子牟平共侯刘渫的后代，山陽太守劉輿（又名劉方
+- [盧毓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ecb503cc82.html) — 盧毓（183年—257年），字子家，涿郡涿縣（今河北省涿州市）人。三國時代曹魏政治人物。东汉末年名臣盧植的第四子。
+- [杜季良](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcf075b9c6.html) — 杜保（？—？），字季良，以字行。京兆人，東漢遊俠，曾為越騎司馬，因被告狀而罷免。
+- [任峻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0b23ee8b9.html) — 任峻（？—204年），字伯达，河南中牟人，东汉末年和曹操势力的官员。
+- [黃浮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d0b7b3717.html) — 黃浮（?—?），東漢汝南人，桓帝時為東海相。
+- [龐淯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eeb4dceaad.html) — 龐淯（？—？），字子異，酒泉郡表氏縣人，東漢末及三國時曹魏官員，以忠烈而聞名當時。
+- [韓胤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b312bf020.html) — 韓胤（？—197年），袁術之部下，擔任使者前往與呂布說媒。
+- [王象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47ff424454.html) — 王象（2世紀？—220年代），字羲伯，河內郡人。東漢末及三國時曹魏官員。
+- [韓暨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbd83663cb.html) — 韓暨（150年代—238年4月10日），字公至，南陽堵陽人。秦末將領韓王信的後代。東漢末及三國時曹魏官員。
+- [梁習](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b9a919ac4.html) — 梁習（2世紀—230年），字子虞，陳郡柘人。
+- [史崇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3991cedf52.html) — 史崇（?—?），字伯勤。漢朝政治人物。
+- [种岱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5347f75e7d.html) — 种岱，字公祖，東漢大司農种暠之子，舉孝廉、茂才，官至議郎。
+- [劉廙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2e72214bd.html) — 劉廙（180年—221年），字恭嗣，南陽安眾人，长沙定王刘发之子安众康侯刘丹的后代。漢末三國時曹魏官員。
+- [司馬防](https://feng20100326.github.io/obscure-knowledge/entries/wiki-307ba10bba.html) — 司马防（149年—219年），字建公，據司馬芳殘碑則又名芳，字文豫。河內郡溫縣（今河南省溫縣）人。漢安帝時征西將軍司馬鈞的曾孙，豫章郡太守司馬量之孙，潁川太守司馬儁之子，曹魏後期的
+- [郭躬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6017443432.html) — 郭躬（1年—94年），字仲孙，颍川阳翟（今河南禹州市）人，东汉政治人物。
 
 ### 数论学家（91 条）
 - [马林娜·维亚佐夫斯卡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70deade283.html) — 馬林娜·塞爾希伊芙娜·維亞佐夫斯卡（烏克蘭語：Марина Сергіївна В'язовська，羅馬化：Maryna Serhiivna Viazovska；1984年12月
@@ -2666,6 +2718,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [拱顶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6385a645e0.html) — 拱顶石又稱拱心石（英語：Keystone），是指砖石拱顶最高點的楔形或者圆形石头。拱心石是施工过程中最后一块安放的石頭，能将所有的磚石固定在位置上，並使拱形結構或拱頂能夠承重。此外
 - [骨架 (外壳)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ead9787d8b.html) — 骨架(skeleton)在物體內部起支撐作用的架子。用於大型物體，如船、飛機等，為支承外殼板并保證強度和剛性，用鋼或別種材料構成的格子形框架。
 
+### 植物形態學（61 条）
+- [葉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ed150d761.html) — 叶（英文：leaf，foliage）是维管植物的主要营养器官之一，侧边发育自植物的茎的叶原基，其形状、大小、颜色、质地和着生方式高度多样，但大多具有较扁平的整体形态，且一般正背两面
+- [雄蕊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f95765399f.html) — 傳統上稱為 雄蕊（stamen）的構造，現在稱為 雄花器（androecium），是被子植物花的雄性生殖器，作用是产生花粉。雄蕊輪狀或螺旋狀著生於花托上，位于花被内側及雌花器外側（
+- [營養枝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1773698333.html) — 營養枝（英語：vegetative shoot）是指缺乏生殖器官、孢子和种子的枝條。许多植物物种只产生生殖枝；有些物种则同时具有营养枝和生殖枝。在其他物种中，不育枝会在不同于生殖枝
+- [附生植物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b85b717194.html) — 附生植物（Epiphyte）又稱 附著植物、著生植物，是植物在其它活體植物上面生長或是依附的現象，其水分及養分由環境中取得而非由被附著的活體植物取得。
+- [胚軸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b38b5b00ef.html) — 在植物學裡，胚軸 又稱 胚莖，是胚的一個部分，為連接胚芽與胚根的過渡部；胚軸要在種子發芽後，才伸長而變明顯。胚軸以子葉作為分界，位於子葉著生點以上的部分稱為上胚軸（英語：epico
+- [珠被](https://feng20100326.github.io/obscure-knowledge/entries/wiki-099be72686.html) — 珠被（integuments）是種子植物胚珠的一部分，顧名思義就是胚珠的被層。在植物受精之後就會開始進行細胞分裂，最後會成為種子的種皮。
+- [風滾草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f90ac25229.html) — 風滾草（英語：tumbleweed） 是指某些干燥后可以随风滚动的植物。滚动的部分可以幫助植物傳播種子，傳播的方式可以分為二種，一種是在草球滾動時將繁殖體散播出去，另一種則是當草球
+- [刺 (植物)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34c8a0fd11.html) — 在植物形態學中，刺指植物外部尖利而坚硬的结构，主要功能是防止植食性动物啮食，具保护作用。植物的刺可分為：
+- [胎座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95d4d167e7.html) — 胎座，亦作胎胚座，一般俗稱作植物胎盤，是植物果實的一部分，位於可食部發達的果實的內皮：更具體的說，就是果實內生產種子的地方，在植物的子房裡與胚珠連接的部份。不同植物的胎座位於不同的
+- [顶枝学说](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a98f8aacdb.html) — 顶枝学说（Telomtheorie），是由瓦尔特·齐默尔曼（Walter Zimmermann）于1930年提出的，描述早期陆生植物形态的进化以及叶的起源的一种学说。它主要解释了无
+- [分櫱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-293b54d88e.html) — 分櫱（英語：Tiller，「櫱（異體字：蘖）」，拼音：niè，注音：ㄋ一ㄝˋ，粤拼：jit6，魚割切，音同「孽」）指：禾本科等植物在地面以下的根或近地面處莖基密集的節
+- [颖壳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-750554c04e.html) — 颖壳是谷粒外包的干燥鳞状的保护壳，也被称为稃壳（尤其用于颖片极度退化的谷类作物，例如水稻）。人类不能食用颖壳，但可以作为家畜饲料。
+- [黏胶层](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f4cd6b060.html) — 黏膠層（Mucigel）是覆蓋在植物根冠富含黏性的一種物質。根冠最外層的細胞會分泌有豐富的碳水化合物，如果膠，其中高基氏體是產生黏膠層的胞器，細胞透過胞吐作用。在高微生物的土壤周圍
+- [花葯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3c77e8f51.html) — 花葯（英語：anther），又作花藥，是花中雄蕊的一部分，附著於花絲頂端。花葯內部含有小孢子母細胞，並可行減數分裂產生花粉（內含雄配子）。典型的花葯有兩葉，並於中部或基部與花絲相連
+- [树冠羞避](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7384154185.html) — 树冠羞避（英語：Crown shyness），也称为冠层脱落、冠层羞避和间距间隔，是在一些树种上观察到的现象，它们的树冠互不遮挡，形成一个沟状开口。这种现象在同一种树间最为普遍，但
+- [植物生殖形態學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11bcd41cf0.html) — 植物生殖型態學 是一種研究那些直接或間接和有性生殖有關的植物部位的物理型態以及結構。 (植物形態學)
+- [贮藏器官](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9a67cf7b2.html) — 貯藏器官是植物的其中一部分，專門用於儲存能量，它通常儲存碳水化合物為主，少數已水的形式來儲存。 儲存器官通常生長在地下，可以更好地保護它們免受草食動物的攻擊。具有地下貯藏器官的植物
+- [表皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65dbcdf725.html) — 表皮（英語：Cuticle）是生物体的一部分，它是覆盖在生物体表面的非矿物，它坚硬而柔韧，能对生物体提供保护。各种类型的表皮是非同源的，它们的来源、结构、功能和化学组成各不相同。
+- [蓮座狀葉叢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba48710c94.html) — 蓮座狀葉叢（英語：rosette），於宿根草本植物則稱為簇生化。在植物學是指一種葉片生長成環狀的狀態，一般常於地面或植物的基部上疊生。葉片排列成蓮座狀葉叢的植物，稱為「蓮座狀植物」
+- [箨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0462a9876b.html) — 箨（tuò）（英語：culm sheath）是竹的特化叶片。又分为秆箨与笋箨：秆箨又称为竹箨，是着生于节环上方的包覆鞘状物；笋箨则为笋的外壳，在竹笋萌发时包被于笋体外围；两者都有保
+- [毛状体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a794cfc061.html) — 毛状体（英語：trichome）泛指是植物、藻类、地衣及部分原生生物上的纤细生长物或毛状附属体。毛状体的结构和功能各不相同，有柔毛、刚毛、腺毛、鳞片、乳突毛等等多种。植物上任何形式
+- [结节 (解剖学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b33167382.html) — 结节（英語：tubercle）在解剖学、组织学、胚胎学中，是指人体或动物的外部或内部器官上，任何“正常的”小结块、小突起、疣状物解剖构造。
+- [穗 (植物學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7194d6e9db.html) — 穗是穀類植物（如小麥或玉米）莖的含粒尖端部分。 它也可以指“一些葉子中的突出葉”。
+- [花式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0204a403ff.html) — 花式（英語：floral formula）是一套表示花卉结构的记号，使用数字、字母和各种符号以简明的形式表达花各部分的组成、数目等特征信息。花程式可以用来描述特定物种或更高等级分类
+- [小梗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d318d606a.html) — 在生物學上， 小梗是一種小型支撐結構。
+- [根茎类蔬菜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6840ca3257.html) — 根茎类蔬菜或简称根菜，是指作為蔬菜食用的植物根部以及地下茎。 這些蔬菜以其高營養價值而聞名，特別是富含膳食纖維、維生素和礦物質。它們也是生物活性物質的重要來源，例如多酚和類胡蘿蔔素
+- [鳞茎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf8bf8e968.html) — 在植物学，鳞茎是一个带有肉质叶或叶基的短茎，其功能是在休眠期间作为养分贮藏器官。鳞茎是植物的一种變態莖，形狀通常為圓或橢圓形。真的莖在中心部份，直立，长得又短又粗，茎的外部生有许多
+- [子房](https://feng20100326.github.io/obscure-knowledge/entries/wiki-733abd67da.html) — 子房是被子植物生长种子的器官，为一中空结构，位于雌花器的花柱下方，一般略为膨大。子房内由心皮围成的空腔叫子房室，一个子房可具有一个或多个子房室，每室内含有一至多个胚珠，胚珠受精后可
+- [葉柄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0a126d7a7.html) — 葉柄（Petiole；/ˈpiːtioʊl/）是一個植物學的名詞，指连接葉片与節點的部分。這部分通常都與莖有着相同的内部構造。在葉柄兩側的延伸部分叫作托葉，如果這些托葉呈鞘狀捲曲起
+- [雌花器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f54e93487.html) — 傳統上稱為 雌蕊（pistil）的構造，現在稱為 雌花器（gynoecium），或譯為 雌蕊群，為被子植物花中的心皮的總稱。以往把較典型形態的花中，由子房、花柱、柱頭等部位構成者，
+- [岩生植物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d44427cfd8.html) — 岩生植物（英語：Lithophytes），也稱為石生植物、岩表植物，是植物的一種形態，生長在岩石表層或裡面。岩生植物仰賴苔蘚、雨水中的養分、枯落物，以及它們自身的枯萎組織等物來維持
+- [树皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e2e59c8ac.html) — 树皮（bark）是木本植物（包括但不限于树）的茎和根最外面的部分。狭义的树皮包括周皮（木栓、木栓形成层和栓内层）以及外围的各种死组织；广义的树皮还包括韧皮部。
+- [樹幹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d9da6bbd5.html) — 树干是木本植物的莖，也是樹木的主要結構。樹幹的木質部分包含心材和邊材。心材雖已死亡，仍提供結構支撐；邊材則負責運輸和儲存養分。形成層將木材與樹皮分隔開來，樹幹的直徑由此逐漸增粗。樹
+- [胚乳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e2fc2adf6.html) — 胚乳（endosperm）是種子植物種子的一部分，為種子主要的養分儲存處。被子植物的胚乳由精核和胚珠中的兩個極核在雙重受精時結合而成，具有三套染色體（3N）。一般所指的胚乳都是內胚
+- [配子體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3668a5a64e.html) — 配子體（英文：gametophyte）為行世代交替的植物及藻類中，處於單倍體的多細胞階段。配子體會進行有絲分裂產生配子（可能是雄配子、雌配子或兩者皆產生，依種類不同）。配子結合後產
+- [花梗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f603761672.html) — 花梗（英語：pedicel）是在花序中支持单朵花的一段小柄，或者禾本科植物花序中小穗的柄。有时为了与总花梗区分而称为小花梗。单生花的总花梗常常简称花梗，但需要注意单生花的花梗对应的
+- [花被片](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4ab38e5dc.html) — 花被片（Tepal）是花被的一部分，包括花瓣和萼片。花被片一词常用于当花被的形状和颜色相似时。
+- [发芽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-862a1ec291.html) — 發芽（Germination）是指植物從種子中或真菌從孢子中發出的過程。在園藝上多指的是胚根從種皮突出的狀態，但廣義來說，發芽可以指任意一個從小的存在或生殖细胞展開擴大的過程。
+- [柱頭 (花)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-439fda1da9.html) — 柱頭（英語：stigma）位於花的心皮（或多個心皮愈合）的頂端，以花柱連接子房。傳粉時花粉落到柱頭上，並萌發出花粉管以到達胚珠。柱頭通常具有粘性，並演化出各種不同有利於接受花粉的形
+- [花柱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eeb57f8ef7.html) — 花柱（英語：style），是花中雌蕊的一部分，連接柱頭與子房。花柱通常為管狀，並可為空心或實心。花粉管在柱頭萌發後生長經過花柱內部而到達胚珠，在一些例子中花柱也負責執行孢子體自交不
+- [苞片](https://feng20100326.github.io/obscure-knowledge/entries/wiki-348802d6b1.html) — 在植物學中，苞片指長在單生花或花序的柄梗處，且在花萼以下正常營養葉以上的變形特化葉。常位於生殖構造（單生花、花序、毬果果鱗）的柄梗基部，但也有異位的著生。一般退化而比其營養葉小型且
+- [柔荑花序](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8504ceb9d3.html) — 柔荑花序（catkin；亦作ament），又写成葇荑花序或尾狀花序，是无限花序的一种、总状花序的變體，花轴上着生许多无柄或短柄的单性花（雌花或雄花），有花被或缺花被。有的花轴柔软下
+- [托葉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47b01bcaf8.html) — 托葉（拉丁語：stipula）是卡爾·林奈 提出的一個植物學術語，指葉柄基部或葉腋連接莖與葉的組織，主要分為腋生托葉（Axillary Stipule）與側生托葉（Lateral 
+- [植物拟态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc3a744745.html) — 植物拟态是一个演化生物学概念，指植物体在生理或形態上演化成類似其他生物，以增加其适应度的現象。因实验资料和學術研究稀少的缘故，对于植物拟态的研究远远落后于对动物拟态的研究。一般認為
+- [樹枝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e418068b6.html) — 樹枝（twig），或作尾枝、小枝、細枝、新枝或嫩枝，在植物學或樹藝學指的是不論喬木或灌木的幼枝。
+- [芽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13026bc185.html) — 芽是植物新生長的部位（幼体），可发育成茎、枝、叶、花；包括種子發芽（胚芽）、莖頂芽、葉腋芽、不定芽等等。芽形成后，可在休眠状态下保持不变一段时间，或可立即形成苗或枝梢。
+- [变态器官](https://feng20100326.github.io/obscure-knowledge/entries/wiki-674a9660e0.html) — 变态器官是有些植物的某些器官因為适应不同的环境，行使特殊的生理功能，其形态结构发生了变异。花可视为节间缩短并具繁殖能力的茎的变态，而其节结构也可看作是叶的高度变态。
+- [花莛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-479e327106.html) — 花莛（英語：scape），亦作花莛儿、花葶，是从地表或其他基质表面抽出的花序梗或总花梗，一般长在地下茎（如根茎、块茎、鳞茎、球茎等）或极短的地上茎上。花莛无叶，苞片缺失、稀少或集中
+- [被丝托](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f38d5e1a50.html) — 被丝托（英語：hypanthium）是被子植物中部分花的一种构造，指花被、雄蕊的基部与花托延伸部分愈合而成的一种盘状、碗状、杯状或筒状结构。
+- [Shoot](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf4a0298c8.html) — shoot是一个植物学术语，因其有多种含义，故尚无固定中文译名，在不同语境下译为“嫩枝”、“嫩部”、“芽”、“茎”、“枝”、“梢”、“苗”、“櫱”、“萌”、“条”、“冠”、“地上部
+
 ### 建築風格（61 条）
 - [建筑风格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e1850f74c.html) — 建筑风格（英語：Architectural style），或稱建築样式，一般认为是一种区域性的或者国际性的建筑物的风格，是对某一建筑师、建筑学校或者历史时期建筑特色的描述。
 - [高技建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d27d58f3a.html) — 高技建筑（英語：high-tech architecture），其流派也称为结构表现主义，是一种在1970年代出现的晚期現代主義建筑风格，它将高科技产业和技术元素融入建筑设计中。高
@@ -3168,106 +3272,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [蛙頭短尾康吉鰻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9095b9ee8.html) — 蛙頭倭糯鰻（學名：Coloconger raniceps），又名蛙頭短尾康吉鰻，为條鰭魚綱鰻形目倭糯鰻科短尾康吉鰻屬下的一个种。该物种于1889年由Alfred William A
 - [蔡氏棘雙鰭鱨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee2e50af41.html) — 蔡氏棘雙鰭鱨為輻鰭魚綱鯰形目倒立鯰科的其中一種，為熱帶淡水魚，分布於非洲剛果河流域，體長可達5.5公分，棲息在底層水域，生活習性不明。
 - [米氏小銀漢魚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-26ac06317f.html) — 米氏小銀漢魚，為輻鰭魚綱銀漢魚目擬銀漢魚科的其中一種，分布於中美洲瓜地馬拉Motagua河流域，為熱帶魚類，棲息底中層水域，生活習性不明。
-- [大洋康吉鰻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d33db1658.html) — 大洋康吉鰻（學名：Conger oceanicus），又稱大洋糯鰻，是輻鰭魚綱鰻形目康吉鳗科康吉鳗属的其中一種，分布於西大西洋區，從美國麻薩諸塞州科德角到佛羅里達州東北部和墨西哥灣
-- [多齒康吉鰻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-708739db31.html) — 多齒康吉鰻（學名：Conger triporiceps），又稱多齒糯鰻，是輻鰭魚綱鰻形目康吉鳗科康吉鳗属的其中一種，分布於西大西洋區，包括美國、百慕達群島、安地列斯群島、加勒比海西
-- [曲鬍鯰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c6f267115.html) — 曲鬍鯰，為輻鰭魚綱鯰形目塘虱魚科的其中一種，分布於亞洲婆羅洲淡水流域，體長可達17.6公分，棲息在底層水域，生活習性不明。
-- [粗鰭豬海龍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a50761b0a.html) — 粗鰭豬海龍（學名：Choeroichthys suillus），為輻鰭魚綱海龍魚目海龍魚科的其中一種，分布於西太平洋區的澳洲北部，從西澳大利亞到昆士蘭和北領地的麥克盧爾島海域，深度
-- [邵氏蟾蜍角鮟鱇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c55318093a.html) — 邵氏蟾蜍角鮟鱇（学名：Bufoceratias shaoi），又名深海鮟鱇，为輻鰭魚綱鮟鱇目棘茄魚亞目雙角鮟鱇科蟾蜍角鮟鱇屬下的一个种，為深海魚類，分布於西印度洋莫三比克海峽、西太
-- [條紋錐體康吉鰻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c71b894ef0.html) — 條紋錐體康吉鰻（学名：Ariosoma fasciatum），又名條紋美體鰻，为糯鰻科美體鰻屬下的一个种，分布於印度洋及太平洋區，從馬達加斯加到法屬玻里尼西亞海域，深度10至50公
-- [白斑躄魚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aab0bc5f30.html) — 白斑躄魚（学名：Antennarius pictus），又名五腳虎，为輻鰭魚綱鮟鱇目躄魚亞目躄魚科躄魚屬下的一个種，分布於印度太平洋區，東非至夏威夷、社會群島海域，棲息深度0-75
-- [潘氏似鱈䲁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33b3cd9a67.html) — 潘氏似鱈䲁（學名：Brosmophyciops pautzkei），又名隱頜似鱈深海鼬魚、隱頜似鱈鳚、深海鼬魚，為輻鰭魚綱鼬魚目胎鼬䲁科的其中一種，該物種分佈於印度洋和太平洋的熱帶
-- [長線粒鯰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a28d1b22e4.html) — 長線粒鯰，為輻鰭魚綱鯰形目粒鯰科的其中一種，為熱帶淡水魚，分布於亞洲緬甸南部Sittang河流域，體長可達5.3公分，棲息在底層水域，生活習性不明。
-- [銀腹似深海鮭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-806338a063.html) — 銀腹似深海鮭，為輻鰭魚綱水珍魚目小口兔鮭科的其中一種，為熱帶海水魚，分布於大西洋及印度西太平洋海域，棲息深度200-300公尺，體長可達11公分，棲息在大洋中層水域，生活習性不明。
-- [暗體腔吻鱈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a90c0e67aa.html) — 暗體腔吻鱈，為輻鰭魚綱鱈形目鼠尾鱈科的其中一種，分布於西太平洋新喀里多尼亞、諾福克島、紐西蘭海域，屬深海底棲性魚類，深度1013-1460公尺，體長可達45公分，棲息在底層水域，生
-- [紅背麗花鮨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70285696d6.html) — 紅背麗花鮨，為輻鰭魚綱鱸形目鱸亞目麗花鮨科的其中一種，分布於東南大西洋納米比亞至南非海域，為温帶海水魚，深度50-200公尺，體長可達25公分，棲息在沿岸礁石區水域，成群活動，生活
-- [梵天麟属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3eb3429611.html) — 梵天麟属（學名：Bramatherium），也作布拉玛兽，是长颈鹿已经灭亡的一属，曾生活在现今亚洲大陆印度到土耳其之间的地带，与西瓦鹿（别名“湿婆兽”）之间的关系很密切。其名称来自
-- [佳味康吉鰻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f08ae7b63.html) — 佳味康吉鰻（學名：Conger esculentus），又稱佳味糯鰻，是輻鰭魚綱鰻形目康吉鳗科康吉鳗属的其中一種，由費利佩·波伊於1861年描述，分布於大西洋中西部，包括古巴、牙買
-- [鼬熊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d22870954.html) — 鼬熊（Cephalogale）是像熊的食肉目，大小細小如狗或貓。牠們生存於3000萬年前漸新世的歐洲，當時這地方是由巨大的肉食性及草食性哺乳動物所統治。鼬熊可能是生活在蔭暗處。牠的
-- [沙氏䲗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c30f81708.html) — 沙氏䲗（学名：Callionymus schaapi）为辐鳍鱼纲海龙目䲗亚目䲗科䲗屬的鱼类，俗名薛氏倒钩䲗鱼、薛氏鼠䲗鱼。种名是为了纪念荷兰东印度群岛殖民官员德克·弗朗索瓦·沙普（
-- [菲律賓擬棘鮃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-040da22687.html) — 菲律賓擬棘鮃（学名：Citharoides macrolepidotus）为輻鰭魚綱鰈形目鰈亞目棘鮃科擬棘鮃屬下的一个种，為熱帶海水魚，分布於西太平洋中國、臺灣、菲律賓、日本及朝鮮
-
-### 星座（57 条）
-- [双子座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bf21b931d.html) — 雙子座（英語：Gemini，拉丁語：Gemini，天文符号：♊）黄道带星座之一，面积513.76平方度，占全天面积的1.245%，在全天88个星座中，面积排行第三十位。双子座中亮于
-- [天琴座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb1ac5ddbe.html) — 天琴座是北天银河中最灿烂的星座之一，因形状犹如古希腊的竖琴而命名。它是古希腊天文學家托勒密列出的48个星座之一，也是国际天文学联合会所定的88個現代星座之一。雖然天琴座面積不大，但
-- [狮子座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-007c83ee5a.html) — 狮子座（英語：Leo，拉丁語：Leo，天文符号：♌）為黃道帶星座之一，面积946.96平方度，占全天面积的2.296%，在全天88个星座中，面积排行第十二位。狮子座中亮于5.5等的
-- [室女座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91c25158de.html) — 室女座（英語：Virgo，拉丁語：Virgo，天文符號：♍）是最大的黄道帶星座，面积1294.43平方度，占全天面积的3.318%，在全天88个星座中，面积排行第二位，仅次于長蛇座
-- [寶瓶座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66e8d75288.html) — 寶瓶座（英語：Aquarius，拉丁語：Aquarius，天文符号：♒），又稱水瓶座，是黃道帶星座之一，面积為979.85平方度，占全天面积的2.375%，在全天88个星座中排行第
-- [唧筒座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-731ebb72a6.html) — 唧筒座（英語：Antlia）是南天星座之一。拉丁語義“泵”；代表氣泵。星座於18世紀經尼古拉·路易·拉卡伊創立，原名為“Antlia Pneumatica”，後由約翰·赫歇爾縮減成
-- [大熊座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eca3a31e4f.html) — 大熊座（拉丁語：Ursa Major，意为大熊）是北天星座，托勒密48星座之一。该星座在北半球的大部分常年可见，南半球部分可见。大熊座及其包含的星群对世界众多文化都具有重要意义，通
-- [绘架座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ff89ebfde.html) — 繪架座（英語：Pictor）是一個位於南半天球的星座，在老人星和大麥哲倫星系之間。星座名稱拉丁語“Pictor”意為“畫家”，是以前拉丁語名“Equuleus Pictoris”（
-- [显微镜座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-164bfa6fea.html) — 显微镜座（英語：Microscopium）是南天半球中的一个星座，由法国天文学家尼可拉·路易·拉卡伊于18世纪确立，是拉卡伊星座家族中以科学仪器命名的12个星座之一。显微镜座的英文
-- [网罟座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6ac12ea0f.html) — 網罟座（Reticulum）是南方天空中一個小而微弱的星座。
-- [狐狸座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0268c60f9b.html) — 狐狸座（Vulpecula）是一個位於北天球銀河中的模糊星座，在天鵝座南方。17世紀末波蘭天文學家赫維留命名為「狐狸與鵝」。
-- [蛇夫座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f65765fbb.html) — 蛇夫座（/ˌɒfiˈjuːkəs/）是一個橫跨天赤道的大星座。它的名字來自古希臘語ὀφιοῦχος（ophioûkhos），意思是「攜帶蛇的人」，通常被表示為一個抓住蛇的人。 蛇由
-- [小熊座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5687ac551.html) — 小熊座（拉丁語：Ursa Minor）是北天星座之一。與大熊座一樣，小熊座的尾巴也酷似斗（或勺）的手柄，因此有“小北斗”之稱：七顆星中的四顆星組成斗上的瓢，像北斗七星那樣。公元2世
-- [武仙座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-879fd74e31.html) — 武仙座（拉丁语名称为Hercules）是依據羅馬神話的英雄海格力斯命名的一個星座，而其源頭是希臘神話的英雄赫拉克勒斯。武仙座是二世紀天文學家托勒密列出的48星座之一，它今天仍然是8
-- [牧夫座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bc81b391f.html) — 牧夫座（拉丁语：Boötes/boʊˈoʊtiːz/）是北天的一個星座，在天球上的位置跨越赤緯0°至+60°，赤經13時至16時。名稱源自希臘Βοώτης，Boōtēs，意思是牧羊
-- [鲸鱼座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52c2d50f1f.html) — 鯨魚座是位於南天的一個星座，其名取於希臘神話中的海怪刻托（Cetus）。其鄰近的星座有寶瓶座、雙魚座和波江座 。
-- [船帆座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0726ce486b.html) — 船帆座（Vela），于十八世纪由南船座拆分得来。南船座原是南天星座之一，后被拆分为三个单独的星座，分别是船帆座、船底座和船尾座。
-- [南魚座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-99a9494e5d.html) — 南鱼座是88个现代星座中的一员。拉丁名Piscis Austrinus或者Piscis Australis（拉丁语南方的鱼）。它是48个托勒密星座中的一员。首要并且是唯一的亮星是南
-- [天猫座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c78710c1e9.html) — 天猫座是北天星座，約翰·赫維留17世纪后期率先指定，拉丁语原名“Lynx”意指山猫。天猫座较为黯淡，比较亮的几颗恒星组成锯齿状线条，其中又以橙巨星軒轅四最亮，半規則變星天猫座Y是业
-- [猎犬座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f2e9c712d.html) — 猎犬座是北天的一个小星座，17世纪由波兰天文学家波兰天学家約翰·赫維留（Johannes Hevelius）创立，代表牧夫座牵的两条狗Chara和Asterion（中文称作常陈四）
-- [巨爵座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20c3f5395a.html) — 巨爵座是南天小星座，拉丁语原名“Crater”源自希腊语“krater”，指用来倒葡萄酒的杯子。巨爵座隶属二世纪天文学家克劳狄乌斯·托勒密排列的48星座，代表的杯子与天神阿波罗有关
-- [孔雀座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d7aa016f9.html) — 孔雀座是位於南半天球的一個星座，人們用拉丁語的“孔雀”（Pavo）為這個星座命名。 它是由彼得勒斯·普朗修斯从荷兰人彼得·德克斯宗·凱澤和弗雷德里克·德·豪特曼的1595-1597
-- [后发座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31ed40a6ce.html) — 后发座（拉丁语名称Coma Berenices），北天星座，面积386.47平方度，占全天面积的0.937%，在全天88个星座中，面积排行第四十二位。后发座中亮于5.5等的恒星有2
-- [南冕座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ebd8ab139.html) — 南冕座是南天小星座，拉丁语原名“Corona Australis”意为“南边的皇冠”，与北天的北冕座（“北边的皇冠”）对应。南冕座属公元二世纪天文学家克劳狄乌斯·托勒密划分的48个
-- [乌鸦座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0fe055f80.html) — 乌鸦座是南天小星座，属公元二世纪天文学家克劳狄乌斯·托勒密划定的48个星座，拉丁语原名“Corvus”意指乌鸦。希腊神话中乌鸦座的传说都与天神阿波罗有关。乌鸦座最亮的四颗恒星分别是
-- [蝎虎座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67300361d6.html) — 蝎虎座（拉丁文Lacerta，意思是蜥蜴）是现代的88星座之一。在1687年为波蘭天文学家赫维留创立。
-- [小狮座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4bc56e2982.html) — 小狮座是北天暗淡小星座，名称对应狮子座。星座北面是规模更大且更易识别的大熊座，南面是狮子座。古典天文学家未将小狮座划为独立星座，直至1687年約翰·赫維留指定。
-- [豺狼座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0d8e44b11.html) — 豺狼座，是现代88星座之一，也是托勒密的48星座之一。此星座是南天星座之一，位於天秤座正南，天蠍座西南，也就是在南天亮星心宿二和南門雙星之間，可惜，它在赤緯－40°附近，北半球不大
-- [南极座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9469c3f6e1.html) — 南极座（拉丁语：Octans，八分儀），本作八分儀座，是由法國天文學家拉卡伊（Nicolas Louis de Lacaille）命名的南天星座，象徵航海儀器八分儀。此星座缺乏亮星
-- [天箭座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d76a0113f9.html) — 天箭座是昏暗但独特的北天星座，原名“Sagitta”是拉丁语，意为箭。天箭座属于二世纪天文学家克劳狄乌斯·托勒密所列48个星座，也属國際天文聯會定义的88个现代星座。天箭座历史久远
-- [海豚座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0bddf7164b.html) — 海豚座(拉丁语名称Delphinus)，是北天星空中一个比较小的星座，面积188.54平方度，占全天面积的0.457%，在全天88个星座中，面积排行第69位。海豚座中亮于5.5等的
-- [星座家族](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3df3a3a755.html) — 星座家族是天球上在相同區域內星座集合組成的團體，這些星座家族分別以集團中最重要的星座、黃道、神話區域、天上的水族、和創造南天星座的天文學家約翰·拜耳、尼古拉斯·拉卡伊命名。總共有8
-- [天蝎座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b9839bd9e.html) — 天蠍座（英語：Scorpio，拉丁語：Scorpius，天文符号：♏）是南天球的黄道带星座之一，面积496.78平方度，占全天面积的1.204%，在全天88个星座中，面积排行第三十
-- [獵戶座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a7afb9ed3.html) — 獵戶座（Orion）是一個非常顯著的星座，其星等是一般人肉眼能看見的。全世界的人都能看到它那些分佈在天赤道上耀眼的星，也是各地人都認得的星座，最适合观赏的季节是冬季，也因此獵戶座一
-- [金牛座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e9741b91c.html) — 金牛座（英語：Taurus，拉丁語：Taurus，天文符号：♉）黃道帶星座之一，面积797.25平方度，占全天面积的1.933%，在全天88个星座中，面积排行第十七。金牛座中亮于5
-- [仙后座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed610fd2b8.html) — 仙后座，北天星座，北半球一整年都可以看到它，不过最佳观测季节是秋季（10月-11月）。它代表著埃塞俄比亞皇后卡西歐佩亞（Cassiopeia）。仙后座是國際天文學聯合會88個現代星
-- [飞马座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-704d727ea5.html) — 飛馬座是位於北方天空的一個星座，名稱來自希臘神話中有翼的馬：天馬。它是2世紀的天文學家托勒密列出的48個星座之一，也是現今IAU認可的88個星座之一。
-- [北冕座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f1f8a679b.html) — 北冕座是北天小星座，属公元二世纪天文学家克劳狄乌斯·托勒密划分的48个星座，也属国际天文联会承认的88个现代星座。星座拉丁语原名“Corona Borealis”意为“北边的皇冠”
-- [双鱼座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54f54e013f.html) — 雙魚座（英語：Pisces，拉丁語：Pisces，天文符号：♓）是黄道星座之一，面积889.42平方度，占全天面积的2.156%，在全天88星座中，面积排行第十四。双鱼座每年9月2
-- [天秤座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f123470a5e.html) — 天秤座（英語：Libra，
-- [仙王座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b8c731f3a.html) — 仙王座（Cepheus）是北方天空中的一個星座，以希臘神話中埃塞俄比亞國王克甫斯來命名。仙王座是二世紀天文學家托勒密列出的48個星座之一，現代仍然是88個星座之一。
-- [船尾座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-87c9a4a065.html) — 船尾座（Puppis），于十八世纪由南船座拆分得来。南船座原是南天星座之一，后被拆分为三个单独的星座，分别是船帆座、船底座和船尾座。
-- [天龙座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eeec55bbcf.html) — 天龍座是在北天的一個星座，它的名稱源自拉丁文的 draco（龍）。對許多北半球的觀測者而言，天龍座是個永遠不會沒入地平線下的拱極星座。它是天文學家托勒密在西元二世紀就已經設置的星座
-- [天鹅座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41646a2c56.html) — 天鵝座，是銀河平面上的一個北天星座，其名稱來源於拉丁化希臘單詞的swan。天鹅座是北方夏秋最容易辨認的星座之一，它有一個突出的別名，被稱為北十字（與南十字相對）。天鹅座是2世紀天文
-- [小马座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-551bab76eb.html) — 小马座（拉丁语名称Equuleus），北天星座，面积71.64平方度，占全天面积的0.174%，在全天88个星座中，面积排行第八十七位，仅比南十字座大。小马座中亮于5.5等的恒星有
-- [三角座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-451d8f3f69.html) — 三角座是北天小星座，原名“Triangulum”源自拉丁语，意为“三角形”，指星座中最亮的三颗星组成狭长三角形。三角座为古巴比伦人和希腊人熟知，是公元二世纪天文学家克劳狄乌斯·托勒
-- [小犬座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a388d2b88f.html) — 小犬座是北天小星座，属公元二世纪克劳狄乌斯·托勒密划分的48个星座，面积在88个现代星座排71位。拉丁语原名“Canis Minor”意为“小犬”，与代表“大犬”的大犬座对应，两犬
-- [六分仪座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8ebb19157.html) — 六分仪座是17世纪由波兰天文学家約翰·赫維留创立的一个星座。位于天球赤道上，在狮子座的南方。其最亮的星为六分仪座α，亮度星等4.5等。代表测量仪器“六分仪”。本身包含好几对双星系统
-- [天兔座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-325f7ec1b2.html) — 天兔座（拉丁語：Lepus，英語發音：/ˈliːpəs/）是在天球赤道以南的一個星座。它的拉丁語名字是 Lepus，意思是兔子。它位於獵戶座（獵人）的正南方，有時被表示為被獵人和他
-- [盾牌座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fb346f6af.html) — 盾牌座，Scutum，（拉丁文"盾"）是现代88星座中的一个小星座。它被幾個大星座包圍，包括天鷹座、人馬座及巨蛇座。盾牌座包含中国星官：天弁。
-
-### 南北朝人（56 条）
-- [楊僧嗣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-355f1c69ca.html) — 楊僧嗣（？—473年），南北朝时仇池余部武都国君主。略阳清水（今甘肃清水县）氐人，武都王楊元和之從弟（一作从叔）。
-- [楊難當](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9435540f18.html) — 楊難當（?—?），南北朝时后仇池国君主。略阳清水（今甘肃清水县）氐人，在429年至442年間任仇池首領。
-- [楊文度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e10bb32aa.html) — 楊文度（？—477年），南北朝时仇池余部武都国君主。略阳清水（今甘肃清水县）氐人，武都王楊僧嗣之從弟。
-- [楊集始](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03d4940ffa.html) — 楊集始（5世纪？—503年），南北朝时仇池余部武兴国君主。略阳清水（今甘肃清水县）氐人，是武都王楊文弘之子。
-- [弥俄突](https://feng20100326.github.io/obscure-knowledge/entries/wiki-141c35ce39.html) — 弥俄突（？—516年），是西部高车的君主，候倍（储君）穷奇的儿子。中亚的嚈哒，在500年左右，进攻高车，穷奇被嚈哒杀死，儿子弥俄突、伊匐、越居被俘，高车衰落。
-- [伊匐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09211462ec.html) — 伊匐（?—?），是西部高车的君主，候倍（储君）穷奇的儿子。中亚的嚈哒，在500年左右，进攻高车，穷奇被嚈哒杀死，儿子弥俄突、伊匐、越居被俘，高车衰落。
-- [张僧繇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19ff3b04f3.html) — 张僧繇（479年—？），吴中（今江苏苏州）人，南梁著名宮廷畫師。梁武帝天监（502年-519年）中为武陵王国侍郎、在宫廷秘阁掌管画事，历任右军将军、吴兴太守。子善果、儒童，师于父，
-- [杯渡禪師](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b46fd8d0a.html) — 杯渡禪師為南北朝劉宋時代的佛教僧人。
-- [道生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3cd44854d.html) — 道生（355年—434年），也称为竺道生，俗姓魏，钜鹿人，东晋、南朝佛教出家眾。為鳩摩羅什門下，時稱羅什門下四傑之一。提出佛性常有與頓悟學說，其教義成為後世涅槃宗的依據。
-- [司馬消難](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb37d4a0fa.html) — 司馬消難（？—？），字道融，河内郡温县（今河南省焦作市温县）人、北齐、北周、南陈官员。
-- [司馬子如](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14052f3bc3.html) — 司馬子如（494年—553年1月24日），名遵业，字子如，以字行，河內郡温县（今河南温县）人，自称是西晋司空、南阳王司马模的八世孫，司马模的世子司马保在战乱中逃奔凉州，北魏平定姑臧
-- [楊文德 (仇池)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2677cd926.html) — 楊文德，南北朝时武都国君主。略阳清水（今甘肃清水县）氐人，在443年至450年間任仇池首領。
-- [楊紹先](https://feng20100326.github.io/obscure-knowledge/entries/wiki-527cc37d70.html) — 楊紹先（5世纪？—535年或以後），南北朝时仇池余部武兴国君主。略阳清水（今甘肃清水县）氐人，是仇池首領楊集始的兒子。
-- [楊廣香](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61b69dc8c4.html) — 楊廣香（5世纪？—480年），略阳清水（今甘肃清水县）氐人，南北朝时期仇池余部阴平政权的建立者。
-- [尉世辯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c319f2e7f.html) — 尉世辯（550年—597年2月16日），名昋，字世辩，以字行，太安郡狄那县（今山西省晋中市寿阳县）人，北齐、北周、隋朝官员。
-- [吕僧珍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7611597b51.html) — 呂僧珍（454—511年），字元瑜，東平范人。世居廣陵。
-- [劉湛 (六朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8ec7f58f4.html) — 劉湛（392年—440年11月13日），字弘仁，小字班虎，南陽涅陽（今河南鄧縣）人。南朝刘宋開國官員，官至丹陽尹，早年歷輔宗王外鎮，後期入朝，並依結執政的彭城王劉義康，見宋文帝多病
-- [劉景素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-601ff46033.html) — 劉景素（452年—476年8月13日），字不詳，彭城綏裡（今江蘇徐州）人，南朝宋政治人物。建平宣簡王劉宏和周氏之子。年少起就喜愛文義，有父風。
-- [斛斯椿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fb60a8887.html) — 斛斯椿（495年—537年），字法壽，廣牧富昌（今内蒙古准格尔旗沙圪堵古城）人。高車族，北魏末年軍人，後在西魏官至太傅，爵封常山郡公，諡號文宣。
-- [周續之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a4501f12a.html) — 周續之（377年—423年），字道祖，南朝宋雁門廣武（今山西代縣西南）人。
-- [劉沒鐸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4fc657b0f2.html) — 劉沒鐸（?—?），北魏末年稽胡（山胡）领袖刘蠡升的孙子。
-- [宇文导](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f5c22ac82.html) — 宇文導（511年—555年），字菩薩，代郡武川（今内蒙古武川西南）鮮卑人，北周宗室。西魏十二大将軍之一，宇文泰的侄子，宇文顥与阎姬之长子。
-- [跋利延](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5afbbfe9ca.html) — 跋利延（?—508年?），西部高车国王，开国君主阿伏至罗的族人。
-- [穷奇 (高车)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21709d45dd.html) — 穷奇（?—?），名字的意义就是穷奇或狮鹫，是高车副伏罗部首领阿伏至罗的从弟。
-- [楊整](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c04c45052.html) — 楊整（540年代—576年），中国隋朝皇族，蔡王，隋文帝楊堅同母弟。
-- [沈客卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2de5b8d699.html) — 沈客卿（6世纪—589年2月12日），吴兴郡武康县（今浙江省湖州市德清县）人。博涉群书，由施文庆引荐于陈后主，任尚书仪曹郎。至德初，为中书舍人，兼步兵校尉，掌管财政税收。陈后主大修
-- [刘昼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a0469748e.html) — 刘昼（514年？—565年？），又称刘子，字孔昭，籍贯为渤海阜城（今河北省交河，一说为今阜城县东韩村）是南北朝时期北齐文学家。
-- [袁顗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae59764b3b.html) — 袁顗（420年—466年），字景章，陳郡陽夏人。袁顗出身高門甲族陳郡袁氏，其叔就是因反對劉劭弒逆而被殺的袁淑。袁顗歷仕內外，義嘉之難時支持尋陽劉子勛政權，並以都督征討諸軍事領導大軍
-- [車伊洛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd83973ad0.html) — 車伊洛（？—454年），南北朝初期車師前部王，居交河城（今吐鲁番），又作車夷落。
 
 ---
 
