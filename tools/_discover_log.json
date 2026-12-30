@@ -545,6 +545,38 @@
    "结果": "✅ 评论已发（含镜像地址、mcp.json 的 docker 配置、说明 .mcp.json 仍保留 node 形态），并请对方指定以哪个文件为准",
    "阻塞点": "无",
    "下一步": "等维护者回应"
+  },
+  {
+   "时间": "2026-12-30 14:05",
+   "目标站点": "thedaviddias/llms-txt-hub",
+   "动作": "PR #3996 状态复查",
+   "结果": "✅ **已合并**（merged_at 2026-12-29T14:21）。维护者原话：\"I rechecked the 字位 example and the compact index... The short file parses correctly, and the second guide points to the full text volumes. The Chinese source material fits International. I'm merging this for the next directory update.\" → 裸标签清理、压缩主索引、64 册分册指引、international 分类，四项全部被确认",
+   "阻塞点": "无",
+   "下一步": "等他们下次目录更新上线"
+  },
+  {
+   "时间": "2026-12-30 14:15",
+   "目标站点": "mcpHQ/awesome-mcp-servers",
+   "动作": "查 issue #2344 的机器人回应",
+   "结果": "机器人 blinkmcp 已受理（\"thanks for contributing Obscure Knowledge\"）并要求给仓库加 star→ 已 star。它在我们 fork 上备好了分支 add/obscure-knowledge-mcp-server，但**尚未开 PR**；上游 data/servers.json（2026 条）里暂时还没有我们",
+   "阻塞点": "等机器人开 PR",
+   "下一步": "盯 PR；合入后把 mcphq.org 条目页加进 README 回链"
+  },
+  {
+   "时间": "2026-12-30 14:20",
+   "目标站点": "自己 README（回链）",
+   "动作": "为三条已合并的目录补回链",
+   "结果": "README 的「目录收录」块新增 TensorBlock MCP Index（指向条目所在文件 docs/knowledge-management--memory.md）与 best-of-mcp-servers（指向 projects.yaml）；llms.txt hub 条目页已实测 200 且含我们。⚠️ 目录站的 backlink 检查会**点开链接**，所以必须用能打开的地址，SPA 站（tensorblock.co/mcp）纯 HTTP 只有壳、验不到条目，所以用「条目所在文件」这种稳定可验的地址",
+   "阻塞点": "无",
+   "下一步": "无"
+  },
+  {
+   "时间": "2026-12-30 14:25",
+   "目标站点": "Glama（再确认）",
+   "动作": "又试了 9 种 slug/URL 变体（owner/repo、io.github 形式、%2F 编码、加 -mcp 后缀、带尾斜杠）+ 3 个站内搜索接口",
+   "结果": "除作者聚合页（author:feng20100326/... 能开但列表里没有我们）外全部 404；搜索接口全 404。确认仍未收录",
+   "阻塞点": "Glama 独立爬虫，判据七轮已推翻七次",
+   "下一步": "**不再猜判据**，等其自行收录；punkpeye（99572 stars）因此暂不能合并"
   }
  ],
  "工具脚本": {
@@ -560,7 +592,7 @@
   "tools/submit_yuzehao_git.py": "在 YuzeHao 列表插入条目并推分支（已跑通）",
   "tools/scan_lists3.py": "用 GitHub 搜索 API 自动发现 MCP 列表候选，逐个验证 pulls 端点可用性、是否要求 Glama 背书、是否已提过 PR，输出可攻清单"
  },
- "待办": "① 目录 PR / issue 状态：TensorBlock #12422 ✅已合并；best-of-mcp-servers #1407 ✅已合并；llms-txt-hub #3996（在途）；punkpeye #24064（99572 stars，需等 Glama 收录才能过 backlink 检查）；YuzeHao2023 #1506；cursor/community-plugins issue #651（已补 docker 评论）；mcpHQ issue #2344（等机器人转 PR） ② Glama：判据排查七轮已收官，不再猜；等其自行收录 ③ 下一批目标：wundercorp/awesome-mcp（JSON 目录模型，可脚本化校验）；lobstercare/mcp-hub（需维护中法双份 README）；以及给 grok-build.directory 的 .mcp.json 换成 docker 形态（等 #651 里的维护者确认） ④ 下一版 MCP 包随内容库增长滚动更新",
+ "待办": "① 目录 PR / issue 状态：TensorBlock #12422 ✅已合并；best-of-mcp-servers #1407 ✅已合并；llms-txt-hub #3996 ✅已合并（12-29 合入，等目录更新上线）；mcpHQ issue #2344（机器人已受理并备好分支，等它开 PR）；cursor/community-plugins issue #651（已补 docker 评论，待维护者回应）；punkpeye #24064（99572 stars，**需等 Glama 收录才能过 backlink 检查**）；YuzeHao2023 #1506 ② Glama：9 种 URL 变体 + 3 个搜索接口全试过仍未收录；**不再猜判据**，等其自行收录 ③ README 回链已补齐三条已合并目录；Glama 那条先留着（punkpeye 的检查需要它） ④ 下一版 MCP 包随内容库增长滚动更新",
  "已突破": [
   "punkpeye/awesome-mcp-servers PR #24064（99572 stars，含 Glama 判据说明评论）",
   "TensorBlock/awesome-mcp-servers PR #12422 ✅已合并（1514 stars，不需 backlink；条目已进 main 的 docs/knowledge-management--memory.md）",
@@ -582,7 +614,8 @@
   ".cursor-plugin/plugin.json 由 build.py 生成（grok-build.directory 扫描器的清单文件）",
   "llms.txt / knowledge.json 的裸 HTML 标签清零（抓取端 + 渲染端双向清洗，数学表达式不受影响）",
   "容器镜像发布到 ghcr.io 并公开可拉取（docker 成为可用包运行器安装命令）",
-  "mcpHQ/awesome-mcp-servers issue #2344 已提交（走其 add-server issue 表单）"
+  "mcpHQ/awesome-mcp-servers issue #2344 已提交（走其 add-server issue 表单）",
+  "thedaviddias/llms-txt-hub PR #3996 ✅已合并（第三笔目录落地；维护者确认裸标签已清、压缩索引可解析、分册指引正确、international 分类正确）"
  ],
  "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）；mail.tm 注册（域名池已空 totalItems=0）；varunon9 / mattshumer/awesome-llm / Tsumugi / wong2（仓库 404 或 PR 端点 404）；cursor/mcp-servers 仓库已废弃（README 指向 cursor.directory），不再向其提 PR；往 best-of-mcp-servers 提 PR 必须先 star 仓库（其 CONTRIBUTING 明确要求 AI agent 先 star），且 projects.yaml 必须通过其 .prettierrc.yaml（printWidth 80 + proseWrap always）与 yamllint 80 列限制"
 }
