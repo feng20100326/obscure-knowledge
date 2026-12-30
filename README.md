@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **17301** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **18001** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -64,7 +64,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 1028 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 62 个分类。
+完整分类索引（全部 1083 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 62 个分类。
 
 ### 中药（176 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -742,6 +742,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [鄰里社區](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d740e0b5fe.html) — 鄰里社區（英語：Neighbourhood），也非正式地稱為街區、街坊，是指都市、市鎮等城鎮地帶內的一種社區。近鄰社區中的居民互相之間為鄰居、鄰里、厝邊、鄰舍、鄰人、近鄰、隔壁等，
 - [同心圓模式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2ba076a64.html) — 同心圓模式（英語：Concentric zone model），又稱為伯吉斯模式（Burgess model），是第一個用於解釋社會階層於城市內的分布的模型。此模式於1924年由社
 
+### 西汉政治人物（116 条）
+- [鄧通](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dccaccba5d.html) — 鄧通，蜀郡人，西漢政治人物，漢文帝寵臣。原為船夫，後來成為漢文帝的佞幸，官至上大夫。並被賞賜銅山而成為富豪，卻因故得罪太子劉啟。太子登基後，被剝奪所有房屋財產，最終因飢餓而死。
+- [桓寬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d001c5e63.html) — 桓寬（？—？），字次公，河南上蔡人。曾任廬江太守丞。编纂了《盐铁论》。
+- [義縱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-660848b103.html) — 義縱（？—前117年），河東郡（今山西省）人，西漢酷吏。
+- [卫绾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d682a58ec5.html) — 卫绾（？—前133年），西汉政治人物，代国大陵（今山西省文水县）人，汉文帝、汉景帝时期历任中郎将、太子太傅、御史大夫、丞相等职。
+- [翟方進](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3d837f514.html) — 翟方進（？—前7年3月14日），字子威，汝南上蔡人，西汉官员。
+- [甄豐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13ec1b3c83.html) — 甄豐（？—10年），王莽大將，官至大司空，爵受廣陽侯、廣新公，與甄邯同為新貴。其子甄尋偽造符命，得王莽批准，以甄豐為右伯，當出西域。後王莽下令抓捕甄豐父子，甄豐自殺。
+- [毛苌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2ebf64c96.html) — 毛萇（？—？），西漢趙（今河北邯鄲鸡泽县）人。長於《詩經》，師承自其叔毛亨，時人稱為「小毛公」，善演講，曾當過河間獻王劉德的《毛氏詩》博士，官至北海太守。其与毛亨共同采集注释的《诗
+- [莊青翟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d399e6a88.html) — 莊青翟（前164年—前115年），西漢大臣。
+- [朱建](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51ca37c57a.html) — 朱建（？—前177年），楚国人，西汉大臣。开始是淮南王英布的國相，英布欲反，他极力谏诤，因此刘邦封他为關內侯，稱平原君，迁居长安。为人刚直，与陆贾为好友。向汉文帝力保审食其免于一死
+- [周苛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66facf7ae7.html) — 周苛（？—前204年），泗水郡沛縣人，汉王劉邦大臣，戰敗，不降项羽而被殺。
+- [周昌 (漢朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e57fbad3d2.html) — 周昌（？—前192年），泗水郡沛縣人，汉朝大臣，周苛从弟。為人正直，楚漢戰爭時有軍功，刘邦登基，封周昌为汾阴侯，官御史大夫。為人強悍有力，敢於直言，蕭何、曹參等高官都非常尊敬周昌。
+- [鄧公](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20b28c5e5a.html) — 邓公（?—?），《汉书》作“邓先”，汉朝城固人，多奇计。
+- [王訢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f7ea2e565.html) — 王訢（？—前76年），西漢濟南郡人，原為郡縣小吏，後受暴勝之舉薦及漢武帝賞識，擢升為右扶風，漢昭帝年間官至丞相。
+- [王尊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa18ed9e15.html) — 王尊（?—?），字子贛，西漢涿郡高阳县（今河北省高阳县）人。王尊很小就成了孤兒，由伯叔父撫養，牧羊於水澤邊，十三歲時，在監獄中擔任小吏，粗通經史，其後由於上書進言而被舉薦為虢縣縣令
+- [羊胜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-abb320dda6.html) — 羊胜（？—前148年），齐国（今山东北部）人，西汉文士。吴楚七国之乱后，梁孝王刘武招集天下文士，他和公孙诡、邹阳都在梁国游历。刘武怨恨袁盎等人阻止汉景帝立他自己为储君，所以刘武与公
+- [呂臣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55dc4d0c9c.html) — 呂臣，秦末漢初軍事人物，父親為呂青。
+- [嘗羌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-783725f18e.html) — 尝羌（?—?），西汉汉武帝时期云南滇国的国王，是先秦時期楚國將領莊蹻的后代。
+- [延 (莎车)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef576bf7a2.html) — 延（？—19年），西汉时莎车国王。
+- [安归](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e78789eaef.html) — 安归（？—前77年），又作尝归。西汉时西域楼兰国君。
+- [召平 (東陵侯)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35424f3d7b.html) — 召平 （?—?），又作邵平。秦末漢初之際人，秦末時封東陵侯。
+- [张胜 (燕国)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81dd141f50.html) — 张胜，燕国人，西汉初年政治人物。
+- [吴周 (西汉)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7aa1a06032.html) — 沅陵侯吴周（？—公元前141年），中国西汉沅陵侯国的最后一代沅陵侯。他于汉景帝中元五年（公元前145年）即位，在位4年。
+- [張騫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9f9f2326b.html) — 張騫（前175年2月25日—前114年4月25日），字子文，漢中郡成固（今陝西省城固縣）人，西漢旅行家、外交家、探險家，丝绸之路的开拓者。奉汉武帝之命，从长安出發出使西域，两次被匈
+- [彭越](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a204308f3.html) — 彭越（前2世纪？—前196年），字仲，昌邑（今山东省菏泽市巨野县）人，秦末汉初的军事政治人物，与韩信、英布并称汉初三大名将，西漢開國功臣，封梁王。後在消滅異姓王時，漢高祖命其討伐陽
+- [张苍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ed6a02d5e.html) — 张苍（前252年或更早—前152年），阳武（今河南原阳縣城东南）人，秦末漢初之際的科学家、儒家、阴阳家，曾師從荀子。西汉學者、开国功臣，官至丞相，封北平侯，諡號文。
+- [吳臣 (西漢)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91b9ea21c3.html) — 吳臣（前3世纪？—前193年），中國西漢吳氏長沙國第二代王，長沙文王吳芮長子。漢高祖六年（前201年）襲位，居臨湘，在位八年，諡成王，葬臨湘。
+- [顏異](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9142ab54cc.html) — 顏異（？—前117年），早年為濟南亭長，漢武帝時期任大司農，號稱廉潔正直，最終被張湯以腹誹論罪，處死。
+- [共敖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83a65f03eb.html) — 共敖（？—前204年），中國秦末漢初人，第一代臨江國王。
+- [共尉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d26515abc4.html) — 共尉（？—前202年），或作共驩，秦末漢初人，父為項羽所封的臨江王共敖，父死後繼位为臨江王。
+- [兒寬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-da5566809e.html) — 兒寬（？—前103年）（兒讀若「倪」，战国时郳国被楚国所灭，其子孙以国名为姓，去邑而为兒姓，后改姓倪），千乘（今山東滨州、东营一带）人，西漢政治家。
+- [劉屈氂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20a8c806cd.html) — 劉屈氂（lí）（？—前90年），為西漢宗室出身的丞相，他是漢景帝之孫、漢武帝的侄子，以及中山靖王劉勝之子。
+- [劉棻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a302813fb.html) — 劉棻（？—？），西漢經學家劉歆之子。
+- [杜周](https://feng20100326.github.io/obscure-knowledge/entries/wiki-da83398c58.html) — 杜周（？—西元前94年），字長孺，西汉政治人物，武帝手下酷吏，京兆杜氏先祖之一。
+- [韋賢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8f33e59f8.html) — 韋賢（前143年—前62年），字長孺，西漢魯國鄒縣（今山東省鄒城市）人，其精通《禮》、《尚書》、《詩經》，世稱「鄒魯大儒」。
+- [莽何羅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5bc389aaac.html) — 莽何罗（？—前88年），本名马何罗。
+- [张偃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a74f9b419f.html) — 张偃（?—?），汉朝诸侯王，西汉第一代鲁王。祖父张耳，母亲是汉高祖刘邦和吕后的女儿鲁元公主，其父张敖曾经封为赵王，后来废为宣平侯，姊姊为汉惠帝的张皇后。前187年，被外祖母吕后封为
+- [張歐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-082e353757.html) — 張歐（?—?），又名張叔，西汉大臣，漢高祖功臣安丘侯張說之子。漢文帝時，以治刑名侍奉太子劉啟。漢景帝時，深受尊重，為九卿太常。漢武帝元光四年，替代韓安國為御史大夫，治獄謹慎。五年后
+- [朱家](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1c8f0ef6b.html) — 朱家（？—？），魯国人，秦朝末年、前漢初期游侠人物。
+- [灌夫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5cbef4d9ac.html) — 灌夫（？—前131年），字仲孺，颍川郡颍阴（今河南省许昌市）人，西汉政治人物。曾任淮陽太守、燕國宰相，因得罪武安侯田蚡，被斬首。
+- [王溫舒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-913d956a47.html) — 王温舒（？—前104年），阳陵（陕西省咸阳市东）人，汉朝大臣。汉武帝时，历任河内郡太守、中尉、廷尉、少府。为人谄媚，以权势大小行法，好杀戮。在河内郡，诛杀豪强，连坐数千家。后来参加
+- [魏尚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51b3fa2ba6.html) — 魏尚（？—前157年），槐里（今兴平县）人，西汉政治人物。
+- [张禹 (西汉)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b62df6b278.html) — 張禹（？—前5年），字子文，原河內郡軹縣（今河南省濟源市）人，西漢時期丞相，到他父親時把家搬遷到蓮勺縣（今陕西省渭南市），張禹年輕時拜施讎為師學習《易經》，後來又跟隨王吉、庸生學《
+- [許延壽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84ef974a72.html) — 许延寿（?—前53年），字翁孫，昌邑（今山东省菏泽市巨野县东南）人，西汉政治人物。
+- [路温舒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf8b725800.html) — 路溫舒（?—?），西汉人物，巨鹿郡东里（今河北省平乡县西南）人。
+- [赵过](https://feng20100326.github.io/obscure-knowledge/entries/wiki-522e330c4a.html) — 趙過（？—？），西漢搜粟都尉，代田法的主要推廣者。
+- [贾捐之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cd2b6f1eb.html) — 賈捐之（？—前43年），字君房，洛陽（今屬河南省）人，西汉政治人物。賈誼曾孫。漢元帝年間，賈捐之上疏議論政事得失，受召至金馬門待詔，多次受漢元帝接見，其諫言大多被采納。初元三年，賈
+- [漏卧侯俞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20eeb79db2.html) — 俞（?—?），汉朝西南夷漏卧侯。
+- [韋孟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5b3985ff2e.html) — 韋孟（？—？），彭城人，西漢政治人物，楚王師傅，韋賢的四世祖。
+- [乌贵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0347f5b955.html) — 乌贵（?—?），西汉时车师王。
+- [伍被](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5bf7e94d22.html) — 伍被（？—前122年），西汉楚国人。
+
 ### 语言学（115 条）
 - [句讀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81c219b4cb.html) — 句讀（dòu），也作句逗，是古代中文書寫時用以標記休止和停顿处的記號。
 - [新洪堡特學說](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1754a68fe4.html) — 新洪堡特学说或新洪堡特主义是关于语言学的一种学说，持这种观点的人称为新洪堡特学派。
@@ -845,6 +897,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [咖哩魷魚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3ae81eb9a.html) — 咖喱魷魚又稱咖哩土魷，是香港一種街頭小食，主要材料是咖喱和魷魚。較正宗的咖喱魷魚是以土魷（晒乾了的魷魚）配以咖喱汁快炒而成，在酒樓的則多為用蒸籠蒸煮。
 - [周村烧饼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a26c8433d.html) — 周村烧饼是中国山东淄博的一种传统小吃，为一位叫郭云龙的先生在一种马蹄形厚烧饼基础上创制而成。其形圆色黄，薄如纸片，正面布满芝麻，背面充满酥孔，因特别酥脆，久放不皮不艮而驰名。
 - [卷饼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f29a92b011.html) — 捲餅（英語：Wrap）是一種用面饼捲在餡料上製成的食物。常見的捲餅使用的薄餅種類有麵粉薄餅、亞美尼亞薄餅和皮塔饼，而其餡料可能包括魚類、肉類、生菜、番茄、蕈類、培根、洋蔥以及醬料。
+
+### 元朝人物小作品（111 条）
+- [李思齊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb46238ba0.html) — 李思齊（1323年—1374年），字世賢，羅山人，元末明初將領。
+- [吳直方](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de62d19251.html) — 吳直方（1275年—1356年），初名佐孙，字行可，浦江（今属浙江）人。
+- [汪澤民](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3d1928f87.html) — 汪泽民（1287年—1356年），字叔志，元朝徽州路婺源州人，宋朝端明殿学士汪藻七世孙。
+- [王祯 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03b754f1e1.html) — 王祯（1271年—1333年），字伯善，山东东平人，元代农学家和活字印刷术的改进者。
+- [徐琰 (作家)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a87685611.html) — 徐琰（？—1301年），字子方，号容斋，又号养斋、汶叟，男，东平府（今属山东省东平）人，元朝政治人物、元曲作家。时与阎复、李谦、孟祺，号称“东平四杰”，就学于东平府学。著有双调《沉
+- [孟祺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c199c8aeae.html) — 孟祺，字德卿，宿州（今安徽省宿州市符離镇）人。元初名臣，后随父徙居东平。时与阎复、李谦及徐琰称“东平四杰”就学于东平府学。得廉希宪、宋子贞赏识随荐孟祺翰林修国史，后为翰林承直郎。曾
+- [庾吉甫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-904d9cf43b.html) — 庾吉甫，名天福，元朝大都（今北京）人。約與關漢卿同時，元雜劇作家。曾任省部員外郎，除中山府判。作過十五本雜劇，大都取材自歷史故事。《錄鬼簿》很推賞他的作品，將他的名字列在關漢卿、白
+- [黄广德](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9f2271f83.html) — 黃廣德（？—1277年），元朝初期福建民变领袖，汀州长汀县（今福建省龙岩市长汀县）人。元朝占领临安不久，又进攻在福州称帝的宋端宗。元世祖至元十四年（1277年）四月，黄广德在长汀起
+- [圆明和尚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82c714159f.html) — 圆明和尚（？—1321年），姓白，名唐兀台，元朝中期陕西民变首领。圆明和尚在终南山景谷小高山出家。圆明和尚于1321年六月，在周至县纠集苏子荣等五十余人，即位称皇帝，约定于七月初五
+- [敦必乃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a3e169ba4.html) — 敦必乃（?—?），一作屯必乃薛禅。
+- [伯颜子中](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf0bd695b4.html) — 伯颜子中（1327年？—1379年），字子中，南昌进贤人。西域人后裔，元朝末年、明朝初年文学家、政治家。
+- [劉成 (將領)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5183ae31a2.html) — 劉成（？—1361年），宿州靈璧縣人，元末明初軍事將領。
+- [伯顏忽都 (慶華公主)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1eb48f31b1.html) — 伯顏忽都（蒙古語：Баянхутаг，？—1344年），即元朝慶華公主，是高丽忠肃王王焘的王妃。金童公主去世后，元文宗将慶華公主嫁给了王焘。至顺三年（1332年），与王焘完婚于元大
+- [伯答沙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-356fdd69d8.html) — 伯答沙（？—1332年），札剌亦儿部人，元朝政治人物。
+- [释定演](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14c87f5744.html) — 释定演（？—？），俗姓王，今河北三河人，元朝佛教僧人。
+- [墨卡顿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1640243b39.html) — 墨卡顿（?—?），元朝公主，元太宗的孙女，父亲阔端，曾祖父元太祖成吉思汗。
+- [不鲁罕公主](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6b9c25fb7.html) — 不鲁罕（?—?），元朝公主，父亲不详，祖父元太宗窝阔台，曾祖父成吉思汗。
+- [伯雅倫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc867e9dc5.html) — 伯雅倫（?—?），又作伯牙鲁罕、巴牙伦，元朝公主，元宪宗蒙哥之女，忽都台皇后所生。
+- [奴兀倫公主](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9fd8c4fc9.html) — 奴兀倫（?—?），元朝公主，秦王忙哥剌之女，元世祖忽必烈之孙。
+- [必赤合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09a67f59e1.html) — 必赤合（?—?），元朝公主，元宪宗蒙哥之女，斡兀立·秃忒迷皇后所生之女。
+- [塔失海牙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b37ba6a29d.html) — 塔失海牙（畏吾儿音：Tašqaya，?—?），又译塔失海涯、答失海牙。元朝大臣，任中书平章政事。
+- [马札罕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-923165b8db.html) — 马札罕（?—?），元朝驸马。汪古部人，阿剌兀思剔吉忽里的玄孙，孛要合的曾孙，君不花之孙，囊家台之子。
+- [爱不花 (平章政事)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17c216ec50.html) — 爱不花（?—?），元朝大臣，元顺帝时中书平章政事。
+- [察剌孩领忽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-da935a30fc.html) — 察剌孩领忽（?—?），一作察剌哈宁昆、察剌合领昆，蒙古海都汗的次子，古代蒙古部贵族首领。
+- [萧㪺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc134cf7f8.html) — 萧㪺（?—?），字惟斗，元朝儒学家，祖先是北海人。父亲在秦中做官，于是为奉元路人。
+- [禹淑靜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58bae8f3ac.html) — 禹淑静（？—1356年），禹氏，名淑静，字素清，元朝绍兴（今浙江省绍兴市）人，吴守正的妻子。
+- [黄绍 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e08c337866.html) — 黄绍，字仲先，元朝临川（今江西省抚州市）人。
+- [商琥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d74683acf4.html) — 商琥（？—1293年），字台符，元朝曹州济阴（今山东省菏泽市）人，商挺长子。
+- [李衎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cbae5ce67d.html) — 李衎（1244年—1320年），字仲宾，号息斋道人，宋末元初画家，蓟丘（今属北京市）人。
+- [钱选](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f114c3a636.html) — 钱选（1239年—1301年），字舜举，号玉潭，别号巽峰、霅谿翁等，中国元代画家，吴兴（今浙江湖州）人，工青绿山水。
+- [张养浩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab32c50a60.html) — 张养浩（1270年—1329年），字希孟，号齐东野人，别号顺庵，晚号云庄老人，山东济南人。元代漢人，散曲作家，與張可久合稱為“二張”。
+- [李谦 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-290e324c1a.html) — 李谦 （1232年—1310年），字受益，郓州（今山东省东阿县）人，元代名宦。时与阎复、徐琰、孟祺，称“东平四杰”就学于东平府学。后为东平府学教授。史称其“文章醇厚有古风，不尚浮巧
+- [劉貫道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-528465f4c6.html) — 劉貫道（？—？），字仲賢，中山（今河北定縣）人，元朝画家。其所畫道釋人物，宗法於晉唐，山水宗李成、郭熙，花竹鳥獸亦能集諸家之長。其畫筆法凝練，堅實有力，造型準確，生動傳神，成為當時
+- [刘元 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7c36217b9.html) — 刘元（1240年—1324年），为避元朝朝代名“元”讳改名刘銮，又被时人称为刘正奉，字秉元，绰号绝艺元，今天津市宝坻区刘兰庄人，雕塑家。官至昭文馆大学士、正奉大夫、秘书监卿。
+- [杜可用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d6d910c46.html) — 杜可用（13世纪？—1280年），又名杜万一，元朝初期江西民变首领，以白莲教起家，都昌（今江西省都昌）人。元朝灭亡南宋不久，元世祖至元十七年（1280年）四月，举旗反元，义军达万余
+- [李思衍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b21d02b4db.html) — 李思衍（？—？），字昌翁，一字克昌，号两山。余干（今属江西）人。
+- [吴思齐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15622ef75f.html) — 吴思齐（？—？），字子善，号全归子，浙江永康前吴村人。
+- [劉耕孫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c0b117329.html) — 刘耕孙，字存吾，茶陵州人。元朝政治人物、進士出身。有弟劉燾孫、劉三吾。
+- [叶里迷失](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4501132895.html) — 叶里迷失（?—?），元朝公主，元定宗貴由之女。
+- [忙哥台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e816f494e.html) — 忙哥台（?—?），元朝公主，元世祖忽必烈女儿，祖父拖雷，曾祖父元太祖成吉思汗。
+- [南阿不剌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a73c234205.html) — 南阿不剌（?—?），又作喃哥不剌，元朝公主，元世祖太子真金的女儿。
+- [普纳公主](https://feng20100326.github.io/obscure-knowledge/entries/wiki-087d451e65.html) — 普纳（?—?），元朝公主，元成宗铁穆耳的女儿。
+- [吾魯真](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd5581abee.html) — 吾魯真（?—?），元朝公主，元世祖忽必烈的女儿。
+- [月魯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4233f76749.html) — 月魯（?—?），元朝公主，元明宗之女。
+- [完澤溥化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d014557e6f.html) — 沙德潤（？—？），原名完澤溥化（蒙古語：Өлзийбух），色目人（哈刺魯人），元朝政治人物。沙世堅後人， 松江鎮守達魯花赤抄兒赤（漢名「沙全」）之孫，泰定元年（1324年）在松江
+- [张三八](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e25c335731.html) — 张三八（?—?），元朝处州龙泉县（今属浙江）人。
+- [潮海](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf20c914fb.html) — 潮海（？—1352年），元朝官员，札剌台氏。
+- [劉夔 (元朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-677e583eb3.html) — 劉夔（13世纪—1322年），元朝大臣，官至司徒。
+- [于璋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f631a2a5e8.html) — 于璋（?—?），元朝大臣，元武宗时中书参知政事。
+- [耿焕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a48105e5c3.html) — 耿焕（?—?），字文叔，元朝大臣，束鹿县人。元顺帝时中书左丞。
 
 ### 數學小作品（110 条）
 - [伯努利分布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76ad7a2193.html) — 伯努利分布（英語：Bernoulli distribution），又名两点分布或者0-1分布，是一個離散型概率分布，為紀念瑞士科學家雅各布·伯努利而命名。若伯努利試驗成功，則伯努利
@@ -1729,6 +1833,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [等周定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9c14e24a5.html) — 等周定理，又稱等周不等式（英語：Isoperimetric inequality），是一个几何中的不等式定理，说明了欧几里得平面上的封闭图形的周长以及其面积之间的关系。其中的“等周
 - [纳什嵌入定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2123801104.html) — 納許嵌入定理(Nash embedding theorems)：，以约翰·福布斯·纳什命名，指出每个黎曼流形可以等距嵌入到欧几里得空间 Rn。
 - [阿基米德公理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa0923556b.html) — 在抽象代数和分析学中，以古希腊数学家阿基米德命名的公理，是一些赋范的群、域和代数结构具有的一个性质，可表述如下：
+
+### 解剖学小作品（86 条）
+- [大陰唇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dee357b0ed.html) — 大阴唇（Labia Majora）是女性生殖器的一部分。
+- [玻璃体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dc4383a25.html) — 玻璃体（英語：vitreous body，the vitreous）又称玻璃狀液（vitreous humor），是眼球內充于晶状体和视网膜之间的无色透明胶状物质，含99%的水分，
+- [副交感神经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb05b56e81.html) — 副交感神經系統（英語：Parasympathetic nervous system）是自律神經系統的兩個部分其中之一，另一個部分是交感神經系統。（腸神經系統（ENS）現在通常被稱為
+- [空腸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce019b4bd5.html) — 在消化系統的解剖學方面，空腸（Jejunum）是哺乳动物小肠的中段部分，上接十二指腸远端，下接迴腸近端，是消化吸收的主要场所。由于空肠蠕动快，常呈排空状态，故而得名。
+- [副乳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52ade64d43.html) — 副乳（accessory breast）或副乳腺（accessory mammary gland）、多乳房（polymastia）、多余乳房（supernumerary breas
+- [唇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e830f1715c.html) — 唇，又稱喙唇或嘴脣，是在人類及許多動物的臉上一個明顯易見的器官，由上下兩脣構成。兩唇皆為凸出而柔軟、並能由內部肌肉牽引而自由移動。脣是一個觸覺器官，主要功能為幫助進食以及準確閉合發
+- [生殖腺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b788362c9e.html) — 生殖腺，又称性腺，是人和动物产生生殖细胞和分泌性激素的器官。低等动物又称“生殖巢”，即精巢和卵巢的总称；高等动物雄性的生殖腺是睾丸，雌性的生殖腺是卵巢。
+- [尺骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-416e7cd17a.html) — 尺骨（ulna）是位在人體上肢中，手心朝前時前臂內側的骨頭，即在尾指側的骨，在橈骨之旁。在靠近上臂處有一半月形的關節面，稱為滑車切跡，與肱骨滑車共同形成關節。切跡上方有兩個突起，分
+- [犁骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32b71981f1.html) — 犁骨，又稱鋤骨（/ˈvoʊmər/； 拉丁語：vomer，直译：「ploughshare犁鏵」）是頭骨中不成對的面顱骨。在人體中，形成於鼻中隔下部，而上部則由篩骨垂直板形成。 位於
+- [卵圓窗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd2211eb46.html) — 卵圓窗（oval window）/（vestibular window）是由中耳到內耳的一個腎狀形小窗，位于鼓室后部，是中耳和内耳之间的两个开口之一（另一个为圆窗）。
+- [尾骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa20db1777.html) — 尾骨又稱尾椎（coccyx通稱tailbone，pl.：coccyges 或 coccyxes），是所有猿類脊柱（vertebral column）的最後一段三角形小骨塊， 也是某
+- [胸帶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a0d73b229.html) — 胸带（pectoral girdle）又称肩带（shoulder girdle），是脊椎动物前肢与躯干相连的骨骼的称呼。
+- [中腦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a55118df3d.html) — 中腦（英語：Midbrain）在腦幹的最前方，和視覺、聽覺、運動控制、睡眠、甦醒、警覺、及溫度調控有關。
+- [橢球關節](https://feng20100326.github.io/obscure-knowledge/entries/wiki-061a351eb8.html) — 橢球關節（英語：Ellipsoidal joint），又稱髁狀關節（英語：Condyloid joint），是一種主要沿兩個軸向運動的卵形關節，第三軸向運動為被動或輔助。橢球關節具
+- [内分泌腺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-60b2c57910.html) — 内分泌腺是人体的腺体之中的一种。这些腺体没有导管因此又稱無管腺，旧称𣝗。它们分泌的激素直接进入腺体内的毛细血管，并随着血液循环输送到全身各处。
+- [神经节细胞层](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e823c956d4.html) — 神经节细胞层（ganglion cell layer，GCL，ganglionic layer）简称节细胞层、神经节层，是视网膜的一层，由视网膜神经节细胞以及移位的无长突细胞组成，
+- [半自主胞器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba89bb9ebd.html) — 半自主胞器(英語 : semiautonomous organelles) 是細胞中可以自行合成蛋白質的胞器，目前已知的半自主胞器有粒線體及葉綠體。
+- [營養體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84f8f58f85.html) — 營養體（Trophosome；源自trophē），亦作滋養體，是一種在部分原口動物（例如：鬚腕科物種）體腔內的深綠棕色海綿組織器官，用來儲存內共生細菌，以為其宿主提供完全營養。巨型
+- [背根神經節](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b33a02f0a2.html) — 背根神经节（或脊髓神经节，后根神经节），是一群位于脊髓后根神经的神经细胞胞体（神经节）。背根神经节包含传入感觉神经元的胞体。
+- [肌肉骨骼系统](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8596f5008d.html) — 人体肌肉骨骼系统或肌肉骨骼系统，简称肌骨系统（英語：Human musculoskeletal system，也作locomotor system，曾称activity syste
+- [杓狀軟骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81f6a50239.html) — 杓狀軟骨（arytenoid cartilage、arytenoid、/ærɪˈtiːnɔɪd/）是一對小三角錐體，形成喉部的一部分，且聲帶(vocal cords)與之相連。這些
+- [喉方膜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3db6b28ca0.html) — 喉方膜（larynx: quadrangular membrane、方形膜、四方膜、四角膜）屬於喉內（intrinsic laryngeal）構造的一個粘膜下層。它包含楔形軟骨。膜
+- [竇 (動物構造)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b1e5fc392.html) — 竇（英文：Sinus）指的是器官或組織的囊或腔室。竇可以是天生的也可以是後天由於組織受損而偶然生成的。例如鼻竇就是竇的一種。
+- [眶前孔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bf4b00c3a.html) — 眶前孔（英語：antorbital fenestra）是在眼窩前面的開口。 這種頭骨是出現於三疊紀的主龍形類的特徵。 在現存的主龍形動物中，鳥類仍然具有眶前孔結構，而鱷類卻失去了它
+- [肋骨钩状突](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61f4195543.html) — 肋骨钩状突（英語：uncinate processes of the ribs）是從每個肋骨的垂直部分向尾部突出的骨頭延伸部分。uncinate来源于拉丁文uncinatus，意思
+- [肩袖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a379b10c9.html) — 肩袖（英語：rotator cuff），又称为肩旋转袖、旋转肌袖、旋轉袖、旋轉肌，是稳定肩膀且允许肩关节广泛活动的一群肌肉及其肌腱。肩袖包覆在肩关节周围，由冈上肌、冈下肌、小圆肌、
+- [胸廓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-681201d159.html) — 胸廓（英語：thoracic cage）又称肋廓（rib cage）、肋骨笼，是多数脊椎动物胸部由胸椎、肋骨、胸骨构成的骨质支架。由胸廓围成的空腔称为胸腔。胸廓可以保护胸腔内的心、
+- [小指](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11d8624cf2.html) — 小指，又稱尾指，是五指裏的最後一隻手指，長度與拇指相若，但粗細則是五指中最細的一隻，有三個關節。
+- [肾皮质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0670a8eb2e.html) — 肾皮质（renal cortex）是肾的外层部分，介于肾被膜和肾髓质之间。成人的肾皮质形成连续均匀的外层区域，且带有许多向肾髓质突起的腎柱（renal column）向肾锥体（re
+- [十二指腸腺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82a1b365d9.html) — 十二指腸腺（duodenal gland）舊稱布倫納氏腺（Brunner's gland），是位於十二指腸黏膜下层的分支管泡状外分泌腺，分泌弱碱性黏液，含碳酸氫鹽，且含有多种与消化
+- [肠腺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c87dcbd850.html) — 腸腺（intestinal gland）又稱腸隱窩（intestinal crypt），舊稱利伯屈恩腺（Lieberkühn's gland）或利伯屈恩隐窝（crypt of Li
+- [篩孔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ef04286d3.html) — 篩孔是位於顱底（Cranial base）處的一群小孔，嗅神經的感覺細胞軸突藉由此處通往鼻腔黏膜。
+- [松果腺細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2dcb384d08.html) — 松果腺細胞（pinealocyte）是松果腺最主要的細胞，負責製造和分泌褪黑素。
+- [杵臼關節](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a42a1ecc8.html) — 杵臼關節也稱為球窩關節，是一種滑液關節，是最靈活的關節，可移動骨頭的末端成圓球狀，剛好可以塞入固定骨頭的臼窩中，骨頭可以旋轉及朝各個方向自由轉動。
+- [嗅球](https://feng20100326.github.io/obscure-knowledge/entries/wiki-88027fbe88.html) — 嗅球（olfactory bulb）是脊椎动物前脑中参与嗅觉的一个神经结构，用于感知气味。它将嗅觉讯息传送至杏仁核、眶额皮质及海马体，以进一步处理，并在情绪、记忆和学习中发挥作用。
+- [约翰·托马斯病征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c2db717f0.html) — 约翰·托马斯病征（英語：John Thomas sign），或Throckmorton病征，是一个放射学术语，是和陰莖位置有關，可以在骨盆X光的病理學檢查時發現。
+- [小多角骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3034eb6e9.html) — 小多角骨是四足動物的一塊腕骨，也是腕骨遠端排最小的骨頭。小多角骨呈楔形，背面較寬，掌面較窄。它有四個關節面分別和四塊骨頭形成關節，關節面之間以銳利的邊緣分開。小多角骨和爬蟲類或兩棲
+- [殼口](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4214f91c90.html) — 殼口（英語：aperture）是指腹足綱、掘足纲、鹦鹉螺科及菊石等有殼類軟體動物的殼上的主要開口，可讓貝類的頭足部分從這個開口伸出來，以便於移動及進食之餘，受襲時又可退回螺殼內。這
+- [方骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dcbaf3e559.html) — 方骨（英語：quadrate bone）是大多數四足動物（包括兩棲動物，蜥形類動物（爬行動物，鳥類）和早期合弓綱動物）的頭部骨骼。在大多數四足動物中，方骨連接到頭骨中的方軛骨和鱗狀
+- [综荐骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b534aa045d.html) — 綜薦骨（英語：synsacrum）是鳥類和非鳥恐龍的一個骨骼。在這種結構中，薦骨通過併入另外癒合或部分癒合的尾椎或腰椎而延伸。一些後部的胸椎、腰椎椎骨，骶骨和一些前部的尾椎椎骨融合
+- [大魚際肌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03cf9ee5b5.html) — 大魚際肌（英語：Thenar muscle），或称魚際（英語：Thenar eminence），是指人的手掌拇指根部的肌肉群。該區域的皮膚受刺激時可引起掌頷反射。
+- [足舟骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a940375f8f.html) — 足舟骨（英語：Navicular bone）是許多哺乳动物脚部的一塊小骨头。足舟骨是人類最后开始骨化的脚骨。雖然足舟骨骨折比較少見，但在車禍中，人的足舟骨依然會發生骨折。
+- [滑车神经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f39ed4794.html) — 滑车神经（英語：Trochlear nerve）是第4对脑神经，编号Ⅳ。
+- [尿道球腺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d200c944f6.html) — 尿道球腺（英語：Bulbourethral gland），又译考伯氏腺（Cowper's glands），是三个附性腺中最小的腺体。位于会阴深横肌肌束内的一对黄豆大小、深色的腺体。
+- [盲肠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d84df117b.html) — 盲肠（cecum，caecum）古称阑肠，是小肠和大肠交界处连接的盲囊，属大肠的一部分，也是大肠的起始部，形如囊状袋，在人体位于腹腔右下部的腹膜内；盲肠下端为盲端，至迴盲瓣处延续为
+- [前庭大腺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d95b804255.html) — 前庭大腺，又稱巴多林氏腺，简称巴氏腺（Bartholin's gland），在陰道口左、右兩側，約位於兩側大陰唇後部，腺管開口于小陰唇內側靠近陰道前膜處。與男性的尿道球腺同源。
+- [外展神經](https://feng20100326.github.io/obscure-knowledge/entries/wiki-578b1c42aa.html) — 外旋神經（abducens nerve，abducent nerve）又称外展神經，是十二對腦神經中的第六對，编号为VI（CN VI）。其支配外直肌，使眼球向外瞄準，是一條純粹的運
+- [枕骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5445b3458b.html) — 枕骨（L'os occipital / occipital bone）中医上又称山骨、玉枕骨、乘枕骨、后枕骨。组成颅骨的29块骨骼之一。共一块。枕骨位通人字缝连接顶骨之后，一直延伸
+- [筛骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ebff710b3e.html) — 筛骨（ethmoid bone）组成颅骨的29块骨骼之一。共一块。位于两眶之间，额骨的下方，被其他骨骼包围着，无法直接看到。其后方为蝶骨。外观为为巾字形，分为筛板、垂直板和筛骨迷路
+- [下鼻甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c02ffa2830.html) — 下鼻甲（inferior nasal concha，又稱inferior turbinated bone或inferior turbinal / turbinate）有二塊，呈捲曲
 
 ### 建築小作品（85 条）
 - [建筑光学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d138de978.html) — 建筑光学是建筑物理的一个组成部分。主要研究建筑内部的天然光和人工光的照明，创造良好的光环境。
@@ -2822,6 +2978,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [極小質數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b51303210e.html) — 極小質數（英語：minimal prime）是娛樂數學中的一個名詞。若一質數在數字順序不變的前題下，其所有子序列都不是質數，那麼該質數就是極小質數。
 - [超質數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7602113292.html) — 超質數（英語：Super-prime），也稱為高階質數（英語：Higher-order primes），是指在質數序列中，第2個、第3個、第5個……等序數為質數的數。換句話說，若將
 
+### 生物化学（62 条）
+- [代谢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d597683d3.html) — 代謝（英語：metabolism）又稱新陳代謝、代谢反应，是生物体维持生命的化学反应总称。这些反应使得生物体能够生长、繁殖、保持它们的结构以及对环境作出反应。参与生物化学反应的物质
+- [环境化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5b3a404c4f.html) — 环境化学是研究化学物质在环境中迁移、转化、降解规律，研究化学物质在环境中的作用的学科。它不应与绿色化学，即探求如何减少潜在的污染源头的学科搞混。它可以定义为研究源头、反应、物质运动
+- [辅酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bca661770.html) — 辅酶（英語：coenzyme）是指酶的一种辅因子，为酶催化活性所需（但非绝对必需），且与酶蛋白结合松散的小分子量非蛋白复合有机分子。辅酶本身不是酶的组分，也无催化作用，但在酶促反应
+- [糖异生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e058830d2c.html) — 糖質新生（英語：Gluconeogenesis）又稱糖質新生作用、糖原異生作用，指的是非碳水化合物（乳酸、丙酮酸、甘油、生糖氨基酸等）转变为葡萄糖的过程，所以又称为葡萄糖新生。糖异
+- [醣基化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-93333ac158.html) — 醣基化（英語：Glycosylation）是在酶的控制下，蛋白質或脂質附加上糖類的過程。此過程為四種共轉譯（co-translational）與後轉譯修飾的一種形式，發生於高基氏體
+- [酰基](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d2677babe.html) — 酰（xiān）基（英語：acyl group）是無機或有機含氧酸分子中除去一或多組羥基團（-OH）後剩下的一價原子團所衍生的官能基。酰基的化学通式为 RC(＝O)－，包含一組雙鍵氧
+- [N,N'-二环己基碳二亚胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a074c36dc8.html) — N,N'-二環己基碳二亞胺（簡稱為DCC）是一個常用的脫水劑，化學式為C13H22N2，在多肽合成時尤其重要。
+- [生物有机化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78bdb11b74.html) — 生物有机化学是有机化学和生物化学的交叉领域，是将有机化学研究的理论和方法向生命科学渗透的学科，负责在分子水平上研究生物过程的化学本质，主要分析生物分子（如蛋白质、核酸）的结构、性质
+- [生物有機金屬化學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ebb553e173.html) — 生物有機金屬化學是對含有與金屬或類金屬直接鍵合的碳的生物活性分子的研究。 長期以來，人們一直認為主金屬的和過渡金屬的中心的重要性對酶和其他生物分子的功能至關重要。 但是，只有一小部
+- [艾默生效应](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c94b551a7.html) — 艾默生效应（英語：Emerson effect），绿色植物在红光（波长660nm）和紅外線（波长>680nm）分别照射下，各有各自的光合作用效率。但植物在这二种光同时照射下，它们的
+- [AP位點](https://feng20100326.github.io/obscure-knowledge/entries/wiki-234c0e27e8.html) — 在生物化學和分子遺傳學之中，AP位點(缺嘌呤/缺嘧啶位點)，也被稱作是缺鹼基位點，通常位在由嘌呤或是嘧啶組成的DNA之內(也有極小機率出現在双链RNA之內)，不是自發的話就是由DN
+- [浓度梯度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-870ab29c39.html) — 浓度梯度（又称浓度降度）是指某一化学物质在空间不同位置存在浓度差异的现象。若空间中位置x1与x2处的物质浓度分别为c1与c2且两者不相等，即表明两点间存在浓度梯度。
+- [人工合成結晶牛胰島素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8f7928f93.html) — 人工合成結晶牛胰島素（synthetic crystalline bovine insulin）是一項中華人民共和國於1965年達成的科學成就。人工合成牛胰島素是世界上首個在體外全
+- [褐变](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f131792f59.html) — 褐变或食物褐变（英語：Food browning），是由于食物内部发生的化学反应而变成褐色的过程。 褐变过程是食品化学中发生的化学反应之一，是有关健康、营养和食品技术的一个有趣的研
+- [Β-葡聚糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8f4623d61.html) — β-葡聚糖是指由β-葡萄糖通过β-糖苷键聚合形成的聚糖，多数的β-葡聚糖分子内糖苷键类型均为β-1,3-糖苷键或β-1,6-糖苷键。β-葡聚糖最早发现于地衣中。一部分β-葡聚糖对人
+- [氣態信號分子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3c8b07ee1.html) — 氣態信號分子（Gaseous signaling molecules）是氣態的信號分子，是生物體、组织或细胞中，傳遞化學信號，引發生理或是生化反應的气体分子，可能是生物自然合成（內
+- [N,N'-二異丙基碳二亞胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ccbe6cc33.html) — N,N'-二異丙基碳二亞胺是一种用于肽合成的碳二亚胺。因為N,N'-二異丙基碳二亞胺在常溫常壓下作液体，它比常用的蜡状固体N, N′-二环己基碳二亚胺更容易处理。此外，N,N'-二
+- [能量稳态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0599ec0038.html) — 能量稳态（英文：Energy homeostasis）或能量平衡的稳态控制，在生物学中，是一个生物过程，涉及食物摄入（能量流入）和能量消耗（能量流出）的协调稳态调节。人脑，尤其是下
+- [RNA催化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cc07944c7.html) — RNA催化指的是某些RNA分子具有催化特定生化反应的能力。这类具有酶功能的RNA分子被称为核酶（ribozymes）。这一发现颠覆了早期认为只有蛋白质才能作为生物催化剂的传统观念，
+- [糖代謝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1a26b1afa.html) — 糖代谢是在生物體内將碳水化合物代谢形成、分解和相互转化的所有生化过程。
+- [放射合成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35bb3b05ef.html) — 放射合成（英語：Radiosynthesis）是一种理论上的过程，指生物体获取并利用电离辐射能量的代谢机制，类似于光合作用。
+- [药理学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9166661dc4.html) — 药理学（英語：Pharmacology），是研究药品与有機體（含病原体）相互作用及作用规律的学科。它既研究药品对生物的作用及作用机制，即药品效应动力学（Pharmacodynami
+- [三羧酸循环](https://feng20100326.github.io/obscure-knowledge/entries/wiki-245c564001.html) — 三羧酸循環（英語：tricarboxylic acid cycle） 可簡稱為TCA循环（TCA cycle），亦作檸檬酸循環（citric acid cycle），是有氧呼吸的第
+- [生物无机化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-28571e8aff.html) — 生物无机化学是研究金屬在生物體內角色的學科，生物无机化学研究像金属蛋白及金属酶等天然的生物分子，金属与生物分子的相互作用，如金属离子通道，也研究在醫藥（金属药物）及毒物學中，金屬（
+- [种子扩大培养](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a1389d7b2.html) — 种子扩大培养简称种子扩培是发酵工程的一个组成部分，其实指将保存在砂土管、冷冻干燥管中处休眠状态的生产菌种接入试管斜面活化后，再经过扁瓶或摇瓶及种子罐逐级扩大培养,最终获得一定数量和
+- [蛋白质脂类相互作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b459be440d.html) — 蛋白质与脂类相互作用是指膜蛋白和脂类的相互的物理状态的影响。
+- [高斯网络模型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6c02eebca.html) — 高斯网络模型是将生物大分子描述成一种伸缩性的弹簧网络来进行研究，理解，或描述大范围内动力学的力学特性。
+- [嘌呤核苷酸循环](https://feng20100326.github.io/obscure-knowledge/entries/wiki-00daebed7f.html) — 嘌呤核苷酸循环（英語：Purine Nucleotide Cycle）是一种自天冬氨酸形成延胡索酸的代谢途径以增加三羧酸循环中间产物的量，或是作为联合脱氨的方法之一加快氨基酸脱去氨
+- [糖原生成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c30b829f1.html) — 糖原生成（英語：Glycogenesis）是指生物体中糖原合成的过程，其中葡萄糖分子被添加到糖原链上以用于储存。在肝脏进行完科里循环后的休息时期，此过程被启动起来；胰岛素也可以启动
+- [磷酸盐缓冲生理盐水](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee6c721ff4.html) — 磷酸盐缓冲生理盐水（英語：Phosphate buffered saline，简称为PBS）是生物学研究中常用的缓冲液。这是一种以水为溶剂的含磷酸钠的盐溶液，在某些配方中还加入了氯
+- [Percoll层析液](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d3b1af137.html) — Percoll层析液是生物化学中一种非常高效的层析方法，该方法由Pertoft研究并制定。结合离心技术，可用于离析细胞、细胞器或病毒等。Percoll层析液的主要成分为经过聚乙烯吡
+- [糖生物学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca27d18cda.html) — 糖生物学（英語：Glycobiology），在最狭义的意义上是对自然界广泛分布的糖类（醣链或聚糖）的结构，生物合成和生物学的研究。糖或糖类是所有生物的重要组成部分，在各种医学，生物
+- [血浆蛋白结合](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aca89148a6.html) — 大多数药物可以与血浆中的蛋白质(如人血清白蛋白、脂蛋白、糖蛋白和α, β, γ 球蛋白)发生不同程度的结合。弱酸性药物主要与白蛋白结合，弱碱性药物除了与白蛋白结合外，还常与脂蛋白、
+- [RNA複製酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67637d8603.html) — RNA複製酶（英語：RNA replicase）或名RNA依賴性RNA聚合酶（RNA-dependent RNA polymerase，缩写：RdRp或RdRP)，是一類能以RNA
+- [酸性磷酸酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-390505c22f.html) — 酸性磷酸酶（英語：Acid phosphatase，EC 3.1.3.2）是一类磷酸酶（将磷酸基团从有机分子上水解下来的酶），且可进一步归类为磷酸单酯水解酶。酸性磷酸酶储存于溶酶体
+- [假結結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5e5719241.html) — 假結結構（pseudoknot）是一类RNA三级结构。假结结构包含至少两个茎环结构。其中，一个茎环结构的茎的一半插入了另一个茎环结构的茎结构中。假结结构最初于1982年在蕪青花葉病
+- [內環結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86b63ddf6b.html) — 內環結構（Internal loop）是一種RNA的高級結構，是RNA雙鏈中兩條鏈上對位的核苷酸殘基的鹼基無法配對產生的膨起環。內環分爲對稱和不對稱兩種。其中，對稱的內環是兩條鏈上
+- [Β-羟基-β-甲基丁酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b44e260f0.html) — β-羥基-β-甲基丁酸（英語：β-Hydroxy β-methylbutyric acid，HMB）其共轭碱为β-β-羥基-β-甲基丁酸（β-hydroxy β-methylbut
+- [保守性替换](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3892d405eb.html) — 保守性替换（英語：Conservative Replacement或Conservative Substitution），或称保守性突变（英語：conservative mutat
+- [超敏性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8f84a07f9.html) — 超敏性（ultrasensitivity）在分子生物学中是指某一体系对刺激的敏感性高，能产生强于米氏动力学理论值的反应。具有超敏性的反应体系在刺激强度低时反应强度也低，但刺激强度超
+- [小分子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73312ec856.html) — 小分子（英語：small molecule）是一个有机化学概念。一般将分子量小于900道尔顿的有机化合物分子称为小分子。小分子的直径以纳米计。目前大部分药物都是小分子类药物，蛋白质
+- [澱粉分解過程](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a684e86523.html) — 澱粉分解過程（Amylolytic process、amylolysis）是通過酸或酶（例如澱粉酶）的作用，將澱粉轉化為糖的過程。澱粉分解過程用於從穀物中釀造酒精。由於穀物中含有澱
+- [鏈切斷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b17a08bf2b.html) — 鏈切斷（Chain scission）是一個高分子化學的術語，用於描述聚合物主鏈的降解。它通常是由熱應力或致電離輻射（例如可見光、紫外線或伽馬射線）引起的，並且通常涉及到氧氣。如果
+- [钙循环](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2149b2f748.html) — 钙循环是指钙在溶解相和固体相之间的转移。岩石、生物和土壤會不断地向水体中释放钙离子。  钙离子在水环境中被消耗，因为它们会与水体反应生成不溶性產物，例如碳酸鈣和硅酸钙。 这些不溶性
+- [连接蛋白](https://feng20100326.github.io/obscure-knowledge/entries/wiki-988fb595a7.html) — 连接蛋白（英語：connexin，Cx）。在脊椎动物，由连接蛋白组成的间隙连接通道（Gap Junction channel）介导相邻细胞之间离子、小分子营养物质交换及信号分子传播
+- [G蛋白偶联受体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54eca2e7ca.html) — G蛋白偶联受体（G protein-coupled receptor，GPCRs），是一大类膜蛋白受体的统称。
+- [植物化学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd95735eca.html) — 植物化学（英語：phytochemistry）严格地来说是对植物化学成分的研究。这些化合物取自植物。在更狭义的层面上，这个术语常被用于描述存在于植物中的大量的多种次级代谢化合物(次
+- [CHON](https://feng20100326.github.io/obscure-knowledge/entries/wiki-377eaacac9.html) — CHON是指構成地球上生命體的四種主要化學元素，包括碳（C）、氫（H）、氧（O）和氮（N）。生物學家和相關領域的科學家很多時候都會以這四種元素的化學符號將它們合稱做「CHON」。在
+- [脂滴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5db3966af.html) — 脂滴（英语：Lipid droplets、Lipid bodies或Adiposomes），是富含脂质的细胞器，可调节中性脂质的储存和水解，主要存在于脂肪组织中。它们还充当胆固醇和
+- [分子探针](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cbdbb7d658.html) — 分子探针（英语：Molecular probe）是分子生物学或化学中用于研究其他分子或结构的性质的一组原子或分子。如果所用分子探针的某些可测量特性在与分析物相互作用时发生变化（例如
+
 ### 建築構件（62 条）
 - [走火通道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-beb145c284.html) — 走火通道發生火災時的緊急逃生通道。通道內不應有任何物件阻塞，牆及天花、地板、樓級以防火物料建築，緊急出口的設置是經常掩蔽的防煙門。
 - [楼梯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95a6af547b.html) — 樓梯是用於連接較大垂直距離的建築設計，原理是將此垂直距離切分為小段的垂直距離，稱為一級或一階樓梯，或稱為踏步。樓梯可能是直線的、螺旋形的，或可以由兩個以上的樓梯以某個角度連接而成。
@@ -3080,205 +3288,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [塞兰特期](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef989bbd35.html) — 塞兰特期（亦被称为古新世中期）是古新世的第二个阶段，起止时间分别为61.6百万年前和59.2百万年前。该阶段处于达宁期和赞尼特期之间。有时,古新世被细分,在Selandian形成了
 - [有機地球化學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c1c3524ea.html) — 有機地球化學（英文：Organic geochemistry）是生物在地球上的影響和過程的探討。有機地球化學的研究要追溯到有機地球化學之父Alfred E. Treibs的研究。 
 - [堆積區](https://feng20100326.github.io/obscure-knowledge/entries/wiki-42dd036d81.html) — 一般而言，以最熱月月均溫0°C的等溫線為界，分為堆積區和消融區。
-- [层型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb12d79388.html) — 层型（stratotype）或类型剖面（type section）是一条地质术语，指专用于参考而显露的地层层序或地层界线的物理位置或露头。如果地层单位呈分层状，则称为层型，而非层状
-
-### 宋朝人（60 条）
-- [饒子儀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c33765dbf.html) — 饒子儀（?—?），字元禮。北宋學者。
-- [胡沂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32ae28d3d2.html) — 胡沂（1106年—1174年），字周伯，浙江余姚人，南宋学者、诤臣。
-- [徐無黨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90142ef3a8.html) — 徐無黨（1024年—1086年），初名光，浙江永康五崗塘村人。
-- [馬依澤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa11183ea7.html) — 馬依澤（921年7月29日—1005年6月19日），號漁叟，西域魯穆國人，伊斯蘭星曆學家，通天文精曆算。
-- [彭惟孝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b51f3030f8.html) — 彭惟孝（1135年1月17日—1207年6月5日），字孝求，自號求志居士，又號玉峰老人，江西泰和人。是彭仲弼的二兒子，彭仲文的姪子，彭琮的孫子，彭述的曾孫。
-- [許叔微](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cacd9d0ad6.html) — 許叔微（1079年—1154年），字知可，宋代真州（今江蘇仪征市）人，南宋中醫學家。
-- [胡寅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f5a18ae4f.html) — 胡寅（1098年—1156年），字明仲，人称致堂先生，建宁崇安（今武夷山市）人，宋朝官员、学者。
-- [胡则](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0cde34dcd.html) — 胡则（963年—1039年），初名厕，字子正，北宋名臣，婺州永康人，一生历仕太宗、仁宗、真宗三朝，“十握州符，六持使节”，为官四十八载。卒后在浙江民间逐渐成为信仰的对象，被称为胡公
-- [陈京 (越南)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64ad2ad7d7.html) — 陳京（越南語：Trần Kinh／陳京，?—?），是越南陳朝開國皇帝陳太宗陳煚的高祖父。陳京原是中国（宋朝）闽人，一說桂林人。陳京移居越南即墨乡（今越南南定省美禄县），開始世代从事
-- [龙衮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a68368291e.html) — 龙衮（?—?），字君章，吉州永新（今属江西）人。
-- [鄭瑴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1770d50ee7.html) — 郑瑴（jué）（1080年—1129年），字致刚，南宋建州人。
-- [许洞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7637e31b8b.html) — 许洞（約976年—約1015年），字洞夫，一作淵夫，北宋吴郡（今江苏省苏州市）人。太子洗馬許仲容之子，壽昌縣太君許氏之兄，科學家沈括的二舅。
-- [鄭樵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e0bda39b3.html) — 鄭樵（1104年5月7日—1162年4月3日），字漁仲，自号溪西遗民，南宋興化軍莆田（今福建莆田）人，宋代史學家、目錄學家，世稱夾漈先生。
-- [项安世](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f9fa8d4bf.html) — 項安世（1153年—1208年），字平甫，號平庵。其先括蒼（今浙江麗水）人，後家江陵（今屬湖北）。
-- [吳棫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-79dc137e9b.html) — 吳棫（约1100年—1155年），字才老，兩宋官員，音韻學家，舒州（今安徽省潜山市）人。
-- [潘鯁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf21f1e686.html) — 潘鯁（1036年—1098年），字昌言，北宋齐安人。
-- [魏泰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad5bf2c051.html) — 魏泰（?—?），字道輔，號漢上丈人，晚號臨漢隱居，襄陽鄧城（今湖北省襄樊市）人，北宋词人，約活動於宋神宗、哲宗、徽宗時期。
-- [梁灏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e803c475f.html) — 梁灏（963年—1004年），字太素，宋朝郓州须城（今山东东平）人。與子梁固同登狀元，是史上僅有「父子狀元」。
-- [焦千之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8997adf5b.html) — 焦千之（?—?），字伯强，颍州焦陂（今阜南县焦陂镇）人。
-- [李合戎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-408accd377.html) — 李合戎（?—?），宋朝荆湖北路（今湖北省一带）江陵府松滋县人。
-- [雷進](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e89ab7ea57.html) — 陳萬信（11世纪?—？）及雷进（11世纪?—1136年），南宋初年起事领袖。
-- [胡一桂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40b3a01eba.html) — 胡一桂（1247年—1326年），字廷芳。婺源梅田人。
-- [大溈法泰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-746fe6316b.html) — 大溈法泰（?—?），宋朝僧人，別名佛性法泰大溈泰、佛性泰。號佛性，俗姓李，漢州（今四川廣漢）人。曾奉敕居潭州大溈山。為南嶽下十五世，圓悟克勤禪師法嗣。
-- [白雲守端](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91e06c5d55.html) — 白雲守端（1025年—1072年），湖南衡陽人，宋代禪僧，二十歲依茶陵郁和尚出家受具足戒；後參謁臨濟宗支派楊岐方會禪師，法嗣於楊岐派楊岐方會禪師。白雲守端禪師繼承其法嗣後，歷住於各
-- [雲蓋智本](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2c8a495ab.html) — 雲蓋智本（1035年—1107年）是北宋的一位僧人，潭州雲蓋山的禪師，筠州高安（今屬江西）人，俗姓郭氏。
-- [晦堂祖心](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4250f982c8.html) — 晦堂祖心（1025年—1100年），宋代僧人，隆興府(今江西南昌)黃龍祖心寶覺禪師，南雄始興(廣東始興縣)人，俗姓鄔氏，號晦堂。年十九依龍山寺惠全禪師出家，法嗣臨濟宗黃龍派黃龍慧南
-- [東林常總](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4742d47855.html) — 東林常總（1025年—1091年）江州東林常總禪師，宋代臨濟宗僧人，劍州尤溪(四川劍閣)人，俗姓施氏，字照覺，又稱常聰。十一歲時依寶雲寺文兆法師出家。從建州（福建）大中寺契恩律師受
-- [大陽警玄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0da6249bf.html) — 大陽警玄（948年—1027年）大陽警玄禪師，宋代曹洞宗僧人，俗姓張，江夏(今湖北武昌)人。避國諱，改名為警延，後駐錫郢州大陽山，
-- [保寧仁勇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d0e03098c.html) — 保寧仁勇禪師（?—?），俗姓竺，浙江四明人，宋代臨濟宗楊岐派僧人。初學天台教觀，曾禮謁於雪竇重顯禪師，後往湖南潭州雲蓋山，投入楊岐方會門下，法嗣於楊岐方會禪師。
-- [唐子正 (北宋)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1cc2e8acc2.html) — 唐子正（?—1077年），字幾卿，北宋興安人。
-- [李彌世](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d40bf1b6f.html) — 李彌世（約1216年—？），南宋儒學者、政治人物。祖籍新安，後定居於饒州浮梁（今江西省景德鎮市浮梁縣）。子李心道，兄李雷應，妻吳氏。
-- [李侗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8a9f06b4c.html) — 李侗（1093年—1163年），字願中，世稱延平先生，南劍州劍浦縣人，南宋學者。
-- [趙師淵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2365c4dc4.html) — 趙師淵（約1150年—1210年），字幾道，號訥齋。
-- [胡瑗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6089695c3d.html) — 胡瑗（993年—1059年）。字翼之，泰州海陵（今江蘇南通如皋）人。因世居陕西安定堡，故世稱安定先生。北宋教育家，與 孫復、石介並稱為「宋初三先生」之一，被認為是理學先聲。
-- [孫復](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a89befdd4.html) — 孫復（992年—1057年），字明復，號富春，晉州平陽（今山西臨汾）人。世稱泰山先生。
-- [周侗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-137ae7e0d8.html) — 周侗（也寫作周同）（1040—1119年），字光祖，陝西華州潼關人，一說是出身河北西路，北宋末年之武術家，以善於弓術聞名。
-- [拿婆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ef6be74fd.html) — 拿婆，是福建民间信仰中的一位神祇，拿公的妻子。根据《闽都别记》的记叙，拿婆是宋代福建路邵武軍拿口镇人，其夫拿公为救当地百姓于投毒的瘟神，就抢夺并吞下了瘟神所有的毒丸，毒发而死，拿婆
-- [趙諗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3faebdde29.html) — 趙諗（1079年—1102年），渝州南部（今重庆南川、綦江一带）僚人。父亲赵庭臣，归顺朝廷，被赐姓赵。
-- [孫洙 (北宋)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9e7c76bdd.html) — 孫洙（?—?），字巨源，廣陵人，「博聞強識，明練典故，道古今事甚有條理」，二十歲以前即擢為進士。受當時的朝官，如包拯、歐陽修、吳奎、韓琦賞識，韓琦亟稱「今之賈誼」。初舉應制科，再遷
-- [金履祥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2309774d1.html) — 金履祥（1232年—1303年），字吉甫，号仁山，兰溪人，宋代学者。
-- [惠澤尊王](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc1ea7347d.html) — 惠澤尊王（1190年1月17日—1208年），本名葉森，南宋泉州南安縣眉山鄉高田人，謚廣德侯，後加封為惠澤尊王，乃福建省南安市一帶的鄉土神，時與廣澤尊王並稱。
-- [郭欽止](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a5ab2621a.html) — 郭欽止（?—?），字德誼。婺州東陽郭宅（今東陽市湖溪鎮郭宅）人。
-- [順正大王](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d855f88625.html) — 順正大王，是閩南泉州晉江市青陽地區的鄉土神靈，明朝永樂年間敕封慈濟顯應威烈明王，明末又封順正武惠大王，簡稱黃王爺，民間稱其為紅祖公。
-- [毛渐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0662a98c71.html) — 毛漸（1038年—1096年)，字正仲，北宋衢州江山縣人。
-- [許光凝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4fb87e1af9.html) — 許光凝，字嘉谟，北宋河南府洛阳人。
-- [赵贺 (宋朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e50f098523.html) — 趙賀（—1040年）字馀庆，北宋开封府封丘人。
-- [韓公廉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8544837b0.html) — 韓公廉（？—？），北宋天文學家。
-- [汤璹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34ea46e343.html) — 汤璹（?—?），字君宝，浏阳（今属湖南）人。淳熙十四年 (1187年)进士，曾任德安府教授。在德安府任上，汤璹追记陳規在靖康元年末（1126年）和二年初守德安府的事迹。宋光宗绍熙四
-- [宋自逊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3b15e415f.html) — 宋自逊（?—?），字谦父，号壶山，南宋金华人，后居南昌，宋宁宗庆元末卒。文笔高绝，盛名于当代名流界。他的词集名渔樵笛谱，现存《花庵词选》。
-- [潘兴嗣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-462a1e23cc.html) — 潘兴嗣（1021年—1107年），字延之，南昌新建人。
-
-### 中止研发的药物（60 条）
-- [阿西维辛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d8a986156.html) — 阿西维辛是一种有机化合物，化学式为C5H7ClN2O3，它是谷氨酰胺的类似物，是γ-谷氨酰转移酶的抑制剂。它在1972年被发现，并用于抗癌药物研究，但因为其毒性，试验未成功。
-- [他仑帕奈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a15ad98860.html) — 他仑帕奈（INN：Talampanel；研发代号：GYKI 537773和LY300164）是一种已被研究用于治疗癫痫、恶性神经胶质瘤和肌萎缩侧索硬化的药物。
-- [瑞达法辛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e17d0e0e42.html) — 瑞达法辛（英语：Radafaxine；开发代号：GW-353,162），也称为雷达法辛、(S,S)-羟基安非他酮等，是一种去甲肾上腺素-多巴胺再摄取抑制剂，由葛兰素史克在2000年
-- [环己甲酸雌二醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0b55ff522.html) — 环己甲酸雌二醇（英語：Estradiol hexahydrobenzoate，缩写EHHB，商品名有：Benzo-Ginoestril A.P.、BenzoGynoestryl R
-- [美拉諾坦 II](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f06c81977.html) — 美拉諾坦 II（Melanotan II）是一種人工合成的α-黑素細胞刺激激素（α-MSH）類似物，α-MSH屬於肽類激素。
-- [珠氯米芬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c0992f6308.html) — 珠氯米芬（INN：Zuclomifene或USAN：Zuclomiphene）是一种从未上市销售的三苯乙烯类非甾体选择性雌激素受体调节剂。它是氯米芬的两种立体异构体之一，氯米芬本身
-- [苯甲酸雌二醇/孕酮/二丙酸美雄醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2513924407.html) — 苯甲酸雌二醇/孕酮/二丙酸美雄醇，缩写为EB/P4/MADP，以商品名Progestandron (Organon)出售，是苯甲酸雌二醇（EB）、孕酮（P4）和强雄醇的注射组合药物
-- [丙酸睾酮/苯丙酸睾酮/异己酸睾酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e29a1962cf.html) — 丙酸睾酮/苯丙酸睾酮/异己酸睾酮，缩写为TP/TPP/TiC，以商品名Sustanon 100（欧加农）销售，是三种睾酮酯的注射複方藥，所有这些都是雄激素/合成代谢类固醇。它由20
-- [苯甲酸雌二醇/戊酸雌二醇/乙酸炔诺酮/庚酸睾酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe09f4b20e.html) — 苯甲酸雌二醇/戊酸雌二醇/乙酸炔诺酮/庚酸睾酮，缩写为EB/EV/NETA/TE，以商品名Ablacton出售，是一种注射用複方藥物，含有苯甲酸雌二醇（EB）、戊酸雌二醇（EV）、
-- [十一酸雌二醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c02ffd0118.html) — 十一酸雌二醇（estradiol undecylate）縮寫EU或E2U，又稱十一酸雌酮，曾在Delestrec和Progynon Depot 100等品牌名下銷售，是一種雌激素藥
-- [可那木单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b20c83990b.html) — 可那木单抗（INN：Conatumumab；开发代号：AMG-655），或译可那妥木单抗，是一种用于治疗癌症的单克隆抗体。它是一种全人源单克隆激动剂抗体，针对人肿瘤坏死因子相关凋亡
-- [阿莫雷生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3646c51beb.html) — 阿莫雷生（英语：Almorexant；开发代号：ACT-078573），或译阿莫伦特，是一种食欲素拮抗剂，可作为食欲素受体（OX1和OX2）的竞争性拮抗剂。该药物由制药公司Acte
-- [阿拉韦罗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb970004b1.html) — 阿拉韦罗（INN：Aplaviroc；开发代号：AK602和GSK-873140）是一种 CCR5 进入抑制剂，属于2,5-二酮哌嗪类，为治疗HIV感染而开发。它是由葛兰素史克开发
-- [卡莫特罗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10828d4c87.html) — 卡莫特罗（INN：carmoterol；开发代号：TA-2005和CHF-4226）.是一种非儿茶酚类实验性长效β肾上腺素受体激动剂（ultra-LABA），2010年之前曾进行过
-- [唑喹达](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb64c3da12.html) — 唑喹达（英语：Zosuquidar，开发代号：LY-335979），也译作佐舒喹达，是一种实验性抗肿瘤药物。唑喹达可以抑制P-糖蛋白。具有这种机制的其他药物包括他立喹达和拉尼喹达。
-- [依芬古单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54ce9bd7d2.html) — 依芬古单抗（英语：Efungumab，商品名Mycograb）是由NeuTec Pharma（诺华子公司）开发的药物，旨在与两性霉素B联合治疗念珠菌血症（由致病性酵母菌引起的血流感
-- [右艾夫他滨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dfda8bfdc3.html) — 右艾夫他滨（INN：Dexelvucitabine）是一种用于治疗人类免疫缺陷病毒感染的实验药物，不过已经研发失败。它是一种胞苷核苷类似物和核苷逆转录酶抑制剂。，可在体外抑制HIV
-- [法达瑞韦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e45d7962bb.html) — 法达瑞韦（INN：faldaprevir），或译福达瑞韦，是一种用于治疗丙型肝炎的实验药物。它由勃林格殷格翰公司开发，并于2011年进入III期临床试验。勃林格殷格翰于2014年宣
-- [安麦角](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09e67a22be.html) — 安麦角（INN：amesergide；开发代号：LY-237733）是一种血清素受体拮抗剂，属于麦角灵和麦角酰胺家族，与美西麦角相关。盖药物由礼来公司开发，用于治疗多种疾病，包括抑
-- [替达西汀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6af3432163.html) — 替达西汀（INN：tedatioxetine；开发代号：Lu AA24530）是灵北制药的科学家发现的一种实验性抗抑郁药；2007年，灵北和武田制药建立了合作伙伴关系，合作开发了包
-- [氟膦丙胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bffb252499.html) — 氟膦丙胺（英語：Lesogaberan，开发代号AZD-3355），化学名P-[(2R)-3-氨基-2-氟丙基]次磷酸，是由阿斯利康开发的用于治疗胃食管反流的实验药物，属GABAB
-- [苯甲酸雌二醇/戊酸雌二醇/己酸羟孕酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea6b144d37.html) — 苯甲酸雌二醇/戊酸雌二醇/己酸羟孕酮，缩写为EB/EV/OHPC，以商品名Sin-Ol出售，是苯甲酸雌二醇（EB）、戊酸雌二醇（EV）和己酸羟孕酮（OHPC）的组合药物，据报道在1
-- [芬妥木单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a2d7a1d45.html) — 芬妥木单抗（INN：Figitumumab；开发代号：CP-751871）是一种针对胰岛素样生长因子1受体的单克隆抗体，已被研究用于治疗多种癌症，例如肾上腺皮质癌和非小细胞肺癌。
-- [卢卡木单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-654667b6db.html) — 卢卡木单抗（INN：Lucatumumab；开发代号：CHIR 12.12或HCD122）是一种针对CD40的人单克隆抗体，诺华在研究其用于治疗多发性骨髓瘤和滤泡性淋巴瘤等多种类型
-- [米妥莫单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1463963981.html) — 米妥莫单抗（INN：Mitumomab；开发代号：BEC-2）是一种小鼠抗独特型（anti-idiotypic）单克隆抗体，研究用于与卡介苗疫苗联合治疗小细胞肺癌。米妥莫单抗攻击肿
-- [阿替韦啶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9df57e7dd.html) — 阿替韦啶（INN：Atevirdine）是一种非核苷逆转录酶抑制剂，已被研究用于治疗 HIV。
-- [阿拉丙酯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe1f30e231.html) — 阿拉丙酯（英语：Alaproclate；开发代号：GEA-654）是瑞典制药公司Astra AB（现为阿斯利康）在1970年代开发的一种抗抑郁药物。它作为一种选择性血清素再摄取抑制
-- [地可谷兰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32eec33308.html) — 地可谷兰（INN：decoglurant；开发代号：RG1578、RO4995819）是一种mGlu2和mGlu3受体的负变构调节剂，由罗氏公司开发，用于辅助治疗重度抑郁症。地可谷
-- [塞奥罗奈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0a3b406cc.html) — 塞奥罗奈（INN：cioteronel；开发代号：CPC-10997）是一种从未上市的非甾体抗雄激素（NSAA）。该药物于1989年至2001年间开发，用于局部治疗雄激素性脱发（男
-- [环己甲酸睾酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ca9d1d9f4.html) — 环己甲酸睾酮（英語：Testosterone hexahydrobenzoate，缩写THHB，或称为testosterone cyclohexanecarboxylate，TCH
-- [芬克洛酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac3cabc564.html) — 芬克洛酸（英語：Fenclozic acid，拟定商品名Myalex）是一种具有镇痛、解热和抗炎作用的非甾体抗炎药，由ICI制药公司在1960年代研发。尽管它在临床前动物实验中表现
-- [依美昔单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a237ca29e.html) — 依美昔单抗（INN：ecromeximab；开发代号：KW2871）是一种嵌合单克隆抗体，正在开发用于治疗恶性黑色素瘤。该药物被用来针对转移性黑色素瘤进行I期临床试验，并在随后与高
-- [醋地砜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df43bc52dc.html) — 醋地砜（INN：Acediasulfone）是一种抗菌药物，也具有抗疟活性。它是氨苯砜的长效前药，可用于治疗麻风病。
-- [11β-甲氧基雌二醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c48c3533d2.html) — 11β-甲氧基雌二醇（英語：11β-Methoxyestradiol，缩写11β-MeOE2，开发代号RU-2504）是一种人工合成的雌激素类甾体化合物，分子式C19H26O3，从
-- [地帕明](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35b6e5e632.html) — 地帕明（英語：Depramine，开发代码：GP-31,406，商品名：balipramine，也称为：10,11-脱氢丙咪嗪，10,11-dehydroimipramine）是一
-- [丙酸睾酮/庚酸睾酮/十一烯酸睾酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c82e7cb4f.html) — 丙酸睾酮/庚酸睾酮/十一烯酸睾酮，简称TP/TE/TUe，以商品名Durasteron出售，是丙酸睾酮（TP）、庚酸睾酮（TV）和十一烯酸睾酮（TUe）的注射複方藥，它们都是雄激素
-- [曲齐妥单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-734ade3ce6.html) — 曲齐妥单抗（INN：Drozitumab），或译卓齐妥单抗，是一种正在开发用于治疗癌症的人单克隆抗体。它的目标是肿瘤坏死因子相关凋亡诱导配体（TRAIL），其受体存在于许多类型的恶
-- [阿达色林](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c73ed2453.html) — 阿达色林（INN：adatanserin；开发代号：WY-50,324、SEB-324）是一种混合的5-HT1A受体部分激动剂以及5-HT2A和5-HT2C受体拮抗剂。惠氏公司试图
-- [罗雄龙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ba0718b66.html) — 罗雄龙（INN：rosterolone；开发代号：SH-434），也叫17α-丙基美睾酮（17α-propylmesterolone）是一种类固醇抗雄激素，于1984年首次被描述，
-- [替尼达普](https://feng20100326.github.io/obscure-knowledge/entries/wiki-288e3fab0d.html) — 替尼达普（INN：tenidap）是一种环氧合酶/5-脂氧合酶(COX/5-LOX)双效抑制剂和细胞因子调节消炎药候选药物。由辉瑞公司开发的具有治疗类风湿性关节炎前景的潜在药物。但
-- [孕诺二烯醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f9947ff0b.html) — 孕诺二烯醇（INN：gestadienol，化学名：6-脱氢-17α-羟基19-去甲孕酮，6-dehydro-17α-hydroxy-19-norprogesterone），是一种
-- [ERA-63](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c2625a5a2.html) — ERA-63或ORG-37663，化学名3-亚甲基-7α-甲基-17α-乙炔基雌甾-5(10)-烯-17β-醇（英語：3-methylene-7α-methyl-17α-ethyn
-- [甲羟孕酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce25332f1f.html) — 甲羟孕酮（英語：Medroxyprogesterone，缩写MP，开发代号U-8840）是一种有机化合物，分子式C22H32O3，为upjohn公司研发的孕激素类药物，但从未上市使
-- [伐地美生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1797fb4592.html) — 伐地美生（INN：vadimezan，开发代号：ASA404），也叫5,6-二甲基吨酮-4-乙酸（dimethylxanthone acetic acid，缩写DMXAA）、2,5
-- [丙酸睾酮/戊酸睾酮/十一烯酸睾酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92e6966796.html) — 丙酸睾酮/戊酸睾酮/十一烯酸睾酮，缩写为TP/TV/TUe，以商品名Triolandren销售，是丙酸睾酮（TP）、戊酸睾酮（TV）和十一烯酸睾酮（TUe）的注射複方藥，全都是雄激
-- [厄妥索单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee268b9139.html) — 厄妥索单抗（INN：Ertumaxomab），或译厄马索单抗，商品名Rexomun，是一种三功能单克隆抗体，设计用于治疗乳癌和腹膜癌病。它通过将T淋巴细胞和巨噬细胞与癌细胞连接起来
-- [布瑞那韦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c32ffe5941.html) — 布瑞那韦（INN：Brecanavir；开发代号：GW640385），或译作贝卡那韦、瑞卡那韦，是一种蛋白酶抑制剂，已被研究用于治疗艾滋病毒。
-- [奴芬克索](https://feng20100326.github.io/obscure-knowledge/entries/wiki-75fbe485d4.html) — 奴芬克索（INN：nufenoxole；开发代号：SC-27166）是一种止泻药，作为外周选择性阿片受体激动剂，作用方式与洛哌丁胺类似。虽然它能够激活μ-阿片受体，但它无法穿过血脑
-- [西兰司琼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcff52416c.html) — 西兰司琼（INN：cilansetron）是一种实验药物，是索尔维集团正在开发的5-HT3受体拮抗剂。
-- [16-亚甲基-6-脱氢-17α-羟孕酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4952dfaab5.html) — 16-亚甲基-6-脱氢-17α-羟孕酮（英語：16-methylene-6-dehydro-17α-hydroxyprogesterone 或 Methenmadinone、dea
-
-### 多邊形（59 条）
-- [六边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1fc7ceca34.html) — 在幾何學中，六邊形是指有六條邊和六個頂點的多邊形，其內角和為720度。六邊形有很多種，其中對稱性最高的是正六邊形。正六邊形是一種可以使用尺規作圖的六邊形，也可以拼滿平面，因此自然界
-- [基本多边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-963976785d.html) — 在数学上，每个闭曲面在几何拓扑的意义下，可以由一个偶数条边的有向多边形，把它的边成对地粘合构造出来，这样的多边形称之为基本多边形（fundamental polygon）。
-- [皮克定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-224907bb93.html) — 給定頂點座標均是整點（或正方形格子點）的簡單多邊形，皮克定理說明了其面積 A 和內部格點數目 i 、邊上格點數目 b 的關係：A=i+b2−1。
-- [凸多边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ccad0d620c.html) — 在幾何學中，凸多边形是一種簡單多邊形，其不存在邊自我相交的情況，且任兩點之間連成的直線皆位於多邊形內部，這個特性與内部為凸集的簡單多邊形等價。在凸多邊形中，所有內角都小於或等於18
-- [圆内接四边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-601f724e22.html) — 在几何中，圆内接四边形（英文：Cyclic quadrilateral）是四边形的一种。顾名思义，圆内接四边形的四个顶点都在同一个圆上。
-- [正65537邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba4278ac3a.html) — 正65537邊形是正多邊形的一種。共有65537條邊，65537個頂點，内角和為11796300°，對角線2147450879條。正65537邊形可以用尺規作圖的方法繪出，不過將會
-- [二百五十七邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-42209b4d09.html) — 二百五十七邊形是多邊形的一種。共有257條邊，257個頂點，內角和45900°，對角線32639條。
-- [一角形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0c3eded13.html) — 一角形（英語： Monogon）又稱一邊形是多邊形的一種。只有1條邊，1個頂點的圖形。在施萊夫利符號中利用{1}來表示。由於一角形沒有内角並且只有一條邊，因此所有一角形都是正一角形
-- [內角和外角](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b1374369d.html) — 在幾何學中，多邊形的內角是指由多邊形相鄰兩邊所形成的角度。針對簡單多邊形，不論是凸多邊形或是凹多邊形，內角都是在多邊形內側的角度。多邊形在每一個頂點都有一內角。
-- [十七边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35767aa25d.html) — 十七边形是指幾何學中有17條邊及17隻角的多邊形。其內角和為2700°，有119條對角線。
-- [八边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ee50ed664.html) — 在幾何學中，八邊形，又稱八角形是指有八條邊和八個頂點的多邊形，其內角和為1080度。八邊形有很多種，其中對稱性最高的是正八邊形。其他的八邊形依照其類角的性質可以分成凸八邊形和非凸八
-- [十边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a2d2fe665.html) — 在幾何學中，十邊形是指有十條邊和十個頂點的多邊形，其內角和為1440度。十邊形有很多種，其中對稱性最高的是正十邊形。其他的十邊形依照其類角的性質可以分成凸十邊形和非凸十邊形，其中凸
-- [無限邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9bbdf1f490.html) — 在幾何學中，無限邊形（英語：Apeirogon）是指有無限多條邊的多邊形，是多邊形的一種，每個無限邊形皆具有無限條邊和無限個頂點。
-- [扭歪多邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0e702833c.html) — 在幾何學中，扭歪多邊形（英語：Skew polygon）又稱歪斜多邊形、撓多邊形或鞍形多邊形（英語：Saddle Polygon）是指頂點並非全部共面的多邊形。扭歪多邊形最少要有四
-- [複多邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-438106eb47.html) — 在幾何學中，複多邊形或複多角形（complex polygon）是指位於ℂ2複希爾伯特平面的多邊形。由於複空間中的多邊形未必會邊數與頂點數相同，因此複多邊形與複多角形不一定等價。較
-- [多边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e942f0194.html) — 多邊形，是平面上封閉的幾何圖形，或者说是由2条以上在同一平面的線段首尾相连組成的形状。
-- [十一边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7f14bbf6b.html) — 在幾何學中，十一邊形是指有十一條邊和十一個頂點的多邊形，其內角和為1620度，且有44條對角線。十一邊形有很多種，其中對稱性最高的是正十一邊形。其他的十一邊形依照其類角的性質可以分
-- [正多边形镶嵌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a65c79c47.html) — 正多边形镶嵌就是用正多边形铺满整塊平面。
-- [勒洛三角形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9bda873b7.html) — 勒洛三角形（英語：Reuleaux triangle），也译作莱洛三角形或弧三角形，又被稱為劃粉形或曲邊三角形，是除了圆形以外，最简单易懂的勒洛多边形，一个定宽曲线。将一个曲线图放
-- [七角星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6abf3affb.html) — 七角星，又稱七芒星，是指一種有七隻尖角，並以七條直線畫成的星星圖形。
-- [十二角星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a56af0db9.html) — 十二角星，又稱十二芒星，是指由十二頂點組成的星形多邊形，或存在邊自我相交的十二邊形。
-- [正4294967295邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-893c5cb5d4.html) — 正4294967295边形是目前已知最大奇數的可作圖多邊形。其內角和角度為773,094,112,740度，對角線則有9,223,372,026,117,357,570條。
-- [複雜多邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab5b19d7b7.html) — 複雜多邊形是指多邊形的一種分類。
-- [三十邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca88fde726.html) — 在幾何學中，三十邊形是指有30條邊和30個頂點的多邊形，其內角和為5040度。三十邊形有很多種，其中對稱性最高的是正三十邊形。其他的三十邊形依照其類角的性質可以分成凸三十邊形和非凸
-- [自避行走](https://feng20100326.github.io/obscure-knowledge/entries/wiki-464c237560.html) — 自避行走（英語：self-avoiding walk，簡稱SAW）是指在格點上進行且路徑不重複交會的隨機漫步，即行走過程中不能多次通過同一個頂點。
-- [五角星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-79a7c95d55.html) — 五角星，又稱五芒星，是指一種有五隻尖角、並以五條等長直線畫成的星星圖形。英文「五角星」（pentagram）一詞出於希臘語「πεντάγραμμος」（pentagrammos）或
-- [五边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b20888f6f.html) — 在幾何學中，五邊形（英語：Pentagon）是指有五條邊和五個頂點的多邊形，其內角和為540度。
-- [對角線](https://feng20100326.github.io/obscure-knowledge/entries/wiki-afe83c2e96.html) — 對角線（英語：diagonal）在幾何學中是連接多邊形或多面體中兩個不在同一邊上之頂點的線段。在一些非正式的用法中，也可能將任何傾斜的線稱為對角線。
-- [四邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8942c407b4.html) — 在幾何學中，四邊形是指有四條邊和四個頂點的多邊形，其內角和為360度。四邊形有很多種，其中對稱性最高的是正方形，其次是長方形或菱形，較低對稱性的四邊形如等腰梯形和鷂形，對稱軸只有一
-- [十二边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3da25df94.html) — 在幾何學中，十二邊形是指有十二條邊和十二個頂點的多邊形，其內角和為1800度。十二邊形有很多種，其中對稱性最高的是正十二邊形。其他的十二邊形依照其類角的性質可以分成凸十二邊形和非凸
-- [九邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-904dcea24b.html) — 在幾何學中，九邊形是指有九條邊和九個頂點的多邊形，其內角和為1260度。九邊形有很多種，其中對稱性最高的是正九邊形。其他的九邊形依照其類角的性質可以分成凸九邊形和非凸九邊形，其中凸
-- [七边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-da638aaea8.html) — 七邊形（英語：heptagon）在幾何學中，是指有七條邊和七個頂點的多邊形，其內角和為900度。七邊形有很多種，其中對稱性最高的是正七邊形。其他的七邊形依照其類角的性質可以分成凸七
-- [十三边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee98f0d6cb.html) — 在幾何學中，十三邊形是指所有擁有13條邊和13個頂點的多邊形。正十三邊形的每個內角約152.307692度。
-- [正方形鑲嵌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7aa30a1834.html) — 在幾何學中，正方形鑲嵌又稱正方形密鋪，亦稱為方形網格，是一種正多邊形在平面上的密鋪，又稱正鑲嵌圖。
-- [正三角形鑲嵌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2685002e49.html) — 在幾何學中，正三角形鑲嵌、又稱為正三角方格是一種正多邊形在平面上的密鋪，又稱正鑲嵌圖。
-- [一百萬邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-610faf523b.html) — 在幾何學中，一百萬邊形指有1,000,000條邊和1,000,000個頂點的多邊形。
-- [一千邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3cd7f78332.html) — 在幾何學中，一千邊形是指擁有1000條邊的多邊形。一千邊形有很多種，其中對稱性最高的是正一千邊形。正常情況下，正一千邊形不容易將之與圓形做區別，需經過一定程度的放大才能看出其為一個
-- [六角星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d80acb4332.html) — 六角星，又稱六芒星，是指一種有六隻尖角，並以六條直線畫成的星星圖形，在施萊夫利符號中用{6|2}、2{3}、{{3}}或{6/2}表示，可以視為由兩個正三角形顛倒疊在一起，因此又稱
-- [偽多邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e026b10d2.html) — 在幾何學中，偽多邊形（英語：pseudogon）又稱為超無限邊形，是一種位於雙曲平面上的無限邊形，具有偽多邊形群（pseudogonal group）的對稱性，諾曼·約翰遜將一般的
-- [八角星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-640f9b8860.html) — 八角星，又稱八芒星，是一種有八隻尖角，並以八條直線畫成的星形。
-- [边心距](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d64d717d7.html) — 正多边形的边心距是正多边形的外接圆圆心（同时也是内切圆圆心）到正多边形某一边的距离。正多边形的边心距都相等，并等于其内切圆的半径。
-- [平行多邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bba9595ae3.html) — 平行多邊形（parallelogon）是一種特殊的多邊形，在只靠平移的情形下，可以用平行多邊形密鋪整個平面。
-- [十角星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c215d0fb2.html) — 十角星，又稱十芒星，是指一種有十隻尖角，並以十條直線畫成的星星圖形。
-- [不等邊三角形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0400444c8a.html) — 在幾何學中，不等邊三角形又稱不規則三角形，是指三條邊的長度都不同的三角形。而滿足三邊不等長的三角形同時也會滿足三個角不相等，反之亦然。
-- [扭歪無限邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1df8abcf32.html) — 在幾何學中，扭歪無限邊形（英語：Skew apeirogon）又稱歪斜無限邊形、撓無限邊形是一種頂點並非全部共線的無限邊形。
-- [二十四邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fddee46202.html) — 在幾何學中，二十四邊形是指有24條邊和24個頂點的多邊形，其內角和為3960度。二十四邊形有很多種，其中對稱性最高的是正二十四邊形。其他的二十四邊形依照其類角的性質可以分成凸二十四
-- [圓內接多邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a44a999784.html) — 在幾何學中，圓內接多邊形是指存在外接圓的多邊形，且該外接圓能使多邊形的所有頂點都位於該圓的邊界上，換句話說若這個多邊形的所有頂點都共圆，則可稱其為圓內接多邊形。所有的三角形都是圓內
-- [雙心多邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3fd30eeea7.html) — 在幾何學中，雙心多邊形是指同時存在内切圆和外接圓的多邊形，換句話說即存在一個圓，能使該多邊形的每條邊與之相切；也存在另一個圓，能使該多邊形的頂點皆落在該圓上。
-- [凹多边形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-04cc91ca74.html) — 凹多邊形是幾何學的名詞，為多邊形分類中的一類。其特徵為至少有一個内角介於 180∘與 360∘之間（這種角又稱作優角）。注意上述的內角角度不包含 180∘與 360∘，因為會屬於另
-- [星形多邊形](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8a6d168d8.html) — 在幾何學中，星形多邊形是一種外觀有數個向外凸起的非凸多邊形。目前幾何學上尚未有一個廣泛被接受的星形多邊形定義，目前較常見的定義為存在頂點不和相鄰頂點連接的多邊形，或者從一般多邊形透
-
-### 語言學小作品（59 条）
-- [世界文字学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d61189296b.html) — 文字学，也称世界文字学、人类文字学，是语言学的一个部门。以文字为研究对象，研究文字起源、发展、性质、体系與文字的形，音，义之关系、正寫法以及个别文字演变的情况。文字学知识有助于改进
-- [擦音化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0de5fe4b3f.html) — 擦音化（Spirantization）是一個輔音弱化（lenition）的過程。在這個過程裡，塞音和破擦音慢慢被弱化成為了擦音。在有些時候，例如塞音的弱化過程中，會產生原來語言沒有
-- [元音高度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a350f4168.html) — 在語音學和音位學，元音高度（Vowel closesness）指舌頭相對於口腔上部或兩顎的距離。例如高元音[i]和[u]，舌位為高；低元音如[a]，則舌位低。元音的第一共振峰（F1
-- [语言类型学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-144a2bd626.html) — 语言类型学（linguistic typology），语言学的分支学科，研究不同语言的特征并通过这些特征而对其进行分类的一個科學。其理念是相信只有经过跨语言的比较研究才能了解人类语
-- [反尾形符](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39825e732a.html) — 反尾形符（Ogonek、◌̨）是用于鼻音化的元音。形状为软音符“¸”翻转而成。“Ogonek”這個名稱來自波蘭語，意思為“小尾巴”。
-- [內格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-596b5a28d7.html) — 內格（英語：Inessive case，ine）是一種方位語法格。這個格基本上帶有「在…內」的含意，例如「在房子裡」可對應到芬蘭語的「talo·ssa」、愛沙尼亞語的「maja·s
-- [样格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58033ab2f6.html) — 样格（Essive case），表示在某一状态、样子、机能、环境等的语法格，只在乌拉尔语中存在。
-- [乌克兰语拉丁字母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c7729c427.html) — 乌克兰语拉丁字母（烏克蘭語：Українська латинка，羅馬化：Ukrajins'ka latynka）是以拉丁字母拼写的乌克兰语，因为乌克兰语传统上都是以西里尔字母书写
-- [音段](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0a549472a.html) — 語言學中，音段（Segment）指「任何可以在語音流中以物理或聽覺方式識別的離散單元」。這個術語常在語音學和音韻學中表示「一门語言中的最小元素」，这个意思與音位同義。
-- [中國語文學系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b81fd80ed.html) — 中國文學系，或作中國語言文學系、漢語語文學系和華語語文學系，簡稱中文系、漢語系或華語系，是一個隸屬於文學院的科系，主要是培養中文(漢語)語文應用、創作、文學和研究方面的人才。中文系
-- [古文字学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-980853cac5.html) — 古文字学，也稱古文書學（英語：Paleography） ，為研究古代的文字及手稿，以及書體隨時間變化之学科。古文字学屬於文字學、語言學、歷史或考古的學科。
-- [Ye (語言學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b868c5fa5.html) — Ye（ji:）是中古英語詞「thou」的第二人稱複數主格代詞。
-- [梵汉对音](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed7e9d5b2e.html) — 梵汉对音是指历史上用汉字音译梵语词的材料，現學者可以根據其研究古代汉语的语音。
-- [大人的事情](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8d6ca973a.html) — 大人的事情是為了避免直接傳達真實事情，或是不方便明言時，用來迴避問題的隱語。可能指長輩的行為、成年人的行為。例如「大人的事情，小孩不要管」
-- [金门方言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbfef81368.html) — 金门方言是勉语的一种，属于苗瑶语系瑶语支。说金门方言的人自称“金门”等，共有40万人，其中中国多于22万，越南17万。
-- [区域居民称谓词](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8380c36466.html) — 区域居民称谓词（英语：demonym）指一个认明特定地方的居民或本地人的词汇，通常来源于该地方的名称或族群名称。原本用于指称居住于特定区域之居民的称呼用语，而且在拼写上可视为该区域
-- [N元语法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce426ad368.html) — n元语法（英語：n-gram）指文本中连续出现的n个语词。n元语法模型是基于(n-1)阶马尔可夫链的一种概率语言模型，通过n个语词出现的概率来推断语句的结构。这一模型被广泛应用于概
-- [語系關係](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f420067cb5.html) — 語系關係（英語：Genetic relationship，字面意思爲「基因關係」）是語言學中的一個術語，指同語系下多種語言之間的一種關係。英文當中也會稱這種關係爲「譜系關係」（Ge
-- [拟古主义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fd2f9c597.html) — 在语言的使用中，拟古主义（英語：Archaism），也作仿古主义，是指使用如今不再盛行或者只存在于特殊语境之下的表达方式。这种刻意而为的语言使用方式可细分为文學拟古主义（意图仿照古
-- [語言石化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8829dc3036.html) — 語言石化指的是兩個相近的概念，一是保留了該古老語言發音上的特徵但失去了文法規則，另一則是失去了文法上的使用頻率（例如：詞綴），但某些詞彙仍在使用。该概念于1972年由拉里·塞林格提
-- [副語言學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4ad362610.html) — 副語言學（英語：Paralinguistics，或：Paralanguage expression），亦作周邊語言學或半言語學，是元通信（英語：meta-communication
-- [多爾戈波爾斯基詞表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-695affd06a.html) — 多爾戈波爾斯基詞表是語言學家阿哈龍·多爾戈波爾斯基於1964年所編列的詞表。該詞表列出了15個具有高度語義穩定性的詞項，也就是說，這些詞項在語言發展時較不容易被其他詞所取代。該詞表
-- [自然共通語](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e20a110cb8.html) — 自然共通語（古希臘語：κοινή，羅馬化：koiné，直译：「共同的」），亦稱「共通語」、「折衷共同語」， 是指一種語言中的多個方言經過互相交流後，自然而然演化並且形成一種折中的共
-- [語義場](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6144be2d73.html) — 語義場（英語：semantic field、德語：Wortfeld）指的是一系列以語義分組的詞語的語義類聚，或是具有共同義素的詞語組成的集合。
-- [义素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d04f811950.html) — 义素（英語：Seme）指语义学中可识别的最小意义单位。义位指语义学中能够独立运用的最小意义单位，义位由若干个义素组成。义素与义位的关系类似于音素和音位的关系。
-- [M̐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54d8794545.html) — 字母M̐（小寫字母m̐），是衍生的拉丁字母，用於阿薩姆語、孟加拉語、北印度語、古吉拉特語、馬拉地語、尼泊爾語、奧里亞語和泰盧古語的羅馬化（以標音爲主）。 它由以仰月點修飾的字母M組
-- [人民 (德语)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9ff58e945.html) — Volk（德語發音：[fɔlk]）是一个常见的德语单词，有人民、民族等意思，和英语单词folk（有人们、民俗的意思）同源。在英语或法语里，“Volk”是一个纳粹术语，专门指代纳粹德
-- [塔格巴努瓦字母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-accecde98e.html) — 塔格巴努瓦字母是菲律賓的本土文字之一，被塔格巴努瓦人和巴拉望人作為他們的民族書寫系統。
-- [語言與言語](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f2cab45a7.html) — 言语（法語：parole）是个语言学术语，由费迪南·德·索绪尔创造，是一个与语言（法語：langue）相对立的概念──“语言”指说话者约定俗成而共同使用的语言系统或结构（含语言单位
-- [塞擦音](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d4118f22d.html) — 塞擦音（英語：affricate）、破擦音或破裂摩擦音，輔音發音方法的一種，由塞音及同部位產生的擦音（經常是同部位發出的輔音）構成。
-- [鼻濁音](https://feng20100326.github.io/obscure-knowledge/entries/wiki-574f8fe5a5.html) — 鼻濁音（日語：鼻濁音／びだくおん，羅馬化：bidakuon）是日語濁音子音發音時，由鼻發音所產生的聲音。只有が行（か行濁音）有可能用鼻濁音的方式發音，以國際音標符號為/ŋ/。
-- [俗字](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7d4587f02.html) — 俗字，又稱俗寫，指流行於民間，寫法有別於正字的另一種字體。
-- [康沃尔英语](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4db0e80e03.html) — 康沃尔英语是英语的一个方言，使用者是居住在康沃尔的康沃尔人。该方言一定程度上受康沃尔语影响，经常包括借自康沃尔语的词汇。它不仅在词汇和语法上有特色，还包括了一系列东西南北不同的口音
-- [平安 (希伯来语)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06725e6d13.html) — 平安（希伯來語：שָׁלוֹם，羅馬化：shalom；犹太-罗曼语支／以色列希伯來語： Shalom；阿什肯納茲希伯來語／意第绪语：Sholem、 Shoilem、 Shulem）
-- [西瑙高羅語](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cb581af6d.html) — 西瑙高羅語(Sinaugoro)是一種通行於巴布亞新幾內亞中央省的南島語系語言，與莫图语等同屬西瑙高羅─克阿帕拉語言的一種，使用者約18,000人。
-- [頭韻法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-231a129c41.html) — 頭韻法（Alliteration）是西方詩歌裡的一種押韻形式，它是說一行韻文或一首詩的好幾個詞的頭一個字母輔音不斷重複，這樣形成了一個韻律。像一個有名的英語繞口令:Peter pi
-- [历史现在时](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5308e2fc13.html) — 在语言学与修辞学中，历史现在时（在《牛津英语词典》中为historic present，在《韦氏词典》中为historical present），或称戏剧现在时（英語：dramat
-- [主題 (語言學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9620773d4a.html) — 語言學中，主題（德語：Thema）或話題（英語：topic）是指，句子中用於表示陳述中心的成分。在主題優先語言中，主題往往相比主語更加重要。
-- [拼寫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d0537ea3e.html) — 拼寫狹義上指以一定規則組合字母形成一個詞的過程，以及所組合成的字母列。特定語言依習慣或規範所形成的拼寫的標準，是此語言正字法的重要組成部分。通常一個詞的拼寫是來自於某個時期該語言的
-- [比较格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-afbb49f6f1.html) — 比较格（Comparative case）是对事物标注比较关系的语法格。比较格可用作比较级，还可表达像某种事物、更具有某种事物性质的意义。
 
 ---
 
