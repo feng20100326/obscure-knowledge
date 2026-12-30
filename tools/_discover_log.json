@@ -572,7 +572,7 @@
   "MCP server 端到端可用性修复：fetch 间歇 ECONNRESET 已加重试（3/3 成功）",
   "llmstxthub.com PR #3429（已创建，CodeRabbit 通过，等维护者合并）",
   "YuzeHao2023/Awesome-MCP-Servers PR #1506（已创建，中文社区列表）",
-  "官方 MCP Registry 收录到 v1.8.0（14501 条 / 795 分类，status=active、isLatest=true；历史版本 v1.7.0/v1.6.0/v1.5.0/v1.4.0/v1.3.0/v1.2.0 均 active）",
+  "官方 MCP Registry 收录到 v1.9.0（15901 条 / 911 分类，status=active、isLatest=true；历史版本 v1.8.0/v1.7.0/v1.6.0/v1.5.0/v1.4.0/v1.3.0/v1.2.0 均 active）",
   "tolkonepiu/best-of-mcp-servers PR #1407 已创建（447 stars，按其规则先 star 再改 projects.yaml）",
   "scan_lists3.py 自动发现 MCP 列表：手写候选已穷尽，改用 GitHub 搜索 API 发现 → 71 候选 / 49 可攻",
   "仓库补 LICENSE（代码 MIT + 条目内容 CC BY-SA 4.0），目录站要 SPDX 许可时不再缺件",
