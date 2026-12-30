@@ -90,8 +90,9 @@ def main():
     deadline = time.time() + 900
     rerun_count = 0
     MAX_RERUN = 3        # 允许多次重跑（12-15：连续两次异常时一次不够）
-    MAX_REDISPATCH = 3   # 卡在 queued 时的重新调度次数
+    MAX_REDISPATCH = 3   # 一个 run 都没有时的主动调度次数
     queued_since = None
+    queued_deadline = time.time() + 3600   # 排队最多等 60 分钟
     last_run_id = None
     while time.time() < deadline:
         run = latest_run()
@@ -122,26 +123,22 @@ def main():
                 rerun_count += 1
                 time.sleep(30)
                 continue
-            # 【12-31 新增】run 长时间卡在 queued：账号级 Actions 预算/额度被拦时就是这个症状
-            # （12-31 实测：账号的 Actions 预算规则额度 $0.00 → 100% → "Usage blocked"，
-            #   所有 run 无限排队；对照实验：不使用 environment 的工作流同样卡住 → 账号级）。
-            # 这里主动取消旧 run 并重新 dispatch 一个新的：额度放开后新 run 能直接跑起来。
+            # 【12-31 修正】run 长时间卡在 queued：**不要再取消它**。
+            # 12-31 实测：真正的原因是 GitHub 托管 runner **调度拥堵**（run 排队 30~50 分钟才被调度），
+            # 而**不是**账号额度被拦 —— 事后复查 Budgets 页，那条 Actions 预算仍是
+            # 「$0.00 / 100% / Usage blocked」，而部署照样成功（说明公开仓库的免费分钟
+            # 不受该预算限制）。
+            # 关键教训：取消一个排队中的 run 再重新 dispatch，等于**把它重排到队尾**，
+            # 反而可能拖慢调度。所以这里改成**耐心等**（延长守护期限），只在
+            # 「一个 run 都没有」时才主动 dispatch 一次。
             if st == 'queued':
                 if run['id'] != last_run_id:
                     last_run_id = run['id']
                     queued_since = time.time()
-                    print('  → run 卡在 queued（账号级额度/预算被拦时的典型症状），'
-                          '将在 8 分钟后取消并重新调度')
-                elif time.time() - queued_since > 480 and rerun_count < MAX_REDISPATCH:
-                    print('  → queued 超 8 分钟：取消旧 run 并重新 dispatch')
-                    gh('POST', f'/repos/{REPO}/actions/runs/{run["id"]}/cancel')
-                    time.sleep(8)
-                    print('  → dispatch ->', redispatch())
-                    rerun_count += 1
-                    last_run_id = None
-                    queued_since = None
-                    time.sleep(30)
-                    continue
+                    print('  → run 卡在 queued（GitHub runner 调度拥堵）：耐心等，不取消重排')
+                # 排队期间把守护期限顺延，最多等 60 分钟
+                if time.time() < queued_deadline:
+                    deadline = max(deadline, time.time() + 60)
         else:
             print('  暂无工作流记录')
             if rerun_count < MAX_REDISPATCH:
