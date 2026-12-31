@@ -1070,12 +1070,16 @@ except Exception as e:
 # ---------------------------------------------------------------------------
 try:
     _ver = _srv.get('version', 'latest')
+    # ghcr.io 上的镜像 tag 带 v 前缀（v1.9.0 / v2.0.0），
+    # 而 server.json 里的版本号不带 v —— 12-31 实测：不带 v 的 tag 拉不到清单
+    # （manifest unknown），安装命令是坏的。这里统一补 v。
+    _tag = _ver if (_ver == 'latest' or _ver.startswith('v')) else 'v' + _ver
     _mcp_cfg = {
         "mcpServers": {
             "obscure-knowledge": {
                 "command": "docker",
                 "args": ["run", "-i", "--rm",
-                         "ghcr.io/feng20100326/obscure-knowledge-mcp:" + _ver],
+                         "ghcr.io/feng20100326/obscure-knowledge-mcp:" + _tag],
                 "env": {"OBSCURE_SITE": site_url('')}
             }
         }
@@ -1083,8 +1087,38 @@ try:
     (ROOT / 'mcp.json').write_text(
         json.dumps(_mcp_cfg, ensure_ascii=False, indent=2) + '\n',
         encoding='utf-8', newline='\n')
-    print('已生成 mcp.json（docker 包运行器形态，tag=%s）' % _ver)
+    print('已生成 mcp.json（docker 包运行器形态，tag=%s）' % _tag)
 except Exception as e:
     print('生成 mcp.json 失败：%s' % e)
+
+# ---------------------------------------------------------------------------
+# .claude-plugin/plugin.json（12-31 新增）：Claude Code 插件清单。
+# 与 .cursor-plugin/plugin.json 同源（字段取自 mcp/server.json），
+# 但多一段内联 mcpServers（Claude Code 插件清单支持内联 MCP 服务器，
+# 官方文档示例用 ${CLAUDE_PLUGIN_ROOT} 指向插件根下的脚本）。
+# 目的：让 Claude Code 插件市场类目录（awesome-claude-plugins 等）
+# 能扫到我们 —— 它们的收录机制就是扫仓库里的 .claude-plugin/plugin.json。
+# ---------------------------------------------------------------------------
+try:
+    _claude_dir = ROOT / '.claude-plugin'
+    _claude_dir.mkdir(exist_ok=True)
+    _claude_manifest = dict(_manifest)
+    _claude_manifest['author'] = {
+        "name": _srv.get("author", "feng20100326"),
+        "url": "https://github.com/feng20100326",
+    }
+    _claude_manifest['mcpServers'] = {
+        "obscure-knowledge": {
+            "command": "node",
+            "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/server.mjs"],
+            "env": {"OBSCURE_SITE": site_url('')},
+        }
+    }
+    (_claude_dir / 'plugin.json').write_text(
+        json.dumps(_claude_manifest, ensure_ascii=False, indent=2) + '\n',
+        encoding='utf-8', newline='\n')
+    print('已生成 .claude-plugin/plugin.json（version=%s）' % _claude_manifest['version'])
+except Exception as e:
+    print('生成 .claude-plugin/plugin.json 失败：%s' % e)
 
 print(f'生成完成: {len(ENTRIES)} 条目 / {len(cats)} 分类 / {len(shards)} sitemap分片 / {len(urls)} URL（含.md）')

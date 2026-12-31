@@ -1,8 +1,9 @@
-﻿# -*- coding: utf-8 -*-
-"""楠岃瘉 TensorBlock PR #12422 鐨?diff 鍐呭涓庣姸鎬侊紝骞跺鏌ユ墍鏈?PR銆?""
+# -*- coding: utf-8 -*-
+"""Check the state of all external-directory PRs/entries for obscure-knowledge."""
 import json
 import ssl
 import subprocess
+import time
 import urllib.request as u
 
 CTX = ssl.create_default_context()
@@ -14,6 +15,14 @@ OPENERS = [
     u.build_opener(u.ProxyHandler(PROXY), u.HTTPSHandler(context=CTX)),
 ]
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+
+PRS = [
+    ('punkpeye/awesome-mcp-servers', 24064),
+    ('TensorBlock/awesome-mcp-servers', 12422),
+    ('tolkonepiu/best-of-mcp-servers', 1407),
+    ('thedaviddias/llms-txt-hub', 3996),
+    ('YuzeHao2023/Awesome-MCP-Servers', 1506),
+]
 
 
 def gh_token():
@@ -29,7 +38,6 @@ def gh_token():
 def api(path, tok, tries=4):
     h = {'Authorization': 'Bearer ' + tok, 'User-Agent': 'dsh',
          'Accept': 'application/vnd.github+json'}
-    import time
     for i in range(tries):
         for o in OPENERS:
             try:
@@ -43,33 +51,54 @@ def api(path, tok, tries=4):
 
 def main():
     tok = gh_token()
-    print('########## A. TensorBlock PR #12422 ##########')
-    pr = api('/repos/TensorBlock/awesome-mcp-servers/pulls/12422', tok)
-    print('  state=%s merged=%s mergeable_state=%s' % (
-        pr.get('state'), pr.get('merged'), pr.get('mergeable_state')))
-    print('  url:', pr.get('html_url'))
-    print('  head:', (pr.get('head') or {}).get('label'), '| base:', (pr.get('base') or {}).get('ref'))
-    print('  changed_files=%s +%s/-%s' % (
-        pr.get('changed_files'), pr.get('additions'), pr.get('deletions')))
-    print('  title:', pr.get('title'))
-    files = api('/repos/TensorBlock/awesome-mcp-servers/pulls/12422/files', tok)
-    if isinstance(files, list):
-        for f in files:
-            print('  FILE:', f.get('filename'))
-            print('  PATCH:', (f.get('patch') or '')[:900])
+
+    print('########## A. PR status ##########')
+    for repo, num in PRS:
+        p = api('/repos/%s/pulls/%d' % (repo, num), tok)
+        print('  %-44s #%-6s state=%-8s merged=%-6s mergeable=%-10s updated=%s' % (
+            repo, num, p.get('state'), p.get('merged'), p.get('mergeable_state'),
+            p.get('updated_at')))
+        if p.get('merged'):
+            print('      merged_at=%s url=%s' % (p.get('merged_at'), p.get('html_url')))
+        elif p.get('state') == 'closed':
+            print('      closed_at=%s url=%s' % (p.get('closed_at'), p.get('html_url')))
 
     print()
-    print('########## B. 鍏ㄩ儴 PR 鐘舵€?##########')
-    # 銆?2-27 鏂板銆慴est-of-mcp-servers PR #1407锛?47 stars锛?026-12-26 鎻愬嚭锛?    for repo, num in (('punkpeye/awesome-mcp-servers', 24064),
-                      ('TensorBlock/awesome-mcp-servers', 12422),
-                      ('tolkonepiu/best-of-mcp-servers', 1407),
-                      ('thedaviddias/llms-txt-hub', 3996),
-                      ('YuzeHao2023/Awesome-MCP-Servers', 1506)):
-        p = api('/repos/%s/pulls/%d' % (repo, num), tok)
-        print('  %-44s #%-6s %-6s merged=%-6s %s' % (
-            repo, num, p.get('state'), p.get('merged'), p.get('mergeable_state')))
+    print('########## B. mcpHQ issue #2344 (bot pickup) ##########')
+    iss = api('/repos/mcpHQ/awesome-mcp-servers/issues/2344', tok)
+    print('  state=%s comments=%s updated=%s' % (
+        iss.get('state'), iss.get('comments'), iss.get('updated_at')))
+    print('  title:', iss.get('title'))
+
+    # any PR in mcpHQ that mentions obscure-knowledge
+    found = api('/search/issues?q=repo:mcpHQ/awesome-mcp-servers+obscure-knowledge+in:title,body+type:pr', tok)
+    items = (found.get('items') or [])
+    if items:
+        for it in items:
+            print('  PR HIT:', it.get('number'), it.get('state'), it.get('html_url'),
+                  '| updated', it.get('updated_at'))
+    else:
+        print('  no PR in mcpHQ referencing obscure-knowledge yet')
+
+    # latest comments on the issue (bot replies)
+    cmts = api('/repos/mcpHQ/awesome-mcp-servers/issues/2344/comments', tok)
+    if isinstance(cmts, list):
+        for c in cmts[-6:]:
+            body = (c.get('body') or '').replace('\r', ' ')
+            body = ' '.join(body.split())[:300]
+            print('  COMMENT by %s @ %s: %s' % (
+                (c.get('user') or {}).get('login'), c.get('updated_at'), body))
+
+    print()
+    print('########## C. fork branches prepared by the bot ##########')
+    branches = api('/repos/feng20100326/awesome-mcp-servers/branches?per_page=100', tok)
+    if isinstance(branches, list):
+        names = [b.get('name') for b in branches
+                 if 'obscure' in (b.get('name') or '').lower()]
+        print('  matching branches:', names if names else '(none)')
+    else:
+        print('  (fork branch listing unavailable)')
 
 
 if __name__ == '__main__':
     main()
-
