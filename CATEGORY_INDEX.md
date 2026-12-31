@@ -1,6 +1,6 @@
 # 偏门知识志 · 完整分类索引
 
-共 1186 个分类、19401 条知识。本文件由 tools/build.py 自动生成。
+共 1208 个分类、20101 条知识。本文件由 tools/build.py 自动生成。
 
 ### 中药（176 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事實上，四物湯只要有血虛症狀，男女都可以喝，血虛症狀是中醫名詞
@@ -2283,6 +2283,120 @@
 - [政治语言学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2567a293a8.html) — 政治语言学（英语：political linguistics）是由语言学和政治学交叉形成的一门新兴语言学分支学科，研究语言和政治之间的共变关系，它与社会语言学和媒体语言学之间有着密切的联系。主要采用的研究方法是话语分析法。在研究政治语言学时
 - [行间注释](https://feng20100326.github.io/obscure-knowledge/entries/wiki-876ab2831f.html) — 在语言学和教育学中，行间注释是放置在行间的一系列简短解释（例如定义或发音），如在原文和其翻译之间的行间注释。进行注释后，每行原文都会有一行或多行相应的转录文本，称为行间注释文本（interlinear glossed text，IGT）—简
 
+### 史前爬行類小作品（112 条）
+- [米勒古蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fea0ce24ed.html) — 米勒古蜥屬（屬名：Milleretta）是種小型、快速移動的爬行動物，屬於米勒古蜥科，生存於晚二疊紀長興階的南非，約2億5000萬年前。米勒古蜥的化石是被發現於巴爾福組（Balfour Formation）地層。
+- [馬拉鱷龍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcf8786c36.html) — 馬拉鱷龍屬（屬名：Marasuchus，意為「長耳豚鼠般的鱷魚」）是種類似恐龍的鳥頸類主龍，化石發現於阿根廷的Chañares組地層，相當於三疊紀晚期的卡尼階。馬拉鱷龍是種小型爬行動物，身長大約是40公分。
+- [克罗斯比龙属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1ac026b5b.html) — 克羅斯比龍（學名：Crosbysaurus）是種分類未定的主龍形下綱動物，最初被認為是種原始鳥臀目恐龍，目前只有發現牙齒。克羅斯比龍生存於三疊紀晚期的德克萨斯州。
+- [箭齒龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc47a58add.html) — 箭齒龍（學名：Belodon）意為「箭狀牙齒」，是植龍目的一個屬，生存於三疊紀晚期，化石發現於歐洲。模式種是B. plieningeri，是在1844年由克莉斯汀·艾瑞克·赫爾曼·汪邁爾（Christian Erich Hermann vo
+- [派克鱷科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1aef57f94d.html) — 派克鱷科（Euparkeriidae）是原始主龍形下綱的一科，是群小型、肉食性動物，生存於三疊紀的安尼阶到卡尼阶。派克鱷科的化石已在南非、俄羅斯發現。不同於引鱷科，派克鱷科體型很小、身體修長，在身理機能上可以二足行走。
+- [兔鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ccf4b4e9a6.html) — 兔鱷屬（屬名：Lagosuchus）是種生存於三疊紀的小型主龍類，生存年代相當於 2 億 3500 萬年前，發現於阿根廷拉里奧哈省 Rio Chanares 的 Chañares 組。牠通常被認為與恐龍關係密切，可能是恐龍形態類（Dinos
+- [貝尼薩爾鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c9bf4c94b.html) — 貝尼薩尔鱷屬（學名：Bernissartia，意思為“來自貝尼萨尔的”）或译伯尼斯鳄，是鱷形超目新鱷類的一屬，生存於白堊紀早期的西班牙與比利時，約1億3000萬年前。
+- [鷗龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c035a50be.html) — 鷗龍屬（屬名：Lariosaurus; Mostro di Lierna）又名豆象龍或賴瑞龍，是已滅絕鰭龍超目的一屬，生存於三疊紀的西班牙、義大利北部、法國、瑞士、中國，屬於幻龍目，身長約60公分，是最小的幻龍類之一。學名是在1847年命名
+- [埃爾金龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ce020e376.html) — 埃爾金龍屬（屬名：Elginia）又名愛爾基泥龍，是種鋸齒龍類：身長約3公尺的二疊紀晚期副爬行動物。埃爾金龍是種矮小的物種，身長約2公尺，化石發現於蘇格蘭馬里地區的埃爾金和中国内蒙古。牠們的頭上有數根針狀物，有兩根特別突出於頭部後方。這些尖
+- [引鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14768d26a1.html) — 引鱷屬（屬名：Erythrosuchus）是已滅絕主龍形類爬行動物的一屬，生存於三疊紀早到中期的南非。
+- [大洋龍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb02057956.html) — 大洋龍（屬名：Halisaurus）是海生爬行動物滄龍科其中的一個屬，大洋龍的體型比起其他滄龍類是相對較小，身長約3-4公尺。在1869年，奧塞內爾·查利斯·馬什命名這個屬。之後在1870年由馬什改名為Baptosaurus，因為他發現輻鰭
+- [科馬約鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5260b0aee4.html) — 科馬約鱷屬（學名：Comahuesuchus，意為「科馬約鱷魚」）是小型的鱷形類，為科馬約鱷科的模式屬，可能也是唯一的屬，生存於晚白堊世。本屬僅含單一物種短面科馬約鱷，得名自其寬而短的臉部，化石發現於阿根廷內烏肯省與內格羅河省交界地帶附近的
+- [马任加鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b23b2757c4.html) — 馬任加鱷（屬名：Mahajangasuchus）是種已滅絕的鱷類，擁有鈍、圓錐狀牙齒。模式種是M. insignis，生存於白堊紀晚期。馬任加鱷的化石是在馬達加斯加北部的梅法拉諾組發現。馬任加鱷的身長估計可達約3公尺，體重估計可達360公斤
+- [迦梨鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e69fb38669.html) — 迦梨鱷（學名：Kalisuchus）意為「迦梨鱷魚」，是種古鱷科動物。化石發現於澳洲昆士蘭州中部的阿卡迪亞組（Arcadia Formation），年代為三疊紀早期。迦梨鱷是以印度破壞女神「迦梨」（又名时母）為名，意指頭骨、脊椎、四肢、肩帶
+- [加斯馬吐鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d50be65d95.html) — 加斯馬吐鱷屬（學名：Chasmatosuchus）是種大型主龍形類動物，生存於三疊紀早期的俄羅斯歐洲部份。加斯馬吐鱷是已知最早的主龍形類之一。牠們身長2公尺，被認為行為類似現代鱷魚。加斯馬吐鱷有兩個明顯的特徵：上頜前端往下彎曲，可協助咬住獵
+- [始蜥目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c70b9d64cd.html) — 始蜥目（學名：Eolacertilia）意為「開端蜥蜴」，是群已滅絕雙孔亞綱爬行動物，屬於鱗龍形下綱演化支，生存於二疊紀晚期到三疊紀晚期。目前無法確定始蜥目是否為天然演化支，或是垃圾箱类群。始蜥目包含孔耐蜥科、Paliguanidae。過去
+- [包魯鱷科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85b69fb111.html) — 包魯鱷科（Baurusuidae）是中真鱷類的一科，生存於白堊紀晚期。包魯鱷科是群陸生、肉食性鱷形類。化石已在南美洲（巴西與阿根廷）、印度。包魯鱷科的定義為：包魯鱷與Stratiotosuchus的最近共同祖先，以及其最近共同祖先的所有後代
+- [恐蛇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7106e60236.html) — 恐蛇屬（學名：Dinilysia）是一屬已經滅絕的泛蛇类，生存於白堊紀晚期（科尼亞克階），分布於南美洲，其化石於阿根廷被發現。
+- [阿玛加鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58c075fa7f.html) — 阿瑪加鱷（學名：Amargasuchus）是種已滅絕鱷類，屬於鱷形超目的特里玛鳄科。化石發現於阿根廷的La Amarga地層，年代屬於白堊紀早期（巴列姆階到阿普第階）。阿瑪加鱷與蜥腳類、阿貝力龍科、劍龍類…等恐龍共同生存於史前的內烏肯盆地，
+- [跳足鱷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45e34678d6.html) — 跳足鱷（學名：Hallopus）使種史前爬行動物，是由奧塞內爾·查利斯·馬什（Othniel Charles Marsh）在1881年命名，當時被歸類於恐龍。跳足鱷可能是種史前鱷類，或可能是種更原始的伪鳄类，或是準噶爾鱷的近親。跳足鱷是種小
+- [鐮龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-397d10f33a.html) — 鐮龍屬（屬名：Drepanosaurus）是種史前爬行動物，屬於鐮龍類（Drepanosauromorpha），生存於三疊紀晚期的義大利。目前只有發現一個標本，缺少頭部與頸部。鐮龍可能是種樹棲動物，以昆蟲為食。
+- [遼西龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d2a4333f0.html) — 遼西龍屬（學名：Liaoxisaurus）是種已滅絕水生爬行動物，屬於離龍目的Simoedosauridae科，外形類似現代鱷魚。化石是一個部分身體骨骼，發現於中國遼寧省朝陽縣的九佛堂組，地質年代為白堊紀的阿普第階。模式種是朝陽遼西龍（L.
+- [汾河鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b40ee95fa0.html) — 汾河鱷屬（學名：Fenhosuchus）是主龍形類爬行動物的一屬，化石發現於中國山西省的臨汾市，生存年代為三疊紀安尼阶。汾河鱷可能是個嵌合體，由數種不同動物所構成，其中某些化石已被鑑定屬於勞氏鱷科。汾河鱷的跟骨似乎屬於引鱷科，或是其他基礎主
+- [長齒蛇龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bcf98e832.html) — 長齒蛇龍屬（學名：Macrodontophion）意為「有長牙齒的蛇」，是種史前爬行動物，化石是一顆牙齒，發現於烏克蘭，地質年代為侏儸紀晚期。長齒蛇龍是在1834年由Zborzewsky所敘述、命名，當時並沒有建立種名，目前的狀態是疑名。長
+- [艾爾加奈鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-301489a13a.html) — 艾爾加奈鱷屬（學名：Arganasuchus）是勞氏鱷科的一屬，化石發現於摩洛哥的艾爾加奈（Argana），地質年代為三疊紀晚期。艾爾加奈鱷的化石是在1970年代發現，包含部分下頜、頸椎、以及骨盆，當時被歸類於鐵沁鱷。在2007年，這些化石
+- [阿希利龍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4de68ee690.html) — 阿希利龍（學名：Asilisaurus kongwe）是阿希利龍屬的目前已知的唯一一種，是種已滅絕鳥頸類主龍爬行動物，屬於恐龍形類的西里龍科。阿希利龍的化石被發現於坦尚尼亞，地質年代為三疊紀中期的安尼西階，約2億4300萬年前。
+- [洛馬鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d1f0d1d2e.html) — 洛馬鱷屬（屬名：Lomasuchus）是中真鱷類佩羅鱷科的一屬，生存於白堊紀晚期的南美洲。
+- [坎迪多齒鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e26d7dbb4.html) — 坎迪多齒鱷屬（屬名：Candidodon）是鱷形超目諾托鱷類的ㄧ屬，生存於白堊紀早期的巴西。屬名意為「Cândido的牙齒」，是以巴西科學家Cândido Simões Ferreira為名。
+- [卡拉穆魯鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e7cbf74194.html) — 卡拉穆魯鱷屬（屬名：Karamuru）是副鳄形类迅猛鱷科的一屬，生存於三疊紀中期的巴西。卡拉穆魯鱷是種大型肉食性動物，身長估計約7公尺，體重估計約700公斤。
+- [府谷鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ef791735e.html) — 府谷鱷屬（屬名：Fugusuchus）是主龍形下綱引鱷科的一屬，是生存年代最早、最原始的引鱷科之一。府谷鱷的唯一化石發現於中國山西省的鶴山口組地層，地質年代屬於三疊紀早期。這個化石（編號GMB V 313）是一個部完整頭顱骨、部分右前肢、以
+- [七鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74d3dc7e4e.html) — 七鱷屬（屬名：Heptasuchus）是副鳄形类勞氏鱷科的一屬，生存於三疊紀晚期的北美洲。
+- [阿吐波鱷科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17356963db.html) — 阿吐波鱷科（Atoposauridae）是鱷形超目新鱷類的一科，是群外表類似鱷魚的主龍類，生存於晚侏罗世到晚白垩世的法國、西班牙、葡萄牙、羅馬尼亞、德國、哈薩克、英國、美國、喀麥隆、泰國。
+- [卡臘套鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a78ba1969a.html) — 卡臘套鱷屬（學名：Karatausuchus）是鱷形超目的一屬，生存於侏羅紀晚期（牛津階到啟莫里階）的哈薩克。
+- [坎德拉里蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0039ca9237.html) — 坎德拉里蜥屬（學名：Candelaria）是前稜蜥形目歐文蜥科的一屬，是在1946年由Llewellyn Ivor Price發現於巴西南大河州的坎德拉里，是第一個發現於Paleorrota地質公園的前稜蜥形目化石。坎德拉里蜥的身長約40公
+- [兔蜥科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-667d5e8214.html) — 兔蜥科（學名：Lagerpetidae）是翼龍目的早期近親，生存於三疊紀中晚期（拉丁階到诺利阶）的阿根廷、巴西及美國亞利桑那州、新墨西哥州與德克萨斯州。
+- [滇東龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8c8e5d744.html) — 滇東龍屬（學名：Diandongosaurus）是種已滅絕海生爬行動物，是鰭龍超目的一屬，化石被發現於中國雲南省羅平縣的關嶺組上段，地質年代屬於三疊紀中期的安尼西階。正模標本（編號IVPP V 17761）是一個完整、關節仍連接的頭顱骨、身
+- [漢江蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0dfa73cdcc.html) — 漢江蜥屬（屬名：Hanosaurus）是種已滅絕海生爬行動物，為腫肋龍類的一屬，化石發現於中國湖北省，屬於三疊紀早期的嘉陵江組地層。在1972年，楊鍾健將化石進行敘述、命名，模式種是湖北漢江蜥（H. hupehensis）。
+- [高尔顿龙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d817f18c5e.html) — 高爾頓龍（學名Galtonia）是伪鳄类的一個屬，生存於三疊紀晚期的北美洲，過去曾被歸類於偽鱷亞目。化石發現於美國賓夕法尼亞州，並由愛德華·德林克·科普在1878年首先描述、命名。
+- [纖肢龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c1062cca3.html) — 纖肢龍屬（學名：Araeoscelis）是種已滅絕的雙孔類爬行動物，是最早的雙孔亞綱之一，生存於二疊紀的美國。
+- [色雷斯龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74e0167275.html) — 色雷斯龍屬（屬名：Ceresiosaurus）意為「賽爾斯的蜥蜴」，是種已滅絕海生爬行動物，屬於鰭龍超目的幻龍目。色雷斯龍的化石在歐洲發現，並由Bernhard Peyer在1931年所命名。
+- [加利福尼亞魚龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40ba040782.html) — 加利福尼亞魚龍屬（屬名：Californosaurus）是一種生存在三疊紀诺利阶的魚龍類，化石發現於加州的下Hosselkus石灰岩層。是目前已知最原始的真魚龍類。
+- [硬椎龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-706cf56d3d.html) — 硬椎龍屬（屬名：Clidastes）又名克利龍、鎖椎龍或耀炬龍，屬名意為「鎖住的脊椎」，是滄龍科的一個屬，生存於白堊紀晚期。
+- [盔齒龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-962718ad46.html) — 盔齒龍屬（屬名：Acerosodontosaurus）是種已滅絕雙孔亞綱爬行動物，屬於楊氏蜥形目坦噶蜥科，生存於二疊紀晚期的馬達加斯加，可能是種半水生爬行動物。目前僅發現一個部分身體骨骼、部分四肢、被擠壓破碎的頭顱骨，是個未成年個體。盔齒龍
+- [梳棘龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb360287c5.html) — 梳棘龍屬（學名：Ctenosauriscus）是種已滅絕主龍類，屬於副鱷形類，生存於三疊紀早期的歐洲，背部有背帆。梳棘龍原名為Ctenosaurus，但已有其他動物使用，故改名為Ctenosauriscus。屬名意為「梳子蜥蜴」。
+- [戈壁鱷科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1532c3208.html) — 戈壁鱷科（學名：Gobiosuchidae）是鱷形超目的一科，生存於白堊紀晚期的蒙古戈壁沙漠。
+- [瓜拉尼鱷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19d8e92aa3.html) — 瓜拉尼鱷（學名：Guarinisuchus）是種海生鱷類，屬於森林鱷科，生存於古新世早期的巴西，約6200萬年前。模式種是莫里茲瓜拉尼鱷（G. munizi）。
+- [湖北鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a80941eed.html) — 湖北鱷屬（屬名：Hupehsuchus）是已滅絕海生爬行動物，生存於早三疊世奧倫尼克期，化石發現於中國湖北省南漳縣巡檢鎮，以及秭歸縣茅坪鎮。湖北鱷的身長約1公尺，外形類似其近親南漳龍。湖北鱷與南漳龍有許多不同特徵，例如：湖北鱷的背部真皮板較
+- [深椎龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7931a71ad.html) — 深椎龍屬（學名：Bathyspondylus）是蛇頸龍目的一屬，生存於侏儸紀晚期（啟莫里階）的英格蘭威爾特郡的斯溫頓。深椎龍的化石是在1774年發現，在1982年命名。深椎龍的化石只有脊椎，因此古生物學家無法確定深椎龍的歸類。。
+- [崖蜥科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec90b8b45d.html) — 崖蜥科（Aigialosauridae）在希臘文意為「海岸蜥蜴」，是滄龍超科的一科，是群生存於白堊紀晚期的半水生爬行動物，也是滄龍物種的早期形態。其體型還明顯的保有一般蜥蜴的形狀，也沒有完全適應水生生活。
+- [平齿龙属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7b8cdcb34.html) — 平齒龙（學名：Liodon）是滄龍科的一屬，生存於白堊紀晚期。平齒蜥的化石已在非洲、亞洲、歐洲、北美洲、南美洲、紐西蘭等地發現。理查·歐文（Richard Owen）最初將平齒蜥命名為Leiodon，後來發現已有一屬鯊魚使用這個名稱，因此改
+- [闊堅齒鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d650c8648.html) — 闊堅齒鱷屬（學名：Eutretauranosuchus）屬於中真鱷類的稜角鱗鱷科。化石發現於美國科羅拉多州的花園公園、乾梅薩採石場，以及懷俄明州的科摩崖。目前已發現數個標本。
+- [犰狳鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa353a3bc2.html) — 犰狳鱷屬（學名：Armadillosuchus）是種已滅絕鱷類，屬於鱷形超目的泥炭鱷科，化石發現於巴西包魯盆地，年代為白堊紀晚期。
+- [吉尔克里斯特鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d6b2d0776.html) — 吉爾克里斯特鱷（學名：Gilchristosuchus）是種已滅絕新鱷類，化石發現於加拿大亞伯達省的米爾克河組上層，年代為白堊紀晚期（桑托階最後一期，或是坎潘階最早一期）。吉爾克里斯特鱷是在1993年由吳肖春、Donald R. Brink
+- [盎格魯鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30c9cf6db2.html) — 盎格魯鱷屬（學名：Anglosuchus）是種已滅絕鱷類，屬於中真鱷類的大頭鱷科。盎格魯鱷目前有兩個種，都是由古生物學家理查·歐文（Richard Owen）在1884年命名，當時是狹蜥鱷的兩個種。在1942年，這兩個種被建立為新屬，盎格魯
+- [庫約鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-655c8a531c.html) — 庫約鱷屬（學名：Cuyosuchus）是種已滅絕爬行動物，屬於主龍形類，化石發現於阿根廷門多薩省的Cachueta地層，地質年代為三疊紀晚期。正模標本（編號MCNAM 2669）是一個部分骨骼，包含：26節脊椎、肋骨、部分肩帶、部分骨盆、肱
+- [埃布拉赫鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb5060ced0.html) — 埃布拉赫鱷屬（學名：Ebrachosuchus）是種原始植龍目，化石發現於德國的Blasensandstein地層，地質年代為三疊紀晚期的卡尼階。屬名是以化石發現地的埃布拉赫市（Ebrach）為名。
+- [科荷馬鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e46574ccb0.html) — 科荷馬鱷屬（學名：Coahomasuchus）是堅蜥目鍬鱗龍科的一屬，化石發現於德州的Dockum群，地質年代為三疊紀晚期的卡尼階晚期。與其他堅蜥類相比，科荷馬鱷的體型較小，身長小於1公尺。科荷馬鱷的背部鱗甲平坦，缺乏其他堅蜥類的鱗甲長刺。
+- [森鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d13818dab.html) — 森鱷屬（屬名：Hylaeochampsa，意为“森林鳄鱼”）是鱷形超目真鱷類的一科，屬於海氏鱷科。
+- [埃及鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78b3af0b08.html) — 埃及鱷屬（屬名：Aegyptosuchus）意為「埃及的鱷魚」，是鱷形超目真鱷類埃及鱷科的一屬。埃及鱷被分類於獨自的埃及鱷科，一度被改歸類於腔鱷科。目前只有一個種，Aegyptosuchus peyeri。
+- [龍骨齒龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91f17f23ea.html) — 龍骨齒龍屬（屬名：Carinodens）是滄龍科的ㄧ屬，身長約3.5公尺，是最小型的滄龍類之一。
+- [哈米德鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70bbd7dbe9.html) — 哈米德鱷屬（屬名：Hamadasuchus）是鱷形超目佩羅鱷科的一屬，化石發現於摩洛哥東南部的卡瑪卡瑪地層（Kem Kem Formation）地層，地質年代相當於白堊紀晚期的阿爾比階到坎潘階。哈米德鱷最初被歸類於Trematochamps
+- [道斯威爾龍科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c096c2c54.html) — 道斯威爾龍科（Doswelliidae）是主龍形類的一科，是群肉食性動物，生存於三疊紀中晚期的北美洲、南美洲。在主龍形類之中，道斯威爾龍科位於進階型演化位置，僅次於主龍類。
+- [拟铗龙属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-797ed9fd13.html) — 拟铗龙（學名：Labidosaurikos）是原始爬行動物的一屬，生存於二叠纪的北美洲。頭顱骨厚重，長度為28公分，完整身長約1.3公尺。在1954年命名的第二個種，L. barkeri，化石發現於美國德州的Choza組地層。由於化石狀態破
+- [半原鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-955660b94d.html) — 半原鱷屬（學名：Hemiprotosuchus）是種已滅絕鱷形超目動物，是原鱷科的一屬，化石被發現於阿根廷的洛斯科洛拉多斯組（Los Colorados Formation）地層，地質年代相當於三疊紀晚期的諾利階。在1969年，阿根廷古生物
+- [滇腫龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bddf319c0c.html) — 滇腫龍屬（學名：Dianopachysaurus）又名滇龍，是種已滅絕海生爬行動物，是腫肋龍類的一屬，化石被發現於中國雲南省羅平縣的關嶺組，地質年代相當於三疊紀中期的安尼西階。模式種是丁氏滇腫龍（D. dingi），是在2011年由刘俊，江
+- [孔耐鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-052ae34619.html) — 孔耐鱷屬（學名：Kuehneosuchus），生存于诺利階的英國。由P. L. Robinson於1967年命名，該屬目前僅有一個有效物種，即模式種 背闊孔耐鱷（学名：Kuehneosuchus latissimus）。孔耐蜥（Kuehne
+- [孔耐蜥科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c307d7cc59.html) — 孔耐蜥科（學名：Kuehneosauridae）又名滑翔蜥科，是群已滅絕雙孔亞綱爬行動物，生存於三疊紀。孔耐蜥、依卡洛蜥的身體兩側有多條類似肋骨的結構，在生前可能連接者皮膜，使牠們可以短暫地滑翔飛行，但是無法以動力飛行。孔耐蜥科的牙齒呈針狀
+- [孔耐蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d0ee03f4e.html) — 孔耐蜥屬（學名：Kuehneosaurus）又名滑翔蜥、孔耐龍、庫恩奧龍，是種诺利阶的爬行動物，發現於英國布里斯托尔海峡， 以孔耐教授命名。孔耐蜥大約72公分長，擁有從身體突出14.3公分長的肋骨，之間有皮膜連接，可能是用來在樹間滑翔，就像
+- [大鼻龍目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61ec5ac23c.html) — 大鼻龍目（Captorhinida），是早期爬行動物的雙重並系群。傳統上由下列幾科組成：
+- [黃昏鱷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-18adc0b1d4.html) — 黃昏鱷（屬名：Hesperosuchus）是已滅絕爬行動物的一屬，只包含唯一種敏捷黃昏鱷（H. agilis）。這種動物成為恐龍腔骨龍的食物來源，出現在化石化的胃部裡。這種喙頭鱷類的化石在亞利桑那州、新墨西哥州的三疊紀诺利阶地層中發現。
+- [阿氏開普吐龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8eb36245d3.html) — 阿氏開普吐龍屬（屬名：Askeptosaurus）也譯為謎龍、迷幻龍或阿斯克海龍，是已滅絕海生爬行動物的一屬，屬於海龍目。身長約2公尺長。牠們的化石在義大利、瑞士發現。
+- [豆齿龙属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7523f70d54.html) — 豆齒龍（屬名：Cyamodus）又名海豆蜥，是種楯齒龍類，化石是在19世紀早期到中期發現於德國，由克莉斯汀·艾瑞克·赫爾曼·汪邁爾在1863年命名。化石年代在三疊紀的安尼西階到拉丁尼階時期。豆齒龍身長約1.3公尺（4呎）。
+- [無齒龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35ab666e33.html) — 無齒龍屬（屬名：Henodus）又名無盾齒龍，身長約1公尺（3呎），是種生存於三疊紀卡尼階至诺利阶的楯齒龍類，化石發現於德國圖賓根。
+- [深頜蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f34d442cb.html) — 深頜蜥屬（屬名：Hypsognathus），意為“高的頜骨”，是已滅絕爬行動物的一屬，屬於副爬行动物的前稜蜥形目，生存於晚三疊紀的紐澤西州、康乃狄克州。身長約33公分。
+- [跛蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4db27f2726.html) — 跛蜥屬（屬名：Claudiosaurus）是種已滅絕的雙孔類爬行動物，生存於二疊紀晚期的馬達加斯加。
+- [格尔赞鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b23b735abf.html) — 格爾贊鱷（學名：Garjainia）是主龍形類引鱷科的一屬。化石在俄羅斯以及南非卡鲁盆地犬颌兽组合带發現，並以俄羅斯地質學家格爾贊諾夫博士為名。牠們身長約1.5到2公尺。
+- [喀迈拉鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e79f10321f.html) — 矛盾喀邁拉鱷（學名：Chimaerasuchus paradoxus）意為「自相矛盾的喀邁拉鱷魚」，是種生存於白堊紀早期的中國鱷類。喀邁拉鱷擁有長腿部，身長略長於1公尺。短吻突前端有四顆牙齒，使牠們看起來像是擁有長牙。相對於幾乎大部分的其他
+- [海岸龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb0af6e317.html) — 海岸龍屬（屬名：Actiosaurus）意為「海岸的蜥蜴」，是由Sauvage在1883年所敘述、命名，起初被認為是種恐龍，現在普遍被認為屬於魚龍目。但目前的所知有限，被認為是個疑名。模式種是A. gaudrii，常被誤值為A. gaudr
+- [大鼻龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-469ebdd806.html) — 大鼻龍屬（學名：Captorhinus）又名狹鼻龍，是種史前爬行動物，屬於大鼻龍科，生存於二疊紀，化石發現於北美洲。大鼻龍的體型小，身長估計約40公分。
+- [海洋鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4fd647daa5.html) — 海洋鱷（學名：Enaliosuchus）是種已滅絕海鱷類，屬於地蜥鱷科，生存於白堊紀早期的凡藍今階。安那里奧鱷是肉食性動物，生活的大部分時間都處於海中。目前還沒有發現海洋鱷的蛋，所以對於牠們生活方式的了解非常少。其他的中生代海生爬行動物，例
+- [真雙足蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6b87e0d55.html) — 真雙足蜥屬（學名：Eudibamus）是種已滅絕爬行動物，屬於副爬行動物波羅蜥科，生存於二疊紀早期的德國圖林根自由邦，約2億8400萬年前。真雙足蜥是種小型動物，身長約25公分。
+- [兰斯顿鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be5dd57709.html) — 蘭斯頓鱷屬（屬名：Langstonia）是種已滅絕鱷類，屬於鱷形超目的西貝鱷科，化石發現於哥倫比亞的Villavieja地層，年代屬於中新世中期。
+- [巴里納斯鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b538eb14c.html) — 巴里納斯鱷屬（學名：Barinasuchus）是種已滅絕鱷類，屬於鱷形超目的西貝鱷科，化石發現於委內瑞拉的Parángula地層（中新世中期）、祕魯的Ipururo地層（中新世中期）、以及阿根廷的Divisadero Largo地層（始新世
+- [刚果鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5adf750e78.html) — 剛果鱷（學名：Congosaurus）是種已滅絕鱷類，屬於中真鱷類的森林鱷科，化石發現於安哥拉，年代為古新世。剛果鱷最初被認為是森林鱷的異名。而後被歸類於下伏鱷的異名。直到近年，剛果鱷才被認為是獨立的屬，不屬於森林鱷、下伏鱷。
+- [異齒鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e20a8420e0.html) — 異齒鱷屬（學名：Heterodontosuchus）是已滅絕植龍目的一屬，生存於三疊紀晚期的北美洲。第一個化石發現於猶他州東南部的亨利山脈，是一個部分下頜。之後在亞利桑那州發現了更多化石。屬名意為「有不同牙齒的鱷魚」，意指下頜的前後段牙齒大
+- [狹喙龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3e778bd93.html) — 狹喙龍屬（學名：Angistorhinus）是植龍目的一屬，生存於三疊紀晚期的北非。是在1914年由M. G. Mehl所敘述、命名。屬名意為「長的喙」或「鉤狀喙」，意指狹喙龍的狹長口鼻部、或是鉤狀的上頜末端。
+- [法索拉鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c8697c8e5.html) — 法索拉鱷屬（學名：Fasolasuchus）是副鳄形类的一屬，化石發現於阿根廷，地質年代為三疊紀晚期的诺利阶。法索拉鱷的身長估計約8到10公尺，而蜥鱷只有5到7公尺長。法索拉鱷是侏儸紀以前的最大型陸地脊椎動物之一。法索拉鱷與蜥鱷只有一排尾巴
+- [貴州魚龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d901cf0975.html) — 貴州魚龍屬（屬名：Guizhouichthyosaurus）是已滅絕魚龍目的一屬，生存於晚三疊紀卡尼階的中國西南部。目前只有唯一種，鄧氏貴州魚龍（G.tangae）。貴州魚龍一度被歸類於薩斯特魚龍的一個種，但最新研究發現牠們的口鼻部構造非常
+- [伊哈庫特鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8790b705e.html) — 伊哈庫特鱷屬（屬名：Iharkutosuchus）是鱷形超目森鱷科的一屬，是種基礎型真鱷類。
+- [狄奧多羅斯龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-194d3c0cc8.html) — 狄奧多羅斯龍屬（屬名：Diodorus）是基礎恐龍形類的一屬，屬於西里龍科，是恐龍的近親。
+- [甘肅鼻龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a124af5c7.html) — 甘肅鼻龍屬（屬名：Gansurhinus）是種早期、原始爬行動物，屬於大鼻龍科的Moradisaurinae亞科，生存於二疊紀晚期的中國。在2011年，Robert R. Reisz等人將化石敘述、命名，模式種是青頭山甘肅鼻龍（G. qin
+- [科馬約鱷科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2b4ffbf42.html) — 科馬約鱷科（Comahuesuchidae）是鱷形超目諾托鱷類的一科，目前包含：科馬約鱷、鴨鱷。
+- [阿吐波鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-603345a016.html) — 阿吐波鱷屬（學名：Atoposaurus）是鱷形超目新鱷類的一屬，是阿吐波鱷科的模式屬。目前已有兩個種，化石發現於法國的德國的侏羅紀晚期地層。
+- [大暮蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9af40d242d.html) — 大暮蜥屬（學名：Macroleter）是副爬行動物夜守龍科的一屬，生存於二疊紀晚期的美國奧克拉荷馬州與俄羅斯。
+- [石鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0529d227ef.html) — 石鱷屬（學名：Itasuchus，意为“石头鳄鱼”）是鱷形超目諾托鱷類的一屬，生存於白堊紀晚期（馬斯垂克階）的巴西。在1955年，古生物學家Llewellyn Ivor Price命名模式種I. jesuinoi。化石發現於米納斯吉拉斯州的
+- [古甲鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fdd92f2b60.html) — 古甲鱷屬（學名：Archeopelta）是伪鳄类的一屬，屬於Erpetosuchidae，是肉食性陸棲動物，生存於三疊紀晚期的巴西南部。
+- [巴西龍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad390bcb41.html) — 巴西龍（學名："Brasileosaurus"）是一組稀疏的化石匯集的總稱，並被認為是不確學名（Nomen vanum），即這些化石可能無法被鑑定。這些化石被推測是屬於一種非恐龍的主龍類動物所有。
+- [霍瓦蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0726ddefd0.html) — 霍瓦蜥屬（學名：Hovasaurus）是種已滅絕雙孔亞綱爬行動物，屬於始鱷目。牠們的身長大約50公分長。布氏霍瓦蜥生存於晚二疊紀的馬達加斯加。
+- [巨爪蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-63b0a097f7.html) — 巨爪蜥屬（屬名：Megalancosaurus）是已滅絕爬行動物的一屬，生存於三疊紀晚期，化石發現於義大利北部的Preone山谷。巨爪蜥屬於鐮龍類的鐮龍科，是研究最多的鐮龍科之一。
+- [股薄鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-562d36877e.html) — 股薄鱷屬（屬名：Gracilisuchus，意為「纖細的鱷魚」）是股薄鱷科的一屬，生存於三疊紀中期，體型小，身長約有30公分長。股薄鱷與鱷形超目的祖先是近親，並且最初被認為是恐龍，但這個假說後來被推翻。牠的化石是在1970年代首次發現的。
+- [海諾龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de5e64c507.html) — 海諾龍屬（屬名：Hainosaurus）是滄龍科的一個屬，也是滄龍類中體型相當巨大的種類，是晚白堊紀海洋的頂級掠食動物之一。海諾龍最初身長估計可達到17公尺，之後被修改到約15公尺，近年估計值則是12.2公尺。海諾龍可能會獵食海龜、蛇頸龍類
+- [鋏龍屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5af2d914b2.html) — 鋏龍屬（學名：Labidosaurus）是種史前爬行動物，生存於二疊紀，身長約75公分。化石發現於美國德州。
+- [劉氏鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81e1961154.html) — 劉氏鱷屬（屬名：Lewisuchus）是主龍類爬行動物的一屬，身長約1公尺，生存於三疊紀晚期（卡尼階）的阿根廷，約2億3500萬年前。劉氏鱷屬於恐龍形類的西里龍科，這是一群恐龍的原始近親。
+- [迪尔鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2109634be4.html) — 迪尔鱷屬（學名：Dyrosaurus，曾误译为森林鳄属）是種已滅絕迪尔鱷科，生存於始新世的北非（摩洛哥、突尼斯、阿尔及利亚）。模式種是磷礦迪尔鱷（D. phosphaticus）。森林鱷是種大型鱷類，身長估計可達6公尺。牠們具有修長的頜部，
+- [利比亚鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfddfda335.html) — 利比亞鱷（學名：Libycosuchus）是種已滅絕鱷形超目動物，可能是諾托鱷的近親。利比哥鱷是種陸生動物，生存於白堊紀晚期的森諾曼階，約9500萬年前。利比哥鱷的化石發現於埃及的拜哈瑞耶組（Baharije Formation），生存於相
+- [密勒始鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-279c752c02.html) — 密勒始鱷屬（學名：Millerosaurus）是種史前爬行動物，屬於無孔亞綱的米勒古蜥科，生存於二疊紀晚期（長興階）的南非。
+- [中鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57ec992d42.html) — 中鱷屬（學名：Mesosuchus）是種已滅絕雙孔亞綱爬行動物，是種原始喙頭龍目動物，生存於三疊紀中期的南非。
+- [鏈鱷亞科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8da383bd6.html) — 鏈鱷亞科（學名：Desmatosuchinae）是堅蜥目鍬鱗龍科的一個亞科，包含：堅蜥類之中，所有親緣關係接近於鏈鱷，而與鏈鱷、鍬鱗龍的最近共同祖先較遠的所有物種。鏈鱷亞科的共有衍徵都來自於皮內成骨（鱗甲），例如薦部前段的背部鱗甲與身體兩側
+- [卡岩塔鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66c0799ef3.html) — 卡岩塔鱷屬（屬名：Kayentasuchus）是種原始鱷形超目動物，屬於喙頭鱷亞目，鱷形超目包含現代鱷魚與其史前近親。卡岩塔鱷生存於侏羅紀早期的北美洲，相當於錫內穆階到普林斯巴赫階。
+- [頭甲林蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f278917327.html) — 頭甲林蜥屬（屬名：Cephalerpeton）是已滅絕原古蜥科爬行動物的一屬，化石發現於美國伊利諾州，來自於卡本戴爾組的法蘭西斯溪頁岩段，地質年代相當於石炭紀晚期的威斯法階。
+- [兔蜥屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0c450ee0c8.html) — 兔蜥屬（學名：Lagerpeton）是種原始恐龍形態類爬行動物，生存於三疊紀晚期（卡尼階）的南美洲。
+- [滇鱷屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f7cc987f5.html) — 滇鱷屬（學名：Dianosuchus）是種已滅絕鱷形超目動物，是原鱷科的一屬，化石被發現於中國雲南省祿豐組的下層，地質年相當於侏羅紀早期的錫內穆階。與其他原鱷類相比，滇鱷的口鼻部相當平坦。滇鱷的牙齒呈圓錐狀、缺乏鋸齒狀邊緣，眶前孔非常小。
+
 ### 食品小作品（111 条）
 - [奶油酥餅 (大甲)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e4b4a58906.html) — 奶油酥餅是台灣台中市大甲區的地方名產，為一個直徑約20公分的圓形酥餅，內餡為奶油加麥芽糖，厚度約1公分，麵皮有很多層，每層都非常薄又酥，外緣不可太硬，內餡也不可過鹹。
 - [光澤劑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4ed5530f4.html) — 光澤劑（英語：glazing agent）又稱拋光劑（英語：polishing agent），是一種使食品外觀維持光澤或製作保護塗層的食品添加物，其主要成分多為蠟。
@@ -2842,6 +2956,115 @@
 - [布卢姆综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b7c1e4244.html) — 布盧姆綜合症（英語：Bloom syndrome，文獻中通常縮寫爲BS），又名布盧姆—托雷—Machacek综合征（Bloom-Torre-Machacek syndrome），係一種罕見的單基因常染色體隱性遺傳病。症狀爲身材矮小、易罹患癌
 - [科芬-西里斯症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2295608cb.html) — 科芬－西里斯症候群是一種罕見的先天性遺傳病，患者可能出現智力低下、發育遲緩、很長的睫毛、寬大的嘴巴、厚唇、粗糙外觀、小指或指甲發育不全，及小指遠端指骨缺失等特徵。
 - [IPEX症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd4f4d7c36.html) — X连锁多内分泌腺病肠病伴免疫失调（或IPEX）综合征（英語：Immunodysregulation polyendocrinopathy enteropathy X-linked (or IPEX) syndrome）是一种罕见病，与编码转
+
+### 唐朝人物小作品（107 条）
+- [韓幹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ef8eeb94c.html) — 韓幹（約706年—783年），长安（今陕西西安）人，一说蓝田（今陕西蓝田）人，又说大梁（今河南开封）人，唐代画家，以画马著称。
+- [傅仁均](https://feng20100326.github.io/obscure-knowledge/entries/wiki-377454f528.html) — 傅仁均，滑州白馬人。唐朝官员、天文学家。
+- [段氏 (劉謙)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8f1ffa1c3.html) — 段氏（9世纪？—889年），唐朝末封州刺史劉謙之妾，南汉高祖劉龑的母亲。名字、来历等皆无可考。劉謙为官时偷偷纳段氏为妾，安顿在外室。
+- [王彥威 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ffde92343f.html) — 王彥威（?—?），字子美，北海郡剧县人，王猛后裔。
+- [李鲁苏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ccfa8ebabd.html) — 李鲁苏（？—？），唐代奚族部落联盟的首领，李大酺的弟弟。
+- [高婕妤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d90fd7ff0.html) — 高婕妤（694年—739年），唐朝妃嬪，渤海高氏。唐玄宗的才人，追赠婕妤。
+- [郑万钧 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45aafe44d8.html) — 郑万钧（?—?），名鼎，字万钧，以字行，荥阳郡开封县（今河南省开封市祥符区）人，出自荥阳郑氏北祖第六房，唐睿宗的驸马。
+- [鄭巽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-963ceabe2c.html) — 郑巽（?—?），唐朝官员，出自荥阳郑氏。唐肃宗的驸马。
+- [梁实](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd51e06442.html) — 梁实（？—7世纪），唐初人，武德初年为行军总管，曾参与浅水原之战。
+- [楊士勛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1377df8b22.html) — 楊士勛（？—？），史籍無攷，生卒年、籍貫皆不詳。
+- [郑昌图](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db118c5136.html) — 鄭昌圖（？—887年），又作昌符，字光業，鄭州滎陽人，出自荥阳郑氏北祖第二房。
+- [汪倫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d87e42444.html) — 汪倫（？—？），又名鳳林，唐朝官员，為诗人李白遊涇縣桃花潭時结交的朋友。
+- [钱宙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c6f54e266.html) — 钱宙（?—859年），字遵古，唐朝末年杭州临安人，为杭州平民，是钱宽的父親，钱镠的祖父。
+- [高履行](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe8181348c.html) — 高履行（?—?），名文敏，渤海蓨县（今河北景县）人，官秦府军直千牛、滑州刺史、将作大匠、金紫光禄大夫、太常卿、洪州都督、上柱国、申国公。唐朝凌烟阁二十四功臣之一高士廉之子。
+- [李娑固](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82d16b5fb2.html) — 李娑固（7世纪?—720年），是契丹大贺氏首领，唐朝松漠都督府都督，窟哥的孙子，李失活的堂弟。
+- [李吐于](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c504eda71.html) — 李吐于（?—?），《资治通鉴》作李吐干，《辽史》作李咄于，是契丹大贺氏首领，唐朝松漠都督府都督，窟哥的孙子，李鬱于的弟弟。
+- [陳回光](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b75435e1af.html) — 陳回光（？年—？年），唐朝將領。朔方軍軍官，約略為唐玄宗、唐肅宗、唐代宗時人。
+- [萧妃 (唐顺宗)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-740b9833b9.html) — 萧妃（8世纪—790年），唐顺宗为太子时的太子妃，被唐顺宗的父亲德宗所杀。父亲萧升，母为唐肃宗女郜国公主。
+- [李紘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4789539280.html) — 李纮（？—876年），唐朝皇子，是唐顺宗李诵的第十七子，生母不详。
+- [盧弘正](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8503c630f9.html) — 盧弘正（？—851年），一作盧弘止，字子强，唐朝人。
+- [方清](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8de3f750eb.html) — 方清，(？—766年)。歙州（今安徽歙县）人。一说苏州人，唐朝中期江南农民起义军首领。
+- [阡能](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2474f560c.html) — 阡能（？—882年），唐朝末年四川农民起义军首领，或作千能。安仁（今四川大邑东南）人。原为邛州（今四川邛崃）衙吏，因公事误期，逃亡。唐僖宗中和二年（882年）三月聚众起义，众达万余人，活动于邛州、雅州（今四川雅安）二州间，连克城邑。唐西川节
+- [刘秩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b396d6181d.html) — 劉秩（？—？），字柞卿，唐朝徐州彭城县人。劉藏器之孙，刘知几第四子。
+- [独孤法王](https://feng20100326.github.io/obscure-knowledge/entries/wiki-339d2b52e5.html) — 独孤法王（620年—649年），河南洛阳人，北周柱国、开府仪同三司、使持节冀定等十二州诸军事、莱国公独孤善的曾孙女，隋朝梁州刺史独孤祥的孙女，唐朝宗正少卿、鼎观饶汴定洛六州诸军事、六州刺史独孤瑛的女儿。
+- [武才人 (唐穆宗)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a582aaa45.html) — 武才人（?—?），唐穆宗的妃嫔，义丰公主生母。此后由唐文宗追赠为贵妃。
+- [李轸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e12bf7ef92.html) — 李轸（?—?），唐朝官員。
+- [郑潜曜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec82338eaa.html) — 郑潜曜（?—?），唐朝官员，《新唐书·公主传》误作郭潜曜，出自荥阳郑氏。唐玄宗的驸马。
+- [张怙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-964bea93f1.html) — 张怙（756年—818年），字怙，唐朝官员，郡望范阳（今北京市西南），祖籍南阳郡西鄂县，定居京兆万年县。唐代宗的驸马。
+- [萧衡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-762671f10a.html) — 萧衡（？—747年），唐朝官员，出自兰陵萧氏。唐玄宗的驸马。
+- [薛履谦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f3c6e27f7.html) — 薛履谦（8世纪—761年），唐朝官员，出自河东薛氏。唐玄宗的驸马。
+- [柳正元](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9058e2e86.html) — 柳正元（?—?），京兆府华原县（今陕西省铜川市耀州区稠桑乡柳家塬）人，唐朝官员，出自河東柳氏。唐穆宗的驸马。
+- [劉太真](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7c3bdb3fb.html) — 劉太真（?—?），宣州人，唐朝詩人。
+- [袁高](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b35ee9022.html) — 袁高（727年—786年），字公頤，滄州東光縣人。唐代宗、德宗朝官僚。唐中宗朝宰相袁恕己之孫，淮陽郡太守、贊皇公袁建康之子。
+- [謝夷甫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a059cd947.html) — 謝夷甫（?—?），唐朝越州人。
+- [葉京](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3e918eff0.html) — 葉京（?—?），字垂孫，唐朝建安人。
+- [楊茂謙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17f77f33da.html) — 杨茂谦（?—?），唐朝贝州清河县（今河北省清河县）人。
+- [董思恭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8aa52fb712.html) — 董思恭（?—?），苏州吴县（今江苏省苏州市）人，唐朝官员。
+- [楊鏻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83a99fa0b6.html) — 楊鏻（?—?），字文豪，唐朝同州冯翊县（今陕西省大荔县）人，杨收的第四子。
+- [嚴譔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13f05995ce.html) — 嚴譔（？—869年），唐朝梓州盐亭（今四川省盐亭县）人。
+- [李詵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1906ba3e76.html) — 李詵（?—?），唐朝宗室，唐高祖的孙子，鲁王李靈夔的长子。
+- [曲据](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9c480ede3.html) — 曲据，又作据曲。唐朝赐名李去闾。契丹部落首领。
+- [林士弘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b303389aa0.html) — 林士弘（6世纪？—622年），饒州鄱阳县（今江西鄱阳县）人，隋末唐初地方割据势力之一。
+- [白行简](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4bf97e2970.html) — 白行简（776年—826年），字知退，并州太原（今山西太原）人，唐代文学家。著名詩人白居易之弟。元和二年（807）进士，授秘书省校书郎，累迁司门员外郎，主客郎中，又曾任度支郎中，膳部郎中等职。白行简以写作传奇小說著称，有《李娃传》等名篇。着
+- [韓文約](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9dbab115e.html) — 韓文約（？—？），唐代宦官。
+- [李惟岳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ece174af88.html) — 李惟岳（8世纪?—782年），河北范阳（今北京、保定一帶）奚族人。唐代成德节度使李寶臣之子。
+- [韩衮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2990e5a16.html) — 韓袞（？—？），河南河阳（今河南省孟州市南）人，唐朝政治人物。
+- [操师乞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de6985326d.html) — 操師乞（？—616年），一名操天成，饒州鄱阳人（今江西省上饒市），隋末唐初地方割据势力的多个领导人之一。隋炀帝大业十二年（616年）起兵，十二月癸未，自号元興王，建元始興（一作天成），攻陷豫章郡，以林士弘为大将軍。隋将劉子翊討伐，操師乞被射
+- [刘胤之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6087166c28.html) — 劉胤之（？—？），徐州彭城縣人。劉禕之孫，劉瑗之子。
+- [卢楞伽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5b4313f258.html) — 卢楞伽，唐朝画家。一作卢稜伽。长安（今陕西西安）人。著名画家吴道子学生。擅作佛像、经变。画风细致，咫尺之间山水辽阔，物象精备。他虽学吴道子，但吴道子认为他仅得笔势及手诀，并未得心诀。
+- [林慎思](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30dbf70cbe.html) — 林慎思（844年—880年），字虔中。福建福州长乐崇贤乡钦平里人(今福州长乐潭头镇大宏村)人。是福建历史上第一位状元，也是福建历史上第一位思想家，他是福建文化发展史上的一个重要标志。
+- [王德妃 (唐懿宗)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-caa28a96d8.html) — 王氏（844年—870年），太原人，家世不详。唐懿宗之妃。史书无载，生平见于其墓志。
+- [章八元](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e427acef44.html) — 章八元（?—?），睦州桐廬人。唐朝诗人。
+- [董德妃 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80a0372515.html) — 董德妃（8世纪？—806年4月20日），唐朝妃嬪，陇西郡人。唐顺宗李诵的德妃。
+- [柳昱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4749e3ff85.html) — 柳昱（760年—804年），字季昭，唐朝官员，出自河东柳氏。唐德宗的驸马。
+- [沈翚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06d5a62d9e.html) — 沈翚（?—?），唐朝官员，湖州武康县人。唐顺宗的驸马。
+- [刘树义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e2eff3e3c.html) — 刘树义（?—?），唐朝雍州武功县人，原籍彭城，刘文静的儿子。
+- [武延義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b22f972235.html) — 武延義（?—?），唐朝并州文水（今山西省文水县）人。他是武则天侄子武承嗣的次子，武延基的弟弟。
+- [马文举 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f238a0515.html) — 马文举（?—?），唐朝果毅都尉，参与东征高句丽。
+- [王沛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8a9bb98fe.html) — 王沛（8世纪—827年），许州许昌县（今河南省许昌市）人，唐朝大臣。
+- [成三郎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4dc973a0a4.html) — 成三郎（？—684年），唐朝官员，幽州渔阳县（今天津市蓟州区）人。
+- [李佐之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e051b46b50.html) — 李佐之（?—?），唐朝官员，江西观察使李兼的孙子。
+- [程怀信](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe8705af04.html) — 程怀信（8世纪？—805年），唐朝定州安喜人。横海节度使程日华的侄子，程怀直的从兄。
+- [郑杲 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d283231397.html) — 郑杲（?—?），唐朝官员，出自荥阳郑氏，郑译的曾孙，归昌县公郑善愿的孙子，归昌县男郑弘震的儿子，袭封归昌县男。
+- [傅神童](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92f1787053.html) — 傅神童（?—?），又作傅元淑，唐朝衛州汲县（今河南省汲县）人，殿中侍御史傅交益之子，傅游藝之兄。
+- [卫无忌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39a6fa11c7.html) — 孝女卫氏（?—?），字无忌，唐朝绛州夏县（今山西省夏县）人。
+- [杨思玄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd8b5528ad.html) — 杨思玄（?—?），唐朝官员，杨雄之孙，杨縯之子，杨恭仁、杨师道的侄子。
+- [史周洛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adca8c07a9.html) — 史周洛（?—?），唐朝灵武建康（今甘肃省高台县東南）人，出自奚族。
+- [李景溫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef2f4a145b.html) — 李景温（?—?），字德己，唐朝太原文水人。李憕曾孙，李彭之孙，李宏第三子。
+- [裴譔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-88bf3ec38d.html) — 裴譔（?—?），字宜業，唐朝官员，河东闻喜（今山西闻喜县）人，出自河东裴氏，是中唐宰相裴度的第二子。
+- [李繼溥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-104b7b228b.html) — 李繼溥，唐朝末年将领，李茂贞的义子，派他帮助东川节度使顾彦晖防守梓州（今四川省三台县）。
+- [去诸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2b802cce2.html) — 去诸，是唐朝末年奚族部落联盟首领。
+- [张昌宗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-384efdfd93.html) — 张宗之（7世纪—705年），唐朝定州义丰县（今河北省安国市）人，張希臧與臧氏之子，排行第六，与其弟张易之都是武则天的得力助手。在神龍政变中被张柬之等大臣起兵殺死。
+- [楊慎矜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-38f5b9bfd3.html) — 楊慎矜（？—747年），唐朝政治人物，隋煬帝後代。曾依附楊國忠、李林甫，誣陷大臣，後因得罪李林甫，被唐玄宗賜死。
+- [石紹雍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5417babac.html) — 石绍雍（9世纪?—?），胡名臬捩鸡，是后晋开国皇帝石敬瑭的父親。
+- [韓昶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eccb72fba1.html) — 韓昶（799年—855年7月25日），字有之，唐代人。韩愈长子。早年從樊宗師學文，大和元年进士，釋褐邠州從事，試宏文館校書郎。後拜左拾遺。牛僧孺鎮守襄陽時，奏請為支使。大中九年（855年）六月三日有疾，八日卒於任上。二子：韩綰，字持之；韩袞
+- [楊貴妃 (唐懿宗)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d484d8d1f2.html) — 杨氏（833年—865年5月17日），弘农郡人，唐懿宗妃。史书无载，生平见于其墓志。
+- [张克礼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f6a8419591.html) — 张克礼（?—?），唐朝官员，奚族。易定节度使张孝忠之孙，张茂昭之子。唐顺宗的驸马。
+- [杨玄琰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd444b8e95.html) — 杨玄琰（?—?），唐朝弘农华阴人，杨贵妃的父亲。
+- [温无隐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba545e6146.html) — 温无隐（?—?），唐朝并州祁县（今山西省祁县）人，禮部尚書、黎孝公温大雅之子。
+- [薛雄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eea38d2683.html) — 薛雄（？—775年3月7日），唐朝绛州龙门县（今山西省河津市）人，名将、平阳郡公薛仁貴之曾孙，司禮主簿薛慎惑之孙，薛光之子，相衛節度使、平陽郡王薛嵩族子。
+- [甯道务](https://feng20100326.github.io/obscure-knowledge/entries/wiki-199386e2e9.html) — 甯道务，唐朝地方官员，钦州乌武僚人（壮族）首领。
+- [李繼寧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f569af30a6.html) — 李繼寧，唐朝末年将领，李茂贞的义子，派他帮助东川节度使顾彦晖防守梓州（今四川省三台县）。
+- [窦参](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e83adfc813.html) — 竇參（734年—793年），字時中，扶风郡平陵县（今陕西省咸阳市秦都区）人，祖籍河南郡洛阳县（今河南省洛阳市东），唐朝宰相。
+- [王孝通](https://feng20100326.github.io/obscure-knowledge/entries/wiki-321347ba46.html) — 王孝通（？—7世纪），唐代數學家。，
+- [黃滔 (詩人)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a490e5a40a.html) — 黃滔（？—911年），字文江，泉州莆田縣人，晚唐五代詩人。
+- [庞孝泰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d5446e326.html) — 庞孝泰（601年—662年）是唐朝初年著名边塞将军，公元601年－662年，原籍白州（今广西博白）一带，以巩固边疆，平定边乱而被白州人誉为民族英雄。曾参加多次著名的边境战争，其有13个儿子也继续在不同的战场上为国捐躯。
+- [韓泰 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1861a1811a.html) — 韓泰（？—？），字安平，唐朝政治人物，有才幹。唐順宗時，參與王叔文領導的永貞改革，失敗後，成為被流放的二王八司馬之一。
+- [李珍 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80b6ec7e64.html) — 李珍（？—761年），唐朝嗣岐王。唐睿宗第五子薛王李业的儿子。
+- [李灵曜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02bad25495.html) — 李靈曜（？—776年），唐朝时人。
+- [田布 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd75e436af.html) — 田布（785年—822年），唐平州卢龙（今河北卢龙）人，字敦礼。成德节度使田弘正子。
+- [李佶 (蜀王)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-312ae49e27.html) — 李佶（9世纪—873年），唐朝皇子，是唐懿宗的第三子，生母不详。
+- [杨矩 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-08f7323e41.html) — 杨矩（?—714年），唐代将领。
+- [吳迥 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e326f362cf.html) — 吴迥（？—869年），唐朝末年庞勋起义军将领。
+- [薛婕妤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-076bd52cf9.html) — 薛婕妤，隋朝襄州总管、临河公薛道衡之女，中書令、汾陰公薛振行之姑母。唐高祖婕妤，出家为尼后法号宝乘。
+- [張登 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a93386701d.html) — 張登（8世纪—807年），南陽(今屬河南)人，唐朝官员。
+- [薛廷珪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-93e4bb229a.html) — 薛廷珪（？—925年），蒲州汾陰縣（今山西萬榮縣）人。薛逢之子。
+- [楊發](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e35ff9876.html) — 楊發（?—?），字至之，同州冯翊县人。
+- [李延宠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4de13688b8.html) — 李延宠（？—？），李诗琐高的儿子，唐代奚族部落联盟的首领。
+- [韋捷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b260cb01d5.html) — 韋捷（7世纪—710年），唐朝官员，唐中宗的驸马，出自京兆韦氏駙馬房。
+- [张清 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52d37dfba4.html) — 张清（?—?），唐朝官员，郡望范阳（今北京市西南），祖籍南阳郡西鄂县，定居京兆万年县。唐肃宗张皇后的弟弟，还是唐肃宗的女婿。
+- [沈明](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f94d28de7.html) — 沈明（?—?），本名沈宇或作沈羽、沈明一名应当是古代文献传抄时产生的讹写，非真名。唐朝官员，湖州武康县人。唐代宗的驸马。
+- [萧升](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd344b126d.html) — 萧升（?—?），唐朝官员，出自兰陵萧氏。唐肃宗的驸马。
+- [钱可复](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9e9b98ee3.html) — 钱可复（?—835年），唐代吴兴（今浙江湖州市）人。
+- [楊在堯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94f4c5b55a.html) — 杨在尧（?—?），唐朝仙游（今屬福建）人。
+- [董溪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-512ed363bb.html) — 董溪（763年—811年），字惟深，唐朝河中虞乡（今山西省永济市）人，董晋之子。
+- [楊元亨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31bdf99686.html) — 杨元亨（?—?），唐朝官员，出自弘农杨氏，楊素弟杨岳之孙，杨弘武之子，楊元禧、楊元禕之兄。
+- [没辱孤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2b94e52a0.html) — 没辱孤，唐朝赐姓李，又作李没辱孤，9世纪初奚族部落联盟将领。
 
 ### 食用菌（106 条）
 - [平菇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aeb71aa8ba.html) — 秀珍菇（學名：Pleurotus ostreatus，另名側耳、糙皮側耳、蠔菇、黑牡丹菇、北風菌、鮑魚菇或天喜菇）為側耳科側耳屬一个物種，亦是種相當常見的灰色食用菇，其白變種有白玉、白雪、雪花菇等。最早的種植紀錄是第一次世界大戰時期為自救的
@@ -4059,6 +4282,189 @@
 - [刘刚 (1961年)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62722339f4.html) — 刘刚（1961年1月30日—），吉林辽源人，中华人民共和国民主运动领袖之一，北京高校学生自治联合会的创始人。八九学生民主运动前带领王丹等人参与民主活动。先后取得中国科学技术大学力学学士、北京大学物理学硕士、哥伦比亚大学计算机硕士以及纽约大学
 - [伦纳德·尤金·迪克森](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6c3ebee0d.html) — 倫納德·尤金·迪克森（英語：Leonard Eugene Dickson；1874年1月22日—1954年1月17日) 是一名美國數學家，美國第一位涉足抽象代數領域的研究學者。迪克森專精於有限域理論以及典型群。迪克森所著的三卷《數論史》至今
 - [张益唐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9b3ade2242.html) — 张益唐（1955年2月5日—），上海人，祖籍浙江平湖，美籍華裔数学家，研究領域為解析数论他于2013年4月17日在《数学年刊》发表一篇與孪生素数猜想有關的文章〈质数间的有界间隔〉，首次证明了存在无穷多对間隙為有限的質數（具體間隙小于7000
+
+### 解剖学（90 条）
+- [喙突](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0074abc3a6.html) — 喙突（coracoid process）或肩胛骨喙突（coracoid process of scapula），属肩胛骨的一部分，是从肩胛骨关节盂上侧向上向前外侧突出的钩状骨结构，不仅是人体重要的解剖学标志，也是胸部及上肢重要肌肉肌腱、韧带
+- [牙齒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7849651276.html) — 牙齒存在於很多脊椎動物(鳥類，龟鳖类除外)的頭部（或口部）內、功能用於咀嚼食物的鈣化組織。肉食性動物尤其倚賴牙齒進行獵食或搏鬥、禦敵。牙齒的構成成份不是骨骼，而是由動物體內不同密度與硬度的複雜組織組成，它的根部則由牙齦包覆、固定。来自贵州石
+- [肺泡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7005043b2e.html) — 肺泡（英語：Pulmonary alveolus）是肺部的实质组织最末一级（24级）分支，外呼吸中进行气体交换的场所。成人肺中肺泡数目约为3亿。其直径约为0.2 mm。许多肺泡共同开口于肺泡囊。
+- [皮质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66a193f93a.html) — 皮质（英語：cortex）又称皮層、皮質層，指的是一个动物或植物器官表面或近表面的结构层。例如：
+- [结肠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b86d7a19d2.html) — 結腸，中國古稱回腸，是大多數脊椎動物消化系統的最後一部分，在將固體廢物排出體外前吸收水和鹽。結腸中未吸收的廢物也在微生物（主要是細菌）的幫助下發酵。在食品和營養物質的吸收方面，結腸不像小腸，較不重要，然而，結腸吸收水分，鉀和一些脂溶性維生素
+- [声带](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e13a68794.html) — 聲帶（vocal folds）或稱聲腔、嗓子，是位于喉部的两瓣左右对称的膜状解剖結構，主要功能是振動以發聲。聲帶肌肉受迷走神经的控制，可以調整聲帶的張力，以改變振動頻率。在呼吸时，聲帶張開，允许肺部与外界的空气交换；在憋氣時，聲帶關閉。在说
+- [前庭神经节](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6878d66131.html) — 前庭神经节（英文：Vestibular ganglion），是前庭神经的神经节，位于内耳道中。前庭神经节又被称为“斯卡帕神经节（Scarpa's ganglion）”，以纪念意大利解剖学家安东尼奥·斯卡帕。
+- [冠狀動脈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5a55c2900.html) — 冠状动脉（coronary artery）简称冠脉，是向心脏供血的动脉，有左、右冠状动脉，均自主动脉根部的主动脉窦发出。左、右冠状动脉及其分支供应的血管垂直于心脏表面，从心外膜贯穿心肌，向下达心内膜。
+- [性交後出血](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea7f8a9b08.html) — 性交後出血（Postcoital bleeding，PCB）是指性交后出现的与月經无关的阴道出血。虽然通常无痛，但约有 15% 的患者会痛。患者通常合併出现異常子宫出血，包括經間期出血。
+- [生殖器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e45e16770a.html) — 生殖器（reproductive organ，genitalia）又称性器官（sex organ），是指在复杂生物体上任何与有性繁殖及组成生殖系统有关的组织（严格意义上，不一定都属于器官）。生殖腺又称性腺，是產生配子的器官，在人類身上是指睾
+- [巩膜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3845e48368.html) — 巩膜（英語：sclera），在人眼俗称眼白，是眼球内一层乳白色不透明的纤维膜，属于眼球纤维膜。它主要由膠原蛋白和一些弹性纤维组成。巩膜外表被特农囊（眼球筋膜鞘）包裹，前段又被球结膜覆盖，后极被覆视盘处有巩膜筛板，视神经纤维束由此穿出眼球。巩
+- [發翔羽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d77fc50062.html) — 發翔羽（英語：Flight feather），亦作風切羽、飛行羽，是鳥類翅膀或尾部後緣所著生的大又堅韌的羽毛，它們在鳥類的飛行中扮演了相當重要的角色。翅膀上的發翔羽稱為飛羽，而位於尾部的稱為尾羽。飛羽主要可分為兩種：著生於掌骨及指骨上的初級
+- [同源](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8f96a1252.html) — 在生物学种系发生理论中，若两个或多个结构具有相同的祖先，则称它们同源（Homology）。这里相同的祖先既可以指演化意义上的祖先，即两个结构由一个共同的祖先演化而来（在这个意义上，蝙蝠的翅膀与人类的手臂是同源的），也可以指发育意义上的祖先，
+- [比較解剖學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a39dfbbf3.html) — 比較解剖學是在解剖學角度中比較生物的相似與差異處的一門研究，其通过比较的方法对比不同机体的结构特征，并观察分析其相互间的异同，从而了解生物进化的发展规律。它與演化生物學及種系發生學（種族的演化）有緊密的關係。
+- [牙槽嵴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9dd071950.html) — 牙槽突（英語：alveolar process）或牙槽骨（alveolar bone）是颌骨（在人类是上颌骨和下颌骨）上包含牙槽窝的增厚骨嵴。牙槽突被牙龈覆盖且属口腔的一部分，是上颌或下颌承载牙齿的解剖学结构。
+- [口腔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9725cdaad.html) — 口，又稱嘴巴、嘴、喙、吻，是动物消化道在头部的开孔，是进食的入口。口腔是口后方的体腔，用于在吞咽前容纳刚摄入的食物并进行一些初级消化（咀嚼、混合富有消化酶的唾液），在脊椎动物中指唇、腭、面颊和口腔底之间的空间，向上与鼻相通，向后与两个颌弓后
+- [恆齒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19946850ef.html) — 恒齿亦称恒牙，是指人類和多数哺乳动物幼年时期乳牙脱落后，再生的第二套和最终一套牙齒。
+- [耳蜗神经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06aaaf3253.html) — 耳蜗神经（英文：Cochlear nerve），又称听神经（auditory/acoustic nerve)，属于感觉神经，是前庭耳蜗神经的一个分支（另一个为前庭神经）。耳蜗神经连接内耳的耳蜗，将听觉信号传递至脑部；前庭神经则连接前庭系统，
+- [回肠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-522fe6285b.html) — 在人体解剖学中，回肠是人的消化器官之一。回肠（Ileum）是小肠的最后一段，在十二指肠和空肠的下面。人的回肠约占小肠全长的五分之三，约有2－4米长。回肠内的pH值通常在7至8之間（中性或略偏碱性）
+- [育幼袋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-48386e8173.html) — 育幼袋（英語：pouch，又譯育兒囊）是有袋類雌性個體身上的一個特殊構造。「有袋類」一辭源自拉丁文中的marsupium，意思就是「囊袋」。與其他哺乳類相比之下，有袋類的幼仔在發育相當早期就從母體內生產出來，這些幼仔稱為幼獸或小袋鼠（英語：
+- [胎儿姿势](https://feng20100326.github.io/obscure-knowledge/entries/wiki-813b675404.html) — 胎儿姿势（Fetal position）是胎兒在孕婦子宮中成長時的姿勢。這個姿勢的特點是背部彎曲、頭部弓起、四肢往軀幹彎曲。此姿勢是胎兒的典型特徵，許多哺乳動物（特別是啮齿目）出生時也是這個姿勢。
+- [前庭神经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69bd16a0fa.html) — 前庭神经（英文：Vestibular nerve），是前庭耳蜗神经的一个分支（另一个为耳蜗神经），属于感觉神经，负责传递有关平衡觉的信息。人的前庭神经可传递耳石中的前庭毛细胞以及半规管所产生的神经信号。其中，耳石中的信息反映头部的重力以及直
+- [潛在空間](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f06a41058.html) — 在解剖學中，潛在空間（potential space）是指在兩個相鄰、互相觸碰的組織之間的空間。這些空間是「潛在的」，意思是這些空間只有在某些生理或病理變化後才會實在地佔用體積。我們可以將潛在空間比喻為還沒有被開啓的空膠袋，或者沒有被充氣的
+- [调音部位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4811358120.html) — 調音部位（英語：Place of articulation，簡稱POA），也称调音位置、發音部位、发音位置，在语音学上指的是辅音发音时，口腔或者咽腔中受到阻碍的位置。
+- [声门](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bed623841d.html) — 声门（glottis）是两瓣声带之间的开口。
+- [組織切片術](https://feng20100326.github.io/obscure-knowledge/entries/wiki-acefb27b82.html) — 組織切片術（histotomy）是以生物組織為材料，處理為薄片，應用於玻片以適合顯微鏡觀察的技術，此為組織學發展的重要工具及方法。此技術伴隨著顯微鏡技術的發與玻片的製作技術改進而發展。组织切片（tissue slice）简称切片，则是以此技
+- [活体解剖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3376af652.html) — 从词源上来说，活体解剖是指为为生理学或病理学科学研究而对活着的动物进行的解剖。最近，在人们，尤其是动物权利分子的观念中，活体解剖这一条目被广泛地应用到任何形式的有动物受到伤害的实验中，无论这些实验是否有明确的书面表明是活体解剖。
+- [解剖学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-44e76bea66.html) — 解剖学（英語：Anatomy）是涉及生命体的结构和組織的生物学分支学科，可分為動物解剖學和植物解剖學。解剖学和胚胎學、比較解剖學、進化生物學和系統發育有密切關係，而這些也可以看出解剖結構在即時（胚胎學）和長期（演化）時間尺度下的變化。人体解
+- [软骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a31e3935e1.html) — 軟骨（cartilage）是脊椎动物特有的胚胎性骨骼，一種無血管組織，略带弹性的坚韧组织，在机体内起支持和保护作用。由於軟骨沒有血液供應，在基質中含有大量的第二型膠原和葡萄糖胺聚合醣（GAG）來幫助物質擴散。在胎儿和年幼期，软骨组织分布较广
+- [指甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-079db25d91.html) — 指（趾）甲，亦称指（趾）蓋、指（趾）甲蓋、指（趾）頭蓋等，分為手指甲（簡稱手甲）或脚趾甲（簡稱脚甲），是哺乳类动物长于肢体指前端的由皮肤角质层硬化的一层硬物，指（趾）甲的作用是保護末節指腹避免受損傷，維護其稳定性，增強手指触觉的敏感性。協助
+- [鼻竇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d50778d411.html) — 鼻竇（英語：nasal sinus）也称鼻旁窦（paranasal sinus），指一些四足类脊椎动物（哺乳动物、鸟类和鳄类）在鼻孔／吻部周围的面部骨骼内部存在的一系列含有空氣的体腔，与鼻腔相通。鼻窦可以显著降低面部骨骼的重量和头部的整体密
+- [脊柱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a87c12926f.html) — 脊柱（spinal column，vertebral column）又稱脊椎（spine）或脊梁骨（backbone），是脊椎动物位于背侧中轴的支撑性内骨骼，由一系列由矿化组织构成的椎骨和由纤维软骨包裹糖蛋白髓核（残遗脊索）构成的椎间盘交替
+- [三圍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f01986d48a.html) — 三圍在人體量度上是指胸圍（上圍）、腰圍（中圍）和臀圍（下圍），即 Bust (Chest) / Waist / Hips，女性简写为B/W/H，男性則簡寫為C/W/H，也就是胸部、腰部及臀部的周長，量度單位為厘米或者英寸。三圍經常用於時裝界
+- [腰椎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd03f71df7.html) — 腰椎乃處於肋廓與骨盆之間之五塊椎骨，此五塊椎骨亦為脊柱之中最大節段的椎骨。其具兩大特徵：其一，橫突之內並無橫突孔（此橫突孔僅見於頸部區域之脊椎）；其二，椎体两侧没有关节小面（而此關節小面僅於胸部區域之脊椎可见）。自頂部起計，此五塊腰椎依次以
+- [卧姿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7bd7eb119b.html) — 卧倒、倒卧或伏臥（日语：伏臥位，英语：prone position），腹部朝下。伏卧姿与立姿、跪姿组成射击运动的三种姿势。
+- [腕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-221d894222.html) — 腕又称手腕，為掌與前臂連接处，范围涵盖了腕关节、腕骨。
+- [髋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d58b22a931.html) — 髋（英語：hip，拉丁語：coxa）在脊椎动物解剖学中既可指代一个解剖学区域，亦可指代一个关节。
+- [血胸屏障](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5a6e0d16b.html) — 血胸（腺）屏障（Blood-thymus barrier）是一層能將胸腺與循環系統隔離開的屏障，由毛細血管內皮細胞及基膜、胸腺上皮細胞組成。胸腺上皮細胞周圍的巨噬細胞進一步增強了該屏障的隔離性能。血胸屏障不僅可以避免循環系統中可能存在的有毒
+- [鼓岬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d448e12ac7.html) — 鼓岬（promontory of the tympanic cavity），又稱耳蝸岬（cochlear promontory），是位于中耳的鼓室壁上的一個中空突起，由耳蝸第一圈延伸部分所構成。
+- [外耳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd488d04cc.html) — 外耳（英語：outer ear，external ear；拉丁語：auris externa）是耳的外部结构，包括耳廓和外耳道。 外耳负责收集声能，将其传递至中耳的鼓膜处。
+- [耳垂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-713f90674f.html) — 耳垂（英語：earlobe）是外耳耳廓的结构之一，位于耳廓的最低部，无软骨，由蜂窝组织、脂肪组织构成，缺乏耳廓其它部分所具有的韧性和弹性。
+- [螺旋神经节](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ff60d90d5.html) — 螺旋神经节（英文：Spiral ganglion），又称耳蜗螺旋神经节，是听觉神经纤维的细胞体聚集处（神经节），位于内耳的耳蜗轴内。这些神经元为双极神经元，可支配柯蒂氏器内的毛细胞。听神经元的长轴突可形成听觉神经（前庭耳蜗神经的一个分支），
+- [鼻烟窝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fecb8e2bfa.html) — 鼻烟窝（英語：anatomical snuffbox）为拇指伸并外展时在腕和手背的桡侧面形成的一三角形凹陷，中医称之为阳谿穴。此名字源于使用这个凹陷的表面放置并嗅吸鼻烟。
+- [溝 (形態學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a4bddf67f.html) — 在生物形态学和解剖学中，沟（英語：Sulcus）指器官或肢体表面的沟状凹陷或裂隙。它可以表现为凹陷、自然分界线、深沟，以及裂痕或裂口，最典型的例子见于大脑表面，但也存在于肺部、特定肌肉（包括心肌）以及骨骼和其他的部位。许多沟是由器官表面的褶
+- [房水](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d3de1b7c9.html) — 房水（英語：Aqueous humor），又称水狀液，中医古称神水，是充满眼球眼房（前房和后房），介于角膜和晶狀體之間的无色透明水样液体，似血浆却仅含少量蛋白质，由睫状体的无色素上皮细胞分泌，具有屈光、为眼内组织提供营养和氧气、排出其代谢产
+- [阴囊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a73acc647.html) — 阴囊（英語：scrotum）是在一些雄性哺乳动物的生殖系统中，位在阴茎下方，阴茎和肛門之間的位置，外有皮膚和平滑肌包覆、内含睪丸（被分隔在两腔室）的囊状物。一般而言會有一個睾丸比較低，以避免受到擠壓時彼此碰撞。在阴囊的中間有垂直方向略為突起
+- [手](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c7d183f1b.html) — 手是人和其他灵长类动物上肢功能高度特化的末端部分，主要用来抓握和精细操控物体。左右两只手相互对称，互为镜像。完全弯曲闭合的手称作拳。
+- [小肠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a748f6b89.html) — 小肠（英語：small intestine，small bowel）是消化系统的一部分，平均長達6-7米，是消化管中最長的一段，从在胃部后面一直延伸至大肠，是进行食物消化与吸收的主要器官。对于无脊椎动物而言，一般会采用消化系统或者大肠来描述
+- [胃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ef7e26e3c.html) — 胃（英語：stomach）是人类和其他脊椎动物消化系統的一部分，是贮藏和消化食物的器官，上接食道，下接十二指腸。位置大约位于人体肋骨以下的左上腹。主要是將大塊食物研磨成小塊，將食物中的大分子降解成較小分子，以便進一步吸收。
+- [角膜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5100d14c08.html) — 角膜（cornea）属眼球纤维膜最前端透明、稍突出的圆盘状薄膜部分，无色透明、无血管、无黑素细胞，但富含感觉神经末梢；角膜为多層組織，内、外面被覆上皮，中间为规则排列的致密结缔组织。
+- [淋巴系統](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7c72911c0.html) — 淋巴系統（英語：lymphatic system）是免疫系統的一部份，与循环系统联系紧密，由淋巴、淋巴管、淋巴結、淋巴器官等所組成，包括扁桃體、脾臟、胸腺、骨髓以及聚集的淋巴結（例如：派尔斑，Peyer's patch）。不單是回收周邊組織
+- [关节](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad1ed991e2.html) — 关节（joint，articulation）在解剖学里指的是两块或两块以上的骨之间能活动的连接。在解剖学上有不动关节、活动关节（连接处有液体-滑液）和微動關節（amphiarthrosis）三种类型。
+- [腕骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89a68e1d52.html) — 對具有四肢的動物來說，腕骨是指上肢的多塊小骨，以人類而言，腕骨位於橈骨、尺骨和掌骨之間，形成手腕的部分。對馬、牛等動物，形成前腿膝的部分。
+- [內耳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3cd4e50c5a.html) — 内耳（英語：Inner ear）是耳的解剖结构的一部分，含有人体听觉和平衡觉的感受器。内耳处于颞骨空腔中，其最主要的结构是骨迷路，由前庭系统和耳蜗构成。内耳连接着前庭耳蜗神经，其中前庭神经传递平衡觉信息、耳蜗神经传递听觉信息。
+- [頸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4ad92a462.html) — 頸（neck），又稱脖子、頸項、項、脰，閩南語頷頸，通常指生物身體連接頭和軀幹間的一部份。
+- [顶骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d11a5587c.html) — 顶骨（英語：parietal bone）是组成颅骨的29块骨骼之一。位于头顶，左右各一块。两块顶骨间以矢状缝相连。前方通过冠状缝同额骨相连，后方通过人字缝与枕骨相连。
+- [镫骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82e4ef2aa7.html) — 鐙骨（stapes /ˈsteɪpiːz/、stirrup）是中耳的一塊聽小骨，存在於人類和其他哺乳動物。這塊骨頭形如馬鐙，貼在卵圓窗上，負責將聲波震動由此處傳送至內耳。鐙骨是人體最小且最輕的骨頭，其英文名稱「stapes」即為拉丁文的馬鐙
+- [颈椎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0581104527.html) — 頸椎（cervical vertebrae）是脊椎的第一節。人類的頸椎位於頸部區域，一共有7塊頸椎骨。
+- [頷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d056610ed9.html) — 頷（hàn），又称下巴、下颔、下顎、下頦、下巴颏，解剖术语称为下颌，是位于脊椎动物包括人类面部嘴唇以下的部位。颐的本义也是下巴、颌，但后来延伸也指腮颊。
+- [运动系统](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd37ebc600.html) — 运动系统是动物体用来进行诸如移动，抓取，进食，眼动以及言语等骨骼肌运动的器官组成的功能整体。运动系统的主要部分包括位于外周的骨骼肌和神经以及位于中枢的脑和脊髓。
+- [臂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d55d9eb615.html) — 臂（英語：arm）又称手臂，是动物上肢的一部分；在人体是介於肩到腕之間的部分，包含上臂与前臂，而其中的關節為肘。
+- [解剖学姿势](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3cc30f3e11.html) — 解剖学姿势（standard anatomical position）又名标准姿势、解剖姿势，是解剖学上在描述人体器官结构的相对方位时用作参照标准的姿态，基本姿态为身体垂直站立、双眼向正前方平视、上肢自然下垂于躯干两侧、掌心外翻向前、双足并
+- [軀幹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba48ecc1e8.html) — 軀幹（英语：torso，trunk）是動物或人類身體的軸心，動物身體除頭頸部及肢體（包括翼、鰭）以外的軀體部分，皆屬軀幹。人體軀幹包括：胸部、腹部、盆部與會陰，包含了重要的身體器官。注意：在局部解剖學，臀部屬於下肢。
+- [骨迷路](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96f3eb7704.html) — 骨迷路（bony labyrinth，osseous labyrinth）或骨质迷路、骨性迷路，又称耳囊（otic capsule），是位于颞骨岩部内耳内的弯曲骨性隧道，从后向前由骨半规管、耳前庭和耳蜗构成，与其内的膜迷路间有外淋巴液；其中
+- [解剖学入门](https://feng20100326.github.io/obscure-knowledge/entries/wiki-28f432002e.html) — 解剖学入门（Anatomy for Beginners）是一档由冈瑟·冯·海根斯创办的电视节目，冈瑟·冯·海根斯与约翰·李教授在节目中讲解人体解剖的知识，2005年在英国第四台播出。共4集：运动系统、循环系统、消化系统和生殖系统。
+- [脊索](https://feng20100326.github.io/obscure-knowledge/entries/wiki-63b84f7502.html) — 脊索（英語：notochord）是存在于脊索动物身体背侧纵轴的一个长而韧的棒状结构，位于腹侧的消化道与背侧的中枢神经之间，由一条糖蛋白内核外缠两层胶原蛋白组成。脊索源自中胚层，在胚胎发育时起到引导体型呈现的参照物作用，在成体中也能部分起到中
+- [陰道上皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c96b343d1d.html) — 陰道上皮（vaginal epithelium）是阴道中的腺體內層，其中包括多層的（鱗狀）細胞，屬於上皮組織。基底膜在基底層（上皮的第一層）內，中間層在基底層上，表面層是上皮的最外層。由管腔往外的陰道壁第一層是由複層扁平上皮的黏膜組成，其下
+- [硬腭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f126545e7.html) — 硬腭（医学拉丁语术语：Palatum durum，英文：Hard palate）是一块薄的水平骨板，由上颌骨的腭突和腭骨的水平板组成，位于口腔顶部。硬腭横跨由保持上牙的牙槽突形成的牙槽弓（发育时）。
+- [膜迷路](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f8c124a53.html) — 膜迷路（membranous labyrinth）或膜质迷路、膜性迷路，是套于骨迷路内，相互连通的膜性管道与囊袋，其借纤维束悬吊且固定于颞骨岩部骨迷路壁上，内有内淋巴液。膜迷路从后向前包括膜半规管、膜前庭（球囊和椭圆囊）和膜蜗管，且其内包含
+- [鼓室](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e7c1099f0.html) — 鼓室（英語：tympanic cavity）又称中耳腔，是位于中耳内的一个空心小腔室，由骨质结构包围。鼓室共有6壁，其侧面紧靠外耳道并有鼓膜与之隔开，内有三块听小骨（组成听骨链）、肌肉、肌腱、韧带、血管和神经等。
+- [耳廓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c51e72ec8.html) — 耳廓（英語：auricle，动物学多用 pinna）又称耳郭，是外耳在体外可见的部分，可收集声波。
+- [胸骨角](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a0d31be3e.html) — 胸骨角（Sternal angle）也称Lewis角或Louis角，为胸骨柄和胸骨体连接处微向前的凸起。
+- [手指](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f3784c850.html) — 手指是人或一些灵长类动物（例如猿）的手上的指头。人的手指虽然非常灵活，但也非常纤细，還有位于下臂，这些肌肉通过长的腱来指导手指的运动。有时在活动手指时可以在手背上看到这些腱。拇指的屈肌和旋肌位於手內。
+- [臉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-248cc7e019.html) — 臉（「臉」通「面」、臉又稱臉孔、臉龐、顏臉）是人類和動物的多種感覺器官的集合。臉通常位於頭部的正面，而且通常只有一個。臉的範圍約為額至頷。包括額、眉、睫毛、眼、鼻、耳、口、唇、皮肤、臉頰、人中、齒、頷等器官或部分頭髮。臉具有表情表達、外觀展
+- [感受器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb6e7130c0.html) — 感受器（sensory receptor）又称感觉受器、感覺接受器，是感覺神經元感受刺激的構造（多为轴突），位于感觉神经的神经末梢，分布在体表或组织内部，可感受机体内外环境变化。
+- [顏面神經](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5911223de6.html) — 面神經是第七對腦神經，为混合神经，也就是既含有传出神经纤维又含有传入神经纤维。主要掌管臉部表情及眼皮開閉。顏面神經受損可能導致眼皮不能閉合、臉部肌肉癱瘓、口歪、味覺異常等症狀。
+- [食道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fc529f628.html) — 食道（Esophagus/Oesophagus），人和动物消化管道的一部分，上面連接咽，下面连通胃，紧贴脊柱的腹侧，具有输送食物的功能。食道是條由肌肉組成的可膨胀的中空通道，在最尾端與胃相接的地方有一個贲门括約肌確保胃酸不會逆流至食道中。食
+- [视觉系统](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4944215811.html) — 视觉系统（英語：visual system）包括感觉器官（眼睛）和中枢神经系统的一部分（视网膜，视神经，视束和视觉皮层），其赋予机体视觉以及使几种非图像的光反应功能得以形成。
+- [解剖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-726876a5db.html) — 解剖是指將人或動物、植物的身體切割開，以觀察其內部的器官和組織。在病理学及法醫學都會透過驗屍來確認死因。在中學或是醫學院中也會在生物學或是解剖学中進行解剖。較基礎的課程多半解剖較小隻的動物，如放在甲醛中保存的小動物。進階的課程一般會用屍體來
+- [黏膜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85ecd57a37.html) — 黏膜是排列在生物体内的各种腔并覆盖内部器官表面的膜。黏膜是由覆盖一层蜂窝组织的一层或多层上皮细胞组成。黏膜主要起源于内胚层，并与身体开口处的皮肤连续，例如眼睛、眼睑、耳朵、鼻子内部、嘴巴内部、嘴唇、生殖器区域、尿道口和肛门。一些黏膜会分泌黏
+- [关节囊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f156031d21.html) — 關節囊（joint capsule，articular capsule）是解剖學上包圍滑液關節的一個構造，包含兩層，外有纖維膜（fibrous membrane），內有滑液膜（synovial membrane）。
+- [跖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d16751a439.html) — 跖（zhí）（sole）也作蹠（zhí），即足底，是一文言与医学术语，医学上也常用足底作为近义词。文言也称足下，口语则常用脚底、脚掌。解剖學上是指足底方位（plantar aspect）。
+- [齿冠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9b42842809.html) — 牙冠又称齿冠，是指牙齿外露於口腔的部位，上面多半會有牙釉質包覆，中間層有微黃色的牙本質組織，最內層有牙髓。
+- [葡萄膜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-287042dd06.html) — 葡萄膜（Uvea）又称眼球血管膜（vascular tunic）、色素膜，是眼球壁的中间层（外层为纤维膜，内层为神经膜），此膜像紫黑色、又圆又软的葡萄而得名，由疏松结缔组织构成，富含血管和色素，故也叫血管膜或色素膜。它由前部的虹膜、中部的睫
+- [矢状面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cad8bc88a6.html) — 矢状面（sagittal plane）是指将躯体纵断为左右两部分的解剖平面。在眼科视光学中，弧矢面（sagittal plane）是包含过轴外物点的主光线的平面，此面与子午面垂直，且不含光轴；在弧矢面内的光线称为弧矢光线（sagittal 
+- [葉 (解剖學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9adfa9c75.html) — 解剖学上的葉（lobe）是指在不用顯微鏡的巨觀尺度下，器官就呈現的明確部位劃分，有分葉的器官像是脑、肺、肝臟或腎。葉和小葉（lobule）不同，後者只能在顯微组织学中只能看出其劃分。
+- [耳屏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea63f81899.html) — 耳屏（英語：tragus）又称耳珠，是外耳耳廓上的一个小突起软骨结构，反向延伸至外耳道口。由于耳屏朝向后方，有助于耳部接受后方的声音信号。相比于前方的声音信号，后方的声音信号在接收上有延迟，这有助于大脑辨别前方和后方的声源。
+- [圆窗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a8dfaf927.html) — 圆窗（英文：Round window），是中耳至内耳的两个开口之一（另一个为卵圆窗）。圆窗由二级鼓膜（圆窗膜）封闭，后者的振动相位与通过卵圆窗进入内耳的振动相位相反。圆窗保持中耳鼓室和内耳之间信号交流，使得耳蜗内的外淋巴可以流动，以确保耳蜗
+- [病理解剖學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad9b64e240.html) — 病理解剖学（Pathological anatomy），又称解剖病理学（Anatomic pathology），是一门旨在通过对组织与体液样本进行剖检、镜检、生化学检查、免疫学检查等分析检查达到诊断疾病目的学科，与临床病理学（普通病理学）并
+- [肘窝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ea2dcabd1.html) — 肘窝（英語：Cubital fossa）是位于上肢前侧、连接臂与前臂的三角形凹陷区域，处于肘关节前方（在标准解剖体位下）。其边界明确，内部含有重要的血管和神经结构。
+
+### 南北朝人物小作品（89 条）
+- [于晖 (于劲之子)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1077334248.html) — 于晖（5世纪？—529年），字宣明。洛阳人。
+- [昌义之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-717550d933.html) — 昌义之（？—523年），南朝梁将领。历阳郡乌江（今安徽和县东北）人。
+- [楊國 (仇池)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e18b81fa16.html) — 楊國（？—356年），氐人，為4世紀仇池首領之一。
+- [鄭辯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f64dea3c5.html) — 鄭辯（?—?），北魏陳郡（今河南项城）人。
+- [韩智辉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82e639b979.html) — 韓智輝（504年—552年1月10日），名不详，字智辉，昌黎郡棘城县（今辽宁省锦州市义县西北）人，東魏女官，追尊齐神武帝高欢的妾室。
+- [宇文盛 (忠城郡公)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85065a78ab.html) — 宇文盛（6世纪?—580年），字保興，代人，中國南北朝時期西魏、北周的軍事人物，沃野鎮軍主宇文孤之子。
+- [劉平伏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3cd97de8e.html) — 劉平伏（?—?），是中国南北朝时期西魏山胡（稽胡）部落首领。
+- [于敦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70ca237e50.html) — 于敦（？—？），代人，鮮卑族，南北朝時期北魏名將于栗磾之孫，侍中及尚書令于洛拔的六名兒子中排行第二，車騎大將軍于烈之弟。
+- [刘叔宗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4b07bfd4b.html) — 劉叔宗（？—535年），名纂，一说字元纂，乐陵郡平昌县（今山东临邑县东北德平镇）人。
+- [呂文顯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3894084ed3.html) — 呂文顯，臨海郡（治今浙江省台州市椒江区江北章安街道）人，南朝齐寵臣。
+- [鄭脩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8bd4a6ae8.html) — 鄭脩，北魏北海郡（今山东潍坊市一带）人。
+- [祖暅之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a1966ab0c.html) — 祖暅（gèng）之（5世紀—6世紀），又名祖暅，字景爍，范阳郡遒县（今河北涞水）人。中國南北朝时期数学家、天文学家，祖冲之的兒子。
+- [杨子华](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0918ef5538.html) — 杨子华（?—?），北齐画家，是北齐世祖高湛的爱臣，北齐世祖时（561年－565年）任直阁将军、员外散骑常侍。善画贵族人物、宫苑、车马，所画马尤其生动逼真，据传他在壁上所画马甚至引起观者夜间听到马索水草而嘶鸣的幻觉。时有“画圣”之称。北齐世祖
+- [梁彌忽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f66fdbf96.html) — 梁彌忽，為南北朝時期的宕昌國君主之一，一作弥葱。
+- [孔敬通](https://feng20100326.github.io/obscure-knowledge/entries/wiki-612a0b99be.html) — 孔敬通（？—？），南朝梁官员、书法家。
+- [鮮于琛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cca4a5f847.html) — 鮮于琛（？—535年），南朝梁大同年间鄱阳（今江西鄱阳县）起事领袖，敕勒鲜于氏，鄱阳郡人。
+- [刘嵩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fde7ec2edc.html) — 劉嵩（471年—479年6月25日），字仲岳，宋明帝刘彧第十一子，母为徐良人。為武陵王劉贊的胞弟。
+- [拓跋觚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c988dd7965.html) — 拓跋觚（?—397年），中國南北朝時期北魏昭成皇帝拓跋什翼犍第三子秦明王拓跋翰娶拓跋什翼犍第二子拓跋寔遗孀献明皇后贺氏所生子，拓跋儀及拓跋烈之弟，道武帝拓跋珪的堂弟兼同母弟。
+- [程靈洗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e9b1c237e.html) — 程靈洗（514年—568年），字玄滌，新安郡海宁县（今安徽省黄山市休宁县）人，南梁、南陈官员。
+- [陳淑媛 (劉宋)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47753001f4.html) — 陳淑媛，陳姓名不詳（？—466年9月19日），南朝宋孝武帝刘骏的妃子，作为对立君主刘子勋之母，可能被尊为皇太后直到在刘子勋败亡之际被斩。
+- [薛嬪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49fb066834.html) — 薛嬪（6世纪？—555年），北齐文宣帝高洋宠妃。
+- [拓跋譚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce2df71089.html) — 拓跋譚（?—452年12月5日），鲜卑名受洛真，魏太武帝拓跋燾之子，生母弗椒房。
+- [宇文震](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5e4ce09a7.html) — 宋獻公宇文震（6世纪—550年），字彌俄突，追尊周文帝宇文泰次子，生母為妾室，姓名不詳。
+- [韓期姬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45e5cd66cf.html) — 韓期姬（?—496年），昌黎郡昌黎县（今辽宁省义县）人，高樹生的夫人。
+- [刘显 (独孤部)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6e837f4ec.html) — 刘显（?—?），本名丑伐，刘库仁之子。
+- [元丕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-848201e1ca.html) — 元丕（422年—503年），鮮卑名渴言侯，追尊魏烈帝拓跋翳槐玄孙，乐城侯拓跋兴都之子。
+- [孔迈 (刘宋)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c600015488.html) — 孔迈（？—？），孔子后裔，代次、世系均不详。
+- [劉子房](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d5b082cb2.html) — 劉子房（456年—466年10月25日），字孝良，刘宋皇子，宋孝武帝劉駿第六子，母為何淑仪。
+- [劉子期](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b3bd81971.html) — 劉子期（？—466年），南北朝刘宋宋孝武帝劉駿第二十六子，母為江美人。為劉子衡的胞弟。泰始二年（466年），劉子期被宋明帝赐死。
+- [胡长粲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd96348ab5.html) — 胡长粲（？—？），安定郡临泾县人，北齐权臣。胡虔之子，胡长仁的从祖兄。
+- [拓跋石侯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d4bf6e059c.html) — 廣陽哀王拓跋石侯（?—?），中國南北朝時期北魏太武帝拓跋燾第五子廣陽王拓跋建之長子、景穆帝拓跋晃及南安隱王拓跋余之侄兒。
+- [拓跋頽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ff1eaaa2a.html) — 拓跋頽（?—?），追尊魏昭帝拓跋祿官后裔，北魏宗室、官员。
+- [拓跋敦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27d5858771.html) — 拓跋敦（?—?），追尊魏平文帝拓跋鬱律曾孫，北魏宗室、官员。
+- [拓跋大頭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4031df839c.html) — 拓跋大頭（?—?），追尊魏烈帝拓跋翳槐曾孫，北魏宗室、官员。
+- [元亮 (江阳王)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ddccdd0b8.html) — 元亮（515年—6世纪），字休明，北魏江阳王世子元乂嫡子，母冯翊郡君胡玄辉。
+- [吴太妃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82c658971a.html) — 吴太妃（452年—488年），字法訓，中国南北朝南朝梁文帝萧顺之的妾室，梁朝建立後追封为太妃。
+- [李峻 (北魏)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d1a7f0431e.html) — 李峻（5世纪？—469年），字珍之，漢族，梁国蒙县（今河南商丘）人。魏文成帝李皇后之兄，魏献文帝的舅舅，李崇的伯父。
+- [王顯 (北周)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdc8404948.html) — 王显，西魏、北周政治人物。
+- [江旰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8e011162a.html) — 江旰，字季，南北朝末年官员，出自济阳江氏。
+- [李搔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4930e74b3.html) — 李搔（？—557年），字德况，赵郡柏人县人。李元忠的儿子。
+- [胡小虎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21c555922f.html) — 胡小虎（？—525年），《北史》作胡小彪，北魏河南郡河阴县（今河南洛阳市西北）人。
+- [閻毗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-505ea0f6d6.html) — 閻毗（？—？），榆林盛樂（今内蒙古自治区和林格尔县）人，北周帝婿、官员。
+- [楊初](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd0165b46f.html) — 楊初（？—355年），略阳清水（今甘肃清水县）氐人，為4世紀仇池首領之一。
+- [小尔朱氏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-175f3873a0.html) — 尔朱皇后（？—？），契胡族大将尔朱兆之女。
+- [拓跋寔君](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86d3d7a37e.html) — 拓跋寔君（？—376年），中國南北朝時期北魏昭成皇帝拓跋什翼犍之庶長子、道武帝拓跋珪的伯父。
+- [張正見](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8925ce4c2.html) — 张正见（6世紀—6世紀），字见赜，清河郡东武城县（今河北省衡水市故城县）人。
+- [元昌 (濟南王)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83d0d77052.html) — 元昌（?—?年），字法顯，河南郡洛阳县（今河南省洛阳市东）人，魏太武帝拓跋燾曾孙，臨淮懿王拓跋提之子。
+- [拓跋若](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb0551eb7f.html) — 拓跋若（460年代—470年代），字叔儒，魏文成帝拓跋濬之子，生母乙夫人，北魏宗室。
+- [李蔚 (襄武县公)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a1785d860.html) — 李蔚（?—?），南北朝北周官员。
+- [劉子霄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-72438df4ba.html) — 劉子霄（461年—464年），字孝云，宋孝武帝劉駿第二十三子，母為江婕妤。為劉子玄、劉子况的胞弟。大明五年（461年），出生，八年（464年）薨逝，追封淮阳王，谥思。
+- [尔朱文畅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d61bedb08.html) — 尔朱文畅（528年—545年）是南北朝时期北魏、东魏人物。是尔朱荣四子，大爾朱氏之弟，尔朱文略之兄。北秀容（山西朔县西北）人，先世为契胡部酋长，祖先居于尔朱川（今山西西北部流经神池、五寨、保德县之朱家川），故以尔朱为姓氏。
+- [新安穆公主](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4aacae87bc.html) — 新安穆公主（?—?），中国南北朝梁朝公主，梁文帝萧顺之之女，梁武帝萧衍之妹。
+- [胡虔 (北朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92d205d932.html) — 胡虔（？—？），字僧敬，安定郡临泾县人，北魏官吏。胡宁之子，清河王妃胡智之兄。
+- [杜坦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a85348c85.html) — 杜坦（？—？），京兆杜陵（今陕西省西安市）人。南北朝时刘宋官员。西晉將領杜預玄孫，杜坦弟杜驥亦在宋仕官。
+- [拓跋斤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-72af801b03.html) — 拓跋斤（?—?），代国宗室，代王拓跋郁律之孙，高涼神武王拓跋孤之子。
+- [于天恩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac124e2466.html) — 于天恩（？—？），代人，鮮卑族，南北朝時期北魏名將于栗磾之孫，侍中及尚書令于洛拔的兒子，車騎大將軍于烈之弟。
+- [拓跋丽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68ace69c57.html) — 拓跋丽（？—453年3月11日），魏明元帝拓跋嗣之孙，建宁王拓跋崇之子，北魏宗室。
+- [房子远](https://feng20100326.github.io/obscure-knowledge/entries/wiki-480c8f7926.html) — 房子远，是东魏的官员，后因谋反罪被处决。
+- [尔朱摩女](https://feng20100326.github.io/obscure-knowledge/entries/wiki-288b72b4be.html) — 尔朱摩女（?—?），北齊時代人物，北齊武成帝高湛的御女。
+- [高嵩 (北魏)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbb10aaa5b.html) — 高嵩（?—?），字昆仑，中国北魏末年官员。辽东郡新昌县（今辽宁省海城市东北）人。
+- [裴藻 (北朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a1598f9aa.html) — 裴藻（？—？），字文芳，河东郡（今山西省运城市）人，北齐、北周官员。
+- [戴僧朔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-72f9d53f8d.html) — 戴僧朔（？—567年），南朝陈吴郡钱塘（辖境今浙江省杭州市）人，右将军戴僧锡的族弟。
+- [羊亮 (南朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8bbd54871c.html) — 羊亮，泰山郡钜平县（今山东省泰安市宁阳县）人，南北朝南梁官员，羊鸦仁的儿子。
+- [眭豫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-29c77e0053.html) — 眭豫，字道闲，赵郡高邑人，南北朝北齐政治人物。
+- [荆次德](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71b59c32d9.html) — 荆次德，南北朝北魏至北齐人物。
+- [李政藻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b177bd9fe6.html) — 李政藻，又作李正藻，赵郡高邑县人。北齐、隋朝官员，李义深之孙，李騊駼的儿子。
+- [王榮世](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32dcae8385.html) — 王荣世，北魏阳平郡馆陶县（今河北馆陶县一带）人。
+- [楊盛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-698ffa56b3.html) — 楊盛（364年—425年），略阳清水（今甘肃清水县）氐人，是394年至425年間的仇池（后仇池国，位于今中國甘肅南部一帶）首領，前仇池国君主杨难敌之孙杨佛狗的儿子。
+- [梁彌頡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39195c8844.html) — 梁彌頡，為南北朝時期宕昌國君主之一。
+- [游娘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0531ecfe1b.html) — 游氏，北魏至北齐时人，北齐追尊神武皇帝高欢之妾。由于高欢生前未曾称帝，外界于其妾多以某娘称之。
+- [段昭仪 (北齐)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6fd7acbd6d.html) — 段氏，北齐时人，娄昭君之姊与段荣的女儿，段韶的妹妹。文宣帝高洋的表妹和妃子。
+- [先太妃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-443b7c6974.html) — 先太妃（?—?），王氏，中国南北朝北魏节闵帝元恭的生母，献文帝拓跋弘第四子元羽的妾室。
+- [劉子況](https://feng20100326.github.io/obscure-knowledge/entries/wiki-168d59ee4a.html) — 劉子况（?—?），南北朝刘宋宋孝武帝劉駿第十七子，母為江婕妤。
+- [萧子云](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5245460e55.html) — 萧子云（487年—549年），字景乔，南兰陵（今江苏省常州市西北）人。南梁史学家、文学家、书法家。齐高帝孙，萧嶷第九子，蕭子範、蕭子顯弟。
+- [曹仲达](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55305eebe6.html) — 曹仲达，南北朝时期北齐画家。生卒年不详。原籍可能是西域人。以画“梵像”著名，官至北齐朝散大夫。在佛教雕塑和绘画中，都有“曹家样”之称，而为唐朝四种最流行的样式之一。“曹家样”的特点，曾被唐朝人概括为“曹衣出水”（像湿透的衣服穿在身上，衣纹紧
+- [拓跋嬰文](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b3550e7a7.html) — 拓跋嬰文（?—?），追尊魏神元帝拓跋力微的後代，北魏宗室、官员。
+- [胡延之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32b5dbfca8.html) — 胡延之（？—？），安定郡临泾县（今宁夏回族自治区固原市彭阳县）人，北朝人物。
+- [封詢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3fa11e4e8.html) — 封詢（？—？），字景文，渤海人，封述弟，東魏員外郎。
+- [李廣 (南朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11f5b0bcd3.html) — 李广（？—567年），会稽郡（今浙江省绍兴市）人，中国南北朝后梁军事人物。
+- [高显 (北魏)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbd6d8655e.html) — 高显（?—?），高句丽出身，自称本贯勃海郡蓨县，中国南北朝北魏政治人物，高飏之子。
+- [勒那摩提](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b194823300.html) — 勒那摩提（梵語：Ratnamati），意為寶意。中印度人，北魏譯經僧。他在北魏宣武帝正始五年到洛陽，跟菩提流支一起奉宣武帝之命翻譯佛經，他的譯作有世親所著《十地經論》其他的譯作還有《妙法蓮華經論優波提舍》跟《究竟一乘寶性論》
+- [敬長瑜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3dd25ac02d.html) — 敬长瑜（?—?），北齐平阳郡泰平县（今山西省临汾市襄汾县）人，兖州刺史敬显儁的儿子。
+- [宗岳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-144bc022e0.html) — 宗岳（?—?），南阳郡涅阳县人（今河南省镇平县南）人，南朝梁政治人物。宗悫叔父宗炳的孙子，宗夬的堂弟。
+- [朱才 (北齐)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50d21efe3b.html) — 朱才，字待问，南北朝末年吴都（今江苏省苏州市）人。
+- [古道子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c8cf836e1.html) — 古道子，南北朝北齐河内人。
+- [宋士素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f117e4b055.html) — 宋士素，南北朝北齐官员，广平人。
+- [宋繪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71c9f9275b.html) — 宋繪，南北朝北齐史學家，敦煌效谷人。
+- [薛震](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64d305f4c2.html) — 薛震，字文雄，南北朝北齐河东汾阴（今山西省运城市万荣县）人。
+- [劉孟和](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39171ae11f.html) — 劉孟和（？—543年），名协，浮阳郡饶安县（今河北省孟村回族自治县新县镇）人。
 
 ### 罕見疾病（88 条）
 - [普卢默-文森综合征](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e46ecdc7c.html) — 普卢默-文森综合征（Plummer-Vinson syndrome，PVS）又称佩特森-凯利综合征（Paterson-Kelly syndrome）（英），简称普-文综合征，旧称缺铁性吞咽困难综合征（sideropenic dysphagi
@@ -6165,6 +6571,70 @@
 - [谷仓星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4775f98f2.html) — 谷仓星（Barnstar）是一种彩绘的物体，通常是五角星的形状，谷仓星在美国的一些地方用于装饰穀倉。谷仓星被认为可以帶來好運，类似于安装在建築物门口的马蹄铁。谷仓星在宾夕法尼亚州特别常见，人們经常在德裔美国人的农业社区看到谷仓星的身影。在加
 - [山墙石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-773524f915.html) — 山墙石（荷兰语：gevelstenen ）是荷蘭等地建筑物墙壁上的彩繪雕刻，通常距地面约4米。人們可以通過山墙石识别建筑物。在荷兰境內可以找到2500個山墻石，其中约850個位於阿姆斯特丹，250個位於马斯特里赫特，剩下的位於比利時布鲁塞尔
 
+### 南北朝軍事人物（62 条）
+- [冼夫人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d96dd6f723.html) — 冼（xiǎn）夫人（522年—602年），一说名为冼英，南北朝时期高涼郡俚人，為俚人女領袖和軍事家，被册封为南梁宋康郡夫人、陳朝石龍太夫人、隋朝譙國夫人，諡誠敬夫人。
+- [侯景](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a63b6abdd5.html) — 侯景（503年—552年5月26日），字萬景，朔方（或說是雁門）羯胡人，父親侯標，祖父乙羽周，南北朝侯景之亂的主谋。
+- [刁雍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4e34ad7a5.html) — 刁雍（390年—484年），字淑和，渤海饒安人（今河北孟村南），南朝政治人物。
+- [张亮 (北朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-baf46d0e9c.html) — 张亮（？—？），字伯德，西河隰城（今中国山西省隰县）人，北魏、东魏、北齐官员。
+- [陈庆之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f0d62ae1a.html) — 陳慶之（484年—539年），字子雲，義興郡国山县（今江蘇省宜興市）人，中國南北朝南朝梁武將。
+- [馮素弗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1416dd30a1.html) — 馮素弗（？—415年），十六國時期北燕鮮卑化貴族，北燕太祖馮跋之長弟。
+- [薛安都](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61a0f3f339.html) — 薛安都（410年—469年），字休达，河东郡汾阴县（今山西省运城市万荣县）人，出自河东薛氏南祖，南北朝时期军事将领。
+- [令狐整](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b77083bf0.html) — 令狐整（513年—573年），本名延，字延保，敦煌郡效穀縣（今甘肃省酒泉市瓜州县）人，北魏、西魏、北周官员。
+- [沈攸之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a09b32093d.html) — 沈攸之（？—478年），字仲達，吳興武康（今浙江德清武康鎮）人，南北朝時期南朝宋將領。沈攸之是宋太尉沈慶之的堂侄，然卻曾遭到慶之所抑，更在宋前廢帝指令下親手殺死他。攸之在宋屢立功勳，終官至車騎大將軍、開府儀同三司、荊州刺史，卻在宋末起兵反對
+- [柳元景](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8839416b59.html) — 柳元景（406年—465年9月18日），字孝仁，河东郡解县（今山西省运城市临猗县）人，南朝宋軍事人物，曾參與元嘉北伐、討伐劉劭及劉義宣等戰事，屢建功勳。官至尚書令，並成為宋前廢帝顧命大臣，但因圖謀廢黜前廢帝而被誅殺。
+- [唐㝢之起事](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b896bc4a5.html) — 唐㝢（yǔ）之起事是一場發生於南齊永明三年（485年）至永明四年（486年）的人民起事，因《南齊書》中有稱唐㝢之為“白賊”，故亦有稱白賊之亂，但白賊意義有不同解讀，一說是因為有遭卻籍的僑姓「白籍者」參與而得名；另一說為指白丁為賊之意；再一說
+- [陳伯之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b38de90aff.html) — 陳伯之（？—？），濟陰睢凌（今江蘇省睢寧縣）人，南朝齊人。
+- [朱超石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8016b1abe7.html) — 朱超石（?—418年），是朱齡石之弟。東晉、南朝人。
+- [杜僧明](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9de029c1f.html) — 杜僧明（509年—554年），字弘照，广陵临泽人。南北朝时期南朝梁朝将领，因他追隨後來陳朝建立者陳霸先（陳武帝），雖在陳朝建立前就已去世，傳統史書通常列入陳朝功臣中。
+- [拓跋他](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ca25c613d.html) — 拓跋他（416年—488年10月17日），鮮卑名它大翰，拥有直懃头衔，魏道武帝拓跋珪之孙，阳平王拓跋熙的长子，北魏宗室、官员。
+- [破六韓常](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7de268b1ae.html) — 破六韓常（？—？），又作破落韩常，复姓破六韓氏，字保年，附化郡（今山西省晋中市寿阳县）人，北魏、东魏、北齐官员。
+- [曹景宗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6850ce66cf.html) — 曹景宗（457年—508年），字子震，新野（今河南新野）人，南朝梁将领。刘宋征虏将军、徐州刺史曹欣之之子。我昔在鄉里，騎快馬如龍，與年少輩數十騎，拓弓弦作霹靂聲，箭如餓鴟叫。平澤中逐獐，數肋射之，渴飲其血，饑食其肉，甜如甘露漿，覺耳後風生，
+- [邓元起](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89c42ae561.html) — 鄧元起（458年—505年），字仲居，南郡當陽人。
+- [爨雲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d1ba60735c.html) — 爨雲（?—?），北魏末年爨氏首领，是建宁郡同乐县（今云南省陆良县）人。
+- [拓跋那](https://feng20100326.github.io/obscure-knowledge/entries/wiki-491e13fc67.html) — 拓跋那（？—451年），鲜卑名阿斗泥，又作阿斗那，
+- [拓跋仁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f6eb6fcdb1.html) — 拓跋仁（5世纪？—453年9月13日），鲜卑名库仁真，拥有直懃头衔，魏明元帝拓跋嗣之孙，抚军大将军、永昌庄王拓跋健之子，北魏宗室、官员。
+- [拓跋提 (武昌王)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd9e2461d2.html) — 拓跋提（419年—455年3月25日），鲜卑名庫莫提，拥有直勤称号，魏道武帝拓跋珪之孙，河南王拓跋曜之子，北魏宗室、官员。
+- [拓跋良 (樂安王)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c449f4927e.html) — 拓跋良（？—477年5月17日），鲜卑名何良，拥有直勤头衔，魏明元帝拓跋嗣之孙，乐安王拓跋範長子，北魏宗室、官員。
+- [拓跋平原](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47bacb2c7d.html) — 拓跋平原（5世紀—487年），魏道武帝拓跋珪曾孙，使持节、车骑大将军、统万镇都大将、武昌成王拓跋提长子，北魏宗室、官员。
+- [宇文神举](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c4ed2ec53.html) — 宇文神举（532年—579年），名举，字神举，以字行，上党郡武乡县（今山西省长治市武乡县）人，北周宗室、官员。
+- [魯秀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1e435769f.html) — 魯秀（？—454年），小字天念，扶風郡郿縣人。東晉雍州刺史魯宗之孫，也是南朝宋豫州刺史魯爽的七弟。南北朝時期將領，初仕魏，後入宋，官至司州刺史，但因參與劉義宣等的叛變而戰死。
+- [斛律孝卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e6246b109.html) — 斛律孝卿（？—？），太安郡（今山西省晋中市）人，大将斛律羌举之子，北齐、北周、隋朝官员。
+- [怡峰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbdddd6879.html) — 怡峰（500年—549年），字景阜，鮮卑族。辽西郡（今辽宁义县）人，本姓默台氏，因避难改姓怡，北魏、西魏官员。
+- [王珍國](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0ae71d708.html) — 王珍國（5世紀—515年），字德重，沛國相縣（今安徽省濉溪縣西北）人。
+- [陈昕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e0ddbf549.html) — 陈昕（510年代—548年），字君章，义兴郡国山县（今江苏省宜兴市）人，南朝梁名将陈庆之第五子，本人亦为将。死于侯景之乱。
+- [任约](https://feng20100326.github.io/obscure-knowledge/entries/wiki-18b061d879.html) — 任约（？—6世纪），中国南北朝时期将领，先后效力西魏、侯景、南朝梁、北齐。
+- [常珍奇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db436668a2.html) — 常珍奇，表字不詳，汝南郡人。南北朝時期人物。常珍奇本為南朝宋官員，宋明帝時因支持晉安王劉子勛政權而反抗建康朝廷，失敗後恐不獲明帝赦罪而降於北魏，但不久就起兵試圖叛魏南歸，雖為魏軍所敗但仍隻身南返，後事蹟不詳。
+- [畢眾敬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf369b5648.html) — 畢眾敬 （5世紀—491年），小名捺，東平郡須昌縣（今山东省泰安市东平县）人。南北朝時期官員，先後仕於南朝宋及北魏兩個政權。畢眾敬在南朝與薛安都支持劉子勛政權，劉子勛政權敗亡後投降宋廷獲授兗州刺史，但他與薛安都向北魏投降，北魏亦曾兩度讓他為
+- [吐豆发](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f609bc14c.html) — 吐豆发（?—?），柔然人。头兵可汗阿那瓌的从祖。
+- [楊素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b72a5df79e.html) — 楊素（544年—606年8月31日），字處道，弘农郡华阴县（今陕西省华阴市）人，出自弘农杨氏越公房，北周、隋朝軍事家、詩人。
+- [魯軌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-015e252279.html) — 魯軌（？—449年），一名象齒，扶風郡郿縣人。東晉雍州刺史魯宗之之子，先後為東晉、後秦及北魏將領。
+- [羊侃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30f5071d4b.html) — 羊侃（496年—549年），字祖忻，泰山郡梁父县（今山东省新泰市）人，北魏、南梁官员。
+- [奚眷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e80fd72d1.html) — 奚眷（?—?），代人。
+- [宇文顥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84b1b438bc.html) — 宇文颢（490年—524年），北周追尊太祖宇文泰之长兄。其父宇文肱娶乐浪王氏。生宇文颢、杞简公宇文连、莒庄公宇文洛生、宇文泰四子。
+- [羊鸦仁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5aef55eb4.html) — 羊鸦仁（?—549年），字孝穆，太山郡钜平县（今山东省泰安市宁阳县）人。
+- [达奚武](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5e29d0eb4.html) — 達奚武（504年—570年11月30日），字成興，代人，北魏、西魏、北周官员。
+- [王钦卢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-59785065a4.html) — 王钦卢（?—?），南北朝時陇西人。
+- [周文育](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7d5b8aa03.html) — 周文育（509年—559年），字景德，舊名项猛奴，義興郡阳羡縣人，原籍新安郡壽昌縣。
+- [周迪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-04d3a72a4b.html) — 周迪（6世纪—565年8月17日），临川南城人，南朝梁、陈之交时地方割据者。
+- [周寶安](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ce6a398cd.html) — 周寶安（538年—566年），字安民。義興陽羨人。
+- [于谨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4f028d7cb.html) — 于谨（493年—568年5月5日），字思敬，小名巨弥、巨引，代人，河南郡洛阳县（今河南省洛阳市东）人，北魏、西魏、北周官员，西魏八柱国之一。
+- [任忠 (南朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20f51d33c0.html) — 任忠（?—?），字奉誠，小名蠻奴。汝阴（今安徽阜阳）人，南朝陳、隋人。
+- [樊巡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fdbdf2ba82.html) — 樊巡（?—?），南朝陳人。
+- [毛修之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1526ba8a42.html) — 毛修之（375年—446年），字敬之，荥阳郡阳武县（今河南省新乡市原阳县）人，東晉將領毛穆之孫，梁秦二州刺史毛瑾子。毛修之本為東晉將領，但後來先後為夏國及北魏所俘，終成為北魏將領。《二十四史》中，《宋書》、《魏書》、《南史》及《北史》，都給
+- [宗悫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b6e42a8ac.html) — 宗悫（？—465年7月22日），字元幹，南阳郡涅阳（今河南省镇平县南）人。南朝宋將領，曾參與討伐林邑、進攻雍州蠻人、討伐劉劭等戰役。
+- [万俟普](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d20b7c17a3.html) — 万（mò）俟（qí）普（?—?），字普拨，太平郡（今山西省晋中市）人，北魏、西魏、东魏官员。
+- [蔡大業](https://feng20100326.github.io/obscure-knowledge/entries/wiki-93232a0f99.html) — 蔡大業（?—?），字敬道，濟陽考城人。
+- [可朱浑孝裕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85b03cdb3e.html) — 可朱浑孝裕（?—?），北齊軍事人物。
+- [臧质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ac31a55f6.html) — 臧质（400年—454年7月13日），字含文，東莞莒縣（今山东莒县）人。南朝宋外戚，父親是武敬皇后之弟臧熹。臧質於南朝宋官至車騎將軍、雍州刺史，曾參與元嘉北伐並堅守盱眙城，後更助宋孝武帝劉駿討平太子劉劭，但不久就與南郡王劉義宣及魯爽等人起兵
+- [拓跋郁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9055d0f0f.html) — 拓跋郁（？—465年），鲜卑名郁豆眷，拥有直勤头衔，追尊魏桓帝拓跋猗㐌后裔，北魏宗室、官员。
+- [宇文庆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d4d2ff5ad.html) — 宇文庆（？—？），字神庆，河南郡洛阳县（今河南省洛阳市东）人，祖籍上党郡武乡县（今山西省长治市武乡县），北周、隋朝将领，宇文泰族子。
+- [柳行满](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7f76c1e20.html) — 柳行满（581年—659年），字无溢，河東解（今山西运城解州鎮）人。武周壮武将军、豳州良社府统军、广州番禺府折冲。
+- [刘亮 (北朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f33bb73c1.html) — 刘亮（507年—546年），本名道德，中山郡（今河北省定州市）人，北魏、西魏官员。
+- [崔慧景](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23901ff53b.html) — 崔慧景（438年—500年5月17日），一作惠景，字君山，清河郡东武城县（今河北省衡水市故城县）人，崔僧渊的族兄。南北朝時期南朝宋、齊將領，早年獻心仍為宋臣的齊高帝蕭道成，遂成齊開國功臣之一，曾參與討伐李烏奴、齊與北魏的戰爭及討伐內亂，但在
+- [張欣泰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ae4b6135e.html) — 張欣泰（456年—501年），字義亨，竟陵郡（今湖北省潛江市）人。南朝宋齊官員，在齊官至雍州刺史，因與禁中將領圖謀廢黜皇帝蕭寶卷而被殺。父親是宋左衞將軍張興世。
+- [侯莫陳悦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a29546b4e7.html) — 侯莫陳悅（？—534年），代人，代郡（今山西省朔州市）人，北魏官员。
+- [桓叔兴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab8a848586.html) — 桓叔兴（5世纪—6世纪），譙國龍亢（今安徽懷遠）人。北魏时期荆州大阳（今湖北京山北）一帶少数民族首领。桓诞子，桓晖弟。
+
 ### 植物形態學（61 条）
 - [葉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ed150d761.html) — 叶（英文：leaf，foliage）是维管植物的主要营养器官之一，侧边发育自植物的茎的叶原基，其形状、大小、颜色、质地和着生方式高度多样，但大多具有较扁平的整体形态，且一般正背两面（即近轴面和远轴面）在颜色、被毛程度、气孔数量、表皮蜡质层等
 - [雄蕊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f95765399f.html) — 傳統上稱為 雄蕊（stamen）的構造，現在稱為 雄花器（androecium），是被子植物花的雄性生殖器，作用是产生花粉。雄蕊輪狀或螺旋狀著生於花托上，位于花被内側及雌花器外側（霉草科中的少數成員為例外，其中最著名者為Lacandonia
@@ -6415,6 +6885,68 @@
 - [古新世](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d45fb38e09.html) — 古新世（英語：Paleocene）是地質時代中古近紀（英語：Paleogene）的第一個主要時期，大約開始於6550萬年前，終於5600萬年前，介於中生代白堊紀的马斯特里赫特階（Maastrichtian）與始新世（Eocene）之間。古新
 - [冰舌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53ea63963b.html) — 冰舌（英語：Ice tongue）是指冰川外沿探入海水的長窄條狀冰，一般由冰川上的冰沿着地表或冰面向雪线以下「缓慢」移动而形成。儘管冰舌的移動速度可能很「缓慢」，但相對於其周邊冰塊，其移動速已算是快速。冰舌作為冰河或山谷冰川的延伸部分，常常
 - [山邑村组](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ac254862b.html) — 山邑村组是分布于滇东地区的岩石地层单位，系卢衍豪1941年命名的龙王庙组更名而来，层型剖面位于昆明西山龙门下滇池西岸的山邑村龙王庙附近。岩性主要为一套粉晶白云岩夹少量页岩及粉砂岩，底部以一层鲕状粉晶白云岩与乌龙箐组分界，上覆陡坡寺组，时间上
+
+### 樂器小作品（60 条）
+- [口風琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d33f5365e.html) — 口風琴（英語：Melodica）是一種有鍵盤的吹奏樂器，在樂器分類上和口琴同一類，都屬於自由簧的吹奏樂器。口風琴上面有鍵盤，旁邊有吹嘴，可以在彈奏時吹氣，因此也可視為可吹奏的鍵盤樂器。口風琴的鍵盤長度大約是二至三個八度。口風琴由於體積小，而
+- [指挥棒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15befeb75d.html) — 指挥棒是指挥家用于指定演出节奏的短小棍棒。一般来说，指挥棒由轻便的木头、玻璃钢或者碳纤维制成。棍棒的较粗的一端，常常覆有一层软胶，便于手持。
+- [拍板](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f5a87c15f.html) — 拍板又名檀板，是一種中國傳統打擊樂器，以木板相互敲擊以發出聲響，通常由三片木片或兩片竹片構成，各種音樂與戲劇的板差異極大。
+- [低音革胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9478765726.html) — 低音革胡又稱倍革胡，於1950年代由楊雨森為取代交響化後的民族樂團中的低音提琴而發明，在結構、發聲原理、定弦、演奏方法皆模仿低音提琴。
+- [弓弦乐器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-efe2f8c19b.html) — 弓弦乐器，又稱擦弦樂器，在西洋乐器中主要就是管弦樂團中的提琴类，包括小提琴、中提琴、大提琴和低音提琴四种。弓弦乐器一般以涂有松香的马尾琴弓来摩擦琴弦以产生音响，另外也可以用拨奏的方法来演奏。
+- [上四管](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86203e4e6e.html) — 南管中的上四管指下列四种乐器：
+- [京二胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d745cd206e.html) — 京二胡（京劇二胡）是指京劇使用的二胡。京二胡和二胡的区别在于：琴筒比較小，琴筒後方沒有音窗，音色、演奏技術和手法比較接近京胡。
+- [云锣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee456d57c1.html) — 云锣是一种源自中国的打击乐器，並傳至東亞其他地區，古代《元史》礼乐志中就有过记载，也叫云璈，或九音锣、九雲鑼。至今仍可見於南管、十番、笙管樂等等民間音樂。
+- [低胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77bdabc0b8.html) — 低胡是低音二胡的简称，也叫“闷胡子”、“大胡”，于1930年代初在中胡的基础上加以改良扩大创制而成的低音弦乐器。秦腔早期文场拉弦乐器之一。胡琴的一种。其形制、构造与二胡同但长大，体积較中胡大，但弦粗柄短、鼓大皮薄，属于弦乐器族内的弓拉弦鸣乐
+- [八弦吉他](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b25ae4c845.html) — 八弦吉他（英語：eight-string guitar）是一种有这八根弦的吉他，八弦吉不如六弦吉他和七弦吉他常见，但少数古典、爵士和重金属吉他手会使用它们。八弦吉他允许更宽的音调范围，或非标准调弦（如大三度调弦）。
+- [板胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2059b2618a.html) — 板胡，中国弓弦乐器，琴筒由木或椰子壳制成，蒙面板而得名。音色清脆而响亮，适用于表现热情奔放的曲子。北方的戏曲如河北梆子、评剧、豫剧、秦腔等的主要伴奏乐器，也作為独奏樂器。
+- [电子鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcc1465ed9.html) — 電子鼓是使用聲音取樣的技術来发出鼓声的电子乐器。通常由电子合成器和打击界面两个部分组成，在外观上通常会接近于正式的爵士鼓，也可为了缩小体积而通过减小鼓面来设计成特殊的造型。在音色上可以模拟各种原声鼓，也可以使用特殊的音色。
+- [椰胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1eb781dac.html) — 椰胡是廣東、福建、台灣及新加坡、馬來西亞等地流行的弓弦樂器，粵語、客語、闽语等語種的口語和書面語稱為殼仔弦、「冇弦」，「冇」闽南语讀phànn；粵語、客語讀mou。
+- [上低音號](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94b2eb8a36.html) — 上低音號泛指为一群音域與長號相同，但具有三個以上按鍵的銅管乐器，一般由黄铜、磷铜等制成，常見於管樂團編制中，初學者大多都用低音谱，只有少數才用高音譜。
+- [八音](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6c801bb7a.html) — 八音是東亞傳統乐器的八种材料，也指按照制作材料划分的八类乐器，如《周禮·春官·大師》提到：「皆播之以八音，金、石、土、革、絲、木、匏、竹。」
+- [PH大鋼琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7083157c44.html) — PH大鋼琴（英語：PH Grand Piano，簡稱：PH Piano）是一個由丹麥設計師保爾·漢寧森設計的鋼琴模型。
+- [下四管](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c5406b709.html) — 南管中的下手樂器指下列4種樂器：
+- [牙箏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6cfd186ded.html) — 牙箏（ajaeng）是朝鮮民族的傳統弓拉弦鳴樂器，由中國軋箏演變而來，甚至可以说，其原型就是中国唐朝所用的轧筝，一是使用于唐部乐当中，后经本土化的改良后，成为“乡部乐”当中重要的演出乐器。
+- [萨塔尔琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed6a3752a2.html) — 薩塔爾琴（维吾尔老文字：ساتار，拉丁维吾尔文：satar；波斯語：سه‌تار，羅馬化：sehtar），也叫“萨它尔”，维吾尔族拉弦乐器，亦可作弹拨乐器。琴上的弦總共三根。
+- [管子 (乐器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73131184f8.html) — 管子是古代龟兹的乐器。隋开皇初年已在宫廷乐队中使用，至今流行在华北、东北、山东、山西一带，为吹打乐队中的主奏乐器之一。管子由芦苇制的双簧哨子和硬木（或竹）制的秆子两部分组成，共有八个按音孔（或有九個按音孔）。管子的名称很多，如筚篥、风管、头
+- [管钟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9c580038a.html) — 管鐘（Tubular Bell）是屬於敲擊樂器，由一些長短有別的鋼管或銅管組成。它懸掛在一個較高的架子上，演奏者手持一根或兩根木槌擊奏。管鐘有特別的使用限制，音域一般不要超過一個八度。排鐘可用高音或低音譜表記譜，在僅使用一、兩個排鐘時，也可
+- [摇铃 (打击乐器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51700c7902.html) — 摇铃是一种打击乐器，通过摇动发出声音。在霍恩博斯特-萨克斯分类法中，摇铃被称为“摇动自鸣乐器”。
+- [新笛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5d8fff0d1.html) — 新笛又稱作十一孔笛，以十二平均律的原理改製的笛子。最早在1930年代由丁西林（1893—1974）所設計及製作。
+- [焦尾琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58b95437a4.html) — 焦尾琴，中国古代四大名琴之一。据传为汉代末期蔡邕所製之琴，据《后汉书·蔡邕列传》记载：“吴人有烧桐以爨者，邕闻火烈之声，知其良木，因请而裁为琴，果有美音，而其尾犹焦，故时人名曰‘僬尾琴’焉。”汉末，蔡邕遇害后，焦尾琴保存在皇家内库。据说齐明
+- [里拉琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7bfea958b0.html) — 里拉（英語：lyre；希臘語：λύρα），古地中海琴種，經時間流逝多數琴種皆已絕跡，僅剩希臘、埃及、衣索比亞等仍保有傳統，琴亦在流入不同國家後擁有各自別名。
+- [八角鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-713d715e55.html) — 八角鼓是一种起源于中国的民间乐器，也是清代盛行一种艺术形式，又称单弦或单弦牌子曲。是相聲的前身之一。
+- [象脚鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37d19b56eb.html) — 象脚鼓(泰語：กลองยาว, 發音：[klɔːŋ jaːw]) 又稱杯形鼓，泰語音譯為宮揚，或稱宮揚鼓，傣语音譯為光酣咬”，意为“长尾巴鼓”。是高棉、泰老民族、老撾的一种传统膜鳴樂器，中文名稱得名於其形似大象的脚或杯子，常用于舞蹈伴奏。
+- [中胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6972a75684.html) — 中胡是中音二胡的简称，是中国的弓弦乐器的一种。1940年代中樂交響化的產物，由二胡的形制為基礎所發明，形體較二胡大。主要負責民族管弦乐队的中音声部。近年来，经改良過的中胡，音质得到很大的改善，许多胡琴演奏家和作曲家方为中胡创作独奏曲和协奏曲
+- [點弦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7d58b854e.html) — 点弦（英語：tapping）是一种电吉他演奏常用技巧。埃迪·范·海倫（Eddie Van Halen）通常被认为是点弦的发明者，而实际上点弦在此之前早已出现。范·海伦将传统点弦进行更前卫的改革，形成了现代摇滚SOLO中常用的"双手快速点弦"
+- [排簫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-723292bde8.html) — 排簫是中國古代一種吹奏樂器，與編鐘、編磬均是上古時期中國重要的樂器。從春秋到秦漢的排簫在民間廣泛流傳，在漢代音樂扮演更重要的角色，但這樂器隨後失傳，直到近代被重新製造。韓國的簫（소）正是從排簫演變過來，並用於祭祠儀式上。在歷史上，它的名字分
+- [缶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95abf3044c.html) — 缶，也作缻，瓦或青銅製的酒器，“击缶”本為飯後的娛樂，後來變成樂器。
+- [篪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32b6ade648.html) — 篪，音「持」，是起源于中国的一种横吹竹制吹管乐器，《广雅》中记载此乐器有八孔，但《周礼》中记载此乐器有七孔，而随着宫廷雅乐的逐渐衰落，现在此乐器已很罕见。已知台北孔庙收藏有古代精品“篪”，曾侯乙墓也曾出土一对篪，分别为G调和F♯调。
+- [沙皇钟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-378440cb3c.html) — 沙皇鐘（俄語：Царь–колокол）是位于俄罗斯首都莫斯科克林姆林宫前展示的一个巨大的鐘。“Царь–колокол”在俄罗斯语中是“鐘王”的意思。沙皇鐘是世界最大的鐘，於1735年11月25日鑄造完成。重量达216吨，高6.14米，直
+- [軋箏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-defb2d4ca4.html) — 軋箏，南方又稱作軋琴，是中國傳統弦樂器。其歷史悠久，據《舊唐書·音樂誌》載：“軋箏，以竹片潤其端而軋之。”宋代陈旸《乐书》记载：“唐有轧筝，以竹润其端而轧之，因取名焉。”形制與箏、瑟類似，為長方形共鳴箱，面板上張弦數根，用細長竹片擦弦以拉奏
+- [和太鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c63cba76c2.html) — 和太鼓（日語：和太鼓／わだいこ，羅馬化：Wadaiko），是日本傳統打擊樂器的总称，其中，乐大鼓和打大鼓用来日本雅樂的演奏。
+- [竽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcacba625a.html) — 竽是中國古代一種氣鳴樂器，屬自由簧，類似於笙，不過較之為大，到宋已失傳。亦有說法云大笙叫做竽，小笙叫做和。竽以竹為苗，以匏為斗，1972年长沙马王堆一号汉墓中出土实物，流行於東周平民與貴族階層。在合奏中調音和領奏。
+- [鐃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1eaed4353.html) — 鐃，是中國古代的一種金屬撞擊樂器。用在軍中，作用是給出停止擊鼓的指令。《周禮·地官·鼓人》：“以金鐃止鼓”。鐃的形狀類似於鈴，但體型較大，口呈弧形。體闊大於體高，直立倒置，下有執柄，持槌敲擊發聲。
+- [革胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a1cf4347c.html) — 革胡是一種胡琴，於1950年代由楊雨森為取代交響化後的民族樂團中的大提琴而發明，在結構、發聲原理、定弦、演奏方法皆模仿大提琴。
+- [綠綺台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0428691c4.html) — 綠綺台，古琴名，有2張，一為武德琴，斫於唐武德二年己卯（619年），一為大曆琴，斫於唐大曆四年己酉（769年）。
+- [鞀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64ba8a4e0c.html) — 鞀（拼音：táo，注音：ㄊㄠˊ，粤拼：tou4），又作鞉、鼗，又稱鞀鼓、鼗鼓、手搖鼓、波浪鼓、博郎鼓，是傳統鼓，見於東亞文化圈、南亞文化圈部份地區、南美洲等有不同的種類、大小，其历史可追溯至战国时期，作为一种打击乐器。鼓的外圈有对称的2个小
+- [擂琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55c65d4faa.html) — 擂琴（“擂”字亦作“雷”），又称擂胡，是中国的传统拉弦乐器，由坠胡改造而成。擂琴音色独特、音量较大，善于模仿人声，独奏、合奏均可。有大擂、小擂两种。
+- [唐笛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3dba3dbdc1.html) — 唐笛是一種朝鮮傳統音樂使用的竹製橫笛，略小於相似形狀的中笒。唐笛源於中國笛子，其名來自中國的唐朝。唐笛是聲音清亮的氣鳴樂器，根據樂學軌範音域為一又二分之一個八度。常伴以朝鮮的魯特琴類樂器和木琴。其被改造以擴大音域範圍，以發黃或生病的竹子製成
+- [管口修正量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab9ffd046d.html) — 管口修正量為管樂器共振管長與實際管長的差，形成原因為管樂器內空氣共振時，同時帶動管外空氣共振，管口修正量的詳細數值隨著內徑曲線、管壁厚度、內徑大小而有不同。
+- [冲锋号](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cae137174b.html) — 冲锋号（英語：Charge）是一种军号曲目，通常在发出步兵或骑兵冲锋的命令时使用。在美国文化中，由于冲锋号在西部作品中的频繁出现，使其与当时的美国骑兵产生了一种微妙的特别关系。各国军队在传统上均有各自的冲锋号曲谱，通常是一个简单明确的重复曲
+- [膜鳴樂器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e29e4f8a7e.html) — 膜鳴樂器（英語：Membranophones）是薩克斯樂器分類法（H&S分類法）中的其中一個主要分類。所使用的編號為“2”。廣義上，所有鼓類的敲擊樂器均可歸納於此類別內。
+- [号油](https://feng20100326.github.io/obscure-knowledge/entries/wiki-731b249137.html) — 号油是用于铜管乐器活塞、转阀或拉管的润滑剂。
+- [撥子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8e144108e.html) — 撥子又稱撥片、彈片，古稱撥，亦有人以英語音譯作匹克（pick），是用來彈奏弦樂器如吉他等的工具，呈片狀，彈奏不同樂器的撥子軟硬、厚薄、材質不同，同一款樂器亦會因為彈奏不同音色而使用不同的撥子。
+- [籥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e699b8e79.html) — 籥是远古竹制簧管乐器，中国最早的竹乐器之一，由于年代久远，现已失传，只能通过史书所记载的资料来复原乐器。
+- [彈匏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-050b76a1cd.html) — 彈匏（越南語：Đàn bầu），又稱獨弦琴（越南語：độc huyền cầm）；是越南的一種傳統樂器，使用棍子或彈撥弦產生的聲音。根據共鳴箱的結構，葫蘆分為竹身和木箱兩種。彈匏在越南傳統管弦樂隊中很常見。越南音樂家改編了多首協奏曲作品使用
+- [磬 (法器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bbe741648.html) — 磬（拼音：qìng，注音：ㄑㄧㄥˋ，粵拼：hing3，古同「罄」），佛教寺院中所使用的一种乐器和法器，也叫做法磬、僧磬。
+- [口哨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9aeab41bbc.html) — 口哨，也称吹口哨，古称啸，是一种通过在口腔内持续流过空气以发声的方法，以空气流被舌头、嘴唇、牙齿或手指控制来产生湍流而发声（類似於亥姆霍茲共振器）。用手或借助乐器哨子，甚至是简单的树叶等替代品也可以稱口哨。
+- [错腰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d6f84ff9d.html) — 错腰（英文：Offset-waist)是描述现代乐器，特别是吉他的一个术语，指琴身的上下两片的最细处（腰部）是错开的。这种设计在坐姿弹奏时较为舒适。和“错腰”对立的是“对腰”。
+- [細管上低音號](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b10d2bb74e.html) — 細管上低音號（英語：baritone horn）與柔音號、中音號為同一系列銅管樂器，舊譯作巴里東。被歸類於上低音號，其管徑是常見的三種上低音號中最窄的。一般有三個按鍵，音域及調性與次中音長號相同。少數有第四個按鍵者音域較廣（同加F鍵長號）。
+- [牛腿琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e213ddb40d.html) — 牛腿琴，又称牛巴腿或二弦琴，按其音色也称为“给以”，是侗族的一种传统弓弦乐器，因琴体下端粗大上端纤细，形似牛腿而得名。流行于贵州、广西和湖南等地区。传统上用于侗族民歌和侗戏伴奏，也可用来独奏。
+- [高胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c1dcce43e.html) — 高胡，高音二胡的簡稱，又叫粵胡，是一種弓弦樂器，於1920年代由司徒夢巖及其學生呂文成創制，取代了二弦的位置，成為廣東音樂和粵劇的主要伴奏樂器。
+- [侗笛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1de9a3600c.html) — 侗笛，侗族吹奏乐器。竹制，上端劈开竹皮，两端用细竹条垫高并用竹篾缠绕固定，距上端吹嘴5厘米处开一哨孔，将竹片夹在哨孔下端形成簧哨。全长约30——40厘米，竖吹，管身开六个按音孔，音量较大，音域可达十度（b——d2）。吹奏时可用口鼻循环换气，
+- [簧风琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f472ff341.html) — 簧风琴是一种小型的键盘乐器，靠振动簧片发声，音域一般为3-5个八度。不同的音栓可产生变化的音色，音量则有踩踏风板控制。第一家簧风琴是法国人德班制造的。一般的簧风琴由压出空气发声，但是美式的簧风琴是由吸入空气发声，音色更加柔和。
+- [巴乌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-691bcb88ef.html) — 巴乌，自由簧樂器，彝族、苗族、哈尼族等所用。管身竹制或木制，长约27厘米，有前7個、后1個共8个按音孔，一端侧面开吹孔，吹孔内装有尖舌形铜质簧片，口含吹孔横吹，振动簧片发声。其音色优美，音量较小，常用于舞蹈和说唱的伴奏。近年有人將巴烏管身加
+- [口笛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-858c260f32.html) — 口笛是一种极为小巧的中国竹笛，由俞逊发於1971年发明。
+- [柔音中提琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc76d0906b.html) — 柔音中提琴（義大利語：viola d'amore），又譯古中提琴，是一种六至七弦，带有共鸣弦的弓弦乐器，大小接近中提琴，外觀像一個縮小了的維奧爾琴（又譯古提琴）。它主要用于巴洛克音乐，演奏方法与小提琴或中提琴相似，将琴置于肩上。在當代中提琴
 
 ### 宋朝人（60 条）
 - [饒子儀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c33765dbf.html) — 饒子儀（?—?），字元禮。北宋學者。
@@ -6783,66 +7315,6 @@
 - [貪食](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ba48a382c.html) — 貪吃，指一種超過需求，拼命吃東西的一種症狀，這是一種病態，而這種飲食方式容易造成病態肥胖。
 - [超敏反應](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de3dd64dd0.html) — 過敏反應（hypersensitivity，hypersensitivity reaction）又稱过敏反应，是機體免疫系統受到特定抗原持續刺激，或同一抗原再次刺激的病理性過度反應，其造成機體組織發炎、損傷且功能紊亂。超敏反应主要借由致敏淋
 
-### 樂器小作品（58 条）
-- [口風琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d33f5365e.html) — 口風琴（英語：Melodica）是一種有鍵盤的吹奏樂器，在樂器分類上和口琴同一類，都屬於自由簧的吹奏樂器。口風琴上面有鍵盤，旁邊有吹嘴，可以在彈奏時吹氣，因此也可視為可吹奏的鍵盤樂器。口風琴的鍵盤長度大約是二至三個八度。口風琴由於體積小，而
-- [指挥棒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15befeb75d.html) — 指挥棒是指挥家用于指定演出节奏的短小棍棒。一般来说，指挥棒由轻便的木头、玻璃钢或者碳纤维制成。棍棒的较粗的一端，常常覆有一层软胶，便于手持。
-- [拍板](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f5a87c15f.html) — 拍板又名檀板，是一種中國傳統打擊樂器，以木板相互敲擊以發出聲響，通常由三片木片或兩片竹片構成，各種音樂與戲劇的板差異極大。
-- [低音革胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9478765726.html) — 低音革胡又稱倍革胡，於1950年代由楊雨森為取代交響化後的民族樂團中的低音提琴而發明，在結構、發聲原理、定弦、演奏方法皆模仿低音提琴。
-- [弓弦乐器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-efe2f8c19b.html) — 弓弦乐器，又稱擦弦樂器，在西洋乐器中主要就是管弦樂團中的提琴类，包括小提琴、中提琴、大提琴和低音提琴四种。弓弦乐器一般以涂有松香的马尾琴弓来摩擦琴弦以产生音响，另外也可以用拨奏的方法来演奏。
-- [上四管](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86203e4e6e.html) — 南管中的上四管指下列四种乐器：
-- [京二胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d745cd206e.html) — 京二胡（京劇二胡）是指京劇使用的二胡。京二胡和二胡的区别在于：琴筒比較小，琴筒後方沒有音窗，音色、演奏技術和手法比較接近京胡。
-- [云锣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee456d57c1.html) — 云锣是一种源自中国的打击乐器，並傳至東亞其他地區，古代《元史》礼乐志中就有过记载，也叫云璈，或九音锣、九雲鑼。至今仍可見於南管、十番、笙管樂等等民間音樂。
-- [低胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77bdabc0b8.html) — 低胡是低音二胡的简称，也叫“闷胡子”、“大胡”，于1930年代初在中胡的基础上加以改良扩大创制而成的低音弦乐器。秦腔早期文场拉弦乐器之一。胡琴的一种。其形制、构造与二胡同但长大，体积較中胡大，但弦粗柄短、鼓大皮薄，属于弦乐器族内的弓拉弦鸣乐
-- [八弦吉他](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b25ae4c845.html) — 八弦吉他（英語：eight-string guitar）是一种有这八根弦的吉他，八弦吉不如六弦吉他和七弦吉他常见，但少数古典、爵士和重金属吉他手会使用它们。八弦吉他允许更宽的音调范围，或非标准调弦（如大三度调弦）。
-- [板胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2059b2618a.html) — 板胡，中国弓弦乐器，琴筒由木或椰子壳制成，蒙面板而得名。音色清脆而响亮，适用于表现热情奔放的曲子。北方的戏曲如河北梆子、评剧、豫剧、秦腔等的主要伴奏乐器，也作為独奏樂器。
-- [电子鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcc1465ed9.html) — 電子鼓是使用聲音取樣的技術来发出鼓声的电子乐器。通常由电子合成器和打击界面两个部分组成，在外观上通常会接近于正式的爵士鼓，也可为了缩小体积而通过减小鼓面来设计成特殊的造型。在音色上可以模拟各种原声鼓，也可以使用特殊的音色。
-- [椰胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1eb781dac.html) — 椰胡是廣東、福建、台灣及新加坡、馬來西亞等地流行的弓弦樂器，粵語、客語、闽语等語種的口語和書面語稱為殼仔弦、「冇弦」，「冇」闽南语讀phànn；粵語、客語讀mou。
-- [上低音號](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94b2eb8a36.html) — 上低音號泛指为一群音域與長號相同，但具有三個以上按鍵的銅管乐器，一般由黄铜、磷铜等制成，常見於管樂團編制中，初學者大多都用低音谱，只有少數才用高音譜。
-- [八音](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6c801bb7a.html) — 八音是東亞傳統乐器的八种材料，也指按照制作材料划分的八类乐器，如《周禮·春官·大師》提到：「皆播之以八音，金、石、土、革、絲、木、匏、竹。」
-- [PH大鋼琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7083157c44.html) — PH大鋼琴（英語：PH Grand Piano，簡稱：PH Piano）是一個由丹麥設計師保爾·漢寧森設計的鋼琴模型。
-- [下四管](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c5406b709.html) — 南管中的下手樂器指下列4種樂器：
-- [牙箏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6cfd186ded.html) — 牙箏（ajaeng）是朝鮮民族的傳統弓拉弦鳴樂器，由中國軋箏演變而來，甚至可以说，其原型就是中国唐朝所用的轧筝，一是使用于唐部乐当中，后经本土化的改良后，成为“乡部乐”当中重要的演出乐器。
-- [萨塔尔琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed6a3752a2.html) — 薩塔爾琴（维吾尔老文字：ساتار，拉丁维吾尔文：satar；波斯語：سه‌تار，羅馬化：sehtar），也叫“萨它尔”，维吾尔族拉弦乐器，亦可作弹拨乐器。琴上的弦總共三根。
-- [管子 (乐器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73131184f8.html) — 管子是古代龟兹的乐器。隋开皇初年已在宫廷乐队中使用，至今流行在华北、东北、山东、山西一带，为吹打乐队中的主奏乐器之一。管子由芦苇制的双簧哨子和硬木（或竹）制的秆子两部分组成，共有八个按音孔（或有九個按音孔）。管子的名称很多，如筚篥、风管、头
-- [管钟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9c580038a.html) — 管鐘（Tubular Bell）是屬於敲擊樂器，由一些長短有別的鋼管或銅管組成。它懸掛在一個較高的架子上，演奏者手持一根或兩根木槌擊奏。管鐘有特別的使用限制，音域一般不要超過一個八度。排鐘可用高音或低音譜表記譜，在僅使用一、兩個排鐘時，也可
-- [摇铃 (打击乐器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51700c7902.html) — 摇铃是一种打击乐器，通过摇动发出声音。在霍恩博斯特-萨克斯分类法中，摇铃被称为“摇动自鸣乐器”。
-- [新笛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5d8fff0d1.html) — 新笛又稱作十一孔笛，以十二平均律的原理改製的笛子。最早在1930年代由丁西林（1893—1974）所設計及製作。
-- [焦尾琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58b95437a4.html) — 焦尾琴，中国古代四大名琴之一。据传为汉代末期蔡邕所製之琴，据《后汉书·蔡邕列传》记载：“吴人有烧桐以爨者，邕闻火烈之声，知其良木，因请而裁为琴，果有美音，而其尾犹焦，故时人名曰‘僬尾琴’焉。”汉末，蔡邕遇害后，焦尾琴保存在皇家内库。据说齐明
-- [里拉琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7bfea958b0.html) — 里拉（英語：lyre；希臘語：λύρα），古地中海琴種，經時間流逝多數琴種皆已絕跡，僅剩希臘、埃及、衣索比亞等仍保有傳統，琴亦在流入不同國家後擁有各自別名。
-- [八角鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-713d715e55.html) — 八角鼓是一种起源于中国的民间乐器，也是清代盛行一种艺术形式，又称单弦或单弦牌子曲。是相聲的前身之一。
-- [象脚鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37d19b56eb.html) — 象脚鼓(泰語：กลองยาว, 發音：[klɔːŋ jaːw]) 又稱杯形鼓，泰語音譯為宮揚，或稱宮揚鼓，傣语音譯為光酣咬”，意为“长尾巴鼓”。是高棉、泰老民族、老撾的一种传统膜鳴樂器，中文名稱得名於其形似大象的脚或杯子，常用于舞蹈伴奏。
-- [中胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6972a75684.html) — 中胡是中音二胡的简称，是中国的弓弦乐器的一种。1940年代中樂交響化的產物，由二胡的形制為基礎所發明，形體較二胡大。主要負責民族管弦乐队的中音声部。近年来，经改良過的中胡，音质得到很大的改善，许多胡琴演奏家和作曲家方为中胡创作独奏曲和协奏曲
-- [點弦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7d58b854e.html) — 点弦（英語：tapping）是一种电吉他演奏常用技巧。埃迪·范·海倫（Eddie Van Halen）通常被认为是点弦的发明者，而实际上点弦在此之前早已出现。范·海伦将传统点弦进行更前卫的改革，形成了现代摇滚SOLO中常用的"双手快速点弦"
-- [排簫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-723292bde8.html) — 排簫是中國古代一種吹奏樂器，與編鐘、編磬均是上古時期中國重要的樂器。從春秋到秦漢的排簫在民間廣泛流傳，在漢代音樂扮演更重要的角色，但這樂器隨後失傳，直到近代被重新製造。韓國的簫（소）正是從排簫演變過來，並用於祭祠儀式上。在歷史上，它的名字分
-- [缶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95abf3044c.html) — 缶，也作缻，瓦或青銅製的酒器，“击缶”本為飯後的娛樂，後來變成樂器。
-- [篪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32b6ade648.html) — 篪，音「持」，是起源于中国的一种横吹竹制吹管乐器，《广雅》中记载此乐器有八孔，但《周礼》中记载此乐器有七孔，而随着宫廷雅乐的逐渐衰落，现在此乐器已很罕见。已知台北孔庙收藏有古代精品“篪”，曾侯乙墓也曾出土一对篪，分别为G调和F♯调。
-- [沙皇钟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-378440cb3c.html) — 沙皇鐘（俄語：Царь–колокол）是位于俄罗斯首都莫斯科克林姆林宫前展示的一个巨大的鐘。“Царь–колокол”在俄罗斯语中是“鐘王”的意思。沙皇鐘是世界最大的鐘，於1735年11月25日鑄造完成。重量达216吨，高6.14米，直
-- [軋箏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-defb2d4ca4.html) — 軋箏，南方又稱作軋琴，是中國傳統弦樂器。其歷史悠久，據《舊唐書·音樂誌》載：“軋箏，以竹片潤其端而軋之。”宋代陈旸《乐书》记载：“唐有轧筝，以竹润其端而轧之，因取名焉。”形制與箏、瑟類似，為長方形共鳴箱，面板上張弦數根，用細長竹片擦弦以拉奏
-- [和太鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c63cba76c2.html) — 和太鼓（日語：和太鼓／わだいこ，羅馬化：Wadaiko），是日本傳統打擊樂器的总称，其中，乐大鼓和打大鼓用来日本雅樂的演奏。
-- [竽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcacba625a.html) — 竽是中國古代一種氣鳴樂器，屬自由簧，類似於笙，不過較之為大，到宋已失傳。亦有說法云大笙叫做竽，小笙叫做和。竽以竹為苗，以匏為斗，1972年长沙马王堆一号汉墓中出土实物，流行於東周平民與貴族階層。在合奏中調音和領奏。
-- [鐃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1eaed4353.html) — 鐃，是中國古代的一種金屬撞擊樂器。用在軍中，作用是給出停止擊鼓的指令。《周禮·地官·鼓人》：“以金鐃止鼓”。鐃的形狀類似於鈴，但體型較大，口呈弧形。體闊大於體高，直立倒置，下有執柄，持槌敲擊發聲。
-- [革胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a1cf4347c.html) — 革胡是一種胡琴，於1950年代由楊雨森為取代交響化後的民族樂團中的大提琴而發明，在結構、發聲原理、定弦、演奏方法皆模仿大提琴。
-- [綠綺台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0428691c4.html) — 綠綺台，古琴名，有2張，一為武德琴，斫於唐武德二年己卯（619年），一為大曆琴，斫於唐大曆四年己酉（769年）。
-- [鞀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64ba8a4e0c.html) — 鞀（拼音：táo，注音：ㄊㄠˊ，粤拼：tou4），又作鞉、鼗，又稱鞀鼓、鼗鼓、手搖鼓、波浪鼓、博郎鼓，是傳統鼓，見於東亞文化圈、南亞文化圈部份地區、南美洲等有不同的種類、大小，其历史可追溯至战国时期，作为一种打击乐器。鼓的外圈有对称的2个小
-- [擂琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55c65d4faa.html) — 擂琴（“擂”字亦作“雷”），又称擂胡，是中国的传统拉弦乐器，由坠胡改造而成。擂琴音色独特、音量较大，善于模仿人声，独奏、合奏均可。有大擂、小擂两种。
-- [唐笛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3dba3dbdc1.html) — 唐笛是一種朝鮮傳統音樂使用的竹製橫笛，略小於相似形狀的中笒。唐笛源於中國笛子，其名來自中國的唐朝。唐笛是聲音清亮的氣鳴樂器，根據樂學軌範音域為一又二分之一個八度。常伴以朝鮮的魯特琴類樂器和木琴。其被改造以擴大音域範圍，以發黃或生病的竹子製成
-- [管口修正量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab9ffd046d.html) — 管口修正量為管樂器共振管長與實際管長的差，形成原因為管樂器內空氣共振時，同時帶動管外空氣共振，管口修正量的詳細數值隨著內徑曲線、管壁厚度、內徑大小而有不同。
-- [冲锋号](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cae137174b.html) — 冲锋号（英語：Charge）是一种军号曲目，通常在发出步兵或骑兵冲锋的命令时使用。在美国文化中，由于冲锋号在西部作品中的频繁出现，使其与当时的美国骑兵产生了一种微妙的特别关系。各国军队在传统上均有各自的冲锋号曲谱，通常是一个简单明确的重复曲
-- [膜鳴樂器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e29e4f8a7e.html) — 膜鳴樂器（英語：Membranophones）是薩克斯樂器分類法（H&S分類法）中的其中一個主要分類。所使用的編號為“2”。廣義上，所有鼓類的敲擊樂器均可歸納於此類別內。
-- [号油](https://feng20100326.github.io/obscure-knowledge/entries/wiki-731b249137.html) — 号油是用于铜管乐器活塞、转阀或拉管的润滑剂。
-- [撥子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8e144108e.html) — 撥子又稱撥片、彈片，古稱撥，亦有人以英語音譯作匹克（pick），是用來彈奏弦樂器如吉他等的工具，呈片狀，彈奏不同樂器的撥子軟硬、厚薄、材質不同，同一款樂器亦會因為彈奏不同音色而使用不同的撥子。
-- [籥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e699b8e79.html) — 籥是远古竹制簧管乐器，中国最早的竹乐器之一，由于年代久远，现已失传，只能通过史书所记载的资料来复原乐器。
-- [彈匏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-050b76a1cd.html) — 彈匏（越南語：Đàn bầu），又稱獨弦琴（越南語：độc huyền cầm）；是越南的一種傳統樂器，使用棍子或彈撥弦產生的聲音。根據共鳴箱的結構，葫蘆分為竹身和木箱兩種。彈匏在越南傳統管弦樂隊中很常見。越南音樂家改編了多首協奏曲作品使用
-- [磬 (法器)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bbe741648.html) — 磬（拼音：qìng，注音：ㄑㄧㄥˋ，粵拼：hing3，古同「罄」），佛教寺院中所使用的一种乐器和法器，也叫做法磬、僧磬。
-- [口哨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9aeab41bbc.html) — 口哨，也称吹口哨，古称啸，是一种通过在口腔内持续流过空气以发声的方法，以空气流被舌头、嘴唇、牙齿或手指控制来产生湍流而发声（類似於亥姆霍茲共振器）。用手或借助乐器哨子，甚至是简单的树叶等替代品也可以稱口哨。
-- [错腰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d6f84ff9d.html) — 错腰（英文：Offset-waist)是描述现代乐器，特别是吉他的一个术语，指琴身的上下两片的最细处（腰部）是错开的。这种设计在坐姿弹奏时较为舒适。和“错腰”对立的是“对腰”。
-- [細管上低音號](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b10d2bb74e.html) — 細管上低音號（英語：baritone horn）與柔音號、中音號為同一系列銅管樂器，舊譯作巴里東。被歸類於上低音號，其管徑是常見的三種上低音號中最窄的。一般有三個按鍵，音域及調性與次中音長號相同。少數有第四個按鍵者音域較廣（同加F鍵長號）。
-- [牛腿琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e213ddb40d.html) — 牛腿琴，又称牛巴腿或二弦琴，按其音色也称为“给以”，是侗族的一种传统弓弦乐器，因琴体下端粗大上端纤细，形似牛腿而得名。流行于贵州、广西和湖南等地区。传统上用于侗族民歌和侗戏伴奏，也可用来独奏。
-- [高胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c1dcce43e.html) — 高胡，高音二胡的簡稱，又叫粵胡，是一種弓弦樂器，於1920年代由司徒夢巖及其學生呂文成創制，取代了二弦的位置，成為廣東音樂和粵劇的主要伴奏樂器。
-- [侗笛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1de9a3600c.html) — 侗笛，侗族吹奏乐器。竹制，上端劈开竹皮，两端用细竹条垫高并用竹篾缠绕固定，距上端吹嘴5厘米处开一哨孔，将竹片夹在哨孔下端形成簧哨。全长约30——40厘米，竖吹，管身开六个按音孔，音量较大，音域可达十度（b——d2）。吹奏时可用口鼻循环换气，
-- [簧风琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f472ff341.html) — 簧风琴是一种小型的键盘乐器，靠振动簧片发声，音域一般为3-5个八度。不同的音栓可产生变化的音色，音量则有踩踏风板控制。第一家簧风琴是法国人德班制造的。一般的簧风琴由压出空气发声，但是美式的簧风琴是由吸入空气发声，音色更加柔和。
-- [巴乌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-691bcb88ef.html) — 巴乌，自由簧樂器，彝族、苗族、哈尼族等所用。管身竹制或木制，长约27厘米，有前7個、后1個共8个按音孔，一端侧面开吹孔，吹孔内装有尖舌形铜质簧片，口含吹孔横吹，振动簧片发声。其音色优美，音量较小，常用于舞蹈和说唱的伴奏。近年有人將巴烏管身加
-
 ### 生物技術（58 条）
 - [聚合酶链式反应](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5089692d8f.html) — 聚合酶連鎖反應（polymerase chain reaction，PCR）又稱聚合酶链反应、多聚酶链反應，是一项利用DNA双链复制的原理，在生物体外复制特定DNA片段的核酸合成技术。透过这項技术，可在短时间内大量扩增目的基因（標的基因），
 - [下游 (生物過程)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4dfe367931.html) — 下游工程也称生物分离工程（bioseparation），是生物工程的一个组成部分。生物化工产品通过微生物发酵过程、酶反应过程或动植物细胞大量培养获得，从上述发酵液、反应液或培养液中分离精制有关产品的过程即为下游加工过程（Downstream
@@ -7195,6 +7667,64 @@
 - [耳毒性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45dc691482.html) — 耳毒性（英語：Ototoxicity）是指对耳朵（尤其是耳蜗或听神经，有时也包括前庭系统）产生毒性作用的特性，如作为药物的副作用出现。这一现象自19世纪起就已被认知。
 - [順鉑耳毒性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-002ec2795d.html) — 順鉑誘發耳毒性（英語：cisplatin-induced ototoxicity）指抗腫瘤藥物順鉑在治療過程中引發的感覺神經性聽力損失及相關內耳損傷。這種耳毒性多半為雙側、對稱，主要影響高頻聽力，通常不可逆轉，且劑量愈高、累積愈久則愈嚴重，
 - [慢性毒性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f00312352.html) — 慢性毒性（英語：chronic toxicity）是指生物長期暴露於污染物或其他壓力源下所造成的不良影響，為水生毒理學所關注的核心課題之一。這些不良影響雖可能直接致死，但更常見的是造成亞致死的傷害，例如抑制生長、影響繁殖或是改變行為。相較於
+
+### 隋朝軍事人物（56 条）
+- [史萬歲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa4a70b0b.html) — 史萬歲（549年—600年11月20日），京兆杜陵人，隋朝軍事家，祖父史归，北魏原州刺史、灵武郡公。父親是史靜，曾經擔任北周的泾州总管、原兰河渭等六州刺史，封太平县公，家族世代為將。他有一個兒子叫史懷義。
+- [周罗睺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9350b5f66e.html) — 周罗睺（542年—605年），字公布，南陈、隋朝将领。九江浔阳人（今江西省九江市）人。
+- [王頒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b782a62eac.html) — 王頒（548年前—599年前），字景彥，太原祁（今山西祁縣）人，王僧辯次子，北周、隋朝官员。
+- [郭榮 (蒲城郡公)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-486cd498f7.html) — 郭榮（547年—614年），字長榮，华阴人，自稱祖籍太原（今山西太原西南）。
+- [贺娄子干](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b50013a02b.html) — 賀婁子幹（535年—594年8月11日），鲜卑姓贺楼氏，字萬壽，河南郡洛阳县（今河南省洛阳市东）代人，北周、隋朝官员。
+- [張善安](https://feng20100326.github.io/obscure-knowledge/entries/wiki-73a0616eb8.html) — 張善安（？—624年），隋末唐初兗州方與人，十七歲便淪為盜賊，領百餘人在淮南一帶作案，在起義軍孟讓為王世充所破後，得到他的殘兵共八百人，後攻破廬江郡，在617年渡江依附豫章的林士弘。
+- [突地稽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ae95f5468.html) — 突地稽（?—?），隋朝末年靺鞨首领，一说为粟末靺鞨部长。
+- [孟讓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d60bf8462a.html) — 孟讓（？—？），隋末齐郡(今山东济南)人，农民起义首领。
+- [元文都](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcc24b1c7a.html) — 元文都（548年—618年），河南郡洛阳县（今河南省洛阳市东）人，追尊魏景穆帝拓跋晃后裔，北周小冢宰、江陵总管元则之子，北周、隋朝官员。
+- [羅士信](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcf760d55e.html) — 羅士信（600年—622年4月11日），隋唐軍事人物。齐州历城（今山東省济南市）人。
+- [王伯当](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14b6aa0f38.html) — 王伯当（584年—619年1月20日），隋朝末年济阳县（今河南兰考）人，隋末民变的起义领袖，瓦岗军名将。
+- [竇榮定](https://feng20100326.github.io/obscure-knowledge/entries/wiki-babcea1f57.html) — 窦荣定（530年—586年），胡姓纥豆陵氏，名定，字荣定，以字行，扶风郡平陵县（今陕西省咸阳市秦都区）人，祖籍河南郡洛阳县（今河南省洛阳市东），西魏、北周、隋朝官员。
+- [宋老生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81b4ff072e.html) — 宋老生（？—617年），隋朝的虎牙郎将，隋末領兵對抗李淵，被擊敗後遭劉弘基殺死。
+- [周法尚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a02c3384a5.html) — 周法尚（556年—614年7月31日），字德迈，汝南郡安成县（今河南省汝南县）人，南陈、北周、隋朝官员。
+- [闞稜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9748373d5d.html) — 闞稜（?—625年），齐州临济人。
+- [长孙览](https://feng20100326.github.io/obscure-knowledge/entries/wiki-507c0ead1d.html) — 长孙览，初名善，字休因，河南郡洛阳县（今河南省洛阳市东）人，北周、隋朝时大臣。
+- [梁睿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a51405ce4f.html) — 梁睿（531年—595年4月13日），字恃德，安定郡乌氏县（今宁夏回族自治区固原市泾源县）人，西魏、北周、隋朝官员。
+- [達奚長儒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9924a7038.html) — 達奚長儒（?—约588年），表字富仁，北周、隋朝将领，鲜卑族达奚氏。出自代北虏姓。
+- [王辩 (武宁县男)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94c86303b0.html) — 王辩（563年—618年2月16日），字警略，隋朝将领。
+- [尔朱敞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d09fa30a95.html) — 尔朱敞（519年—590年6月7日），字乾罗，一字天罗，秀容郡（今山西省忻州市忻府區）人，西魏、北周、隋朝官员。
+- [陰雲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-812d94dc7c.html) — 阴云（543年—583年6月15日），字羅雲，金明郡广乐县（今陕西省延安市安塞区）人，北周、隋朝官员。
+- [宇文述](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c26ae82ea2.html) — 宇文述（546年—616年11月20日），字伯通，代郡武川县（今内蒙古自治区呼和浩特市武川县）人，祖籍辽西郡贝城县。北周、隋朝官员。
+- [薛世雄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c15c9965b.html) — 薛世雄（555年—617年），字世英，河東郡汾陰县（今山西省运城市万荣县）人，北周、隋朝官员。
+- [麥鐵杖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-881b5964d0.html) — 麦铁杖（6世纪—612年），原名麥饒豐，始興郡始興縣人，生於南朝陳和隋朝期間，隋朝官至右屯衛大將軍。隨楊素征突厥立功，後死在第二次征高句麗戰爭，追贈光祿大夫、宿國公，諡武烈。死後長子麥孟才襲爵。麦铁杖出身盗贼，为门阀世家所忌，在辽水之战时被
+- [张须陀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4314a778ec.html) — 张须陀（565年—616年），弘农阌乡（今河南灵宝市）人，隋朝大将。性刚烈，有勇略，被认为是隋朝柱石。
+- [楊諒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3fe94cee56.html) — 楊諒（約578年—7世纪），字德章，一名傑，隋文帝楊堅第五子，母独孤皇后。因不滿隋煬帝楊廣，起兵造反，被楊素率兵擊敗，被囚至死。
+- [杨文思](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e4e446c52d.html) — 杨文思（542年—611年3月5日），字温才，弘农郡华阴县（今陕西省华阴市）人，出自弘农杨氏越公房，西魏、北周、隋朝官员。
+- [朱粲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb19195afd.html) — 朱粲（càn）（？—621年6月5日），隋末唐初亳州城父（今安徽省毫州市）人，朱粲最初为隋朝末期的县级官吏，615年随军讨伐变民途中逃跑后聚十万之众造反。转战安徽、湖北、陕西和四川等地杀戮无数，于618年在冠军县被马元规的军队打败，同年就东
+- [劉季真](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ce14bb033.html) — 劉季真（？—620年），離石（今中國山西省呂梁市離石區）胡人，是中國隋末動亂時期的軍閥，投奔另一個軍閥高滿政後被殺。
+- [陳稜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6648237af.html) — 陳稜（？—619年），字長威，廬江襄安（現今安徽巢縣）人。
+- [盧明月](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85215add03.html) — 盧明月（？—617年），中国隋朝末年民变领導者，涿郡（今河北省涿州市）人。
+- [雲定興](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e96e0c816.html) — 雲定興（？—？），隋朝大将，原为当时的巧匠。
+- [格謙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-273ab2a3db.html) — 格謙（?—?），隋朝河间郡（今河北河间）人，隋末民变早期领袖。隋炀帝大业九年（613年），格谦在渤海郡的厌次县豆子䴚（今山东惠民）起兵，自称燕王，署高开道为将军。大业十二年（616年），格谦被隋朝大将杨义臣所击败（在《隋书》中记载隋将是王世
+- [段达](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bad5f57d26.html) — 段达（？—621年6月5日），武威姑臧（今甘肃武威）人，隋朝官員。
+- [高德儒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e127f29b8.html) — 高德儒（？—617年），隋朝的亲卫校尉，他在洛阳西苑看见孔雀。自称看见鸾鸟祥瑞，奏报隋炀帝，孔雀已经飞走，无法验证，隋炀帝任命他为朝散大夫，后为西河（今山西汾阳）郡丞。大业十三年（617年）六月初五，李渊起兵，派儿子李建成、李世民攻打西河，
+- [桑显和](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2de4eb74e6.html) — 桑显和（?—?），隋朝虎牙郎将，作为屈突通的部将，镇守河东。617年九月，屈突通派桑显和率几千名骁果乘夜袭击唐公李渊的部将王长谐的营地。王长谐不胜，孙华、史大奈率领游骑，从后面袭击桑显和。桑显和大败，逃回城里，拆掉黄河桥梁。屈突通和刘文静相
+- [乞扶令和](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37e8b0ace9.html) — 乞扶令和（524年—610年10月16日），名慧，字令和，以字行，桑乾郡马邑县（今山西省朔州市）鲜卑人。
+- [契苾哥楞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fef2a5c11.html) — 易勿真莫賀可汗（?—?），名契苾哥楞，亦称哥论，又译作契苾哥论、契苾歌楞，吐鲁番出土文书写作鸡弊零，是7世纪铁勒族契苾部的首领。
+- [贺若谊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db5804e075.html) — 贺若谊（520年—596年），字道机，河南郡洛阳县人（今河南省洛阳市东），西魏、北周、隋朝官员。
+- [薛大鼎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d195aa23d.html) — 薛大鼎（？—654年），字重臣，蒲州汾陰縣（今山西省运城市万荣县）人，出自河東薛氏西祖第三房，唐朝初年官員。
+- [李崇 (广宗郡公)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3daffbd6e.html) — 李崇（536年—583年），字永隆，原名李隆，原州高平縣（今寧夏固原）人，自稱隴西郡成紀縣人，中國北周、隋朝將領。李賢之子。
+- [劉方 (河陰縣公)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f77ed27407.html) — 劉方（？—605年），一作刘仲方，京兆郡長安縣人，北周和隋朝將領。他以平定交州李佛子之亂和遠征林邑而出名。
+- [韋洸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-87a6997ba7.html) — 韋洸（?—590年），一名汪，字世穆，京兆郡杜陵县（今陕西省西安市长安区）人，出自京兆韦氏逍遥公房，北周、隋朝官员。
+- [楊子崇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1f198b747.html) — 楊子崇（6世纪—617年），中国隋朝皇族，河間王，隋文帝楊堅族弟，楊盆生之子。
+- [楊善會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac39ff4cba.html) — 楊善会（6世纪—617年），表字敬仁，弘農郡華陰县（今陕西省华阴市）人。毗陵郡太守楊初之子，隋朝官员。
+- [蘇沙羅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70de909ac9.html) — 蘇沙羅（?—?），字子粹，隋朝大臣，扶风郡人，蘇孝慈兄子。
+- [雷永吉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35cbcd65b3.html) — 雷永吉（?—?），《唐高祖實錄》作雷紹，《大唐創業起居注》作雷永吉，隋末唐初人物。
+- [贾闰甫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4998441d7.html) — 賈閏甫（?—?），隋朝末年河东人，贾务本的儿子，瓦岗军将领。
+- [郭士衡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71c679edc2.html) — 郭士衡（6世纪—621年6月5日），隋末唐初郑国王世充属下的将军。
+- [辛世雄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c6aab38a4.html) — 辛世雄（6世纪—612年8月26日），隋朝将领。
+- [张瑾 (隋朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40795de92a.html) — 张瑾（557年—7世纪），隋朝、唐朝将领。
+- [郭均](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43eaf64691.html) — 郭均（540年—594年），字伯平，太原郡祁县（今山西省晋中市祁县）人，西魏、北周、隋朝官员。
+- [姚辩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e81c188f32.html) — 姚辩（546年—611年5月6日），字思辩，武威郡（今甘肃省武威市）人，北周、隋朝官员。
+- [张寿 (信都县公)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13307756b1.html) — 张寿（539年—614年8月12日），字安乐，武威郡姑臧人，北周和隋朝将领。祖父张谊，魏朝仪同大将军，两任凉州刺史；父张温，北周开府仪同三司、凉州刺史。
+- [马文举 (隋朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f386f69aed.html) — 马文举（?—?），隋朝骁果将领，参与江都兵变杀害隋炀帝。
+- [赵绰 (天水伯)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2e366c1fe.html) — 赵绰（581年—636年3月20日），字道裕，下邳郡僮县（今江苏省沭阳县）人，隋朝、唐朝官员。
 
 ### 天文学史（55 条）
 - [历法改革](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57346ca2ac.html) — 曆法改革是一種對日曆系統的重大修正。這個詞有時適用於切換至不同的日曆，以取代現行的日曆。
@@ -8851,6 +9381,51 @@
 - [巴納德 147](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0c2acc2289.html) — 巴納德147是位於星座天鵝座的一個狹窄的、蛇狀的暗星雲。它是靠近疏散星團NGC 6871的一條明確暗通道。
 - [阿貝爾 78](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c15f2b0e56.html) — 阿貝爾78是位於星座天鵝座的一個行星狀星雲，距離太陽系約 5,000光年。它有一個主要由氫組成，較暗的暈，一個主要由氦組成的內橢圓環和一些圍繞中心恆星的內結，氫已經極度耗盡。這些內結是由一個非常晚期的熱脈衝產生的，這是在恆星離開漸近巨星分支
 
+### 微生物学（43 条）
+- [血清型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-106e4637e7.html) — 血清型（serotype，serovar）是指利用血清学方法，在细菌或病毒的一个物种内或在不同个体的免疫细胞间区分出的类型。血清分型（serotyping）可将同种或同亚种的机体或细胞按不同的表面抗原在流行病学上或免疫学上进一步鉴别分型。
+- [包涵体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be37edf3a1.html) — 包涵体（inclusion body）又称包含体，是用光学显微镜观察到细胞内被脂质膜所包围的无定形蛋白质、病毒粒子或其他成分的聚集颗粒。包涵体一般位于细胞质或细胞核，染色后呈异常染色区域，其来源可有多种模式，例如病毒在宿主细胞内形成的颗粒、
+- [生物轉化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d2d153670.html) — 生物轉化（biotransformation）又稱代謝轉化(metabolic transformation)，是化合物在體內經酵素催化或非酵素作用下所發生的生化修飾過程。生物转化能藉由全细胞、其裂解液或纯化后的酵素来进行。在药理学，也指藥
+- [泛基因组](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d19e1c219.html) — 泛基因组是为描述一個物種基因组而提出的概念，指同一细菌物种中所有菌株中所有基因的集合，而不单纯以某个菌株为一个物种的全基因组。會需要使用泛基因組的原因是水平基因轉移造成不同菌株之間所擁有的基因相差甚大。
+- [细菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-efbf983651.html) — 細菌（学名：Bacteria）是生物的主要類群之一，屬於細菌域，过去曾经和古菌一起被归类在原核生物界，但已知古菌更接近真核生物，故原核生物界已被弃用。细菌是所有生物中數量最多的一類，據估計，其總數約有5×1030個。细菌是非常古老的生物，大
+- [病原体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aecca0a492.html) — 病原體（英語：pathogen）簡稱病原，又稱致病原、傳染原、感染原（infectious agent），是能引起宿主（人、动、植物）疾病的各类微生物及類生物的通称。在生物學中，從最古老和最廣泛的意義上說，就是任何可以產生疾病的事物。致病力
+- [革蘭氏陽性菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b860f70e00.html) — 革蘭氏陽性菌（英語：Gram-positive bacteria）是能夠用革蘭氏染色染成深藍或紫色的細菌，而革蘭氏陰性菌不能被染色（通常染作红色以对比）。染色由于它們細胞壁中含有較大量的肽聚糖，革兰氏阳性菌与碘和结晶紫后又和菌体内核糖核酸镁
+- [產甲烷作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d8f30792f.html) — 產甲烷作用，又稱甲烷生成，指合成甲烷是微生物代謝的重要的和广泛的形式。可以生成甲烷的微生物稱作产甲烷菌。這些微生物都屬於原核生物中的古菌域，这是在系统发生学上与真核生物和细菌都不同的一组独特的微生物，尽管它们是和厭氧细菌有靠近的关联。在很多
+- [革蘭氏染色](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16d9103476.html) — 革蘭氏染色（英語：Gram stain、Gram staining）或称革兰氏染色法（Gram's method），是用來鑑别細菌的一種方法，该染色法利用細菌細胞壁上的生物化学性质不同，可將細菌分成兩類，即革蘭氏陽性（Gram-positi
+- [拟核](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e5aee5d6f.html) — 拟核（英语：nucleoid，意为“类似细胞核”），又称类核或核区，是细菌和古菌细胞内主要容纳并组织染色体DNA、但不由核膜包围的区域。拟核不是细胞核，也不是一种独立的膜性细胞器。
+- [魔斑核苷酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2497de905.html) — 魔斑核苷酸（magic spot nucleotide）是细菌生长过程中在缺乏氨基酸供应时产生的一个应急产物。主要是三磷酸鸟苷（GTP）合成的四磷酸鸟苷（ppGpp）和五磷酸鸟苷（pppGpp）。主要功能是干扰RNA聚合酶与启动子结合的专一
+- [生物强化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-42282871d6.html) — 生物强化（英語：Biological augmentation）是指通过添加细菌或古菌来提高生物降解速度的过程。源自受污染地区的生物可能已经能够分解废物，但可能效率低下、速度慢。因此，科学家通常需要研究本地物种特性，以确定是否有可能进行生物
+- [真菌组](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3129281bce.html) — 真菌组（mycobiome），或称真菌菌群（mycobiota）、真菌微生物组，是指生物体内和体表的真菌群落。
+- [微生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e16b75026.html) — 微生物（英語：microorganism或microbe）是指體積極小、通常需藉助顯微鏡才能觀察到的生物個體或群體，常見型態包括單細胞生物，以及由多細胞組成、但仍在顯微尺度下的群體。
+- [微生物学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81835a9a9e.html) — 微生物學是研究微生物的一門學科。微生物包括病毒、原核生物和簡單的真核生物。目前，微生物學的最主要工作是用生物化學和遺傳學方法完成的。由於很多病原（像是造成植物病害的四大病原：病毒、真菌、線蟲、細菌）都可以算是廣義的微生物，微生物學也和病理學
+- [革兰氏阴性菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56cb53428d.html) — 革兰氏阴性菌（英語：Gram-negative bacteria）泛指革兰氏染色反应呈红色的细菌。在革兰氏染色实验中，首先添加了結晶紫，再添入另一种复染染料（通常使用番红），从而将所有的革兰氏阴性菌染成红色或粉色。通过这种测试我们可以区分两
+- [质粒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4a84e43f.html) — 质粒（英語：Plasmid），是指在細胞的染色體或核区DNA之外，能夠自主複製的DNA分子（字源：plasm為生殖質，-id表示粒）。是细胞内的一种小型染色体外DNA分子，在物理上与染色体DNA分离，并能独立复制。它们最常见的形式是细菌和古
+- [人類微生物群系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f8d858f46.html) — 人類微生物群系（英語：human microbiome）或正常菌群（normal flora）、正常菌相，是某些微生物与宿主在长期的进化过程中形成共生关系，对生物体无害的一类细菌。它们包括细菌，真菌，古菌，和病毒。虽然微型动物也存在于人体上
+- [性菌毛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-501e7054ca.html) — 菌毛（拉丁文pilus，複數pili）是一些细菌（包括革蘭氏陰性菌和革蘭氏阳性菌）表面的毛狀物，可用於和其他同種细菌細胞接合（conjugation）。
+- [趨化性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92d4e476ab.html) — 趨化性（英語：Chemotaxis，亦被称为化學趨向性）是趨向性的一種，指身體細胞、細菌及其他單細胞、多細胞生物依據環境中某些化學物質而趨向的運動（详细请看细胞迁移）。這對細菌尋找食物（如葡萄糖）十分重要，細菌以此趨進有較高食物分子濃度的地
+- [厭氧生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8aa4b1e6da.html) — 厭氧生物（英語：anaerobic organism、anaerobe），是指一種不需要氧氣生長的生物。牠們大致上可以分為三種，即專性厭氧生物、兼性厭氧生物及耐氧厭氧生物
+- [殺菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-da0af029af.html) — 殺菌，又稱作滅菌（英語：Sterilization），是把物體表面、液體、藥物、培養介質上的任何形式微生物及傳播性病原體（如真菌、細菌、病毒、芽孢和朊毒體）去除的过程。適當地使用高溫、化學品、放射線、高壓及過濾程序可以有效達到殺菌效果。杀菌
+- [消毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-599489dd12.html) — 消毒（英語：disinfection）是利用化學品或其他方法消滅大部份微生物，使常見的致病細菌數目減少到安全的水平。然而，與滅菌（sterilization）相比，部份细菌、孢子、病毒、結核桿菌及真菌等都可能沒有消滅。
+- [内生孢子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68f9263404.html) — 内生孢子（英語：endospore，又称芽孢或内孢子）是某些特殊种群的细菌，主要是芽孢杆菌属Bacillus与梭菌属Clostridium中细菌产生的特殊休眠体，這些細菌會在缺乏養分的環境時開始進入此休眠狀態，有极强的抗逆性，对热、碱、酸、
+- [納米細菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25f652d0cf.html) — 納米細菌是一種具有細胞壁的微生物。其體直徑約為200納米，是可於正常光學顯微鏡下成像的物件最小尺寸，大大低於細菌的理論下限。1996年，尚未發現納米細菌時，這個大小被假定的理由是「現時所知生物需要用到的最小體型」。
+- [周质空间](https://feng20100326.github.io/obscure-knowledge/entries/wiki-659f413f37.html) — 周质空间（periplasmic space），又称为周质（periplasm）或壁膜间隙，是革蘭氏陰性菌的细胞膜与外膜之间的间隔区域。
+- [冷休克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-627d2eb536.html) — 冷休克反应是生物突然遇冷的生理反应，特别是冷水。
+- [F质粒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa76633b7b.html) — F质粒又叫F因子，为fertility factor（致育因子）的简称（最初由其发现者之一埃丝特·莱德伯格命名为F；在大肠杆菌中也称为性因子、F性因子、致育因子，或简称为F因子），允许基因通过接合从一个携带该因子的细菌转移到另一个缺乏该因子
+- [黄素氧还蛋白](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cefb80edea.html) — 黄素氧还蛋白（英語：Flavodoxin）是一种含有黄素单核苷酸的细菌电子传递蛋白。黄素氧还蛋白在结构上的特点是具有五股平行的β-折叠以同一侧围绕着一个α-螺旋。此蛋白广泛分布于厌氧菌、蓝细菌以及一些真核藻类之中。
+- [纳诺比](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ccf579691.html) — 纳诺比（Nanobe）是一种微小的丝状结构，最初在一些岩石和沉积物中发现。一些科学家认为纳诺比是最小的生命形式，它的大小只有已知最小细菌的1/10。目前还没有这种结构为否生物体的定论，对它的分类也仍有争议。
+- [最低抑菌濃度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c333ff541.html) — 最小抑菌浓度（英文：Minimum Inhibitory Concentration，MIC）是指经过一夜的培养后，能使细菌的发育受到阻滞并被观察到的抗细菌药的最小浓度。MIC在诊断实验室里是抗细菌药对细菌的抵抗力的一个重要的指标，同时，M
+- [螺旋菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23590a7c97.html) — 螺旋菌（英語：Spiral bacteria）係按形態分出的一種細菌種類。其種類次於球菌、桿菌，在細菌家族中位列第三。。螺旋超過一週的螺旋菌被称爲螺旋菌，而不滿一週的則被稱爲弧菌。另外，有鞭毛、體大而柔軟、螺旋超過6週的細菌被稱爲螺旋體（S
+- [IMViC](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ab4cc3d39.html) — IMViC試驗是數個試驗的集合。在微生物實驗室中，時常用來鑑定大腸菌群（Coliform bacteria）。大腸菌群是革蘭氏陰性菌，是好氧或兼性厭氧桿菌，會發酵乳糖並在48小時內產生氣體。食物中若存在一些大腸菌群表示該食物受到糞便污染。
+- [微生物囊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-daaab59dc9.html) — 微生物囊（英語：microbial cyst）是微生物的休息或是休眠階段，多半是出現在細菌或是原生生物、无脊椎动物偶爾也會有此階段，此一階段是讓生物體可以渡過不利的環境變化，此階段可視為是暫停生命，生物體的代謝變慢，並且停止進食及活動等行為
+- [陰道菌群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98421a7af8.html) — 陰道菌群（英語：Vaginal flora）或陰道微生物（vaginal microbiota）是在阴道內生長的微生物，為人類微生物群系中的一部份，由德國婦科醫生艾伯特·竇特蘭在1892年發現。細菌的數量和種類可以反映女性的身體健康情形。健
+- [R1质粒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50d0d80612.html) — R1质粒（英語：R1 Plasmid）是一种生物工程中常用的质粒，源自腸道沙門氏菌的一个亚种（Salmonella paratyphi），于1963年首次分离得到。它是一种短质粒，由97,566个核苷酸和120个基因组成，属于IncFII质
+- [Xenobot](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b27a77feae.html) — Xenobot（异种机器人）得名於 Xenopus laevis （非洲爪蛙，非洲爪蟾），是一种利用电脑设计的人工合成生物体，设计的主要目的是为了执行某些期望的功能。Xenobot 是由不同的生物细胞组织而合成 ，因此对于 Xenobot 
+- [皮肤菌群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c90ff5d3f.html) — 皮肤菌群（英语：Skin flora）也称为皮肤微生物群（英语：Skin microbiota），通常是指存在于人类皮肤上的微生物群落。
+- [血液培養](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3f84481f4.html) — 血液培養或血培养（blood culture），是将新鲜离体的血液标本接种于营养培养基上，在一定温度、湿度等条件下，使对营养要求较高的细菌或真菌生长繁殖并对其进行鉴别，从而确定病原菌的一种人工培养法。
+- [混合營養生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b47be3f6b8.html) — 混合營養生物（英語：Mixotroph），是指在從完全自養的到完全異養的連續體上，混合使用不同的能量和碳源的生物，而非具有單一的營養模式。據估計，混合營養生物佔所有微小浮游生物的一半以上。真核生物混合營養生物有兩種類型。有些擁有自己的葉綠體
+- [酪蛋白氨基酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1b763d770.html) — 酪蛋白氨基酸（英语：Casamino acid）也称酪蛋白水解物，是酪蛋白经酸水解产生的微小肽与氨基酸的混合物。胰蛋白胨与酪蛋白氨基酸类似，但前者是经过胰蛋白酶酶促降解的酪蛋白，并在游离氨基酸旁边留下许多较小的肽链。
+- [阿提斯微生物博物館](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e06c3deea4.html) — 阿提斯微生物博物館（荷蘭語：ARTIS-Micropia，簡稱：Micropia），是一間位於阿姆斯特丹的微生物博物館，隸屬於阿提斯皇家動物園。Micropia於2014年9月30日開幕，是世界上第一間以微生物學為主題的博物館。 該博物館致
+- [微生物暗物质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b2f9c8469.html) — 微生物暗物质（Microbial dark matter，缩写 MDM）是指微生物学家因缺乏相关知识或能力提供所需生长条件而无法在实验室中培养的绝大多数微生物（通常是细菌和古菌）（例如难养微生物）。
+
 ### 中医（42 条）
 - [五禽戏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e12da1b4e4.html) — 五禽戏是流傳已久的中国導引術（传统健身方法）。
 - [外丹术](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9b6bd7f22e.html) — 外丹术或炼丹术是中国的道教的一种修炼方法，也是化学的雏形。同时它也对中国传统医学产生了很大的影响。
@@ -10050,6 +10625,44 @@
 - [昏睡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77ff023d9d.html) — 昏睡（或者嗜睡）是一种强烈渴望睡眠的状态，或者睡眠时间异常长的状态（比较嗜睡）。它有独特的含义和原因。它可以指入睡前的通常状态， 由于昼夜节律紊乱而处于昏昏欲睡的状态，或其他健康问题的症状。它可能伴随着嗜睡、虚弱和缺乏精神敏捷性。
 - [睡眠学习](https://feng20100326.github.io/obscure-knowledge/entries/wiki-87932acc28.html) — 睡眠学习是一种试图在睡眠中学习知识的技巧。比如睡觉时放录音就是一种典型的方法。但实际上其有效性并未得到科学验证，一些早期的研究甚至认为这种方法根本就是无稽之谈，但后来有研究发现人脑确实会对睡觉时外部的刺激产生反应。
 
+### 细胞生物学（36 条）
+- [细胞工程](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05a2ae2984.html) — 细胞工程（英文：cell engineering）是指在细胞水平上，基于现代细胞生物学、发育生物学、遗传学和分子生物学的理论与方法所进行的的遗传操作。这些操作用于重组细胞的结构和内含物，以改变生物的结构和功能，并通过细胞融合、核质移植、染色
+- [胚胎幹細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fd0694d0d.html) — 胚胎幹細胞（Embryonic stem cell，簡稱ESC）是一類具有多能性的幹細胞。在卵細胞受精後，受精卵經過桑葚胚階段，進入囊胚階段。囊胚中的細胞可以歸入兩個大類：滋養層（trophoblast，TE）和內細胞群（inner cel
+- [細胞潛能](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91a962c39d.html) — 細胞潛能（Cell potency）是指一個細胞可以分化爲其他種細胞的能力。一般來說，一種細胞可以分化成越多種不同類型的細胞，就可以認爲這種細胞的細胞潛能越大。細胞潛能從大到小可以分爲「全潛能性」（Totipotency，如受精卵）、「富潛
+- [神经元迁移](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4f1d86f36.html) — 神经元迁移与神经细胞迁移同义，指的是发育过程中神经元从生发层迁移到外层定位的过程。
+- [自組裝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-010a693c07.html) — 自組裝（英語：Self-assembly，或譯自我組裝）是用來形容一無序系統在沒有外部的干預下，由個別部件間之互動（如吸引和排斥，或自發生成化學鍵），而組成一個有組織的結構之過程。近年自組裝特別吸引注意，因它提供自下而上（bottom-up
+- [细胞重组](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6c18c3c92.html) — 细胞重组（cell reconstruction）是指从活细胞中将细胞器及其组分分离出来，再在体外一定条件下将不同来源的细胞器及其组分重新组合，使之重新装配成为具有生物活性的细胞或细胞器的一种实验技术。重组主要的方式有：
+- [氧化应激](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ac3e4568a.html) — 氧化壓力（英語：oxidative stress），又称氧化逆境、氧化應激，为机体活性氧成分与抗氧化系统之间平衡失调引起的一系列适应性的反应。干擾細胞正常的氧化還原狀態，會製造出過氧化物與自由基導致毒性作用，因此損害細胞的蛋白質、脂類和DN
+- [流式細胞術](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4fa590274.html) — 流式細胞術（flow cytometry，FC，FCM）是用于对悬液中细胞、微生物或细胞器等进行单个快速识别、多参数定量分析和分选的技术。此技术使用流式细胞仪（flow cytometer）自动化地从混合的生物材料中分离和分析细胞、细胞器或
+- [線粒體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-573c0578d7.html) — 线粒体（英語：Mitochondrion）是一种存在于大多数真核细胞中的由两层膜包被的细胞器，直径在0.5到10微米左右。除了溶组织内阿米巴、蓝氏贾第鞭毛虫以及几种微孢子虫外，大多数真核细胞或多或少都拥有线粒体，但它们各自拥有的线粒体在大小
+- [化學滲透](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40ca43bb33.html) — 化學滲透（Chemiosmosis，或稱化學滲透偶聯）是離子經過半透膜擴散的現象，这种现象与滲透类似。化學滲透是離子的運動，离子穿過選擇性滲透膜，沿電化學梯度移动。更具體地的說，在細胞的呼吸或光合作用過程中，通過氫離子穿過細胞膜的移動產生了
+- [血小板](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ebc830a29.html) — 血小板（英語：platelet）又称凝血细胞（thrombocyte）、血栓細胞，是从骨髓巨核细胞脱落下来的胞质小块，并非严格意义上的细胞。血小板没有细胞核，有细胞器，呈双凸扁盘状，受刺激时伸出小突起，呈不规则形，在止血和凝血过程中起重要作
+- [染色单体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71da403368.html) — 染色單體（英語：chromatid）又稱染色分體，是染色体的一部分。
+- [核型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-521abde032.html) — 核型（英語：Karyotype）是一個物種或個體細胞中完整染色體組的普遍外觀，一般包含染色體的大小、數量和形狀。常用于核型分析。当细胞处于有丝分裂中期时，染色体排列在细胞赤道板，是观察它们的最好时机。对这些细胞染色，通过显微镜拍照获得它们的
+- [巨噬细胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16057af783.html) — 巨噬細胞（英語：macrophage，縮寫為mφ）是一種位於組織內的白血球，源自單核球，而單核球又來源於骨髓中的前體细胞。巨噬細胞和單核球皆為吞噬細胞，在脊椎動物體內參與非特異性防衛（先天性免疫）和特異性防衛（细胞免疫）。它們的主要功能是以
+- [趋化因子受体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3963169b0.html) — 趋化因子受体（英語：Chemokine receptor）是表达在一些特定的细胞表面的G蛋白偶连的七跨膜域受体。这些受体与细胞外的配体趋化因子结合。与特异的趋化因子结合后，趋化因子受体引发钙离子内流而产生细胞趋化反应，从而诱导细胞到生物体的
+- [单核细胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22a366b6d5.html) — 单核细胞（英語：Monocyte）是人体免疫系统中的一种白细胞，单核细胞产生于骨髓，在血管内为单核细胞，血管外就变成巨噬细胞。其在人体免疫系统内有两种作用：一，补充正常状态下的巨噬细胞和树突状细胞；二，在有炎症信号下，单核细胞会在8到12小
+- [紧密连接](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0481627235.html) — 紧密连接（英語：Tight junction），又称閉鎖小帶（Zonula occludens）、封闭小带，是细胞膜共同构成一个事实上液体无法穿透的屏障的两个细胞间紧密相连的区域。它是一类只在脊椎动物中出现的细胞连接复合物。在无脊椎动物中，
+- [胞吐作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cdc1d6e5bd.html) — 胞吐作用（Exocytosis）是指细胞内的大分子物质通过囊泡与细胞质膜 融合的过程，在融合蛋白的帮助下被释放到细胞外基质。它可以看作是细胞胞吞作用的反向作用。胞吐作用可以自发进行，也可以受其它信号触发。
+- [檸檬酸合成酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4afd36de1b.html) — 檸檬酸合成酶（英語：Citrate synthase，EC 2.3.3.1）化学式为：C2205H3438O637N594S17，几乎存在于所有活细胞中，并且是催化三羧酸循环第一步的一个限速酶。此酶存在于真核细胞的线粒体中，但它是由細胞核D
+- [合胞体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90aa7fce6c.html) — 合胞体（syncytium）又称融合细胞、共质体（symplasm）、共浆体，是含有由一层细胞膜包绕的多个细胞核的细胞质团，或多细胞生物组织中的细胞膜不明显或不存在而使组织中呈现多个细胞核的现象。
+- [伏魯寧體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91d2fe1080.html) — 在真菌學中，伏魯寧體（英語：Woronin body）得名自俄羅斯植物學家與真菌學家米哈伊爾·史蒂巴诺维契·伏魯寧，
+- [肌上皮細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e26d8b8e6f.html) — 肌上皮細胞（myoepithelial cells）或 肌上皮（myoepithelium），是通常在腺上皮中发现的一薄层细胞，位于基底膜之上，但一般位于腔细胞之下；肌上皮由具扁平突起以及具收缩功能的上皮样细胞构成，其收缩有利于腺细胞分泌物
+- [NIH 3T3](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6824210fae.html) — NIH 3T3，亦稱3T3，是一個由紐約大學醫學院病理學系的乔治·托达洛（George Todaro）以及哈沃德·格林（Howard Green）兩名研究人員於1962年構建的永生化細胞系。NIH 3T3細胞的來源是NIH瑞士小鼠（NIH 
+- [变形体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23adec43ba.html) — 变形体（amoeba），是一种通过伸长或收回伪足来改变自身形状的细胞或生物。变形体并不属于某个单一的生物分类，相反地，在许多真核生物中都能找到它们的存在。变形体细胞不仅存在于原生动物中，也广泛存在于各种真菌、藻类以及动物中。
+- [二磷酸腺苷核糖基化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0cffb0816.html) — 二磷酸腺苷核糖基化（英語：ADP-ribosylation）简称ADP-核糖基化，是将额外的单个或多个二磷酸腺苷核糖（ADP核糖）基团添加到蛋白质的氨基酸残基上的轉譯后修饰过程，会影响蛋白质的功能。；例如将NAD中的ADP核糖基部分与某些蛋
+- [支架蛋白質](https://feng20100326.github.io/obscure-knowledge/entries/wiki-376457d67f.html) — 在生物學中，「支架蛋白質」（英文：Scaffold protein）是許多關鍵信號通路的關鍵調節因子。儘管目前對支架的功能沒有嚴格的定義，但已知它們會與信號傳導途徑的多個成員相互作用或結合，從而將它們束縛在多蛋白複合物中。在這種途徑中，它們
+- [细胞衰老](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e964591a1f.html) — 细胞衰老是一种以细胞分裂停止为特征的现象。在20世纪60年代初的实验中，Leonard Hayflick和Paul Moorhead发现，正常的人类胎儿成纤维细胞在最多达到大约50次细胞群倍增期就会变得衰老。这个过程被称为 "复制性衰老"，
+- [中性粒细胞胞外陷阱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-645c4826c8.html) — 中性粒细胞胞外诱捕器（NET）是胞外纤维网络，主要由中性粒细胞的DNA组成，与病原体结合。中性粒细胞是免疫系统抵御感染的第一道防线，通常被认为通过两种策略杀死入侵的病原体：吞噬微生物和分泌抗微生物剂。 在2004年，它被确定了新的第三个功能
+- [人工細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a45badc5d9.html) — 人工细胞、人造细胞、或合成细胞，是一种以生物工程学制造並模彷大自然中正常的生物细胞功能。通常，人造细胞是一種生物膜或聚合物膜，並包含生物活性材料。 因此，脂质体、聚合物囊泡、纳米颗粒、微胶囊和许多其他颗粒都可以用作制造人造细胞。
+- [SpudCell](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36ecb5f947.html) — SpudCell是一种人造细胞，据称具备部分新陈代谢和辅助繁殖的能力。该工作最初以预印本形式报告，截至2026年9月尚未经过同行评审。
+- [分离酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d78345c9b.html) — 分离酶（英语：Separase）也称分离素（Separin），是一种半胱氨酸蛋白酶。它可通过水解黏连蛋白来触发细胞分裂后期，而黏连蛋白负责在细胞分裂后期的早期阶段将姐妹染色单体结合在一起。在人类中，分离酶由ESPL1基因编码。
+- [原生质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4889ad5a66.html) — 原生质（protoplasm）是一古老而含糊的术语，最广为接受的定义是：「组成活细胞而被原生质膜包围的全部物质」；其为小分子与大分子的混合物，前者如离子，单糖，氨基酸，后者如蛋白质，多糖，脂质等。但最早在1846年，胡戈·馮·莫爾首次使用此
+- [内质网](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e225e8b6f2.html) — 內质网（英語：Endoplasmic reticulum, ER）是在真核生物细胞運輸系統的一部分，並具有許多其他重要功能，例如蛋白質折疊。它是一種由兩個亞單位組成的細胞器－粗糙內質網（Rough Endoplasmic Reticulum
+- [趨性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd7cf2fd10.html) — 趨性（英語：taxis，或称为趨向性）是一生物(或細胞)天生的行為反應，指其對一指向性刺激(由特定方向給的刺激)，而會有趨進(正趨性)或遠離(負趨性)刺激源的動作。趨性和向性不同，生物的趨性有移動性且顯現出趨進至遠離刺激源指向運動(Kend
+- [棕色脂肪組織](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b193ab24f.html) — 棕色脂肪組織（英語：brown adipose tissue，缩写为BAT），是動物體內一種主要儲存中、小型脂肪滴的脂肪細胞，可以產生身體的熱能。人和动物体中的脂肪组织分为棕色脂肪组织(BAT)和白色脂肪组织(WAT)。BAT因其细胞内含有
+- [胰腺星形細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e8c603c82.html) — 胰腺星形細胞（Pancreatic stellate cells（PaSC/PSC））是一種肌成纖維細胞樣的細胞。和肝星形細胞相同，胰腺星形細胞也分爲靜息態和激活態兩種狀態。胰腺星形細胞位於胰腺的外分泌區。在激活狀態時，胰腺星形細胞會遷移至
+
 ### 墨西哥化石（36 条）
 - [噬蜥鳄属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2586a40b07.html) — 噬蜥鱷屬（學名︰Dakosaurus），又譯達克龍或達寇龍。是中喙鱷下的一個屬，體型大，牙齒有鋸齒，側向扁平。噬蜥鱷是肉食性動物，大部份時間都生活於海洋中。從牠們那適應海中生活的特徵，可見牠們很可能是在海中交配。不過由於仍未有噬蜥鱷的蛋或巢
 - [索齒獸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0332e8d2f6.html) — 索齒獸（學名：Desmostylus），又名戴斯莫獸或束齒獸，是已滅絕的草食性哺乳動物，生存於 28.4 - 7.250 百萬年前的漸新世晚期（恰特期）。
@@ -10163,6 +10776,44 @@
 - [偽窄齒蝦屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-28946bda34.html) — 偽窄齒蝦屬（學名：Pseudoangustidontus）是放射齒目赫德虾科的一個屬，底下有兩個物種分別是雙排刺偽窄齒蝦（學名：Pseudoangustidontus duplospineus）和篩濾偽窄齒蝦（學名：Pseudoangust
 - [迷喙翼龙属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89435ff559.html) — 迷喙翼龙（学名：Apatorhamphus）是神龙翼龙超科翼龙已灭绝的一个属，来自摩洛哥卡玛卡玛群，可能属于朝阳翼龙科。本属仅所知于少量吻部碎片，翼展可能介于3—7米（9.8—23.0英尺）之间。
 - [陌棘魚屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15885f822d.html) — 陌棘魚屬（學名：Alienacanthus，意为“异样棘刺”）是已滅絕的節甲魚目月骨魚科成員，發現於波蘭聖十字山脈奧斯特魯夫卡採石場的法門期地层，以及摩洛哥小阿特拉斯山脈的科瓦拉採石場和邁德爾盆地。该属的模式種也是目前已知的唯一物種為馬氏陌
+
+### 組織學（36 条）
+- [细胞培养](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dccb296413.html) — 細胞培養（英語：cell culture）是一種现代生物学技術，是將真核生物或原核生物細胞培養在受控制的狀態下，使其生長。這項技術的發展與方法，與組織培養或器官培養關係密切。細胞培養的例行步驟包括解凍細胞、換盤、分盤、換細胞培養液、結凍細胞
+- [组织 (生物学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30204c0932.html) — 组织（英語：Tissue）旧称𪱣，是生物学中介于细胞和完整器官之间的生物组构层级，它由许多属于同一器官的形态相似的细胞以及細胞外基質组成，并且具有一定功能。不同的组织分工合作形成器官。研究组织的学科是组织学，研究其病态的学科是組織病理學。多
+- [內在光敏視網膜神經節細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f15213b3da.html) — 內在光敏視網膜神經節細胞（英語：intrinsically photosensitive retinal ganglion cell，ipRGC），也稱光敏視網膜神經節細胞（pRGC）、黑視蛋白視網膜神經節細胞（melanopsin-con
+- [动脉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3204a31401.html) — 动脉（希臘語：αρτηρία，英語：artery）是指在生物體內、从心脏运送血液到全身各器官（包括心脏本身）的血管。与其相对的静脉则通常将血液输送回心脏，而在肺循環和胎儿循环中，静脉则分别负责输送含氧血至左心房和胎兒。
+- [上皮組織](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b454632f3.html) — 上皮组织（epithelial tissue）简称上皮（epithelium），包括被覆上皮、腺上皮和感觉上皮三类。被覆上皮是被覆于各结构界面处的上皮组织，由规则密集排列的上皮细胞和少量细胞间质组成。在胚胎的发育过程中，被覆上皮可衍化成腺上
+- [潘氏细胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e38d1af62.html) — 潘氏細胞（或稱帕內特細胞、Paneth cells、PCs）是起源於腸隱窩乾細胞的小腸腺特徵性細胞，與隱窩乾細胞間隔排列於小腸腺的底部，並且遍布於整個小腸。胞體呈錐體形，胞質頂部的粗大嗜酸性顆粒的主要成分為防禦素 (80%)、溶菌酶、SPL
+- [感光细胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b89d8de34d.html) — 感光细胞（photoreceptor cell）又称光感受器细胞、光敏细胞（photosensitive cell），是位于视网膜中的特殊类型神经上皮细胞，具有感受光线或颜色功能，且可进行光转导（将光能转化为电信号）的神经元；其胞体发出内、
+- [被覆上皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3c350e7cc.html) — 被覆上皮（covering epithelium）是指覆盖于体表及部分器官外表面，或衬贴在体腔和腔囊器官（各种腔、道、管、囊）内表面的上皮；后者也称衬覆上皮（lining epithelium）。
+- [單層上皮細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea8474814c.html) — 單層上皮的定義是表面上皮由單一層細胞所構成。單層上皮大部分出現在參與選擇性擴散、吸收或分泌的界面處，它們抵抗機械性傷害的保護作用較低，因此不會出現在需承受此種擊力的表面處。構成單層上皮的細胞形狀可由非常扁平至高柱狀，端視其功能而定。單層扁平
+- [單層柱狀上皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-699474cce8.html) — 單層柱狀上皮與單層立方上皮類似，只不過細胞高度較高，且在與基底膜成直角的切面排列。細胞的高度由矮柱狀至高柱狀不等、乃決定於其所在的位置和/或功能活性的程度。細胞核爲長條狀，通常位在底部、中央或有時位頂端，此即所謂的極性。單層柱狀上皮最常出現
+- [偽複層纖毛柱狀上皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-63826d2e0c.html) — 偽複層纖毛柱狀上皮（英語：pseudostratified columnar epithelium）屬於另一種單層柱狀上皮的變異，細胞皆具有纖毛，又可以稱為假複層纖毛柱狀上皮。之所以稱做偽複層是因為其在切片下看起來細胞好像多於一層所造成的錯
+- [複層上皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd686d8cce.html) — 複層上皮的定義是由兩層或多層細胞所構成之上皮。複層上皮主要爲保護功能，其形成複層的程度和特性與其表面曝露在何種物理壓力下有關。一般來說，複層上皮因爲其厚度的關係， 所以不適合做為吸收或分泌的上皮，但有些複層表面仍可讓水份及其它一些小分子通透
+- [桿狀核粒細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4032c1261d.html) — 桿狀核粒細胞（英語：band cell、band neutrophil、stab cell）是一種正在骨髓進行粒细胞生成的顆粒球前體，也會被釋出到血液中，由晚幼粒细胞（metamyelocyte）發育而來，並將發育成一個成熟的顆粒球（分葉核
+- [基底膜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfbd4ad4aa.html) — 基底膜（basement membrane）又稱基膜、底膜，以区别耳蜗之基底膜（basilar membrane），是一层特化薄而柔韧的胞外基質（無細胞薄膜状结构），位於上皮细胞基底面与深部结缔组织间，可提供细胞和组织支持并充当复杂信号传导
+- [黄体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91e42dd8c5.html) — 黄体（拉丁語：corpus luteum），是雌性哺乳动物卵巢内的临时性细胞团结构，是富有血管的腺体样细胞团，是内分泌系统的一部份，产生相对较高水平的孕酮与温和水平的雌二醇与抑制素A，以抑制促性腺激素释放激素的释放，从而抑制黄体化激素与卵泡
+- [无长突细胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-48b4f3351b.html) — 无长突细胞（amacrine cell）旧称無軸突神經細胞（因其可具轴突而不恰当），是视网膜中的中间神经元。无长突细胞是抑制性神经元，其的树突分叉延伸至内丛状层（IPL），在此与视网膜神经节细胞和（或）双极细胞相接触。
+- [紅色神經元](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f23d0e1b6e.html) — 紅色神經元（Red neuron）為一種病理學現象，描述當神經元將要壞死或進行細胞凋亡時。當神經元（特別是中樞神經系統）缺乏血液供應時，神經本體中的尼斯小體會消失，且細胞核會固缩或降解。當上述嗜鹼性（在H&E染色下為藍色）的胞器消失時，神經
+- [血管外膜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcef8c0bd0.html) — 血管外膜（英語：Tunica adventita或Tunica externa）是血管壁的最外层，包绕着血管中膜，主要由疏松结缔组织构成，其中以胶原纤维为主，并含有一定数量的弹性纤维。外膜中的胶原成分可将血管固定于周围组织和器官，为血管提供
+- [造血作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af103e5ecd.html) — 造血作用（hematopoiesis，hemopoiesis）又称造血、血细胞发生、血细胞生成，是在体内形成血液或血细胞发育成熟的过程。所有血细胞均由造血干细胞派生而来。造血干细胞（hematopoietic stem cell）在一定微环
+- [弹性纤维](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f74d22d4a.html) — 彈性纖維（elastic fibers）又稱黃纖維（yellow fibers），是一種組成結締組織中細胞外基質的纖維，新鲜时呈黄色且富有弹性。
+- [食道腺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-259b39ab83.html) — 食道腺（英語：esophageal gland）是消化系統的部分，存在於包括人類的多種動物裡。
+- [硬化年代学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d5c3b54e8.html) — 硬化年代学（Sclerochronology）主要研究无脊椎动物和珊瑚红藻增生硬组织的物理和化学变化以及所形成的时间背景，在海洋古气候学的研究中特别有用。该术语是1974年 克努特森（Knutson）和巴德梅尔（Buddemeier）在核试
+- [固有层](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5931c200e.html) — 固有层（黏膜固有层，Lamina propria）是一层薄薄的结缔组织，构成湿润内层的一部分，称为黏膜，黏附在身体的各种管道中，如呼吸道、胃肠道和泌尿生殖道。
+- [新亚甲蓝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e304b3f856.html) — 新亚甲蓝（英語：new methylene blue，NMB）是一种噻嗪类杂环的有机化合物，用作染色剂和抗菌剂。它被归类为双腙染料，发色团是阳离子，阴离子通常未指定。
+- [结缔组织](https://feng20100326.github.io/obscure-knowledge/entries/wiki-401c674370.html) — 結締組織（英語：connective tissue）属于脊椎動物基本組織之一，是由细胞和大量细胞外基质构成的组织，具有连接、固结、支持、保护、贮存营养、物质运输等功能。在胚胎發育中，結締組織係由中胚層的間充質發育而來。
+- [淋巴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd4f044cbc.html) — 淋巴（英語：Lymph）也称淋巴液，是由组织液渗入毛细淋巴管后形成。淋巴是组织液回流的輔助渠道，参与维持机体的组织液平衡。
+- [细胞外基质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0eac69225.html) — 细胞外基质（英語：extracellular matrix，ECM）,簡稱胞外基質、基质，又称细胞间基质（intercellular matrix），是存在于组织中，由细胞合成并分泌至胞外的成分，属胞外微环境，而不属于任何细胞。胞外基质主要
+- [基质 (生物结构)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e411ca632.html) — 基质（拉丁語：matrix）在生物学中，是指位于真核生物细胞之间的物质或组织。此术语通常指称结缔组织的冻胶样结构（即细胞外基质），而不是指结缔组织的细胞质。
+- [單層立方上皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80ba2b3284.html) — 單層立方上皮爲單層扁平上皮及單層柱狀上皮的中間型。由單層立方上皮細胞所構成。高立方狀與低柱狀之間的差別通常是主觀的，且只有描述上的價値而已。在以對基底膜做垂直方向的切面時，因爲上皮細胞呈現四方形，故傳統上將其描述爲立方上皮；然而，若從表面上
+- [晚幼粒細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e4015edf80.html) — 晚幼粒細胞（英語：Metamyelocyte）是正在進行粒細胞生成的細胞，由中幼粒细胞發育而來，並將發育成桿狀核粒細胞。嗜中性球、嗜鹼性球與嗜酸性球都是由各自的晚幼粒細胞發育而來。
+- [视杆细胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-58be70671a.html) — 视杆细胞（英語：rod cell；拉丁語：radius）是视网膜上与视锥细胞相称的一种细胞，主要分布在视网膜中心周围，且较视锥细胞对光更敏感，几乎主要全部用于夜视力，并作为外围视力的支持。人类视网膜平均有约1亿2500万个视杆细胞。
+- [D細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a25dd45f2.html) — D細胞（Delta cells，亦可寫作δ-cells或D cells）是一類可以分泌體抑素（somatostatin）的內分泌腺上皮細胞。D在胃、腸道，以及胰島中都有分佈。在人的胰島中，D細胞遍佈整個胰島。與之形成對比的是，在齧齒類的胰島
+- [胰島A細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0ef7d6948.html) — 胰島A細胞（alpha cells，亦作α-cells），是胰脏胰島中的一種內分泌腺上皮細胞。在正常生理狀態下，胰島α細胞約佔胰島細胞總數的20%，而胰島β細胞約佔75%。胰島α與胰島β細胞的比例適當是維持血糖穩態平衡的重要基礎。通過馬洛里
+- [视网膜双极细胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9234870d7.html) — 双极细胞在视网膜中位于感光细胞（包括视桿细胞、视锥细胞）和神经节细胞之间，直接或者间接地将信号由感光细胞传递到神经节。
+- [基底層](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae340ffa27.html) — 基底層（英語：basal lamina）或譯基板，以区别“基底膜”，基底层是由上皮细胞分泌的一层胞外基质，上皮组织位于其上；基底层位於兩種組織之間。术语基底膜（basement membrane）则包含了基板和網板，是一種總稱。
+- [共同腱環](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d392ea6d4.html) — 共同腱環（Common tendinous ring），又稱津氏環（annulus of Zinn）、環狀腱（annular tendon），是一個纖維組織環，位於眼眶底部入口處，環繞出眼球的視神經。它是眼外肌肉中四條直肌的共同起點。依照眶
 
 ### 地质作用（35 条）
 - [地质作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25a33dc914.html) — 地质作用是促使地表形态发生变化的作用。按照其能量来源，地质作用可分为外力作用和内力作用两种。
@@ -10456,42 +11107,6 @@
 - [旋轉平面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e98ea0cfb.html) — 旋轉面、旋轉平面（英語：plane of rotation），是一個用於描述空間旋轉的抽像概念。
 - [静应力](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4403a8e1ca.html) — 在连续介质力学中，静应力也称为各向同性应力或体积应力，是應力的一个分量，其中包含单轴应力，但不包括剪應力。静应力的一种特殊形式为各向同性压缩应力，它仅改变体积，而不改变形状。纯静应力可由位于流体（如水）中的某一点感受到。它常与“机械压强”互
 - [西北地區](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1da5d12343.html) — 西北是處於西及北之間的方向，西北地區則一般用於地理，指位於某區域西北方向部分的地域。而實際上這名稱可以指：
-
-### 细胞生物学（34 条）
-- [细胞工程](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05a2ae2984.html) — 细胞工程（英文：cell engineering）是指在细胞水平上，基于现代细胞生物学、发育生物学、遗传学和分子生物学的理论与方法所进行的的遗传操作。这些操作用于重组细胞的结构和内含物，以改变生物的结构和功能，并通过细胞融合、核质移植、染色
-- [胚胎幹細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fd0694d0d.html) — 胚胎幹細胞（Embryonic stem cell，簡稱ESC）是一類具有多能性的幹細胞。在卵細胞受精後，受精卵經過桑葚胚階段，進入囊胚階段。囊胚中的細胞可以歸入兩個大類：滋養層（trophoblast，TE）和內細胞群（inner cel
-- [細胞潛能](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91a962c39d.html) — 細胞潛能（Cell potency）是指一個細胞可以分化爲其他種細胞的能力。一般來說，一種細胞可以分化成越多種不同類型的細胞，就可以認爲這種細胞的細胞潛能越大。細胞潛能從大到小可以分爲「全潛能性」（Totipotency，如受精卵）、「富潛
-- [神经元迁移](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4f1d86f36.html) — 神经元迁移与神经细胞迁移同义，指的是发育过程中神经元从生发层迁移到外层定位的过程。
-- [自組裝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-010a693c07.html) — 自組裝（英語：Self-assembly，或譯自我組裝）是用來形容一無序系統在沒有外部的干預下，由個別部件間之互動（如吸引和排斥，或自發生成化學鍵），而組成一個有組織的結構之過程。近年自組裝特別吸引注意，因它提供自下而上（bottom-up
-- [细胞重组](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6c18c3c92.html) — 细胞重组（cell reconstruction）是指从活细胞中将细胞器及其组分分离出来，再在体外一定条件下将不同来源的细胞器及其组分重新组合，使之重新装配成为具有生物活性的细胞或细胞器的一种实验技术。重组主要的方式有：
-- [氧化应激](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ac3e4568a.html) — 氧化壓力（英語：oxidative stress），又称氧化逆境、氧化應激，为机体活性氧成分与抗氧化系统之间平衡失调引起的一系列适应性的反应。干擾細胞正常的氧化還原狀態，會製造出過氧化物與自由基導致毒性作用，因此損害細胞的蛋白質、脂類和DN
-- [流式細胞術](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4fa590274.html) — 流式細胞術（flow cytometry，FC，FCM）是用于对悬液中细胞、微生物或细胞器等进行单个快速识别、多参数定量分析和分选的技术。此技术使用流式细胞仪（flow cytometer）自动化地从混合的生物材料中分离和分析细胞、细胞器或
-- [線粒體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-573c0578d7.html) — 线粒体（英語：Mitochondrion）是一种存在于大多数真核细胞中的由两层膜包被的细胞器，直径在0.5到10微米左右。除了溶组织内阿米巴、蓝氏贾第鞭毛虫以及几种微孢子虫外，大多数真核细胞或多或少都拥有线粒体，但它们各自拥有的线粒体在大小
-- [化學滲透](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40ca43bb33.html) — 化學滲透（Chemiosmosis，或稱化學滲透偶聯）是離子經過半透膜擴散的現象，这种现象与滲透类似。化學滲透是離子的運動，离子穿過選擇性滲透膜，沿電化學梯度移动。更具體地的說，在細胞的呼吸或光合作用過程中，通過氫離子穿過細胞膜的移動產生了
-- [血小板](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ebc830a29.html) — 血小板（英語：platelet）又称凝血细胞（thrombocyte）、血栓細胞，是从骨髓巨核细胞脱落下来的胞质小块，并非严格意义上的细胞。血小板没有细胞核，有细胞器，呈双凸扁盘状，受刺激时伸出小突起，呈不规则形，在止血和凝血过程中起重要作
-- [染色单体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71da403368.html) — 染色單體（英語：chromatid）又稱染色分體，是染色体的一部分。
-- [核型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-521abde032.html) — 核型（英語：Karyotype）是一個物種或個體細胞中完整染色體組的普遍外觀，一般包含染色體的大小、數量和形狀。常用于核型分析。当细胞处于有丝分裂中期时，染色体排列在细胞赤道板，是观察它们的最好时机。对这些细胞染色，通过显微镜拍照获得它们的
-- [巨噬细胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-16057af783.html) — 巨噬細胞（英語：macrophage，縮寫為mφ）是一種位於組織內的白血球，源自單核球，而單核球又來源於骨髓中的前體细胞。巨噬細胞和單核球皆為吞噬細胞，在脊椎動物體內參與非特異性防衛（先天性免疫）和特異性防衛（细胞免疫）。它們的主要功能是以
-- [趋化因子受体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3963169b0.html) — 趋化因子受体（英語：Chemokine receptor）是表达在一些特定的细胞表面的G蛋白偶连的七跨膜域受体。这些受体与细胞外的配体趋化因子结合。与特异的趋化因子结合后，趋化因子受体引发钙离子内流而产生细胞趋化反应，从而诱导细胞到生物体的
-- [单核细胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22a366b6d5.html) — 单核细胞（英語：Monocyte）是人体免疫系统中的一种白细胞，单核细胞产生于骨髓，在血管内为单核细胞，血管外就变成巨噬细胞。其在人体免疫系统内有两种作用：一，补充正常状态下的巨噬细胞和树突状细胞；二，在有炎症信号下，单核细胞会在8到12小
-- [紧密连接](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0481627235.html) — 紧密连接（英語：Tight junction），又称閉鎖小帶（Zonula occludens）、封闭小带，是细胞膜共同构成一个事实上液体无法穿透的屏障的两个细胞间紧密相连的区域。它是一类只在脊椎动物中出现的细胞连接复合物。在无脊椎动物中，
-- [胞吐作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cdc1d6e5bd.html) — 胞吐作用（Exocytosis）是指细胞内的大分子物质通过囊泡与细胞质膜 融合的过程，在融合蛋白的帮助下被释放到细胞外基质。它可以看作是细胞胞吞作用的反向作用。胞吐作用可以自发进行，也可以受其它信号触发。
-- [檸檬酸合成酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4afd36de1b.html) — 檸檬酸合成酶（英語：Citrate synthase，EC 2.3.3.1）化学式为：C2205H3438O637N594S17，几乎存在于所有活细胞中，并且是催化三羧酸循环第一步的一个限速酶。此酶存在于真核细胞的线粒体中，但它是由細胞核D
-- [合胞体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90aa7fce6c.html) — 合胞体（syncytium）又称融合细胞、共质体（symplasm）、共浆体，是含有由一层细胞膜包绕的多个细胞核的细胞质团，或多细胞生物组织中的细胞膜不明显或不存在而使组织中呈现多个细胞核的现象。
-- [伏魯寧體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91d2fe1080.html) — 在真菌學中，伏魯寧體（英語：Woronin body）得名自俄羅斯植物學家與真菌學家米哈伊爾·史蒂巴诺维契·伏魯寧，
-- [肌上皮細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e26d8b8e6f.html) — 肌上皮細胞（myoepithelial cells）或 肌上皮（myoepithelium），是通常在腺上皮中发现的一薄层细胞，位于基底膜之上，但一般位于腔细胞之下；肌上皮由具扁平突起以及具收缩功能的上皮样细胞构成，其收缩有利于腺细胞分泌物
-- [NIH 3T3](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6824210fae.html) — NIH 3T3，亦稱3T3，是一個由紐約大學醫學院病理學系的乔治·托达洛（George Todaro）以及哈沃德·格林（Howard Green）兩名研究人員於1962年構建的永生化細胞系。NIH 3T3細胞的來源是NIH瑞士小鼠（NIH 
-- [变形体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23adec43ba.html) — 变形体（amoeba），是一种通过伸长或收回伪足来改变自身形状的细胞或生物。变形体并不属于某个单一的生物分类，相反地，在许多真核生物中都能找到它们的存在。变形体细胞不仅存在于原生动物中，也广泛存在于各种真菌、藻类以及动物中。
-- [二磷酸腺苷核糖基化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0cffb0816.html) — 二磷酸腺苷核糖基化（英語：ADP-ribosylation）简称ADP-核糖基化，是将额外的单个或多个二磷酸腺苷核糖（ADP核糖）基团添加到蛋白质的氨基酸残基上的轉譯后修饰过程，会影响蛋白质的功能。；例如将NAD中的ADP核糖基部分与某些蛋
-- [支架蛋白質](https://feng20100326.github.io/obscure-knowledge/entries/wiki-376457d67f.html) — 在生物學中，「支架蛋白質」（英文：Scaffold protein）是許多關鍵信號通路的關鍵調節因子。儘管目前對支架的功能沒有嚴格的定義，但已知它們會與信號傳導途徑的多個成員相互作用或結合，從而將它們束縛在多蛋白複合物中。在這種途徑中，它們
-- [细胞衰老](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e964591a1f.html) — 细胞衰老是一种以细胞分裂停止为特征的现象。在20世纪60年代初的实验中，Leonard Hayflick和Paul Moorhead发现，正常的人类胎儿成纤维细胞在最多达到大约50次细胞群倍增期就会变得衰老。这个过程被称为 "复制性衰老"，
-- [中性粒细胞胞外陷阱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-645c4826c8.html) — 中性粒细胞胞外诱捕器（NET）是胞外纤维网络，主要由中性粒细胞的DNA组成，与病原体结合。中性粒细胞是免疫系统抵御感染的第一道防线，通常被认为通过两种策略杀死入侵的病原体：吞噬微生物和分泌抗微生物剂。 在2004年，它被确定了新的第三个功能
-- [人工細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a45badc5d9.html) — 人工细胞、人造细胞、或合成细胞，是一种以生物工程学制造並模彷大自然中正常的生物细胞功能。通常，人造细胞是一種生物膜或聚合物膜，並包含生物活性材料。 因此，脂质体、聚合物囊泡、纳米颗粒、微胶囊和许多其他颗粒都可以用作制造人造细胞。
-- [SpudCell](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36ecb5f947.html) — SpudCell是一种人造细胞，据称具备部分新陈代谢和辅助繁殖的能力。该工作最初以预印本形式报告，截至2026年9月尚未经过同行评审。
-- [分离酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d78345c9b.html) — 分离酶（英语：Separase）也称分离素（Separin），是一种半胱氨酸蛋白酶。它可通过水解黏连蛋白来触发细胞分裂后期，而黏连蛋白负责在细胞分裂后期的早期阶段将姐妹染色单体结合在一起。在人类中，分离酶由ESPL1基因编码。
-- [原生质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4889ad5a66.html) — 原生质（protoplasm）是一古老而含糊的术语，最广为接受的定义是：「组成活细胞而被原生质膜包围的全部物质」；其为小分子与大分子的混合物，前者如离子，单糖，氨基酸，后者如蛋白质，多糖，脂质等。但最早在1846年，胡戈·馮·莫爾首次使用此
-- [内质网](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e225e8b6f2.html) — 內质网（英語：Endoplasmic reticulum, ER）是在真核生物细胞運輸系統的一部分，並具有許多其他重要功能，例如蛋白質折疊。它是一種由兩個亞單位組成的細胞器－粗糙內質網（Rough Endoplasmic Reticulum
-- [趨性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd7cf2fd10.html) — 趨性（英語：taxis，或称为趨向性）是一生物(或細胞)天生的行為反應，指其對一指向性刺激(由特定方向給的刺激)，而會有趨進(正趨性)或遠離(負趨性)刺激源的動作。趨性和向性不同，生物的趨性有移動性且顯現出趨進至遠離刺激源指向運動(Kend
 
 ### 植物生理學（34 条）
 - [原生質體外路徑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-196e5b64e3.html) — 质外体（英語：apoplast）是指植物细胞原生质体外围由细胞壁、细胞间隙和导管组成的系统，它是养分运输的重要途径，并有贮存养分和活化养分的功能。質體外途徑（apoplast pathway）是相對於共質體途徑的另一種無機鹽運輸方式，和共質
@@ -11741,6 +12356,36 @@
 - [长棘溞科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36b42788c7.html) — 长棘溞科（学名：Cercopagidae）为鳃足纲的一个科。此科的模式属为长棘溞属(Cercopagis)。
 - [戈爾尚魚屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-44ce008614.html) — 戈爾尚魚屬（屬名：Golshanichthys）是發現於伊朗克曼的鄧氏魚科單型屬。
 
+### 心血管生理学（28 条）
+- [心室](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15bda1c71e.html) — 心室（英語：ventricle）是心脏底部两个主要的腔室，负责从心房收集血液并将其泵送至体循环与肺循环。在人的心脏中有四个腔室，其中左心室和右心室构成了循环系统的核心：右心室将血液泵入肺动脉至肺部进行气体交换；左心室则将富氧血通过主动脉输送
+- [血管舒張](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ffdf87c953.html) — 血管舒張是指在血管壁的平滑肌鬆弛下，令體內血管擴闊的情況。由於空間增大讓血液流過，這會降低了血壓。它的相反過程稱為血管收縮。
+- [心指数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-982a7bce99.html) — 心指数（英語：cardiac index，简称CI）是血流动力学中涉及参数的以体表面积（BSA）所计算的每分钟左心室心输出量（CO），从而比较不同个体之间的心泵功能。测量单位是升每平方米每分钟(L/min/m2)。
+- [心血管生理学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee2c772ca9.html) — 心血管生理学（英語：Cardiovascular physiology）是指研究心血管系统的生理学，其中"cardio"指心脏，"vascular"指血管，
+- [王建安 (心血管病学家)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a030cf5c3.html) — 王建安(1961年11月-)，浙江杭州人，中国临床医学家，主攻心血管病学，浙江大学医学院附属第二医院院长（2009年起）、心脏中心主任，美国心脏学院院士、中华医学会心血管病学分会副主任委员，浙江大学教授和博士生导师。曾获白求恩奖章、国家科技
+- [血液動力學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1df9f97dbc.html) — 血液動力學（hemodynamics）又稱血流动力学，是应用流体力学的理论研究血液在心血管系统中流动的力学参数，如血流量、血流阻力、血压及其相互关系的学科，属于流體動力學的一個分支。
+- [中心静脉压](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62cae722d7.html) — 中心静脉压（central venous pressure，CVP）定义为上、下腔静脉进入右心房处的压强与大气压之差。由于数值差异不大，也相当于右心房和胸腔内大靜脈的血压。
+- [脉搏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41f674c2e5.html) — 脉搏（英語：pulse）或脉跳，即动脉搏动，其成因是每次心室收缩向主动脉搏送血液的同时，伴随的外周动脉有节奏地跳动。以触诊的方法可感知浅在动脉的搏动。
+- [血管收縮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ee4ab9b1b.html) — 血管收縮（vasoconstriction），亦即血管收窄，是指體內血管管腔收窄，這會造成血壓的上升。它的相反過程稱為血管舒張。
+- [肾素-血管紧张素系统](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3a4863e6f.html) — 肾素-血管張力素系统（英語：renin-angiotensin system，简称为RAS）或肾素-血管張力素-醛固酮系统（renin-angiotensin-aldosterone system, RAAS）是一个激素系統。當大量失血或血
+- [韦德克瑟尔效应](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ace629f96a.html) — 韦德克瑟尔效应在医学中特指由心脏输出血液和动脉血管间相互作用而导致的动脉血压波形分布。
+- [踝肱指数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45179f5841.html) — 踝肱（gōng）指数，又称为踝肱血压指数（Ankle Brachial Pressure Index，ABPI或ABI），是小腿相对于上臂的血压比值。如果小腿血压比上臂低，提示可能有动脉阻塞（周围血管疾病）。ABI是由用脚踝动脉的收缩压除以
+- [法兰克-史达林机制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d596f0396.html) — 法兰克-史达林机制（英語：Frank–Starling mechanisms），是心脏的一种代偿机制。指的是心脏的每搏输出量在所有其他因素保持不变的情况下，会随着心脏前负荷（心肌在收缩前所承受的负荷）的增加而增加。在一定的限度内，增加心脏的
+- [心房反射](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8870737ce3.html) — 心房反射（Atrial reflex），又稱本布里奇反射（Bainbridge reflex），是人體藉由感測中心靜脈壓的增加而提升心率的反射。血壓是藉由兩側心房與靜脈交界的感壓受體偵測。
+- [每搏输出量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f7d249793.html) — 每搏输出量（stroke volume，SV）又称心動搏出量，简称每搏量、心搏量、搏出量，是指一次心搏中由一侧心室射出的血量，也是心室舒张末期容积与收缩末期容积之差。
+- [感壓反射](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8544b78810.html) — 压力感受器反射（英語：baroreceptor reflex）又称感壓反射（英語：baroreflex）是體內一種生命徵象恆定機制，藉由神經傳遞物質調控自主神經而改變血管平滑肌的收縮與放鬆和心臟功能，以確保體內的血壓長時間維持在穩定的區間，
+- [射血分数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-44e6ef8586.html) — 射血分数（英語：ejection fraction，缩写EF）是一个心脏生理学术语，指每博输出量占心室舒張末期容積的百分比，可分为左心室射血分数（left ventricular ejection fraction，LVEF）和右心室射血分
+- [等容舒张时间](https://feng20100326.github.io/obscure-knowledge/entries/wiki-013663c851.html) — 等容舒张时间（英語：Isovolumic relaxation time，缩写IVRT）是心动周期中的一个时间间隔，此时主动脉瓣和二尖瓣处于关闭状态，心室舒张，心室内压力不断下降，相当于第二心音（S2）的发生时间。
+- [等容收缩时间](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac9406989e.html) — 等容收缩时间（英語：Isovolumic contraction time，缩写IVCT）是心动周期中的一个时间间隔，发生在心室收缩的早期，此时房室瓣和主动脉瓣处于关闭状态，心室收缩，心室内压力不断上升，相当于第一心音（S1）的发生时间。
+- [心动周期](https://feng20100326.github.io/obscure-knowledge/entries/wiki-438b327f82.html) — 心动周期（英語：cardiac cycle，也翻译为心搏周期）是一个心脏生理学术语，指从一次心跳的起始到下一次心跳的起始，心血管系统所经历的过程。它包括两个阶段：舒张期和收缩期。在这个过程中，心脏的两个心房和两个心室，配合房室瓣与半月瓣，以
+- [心室流出道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-00abd5ef74.html) — 心室流出道（ventricular outflow tract），分为左室流出道（left ventricular outflow tract，LVOT）和右室流出道（right ventricular outflow tract，RVOT
+- [渗出物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef10cc350f.html) — 渗出物（exudate）或渗出液，是指生物体通过毛孔或伤口排出的液体；排出液體的过程，称为渗出（exudation，exuding）。
+- [容量过载](https://feng20100326.github.io/obscure-knowledge/entries/wiki-409fe0c3f3.html) — 容量过载是指心脏腔室中存在的血液量过多而使心脏输出无法有效发挥的生理状态。心室中的血液过多会给心室带来过大的前负荷，导致心输出量反而减少。体液过载是心力衰竭的一个诱因之一。
+- [右心房压](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d48c30371c.html) — 右心房压是心脏右心房的血压。 右心房压的高低能直观反映返回心脏的血液量的大小以及心脏将血液泵入动脉系统的能力的高低。
+- [缺血再灌注損傷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2944982cb.html) — 缺血再灌注損傷（ischemia-reperfusion injury，IRI）又稱缺血再灌流傷害、缺氧复氧损伤（hypoxia-reoxygenation injury，HRI），是组织或器官由于各种原因，经过一段没有或缺少有效血液循环（
+- [壓力體積圖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-701b15893e.html) — 壓力體積圖（pressure–volume diagram）也稱為壓力-容積循環（pressure–volume loop）或PV圖，是用來敘述系統內體積和压强變化的圖。常見於热力学、心血管生理学和呼吸生理學。
+- [潛水反射](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eab73b2621.html) — 潜水反射（英語：diving reflex），又被称為潜水反应（英語：diving response）或哺乳动物潜水反射（英語：mammalian diving reflex，簡稱MDR），是脊椎動物一系列对浸入水中產生的生理反应，此反射機
+- [靜脈回流](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2b9884744.html) — 靜脈回流（英語：venous return，缩写：VR）為血液回流心臟的速率。
+
 ### 癌症（27 条）
 - [癌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a53019649.html) — 上皮癌（carcinoma）常简称“癌”，属于癌症的一种，是发生在上皮组织的任何恶性肿瘤。上皮癌发生于身体内或外表面的上皮细胞，其主要源自外胚层和内胚层，但少数上皮癌亦来自中胚层（如：肾细胞癌、肾上腺皮质癌等）；与其他癌症相同，其具有向周围
 - [乳癌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7f5001c42.html) — 乳腺癌（breast cancer）又称乳癌，是由乳房外分泌腺体組織發展成的癌症。乳癌的徵象包括乳房腫塊、乳房形狀改變、皮膚凹陷、乳頭分泌物或是皮膚出現紅色鱗屑狀斑塊。而出現遠端轉移的病患，可能會有骨痛、淋巴結腫大、呼吸困難或黃疸的情形。
@@ -12196,6 +12841,34 @@
 - [基因组编辑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c58c360b37.html) — 基因组编辑（英語：genome editing）又称基因组工程、基因编辑，是基因工程的一种，指在活体基因组中进行DNA插入、删除、修改或替换的一项技术。基因组编辑与早期的基因工程技术不同处是在：后者在宿主的基因组中进行随机插入基因物质，而前
 - [Cre-Lox重组](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f431494410.html) — Cre-Lox重组是一种用于在细胞DNA的特定位点上进行删除、插入、转座和倒位操作的位点特异性重组酶技术，其特点在于可以让DNA修改对指定的特定细胞群进行，或是使修改过程由特定的外部刺激所触发。此技术对真核和原核细胞都适用。特别地，对研究由
 
+### 意识（26 条）
+- [自生系统论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-618cf7f35e.html) — 自生系统论 这个概念表达了结构与功能的互补性。自创生（希臘語：Αυτοποίηση，來自希臘語 αὐτo- (auto)，意即：“自身”,和 ποίησις (创制)，意即：“创造、生产”），是当前几种生命理论之一，指的是一种能够通过制造自
+- [意识](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9800c87ab6.html) — 意識（consciousness）的最基本理解或阐释，是个体對其內部和外部存在的感知或认识。进一步的解释，意识是机体对周围环境及自身的认知能力和觉察能力，也是大脑高级神经中枢功能活动的综合表现或状况，具有“感觉体验”（视、听、体感觉等）和“
+- [客體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cacb056195.html) — 客體（英語：Object；德語：Objekt，源自拉丁語 obiectum），或譯对象，是一個哲學術語，通常與術語主體形成對比。主體是觀察者，客體是被觀察的事物。對於像笛卡爾這樣的現代哲學家來說，意識是一種認知狀態，它包括主體—它永遠不會被
+- [現象學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfa4ac0978.html) — 现象学（英語：phenomenology，德语：Phänomenologie，源自希腊语phainómenon，意为“显现的东西”；以及lógos，意为“研究”）是20世纪最重要的哲学流派之一，由德国哲学家胡塞尔正式创立。胡塞尔深受弗朗兹·
+- [經驗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12fe10b30b.html) — 經驗（英語：Experience）一般是指有意識的事件，更具體地說是指知覺，或由這些有意識的過程產生的實踐知識和熟悉程度。在最廣泛的意義上被理解為有意識的事件，經驗涉及主題，各種項目都被呈現在該些主題上。從這個意義上說，在樹枝上看到一隻黃色
+- [意志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27564a129e.html) — 意志（英語：will，又譯：志願）作为一个复杂的哲学概念，它经常被定义成不同的形式。
+- [认识](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dad2ab0807.html) — 认识（英語：awareness）或自觉、知晓，是指“意识到”事物的一种状态。具体地说，它是指一种直接感知到或感覺到事件，或者意识到（be cognizant of）事物的能力。其它定义指出，处于该种状态下的主体“意识到”（be aware 
+- [吠檀多](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7c8e033b9.html) — 吠檀多 (/veɪˈdɑːntə/; 梵語：वेदान्त, IAST：Vedānta [ʋeːdɑ́ːntɐ])，又稱後彌曼差派（Uttara Mīmāṃsā），是印度教哲學與文本詮釋學中的印度教正統派（āstika）思想之一。"Veda
+- [镜子测试](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d0447593e.html) — 镜子测试（英語：Mirror test），又稱鏡中測試，是一个自我认知能力的测试，它基于动物是否有能力辨别自己在镜子中的影像而完成。
+- [内省](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab44807f87.html) — 內省（Introspection）是对自己有意识的思想和感觉的检查。 在心理学上，内省的过程依赖于对一个人心理状态的观察，而在灵性环境中，它可能是指对一个人的灵魂的检查。 内省与人类的自我反省和自我发现密切相关，并与外部观察形成对比。
+- [自我意识过剩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2a8f96a11.html) — 自我意识过剩是自我意识的极端情况，表现为对自我的过分关注。当人们觉得自己正在被某人（或者某些人）盯着看的时候，就会产生一种不自然的自我存在感，这种感觉就是自我意识过剩。
+- [变化盲视](https://feng20100326.github.io/obscure-knowledge/entries/wiki-175c6f9e26.html) — 变化盲视（英文：Change blindness）是指视觉场景中的某些变化并無被观察者注意到的心理现象。例如，观察者常常无法注意到图像忽然闪灭并忽然恢复时引入的主要差异。产生这种现象的原因包括场景中的障碍物，眼球运动、地点的变化，或者是缺乏
+- [量子心灵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b315c3b985.html) — 量子心灵（Quantum mind）或量子意识（Quantum consciousness），是一個科學猜想，认为经典物理不能解释意识的产生，而量子力学现象，如量子纠缠和量子叠加，会在大脑的运行中起到关键作用，可能是理解意识的基础。这不是一
+- [知觉难题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7fb1e52c01.html) — 困难问题（英語：Hard problem of consciousness，直译：「知覺難題」）是指感官有感质或关于现象的经验，这是怎么产生的？为什么会这样？——举例来说，我们为什么会有热感、痛感，而不像体温计、面包机一样？这一命题由大卫·
+- [心灵实体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-651c724c02.html) — 心灵实体（Mental substance，也称心灵物）这個概念来自二元论及理型论，心物二元論认为心灵是由非物理性的实体构成的。心灵实体通常也指產生意识的事物或自我。
+- [意识的高阶理论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d72044d84.html) — 意識的高階理論假設意識存在於對一階心理狀態（英語：first-order mental states）的感知或想法中。 現象意識被認為是感知或準感知內容的高階表徵，如視覺圖像。
+- [主体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bfb4ec55f8.html) — 在哲學中，主體（英語：subject）是指具有獨特意識和/或獨特個人經歷的存在，或與存在於个体之外的另一個實體（稱為“對象”）有關係的實體。
+- [雙重意識](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f775331057.html) — 雙重意識(英文：Double consciousness)是神經科學中的一個理論概念。有人提出，在進行胼胝體切開術後，一個人可能在一個大腦內形成兩個獨立的意識實體。在一些裂腦患者表現出異手症之後，這個想法首先在神經科學界傳播開來，這使一些科
+- [自我認知](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9291965734.html) — 自我認知（英語：Self-consciousness）或自我凝視、自我窺探、自我覺察，指的是一種自己對自己的高度认识。这个概念很容易和感質概念下的认知（consciousness，或意识）相混淆，但是感質面對的對象不僅是自己而是更多人，也更
+- [自我意識](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c72887ab5.html) — 自我意识（self-awareness），指的是一種對自己本我直觀感受，也可以解釋為一個人是如何理解自己的性格、感受、動機和慾望，並做出相應行為的過程。
+- [自我反思](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7829601ee3.html) — 自我反思（英语：Self-reflection）是一种观察和评估自我感知、情绪和行为的过程。在心理学中，归功于威廉·詹姆士的工作，有一些特定的术语被用于指代这一过程，例如“反思意识（reflective awareness）”和“反思认知（
+- [延展心靈論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ebbfbcf5a1.html) — 在心灵哲学的范畴，延展心灵论假设心灵并不仅存在于大脑或身体中，而是延伸到物质世界中。根据延展心灵论，外部环境的某些物体可以构成认知过程的一部分，并以这种方式充当心灵本身的延伸。此类物体的例子包括日记或PC等涉及存储信息的对象。延展心灵论认为
+- [适应性无意识](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb0b21a487.html) — 适应性无意识最初由社会心理学家丹尼尔·韦格纳 ( Daniel Wegner)在 2002 年提出 ，这种心理过程能够影响判断和决策，但超出意识思维范围。它具有适应性，因为有助于保持机体活跃。 从结构上讲，适应性无意识遥不可及，因为它深藏于
+- [用户错觉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5da7c8cea.html) — 在心灵哲学中，用户错觉是对意识的拟议描述的隐喻，认为意识体验并不直接反应客观现实，而是提供简化现实，允许人类在其环境中做出决策和行动，类似于电脑桌面。我们并不是立即体验世界，因为所有感觉都需要时间处理。由此可见，意识体验并不是对正在发生的事
+- [集體意識](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c99157c72.html) — 集體意識（英語：Collective consciousness；法語：Conscience collective）是指一個團體或一群人擁有的共同價值觀、信念、道德觀、態度, 並具有內部的團結力量。 一般來說，它不是指特定的道德觀或良知，而
+- [闭黑关修行](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9198a49228.html) — 闭黑关修行是在完全没有光线的空间中进行的精神静修，是藏传佛教和苯教的一种修行方法。 暗闭的持续时间从几个小时到几十年不等。暗闭也是一种有條件的修行，只有有經驗的修行者在适当的指导下才能进行。
+
 ### 植物小作品（25 条）
 - [化感作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c1e99d66c.html) — 化感作用（英語：allelopathy）又称他感作用、异种化感、异种克生、相剋作用、毒他作用，是指一种生物产生一种或多种生物化学成分向环境释出，以影响其他相邻生物生长、生存与繁殖的生物学现象。
 - [前裸子植物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d346e54cbb.html) — 前裸子植物（英文：progymnosperm，舊譯原裸子植物）是一類以孢子繁殖的史前木本植物，也是裸子植物的祖先類群，化石見於泥盆纪中期到二叠纪末期的地層。它们可能由三列蕨纲演化而來，是蕨類向裸子植物演化期間的過渡類型，在分類學上被確立為門
@@ -12276,33 +12949,6 @@
 - [泥质结构](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d501252cfb.html) — 泥质结构（pelitic texture）又称粘土结构（clay texture），是粘土岩的特有结构。其特点是岩石中粘土物质占50%以上，由于混有不同含量的砂及粉砂，故存在一系列过渡型结构。
 - [榴輝岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41b461016c.html) — 榴辉岩是一种变质岩。为块状、具有粒性变晶结构；主要由绿色的辉石和浅红色的石榴石组成，有时也含有蓝晶石、金红石和角闪石等。比重大（3.6-3.9），是变质岩中密度最大的岩石，是岩浆岩在极大的压力下变质产生的，温度不限，在低温或高温下都可以相成
 - [羅丁石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe0db4436f.html) — 羅丁岩（英語：Rodingite）是由鈣鐵榴石、鈣輝石(calcic pyroxene)、符蘇岩(vesuvianite)、綠簾石和方柱石(scapolite)組成的交代變質岩 。 主要產於鎂鐵質岩石靠近蛇紋石化的超鎂鐵質岩石的地方。 當超
-
-### 解剖学（25 条）
-- [喙突](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0074abc3a6.html) — 喙突（coracoid process）或肩胛骨喙突（coracoid process of scapula），属肩胛骨的一部分，是从肩胛骨关节盂上侧向上向前外侧突出的钩状骨结构，不仅是人体重要的解剖学标志，也是胸部及上肢重要肌肉肌腱、韧带
-- [牙齒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7849651276.html) — 牙齒存在於很多脊椎動物(鳥類，龟鳖类除外)的頭部（或口部）內、功能用於咀嚼食物的鈣化組織。肉食性動物尤其倚賴牙齒進行獵食或搏鬥、禦敵。牙齒的構成成份不是骨骼，而是由動物體內不同密度與硬度的複雜組織組成，它的根部則由牙齦包覆、固定。来自贵州石
-- [肺泡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7005043b2e.html) — 肺泡（英語：Pulmonary alveolus）是肺部的实质组织最末一级（24级）分支，外呼吸中进行气体交换的场所。成人肺中肺泡数目约为3亿。其直径约为0.2 mm。许多肺泡共同开口于肺泡囊。
-- [皮质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66a193f93a.html) — 皮质（英語：cortex）又称皮層、皮質層，指的是一个动物或植物器官表面或近表面的结构层。例如：
-- [结肠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b86d7a19d2.html) — 結腸，中國古稱回腸，是大多數脊椎動物消化系統的最後一部分，在將固體廢物排出體外前吸收水和鹽。結腸中未吸收的廢物也在微生物（主要是細菌）的幫助下發酵。在食品和營養物質的吸收方面，結腸不像小腸，較不重要，然而，結腸吸收水分，鉀和一些脂溶性維生素
-- [声带](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e13a68794.html) — 聲帶（vocal folds）或稱聲腔、嗓子，是位于喉部的两瓣左右对称的膜状解剖結構，主要功能是振動以發聲。聲帶肌肉受迷走神经的控制，可以調整聲帶的張力，以改變振動頻率。在呼吸时，聲帶張開，允许肺部与外界的空气交换；在憋氣時，聲帶關閉。在说
-- [前庭神经节](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6878d66131.html) — 前庭神经节（英文：Vestibular ganglion），是前庭神经的神经节，位于内耳道中。前庭神经节又被称为“斯卡帕神经节（Scarpa's ganglion）”，以纪念意大利解剖学家安东尼奥·斯卡帕。
-- [冠狀動脈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5a55c2900.html) — 冠状动脉（coronary artery）简称冠脉，是向心脏供血的动脉，有左、右冠状动脉，均自主动脉根部的主动脉窦发出。左、右冠状动脉及其分支供应的血管垂直于心脏表面，从心外膜贯穿心肌，向下达心内膜。
-- [性交後出血](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea7f8a9b08.html) — 性交後出血（Postcoital bleeding，PCB）是指性交后出现的与月經无关的阴道出血。虽然通常无痛，但约有 15% 的患者会痛。患者通常合併出现異常子宫出血，包括經間期出血。
-- [生殖器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e45e16770a.html) — 生殖器（reproductive organ，genitalia）又称性器官（sex organ），是指在复杂生物体上任何与有性繁殖及组成生殖系统有关的组织（严格意义上，不一定都属于器官）。生殖腺又称性腺，是產生配子的器官，在人類身上是指睾
-- [巩膜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3845e48368.html) — 巩膜（英語：sclera），在人眼俗称眼白，是眼球内一层乳白色不透明的纤维膜，属于眼球纤维膜。它主要由膠原蛋白和一些弹性纤维组成。巩膜外表被特农囊（眼球筋膜鞘）包裹，前段又被球结膜覆盖，后极被覆视盘处有巩膜筛板，视神经纤维束由此穿出眼球。巩
-- [發翔羽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d77fc50062.html) — 發翔羽（英語：Flight feather），亦作風切羽、飛行羽，是鳥類翅膀或尾部後緣所著生的大又堅韌的羽毛，它們在鳥類的飛行中扮演了相當重要的角色。翅膀上的發翔羽稱為飛羽，而位於尾部的稱為尾羽。飛羽主要可分為兩種：著生於掌骨及指骨上的初級
-- [同源](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8f96a1252.html) — 在生物学种系发生理论中，若两个或多个结构具有相同的祖先，则称它们同源（Homology）。这里相同的祖先既可以指演化意义上的祖先，即两个结构由一个共同的祖先演化而来（在这个意义上，蝙蝠的翅膀与人类的手臂是同源的），也可以指发育意义上的祖先，
-- [比較解剖學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a39dfbbf3.html) — 比較解剖學是在解剖學角度中比較生物的相似與差異處的一門研究，其通过比较的方法对比不同机体的结构特征，并观察分析其相互间的异同，从而了解生物进化的发展规律。它與演化生物學及種系發生學（種族的演化）有緊密的關係。
-- [牙槽嵴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9dd071950.html) — 牙槽突（英語：alveolar process）或牙槽骨（alveolar bone）是颌骨（在人类是上颌骨和下颌骨）上包含牙槽窝的增厚骨嵴。牙槽突被牙龈覆盖且属口腔的一部分，是上颌或下颌承载牙齿的解剖学结构。
-- [口腔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9725cdaad.html) — 口，又稱嘴巴、嘴、喙、吻，是动物消化道在头部的开孔，是进食的入口。口腔是口后方的体腔，用于在吞咽前容纳刚摄入的食物并进行一些初级消化（咀嚼、混合富有消化酶的唾液），在脊椎动物中指唇、腭、面颊和口腔底之间的空间，向上与鼻相通，向后与两个颌弓后
-- [恆齒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19946850ef.html) — 恒齿亦称恒牙，是指人類和多数哺乳动物幼年时期乳牙脱落后，再生的第二套和最终一套牙齒。
-- [耳蜗神经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06aaaf3253.html) — 耳蜗神经（英文：Cochlear nerve），又称听神经（auditory/acoustic nerve)，属于感觉神经，是前庭耳蜗神经的一个分支（另一个为前庭神经）。耳蜗神经连接内耳的耳蜗，将听觉信号传递至脑部；前庭神经则连接前庭系统，
-- [回肠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-522fe6285b.html) — 在人体解剖学中，回肠是人的消化器官之一。回肠（Ileum）是小肠的最后一段，在十二指肠和空肠的下面。人的回肠约占小肠全长的五分之三，约有2－4米长。回肠内的pH值通常在7至8之間（中性或略偏碱性）
-- [育幼袋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-48386e8173.html) — 育幼袋（英語：pouch，又譯育兒囊）是有袋類雌性個體身上的一個特殊構造。「有袋類」一辭源自拉丁文中的marsupium，意思就是「囊袋」。與其他哺乳類相比之下，有袋類的幼仔在發育相當早期就從母體內生產出來，這些幼仔稱為幼獸或小袋鼠（英語：
-- [胎儿姿势](https://feng20100326.github.io/obscure-knowledge/entries/wiki-813b675404.html) — 胎儿姿势（Fetal position）是胎兒在孕婦子宮中成長時的姿勢。這個姿勢的特點是背部彎曲、頭部弓起、四肢往軀幹彎曲。此姿勢是胎兒的典型特徵，許多哺乳動物（特別是啮齿目）出生時也是這個姿勢。
-- [前庭神经](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69bd16a0fa.html) — 前庭神经（英文：Vestibular nerve），是前庭耳蜗神经的一个分支（另一个为耳蜗神经），属于感觉神经，负责传递有关平衡觉的信息。人的前庭神经可传递耳石中的前庭毛细胞以及半规管所产生的神经信号。其中，耳石中的信息反映头部的重力以及直
-- [潛在空間](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f06a41058.html) — 在解剖學中，潛在空間（potential space）是指在兩個相鄰、互相觸碰的組織之間的空間。這些空間是「潛在的」，意思是這些空間只有在某些生理或病理變化後才會實在地佔用體積。我們可以將潛在空間比喻為還沒有被開啓的空膠袋，或者沒有被充氣的
-- [调音部位](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4811358120.html) — 調音部位（英語：Place of articulation，簡稱POA），也称调音位置、發音部位、发音位置，在语音学上指的是辅音发音时，口腔或者咽腔中受到阻碍的位置。
-- [声门](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bed623841d.html) — 声门（glottis）是两瓣声带之间的开口。
 
 ### 同余（25 条）
 - [欧拉准则](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f29b0a545.html) — 在数论中，二次剩余的歐拉判別法（又稱歐拉準則）是用来判定给定的整数是否是一个质数的二次剩余。
@@ -14826,6 +15472,25 @@
 - [斯温森-王算法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c0e0c45f1.html) — 斯温森－王算法（英語：Swendsen–Wang algorithm）由物理学家罗伯特·斯温森与王建生于1987年提出，是首个非局域的蒙特卡洛算法，用以解决临界点附近效率变低的临界慢化问题。
 - [蒙地卡羅積分](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee00a75fbb.html) — 在数学中，蒙特卡罗积分（Monte Carlo integration）是一种使用随机数进行数值积分的技术。它是一种特殊的蒙特卡罗方法，可对定积分进行数值计算。其他算法通常在规则网格上评估被积函数，而蒙特卡洛随机选择被积函数评估的点。 该方
 
+### 帕竹王朝（17 条）
+- [絳曲堅贊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76371eeea4.html) — 大司徒絳曲堅贊（藏語：ཏའི་སི་ཏུ་བྱང་ཆུབ་རྒྱལ་མཚན，威利转写：ta'i si tu byang chub rgyal mtshan，1302年—1364年），又譯為降曲堅贊、松秋堅贊、绛求坚参，西藏帕竹王朝建立者，是
+- [帕木竹巴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9b915ad34b.html) — 帕木竹巴（藏語：ཕག་མོ་གྲུ་པ་བཀའ་བརྒྱུད，威利转写：Phag-mo gru-pa bKa'-brgyud，藏语拼音：Pagmo Chuba Ga’gyü），簡稱帕竹，是14—16世紀統治今西藏中南部地區的政权，所属藏传佛
+- [仁蚌巴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b80071509.html) — 仁蚌巴（藏語：རིན་སྤུངས་པ，威利转写：rin spungs pa，藏语拼音：Rin pung pa）是15世紀至16世紀存在於衛藏（今中國西藏自治區）中部一帶的政權。仁蚌巴家族原為帕木竹巴（帕竹政權，明封闡化王）的臣屬，在帕竹家族
+- [扎巴坚赞 (帕竹)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3dcb1a5e15.html) — 札巴坚赞（藏語：གོང་མ་གྲགས་པ་རྒྱལ་མཚན，威利转写：gong ma grags pa rgyal mtshan；1374年—1432年），《明史》上作吉剌思巴堅藏巴藏卜，又称札巴坚赞贝桑波，西藏歷史上帕木竹巴的第五代第悉，
+- [札释藏卜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-914d736921.html) — 朗巴嘉哇（藏語：རྣམ་པར་རྒྱལ་བ་，威利转写：rnam par rgyal ba，?—?），《明史》上作札释藏卜，16世纪晚期西藏帕木竹巴政权（1354年到17世纪早期）第司（阐化王），他是倒数第二代第司。
+- [卓尾貢波](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e2d06dccc.html) — 卓尾貢波（藏語：གྲོ་བའི་མགོན་པོ，威利转写：gro ba'i mgon po，1508年—1548年）是帕木竹巴王朝的首领，1524年到1548年作为父亲阿旺札西札巴的副王。
+- [昂旺扎巴坚赞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-411175a296.html) — 昂旺札巴坚赞（藏語：ངག་དབང་གྲགས་པ་རྒྱལ་མཚན，威利转写：ngag dbang grags pa rgyal mtshan，?—1579年?），可能在1564年到1579年统治帕木竹巴王朝。由于内部家庭纷争，帕木竹巴大部分
+- [扎巴絳曲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85bff5d0a7.html) — 札巴絳曲（藏語：གྲགས་པ་བྱང་ཆུབ，威利转写：grags pa byang chub；1356年—1386年），《明史》上作吉剌思巴賞竺堅藏巴藏卜，西藏歷史上帕木竹巴的第三代第悉，明代藏传佛教帕竹噶举派僧人，藏族。
+- [索南札巴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b5d9ca541.html) — 索南札巴（藏語：བསོད་ནམས་གྲགས་པ，威利转写：bsod nams grags pa；1359年—1408年），《明史》上作锁南札思巴噫监藏，西藏歷史上帕木竹巴的第四代第悉，明代藏传佛教帕竹噶举派僧人，藏族。
+- [札巴迥乃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1555fcd6a.html) — 札巴迥乃（藏語：གྲགས་པ་འབྱུང་གནས，威利转写：grags pa 'byung gnas；1414年—1445年），《明史》上作吉剌思巴永耐坚藏巴藏卜，西藏歷史上帕木竹巴的第六代第悉，明代藏传佛教帕竹噶举派人物，藏族。
+- [南喀堅贊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9617bcbe4a.html) — 南喀堅贊（?—?），15世纪西藏歷史上仁蚌巴的领袖，明代帕竹政权官员，藏族，属于格尔氏族。
+- [顿月多吉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7193a56677.html) — 顿月多吉（藏語：དོན་ཡོད་རྡོ་རྗེ，威利转写：don yod rdo rje；1463年—1512年3月23日），西藏歷史上仁蚌巴的领袖，明代帕竹政权官员，藏族，属于格氏族。
+- [阿旺吉扎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b19cc7dbde.html) — 阿旺吉扎（藏語：ངག་དབང་འཇིགས་མེད་གྲགས་པ，威利转写：ngag dbang 'jigs med grags pa；？—1597年），又作阿旺吉甸旺秋查巴、仁蚌阿旺吉查，西藏歷史上仁蚌巴的领袖，明代帕竹政权官员，藏族，属于
+- [释迦仁钦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-786ecde3eb.html) — 释迦仁钦（藏語：ཤ་ཀྱ་རིན་ཆེན，威利转写：sha kya rin chen；1354年—1435年），西藏歷史上帕木竹巴首领，明代藏传佛教帕竹噶举派人物，藏族。
+- [桑結堅贊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f79ed33c43.html) — 桑結堅贊（藏語：སངས་རྒྱས་རྒྱལ་མཚན，威利转写：sangs rgyas rgyal mtshan；？—1457年），西藏歷史上帕木竹巴首领，明代藏传佛教帕竹噶举派人物，藏族。
+- [貢噶勒巴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bfb16a6c9.html) — 貢噶勒巴（藏語：ཀུན་དགའ་ལེགས་པ，威利转写：kun dga' legs pa；1433年—1483年），《明史》上作公噶列思巴中奈领占坚参巴儿藏卜，西藏歷史上帕木竹巴的第七代第悉，明代藏传佛教帕竹噶举派人物，藏族。
+- [阿格旺布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b119f736eb.html) — 阿格旺布（藏語：ངག་གི་དབང་པོ，威利转写：ngag gi dbang po；1439年—1491年），《明史》上作阿吉汪束札巴，西藏歷史上帕木竹巴的第八代第悉，明代藏传佛教帕竹噶举派人物，藏族。
+
 ### 唐朝（16 条）
 - [景教](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d37f5ece86.html) — 景教，又称虔贞教，即唐代正式传入中国的基督教聶斯脫里派，亦即現今的東方亞述教會。景教起源於今日敘利亞，由出生於安條克的敘利亞教士君士坦丁堡牧首聶斯脫里於公元428年至431年之間創立，在波斯建立教會。景教被視為最早進入中國的基督教派，成為漢
 - [大唐新语](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a057c187db.html) — 《大唐新语》，又名《大唐世说新语》，笔记小说，唐代劉肅编撰，共13卷。
@@ -15714,6 +16379,22 @@
 - [酒米](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e6eddba05.html) — 酒米（さかまい）是釀造日本清酒及其麴米的原料。特別適合釀酒的品種，稱為「酒造好適米」，具有獨特的品質要求，通常和食用米有所區別。目前有三十多個品種被日本各級地方政府指定出特別產區。
 - [醉蝦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2720286a3.html) — 醉蝦，是一種用蝦製作的中國菜餚。
 
+### 機率論定理（14 条）
+- [中心极限定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83d4d9f371.html) — 中心极限定理（英语：central limit theorem，簡作 CLT）是概率论中的一组定理。在概率论中，中心极限定理 (CLT) 確定的为，在许多情况下，对于独立并同样分布的随机变量，即使原始变量本身不是正态分布，标准化样本均值的抽
+- [大數法則](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69b8351f5c.html) — 在數學與統計學中，大数定律（英語：Law of large numbers）又称大数法则、大数律，是描述相当多次数重复实验的结果的定律。根据这个定律知道，樣本數量越多，則其算术平均值就有越高的機率接近期望值。
+- [零一律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7fe022d01.html) — 零一律是概率论中的一條定理。它是安德雷·柯尔莫哥洛夫发现的，因此有时也叫柯尔莫哥洛夫零一律。其内容是：尾事件发生的概率只能是一（几乎肯定发生）或零（几乎肯定不发生）。
+- [全機率定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a6ce18595.html) — 全機率定理(Law of total probability)，假設{ Bn : n = 1, 2, 3, ... } 是一個概率空間的有限或者可數無限的分割（既 Bn为一完备事件组），且每个集合Bn是一个可测集合，则对任意事件A有全概率公
+- [维纳-辛钦定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3fc0d97c95.html) — 在应用数学中，维纳-辛钦定理（英語：Wiener–Khinchin theorem），又称维纳-辛钦-爱因斯坦定理或辛钦-柯尔莫哥洛夫定理。该定理指出：宽平稳随机过程的功率谱密度是其自相关函数的傅里叶变换。
+- [伊藤引理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-861a91cb9e.html) — 在随机分析中，伊藤引理（Ito's lemma）是一条非常重要的性质。發現者為日本數學家伊藤清，他指出了对于一个随机过程的函数作微分的规则。
+- [K-L变换](https://feng20100326.github.io/obscure-knowledge/entries/wiki-963853d3f9.html) — K-L轉換（英語：Karhunen-Loève Transform）是建立在統計特性基礎上的一種轉換，它是均方差（MSE, Mean Square Error）意義下的最佳轉換，因此在資料壓縮技術中佔有重要的地位。
+- [连续映射定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-322d5a116a.html) — 概率论中，连续映射定理（英語：Continuous mapping theorem）指出连续函数保持极限，即使其参数是一列随机变量。
+- [格里森定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adf21a8aa7.html) — 格里森定理(Gleason's Theorem)是与量子物理中概率解释相关的一个数学结果。它建立了希尔伯特空间上的投影算子与相应的概率之间的联系，可以被视作量子测量假设的数学支撑。更进一步说， 是量子逻辑的基石且是证明定域隐变量理论和量子力
+- [孔多塞陪审团定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-405e6cb645.html) — 孔多塞陪审团定理（英語：Condorcet Jury Theorem, CJT）是一个政治科学上有关集体决策正确性概率的定理。此定理由马奎斯·孔多塞在1785年著的《論多數派決策的概率分析的應用》（Essay on the Applicat
+- [史拉斯基定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7e8cf4c5f.html) — 在概率論，史拉斯基定理將實數列極限的若干代數性質推廣到隨機變量序列。
+- [泊松极限定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a2ca3bafe.html) — 在概率论中，泊松极限定理是指，在一定条件下，泊松分布可以用于近似二项分布，可以用来解释为什么泊松分布适合描述单位时间内随机事件发生的次数。这个定理是以法国数学家西梅翁·德尼·泊松的名字命名。该定理的一个推广形式是Le Cam定理。
+- [柯尔莫哥洛夫二级数定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-669128c17a.html) — 在概率论中，柯尔莫哥洛夫二级数定理是关于随机变量序列的无穷求和收敛性的定理。该定理以苏联数学家安德雷·柯尔莫哥洛夫命名，可以用于证明强大数定律。
+- [勒贝格控制收敛定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4df378843.html) — 在数学分析和测度论中，勒貝格控制收斂定理（又称勒貝格受制收斂定理，英語：Lebesgue's dominated convergence theorem），赋予了积分运算和极限运算可以交换顺序的條件。對逐点收敛的函数序列而言，其積分運算和收
+
 ### 清朝小作品（14 条）
 - [五口通商](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c98c87f27f.html) — 五口通商指大清帝國與大不列顛及愛爾蘭聯合王國在公元1842年締結「中英南京條約」以後，將五個長江口以南的沿海城市——廣州、福州、廈門、寧波和上海闢為通商口岸，是該條約除割讓香港島予英國外的另一重大條款。後中英又制定「中英五口通商章程」進一步
 - [庚申之变](https://feng20100326.github.io/obscure-knowledge/entries/wiki-806564482f.html) — 庚申之变是中华民国时期华人对第二次鸦片战争英法联军攻占北京事件之称呼，即指清咸丰十年（1860年）英法联军占领北京，烧毁圆明园，咸丰帝逃往承德避暑山庄，最终被迫签订《北京条约》，对列强作出巨大让步这一重大事变。在近代史研究成形前，时人一般称
@@ -16147,21 +16828,6 @@
 - [明治大学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b4ecf21a8.html) — 明治大学（日語：明治大学／めいじだいがく，羅馬化：Meiji daigaku；英語：Meiji University）是一所日本私立大学，簡稱明治（めいじ）、明大（めいだい），校本部位於东京都千代田區。
 - [治平寺石塔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8464e5d551.html) — 治平寺石塔位于中国河北省石家庄市赞皇县南清河乡嘉应寺村村北，1996年被列为第四批全国重点文物保护单位。
 - [太平兴国寺塔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a8526619d.html) — 太平兴国寺塔，又称安邑塔、南海塔，是一座位于中华人民共和国山西省运城市盐湖区安邑街道的楼阁式砖塔。文献对太平兴国寺塔修建时间的记载并不一致，学者推测其为北宋时太平兴国寺禅师的墓塔。太平兴国寺塔平面为八角形，原有十三层，高86米。历经多次地震
-
-### 機率論定理（13 条）
-- [中心极限定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83d4d9f371.html) — 中心极限定理（英语：central limit theorem，簡作 CLT）是概率论中的一组定理。在概率论中，中心极限定理 (CLT) 確定的为，在许多情况下，对于独立并同样分布的随机变量，即使原始变量本身不是正态分布，标准化样本均值的抽
-- [大數法則](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69b8351f5c.html) — 在數學與統計學中，大数定律（英語：Law of large numbers）又称大数法则、大数律，是描述相当多次数重复实验的结果的定律。根据这个定律知道，樣本數量越多，則其算术平均值就有越高的機率接近期望值。
-- [零一律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7fe022d01.html) — 零一律是概率论中的一條定理。它是安德雷·柯尔莫哥洛夫发现的，因此有时也叫柯尔莫哥洛夫零一律。其内容是：尾事件发生的概率只能是一（几乎肯定发生）或零（几乎肯定不发生）。
-- [全機率定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a6ce18595.html) — 全機率定理(Law of total probability)，假設{ Bn : n = 1, 2, 3, ... } 是一個概率空間的有限或者可數無限的分割（既 Bn为一完备事件组），且每个集合Bn是一个可测集合，则对任意事件A有全概率公
-- [维纳-辛钦定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3fc0d97c95.html) — 在应用数学中，维纳-辛钦定理（英語：Wiener–Khinchin theorem），又称维纳-辛钦-爱因斯坦定理或辛钦-柯尔莫哥洛夫定理。该定理指出：宽平稳随机过程的功率谱密度是其自相关函数的傅里叶变换。
-- [伊藤引理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-861a91cb9e.html) — 在随机分析中，伊藤引理（Ito's lemma）是一条非常重要的性质。發現者為日本數學家伊藤清，他指出了对于一个随机过程的函数作微分的规则。
-- [K-L变换](https://feng20100326.github.io/obscure-knowledge/entries/wiki-963853d3f9.html) — K-L轉換（英語：Karhunen-Loève Transform）是建立在統計特性基礎上的一種轉換，它是均方差（MSE, Mean Square Error）意義下的最佳轉換，因此在資料壓縮技術中佔有重要的地位。
-- [连续映射定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-322d5a116a.html) — 概率论中，连续映射定理（英語：Continuous mapping theorem）指出连续函数保持极限，即使其参数是一列随机变量。
-- [格里森定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adf21a8aa7.html) — 格里森定理(Gleason's Theorem)是与量子物理中概率解释相关的一个数学结果。它建立了希尔伯特空间上的投影算子与相应的概率之间的联系，可以被视作量子测量假设的数学支撑。更进一步说， 是量子逻辑的基石且是证明定域隐变量理论和量子力
-- [孔多塞陪审团定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-405e6cb645.html) — 孔多塞陪审团定理（英語：Condorcet Jury Theorem, CJT）是一个政治科学上有关集体决策正确性概率的定理。此定理由马奎斯·孔多塞在1785年著的《論多數派決策的概率分析的應用》（Essay on the Applicat
-- [史拉斯基定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7e8cf4c5f.html) — 在概率論，史拉斯基定理將實數列極限的若干代數性質推廣到隨機變量序列。
-- [泊松极限定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a2ca3bafe.html) — 在概率论中，泊松极限定理是指，在一定条件下，泊松分布可以用于近似二项分布，可以用来解释为什么泊松分布适合描述单位时间内随机事件发生的次数。这个定理是以法国数学家西梅翁·德尼·泊松的名字命名。该定理的一个推广形式是Le Cam定理。
-- [柯尔莫哥洛夫二级数定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-669128c17a.html) — 在概率论中，柯尔莫哥洛夫二级数定理是关于随机变量序列的无穷求和收敛性的定理。该定理以苏联数学家安德雷·柯尔莫哥洛夫命名，可以用于证明强大数定律。
 
 ### 清朝事件（13 条）
 - [撤驛之變](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01f1afedf9.html) — 撤驛之變，是清朝乾隆二十一年（1756年）发生在喀尔喀蒙古，以撤驿站、弃哨所为形式的反清事件。
@@ -18023,6 +18689,17 @@
 - [铁橄榄石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ea72c3025.html) — 鐵橄欖石（英語：Fayalite）
 - [羟硅锰石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-029ffdb595.html) — 羟硅锰石（英語：Jerrygibbsite）是一種稀有矽酸鹽礦物，化學式為(Mn,Zn)9(SiO4)4(OH)2。 此礦物 最初由 Pete J. Dunn 於 1984 年發現，並以礦物學家 Gerald V. Gibbs（生於 192
 
+### 随机数生成（9 条）
+- [随机数生成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e7a5dbd499.html) — 随机数生成（random number generation）是指产生一系列难以预测的数字或符号序列的过程，用于实现这一过程的数学算法或物理过程通常被称为随机数生成器（random number generator）。
+- [/dev/random](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f19dba0ce.html) — /dev/random在类UNIX系统中是一个特殊的设备文件，可以用作随机数发生器或伪随机数发生器。
+- [硬件随机数生成器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74d60c1556.html) — 硬件随机数生成器（英語：hardware random number generator），或真随机数生成器（true random number generator，縮寫：TRNG）是一种通过物理过程而不是计算机程序来生成随机数的设备。这
+- [百万乱数表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c92acba31.html) — 《百万乱数表》，全稱《一百万随机数与十万标准偏差》（英語：A Million Random Digits with 100,000 Normal Deviates），是一本由美國智庫兰德公司编写，1955年出版的随机数表。
+- [RdRand](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12c590573b.html) — RDRAND（之前被称为Bull Mountain）是一个计算机指令，用于从芯片上的硬件随机数生成器中获取随机数。所用到的随机数生成器由芯片上的熵池初始化。 RDRAND指令在Ivy Bridge架构处理器上可用，该指令也是X86-64和I
+- [Random.org](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09b08ac2db.html) — Random.org （正式的名字为RANDOM.ORG）是一个基于大气噪声生成随机数的网站。除了在指定的范围内生成随机数外，它还提供免费工具来模拟事件，例如扔硬币、洗牌和掷骰子。它也提供付费服务，生成更长的随机数序列，提供第三方抽奖服务和
+- [Lavarand](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4999864c14.html) — Lavarand是由矽谷圖形公司設計的硬體亂數生成器，其工作原理是拍攝熔岩燈中漂浮材料形成的圖案，從圖片中提取隨機數據，並使用結果作為偽隨機數生成器的種子。
+- [Diceware](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61062b4cb7.html) — Diceware是一种使用普通骰子作为硬件随机数生成器创建密码或其他加密变量的方法。密码中的每个单词，需要掷五次六面骰子。掷骰子出现的1到6的数字将组合成一个五位数，例如43146。然后使用这个数字在密码学词表中查找一个单词。在原始的Dic
+- [“我的袖子里没有东西”数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b398c2bfb4.html) — 在密码学中，“我的袖子里没有东西”数（英語：Nothing-up-my-sleeve number）是指那些在构造上没有隐藏属性嫌疑的数字。它们用于创建密码函数，例如密码散列函数和密碼。这些算法通常需要随机常数来进行混合或初始化。密码学家希
+
 ### 南北朝（8 条）
 - [鄧至](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5430ae449.html) — 鄧至，又稱鄧至羌、白水羌，是中國南北朝時期的一個羌族所建立的政權，其地在仇池以西，宕昌以南，相當於今中國四川省北部，都城鄧至城（今中國四川省九寨溝縣西），首領姓「像」，史籍第一位有記載的首領是像舒治。
 - [牛继马后](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84ada994e8.html) — 牛继马后，是三国至南北朝时期的一则谶语。
@@ -18961,6 +19638,24 @@
 - [双光子激发显微镜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85ac89f3d1.html) — 双光子激发显微镜（英語：Two-photon excitation microscopy）是一种荧光成像技术，可以对活体组织进行深度约1毫米的成像。 它不同于传统的荧光显微镜，其中激发波长短于发射波长，因为两个激发光子的波长长于所得发射光的
 - [定量相位成像](https://feng20100326.github.io/obscure-knowledge/entries/wiki-111ba294ea.html) — 定量相位成像（Quantitative Phase Imaging, 簡稱 QPI），是一種無標記（Label-free）的顯微成像技術，能夠量化光波穿透或反射樣品時產生的相位延遲（Phase delay）。由於許多生物細胞或透明材料（如相
 
+### 生物危害（7 条）
+- [瘟疫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf4833b182.html) — 瘟疫（英語：Pandemic），也称大流行，是指某种流行病的大范围爆发，这种疾病往往具有高度的传染性和致命性，可以在短时间内引起大规模的病例和死亡。其规模涉及多个大陆甚至全球（即全球大流行），并有大量人口患病。瘟疫中的流行病多为传染病，而这
+- [生物性危害](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fea5755b3.html) — 生物性危害（英語：Biological hazard，Biohazard），又称生物危害，指的是會對人類及动物有危害的生物或生物性物質。這些物質包括但不限於動物、植物、微生物、病毒及含有病原体的組織切片、体液、固体废弃物和呼出氣等。
+- [生物安全等級](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4429f35850.html) — 生物安全等級（英語：Biosafety level，简称BSL）是指在封閉的實驗室環境中隔離危險的生物制剂所需的一套生物安全防護措施。共分为四级，最低级为一级生物安全等級（BSL-1），最高级为四级生物安全等級（BSL-4）。在美国，疾病控
+- [生物安全櫃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-334b064cb7.html) — 生物安全櫃（英語：biosafety cabinet, biological safety cabinet，一般簡稱BSC），是生物安全實驗室常見的重要設備，異於化學實驗室內的通風櫃（Fume Hood），或者是層流櫃(Laminar fl
+- [指示病例](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07ed762769.html) — 指示病例（英語：index case），又称为原发病例（英語：primary case），俗称零号病人或零號感染源（英語：patient zero），在流行病学调查中是指在一定人群中的最初的病例。指示病例可能表示疾病的来源、可能的传播以及多
+- [生物医疗废物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-724415f6e5.html) — 生物医疗废物是一种易腐烂并潜在传染性的危险垃圾。但也包括某些相关的垃圾，比如外包装、未用的绷带、输液袋之类的。细说来说，废弃的尖锐垃圾，如针头，在未经处理的情况下，无论是否被污染都会被视为医疗废物处理。生物医疗废物是一种生化废料。
+- [蝗群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c72e8fcef.html) — 群居型蝗虫（英語：locust，源自拉丁语 locusta ，意为蚱蜢）是剑角蝗科中具有聚集阶段的各种短角蝗虫。这些昆虫通常本身是散居的，但在某些情况下它们会变得具有群居性并改变它们的行为和习惯，形成蝗群。群居型蝗虫和普通蚱蜢物种之间没有分
+
+### 園藝學小作品（7 条）
+- [理水](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7cef62481.html) — 理水，日本稱為遣水，是東亞園林中的一個主題，有時又稱做水體。水在東亞藝術、文學、風水中代表相當多的涵義，因此如何讓水在園中常保流動，隨四季有不同的景觀，乃至於假山、小瀑的意境和音樂效果，都是理水方式所重視的。
+- [昆山石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91c0ede3dd.html) — 昆山石，又名昆石，是中国著名的观赏奇石之一，只产自江苏省昆山市马鞍山，从土挖出，精心清洗泥土而得，来源稀少。
+- [繁殖體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f674f7c6d1.html) — 繁殖體是指任何可以用於植物繁殖目的的植物材料。在無性生殖中，繁殖體可以是木質、半硬木或軟木的切段、葉片，或任何其他的植物部位。在有性生殖中，繁殖體則是種子。在無性繁殖的微繁殖技術中，任何的植物的部位都可以使用，雖然通常會是可高度分生的部位，
+- [盆中盆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13b5fb2042.html) — 盆中盆是一種使用於苗圃中的系統。植物被種殖在符合其販賣尺寸的盆子裡，再將這些盆子放入稍微大些的盆子中。這些盆子通常在一大片場地中排成長長的縱列。較大的盆子通常和中心灌溉系統相連接，且亦經常經由此系統受精。當植物長至其販賣尺寸時，即會被移出盆
+- [英式庭園](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14eb84150e.html) — 英式庭園起源於十八世紀的英國園藝造景。狹義指相對於平面幾何學式庭園（法式庭園），追求自然的景觀美、由廣大苑池構成的自然風景式庭園。
+- [珊瑚櫻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8b4020825.html) — 珊瑚櫻又稱為玉珊瑚、聖誕果、珊瑚豆、紅珊瑚、野辣茄、耶路撒冷櫻桃，是茄屬下的一種植物，原產地為秘魯和厄瓜多爾。全年開白色花。
+- [花盆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-677a169aeb.html) — 花盆（英語：flower pot），種花用的一种器皿，為開口大底端小的倒圓臺或倒稜臺狀，質地多为泥、陶、瓷、塑膠、玻璃、石及木製品，近年市場上還出现了利用可降解塑料聚乳酸PLA製成的環保花盆。塑膠花盆材質有軟式培養盆與硬式花盆兩種。
+
 ### 中世纪作曲家（6 条）
 - [马兰·马雷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7bd48bfff0.html) — 马兰·马雷（法語：Marin Marais，1656年5月（洗礼：31日）—1728年8月15日）是一位法国作曲家、指挥、维奥尔琴演奏家。
 - [佩罗坦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e576b2dac.html) — 佩罗坦（法語：Pérotin，12世纪晚期至13世纪早期）是一名欧洲作曲家，据称是法国人。他是聖母院樂派複音音乐和古音乐风格的最著名的成员，是在那个年代少數名字傳世且能明確辨別其作品的作曲家。
@@ -19464,6 +20159,22 @@
 - [广南羽人船纹铜鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-60e8d1a824.html) — 广南羽人船纹铜鼓，又称广南鼓，是西汉时期滇国青铜器的代表作，现为云南省博物馆藏。
 - [越王者旨於睗剑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8295fc5cd1.html) — 越王者（zhū）旨（jī）於（yú）睗（shì）剑，是春秋时期越国君主者旨於睗时期铸造的铜剑。者旨於睗虽在位仅六年，但曾大量铸造铜剑；由于历史悠久及工艺精湛，此类越王剑从多个方面反映出吴越地区的青铜冶炼及铸造技术。目前留世数量说法不一，包括
 - [越王者旨於睗剑 (浙江省博物馆藏)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2367a0ef24.html) — 越王者旨於睗剑，浙江省博物馆馆藏文物，1995年在香港从日本收藏家处购买。该剑是诸多越王者旨於睗剑中的一把，是春秋时期越国君主者旨於睗时期铸造的铜剑。
+
+### 南北朝政治人物（6 条）
+- [冯道根](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3029db5911.html) — 冯道根（463年—520年），字巨基，广平郡酂县（今湖北省老河口市）人，南朝梁將領。
+- [庾岳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e78c98699b.html) — 庾岳（？—407年），本名庾業延，後獲賜名「岳」。代人，代國及北魏將領。曾參與北魏初多場戰事，官至司空。
+- [崔慰祖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c2058ee8c.html) — 崔慰祖（?—?），字悅宗，清河郡东武城县（今河北省衡水市故城县）人。
+- [杜弼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3ae6f3bead.html) — 杜弼（491年—559年）字辅玄，东魏中山曲阳（今河北曲阳）人。
+- [范胥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2db52390e.html) — 范胥（？—？），南阳順陽（今河南省淅川县李官桥镇）人，順陽范氏第十一代。南朝梁其間曾任國子博士、鄱陽內史，在任時去世。在東晉時期曾任安北將軍范汪之七世孫。其父范縝為南朝齊中書郎、國子博士及著有《神滅論》一書。有兩子，范迪曾為北周尚書左丞，范
+- [尉迟秋仁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c497108083.html) — 尉迟秋仁（?—?），公元5世纪后期的于阗（今新疆维吾尔自治区和田县）国王。佉卢文作矩伽罗摩那（Gugramaya）。
+
+### 中國女官（6 条）
+- [世妇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2aac1cb9c8.html) — 世婦，原是商朝及周朝的一種世襲女官。後來成為天子妻妾的稱號之一，又称为世妃，是一种妃嫔称号。
+- [傅母](https://feng20100326.github.io/obscure-knowledge/entries/wiki-868aa230c9.html) — 傅母，或稱傅姆，是中國先秦時期專職看顧、教育皇族、貴族子女的女性，一般多為中老年女性擔任此職。
+- [李宫人 (成汉)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1d36c8d73.html) — 李氏（?—?），中国五胡十六国时代成汉昭文帝李寿的宮人，后主李势生母。
+- [冉宫人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ec371157d.html) — 冉宫人（?—?），中国五胡十六国时代成汉后宫的姬妾。
+- [韓蘭英](https://feng20100326.github.io/obscure-knowledge/entries/wiki-346f2216e1.html) — 韓蘭英（？—？），吳郡人，南朝宋宮中女官。
+- [采女](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41432e3859.html) — 采女，後世又稱彩女，是中國、日本、越南古代的女官名，因其選自臣民家，故曰「采女」。
 
 ### 西汉（5 条）
 - [顓頊曆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c43060c70.html) — 《顓頊曆》是中国古代曆法，古六曆的一种，屬於陰陽曆。測制年代或為秦献公十九年（西元前366年）。秦國在秦武王時期仍舊使用周曆，故秦國之顓頊曆實施時間當在秦昭襄王時期。至秦始皇一統天下後遍行，經秦朝至西汉太初历制定（前104年）始棄。
@@ -19990,6 +20701,13 @@
 - [賈彊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90393802a3.html) — 賈彊（？—25年），中国汉朝更始帝時代武将。
 - [刘均 (汉朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-314fb40c97.html) — 刘均（？—25年），两汉之际更始帝属下大臣，任抗威将军。
 
+### 元朝背景電視劇（5 条）
+- [辛旽 (電視劇)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7da636ec9d.html) — 《辛旽》（韓語：신돈）是2005年韩国MBC週末特別計劃連續劇。剧情展现了高丽末期僧侣辛旽帮助高丽恭愍王和鲁国大长公主，使高丽脱离元朝的控制，实现高丽末年中兴的故事。
+- [少年張三丰 (1991年電視劇)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a576135a7f.html) — 少年張三丰是中華民國中華電視公司於1991年製作講述武林宗師張三丰的少年英雄事蹟古裝電視劇。首播期間為1991年3月20日至1991年4月22日，由何家勁、魏秋樺、張振寰、龍隆、鮑正芳、王佩韻等主演。本劇外景取於武當山﹐拍攝期為四個月。 導
+- [武神 (韓國電視劇)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-04e62606ab.html) — 《武神》（韓語：무신）是韓國MBC於2012年2月11日起首播的週末歷史劇。每周六日晚8:40各播放一集。由金柱赫、金奎吏、鄭寶石合作主演。
+- [神机妙算刘伯温 (2015年电视剧)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de9e73886b.html) — 《神机妙算刘伯温》，中国大陆古装剧，导演韩刚，主演何冰、于震、王刚、王姬、姜寒。该剧中，加入了应时局2013年起的中国共产党中央纪律检查委员会反腐运动，显示了朱元璋和刘基的反腐手段。2014年6月殺青，2015年2月20日晚22:30分登陆
+- [琴劍恩仇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31be52d21f.html) — 《琴劍恩仇》是香港亞洲電視以元代是為背景製作的古裝武俠劇，由梁天監製，全劇共30集，1984年2月首播。主要演員有岳華、馬敏兒、文雪兒、斑斑、區凱鈴、尹天照、唐品昌等。
+
 ### 先秦（4 条）
 - [负黍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-beb738652e.html) — 负黍，中國先秦地名，故城在今河南登封市西南。
 - [日名](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6236a83651.html) — 日名是中国先秦时期君主以及贵族和平民曾采用过的一种命名方式，以“天干”作为结尾，在死后则成为他们的庙号。日名制盛行于夏商两代和西周前期，西周中期礼制改革以后逐渐被“谥号”所取代，但一直到战国时期的南方地区仍有残留。
@@ -20470,12 +21188,6 @@
 - [头下军州](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d23e71e88.html) — 头下军州，是辽朝特有的行政区划单位，为诸王、外戚、大臣及诸部以所俘掠的人口建立的私人州县。其中规模最大的为头下军州，规模较小的还有头下县、头下城、头下堡等。
 - [东平郡 (辽朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-473fc4deca.html) — 东平郡，中国辽朝时设置的唯一一个郡。
 
-### 微生物学（4 条）
-- [血清型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-106e4637e7.html) — 血清型（serotype，serovar）是指利用血清学方法，在细菌或病毒的一个物种内或在不同个体的免疫细胞间区分出的类型。血清分型（serotyping）可将同种或同亚种的机体或细胞按不同的表面抗原在流行病学上或免疫学上进一步鉴别分型。
-- [包涵体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be37edf3a1.html) — 包涵体（inclusion body）又称包含体，是用光学显微镜观察到细胞内被脂质膜所包围的无定形蛋白质、病毒粒子或其他成分的聚集颗粒。包涵体一般位于细胞质或细胞核，染色后呈异常染色区域，其来源可有多种模式，例如病毒在宿主细胞内形成的颗粒、
-- [生物轉化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d2d153670.html) — 生物轉化（biotransformation）又稱代謝轉化(metabolic transformation)，是化合物在體內經酵素催化或非酵素作用下所發生的生化修飾過程。生物转化能藉由全细胞、其裂解液或纯化后的酵素来进行。在药理学，也指藥
-- [泛基因组](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d19e1c219.html) — 泛基因组是为描述一個物種基因组而提出的概念，指同一细菌物种中所有菌株中所有基因的集合，而不单纯以某个菌株为一个物种的全基因组。會需要使用泛基因組的原因是水平基因轉移造成不同菌株之間所擁有的基因相差甚大。
-
 ### 鳥飛（4 条）
 - [机翼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3d8a69a4f.html) — 机翼是为固定翼航空器（包括飞机和滑翔机）提供升力的主要部件，模仿鳥類的翅膀，維持其在空中的穩定飛行以及提供必要的操纵力。机翼上通常安装有固定翼航空器的主操纵面－副翼，以及辅助操纵装置襟翼。
 - [翅膀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-611026285d.html) — 翅膀亦称翼，为鸟与昆虫等动物用来飞行的器官。在現代，许多机械物件也會使用翅膀飞翔，例如航天飞机及飞机等。
@@ -20530,6 +21242,12 @@
 - [擦奏鼓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8a2f92a29.html) — 擦奏鼓，又称摩擦鼓，是一种膜鸣乐器，其演奏方式是通过摩擦来引发鼓膜振动。
 - [叫蝉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2275191c0.html) — 叫蝉，又称竹蝉、吉祥鼓和竹知了等，是一种广泛分布于世界各地的传统发声玩具或乐器，由蝉体（空腔）、空腔底膜、细线和甩棒构成，转动甩棒使蝉体做圆周运动时，会发出音调起伏变化的鸣叫声。
 
+### 东汉政治事件（4 条）
+- [白虎观会议](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62a72c69f8.html) — 白虎观会议，是中国东汉章帝建初四年（79年）在洛阳北宫白虎观召开的重要儒家学术会议，对于中国的思想史有着重要意义。
+- [光武中興](https://feng20100326.github.io/obscure-knowledge/entries/wiki-375eef5153.html) — 王莽篡漢，西漢結束，改國號為新。后王莽改制失败，导致绿林赤眉起义爆发最终肢解新莽政权，汉景帝后裔劉秀趁机恢復漢朝，國號仍為漢，史稱為東漢，刘秀即光武帝。在位期间，农业、手工业都得以从新莽天凤四年（17年）起到东汉建武前期的战争而受到严重破坏
+- [李郭之亂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35b4f92316.html) — 李郭之亂又称为李傕郭汜之亂、文和亂武，三國演義稱之為李傕郭汜亂長安，是指发生在东汉末期李傕和郭汜控制東漢首都長安並掠夺漢獻帝的事件。
+- [曹操迎天子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8993b2225.html) — 曹操迎天子或稱曹操挾天子，即指曹操于196年通過挾天子以令諸侯，掌握政权的先前事件。
+
 ### 环境术语（4 条）
 - [生物量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3c0e45f0e.html) — 生物量（英語：biomass）或稱生物質量、生質量，是指一條食物鏈可支持的生物總質量，一個動物或植物物種的活個體的總量或重量，稱為物種生物量，而群落中所有物種活個體的總量或重量，稱為群落生物量。
 - [边缘效应](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a1ba42d0f.html) — 边缘效应（英語：edge effects）是指生态系统中，生物种群在两个或更多棲息地交界或边缘的变化。
@@ -20547,6 +21265,12 @@
 - [东魏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd16886cf3.html) — 東魏（534年11月8日－550年6月7日）是中國南北朝時期北方王朝之一，由鮮卑化漢人高歡擁立北魏孝文帝年僅十一歲的曾孫元善見為孝靜帝，並與宇文泰所掌控的西魏對立，建都邺，以高欢霸府「大丞相府」所在地晋阳为别都。
 - [原平代縣地震](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e45927fb8e.html) — 原平代縣地震是北魏延昌元年四月二十（512年5月21日），發生於山西省原平、代縣間、震級為7.5級的特大地震。
 - [租調制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5eaad0fe2.html) — 租调制是北魏孝文帝迁都洛阳后实行的賦稅制度，上承魏晉時期的戶調制。485年，北魏孝文帝實行均田制後，推出租调制，规定以户为納稅主体，并以一夫一妇为一户，一夫一妇每年向國家繳納一匹帛（調）、二石粟（租）。十五岁以上的未婚男女四人、从事耕织的奴
+
+### 植物採集家（4 条）
+- [威廉·丹皮尔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5998f4562f.html) — 威廉·丹皮尔（英語：William Dampier，1651年9月5日（受洗日）—1715年3月）是一名英國探險家、海盜、私掠者、航海家和自然學家。他是第一個探索今天澳大利亞部分地區的英國人，也是第一個三度環遊世界的人。他還被描述為澳大利亞
+- [威廉·珀德姆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e4175857e.html) — 威廉·珀德姆（英語：William Purdom，1880年4月10日—1921年11月7日）是英国的植物探险家，1909年，受哈佛大学阿诺德植物园派遣，来到中国北部进行植物考察，历时三年，游历北京、河北、山西等地，他沿着黄河为植物园收集各
+- [阿尔布雷希特·齐默尔曼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d0c189761.html) — 阿尔布雷希特·菲利普·威廉·齐默尔曼（德語：Albrecht Philipp Wilhelm Zimmermann，1860年4月23日—1931年2月22日）是一位德国植物学家。他毕业于莱比锡大学，并担任了莱比锡大学和蒂宾根大学的植物学教
+- [埃利塞·勒韋爾雄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e4faa10f23.html) — 埃利塞·勒韋爾雄（英語：Elisée Reverchon，1834年—1914年），法國植物采集家，1934年烏克蘭出生，1914年法國米里贝勒逝世。他有兩名兄弟，朱利安（1837年—1905年）和保罗阿方斯（1833年—1907年），他們
 
 ### 金朝（3 条）
 - [黄河夺淮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d4a13d906.html) — 黄河夺淮指的是黃河在南宋建炎二年（1128年）至清咸豐五年（1855年）間以淮河的河道作出海口的黄河改道历史。
@@ -20978,11 +21702,6 @@
 - [野生動物保育法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3be4762555.html) — 《野生動物保育法》（簡稱野保法），是中華民國為保育台灣野生動物資源於1989年6月23日訂定的法規。
 - [動物保護法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c86536b10.html) — 《動物保護法》（簡稱動保法），是中華民國為順應世界動物保護潮流，且杜絕遊蕩犬貓造成之衛生問題，於1998年11月4日訂定的法規。
 
-### 組織學（3 条）
-- [细胞培养](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dccb296413.html) — 細胞培養（英語：cell culture）是一種现代生物学技術，是將真核生物或原核生物細胞培養在受控制的狀態下，使其生長。這項技術的發展與方法，與組織培養或器官培養關係密切。細胞培養的例行步驟包括解凍細胞、換盤、分盤、換細胞培養液、結凍細胞
-- [组织 (生物学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30204c0932.html) — 组织（英語：Tissue）旧称𪱣，是生物学中介于细胞和完整器官之间的生物组构层级，它由许多属于同一器官的形态相似的细胞以及細胞外基質组成，并且具有一定功能。不同的组织分工合作形成器官。研究组织的学科是组织学，研究其病态的学科是組織病理學。多
-- [內在光敏視網膜神經節細胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f15213b3da.html) — 內在光敏視網膜神經節細胞（英語：intrinsically photosensitive retinal ganglion cell，ipRGC），也稱光敏視網膜神經節細胞（pRGC）、黑視蛋白視網膜神經節細胞（melanopsin-con
-
 ### 薛延陀可汗（3 条）
 - [多弥可汗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2266cde49f.html) — 多弥可汗（？—646年），名拔灼，又作拔酌。薛延陀真珠可汗夷男的长子，夷男的正妻所生。
 - [伊特勿失可汗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c1c95188b.html) — 伊特勿失可汗（?—?），名咄摩支（在突厥蒙古語中解探馬赤軍中的「探馬赤」）。薛延陀末代可汗，真珠可汗夷男的侄子（兄长的儿子）。
@@ -21038,6 +21757,11 @@
 - [安史之亂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d59005d5ef.html) — 安史之亂（755年12月16日－763年2月17日）是中國唐中期的一場大規模叛亂，由節度使安祿山與史思明發動，歷時七年餘。叛軍以討伐外戚楊國忠為名起兵攻向長安，後自立政權大燕，最終因內部分裂及唐朝同其盟友反攻而潰敗。安史之亂橫跨玄宗、肅宗和
 - [泾原兵变](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a0c1be45b.html) — 涇原兵變，是唐代中期的兵變事件。建中四年（783年），涇州、原州地方士兵叛變，攻陷首都長安；唐德宗倉皇出逃至奉天（今陝西乾縣），更引發皇帝被叛軍包圍一月餘，史稱奉天之難。自此事件後朝廷威嚴掃地，唐德宗更為重用宦官制約武將，促成宦官專权的局面
 
+### 歐洲樂器（3 条）
+- [曼陀林](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae9eefb546.html) — 曼陀林（英語：Mandolin，或者義大利語：Mandolino），拨弦乐器，由欧洲義大利文艺复兴时期的琵琶家族魯特琴演变而来。在霍薩分類法下，曼陀林被歸類為第三類的弦鳴樂器。曼陀林一般有钢弦四對，按小提琴音高定音，用彈片弹奏。有圓背曼陀林
+- [曼陀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7821e7769e.html) — 曼陀（美國和加拿大）或男高音曼陀（愛爾蘭和英國）是一種弦樂器。曼陀與曼陀林的關係就像小提琴相對於中提琴。
+- [哈当厄小提琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca30b9cbab.html) — 哈当厄小提琴（挪威語：Hardingfele）又稱挪威小提琴，為挪威西南部的传统弦乐器，常用於表演挪威舞或教堂中。外型類似小提琴，但琴板較薄，通常有精製繁雜的雕飾。有8至9根弦。除了一般小提琴所有的四根主弦外，其餘弦位於主弦下方，在面板與指
+
 ### 管乐器技法（3 条）
 - [花舌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-933ffca81f.html) — 花舌(flutter tonguing)又稱彈吐法，吹奏樂器的演奏技巧，利用舌頭在口腔中的快速震動，演奏出連續而頻率快速的斷奏，類似西班牙語的「打舌音」，製造歡快熱烈的音樂效果。
 - [循環換氣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f2180a0b7.html) — 循環換氣又稱作循環呼吸、迴圈換氣、吞氣，是管樂器的演奏技巧，這種技巧以同時以鼻吸氣及口吐氣，使聲音不因換氣而中斷，可以連續吹奏很長（超過半分鐘以上，只要條件許可甚至可以吹奏數小時）的樂段，以達成樂曲需要或舞台效果。
@@ -21087,6 +21811,11 @@
 - [玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4f965683f.html) — 玉是一類礦石的泛稱，通常指的硬玉（翡翠）和軟玉，其中軟玉通常是指角閃石類的閃玉。
 - [黄龙玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1581421812.html) — 黄龙玉是一种产自中国云南省保山龙陵县的玉石。黄龙玉最初是被称做“云南黄蜡石”的观赏石。因其具有和田玉之温润、田黄之色泽、翡翠之硬度。由于其产在龙陵，又以黄色为主色，故取名为“黄龙玉”，是中国的一种新玉种。
 - [金丝玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c13c2bcb5b.html) — 金丝玉是一种主要产于中国新疆维吾尔族自治区的一种石英岩玉，因石质金色内部带丝纹（萝卜丝）而得名，又称硅质田黄，当地少数民族也称之为雅丹玉，意为带有金丝的圣地之石。金丝玉的颜色丰富，有白、乳白、黄白、米白、灰白、红、粉红、大红、深红、褐红、黄
+
+### 弦樂器演奏技法（3 条）
+- [绰注](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e110a71a1.html) — 绰注，是古琴按弦指法绰、注的合稱。
+- [掃弦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-232e1961ac.html) — 扫弦是撥弦樂器的演奏技法，透過連續次第撥奏琴弦，以發出連貫的樂音。
+- [滑弦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce8cbd6bb2.html) — 滑弦（英語：slide）是弦乐器的演奏技巧，演奏滑弦时用按弦的手指按住某弦的一个音，奏响琴弦，把手指滑向弦上另一音，使两音间发出圆滑的过渡音效果。滑弦时可从高音滑向低音，是為下滑音；还可从低音滑向高音，是為上滑音。滑弦技巧可用于吉他、小提琴
 
 ### 红楼梦（2 条）
 - [茄鲞：曹雪芹笔下一道茄子要用十来只鸡](https://feng20100326.github.io/obscure-knowledge/entries/hlm-jiageng.html) — 《红楼梦》第四十一回写刘姥姥在大观园吃到的“茄鲞”，做法要用十来只鸡的汤煨制，是一道以排场为实质的菜。
@@ -21436,6 +22165,10 @@
 - [粒線體夏娃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a3f76fab4.html) — 粒線體夏娃（英語：Mitochondrial Eve）或稱最近粒線體共同祖先（縮寫：mt-mrca），其粒線體DNA存在於任何一位現存人類體內，是所有現存人類的母系最近共同祖先（MRCA），而不是不加前提的所有人類最近共同祖先。後者的後代是
 - [Y染色體亞當](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c9a72a48e.html) — Y染色體亞當（Y-chromosomal Adam），或稱Y-MRCA，在遺傳學上，由人類Y染色體DNA單倍型類群推測出的所有現存男性在父系上的最近共同祖先，從他遺傳Y染色體。Y染色體亞當相對於粒線體夏娃。与线粒体夏娃一样，“Y染色体亚当”
 
+### 贝叶斯统计（2 条）
+- [变分自编码器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d31a61979.html) — 机器学习中，变分自编码器（英語：Variational Autoencoder，縮寫：VAE）是由杜克·金瑪和馬克斯·威靈提出的一种人工神经网络结构，属于概率图模式和变分贝叶斯方法。
+- [贝叶斯定理](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc5a835ac1.html) — 貝葉斯定理（英語：Bayes' theorem）是概率論中的一個定理，描述在已知一些条件下，某事件的发生機率。比如，如果已知某種健康問題与寿命有关，使用贝叶斯定理则可以通过得知某人年龄，来更加准确地计算出某人有某種健康問題的機率。
+
 ### 生物武器（2 条）
 - [天花](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22894f2af2.html) — 天花（smallpox，pox，variola，variola vera），又稱痘瘡、痘病、天然痘，特指人痘，是由天花病毒所致的急性接触性烈性人類傳染病，临床表现为严重的毒血症和皮肤损害，各种皮疹（斑疹、丘疹、疱疹和脓疱疹）同时存在，皮疹结
 - [遺傳工程武器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e0e79df60.html) — 遺傳工程武器（genetic engineering weapon）又簡稱基因武器，即為透過分子遺傳學以及合成生物學的技術，以重組DNA的方式將基因混合以及結合的方式製造的生物武器，目前處於概念階段尚未有國家公開裝備。基因武器理論有一大特點
@@ -21455,10 +22188,6 @@
 ### 伦敦林奈学会奖项（2 条）
 - [林奈奖章](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa7015fc14.html) — 林奈奖章（英語：Linnean Medal）是倫敦林奈學會1888年设立的獎項，授予植物学或动物学研究者，每年颁发一次。
 - [艾琳·曼顿奖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a759036e3a.html) — 艾琳·曼顿奖（英語：Irene Manton Prize）是一项由倫敦林奈學會颁发的植物学奖项，1990年设立，以英国女植物学家艾琳·曼顿的名字命名。
-
-### 歐洲樂器（2 条）
-- [曼陀林](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae9eefb546.html) — 曼陀林（英語：Mandolin，或者義大利語：Mandolino），拨弦乐器，由欧洲義大利文艺复兴时期的琵琶家族魯特琴演变而来。在霍薩分類法下，曼陀林被歸類為第三類的弦鳴樂器。曼陀林一般有钢弦四對，按小提琴音高定音，用彈片弹奏。有圓背曼陀林
-- [曼陀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7821e7769e.html) — 曼陀（美國和加拿大）或男高音曼陀（愛爾蘭和英國）是一種弦樂器。曼陀與曼陀林的關係就像小提琴相對於中提琴。
 
 ### 生物化学组织（2 条）
 - [国际生物化学与分子生物学联盟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65b3a8d353.html) — 国际生物化学与分子生物学联盟（英語：International Union of Biochemistry and Molecular Biology，縮寫：IUBMB）是一个关注生物化学和分子生物学发展的国际非政府组织。该联盟成立于195
@@ -21483,6 +22212,18 @@
 ### 水生動物（2 条）
 - [浮游動物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1f8af48a4.html) — 浮游動物（英語：zooplankton）指异营的浮游生物，通常专指各类移动性极其有限所以总体上随波逐流的水生真后生动物，但广义上也包括各类浮游的原生動物。从流体动力学的角度，浮游动物的雷诺数通常小于10，因此基本上不具有克服水流进行宏观自主
 - [底棲攝食者](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b309b788d.html) — 底棲攝食者（英文：Bottom Feeder）為於水體下層覓食的動物，生物學家多半會以底棲生物稱之，包括一些無脊椎動物如貝類、螃蟹、淡水龍蝦、海葵、海星、蝸牛、沙蠶與海參，不過底棲生物一詞所囊括的範圍也包括底棲性的非動物，像是植物及藻類。底
+
+### 免疫学（2 条）
+- [免疫組織化學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7419023c3b.html) — 免疫组织化学（immunohistochemistry，IHC）简称 免疫组化，是在组织水平下，进行的免疫细胞化学研究。
+- [伴随免疫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-145a531a32.html) — 伴随免疫（concomitant immunity）是一种非消除性免疫，指一些持续性感染提供的可以防止同源病原体再次感染的一定程度的免疫力。伴随免疫是病原体依赖性的，强调机体对再感染的抵抗力与原发感染的持续存在同时发生这一“矛盾的免疫状态”
+
+### 元日戰爭題材作品（2 条）
+- [北條時宗 (大河劇)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23e785133d.html) — 北條時宗（日語：北条時宗／ほうじょうときむね，羅馬化：Hōjō Tokimune）是NHK於2001年製播的大河劇，播出期間是2001年1月7日 - 12月9日（12月16・23日播出總集篇），全49回。本劇曾到中國與蒙古拍攝、取景。劇中將
+- [Angolmois 元寇合戰記](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74c41a3567.html) — 《Angolmois 元寇合戰記》（日語：アンゴルモア 元寇合戦記）是一部由高木七彥創作的日本漫畫作品。2013年2月，本作開始於KADOKAWA旗下的雜誌《Samurai Ace》上連載。2013年12月，《Samurai Ace》宣佈休
+
+### 有毒生物（2 条）
+- [巴西利斯克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8203ffec58.html) — 巴西利斯克（Basilisk），又叫蛇尾怪、蛇尾雞或者有翼蜥蜴。
+- [鸩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53209a2e67.html) — 鸩是一种传说中的毒鸟。形象为黑身赤目，身披紫黑色羽毛，喜以蛇为食。牠的羽毛有剧毒，放入酒中能置人于死地。《汉书》中记载，汉惠帝二年时期，齐王刘肥入朝，惠帝对其礼遇有加，结果遭到吕后的不满，便令人赠鸩酒意图谋害。此鳥以蛇為食，應是指大冠鷲，古
 
 ### 昆虫（1 条）
 - [蝉在地下待的时间，最长可达十七年](https://feng20100326.github.io/obscure-knowledge/entries/dianji-jiuyue.html) — 《昆虫记》中记录了蝉的若虫期极长：蝉在土中靠吸食树根汁液生活，出土羽化后寿命仅约两到三周；其中周期长达十七年的种类，学界称其为“十七年蝉”。
@@ -21691,9 +22432,6 @@
 ### 系统发生学（1 条）
 - [單型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8293397fe3.html) — 單型（英語：Monotypic）在生物分類學上，是指一個分類群中只含有唯一一個類型。而在植物分類學及動物分類學之間，對「單型」的用法又不甚相同：
 
-### 贝叶斯统计（1 条）
-- [变分自编码器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d31a61979.html) — 机器学习中，变分自编码器（英語：Variational Autoencoder，縮寫：VAE）是由杜克·金瑪和馬克斯·威靈提出的一种人工神经网络结构，属于概率图模式和变分贝叶斯方法。
-
 ### 交配（1 条）
 - [无后基因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f89ffba149.html) — 无后基因（Fruitless，符号为fru）是黑腹果蝇的一种基因，能够编码好几种转录因子蛋白。普通的fru基因的功能对发展一些求偶必须的解剖结构是必要的，包括支配果蝇进行性行为的肌肉所需要的运动神经元。该基因在哺乳动物中没有同源基因，但在冈
 
@@ -21733,9 +22471,6 @@
 ### 党锢之祸（1 条）
 - [党锢之祸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-816d8e3b06.html) — 黨錮之禍指中國古代東漢桓帝、靈帝时，士大夫、貴族等對宦官亂政的現象不滿，與宦官發生黨爭的事件。事件因宦官以“黨人”罪名禁锢士人終生（終生禁止仕官）而得名。前後共發生過兩次。黨錮之禍以宦官誅殺士大夫一黨幾盡而結束，當時絕大部分的言論以及日後的
 
-### 东汉政治事件（1 条）
-- [白虎观会议](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62a72c69f8.html) — 白虎观会议，是中国东汉章帝建初四年（79年）在洛阳北宫白虎观召开的重要儒家学术会议，对于中国的思想史有着重要意义。
-
 ### 黏土矿物（1 条）
 - [黏土礦物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0119cccd23.html) — 黏土礦物（英語：Clay minerals）是含水铝层状硅酸盐，有时有不同数量的铁、镁、碱金属、碱土金属和其它阳离子，在一些行星表面上或附近发现。
 
@@ -21774,3 +22509,12 @@
 
 ### 生物學中未解決的問題（1 条）
 - [副密码子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c72bc58803.html) — 副密码子（英語：Paracodon）是tRNA上的一个信号结构，决定氨酰-tRNA合成酶给tRNA接附什么种类的氨基酸。它比密码子和反密码子更加古老。
+
+### 南朝建筑（1 条）
+- [白下城](https://feng20100326.github.io/obscure-knowledge/entries/wiki-287886512d.html) — 白下城是六朝时建康城西北长江边的卫城。
+
+### 糖生物学（1 条）
+- [糖萼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0adb515666.html) — 糖萼（也称为细胞周基质）是围绕在一些细菌，上皮细胞和其他细胞的细胞膜上的，由蛋白聚糖、糖蛋白和糖脂构成的富含碳水化合物的网状结构覆盖物。
+
+### 生物分類學（1 条）
+- [“全物种活树”项目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f92fcb638.html) — “全物种活树”项目（英語：'The All-Species Living Tree' Project，或译“全物种生命树枝”项目）是ARB、SILVA rRNA数据库项目和LPSN等多个学术团体/机构之间的合作，旨在组建一个包含所有有效发表
