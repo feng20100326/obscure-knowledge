@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **18701** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **19401** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -64,7 +64,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 1131 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 63 个分类。
+完整分类索引（全部 1186 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 63 个分类。
 
 ### 中药（176 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -377,6 +377,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [刘伯温](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50f2dd5795.html) — 刘伯温（1311年7月1日—1375年5月16日），名基，字伯温，以字行，浙江省青田縣（今文成縣）人，祖籍陝西保安（志丹），南宋抗金将领刘光世的后人。元末明初軍事家、政治家，文学家
 - [曹文詔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d765a2d32.html) — 曹文詔（？—1635年），山西大同（今山西省怀仁县金沙滩镇南家堡村）人。中國明朝時代武將。清朝諡忠果。
 - [羅汝才](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b20f0d5175.html) — 羅汝才（？—1642年），陝西延安人，明末流寇。以狡猾多詐著稱，外號「曹操」，後被李自成設計殺死。
+
+### 唐朝軍事人物（138 条）
+- [李道宗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61576c9ba2.html) — 李道宗（600年—653年），字承范，陇西成纪（今甘肃秦安）人，唐高祖李渊之堂侄，唐太宗李世民之再從兄弟，中国唐朝初年重要军事将领。李道宗在唐朝初年的宗室中与李孝恭并称为贤。唐太宗
+- [李抱真](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65aad9139b.html) — 李抱真（733年—794年），本姓安，字太玄，河西安息人，李抱玉從父弟，好長生方術。
+- [渾瑊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e80426104.html) — 渾瑊（736年—799年），本名進，皋蘭州（今寧夏青銅峽南）人，出自鐵勒族渾部。唐朝將領。
+- [顾全武](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f04afe9bc.html) — 顾全武（864年—931年）， 唐末五代时期的将領。
+- [康承訓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b814c3d51f.html) — 康承訓（809年—874年），唐末名將。
+- [李師道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f861225ea3.html) — 李師道（？—819年），高丽人，李氏割据的末任淄青節度使。806年封为檢校左散騎常侍，禦史大夫，權知鄆州事，棄淄靑節度留後。後被部將劉悟兵變斬殺。
+- [劉悟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89e7ffa896.html) — 劉悟（782年—825年），范陽（今北京、保定一帶）人。唐朝平盧節度使李師道部將，後發動兵變殺李師道，投降朝廷，封為昭義節度使。
+- [李楷固](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ccc205f060.html) — 李楷固（?—?），又稱武楷固，武周时代的契丹族将领，被武则天封为燕国公。
+- [郭子仪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff2547df3f.html) — 郭子儀（697年—781年7月9日），華州鄭縣（今陝西渭南市華州區）人，祖籍并州太原，唐代政治家、軍事家、名將。唐朝朔方軍集團將領，一生平定安史之亂等諸多亂事，歷事玄宗、肅宗、代宗
+- [高惠真](https://feng20100326.github.io/obscure-knowledge/entries/wiki-44c1710b5e.html) — 高惠真（?—?），高句丽国的王室贵族。官至南部傉萨。唐朝征讨高句丽，唐太宗在六月围困安市城（今辽宁省海城市）。他和北部傉萨高延寿被宝藏王及盖苏文派去援救安市，他们率领高句丽、靺鞨十
+- [李匡威](https://feng20100326.github.io/obscure-knowledge/entries/wiki-18f36a0dc4.html) — 李匡威（？—893年），唐末范阳人，范阳节度使李全忠之子，李全忠去世後，李匡威继位为范阳节度使。後被其弟李匡籌驅逐。
+- [结社率](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca2e5f9f77.html) — 结社率（7世纪？—639年5月19日），又作阿史那结社尔、结射率，阿史那氏，突厥始毕可汗的儿子，突利可汗的弟弟。
+- [阿跌光進](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb498a9632.html) — 李光進（759年—815年），字耀卿，唐宪宗時期将领，是元和中兴的功臣。本姓阿跌氏，出于南单于左厢十二姓。
+- [高鞫仁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67f53d6cae.html) — 高鞫仁（?—?），唐朝軍事人物，安史之亂時史思明部將，被李怀仙刺殺。
+- [劉漢宏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d9ad7948b.html) — 劉漢宏（？—886年），唐末山东兖州人。
+- [康君立](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6b22bc3c2.html) — 康君立（847年—894年），蔚州興唐人，世代為邊疆豪族。
+- [黄君汉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15b64b7efb.html) — 黄君汉（581年—632年），字景云。东郡胙城（今河南新乡市延津县）人，唐初大将，历任怀州剌史、潞州刺史，爵封虢国公。
+- [李廷鸞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c33855c95a.html) — 李廷鸞（？—902年），唐末河东节度使李克用的儿子。李落落的兄弟，李存勖的哥哥。
+- [郝靈荃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8192305ce6.html) — 郝靈荃（？—？），唐朝人。郝靈荃官至大武军（山西省代县北）的小将（子将）。突厥默啜可汗自武则天时经常骚扰边境，開元四年（716年），郝靈荃奉命出使突厥，颉质略殺默啜可汗，將默啜首級
+- [李全忠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d3dd945f0.html) — 李全忠（9世纪—886年），中国唐朝末年军阀，885年推翻前任卢龙节度使李可举后统治卢龙军直至886年去世。二子李匡威、李匡筹在他死后相继为节度使。
+- [段德操](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ed7772d0e.html) — 段德操（6世纪—7世纪），唐朝初年将领。北齐左丞相段韶之子。
+- [夫蒙靈詧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bbbde88a5.html) — 夫蒙靈詧（？—756年）唐玄宗時期的軍人。西羌出身。文獻記載夫蒙靈察、馬靈詧。
+- [胡规](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5e4355a8e.html) — 胡规（9世纪—911年）， 唐朝末年兖州人。一名瑚儿。
+- [侯莫陈毅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22aed3ce2c.html) — 侯莫陈毅（577年—650年），复姓侯莫陳氏，字小苟，代郡武川（今内蒙古武川）人，隋朝、唐朝官员。
+- [成及](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbb585fc36.html) — 成及（845年—912年），中国五代十国时钱塘（今浙江杭州）人，字弘济。
+- [李元谅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-abc754c6f8.html) — 李元谅（727年—793年12月23日），武威郡姑臧人，唐朝将领。祖籍安息州。本姓安，幼时为宦官骆奉先所养，初名骆元光。曾长期担任镇国军节度使、同华节度使。
+- [李承嗣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3c158d2fb.html) — 李承嗣（866年—920年），唐朝末年及五代十国初年将领，先后效力于军阀李克用、杨行密势力。
+- [李遇 (十国)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8909138a85.html) — 李遇（9世纪—912年），唐朝末年和五代十国初年吴国武将。合肥人。
+- [李肇 (後蜀)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea73e17bff.html) — 李肇（876年—945年），汝陰人，五代十国时後唐及後蜀政治人物。
+- [高霸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f1680f725.html) — 高霸（9世纪—887年12月28日），唐朝末年淮南节度使高骈部将。南昌人。
+- [李继忠 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0afc30ecd.html) — 李继忠（?—?），唐朝末年凤翔节度使李茂贞的养子。
+- [李繼臻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-085503a11f.html) — 李继臻（?—?），唐朝末年凤翔节度使李茂贞的养子。
+- [李君庆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55997ed908.html) — 李君庆（9世纪—899年），唐朝末年河东节度使李克用部将。
+- [崔洪 (唐朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-694813429c.html) — 崔洪（9世纪—？），唐朝末年奉国军节度使。乾宁四年（897年）五月，加同平章事。清口之战后，崔洪与山南东道节度使赵匡凝、河东节度使李克用、淮南节度使杨行密相约合兵攻宣武军节度使朱全
+- [侯言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1de0ac6a5c.html) — 侯言（9世纪—10世纪），唐朝末年军阀宣武军节度使朱全忠大将。
+- [李戒丕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-170401613c.html) — 李戒丕（9世纪？—897年），唐朝宗室，唐末延王，唐玄宗第二十子延王李玢的后裔。
+- [阿史那车薄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-48023f3434.html) — 阿史那车薄，姓阿史那氏，名车薄，唐代西突厥车鼻施部首领。
+- [高仙芝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6cb05e936c.html) — 高仙芝（？—756年1月27日），高麗族唐朝名將，爵至密云郡公。其生平活躍於唐玄宗時期，最著名的事蹟是率領唐軍於中亞與阿拉伯帝國展開怛罗斯战役。
+- [李药王](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57f6130a49.html) — 李端（?—?），字藥王，隋唐时期京兆三原人。其祖父李崇義為後魏殷州刺史，封永康公爵位，故此李端以長子身份襲其爵位。父李詮，為隋趙郡守。其弟為唐代開國功臣李靖。由於李氏家族虔信佛教，
+- [段秀實](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81bd3d2ce4.html) — 段秀實（719年—783年），原名顏，字成公，隴州汧陽（今陝西千陽）人，唐代軍事人物。學者胡三省總結其一生曰：「自高仙芝喪師於大食，段秀實始見於史，其後責李嗣業不赴難，滏水之潰，保
+- [杜構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06bc8e4608.html) — 杜構，唐初賢相杜如晦之子。貞觀四年（630年），杜如晦病重，唐太宗親往探視，升杜構為尚舍奉御，其弟杜荷為尚乘奉御。
+- [樊澤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1771768ef1.html) — 樊澤（742年—798年），字安時，本贯南阳樊氏，河中（今山西运城地区）人。
+- [董重質](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5503962ce9.html) — 董重質（？—834年9月7日），唐代淮西戰將。淮西节度使吴少诚的小女婿。
+- [阿史那震](https://feng20100326.github.io/obscure-knowledge/entries/wiki-560c249565.html) — 阿史那震（?—?），唐朝突厥族将领，西突厥末代兴昔亡可汗，阿史那献之子。
+- [李克修](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7664c44889.html) — 李克修（？—890年），唐末五代沙陀人。李克用堂弟，李德成之子。
+- [程务挺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6186546a61.html) — 程務挺（？—684年），洺州平恩（今河北曲周東南）人。
+- [高开道](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0eef2a8ba2.html) — 高開道（？—624年），赐姓李时为李開道，隋末农民起义领袖，在懷戎（今河北张家口）依附突厥称燕王。高開道是滄州阳信人，年轻时，煮海水贩卖私盐。有勇力，跑起来像奔马一样。
+- [高霞寓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b963030406.html) — 高霞寓（?—?），范陽人。
+- [渾釋之](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e27f3c8f84.html) — 渾釋之（？—764年），皋蘭州（今寧夏青銅峽南）人，鐵勒族渾部。唐朝將領。朔方軍軍官。
+- [可突于](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8ef18ff46.html) — 可突于（？—734年），《资治通鉴》作可突干，唐朝契丹将领。恃权多次废立联盟首领。
 
 ### 植物科名（133 条）
 - [柏科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7060f7c73.html) — 柏科（学名：Cupressaceae）植物广泛分布在全世界，包括27-30个属，（其中有17个属只有单一种），大约有130-140种。
@@ -2406,6 +2458,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [双重否定句](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12ff0f637d.html) — 是在同一句中用两个相互配合的否定詞来表达含义的现象。双重否定句可用于表达否定或肯定两种相反的含义。例子：不會不，即是「絕對會」；不得不，即是「必須」。
 - [生成语言学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e4d174735.html) — 生成语言学是语言学中关于生成语法的一种学说。对不同的人来说，“生成语法”可能表示不同的意思，涉及有不同的范围，意思也可能重叠。
 
+### 分子生物学（73 条）
+- [滲透壓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84d15eb49d.html) — 滲透壓是施加到溶液上以防止溶劑經半透膜內流的最低壓力。在U型管實驗時，當滲透持續進行至兩液面高度不再變動時，此時兩液柱之壓力差稱為滲透壓。滲透壓的大小和溶液的體積摩尔濃度、溶液溫度
+- [人類人工染色體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4f637b8db.html) — 人類人工染色體（Human artificial chromosome，HAC）是一種小型染色體，可作為載體搭載一些基因，並作為人類細胞中額外的染色體（第47個），使這些基因表現於
+- [TBST](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05e189bfb4.html) — 在分子生物学中， TBST (或 TTBS)是一种Tris缓冲液和聚山梨醇酯20（亦称为Tween-20）的混合物。 这是一种用于在Western印迹法中清洗硝酸纤维素膜和在ELI
+- [分子生態學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c6acc75957.html) — 分子生態學是利用进化生物学理论，采用分子生物学和基因组学的实验方法和技术手段、统计学和数学的分析方法，通过计算机科学的技术和算法，旁及地学、古气候学等, 研究物种和种群的遗传变异及
+- [人类外基因组计划](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1f683fdec.html) — 人类外基因组计划（Human Epigenome Project，缩写：HEP）是一项跨国科学计划，其目标是“识别，分类，和解释所有主要组织中所有人类基因的全基因组DNA甲基化模式
+- [克隆人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f518238b91.html) — 複製人（英語：human cloning，或称复制人），是用克隆技术来複製出一个和被複製的人相同基因的一个人或者部分组织，是一種无性生殖。
+- [信使核糖核酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a77807c37.html) — 信使核糖核酸（英語：messenger ribonucleic acid，缩写：mRNA）简称信使RNA（messenger RNA），是由DNA經由轉錄而來，帶著相應的遺傳訊息，
+- [DNA提取](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6567c5a87.html) — DNA提取是從細胞等樣本中取得DNA的常規方法。
+- [中心法則](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91f5b1d64f.html) — 分子生物學的中心法则（central dogma of molecular biology）又譯分子生物學的中心教条，简称中心法则（central dogma），是1958年由英国
+- [核仁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c05215464.html) — 核仁（nucleolus，複數 nucleoli）是真核細胞細胞核中的一種結構，通過電子顯微鏡乃至光學顯微鏡可以觀察到細胞核中的核仁呈均勻的球狀。核仁是核糖體RNA（rRNA）轉錄
+- [EcoRV](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83ee79c92d.html) — EcoRV（V是5的意思）是一種第二型限制內切酶，來自某些特定品系的大腸桿菌（Escherichia coli），此細菌的學名也是EcoRV前三個字母的由來。
+- [DNA運算](https://feng20100326.github.io/obscure-knowledge/entries/wiki-908d9c6af0.html) — DNA计算（DNA computing，或譯DNA運算）是一个新出現的交叉學門領域，利用DNA、生物化学以及分子生物学原理，而非传统上以硅為基礎的电子计算技術。该领域涉及DNA计算
+- [嘧啶二聚体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c0a89b5271.html) — 嘧啶二聚体（英語：pyrimidine dimer，简称PD），是DNA或RNA中的相邻碱基，如胞嘧啶及胸腺嘧啶，在紫外线的诱导下進行光化学合成，於碳-碳雙鍵生成共价键而形成的一种
+- [即時聚合酶鏈式反應](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d42c964cde.html) — 即時聚合酶鏈式反應（英語：Real-time polymerase chain reaction）是一種在DNA擴增反應中，以螢光染劑偵測每次聚合酶鏈鎖反應（PCR）循環後產物總量
+- [反转录转座子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23f2938e5e.html) — 反转录转座子（Retrotransposon），又譯逆轉錄轉位子，是由RNA介导转座的转座子的元件，在结构和复制上与反转录病毒（retrovirus）类似，只是没有病毒感染必需的e
+- [拟抗体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36eaf81008.html) — 拟抗体是一种功能与抗体类似，但结构与之完全没有任何关系的有机化合物，它可以与抗原特异结合。通常它是人造的肽或者蛋白质，摩尔质量介于3至20kDa之间。有些氨基酸和小分子也被认为是拟
+- [帽分析基因表达](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4636041586.html) — 帽分析基因表达（英語：Cap analysis gene expression，简称为CAGE）是在分子生物学领域应用的一种技术，该技术用于产生生物样本中整个mRNA总体的5'端快
+- [轉導](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c5e182b3e.html) — 轉導（英語：Transduction）是指因病毒（即噬菌體）入侵而將一個細菌的DNA片段轉置到另一細菌中的過程，亦可指透過病毒載體把外來DNA帶入到細菌中的過程。「轉導作用」與攝取
+- [反義RNA](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d383e06bc.html) — 反義RNA（Antisense RNA, 常縮寫爲asRNA），是一種與轉錄產物mRNA（信使RNA）互補的單鏈RNA。部分學者亦將這類RNA稱爲「micRNA」（mRNA干擾互補
+- [日本DNA数据库](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b018cecfc.html) — 日本DNA数据库（日語：日本DNAデータバンク、英語：DNA Data Bank of Japan，缩写：DDBJ）是日本国立遗传学研究所（静冈县三岛市）建造的DNA核酸序列的序列
+- [DH5α](https://feng20100326.github.io/obscure-knowledge/entries/wiki-24a9a685bb.html) — DH5α（可簡寫作DH5a）是一種生物實驗室常用的高效率感受態細胞，由經過改造的大腸桿菌（E. coli）製得。DH5a含有三個突變：recA1、endA1、lacZM15。rec
+- [沉默子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c441531a59.html) — 在遗传学中，沉默子是一段能够结合转录调节因子的DNA序列，这种转录因子称为阻遏蛋白。与增强子对DNA转录的加强作用相反，沉默子会抑制DNA的转录过程。DNA上的基因是信使RNA合成
+- [反向重複序列](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86eb0e7182.html) — 反向重複序列（英文：Inverted repeat）是單鏈的核苷酸序列，其上游與下游的核苷酸是反向互補的序列。起始序列和反向互補序列之間的核苷酸插入序列可以是任何長度，包括零。例如
+- [核小核糖核蛋白](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a436d9fc01.html) — 核小核糖核蛋白（英文：small nuclear ribonucleoproteins，簡稱snRNP）是一種大型RNA-蛋白質複合物，其與未修飾的mRNA前體(pre-mRNA)
+- [DNA结合蛋白](https://feng20100326.github.io/obscure-knowledge/entries/wiki-abe034cc0d.html) — DNA结合蛋白（DNA-binding protein）是指能透过DNA结合结构域（DBD）与单链或双链DNA结合的一类蛋白质。一般来说，能与特异DNA序列结合的DNA结合蛋白主要
+- [逆转录病毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-79c32022f5.html) — 逆转录病毒科（学名：Retroviridae）又稱「反轉錄病毒科」，分爲雙鏈DNA逆轉錄病毒和正鏈RNA逆轉錄病毒。
+- [渗透](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6cba1d91e4.html) — 滲透是水分子經差異透性膜的擴散現象。它由高水勢分子區域（即低濃度溶液）經滲透移動至低水勢分子區域（即高濃度溶液），直到活細胞內外的濃度平衡為止。溶劑通常是水，但滲透也可發生在其他液
+- [人类外基因组联盟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef36e6ac8b.html) — 人类外基因组联盟（HEC），成立于1999年12月。它的主要任务是把确切的甲基化变化在基因组中的位置信息分类、定义并编入目录。
+- [引物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f882d33dd4.html) — 引子（英語：primer）又称引子，是一小段單鏈核酸（亦可稱為寡核苷酸），含游离3′-羟基，並可引发聚合反应。引子可為DNA或RNA，參與DNA複製的起始步驟。DNA複製過程中，由
+- [單鏈構象多態性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95b52f8282.html) — 單鏈構象多態性（英語：single-strand conformation polymorphism，简称为SSCP)是一種分離核酸的技術，可以分離相同長度但序列不同的核酸（性質類
+- [方向性 (分子生物学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8452e2e94.html) — 方向性（英語：directionality）亦称定向性、指向性、指向，在分子生物學与生物化学中，是指单链核酸的端到端化学方位取向。
+- [生物标记](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01fbbb84ec.html) — 生物标记（biomarker，biological marker）又称生物标志、生物标志物、生物标志化合物，是医学或生理指标（indicator）下的一个大的子类，指的是可在病人或
+- [RecBCD](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7fcb534124.html) — RecBCD是大腸桿菌體內用來起始DNA同源重組的蛋白質。由3個不同的亚基所組成，分別是RecB、RecC與RecD（這些名稱也可用來表示轉錄出這些蛋白質的基因）。其中RecB與R
+- [分子遺傳學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8b24b21cb.html) — 分子遺傳學（英語：Molecular genetics）是生物學中的一個領域，專門在分子層次下研究遺傳學，這一學門使用許多分子生物學與遺傳學的研究方法 。對生物體染色體和基因表達的
+- [亞硫酸鹽定序](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7af474934a.html) — 亚硫酸盐定序（英语：bisulfite sequencing）是一种利用亚硫酸盐处理，测定DNA甲基化的方法。DNA甲基化是最早发现的表观遗传标记，也是研究最为深入的表观遗传改变。
+- [分子建模](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d77f3c7dbd.html) — 分子建模（英語：Molecular modelling）或稱分子模擬，是指利用理論方法與計算技術，模擬出化學分子的外觀或性質，屬於計算化學與計算生物學領域的研究對象。並且是化學與生
+- [埃德曼降解法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0b84b4257.html) — 埃德曼降解（英語：Edman degradation，或埃德曼分解），也根据所使用试剂而被称为“PTC法”或“PTH法”，是肽链或蛋白质中N-端氨基酸序列分析方法之一。由菲尔·埃德
+- [反式作用因子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47a0e915d4.html) — 反式作用因子（英語：Trans-acting factor），也称为反式因子，是指能直接或间接地识别或结合在各类顺式作用元件核心序列上，参与靶基因转录效率调控的蛋白质或RNA。无论
+- [半合子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c3e0b8f1d.html) — 半合子(hemizygote)：在二倍体生物中，某个基因在一对同源染色体上不成对出现，只存在于其中一条同源染色体上，另一条上没有与其对应的等位基因。
+- [多位点序列分型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba60e77039.html) — 多位点序列分型（Multilocus sequence typing, MLST）是一种分子生物学分析方法。
+- [催化三联体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6bef4848a8.html) — 催化三联体，又稱催化金三角，通常指在水解酶和转移酶的活性位点中心同时作用的三个氨基酸残基（如蛋白酶、酰胺酶、酯酶、酰基转移酶、脂酶和β-内酰胺酶）。用于共价催化的亲核残基一般是酸-
+- [焦磷酸盐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c66a165365.html) — 焦磷酸盐（英語：Pyrophosphate）是焦磷酸的盐。焦磷酸盐又称二磷酸盐或双磷酸盐（英語：Diphosphate）。在食品添加剂中，焦磷酸盐的代号是E450。除了正盐以外，也
+- [彗星实验](https://feng20100326.github.io/obscure-knowledge/entries/wiki-498d4a33f5.html) — 彗星实验（英語：comet assay），又称作单细胞凝胶电泳实验或彗星电泳法（英語：Single Cell Gel Electrophoresis assay，SCGE）是一种對
+- [D環](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f01f7541c2.html) — D環（D-loop），或稱置換環（displacement loop）在分子生物學中是指一個雙鏈DNA的兩條單鏈互相分離，並被另外一條（第三條）核酸鏈隔開的結構。第三條核酸鏈與與之
+- [快速扩增cDNA末端](https://feng20100326.github.io/obscure-knowledge/entries/wiki-528f995c61.html) — 快速扩增cDNA末端（Rapid amplification of cDNA ends，縮寫RACE）技术，指的是利用分子生物学获得RNA转录本3'或5'序列的技术。该技术是基于P
+- [RNA溫度計](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a839a0fc8.html) — RNA溫度計（RNA thermometer），亦稱RNA溫度傳感器（RNA thermosensor）是一類對溫度敏感的非編碼RNA，能隨溫度變化調控基因表达。RNA溫度計主要調
+- [無義突變抑制因子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c40185c26.html) — 在分子生物學中，無義突變抑制因子（nonsense suppressor，亦稱爲無義抑制因子）是一種能抑制無義突變作用的因子。生物體內會發生一種稱爲無義突變的突變，mRNA上編碼氨
+- [核仁组织区](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f01a504bf.html) — 核仁组织区（Nucleolus organizer region, NOR）是指真核生物DNA上能参与核仁形成的区域。研究表明，核仁组织区上的DNA序列主要由反复出现的rDNA基因
+- [核酸三级结构](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b04d8deda.html) — 核酸三级结构（英語：nucleic acid tertiary structure）是指核酸聚合物的三维形状。 RNA和DNA分子能够执行从分子识别到催化等多种功能。这些功能需要精
+- [巢式聚合酶链式反应](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a4434830a.html) — 巢式聚合酶链式反应 （ Nested PCR ）是对聚合酶链式反应的一种改进，旨在减少意外引物结合位点的扩增导致的产物中的非特异性结合。
+
 ### 明朝歷史事件（72 条）
 - [清兵入塞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2070ac6809.html) — 清兵入塞，又称“清（后金）南略”，是皇太极（后金和清政权君主）在辽西与明朝交战因无法完全打通关宁锦防线而陷入僵持局面时，绕道漠南蒙古，从山海关西面的明长城关隘进入华北开辟第二战场的
 - [嘉靖大地震](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd02443307.html) — 嘉靖大地震，也称华县大地震，是发生于明朝嘉靖三十四年农历十二月十二（儒略历1556年1月23日）发生的大地震，震央位於陝西华县（今中华人民共和国陕西省渭南市华州区）。现代科学家根据
@@ -2665,6 +2769,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [虎眼石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-362d58a6c7.html) — 虎眼石（Tigerite或Tiger's eye），或稱虎睛石，是一種具有貓眼效果的寶石，多呈黃棕色，寶石內帶有仿絲質的光紋。虎眼石是石英的其中一個品種，這種寶石可以利用青石棉纖維
 - [蓝纹蕾丝玛瑙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef1ab29a88.html) — 蓝纹玛瑙是一种玛瑙品种，其特征是浅蓝色和白色相间的蕾丝状条纹。直到2017年，其主要产地是纳米比亚一座现已关闭的矿山，尽管在其他地方也发现了类似的材料。蓝纹玛瑙属于脉状玛瑙；在纳米
 - [透闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4550410e9f.html) — 透闪石（英語：Tremolite）为一種鏈硅酸盐礦物，屬於角闪石族，通常由富含白云石和石英的沉積物經過變質作用後形成。晶体常以辐射状或柱状排列。透閃石与阳起石（actinolite
+
+### 生物化學小作品（70 条）
+- [內切酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dac12b5ac3.html) — 核酸内切酶（英語：endonuclease）在核酸水解酶中，为可水解分子链内部磷酸二酯键生成寡核苷酸的酶，与核酸外切酶相对应。从对底物的特异性来看，可分为DNaseⅠ、DNaseⅡ
+- [PiRNA](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd4265f8a1.html) — piRNA全名Piwi-interacting RNA，是一類小型非編碼RNA分子，長度大約是29到30個核苷酸。在许多动物（包括无脊椎动物）的生殖腺中都有被发现，並且可以和PIW
+- [引导核糖核酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a79106315a.html) — 嚮導RNA（guide RNA，gRNA），也稱為单链嚮導RNA（single guide RNA，sgRNA）。是作用於動質體（kinetoplastid）體內一種稱為RNA編輯
+- [乙醣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c902634fb.html) — 乙醣（Diose），又稱為二碳醣，是含有兩個碳原子的單醣。因為一般被確立的單醣化學式為(C·H2O)n，且n為3或以上，所以乙醣並不在單醣的正式定義下。無論如何，即使它並不符合化學
+- [嘌呤类似物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-380d4d6332.html) — 嘌呤类似物（英語：Purine analogues）是一类与嘌呤结构相似的抗代谢物。
+- [信号肽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bf2620f72.html) — 信号肽（英語：Signal peptide, targeting signals, signal sequences, transit peptides, or localizat
+- [严禁反应](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c70714e93e.html) — 严禁反应（英語：Stringent response）是指细菌等原核生物在缺少氨基酸的环境中生长时，细胞主动关闭蛋白质合成等一些代谢活性的反应。
+- [日本莽草素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2faf5460a.html) — 日本莽草素具有高度的毒性，是由日本莽草萃取出的具有殺蟲活性的物質。在日本使用於民俗療法之中，但是食入時會導致死亡。症狀會在食入後 1–6小時後發作，開始時是腹瀉、嘔吐和腹痛的腸道疾
+- [响应元件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d24c35a33.html) — 响应元件或应答元件（英語：Response elements）是基因啟動子区域的一段短的DNA序列，能与特异的转录因子结合，调控基因的转录。
+- [IntEnz](https://feng20100326.github.io/obscure-knowledge/entries/wiki-208a5f3fd8.html) — 集成关系酶学数据库（英語：Integrated relational Enzyme database，直译：「集成（整体、融合）关系（相关）酶数据库」，其缩略混成词为IntEnz，
+- [三醣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-521ba88c26.html) — 三醣（英語：Trisaccharide）是由三個單醣分子通過兩個醣苷鍵連接所組成的寡醣。如同雙醣，三醣中的醣苷鍵可以由單醣分子上的任何氫氧基形成，所以即使合成三醣的三個單醣是同一種
+- [STRO-1](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8fd2c06bf.html) — STRO-1是一個常用的間充質幹細胞標記蛋白，分子量爲75kD（千道爾頓）。STRO-1這個名稱最早於1990年代提出，最初是用來指一種抗CD34+（陽性）間充質幹細胞的單克隆抗體
+- [乳清苷-5'-磷酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49d783fbf3.html) — 乳清苷-5'-磷酸（英語：Orotidine 5'-monophosphate），又叫单磷酸乳清苷（英語：Orotidine monophosphate，缩写OMP）或叫乳清苷酸（
+- [3α-本胆烷二醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5b540b72b4.html) — 3α-本胆烷二醇（英語：3α-Etiocholanediol，简称本胆烷二醇 etiocholanediol，有时也称为3α,5β-雄烷二醇 3α,5β-androstanedio
+- [氧青霉烷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f0b858b31.html) — 氧青霉烷（oxapenams）又称棒烷（clavams），音译克拉维烷，是青霉烷的硫被氧取代的化合物，可作为一类抗生素的母体结构。
+- [MYO1B](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0a1723606.html) — MYO1B (化学式为：C5929H9391O1689N1649S37)是一个位于人类2号染色体上的基因，编码一种隶属肌凝蛋白超家族的蛋白肌凝蛋白-Ib（Myosin-Ib）。MY
+- [庚酸睾酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e35aaff07e.html) — 庚酸睾酮（英語：Testosterone enanthate或 Testosterone heptanoate，也称作雄-4-烯-17β-醇-3-酮-17β-庚酸酯androst-
+- [半透膜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5bf6919681.html) — 半透膜（英語：semipermeable membrane）是一种聚合物膜，分为天然半透膜和合成半透膜。半透膜允许有特定大小、电荷等物理特性的分子或离子经渗透后被动或主动转运通过膜
+- [䏡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f4cf4e470.html) — 䏡（Proteose，也译作朊间质，朐）是一种有机化合物，是一種在消化過程中的水解過程當中，由水解酶—特别是胃蛋白酶—作用于蛋白质而形成的一种蛋白质二次衍生物，是食物蛋白和蛋白胨的
+- [呋喃糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e357c6f2b5.html) — 呋喃糖（furanose）是一类单糖的形式，其具有以4个碳原子和1个氧原子形成的五元环结构。呋喃糖也可说是：单糖分子中的C-4位羟基与C-1位醛基缩合生成五元环的半缩醛。呋喃糖的名
+- [人工酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-003edb77e4.html) — 人工酶是指人工合成的具有酶活性位点的有机分子。
+- [热凝胶多糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98a5643d90.html) — 热凝胶多糖，又名可得然胶、卡德蘭膠，是一种β-1,3-葡聚醣，是由葡萄糖組合而成的高分子聚合物。它包含了β-(1,3)-葡萄糖的殘餘物，並可經於其所構成的似水懸浮液中加熱，形成具有
+- [SQDG](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1d97d63a0.html) — 磺基-6-脫氧葡糖基二脂酰甘油（英文：Sulfoquinovosyl diacylglycerol，簡寫SQDG）是一種在很多光合生物中發現的酯類。其分子包含兩分子脂肪酸，1分子甘
+- [半纤维素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a017ded831.html) — 半纤维素（英語：Hemicellulose）是与纤维素共同存在于大多数植物细胞壁的一类杂聚多糖（基质多糖，如阿糖基木聚糖）。纤维素为晶型结构、具有一定强度和耐水解性，聚合度为700
+- [水苏糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50dd920246.html) — 水苏糖（英語：Stachyose）是一种四糖，结构式为：半乳糖—半乳糖—葡萄糖—果糖，分子式为：C24H42O21。该糖属于功能性低聚糖，不被人体消化酶完全水解，热量为1.5-2.
+- [三萜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a2fd58c58.html) — 三萜（triterpene）是由6个异戊二烯单位的碳链连接形成的萜烯，分子式 C30H48。三萜具有30个碳原子，按分子骨架内所含碳环情况，有无环到包含一至五环等多种类型，且包括其
+- [法尼基焦磷酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d07a5df1c.html) — 法尼基焦磷酸、金合欢基焦磷酸、焦磷酸金合欢酯（英語：Farnesyl pyrophosphate，FPP）是存在于β-羟基-β-甲基戊二酸单酰辅酶A还原酶途径中的一个中间产物，用于
+- [塔格糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-91846943fd.html) — 塔格糖（英語：Tagatose）在分类上属于己糖与酮糖，为D-果糖四号位碳所对应的差向异构体，存在于一些树胶的水解产物中。甜度與蔗糖相似，而產生的熱量只為蔗糖的三分之一，因此可作為
+- [消化酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07c0f2ddb3.html) — 消化酶（英語：digestive enzymes）是将聚合的高分子降解为他们的构建单元的酶类，以促进他们被身体吸收。消化酶类可在动物（及人）的消化管内找到，在那里帮助食物的消化，他
+- [N-乙酰谷氨酸合酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3140adf2a.html) — N-乙酰谷氨酸合酶（英語：N-acetylglutamate synthase）是一个催化乙酰辅酶A与谷氨酸产生N-乙酰谷氨酸的酶。
+- [N-乙酰谷氨酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-764d0fb42a.html) — N-乙酰谷氨酸（英語：N-Acetylglutamic acid，缩写为NAcGlu）自谷氨酸与乙酰辅酶A经N-乙酰谷氨酸合酶生物合成而成。精氨酸是此反应的激活剂。
+- [6-磷酸葡萄糖酸内酯酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d18cb3b659.html) — 6-磷酸葡萄糖酸内酯酶（英語：6-Phosphogluconolactonase）是戊糖磷酸途径过程中的一个酶。它将6-磷酸葡糖酸内酯转变为6-磷酸葡萄糖酸。
+- [丙二酰辅酶A脱羧酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5dd083212.html) — 丙二酰辅酶A脱羧酶（英語：Malonyl-CoA decarboxylase，又称为丙二酸单酰辅酶A脱羧酶）化学式为：C2287H3609O654N635S15，是一个与丙二酰辅酶
+- [TE缓冲液](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b813301a8.html) — TE缓冲液（英語：TE buffer）是分子生物学中常用的缓冲溶液，尤其是涉及到DNA、cDNA或RNA的步骤中。“TE”这个单词得名于其组分：Tris（常用的 pH缓冲液）及ED
+- [Α-氨基己二酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4133292306.html) — α-氨基己二酸（英語：α-Aminoadipic acid）是代谢赖氨酸和酵母氨酸的α-氨基己二酸途径的中间产物，由氨基己二酸氨基转移酶催化高异柠檬酸生成，再由氨基乙二酸还原酶还原
+- [NEUROD1](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fda9b2653e.html) — NEUROD1，（小鼠的同源蛋白質記爲NeuroD1）在人體內是NeuroD蛋白家族下的一個轉錄因子，由NEUROD1基因編碼。NEUROD1在神經系統發育中扮演重要角色，於發育中
+- [孕二醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad5507d3d1.html) — 孕二醇或孕烷二醇（英語：Pregnanediol）或称为5β-孕烷-3α,20α-二醇（5β-pregnane-3α,20α-diol）是一种孕酮在体内的无活性的代谢产物。测试尿液
+- [本胆烷二酮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9357be2ff.html) — 本胆烷二酮（英語：Etiocholanedione，也称为5β-雄烷二酮 5β-androstanedione 或本胆烷-3,17-二酮 etiocholane-3,17-dion
+- [3β-本胆烷二醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7b52ce5ea.html) — 3β-本胆烷二醇（英語：3β-Etiocholanediol，简称表本胆烷二醇 etiocholanediol，有时也称为3β,5β-雄烷二醇 3β,5β-androstanedi
+- [7-脱氢谷固醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-119c44f71f.html) — 7-脱氢谷固醇或称为7-脱氢谷甾醇（英語：7-Dehydrositosterol，半系统名：豆甾-5,7-二烯-3β-醇）是一种豆甾烷型类固醇，同时也是合成维生素D5（又称“谷钙化
+- [MYO1A](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3ff8b116c.html) — MYO1A (化学式为：C5304H8452O1530N1462S38) 是一个位于人类12号染色体上的基因，编码一种隶属肌凝蛋白超家族的蛋白肌凝蛋白-Ia（Myosin-Ia）。
+- [MYO1F](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e45faf9e0.html) — MYO1F (化学式为：C5543H8726O1622N1590S39)是一个位于人类17号染色体上的基因，該编码是一种隶属於肌凝蛋白超家族的蛋白肌凝蛋白-If（Myosin-If
+- [MYO1G](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bed1f2eaa.html) — MYO1G (化学式为：C5172H8151O1478N1521S36)是一个位于人类17号染色体上的基因，编码一种隶属肌凝蛋白超家族的蛋白肌凝蛋白-Ig（Myosin-Ig）。M
+- [YTHDF2](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9d92920ad.html) — YTHDF2是一个位于人类第1号染色体上的基因，编码一种属于YTH蛋白质超家族下的蛋白YTHDF1（YTHDF意为“YTH结构域家族”（YTH domain family））。YT
+- [呋喃核糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1e3982b62.html) — 呋喃核糖（英語：Ribofuranose）是指一種含有呋喃（furan）環結構的五碳糖（也稱核糖）。是許多生物化合物的組成物，例如與嘧啶或嘌呤組成核苷的核糖，就是呋喃核糖。此外本身
+- [沙鮑弱氏瓊脂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d4dc944d02.html) — 沙鮑弱氏瓊脂（英語：Sabouraud's agar）是一種瓊脂培養基的配方，擁有蛋白腖和葡萄糖為其營養成分，用于於皮肤癣真菌及其他真菌的培养。它之所以抑制一般的細菌生長是因為它的
+- [二肽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a784869ceb.html) — 二肽（Dipeptide），亦作雙肽或二胜肽，是一種由兩個氨基酸藉由一個肽鍵組成的多肽，利用二肽醯肽酶分解多肽可得到二肽。食物中的蛋白質進入動物的消化系統時會被分解成二肽和氨基酸，
+- [丙酮酸羧化酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92aef63659.html) — 丙酮酸羧化酶,化學式為:C5675H8960O1669N1580S48Mn属于连接酶类的酶，催化（根据不同的物种）丙酮酸的可逆羧基化，形成草酰乙酸。
+- [S-腺苷高半胱氨酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-967cf699c1.html) — S-腺苷-L-高半胱氨酸（英語：S-Adenosyl-L-homocysteine，简称为SAH）是一种氨基酸衍生物，在大多数生物体中的一些代谢途径中有着重要的作用。这是一个合成半
+- [4-羟苯丙酮酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ed9f66cc8.html) — 4-羟苯丙酮酸 (英語：4-Hydroxyphenylpyruvic acid，4-HPPA)是一种苯丙氨酸的代谢中间产物。苯丙氨酸的侧链被苯丙氨酸羟化酶羟化成为酪氨酸。酪氨酸再由
 
 ### 人名疾病（69 条）
 - [亞斯伯格症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-740f61df9e.html) — 亞斯伯格症候群（英語：Asperger syndrome，簡稱AS）曾是广泛性发展障碍（PDD）中的一种综合症，現已歸納孤独症谱系障碍（ASD），並且不再是世界衛生組織的《國際疾病
@@ -3161,141 +3317,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [花式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0204a403ff.html) — 花式（英語：floral formula）是一套表示花卉结构的记号，使用数字、字母和各种符号以简明的形式表达花各部分的组成、数目等特征信息。花程式可以用来描述特定物种或更高等级分类
 - [小梗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d318d606a.html) — 在生物學上， 小梗是一種小型支撐結構。
 - [根茎类蔬菜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6840ca3257.html) — 根茎类蔬菜或简称根菜，是指作為蔬菜食用的植物根部以及地下茎。 這些蔬菜以其高營養價值而聞名，特別是富含膳食纖維、維生素和礦物質。它們也是生物活性物質的重要來源，例如多酚和類胡蘿蔔素
-- [鳞茎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf8bf8e968.html) — 在植物学，鳞茎是一个带有肉质叶或叶基的短茎，其功能是在休眠期间作为养分贮藏器官。鳞茎是植物的一种變態莖，形狀通常為圓或橢圓形。真的莖在中心部份，直立，长得又短又粗，茎的外部生有许多
-- [子房](https://feng20100326.github.io/obscure-knowledge/entries/wiki-733abd67da.html) — 子房是被子植物生长种子的器官，为一中空结构，位于雌花器的花柱下方，一般略为膨大。子房内由心皮围成的空腔叫子房室，一个子房可具有一个或多个子房室，每室内含有一至多个胚珠，胚珠受精后可
-- [葉柄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f0a126d7a7.html) — 葉柄（Petiole；/ˈpiːtioʊl/）是一個植物學的名詞，指连接葉片与節點的部分。這部分通常都與莖有着相同的内部構造。在葉柄兩側的延伸部分叫作托葉，如果這些托葉呈鞘狀捲曲起
-- [雌花器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f54e93487.html) — 傳統上稱為 雌蕊（pistil）的構造，現在稱為 雌花器（gynoecium），或譯為 雌蕊群，為被子植物花中的心皮的總稱。以往把較典型形態的花中，由子房、花柱、柱頭等部位構成者，
-- [岩生植物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d44427cfd8.html) — 岩生植物（英語：Lithophytes），也稱為石生植物、岩表植物，是植物的一種形態，生長在岩石表層或裡面。岩生植物仰賴苔蘚、雨水中的養分、枯落物，以及它們自身的枯萎組織等物來維持
-- [树皮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e2e59c8ac.html) — 树皮（bark）是木本植物（包括但不限于树）的茎和根最外面的部分。狭义的树皮包括周皮（木栓、木栓形成层和栓内层）以及外围的各种死组织；广义的树皮还包括韧皮部。
-- [樹幹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d9da6bbd5.html) — 树干是木本植物的莖，也是樹木的主要結構。樹幹的木質部分包含心材和邊材。心材雖已死亡，仍提供結構支撐；邊材則負責運輸和儲存養分。形成層將木材與樹皮分隔開來，樹幹的直徑由此逐漸增粗。樹
-- [胚乳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e2fc2adf6.html) — 胚乳（endosperm）是種子植物種子的一部分，為種子主要的養分儲存處。被子植物的胚乳由精核和胚珠中的兩個極核在雙重受精時結合而成，具有三套染色體（3N）。一般所指的胚乳都是內胚
-- [配子體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3668a5a64e.html) — 配子體（英文：gametophyte）為行世代交替的植物及藻類中，處於單倍體的多細胞階段。配子體會進行有絲分裂產生配子（可能是雄配子、雌配子或兩者皆產生，依種類不同）。配子結合後產
-- [花梗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f603761672.html) — 花梗（英語：pedicel）是在花序中支持单朵花的一段小柄，或者禾本科植物花序中小穗的柄。有时为了与总花梗区分而称为小花梗。单生花的总花梗常常简称花梗，但需要注意单生花的花梗对应的
-- [花被片](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4ab38e5dc.html) — 花被片（Tepal）是花被的一部分，包括花瓣和萼片。花被片一词常用于当花被的形状和颜色相似时。
-- [发芽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-862a1ec291.html) — 發芽（Germination）是指植物從種子中或真菌從孢子中發出的過程。在園藝上多指的是胚根從種皮突出的狀態，但廣義來說，發芽可以指任意一個從小的存在或生殖细胞展開擴大的過程。
-- [柱頭 (花)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-439fda1da9.html) — 柱頭（英語：stigma）位於花的心皮（或多個心皮愈合）的頂端，以花柱連接子房。傳粉時花粉落到柱頭上，並萌發出花粉管以到達胚珠。柱頭通常具有粘性，並演化出各種不同有利於接受花粉的形
-- [花柱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eeb57f8ef7.html) — 花柱（英語：style），是花中雌蕊的一部分，連接柱頭與子房。花柱通常為管狀，並可為空心或實心。花粉管在柱頭萌發後生長經過花柱內部而到達胚珠，在一些例子中花柱也負責執行孢子體自交不
-- [苞片](https://feng20100326.github.io/obscure-knowledge/entries/wiki-348802d6b1.html) — 在植物學中，苞片指長在單生花或花序的柄梗處，且在花萼以下正常營養葉以上的變形特化葉。常位於生殖構造（單生花、花序、毬果果鱗）的柄梗基部，但也有異位的著生。一般退化而比其營養葉小型且
-- [柔荑花序](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8504ceb9d3.html) — 柔荑花序（catkin；亦作ament），又写成葇荑花序或尾狀花序，是无限花序的一种、总状花序的變體，花轴上着生许多无柄或短柄的单性花（雌花或雄花），有花被或缺花被。有的花轴柔软下
-- [托葉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47b01bcaf8.html) — 托葉（拉丁語：stipula）是卡爾·林奈 提出的一個植物學術語，指葉柄基部或葉腋連接莖與葉的組織，主要分為腋生托葉（Axillary Stipule）與側生托葉（Lateral 
-- [植物拟态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc3a744745.html) — 植物拟态是一个演化生物学概念，指植物体在生理或形態上演化成類似其他生物，以增加其适应度的現象。因实验资料和學術研究稀少的缘故，对于植物拟态的研究远远落后于对动物拟态的研究。一般認為
-- [樹枝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e418068b6.html) — 樹枝（twig），或作尾枝、小枝、細枝、新枝或嫩枝，在植物學或樹藝學指的是不論喬木或灌木的幼枝。
-- [芽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13026bc185.html) — 芽是植物新生長的部位（幼体），可发育成茎、枝、叶、花；包括種子發芽（胚芽）、莖頂芽、葉腋芽、不定芽等等。芽形成后，可在休眠状态下保持不变一段时间，或可立即形成苗或枝梢。
-- [变态器官](https://feng20100326.github.io/obscure-knowledge/entries/wiki-674a9660e0.html) — 变态器官是有些植物的某些器官因為适应不同的环境，行使特殊的生理功能，其形态结构发生了变异。花可视为节间缩短并具繁殖能力的茎的变态，而其节结构也可看作是叶的高度变态。
-- [花莛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-479e327106.html) — 花莛（英語：scape），亦作花莛儿、花葶，是从地表或其他基质表面抽出的花序梗或总花梗，一般长在地下茎（如根茎、块茎、鳞茎、球茎等）或极短的地上茎上。花莛无叶，苞片缺失、稀少或集中
-- [被丝托](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f38d5e1a50.html) — 被丝托（英語：hypanthium）是被子植物中部分花的一种构造，指花被、雄蕊的基部与花托延伸部分愈合而成的一种盘状、碗状、杯状或筒状结构。
-- [Shoot](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf4a0298c8.html) — shoot是一个植物学术语，因其有多种含义，故尚无固定中文译名，在不同语境下译为“嫩枝”、“嫩部”、“芽”、“茎”、“枝”、“梢”、“苗”、“櫱”、“萌”、“条”、“冠”、“地上部
-
-### 建築風格（61 条）
-- [建筑风格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e1850f74c.html) — 建筑风格（英語：Architectural style），或稱建築样式，一般认为是一种区域性的或者国际性的建筑物的风格，是对某一建筑师、建筑学校或者历史时期建筑特色的描述。
-- [高技建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d27d58f3a.html) — 高技建筑（英語：high-tech architecture），其流派也称为结构表现主义，是一种在1970年代出现的晚期現代主義建筑风格，它将高科技产业和技术元素融入建筑设计中。高
-- [瑪雅復興式建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2114daf736.html) — 瑪雅復興式建築（英語：Mayan Revival architecture），亦指在1920年代和1930年代期間於美洲流行的一種現代建築風格，其靈感來自前哥倫布時期中美洲文化的建
-- [拜占庭式建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78df9a1f51.html) — 拜占庭式建筑，指的是拜占庭帝国时期的建筑风格。在古罗马巴西利卡式的基础上，融合了东方（主要是波斯、两河流域、叙利亚等）艺术，形成了新的风格。对后来的东欧建筑和伊斯兰教建筑有很大影响
-- [帕拉第奧式建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa3a584633.html) — 帕拉第奧式建筑（英語：Palladian architecture）是一种欧洲的建筑风格。这种风格灵感来源于文艺复兴晚期威尼斯建筑师安德里亚·帕拉第奥（Andrea Palladi
-- [有機建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1cc51ebe3.html) — 有機建築是一套有關建築的哲學。其主張要藉由建築設計促進自然環境與人類居所間的和諧。將建築、傢俱擺飾以及周遭環境很好地整合成整體、彼此相關聯的組成。
-- [摩尔式建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff736aab4a.html) — 摩尔式建筑是一种建築風格，也是马格里布、摩洛哥和伊比利亚半岛生活的摩尔人的建筑文化传统。
-- [复兴式建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df59392377.html) — 復興式建築（英語：Revivalism）是指運用那些在鼎盛時期與復興時期之間已遭廢棄或擱置的元素，以呼應先前建築時代的風格。在較狹義的定義中，復興主義特指西方建築史上自18世紀中葉
-- [民族浪漫风格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df477c531a.html) — 民族浪漫风格（英語：National Romantic style）是一种在19世纪末至20世纪初流行于北欧的建筑风格。它是民族浪漫主义的组成部分，通常也被视为新艺术运动的一种形式
-- [文艺复兴建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c92b20d0d3.html) — 文艺复兴建筑是在公元14世纪在意大利随着文艺复兴这个文化运动而诞生的建筑风格。基于对中世纪神权至上的批判和对人道主义的肯定，建筑师希望借助古典的比例来重新塑造理想中古典社会的协调秩
-- [荷兰风格派运动](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8dcb7ba5c6.html) — 荷兰风格派运动（英語：De Stijl，發音：[də ˈstɛil]），主张纯抽象和纯朴，外形上缩减到几何形状，而且颜色只使用紅、黃、藍三原色與黑、白二非色彩的原色。也被称为新塑造
-- [巴洛克建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-113097ca8a.html) — 巴洛克建築是一種極具裝飾性的建築風格，起源於十七世紀的意大利，並逐漸傳遍歐洲。它將原本羅馬人文主義的文藝復興建築，添上新的華麗、誇張的風氣，彰現出國家與教會的專制主義的豐功偉業。此
-- [后现代主义建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-455c63bd0c.html) — 後現代主義建築（英語：Postmodern architecture）為起源於1960年代的一種建築風格和建築思潮，其被視為對現代主義建築，尤其是以勒·柯布西耶（Le Corbus
-- [哥特式建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-371b69a86d.html) — 歌德式建築（法語：Architecture gothique, 英語：Gothic architecture），或譯作歌德式建筑，是一種興盛於歐洲中世紀高峰與末期的建築風格。它是由
-- [丹麥式設計](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25d3cc68a0.html) — 丹麥式設計（英語：Danish Design）是一個常被用來描述功能主義式的設計和20世紀中期發展出的建築風格。受德國包豪斯學派的影響，很多丹麥設計師結合極簡主義和功能主義，使用了
-- [喬治式建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bba7e98e1d.html) — 喬治式建築（英語：Georgian architecture）是指1720年和1840年之間，在大多數英語系國家出現的建築風格。出現時期約為漢諾威王朝前四位英國君主（喬治一世、喬治
-- [和洋折衷建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64d4fb15e5.html) — 和洋折衷建築（日語：和洋折衷建築／わようせっちゅうけんちく，羅馬化：Wayō secchū kenchiku）是近代日本折衷日式建築及西洋式建築要素的建物。也稱作和洋折衷樣式。
-- [極權主義建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-679c6031b1.html) — 极权主义建筑是指极权主义政权所创造的建筑类型。极权主义建筑往往被设计成宏伟壮观、体量巨大，以描绘出一种力量、威严和阳刚之感。
-- [西班牙巴洛克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d92597243c.html) — 西班牙巴洛克，是17世紀和18世紀期間，在西班牙土地上普遍存在的一種建築風格。是當地建築傳統和歐洲巴洛克風格相結合的結果。
-- [结婚蛋糕风格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2b07d0e3d.html) — 建筑的结婚蛋糕风格（wedding-cake style）是英文俗称，指有多层退台的建筑，就像结婚蛋糕的形状一般。结婚蛋糕也用来比喻装饰奢华的建筑，如同蛋糕上的糖霜。
-- [意大利自由风格建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8ebca4ce0.html) — 意大利自由风格（Stile Liberty）在意大利不同地区也被称为新艺术（Arte Nuova），现代艺术（Arte Moderna）或者花样艺术（Arte Floreale）。
-- [西班牙传教风格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9faf0addd0.html) — 使命复兴式建筑（英语：Mission Revival Architecture），西班牙传教风格（英语：Spanish Missions）加州使命式建筑或直接缩写为使命式建筑（英语
-- [阿兹特克建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f52a758f9f.html) — 阿兹特克建筑指的是阿兹特克文明发展起来的中美洲建筑的晚期形式。对这种建筑风格的了解来源于现存的阿兹特克建筑。现存的阿兹特克建筑特点为材料坚固，建造技艺高超，正是如此这些建筑屹立数个
-- [木屋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4286c5574f.html) — 木屋，有時也稱為瑞士木屋，是一種源自歐洲阿爾卑斯地區的建築或住宅類型。木屋由木材建造而成，屋頂厚重且坡度平穩，屋簷與房屋正面呈直角。
-- [現代性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-880f298967.html) — 现代性（英語：modernity）是指現代社會的性質或特徵。
-- [純粹主義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1c695e875.html) — 純粹主義（Purism，1920年-1925年），這种現代主義藝術又名後立體派（Post Cubism）。在藝術繪畫史上短暫。以幾何關係和構圖上的技巧在知覺的透明性上把主體形狀義意
-- [畢德麥雅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41367b64c4.html) — 畢德麥雅（德語：Biedermeier）時期是指德意志邦聯諸國在1815年（維也納公約簽訂）至1848年（歐洲之春開始）的歷史時期，現則多用指文化史上的中產階級藝術時期。
-- [新文藝復興建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b925a07845.html) — 新文藝復興建築（英文：Renaissance Revival 或 Neo-Renaissance）是指十九世紀的一種建築風格，靈感來自十五世紀意大利的文藝復興建築。
-- [宗 (建筑)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd32625853.html) — 宗（藏語：རྫོང་，威利转写：rDzong，英文又作Jong，Dzong）是喜马拉雅山地区的一种传统建筑风格，类似于城堡、要塞，主要分布于西藏、不丹。该建筑规模较大，外面是高耸的
-- [帝政风格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c20fcaba72.html) — 帝政风格（法語：Style Empire；英語：Empire style），又译帝国风格、帝政式，指的是一种是19世紀早期的建築、家具、裝飾藝術和視覺藝術的設計風格，在1799年至
-- [未來主義建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f9b025c21.html) — 未來主義建築是20世紀初期起源於意大利的建築形式，特點是反歷史主義，多運用長線條，象徵速度，運動，緊迫性和抒情性。它是未來主義藝術運動的一部分，由詩人菲利波·托馬索·馬里內蒂於19
-- [世纪中期现代主义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-397cd18c39.html) — 世纪中期现代主义（英語：Mid-century modern）是指20世纪中期的1933至1965年，在美国发展的现代主义设计风格，涵盖建筑设计、室内设计、产品设计及图形设计等领域
-- [复古未来主义](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8883cf51e.html) — 复古未来主义（英語：Retro-futurism）是指当代艺术中对早期的未来主义设计风格的模仿。该设计风格将复古风格和具有科技色彩的未来主义风格相结合，通常反映了早期艺术家对未来的
-- [亚美尼亚建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c043fddf9.html) — 亚美尼亚建筑，一种形成于小亚细亚东部亚美尼亚高原的人类居所建筑风格，主要为亚美尼亚人所使用。亚美尼亚式建筑的最高成就一般被认为是它的中世纪教堂，它影响了西方教堂的建筑风格，但也恰恰
-- [新穆德哈尔建筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2977a0104.html) — 新穆德哈尔建筑是摩尔复兴建筑的一种，风行于伊比利半岛，少见于伊比利亚美洲。此建筑风格于19世纪末和20世纪初开始出现在马德里和巴塞罗那，随后引起了风潮，并迅速蔓延到西班牙和葡萄牙的
-- [銀匠式風格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ac064807b.html) — 銀匠式風格（西班牙語：Plateresco）是一種流行于西班牙帝國時代，前承哥特式，後啓文藝復興式的藝術風格，在建築領域尤其著名。其流行時間達兩世紀，在神圣罗马帝国皇帝查理五世治下
-- [火焰式](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5152078875.html) — 火焰式（法語：Flamboyant）是一种晚期哥特式建筑的华丽风格，1350年左右开始在法国兴起，最终于16世纪初被文艺复兴建筑所取代。这一术语最初由厄斯塔什-亚森特·朗格卢瓦提出
-- [納粹建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-90e27bd33b.html) — 纳粹建筑，即德国国家社会主义时期建筑，是纳粹德国从1933年到1945年垮台前所提倡的建筑風格。纳粹建筑有以下三种型式：一种遵循简约古典主义（以阿尔伯特·施佩尔的设计为典型），另一
-- [伊麗莎白式建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a27d90658.html) — 伊麗莎白式建築（英語：Elizabethan architecture）是英格蘭和愛爾蘭女王伊麗莎白一世治下（1558–1603）形成的一種建築風格，時間上介於都鐸式建築和詹姆斯一
-- [奠基時代](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d3adba8bd.html) — 奠基時代（德語：Gründerzeit，德語發音：[ˈɡʁʏndɐˌtsaɪt]）是指的19世紀德國和奧地利在1873年股市大崩盤之前的階段。中歐地區的工業化始於1840年代，以此
-- [烏克蘭巴洛克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3671b11a3e.html) — 烏克蘭巴洛克，或稱哥薩克巴洛克或馬澤帕巴洛克，是17世紀和18世紀期間，在烏克蘭土地上普遍存在的一種建築風格。是當地建築傳統和歐洲巴洛克風格相結合的結果。
-- [葡萄牙巴洛克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b492eda810.html) — 葡萄牙巴洛克，是17世紀和18世紀期間，在葡萄牙土地上普遍存在的一種建築風格。是當地建築傳統和歐洲巴洛克風格相結合的結果。由於約翰五世和若澤一世在位期間增加了黃金和鑽石的進口，這個
-- [加泰隆尼亞現代主義](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ba9a77ff8.html) — 加泰羅尼亞現代主義（加泰罗尼亚语：Modernisme català，意為現代主義）也被稱為加泰羅尼亞新藝術運動，是一種指位於加泰羅尼亞於19世紀末和20世紀初發展的現代主義建築、
-- [峇里島建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-60266b2876.html) — 峇里島建築是一種在印度尼西亚峇里島的峇里人發展的一種鄉土建築。受到峇里文化影響，並經由古代爪哇文化中介而發展的建築傳統，其中包含古峇里島本土建築的前印度教建築元素。該建築的發展歷經
-- [曼紐式風格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce7909cd89.html) — 曼紐式風格（葡萄牙語：estilo manuelino，發音：[ɨʃˈtilu mɐnweˈlinu]；又译 曼紐林 或 曼努埃尔 ）也稱葡萄牙晚期哥特式風格，是葡萄牙特有的建築風
-- [第二帝國風格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1caf24c7d9.html) — 第二帝國風格（Second Empire style），亦稱為拿破崙三世風格（Napoleon III style），是一種高度折衷主義和裝飾風藝術建築和裝飾風格。因起源於法蘭西第
-- [瑞士木屋風格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d3a4a4b3e.html) — 瑞士木屋風格（德語：Schweizerstil，挪威語：sveitserstil）屬於後期歷史主義建築風格，其設計靈感源自瑞士及中歐阿爾卑斯山區農村的木屋。這座風格的建築特徵在於擁
-- [构成主义 (艺术)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9da0cf768e.html) — 构成主义（俄語：конструктивизм，羅馬化：konstruktivizm）是20世纪早期发源于俄罗斯的艺术运动，由弗拉基米尔·塔特林和亚历山大·罗琴科于1915年创立。构
-- [解構主義建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62e3d6f5ae.html) — 解構主義建築（英語：Deconstructivism）是一个从1980年代晚期開始的後現代建築思潮。特点是对建筑整体的破碎化、解体化，通过外观的处理，运用非線性或非歐幾里得幾何的設
-- [伊斯蘭建築](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f9b7c382a.html) — 伊斯蘭建築（阿拉伯語：عمارة إسلامية）是伊斯兰艺术的重要形式之一，包括了从伊斯蘭教建教至今，在伊斯兰文化圈地区内各种建筑的一种风格样式。
-
-### 代谢（61 条）
-- [酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c4a71deab.html) — 酶（enzyme，Enz，E）又稱酵素，是自然界存在或人工合成，具有催化特定化学反应的生物分子（生物催化剂，biocatalyst）。自然界绝大多数酶的本质是蛋白质且为生物大分子，
-- [异化作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-408ffbea89.html) — 异化作用（英語：Catabolism），又稱作分解代謝，是生物的新陈代谢途径，将分子分解成更小的单位，并被氧化释放能量的过程，或用于其他合成代谢反应释放能量的过程。 异化作用将大分
-- [乙酰辅酶A](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3061cfa0a0.html) — 乙酰辅酶A（acetyl coenzyme A，acetyl-CoA）是乙酰基（CH3CO-）与辅酶A的结合产物，属于乙酰基的活化形式。
-- [胰高血糖素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6feb99c456.html) — 升糖素（拉丁語：Glucagon）又稱升糖素，是一种由胰脏胰岛α-细胞分泌的激素，由29个氨基酸组成直链多肽，分子式为：C153H225N43O49S。分子量为3485道爾頓。它提
-- [化能合成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74d81b8c84.html) — 化合作用或化能合成（英語：chemosynthesis）是一些自養生物通过氧化周边环境中的無機物（如氫氣、硫化氫和亚铁）获取化學能將简单的含碳化合物（如二氧化碳和甲烷）固碳合成可储
-- [代謝疾病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9b01abbeef.html) — 代謝疾病(代謝病)是一種影響人類（或動物）細胞生產能量的障礙，又稱為新陳代謝失調症。大部份代謝疾病都是遺傳性疾病，而有部份是從飲食、毒素、感染等而有。遺傳性的代謝疾病一般稱為先天性
-- [遗传性代谢缺陷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-292d835e3c.html) — 遗传性代谢缺陷（英語：Inborn error of metabolism）在新陳代謝過程中，除了製造出營養外，如果身體未能將食物其他部份成功代謝成為可以從排泄器官（如消化系統，泌
-- [酶抑制剂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67c9b9dbc6.html) — 酶抑制剂（enzyme inhibitor）或酶抑制物，是一类特异性作用于或影响酶的活性中心或必需基团，导致酶活性下降或丧失，进而降低酶促反应速率的物质。
-- [烯醇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-658d8d9263.html) — 烯醇（Enol）指的是双键碳上连有羟基的一类化合物，其（下图右）与羰基化合物（下图左）成互变异构：
-- [基础代谢率](https://feng20100326.github.io/obscure-knowledge/entries/wiki-871539f896.html) — 基础代谢率（英語：basal metabolic rate，首字母缩写BMR）是指在自然温度环境中，恆温動物（比如人）的身体在非劇烈活动的状态下，处于非消化状态，维持生命所需消耗的
-- [脂肪酸合酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae79481517.html) — 脂肪酸合酶（英語：Fatty acid synthase）是一个具有多种功能的酶系统，在哺乳动物中，分子量为：273kDa，化学式为：C12180H19279O3608N3384S
-- [胆红素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2fd823400.html) — 胆红素（英語：Bilirubin）是胆色素的一种，是人類胆汁的主要色素，呈橙黄色。它是体内血基質的主要代谢产物，有毒性，可对大脑和神经系统引起不可逆的损害，但也有抗氧化剂功能，可以
-- [酮体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd45b86c65.html) — 酮体（英語：Ketone bodies）是脂肪酸在肝内β-氧化时特有的中间代谢产物，它包括丙酮、乙酰乙酸和β-羟丁酸三种化合物。不过严格意义上来讲，β-羟丁酸是一种羟基酸，而非酮类
-- [飢餓反應](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7d84e8868.html) — 飢餓反應（starvation response）是動物（包括人類）的一組適應性生化和生理變化，由缺乏食物或極度體重減輕引發，其中身體試圖通過減少燃燒的卡路里量來節省能量。當營養物
-- [色氨酸代谢](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5b9582b8ff.html) — 色氨酸是一种必需的蛋白氨基酸。分子中包含一个亲脂的吲哚芳香环系。色氨酸是色胺、5-羟色胺和褪黑素的制取前体。转化产物2-氨基-3-羧基粘康酸半醛也是维生素B3的合成前体。
-- [丙二酰辅酶A](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db65808807.html) — 丙二酰辅酶A（英語：Malonyl-CoA，或称为丙二酸单酰辅酶A）是一种辅酶A的衍生物。
-- [代谢网络](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5a659b496.html) — 代谢网络（英語：metabolic network）是完整的一决定细胞生理学和生物化学属性的整套代谢与物质过程。这些网络包含了代谢的化学反应以及指导这些反应的调整性相互作用。
-- [初级代谢产物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4f89e6640.html) — 初级代谢产物（英語：primary metabolite，或称为初生代谢产物）是一种直接涉及到正常生长、发育与生殖的代谢产物。它通常在生物体中执行生理功能（即内在功能）。初级代谢产
-- [细胞色素P450](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d6408a475.html) — 细胞色素P450（英語：cytochrome P450，缩写 CYP）是包含血基質（heme）作为辅因子的一个庞大的酶超家族，具单加氧酶功能。在哺乳动物中，这些蛋白质氧化类固醇、脂
-- [胆色素原](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b728560346.html) — 胆色素原（英語：Porphobilinogen，亦称为卟胆原，简称为PBG）是一种作为卟啉(Porphyrin)生物合成中间体的吡咯(Pyrrole)衍生物，而卟啉(Porphyr
-- [糖原分解](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43eef79f97.html) — 糖原分解是指由糖原分解成为葡萄糖-1-磷酸（G-1-P）及葡萄糖的过程，即糖原支链的异化作用。此反应的化学实质是链最末端的葡萄糖残基被磷酸化，进而以单体葡萄糖形式脱离糖原链。在生物
-- [前体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1359c8a3a.html) — 前體（英文：precursor）又稱前驱体、前驅物、先質，在化学领域，前体是一种可以参与化学反应的化学物质，其反应结果是生成另一种化学物质。一个简单的例子是，甲烷可称作一氯甲烷的前
-- [Leloir途径](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a545c2b13.html) — Leloir途径（英語：The Leloir pathway）是降解D-半乳糖的代謝途徑，以其发现者卢伊斯·弗德里科·莱洛伊尔（Luis Federico Leloir）命名。
-- [脂肪酸合成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c3d309b31.html) — 脂肪酸合成是指利用乙醯輔酶A以及丙二醯輔酶A經過脂肪酸合酶的催化，反應合成脂肪酸的過程。這對細胞和生物體內的脂肪生成作用與糖解作用是相當重要的一項流程。該過程發生在細胞的細胞質中。
-- [活性代謝產物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b782470ebe.html) — 活性代謝產物（英語：active metabolite）是藥物經代謝後產出，具有生理活性的分子。
-- [代謝產物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9564b75f61.html) — 代謝產物（英語：metabolite）又稱代謝物，是代謝的中間或最後產物，通常指的是小分子。它们有諸如作為燃料、結構、訊號、刺激、抑止酵素（通常作為酵素的輔因子）、防衛或作用在其他
-- [二氢卟吩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2408fd0b99.html) — 有机化学中，二氢卟吩是一种大型杂环化合物，具有一个芳香环作为核心，由3个吡咯与一个吡咯啉通过四个=CH-连接而成。不同于卟吩或卟啉的中央芳香环结构，二氢卟吩的芳香性不是通过环的整体
-- [酮症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77eafbabc8.html) — 酮症是一種代謝狀態，當體內的葡萄糖不足時，肝臟會將脂肪轉換成脂肪酸與酮體，取代原本由葡萄糖負責的能量來源。當血中酮體的含量大於0.5mM，且有長時間的低血糖及低胰島素含量，即為『酮
-- [嘧啶代謝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3dbe40ff2.html) — 嘧啶代謝是指一系列以嘧啶（衍生物）作為底物或代謝產物而進行的代謝途徑。在生物中自然存在的嘧啶環如組成嘧啶核苷酸的嘧啶鹼基，以及乳清酸（並非標準鹼基之一，但有著相近結構，因此可被修飾
-- [視覺光轉導](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0d94eae3e.html) — 視覺光轉導（visual phototransduction）是視覺系統的光感受器将光能转变为电信号并传至视觉中枢的生物化学过程，属一种感覺轉導。
-- [間接熱量測量法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd94c7184e.html) — 間接熱量測量法（indirect calorimetry）是藉由測量生物體之二氧化碳和含氮廢物（一般而言，水生生物是氨，陸地生物是尿素）的產生量，或是藉由測量生物體消耗的氧氣，計算
-- [代谢流量](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40007313ac.html) — 代谢流量或代谢通量是分子通过代谢途径的周转速率。在細胞內，流量由途徑中涉及的酵素調節不同條件下途徑的活性，對於所有代謝途徑至關重要。因此，流量在代谢网络建模中非常受关注，通过流量平
-- [磷酸原](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e6aed5e085.html) — 磷酸原，是一类能够储存高能量的储能化合物，主要存在于动物的肌肉组织中。这类化合物可以将高能磷酸盐的浓度维持在一定范围内，并避免三磷酸腺苷（ATP）浓度过高。在肌肉组织突然需要大量能
-- [羧肽酶A](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8066aa2283.html) — 羧肽酶A通常指胰腺外肽酶，它能水解C端具有芳香族或脂肪族侧链的残基的肽键。目前该领域大多数学者将其称为CPA1，而将另一种相关的胰腺羧肽酶称为CPA2。羧肽酶A₁（CPA1）分子式
-- [胍丁胺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f26a3fa2df.html) — 胍丁胺（英語：Agmatine），又稱4-氨基丁基胍，（4-aminobutyl-guanidine），由阿爾布雷希特·科塞爾於1910年發現。  它是一種由胺基酸精胺酸天然產生的
-- [核苷酸糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f61ea21bd6.html) — 核苷酸糖是一種單醣的活化形式，由核苷二磷酸或核苷一磷酸與單醣組合而成。它們作為糖基供體，參與蛋白質糖基化、糖脂修飾、糖原生成及細胞壁多糖合成等代謝過程。
-- [辅酶A](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c18d035b3.html) — 辅酶A（coenzyme A，CoA，SHCoA，CoASH）是维生素泛酸的一种辅酶形式，其结构属于硫醇类，由泛酸、腺嘌呤、核糖核酸、磷酸等组成，在代谢中作为酰基的载体，这些酰基连
-- [同化作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bc29951321.html) — 同化作用，又称为合成代谢，是指生物体利用能量将小分子合成为诸如DNA、RNA，以及脂质等大分子的一系列代謝途徑。合成大分子是熵减的过程，因此合成代谢属吸能反应，需要提供额外的能量。
-- [蛋白酶解](https://feng20100326.github.io/obscure-knowledge/entries/wiki-32512520a5.html) — 蛋白酶解（英語：proteolysis）或蛋白水解，是借由蛋白酶、肽酶水解蛋白质，使其降解为较小的肽类或氨基酸的过程。通常情况下，被水解的都是肽键，且在蛋白酶的作用下进行，因此常称
-- [同化 (生物学)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ccfe23ed27.html) — 同化（Assimilation）是五個生物体代谢(進食、消化、吸收、同化和排便)当中的一个重要过程，作用是把消化后的营养重新组合，形成有机物和贮存能量的过程。因為是把食物中的物質元
-- [核酶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fea5b48d2.html) — 核酶（英語：ribozyme），亦稱核糖核酸酵素、RNA酵素，是具有催化特定生物化学反应的功能的RNA分子，类似于蛋白质中的酶。
-- [氮循环](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15fa3c4594.html) — 氮循环（英語：nitrogen cycle）是描述自然界中氮单质和含氮化合物之间相互转换过程的生态系统的物质循环。
-- [过氧化物酶体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1dd41507ab.html) — 过氧化物酶体（英語：peroxisome）是一种被称为酶体的细胞器，几乎存在于所有真核细胞中。它们参与非常长链脂肪酸，支链脂肪酸，D-氨基酸和多胺的异化作用，活性氧类的还原-尤其是
-- [脫氨作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a74a2ef8f.html) — 脫胺作用（英語：deamination，亦可称为脱胺基），是指移除分子上的一個氨基。人類的肝臟經由脫氨作用將氨基酸分解，當氨基酸的氨基被去除之後，會轉變成氨。由碳及氫所組成的殘餘部
-- [卟啉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b07a203b4.html) — 卟（bǔ） 啉（lín）（英語：Porphyrin）又称紫质，是一类由四个吡咯类亚基的α-碳原子通过次甲基桥（=CH-）互联而形成的大分子杂环化合物。其母体化合物为卟吩（porph
-- [硝化细菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51b8f1d12f.html) — 硝化细菌（英語：nitrifying bacteria）是一群好氧的化能自營生物之統稱，细菌能通过食用无机氮化合物生长。硝化細菌以二氧化碳为碳源，通过代谢将氨或铵盐氧化成硝酸盐。硝
-- [肌酸酐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8efe040f25.html) — 肌酸酐（英語：Creatinine）又称肌酐，是肌酸和磷酸肌酸代谢的终产物，它主要由肌肉中磷酸肌酸的非酶促反应生成。
-- [代谢物组学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f767a3e9b6.html) — 代谢物组学（英語：metabolomics）是涉及代谢产物、小分子底物、中间体和细胞代谢产物的化学过程的科学研究。具体而言，代谢物组学是“对特定的细胞过程遗留下的特殊化学指纹的系统
-- [生酮作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47a97c35b5.html) — 生酮作用（英語：Ketogenesis，又称酮体生成）是指脂肪酸降解过程结果所致的酮体生成过程。
-- [氨基酸合成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce36f7cefc.html) — 氨基酸合成是生物代谢过程中由其他化合物合成各种氨基酸的一系列酶促生化反应。
-
-### 地质小作品（60 条）
-- [成铁纪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-214e695d5d.html) — 成铁纪（Siderian，符号PP1）是地质时代中的一个纪，开始于同位素年龄2500±0百万年（Ma），结束于2300±0Ma。
-- [亲西伯利亚构造域](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d4cf37324.html) — 亲西伯利亚构造域是中元古代中国四个构造域之一，早古生代（寒武纪、奥陶纪、志留纪的合称）中国五个构造域之一，因为属于这个构造域的各地块的构造运动、古生物和古地磁等特征在这两个时期与西
-- [中朝构造域](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb62b2d5b0.html) — 中朝构造域是早古生代（寒武纪、奥陶纪、志留纪的合称）中国五个构造域之一，这一构造域只含有中朝板块，故名。
-- [地台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f6d077285.html) — 地台，又称为陆台（Platform），是大陆地壳的构造单元，是地壳上相对稳定的地区，直径可达数百至数千公里，是由地槽旋回转化形成的，基本由两层结构组成，下层为褶皱基底，由强烈褶皱和
-- [岩磐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4eb1b00bec.html) — 岩磐（英語：batholith），也稱岩基、岩盤。是大塊火成侵入體。岩磐的面積通常大於100平方公里，並由深部冷卻的岩漿形成在地殼中。 岩磐幾乎總是由長英質或中性岩石如花崗岩、石英
 
 ---
 
