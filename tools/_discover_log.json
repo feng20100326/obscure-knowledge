@@ -585,6 +585,22 @@
       "结果": "已提交 PR #1140 https://github.com/composio-community/awesome-claude-plugins/pull/1140（diff 已重做成最小化：100 增 0 删）",
       "阻塞点": "等维护者审阅；他们的 marketplace.json 条目需要 source 字段，故在仓库内放了插件文件夹",
       "下一步": "盯 PR #1144 有无 CodeRabbit/维护者回应；同步把 cursor #651 的安装命令改成正确 tag"
+    },
+    {
+      "时间": "2027-01-01 14:22",
+      "目标站点": "Sagargupta16/awesome-mcp-servers（1231 stars，精选 MCP 服务器列表）",
+      "动作": "star → fork → README 的 Search & Knowledge 分类加一行 → 本地跑 scripts/validate.py 通过 → 提交 PR（模板已填，含关联声明）",
+      "结果": "已提交并**已合并** PR #2496 https://github.com/Sagargupta16/awesome-mcp-servers/pull/2496（2027-01-01 14:24 自动合并：star 已打、三项检查全绿、仓库自带 auto-merge 机器人）",
+      "阻塞点": "旧 fork feng20100326/awesome-mcp-servers 的 parent 是 appcypher/awesome-mcp-servers（不同网络）→ PR 报 head invalid；已把旧 fork 改名 awesome-mcp-servers-appcypher（保留分支）再 fork 目标仓库",
+      "下一步": "合并后机器人会给站点生成条目链接与徽章；关注 README 行是否被 bot 重新排版"
+    },
+    {
+      "时间": "2027-01-01 14:22",
+      "目标站点": "ccplugins/awesome-claude-code-plugins（1055 stars，Claude Code 插件列表）",
+      "动作": "fork + README/README-zh 各加一行 + marketplace.json 加一条（source: github），提交已备好（24 增 0 删）",
+      "结果": "PR 提交被 GitHub 拒绝：REST、GraphQL、网页表单三条路全部 404",
+      "阻塞点": "GitHub 对该仓库拒绝我们账号创建 PR（网页端返回 Page not found），不是 token 权限问题",
+      "下一步": "不再投入；本轮改走 Sagargupta16 那条已成功的路"
     }
   ],
   "工具脚本": {
@@ -624,7 +640,8 @@
     "容器镜像发布到 ghcr.io 并公开可拉取（docker 成为可用包运行器安装命令）",
     "mcpHQ/awesome-mcp-servers issue #2344 已提交（走其 add-server issue 表单）",
     "thedaviddias/llms-txt-hub PR #3996 ✅已合并（第三笔目录落地；维护者确认裸标签已清、压缩索引可解析、分册指引正确、international 分类正确）",
-    "composio-community/awesome-claude-plugins PR #1140 已提交（Claude Code 插件市场）"
+    "composio-community/awesome-claude-plugins PR #1140 已提交（Claude Code 插件市场）",
+    "Sagargupta16/awesome-mcp-servers PR #2496 已合并（1231 stars，auto-merge 自动合）"
   ],
   "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）；mail.tm 注册（域名池已空 totalItems=0）；varunon9 / mattshumer/awesome-llm / Tsumugi / wong2（仓库 404 或 PR 端点 404）；cursor/mcp-servers 仓库已废弃（README 指向 cursor.directory），不再向其提 PR；往 best-of-mcp-servers 提 PR 必须先 star 仓库（其 CONTRIBUTING 明确要求 AI agent 先 star），且 projects.yaml 必须通过其 .prettierrc.yaml（printWidth 80 + proseWrap always）与 yamllint 80 列限制"
 }
