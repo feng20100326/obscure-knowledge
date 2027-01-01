@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **20101** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **20801** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -64,7 +64,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 1208 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 64 个分类。
+完整分类索引（全部 1272 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 64 个分类。
 
 ### 中药（176 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -3030,6 +3030,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [S-腺苷高半胱氨酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-967cf699c1.html) — S-腺苷-L-高半胱氨酸（英語：S-Adenosyl-L-homocysteine，简称为SAH）是一种氨基酸衍生物，在大多数生物体中的一些代谢途径中有着重要的作用。这是一个合成半
 - [4-羟苯丙酮酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ed9f66cc8.html) — 4-羟苯丙酮酸 (英語：4-Hydroxyphenylpyruvic acid，4-HPPA)是一种苯丙氨酸的代谢中间产物。苯丙氨酸的侧链被苯丙氨酸羟化酶羟化成为酪氨酸。酪氨酸再由
 
+### 楚漢戰爭人物（70 条）
+- [刘邦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adbe46679c.html) — 劉邦（前256年或前247年—前195年6月1日），字季，原名刘季，沛丰邑中阳里（今江蘇省徐州豐縣）人，中国秦末汉初的軍事家、政治家，汉朝开国皇帝，也是中国历史上第一位平民阶级出身
+- [夏侯嬰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f0f87e9fe.html) — 夏侯婴（？—前172年），泗水郡沛县（今日江蘇沛县）人。汉朝開國功臣，封太仆，人稱「滕公」。
+- [張耳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7adde19a9f.html) — 張耳（？—前202年），秦末大梁（今開封）人，早年為游俠，曾被西楚霸王封為常山王，後來被汉高祖封為趙王。
+- [田吸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9693f5bac8.html) — 田吸（前3世纪？—前203年），秦末汉初齐国人。
+- [项羽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f1bca04cb.html) — 項羽（前232年—前202年），名籍，字羽，以字行，楚国下相（今江蘇省宿遷市）人，秦朝末楚汉时期西楚王，為秦末民变的主要領導者，曾在巨鹿之战大破秦軍，入關中後殺子婴，分封天下，自號
+- [韩信](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5256ec780.html) — 韓信（前231年—前196年），淮阴（今江苏淮安）人，漢朝开国功臣，歷任大將軍、左丞相、相国等職，封爵齐王、楚王、淮阴侯，為漢朝建國的主要前線將領，於前196年被處死。他与张良，萧
+- [英布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46b20e22f6.html) — 英布（？—前195年），因受秦律被黥（拼音：qíng，注音：ㄑㄧㄥˊ），又称黥布，六县（今安徽六安）人，秦末汉初名将，項羽封其為九江王，后叛楚归汉，与韩信、彭越并称汉初三大名将，漢
+- [搖 (東甌王)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae2b643d05.html) — 摇（约前251年—前192年以后），驺姓，一说骆姓，是秦漢之际瓯越人的一位领袖，称闽君（或闽越君）。他在秦末参加反抗秦朝的起义，后又在楚汉战争中帮助刘邦打败项羽。汉朝建立后，于汉惠
+- [陈平 (汉朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3282885c8f.html) — 陈平（前3世纪?—前178年），阳武（今山东省菏泽市东明县）人，以谋略见长。在楚漢相爭時，初在项羽手下做谋士。早期被项羽重用，因得罪亚父范增，逃归汉王刘邦帐下。曾多次出計策助劉邦。
+- [虞姬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5339d4e7ad.html) — 虞姬（—前202年），又稱虞美人，名虞或姓虞，西楚霸王項羽的美人。與白娘子、孟姜女、王寶釧並稱中國古代四大情女。
+- [范增](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0c12ec6b8.html) — 范增（前277年—前204年），战国后期至秦末居巢（今安徽省巢湖市亚父街道）人，西楚霸王项羽首席谋臣幕僚。项羽的叔父项梁反秦起义时，范增曾劝项梁立楚怀王后裔为王，项梁戰死後，范增一
+- [楚義帝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-202ff1c6f5.html) — 楚義帝（？—前206年），芈姓，熊氏，名心，是秦朝末年的政治人物、楚國宗室，楚懷王之孫也是考烈王的堂弟，後受原楚國貴族項梁擁立，成為反秦的起義軍領袖之一。因襲用祖父的稱號，自封楚懷
+- [梅鋗 (秦)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f3a595ca3.html) — 梅鋗（前3世纪?—前196年），中國秦末漢初人，長沙王吳芮部將。
+- [章邯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b82c1f8bb2.html) — 章邯（hán）（？—前205年），秦末名將。在陳勝、吳廣發動大澤之變之後，章邯率秦軍擊滅周章、田儋、魏咎、鄧說、伍徐、田臧、李歸、蔡賜、陳勝、項梁（項羽的叔父）等。在前207年的鉅
+- [項莊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b82b4a71c3.html) — 項莊是戰國末年、秦朝、楚漢相爭等時期的人物，屬楚國貴族，是項羽的堂弟及項伯之子刘猷的堂兄，項梁、項羽起義抗秦時，項莊也加入其陣營。
+- [樊噲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac693d6ca1.html) — 樊噲（kuài）（前242年—前189年），秦末汉初将领，西汉的開國功臣之一，赐爵賢成君，封武陽侯、舞陽侯，諡武侯。劉邦麾下猛將。早年以屠宰狗為業，最有名之事跡為曾在鴻門宴時出面營
+- [鍾離昧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c978768ca4.html) — 鍾離昧（？—前201年），或作鍾離眛，秦朝末年項羽部將。鍾離昧的死有著兩種截然不同的記載，一種是被韓信逼迫而自殺，另一種是劉邦找到了鍾離昧將他殺死。
+- [陳餘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-612fddec2a.html) — 陳餘（？—前205年），秦末大梁（今河南开封）人，代王兼趙國太傅，井陘之戰敗予韓信，被殺死。
+- [蟲達](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c4611906d.html) — 蟲達（？—前180年），碭郡（今安徽碭山）人，汉初十八功侯之一。
+- [審食其](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78eed5c5cb.html) — 審食（yì）其（jī）（前3世纪？—前177年），西漢沛人，呂后时左丞相。被淮南王劉長所殺。
+- [項它](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ece7559da2.html) — 項它（？—？），又作項佗、項他，秦末民變軍事人物，西楚、魏國將領。
+- [王陵 (西汉)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-241ce60c88.html) — 王陵（前3世纪?—前180年），秦末漢初沛人。汉朝时，封安国侯，谥武。
+- [靳歙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ec09bdbad.html) — 靳歙（？—前183年），汉朝开国功臣，封信武侯。
+- [雍齒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9515b2192.html) — 雍齒（？—前192年），秦末漢初泗水郡沛縣人。原为沛县世族。
+- [任敖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81c7ea6bc2.html) — 任敖（？—前179年），沛郡（治今安徽省淮北市相山区）人，西汉大臣。
+- [李左车](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02dd95d93f.html) — 李左车（？—？），為秦末年間謀士，赵国名将李牧之孙。曾提议陈馀深沟高垒不与韩信作战，自率军绝韩信辎重，陈馀不听而被击败。后为韩信谋划取得燕齐之地。
+- [奚涓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-389fd93731.html) — 奚涓，西漢開國功臣，「十八列侯」中位列第七。
+- [薛歐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-59bcb55087.html) — 薛歐，西漢開國功臣，「十八列侯」之一。
+- [王吸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c39b3ea4c.html) — 王吸，一作王昅，西漢開國功臣，「十八列侯」之一。
+- [陳賀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12f0a3bef2.html) — 陳賀，西漢軍事人物，封費侯，人稱費將軍，諡圉侯。
+- [桓楚 (西楚)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f409339690.html) — 桓楚（?—?），秦末民变时项羽属下的武将。
+- [殷通](https://feng20100326.github.io/obscure-knowledge/entries/wiki-378f8aeea8.html) — 殷通（—前209年9月）是秦朝末年的会稽假守（代理郡守），秦末民變時，殷通出于自保，响应起义，亦要起兵抗秦，卻被原楚國貴族项梁、项羽所殺。
+- [周殷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb9ee32c5a.html) — 周殷，楚漢戰爭人物，是西楚大司馬，駐軍九江。
+- [冯毋择](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a79454849f.html) — 冯毋择（前3世纪？—前184年），战国时期韩国上党郡守冯亭的后人，秦始皇时代的将军，先后封为五大夫、卿、武信侯。
+- [辕生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-036d347025.html) — 辕生（?—?），楚汉战争时的人物，刘邦的谋士。
+- [皇欣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7dd424fda.html) — 皇欣（?—?），也作皇訢，秦末民变时的人物，魏国的将领。
+- [夏说](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2aa721da1.html) — 夏说（yuè）（?—?），楚汉之争时陈馀的属下。
+- [萧公角](https://feng20100326.github.io/obscure-knowledge/entries/wiki-340d5a3259.html) — 蕭公角（?—?），楚汉战争时期军事人物，西楚霸王项羽的部将。
+- [侯公](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0324f4a002.html) — 侯公（?—?），楚汉战争时，漢王刘邦的谋士。
+- [田光 (秦末汉初)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f42fb33fd5.html) — 田光，秦末汉初齐国人，齐王田广任命田横为相，田光为守相。
+- [田既](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fcc7381b47.html) — 田既（前3世纪？—前203年），秦末汉初齐国人。
+- [枞公](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35e3d5cf01.html) — 枞公（前3世纪？—前204年），秦末汉初人物，楚汉战争汉王刘邦麾下将领。
+- [曹参](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7db35c59a6.html) — 曹参（？—前190年9月24日），字敬伯，泗水郡沛县（今江苏沛县）人，是西漢知名的將領，也是继萧何后的汉代第二位相国。反秦戰爭、楚漢戰爭和消滅異姓王中參與多次戰役，立功最多，作戰勇
+- [周勃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-860ebcc450.html) — 周勃（？—前169年），沛县（今江苏沛县）人，秦末汉初的军事家和政治家，汉高祖刘邦认为周勃“厚重少文”，可以托付大事，以軍功高，封为绛侯。汉文帝時，拜右丞相。
+- [吕雉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec6eb2deda.html) — 呂氏（前241？—前180年8月18日），字娥姁，一说名雉。漢高祖刘邦皇后。通稱呂后，或稱漢高后、呂太后、高皇后。東漢時光武帝追尊薄太后為高皇后，追废呂后為高后。山東單父（今山东省
+- [曹無傷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b82c1b9f6c.html) — 曹無傷（？—前206年），或作毋傷，是劉邦在秦末起義時手下的一名將領，官至左司馬。他是導致鴻門宴事件發生的人物之一，亦因此被劉邦處死。
+- [季布](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8a0aaf2ec.html) — 季布（前220年—？），秦末楚地下相（今江蘇省宿遷市宿城區）人，曾效力於項羽，並於多次戰役中嶄露頭角，擊敗劉邦軍隊。項羽敗亡後，被漢高祖劉邦懸賞緝拿。後在夏侯嬰說情下，劉邦饒赦了他
+- [司馬欣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f94bb2129.html) — 司馬欣（？—前203年），秦朝長史，陳勝、吳廣大澤起事後，輔佐秦少府章邯作戰，而後投降楚軍，獲項羽封為塞王，都櫟陽，後來在成皋被漢軍擊敗，與曹咎一同自剄于汜水上。
+- [卢绾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a11cb240d.html) — 盧綰（wǎn）（前256年或前247年—前194年），沛郡丰邑（今江苏省丰县）中阳里人，西汉时期异姓诸侯王之一。卢绾深得刘邦的信任，官至太尉，后又獲封为长安侯。燕王臧荼的叛乱被平定
+- [灌嬰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09b7124b1e.html) — 灌嬰 （？—前176年），睢陽（今河南商丘）人。漢朝開國功臣，官至太尉、丞相，封颍阴侯，諡號為懿侯。
+
 ### 人名疾病（69 条）
 - [亞斯伯格症候群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-740f61df9e.html) — 亞斯伯格症候群（英語：Asperger syndrome，簡稱AS）曾是广泛性发展障碍（PDD）中的一种综合症，現已歸納孤独症谱系障碍（ASD），並且不再是世界衛生組織的《國際疾病
 - [唐氏综合症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c89ffde72.html) — 唐氏综合症（Down syndrome，Down's syndrome）又称唐氏症、21-三体综合征（trisomy 21 syndrome），是由于人体细胞染色体组存在额外的第三
@@ -3304,51 +3356,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [狂蝇科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3017cf6643.html) — 狂蠅科（學名：Oestridae），亦作膚蠅科，俗稱膚蠅、鼻蠅，是家蠅下目有瓣類之下的一個科。
 - [黄蜂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-793afe6c96.html) — 黄蜂是膜翅目细腰亚目的一大类昆虫的统称，凡不属于花蜂类或蚂蚁的，都可称为黄蜂；这类昆虫不包括宽腰的叶蜂。叶蜂外形与黄蜂相似，但属另一亚目。黄蜂并非一个完整的系统发育支系，因为蜜蜂和
 - [陰蝨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21d451f083.html) — 陰蝨（學名：Pthirus pubis）是一種寄生於人體毛髮的寄生虫，長約1至3毫米，無翼。因常見於阴部，故稱陰蝨。另外，由於陰蝨身體扁平，远看如同皮屑，细看则如同小螃蟹，故在英語
-- [薊馬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0028abb216.html) — 薊馬（英語：thrips），俗稱刺馬（臺羅：tshì-bé），是昆蟲綱纓翅目（學名：Thysanoptera）物種的通稱，截至2025年，約有789属6596個现生物種和75属19
-- [螫蠅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31c8dcea7a.html) — 螫蠅（Stomoxys calcitrans），一般稱為厩螫蝇。雙翅目（Diptera）蠅科（Muscidae），有時放在另立的螫蠅科（Stomyxyidae）。是一種凶狠的吸血蠅
-- [虻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3d08786c6.html) — 虻（méng）科（學名：Tabanidae）是雙翅目下的一科，属双翅目短角亚目，是一类大型吸血昆虫，通称为虻、俗称馬蠅。雄性馬蠅主要靠吸食花蜜和植物體液維生，雌性則因非自發性生殖，
-- [刺桐姬小蜂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96b566ebda.html) — 刺桐姬小蜂（學名：Quadrastichus erythrinae），台灣則稱作刺桐釉小蜂，是膜翅目細腰亞目的一種。於2004年才正式發佈並確認為新種。因其僅在刺桐屬植物上製造蟲癭
-- [科羅拉多金花蟲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-759c6146b6.html) — 科羅拉多金花蟲（學名：Leptinotarsa decemlineata），又名科罗拉多金花虫、（科羅拉多）馬鈴薯叶甲、蔬菜花斑虫，是馬鈴薯上的一種害蟲。它們長約1厘米，呈鮮黃或橙
-- [鋸角毛竊蠹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64b904795e.html) — 鋸角毛竊蠹（學名：Lasioderma serricorne），又稱菸甲蟲、烟草甲，为毛竊蠹屬下的一个物种。毛竊蠹屬原為標本甲科（Anobiidae）的成員，今改屬蛛甲科。鋸角毛竊
-- [棉蚜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71d4a36be5.html) — 棉蚜（学名：Aphis gossypii）为常蚜科蚜屬下的一个种。
-- [桃蚜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed1dbfef77.html) — 桃蚜（学名：Myzus persicae）俗称：烟蚜、桃赤蚜，半翅目蚜科，为常蚜科瘤蚜屬下的一个种。
-- [绿豆象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db2f5e8b12.html) — 绿豆象（学名：Callosobruchus chinensis），又称中国豆象、小豆象、豆牛、豆猴、铁嘴，属于瘤背豆象屬。成虫体长2～3毫米，近卵圆形体，呈茶褐色或褐色，密生各色茸
-- [刺馬陸總目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c0c877cf44.html) — 刺馬陸總目（学名：Nematophora），亦作刺馬陸超目，是倍足綱的生物。
-- [荆豆叶螨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-faf23b0e2b.html) — 荆豆叶螨（學名：Tetranychus lintearius）为葉蟎科葉蟎屬下的一个种。本物種专一取食荊豆，可用于荆豆的生物治理；其织网用的丝或可用作医用材料。
-- [南部灰翅夜蛾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e34567c235.html) — 南部灰翅夜蛾（学名：Spodoptera eridania）又称南方黏虫、亚热带黏虫，是鳞翅目夜蛾科灰翅夜蛾属的一种昆虫。原产于美洲热带地区，作为一种害虫，其快速扩散和难以防控的特
-- [茶丽纹象甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e077e07d39.html) — 茶丽纹象甲（学名：Myllocerinus aurolineatus）是鞘翅目象甲科丽纹象甲属的一种昆虫，又名丽纹象甲、茶叶象甲、茶小黑象甲、黑绿象甲、小绿象鼻虫、花鸡娘、茶鲎、乌
-- [绛蚧属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4f2ed0ae2.html) — 绛蚧属（學名：Kermes），又称红蚧属，是半翅目介壳虫总科红蚧科（亦称红介壳虫科、絳介殼蟲科）下的一种昆虫的属，以山毛榉科常绿植物的树液为食。雌虫可分泌一种红色物質，在古代歐洲是
-- [蠅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19958098b2.html) — 蠅（別名蒼蠅、青蝇、烏蠅）為雙翅目短角亞目家蠅下目（學名：Muscomorpha）昆蟲的總稱，全世界約有3000種；其幼虫称为蛆。
-- [米象](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c63d67bd8d.html) — 米象或米象鼻虫（学名：Sitophilus oryzae），鞘翅目象甲科，全球頭號儲糧害蟲，俗稱米蟲、穀牛、象甲，中國北方稱為麦甲，古稱蛘、䗘、𧉪。在世界各地均有分佈。常生活在穀物
-- [蛞蝓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2db6a4d30f.html) — 蛞（kuò）蝓（yú），中国南方某些地区称蜒（yán）蚰（yóu），俗稱鼻涕蟲或無殼蝸牛，又稱水蜒蚰，是一类无壳的陆生腹足纲軟體動物，与同样陆生的蝸牛组成有肺目。蛞蝓雌雄同體，外表
-- [星天牛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94ad8ef269.html) — 星天牛（學名：Anoplophora chinensis）是華南及東南亞特有的一種鞘翅目天牛科星天牛屬昆虫，分佈於中國亞熱帶地區（以福建省及江蘇省為主）、香港、越南、馬來西亞、大韩
-- [蟊賊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35bd0626ad.html) — 蟊賊，蟊、賊本為兩種蟲類，後人將之合稱，多泛指蝗蟲此類吃禾苗的昆蟲。中國古代以農為本，農民多受此類昆蟲所害，視之為害蟲。與蠹蟲相同，被後世用以稱呼危害國家或人民的人或事。
-- [舞毒蛾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-383886a714.html) — 舞毒蛾（學名：Lymantria dispar），別名鞦韆毛蟲、柿毛蟲，是裳蛾科毒蛾屬下的一種蛾，其下有數個亞種，分佈於歐亞非及美洲等各大洲。國際自然保護聯盟物種存續委員會的入侵物
-- [美國白蛾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17f8b57cde.html) — 美國白蛾（學名：Hyphantria cunea）是裳蛾科白蛾屬下的一種蛾，幼蟲會在夏末和秋季織網狀巢，又名秋幕毛虫、網幕毛蟲。是國際自然保護聯盟公布的百大外來入侵物種之一，以几乎
-- [馬陸總目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-59c9a9fddb.html) — 馬陸總目（学名：Juliformia），亦作馬陸超目，是倍足綱下的一個總目。
-- [蝨亞目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23dc0b712a.html) — 蝨亞目（學名：Anoplura），又名吸蝨亞目蝨目或裸尾目，舊作原蝨目（Siphunculata），原為蝨毛目之下的一個亞目，現在是啮虫目之下七個亞目之一。有約15科50属540种
-- [黑腹尼虎天牛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-55b1da5229.html) — 黑腹尼虎天牛（学名：Neoclytus acuminatus）是一种属于鞘翅目天牛科的钻木类昆虫，原产于北美洲。
-- [頭蝨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8aa98d3719.html) — 頭蝨，學名Pediculus humanus capitis，是蝨的一種、属于人虱的一个亚种（另一亚种是体虱），寄生於人類的頭髮或頸部的毛髮之中。在人類身體其他毛髮上寄生的蝨都不是
-- [介殼蟲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-969bd1b522.html) — 介殼蟲（英語：scale insect）亦作蚧，為半翅目胸喙亞目介殼蟲總科（學名：Coccoidea，又名蚧总科）下所有昆蟲的通稱，計有23個科，合共8000多個物種，這還未計算已
-- [衣蛾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b725e5c9c.html) — 衣蛾（学名：Tinea pellionella），属于鳞翅目蕈蛾科。外觀類似幾何圖形的菱形。其分布极广，常出現於潮濕的牆壁上，以及衣物上。衣蛾如果在城市的话，它一般都会生长在最下面
-- [米蛾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-649f170b77.html) — 米蛾（学名：Corcyra cephalonica），也叫稻螟、粉斑螟，螟蛾科的一种。这种小蛾是重要的害虫。牠的幼虫以干燥的植物为食，比如种子，包括大米之类的粮食。其他有记载的食物
-- [姬马陆目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09a7b0c2a9.html) — 姬馬陸目（学名：Julida）是倍足綱馬陸總目的生物。本目的物種均為長及圓柱形，長度由10到120毫米不等。
-- [線蟲科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5efb32fbab.html) — 線蟲科（学名：Nemasomatidae）是馬陸的一個科，是姬馬陸目之下的一個分類元。它是Nemasomatoidea總科 Bollman, 1893的成員。
-- [瘿螨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0fdbe34c1.html) — 瘿螨（英語：gall mites，學名：Eriophyidae），是一个由200多个螨属组成的科, 是植物寄生虫，往往会在植物组织上產生瘿或其他傷害，故稱瘿螨。該科已描述了约360
-- [云杉八齿小蠹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3680de79f.html) — 云杉八齿小蠹（学名：Ips typographus）隶属于鞘翅目象虫科小蠹亚科齿小蠹属，是一种对北方針葉林具有极大破坏性的昆虫。
-- [螨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-545e813b4c.html) — 蟎（英語：mite， 音mǎn），又名蟎蟲，是一類八足的節肢動物，為蛛形綱蟎形總目及寄蟎總目物種的泛稱，常見者有塵蟎、恙蟎、疥蟎、葉蟎等。大多數蟎的體型都非常微小，體長不到1毫米，
-- [蚊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-422d160a1c.html) — 蚊科（学名：Culicidae）是昆蟲綱雙翅目之下的一個科。該科生物通常被稱為蚊或蚊子，是一種具有刺吸式口器的纖小飛蟲。绝大多数蚊科的雄蚊以植物汁液为食，雌蚊则外寄生于其他生物表面
-- [蛇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37e76c8a41.html) — 蛇（snake）是一类無足的爬蟲類動物，是蛇亚目（学名：Serpentes）的通称，属于爬行纲，是蜥蜴的一個演化支，另有其它無足的爬虫類如蚓蜥、蛇蜥等并不属于蛇亚目。
-- [蚤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eaa49644c7.html) — 蚤（flea）口語稱跳蚤或虼蚤，是屬於長翅目蚤下目（Siphonaptera）的完全變態類昆蟲，大多数为寄生性，主要寄生于温血动物，为许多病原体的携带者。依据系统发育基因组学研究，
-- [蜈蚣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8a2b2f4734.html) — 蜈蚣又名“百足蟲”，是節肢動物門多足亚门唇足綱（学名：Chilopoda）下所有无脊椎动物的统称，最典型的特徵是其首節附肢特化為一對可注射毒液的鉗狀前肢（forcipule），用於
-
-### 素數（62 条）
-- [安全素数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d11fe12d71.html) — 安全素数（英語：safe prime）是指满足 q=2p+1 的素数 q，其中 p 也是素数；等价地，q 为素数且 (q−1)/2 也为素数。相应的素数 p 称为索菲热尔曼素数。开
-- [瓦格斯塔夫質數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65c1b966e6.html) — 形式如(2n+1)3的質數稱為瓦格斯塔夫質數，首幾項為：
-- [正則素數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85542c0b09.html) — 正則素數是一種質數，由恩斯特·庫默爾在1847年為了處理費馬最後定理而引入。它具有許多種等價的定義方式。其中之一是：
-- [回文素数](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2759d61ddb.html) — 回文素数是一个既是素数又是回文数的整数。回文素数与记数系统的进位制有关。最小的几个十进制回文素数为（OEIS數列A002385）：
-- [原始數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ede7baa673.html) — 原始數（英語：Primeval number）是指一個自然數n，其十進制下的各位數能被用以組合出其他質數，且其質數的數量比其他較小數字所能產生的質數更多。而美國數學家邁克·基思是第
-- [可截短質數](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd531cd915.html) — 可截短質數是在特定進位制下，位數中不包括0的特定質數。
 
 ---
 
