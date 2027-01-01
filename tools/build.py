@@ -1121,4 +1121,41 @@ try:
 except Exception as e:
     print('生成 .claude-plugin/plugin.json 失败：%s' % e)
 
+# ---------------------------------------------------------------------------
+# .claude-plugin/marketplace.json（01-01 新增）：**我们自己就是一个 Claude Code 插件市场**。
+# 有了它，别人可以直接把本仓库加成插件市场：
+#   claude plugin marketplace add feng20100326/obscure-knowledge
+#   claude plugin install obscure-knowledge@feng20100326-obscure-knowledge
+# 目录站（ccplugins / composio 等）在给「别的仓库的插件」列条目时，
+# 引用的就是这种 source: {"source": "github", "repo": "owner/repo"} 形态。
+# source 用 "./"（仓库根本身）—— 插件清单就在 .claude-plugin/plugin.json。
+# ---------------------------------------------------------------------------
+try:
+    _mkt = {
+        "name": "obscure-knowledge",
+        "owner": {"name": _srv.get("author", "feng20100326")},
+        "metadata": {
+            "description": _srv.get("description", ""),
+            "version": _srv.get("version", "1.0.0"),
+        },
+        "plugins": [{
+            "name": "obscure-knowledge",
+            "source": "./",
+            "description": _srv.get("description", ""),
+            "version": _srv.get("version", "1.0.0"),
+            "author": {"name": _srv.get("author", "feng20100326"),
+                       "url": "https://github.com/feng20100326"},
+            "category": "Knowledge Management",
+            "homepage": _srv.get("homepage") or site_url(''),
+            "keywords": ["knowledge-base", "mcp", "citation", "chinese",
+                         "provenance", "rag", "research"],
+        }],
+    }
+    (ROOT / '.claude-plugin' / 'marketplace.json').write_text(
+        json.dumps(_mkt, ensure_ascii=False, indent=2) + '\n',
+        encoding='utf-8', newline='\n')
+    print('已生成 .claude-plugin/marketplace.json（version=%s）' % _mkt['metadata']['version'])
+except Exception as e:
+    print('生成 .claude-plugin/marketplace.json 失败：%s' % e)
+
 print(f'生成完成: {len(ENTRIES)} 条目 / {len(cats)} 分类 / {len(shards)} sitemap分片 / {len(urls)} URL（含.md）')

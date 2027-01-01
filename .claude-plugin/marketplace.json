@@ -1,0 +1,33 @@
+{
+  "name": "obscure-knowledge",
+  "owner": {
+    "name": "feng20100326"
+  },
+  "metadata": {
+    "description": "检索并引用 20101 条可溯源的冷门知识（历史/矿物/药物/生物/语言/考据等 1208 个领域分类）。每条带原始出处（书名/章节/作者）、置信度分档与引用提示，支持 Agent 规范引用与溯源。",
+    "version": "2.1.0"
+  },
+  "plugins": [
+    {
+      "name": "obscure-knowledge",
+      "source": "./",
+      "description": "检索并引用 20101 条可溯源的冷门知识（历史/矿物/药物/生物/语言/考据等 1208 个领域分类）。每条带原始出处（书名/章节/作者）、置信度分档与引用提示，支持 Agent 规范引用与溯源。",
+      "version": "2.1.0",
+      "author": {
+        "name": "feng20100326",
+        "url": "https://github.com/feng20100326"
+      },
+      "category": "Knowledge Management",
+      "homepage": "https://feng20100326.github.io/obscure-knowledge/",
+      "keywords": [
+        "knowledge-base",
+        "mcp",
+        "citation",
+        "chinese",
+        "provenance",
+        "rag",
+        "research"
+      ]
+    }
+  ]
+}

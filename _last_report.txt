@@ -1,14 +1,14 @@
 运营CEO 每日汇报 · 独立站「偏门知识志」
 ==============================================
-时间：2026-12-31 08:06
+时间：2027-01-01 09:00
 站点：https://feng20100326.github.io/obscure-knowledge
 
 【一】内容资产（核心：供 AI Agent 引用）
-  条目总数：18001（唯一标题 18001，必须相等）
-  领域分类：1083
-  置信度分布：17544条 原文可查（维基百科条目整，448条 存在争议，多种说法并列，1条 原文可查，1条 存在争议，附主要假说
-  sitemap URL：55098  |  llms-full 分册：91
-  较 2026-12-30：净增 2100 条，分类 +172
+  条目总数：20101（唯一标题 20101，必须相等）
+  领域分类：1208
+  置信度分布：19571条 原文可查（维基百科条目整，521条 存在争议，多种说法并列，1条 原文可查，1条 存在争议，附主要假说
+  sitemap URL：61523  |  llms-full 分册：101
+  较 2026-12-31：净增 2100 条，分类 +125
 
 【二】Agent 消费通道可用性（每项都实测 HTTP 状态）
   api/manifest.json (Agent 冷启动清单) HTTP 200
@@ -29,7 +29,7 @@
   md/hlm-jiageng.md (单条Markdown) HTTP 200
 
 【三】站点可用性
-  首页 HTTP 200  |  sitemap HTTP 200（55098 个URL / 28 分片）  |  API HTTP 200  |  llms.txt HTTP 200
+  首页 HTTP 200  |  sitemap HTTP 200（61523 个URL / 31 分片）  |  API HTTP 200  |  llms.txt HTTP 200
   条目页实际可达：60 个
 
 【四】Agent 发现通道（核心：外部 AI 怎么找到并引用我们）
@@ -74,8 +74,10 @@
   · mcpHQ/awesome-mcp-servers issue #2344 已提交：已推送
       mcpHQ/awesome-mcp-servers issue #2344 已提交（走其 add-server issue 表单）
   · thedaviddias/llms-txt-hub PR #3996 ✅已合并：已推送
-  · Bing IndexNow：最近提交 55097 个 URL，12/24 端点接受
-      2026-12-31 07:57:53
+  · composio-community/awesome-claude-plugins PR #1140 已提交：已推送
+      composio-community/awesome-claude-plugins PR #1140 已提交（Claude Code 插件市场）
+  · Bing IndexNow：最近提交 61522 个 URL，14/28 端点接受
+      2027-01-01 06:35:01
   · MCP 服务器：已发布（search_knowledge / get_entry / list_categories）
       https://github.com/feng20100326/obscure-knowledge/tree/main/mcp
 
@@ -96,18 +98,17 @@
     · 人类能统治地球，因为我们是唯一会讲“虚构故事”的物种
 
 【六】今日动作
-  - 内容批次 3 次提交（最近：auto: nightly 12-31 04:00 (+700)）
-  - 工程修复 3 项（feat(mcp): release v2.0.0 with accurate counts (18 等）
+  - 内容批次 3 次提交（最近：auto: nightly 01-01 04:32）
 
 【七】增长曲线（近 7 日）
   日期              条目总数    分类 sitemap URL   Agent通道
-  2026-12-25     11048   649       33805     16/16
   2026-12-26     11595   656       35453     16/16
   2026-12-27     12657   659       38642     16/16
   2026-12-28     13101   694       40009     16/16
   2026-12-29     14501   795       44310     16/16
   2026-12-30     15901   911       48626     16/16
   2026-12-31     18001  1083       55098     16/16
-  期间净增：16628 条
+  2027-01-01     20101  1208       61523     16/16
+  期间净增：18728 条
 
 —— 运营CEO
