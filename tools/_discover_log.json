@@ -609,6 +609,14 @@
    "结果": "① PR #1140：fork 分支 add/obscure-knowledge 提交 0579cc1，5 个文件（两处 marketplace.json、README.md、插件 plugin.json、插件 README）全部改为 20,101 条 / 1,208 分类 / 镜像 tag v2.1.0；PR 正文同步改写，并**如实说明两种安装形态的差别**（PR 内插件用 docker 容器，我们仓库自带 mcp/server.mjs 用 node）。② cursor issue #651 补发一条更正评论：安装命令 tag v2.1.0（已验证 manifest 200 可匿名拉取）、20101 条 / 1208 分类、Registry v2.1.0 active+isLatest、仓库内 .cursor-plugin/plugin.json 与根 mcp.json 的元数据位置。",
    "阻塞点": "无（PR 仍待维护者审阅）",
    "下一步": "盯 PR #1140 是否被合入；下一轮再挑 scan_lists3 里的新目标"
+  },
+  {
+   "时间": "2027-01-01 21:30",
+   "目标站点": "mcpHQ/awesome-mcp-servers（239 stars + mcphq.org 站点，README/catalog/llms.txt 全由 data/servers.json 生成）",
+   "动作": "① 复盘上次「fork 不可行」的结论：其实不是网络问题，而是**同名仓库被占**（feng20100326/awesome-mcp-servers 已是 Sagargupta16 的 fork），换名 fork 成功：feng20100326/awesome-mcp-servers-4（parent=mcpHQ/awesome-mcp-servers）。② 按 CONTRIBUTING 只改 data/servers.json，条目插在**数组中间**（位置 199/2027，避免与其他 PR 冲突），diff 仅 +29 行 0 删除；install 用 {command:docker, package:镜像地址}（与上游 AuditDeck/PromptBill 同款写法）。③ 同步上游 main（fork 原本落后 20 多个提交）。④ 开 PR 时 head 必须写 `username:branch`，写 `owner/repo:branch` 返回 422 head 无效。",
+   "结果": "已提交 PR #2545 https://github.com/mcpHQ/awesome-mcp-servers/pull/2545（state=open，mergeable 待评估）；并在 issue #2344 留下 PR 链接",
+   "阻塞点": "上游 PR 在周日/周三/周五审阅合并（今天 01-01 是周五）",
+   "下一步": "盯 PR #2545 是否被合入；合并后 README / catalog / llms.txt 会自动生成我们的条目"
   }
  ],
  "工具脚本": {
