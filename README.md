@@ -27,7 +27,7 @@
 
 ```bash
 # 方式一：容器（无需本机装任何东西，镜像已发布到 GitHub Container Registry）
-docker run -i --rm ghcr.io/feng20100326/obscure-knowledge-mcp:2.0.0
+docker run -i --rm ghcr.io/feng20100326/obscure-knowledge-mcp:2.1.0
 
 # 方式二：源码
 git clone https://github.com/feng20100326/obscure-knowledge.git
