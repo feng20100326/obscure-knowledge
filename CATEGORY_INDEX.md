@@ -1,6 +1,6 @@
 # 偏门知识志 · 完整分类索引
 
-共 1272 个分类、20801 条知识。本文件由 tools/build.py 自动生成。
+共 1334 个分类、21501 条知识。本文件由 tools/build.py 自动生成。
 
 ### 中药（176 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事實上，四物湯只要有血虛症狀，男女都可以喝，血虛症狀是中醫名詞
@@ -5829,6 +5829,79 @@
 - [陈致逸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e4632f5cbe.html) — 陈致逸，本名陳宇鵬（1984年1月15日—），是一位中国作曲家、编曲家、音樂制作人，爲《大上海》、《建軍大業》等电影创作配乐，为《天涯明月刀》、《原神》等遊戲創作原聲带。音樂作品以巧妙融合傳統中國音樂和西方交響樂而聞名。
 - [Lexkon Liu](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a3dce86e3.html) — Lexkon Liu，原名刘凯（1996年2月），是一位潮流艺术家，插画师，独立音乐制作人。
 
+### 金牛座（71 条）
+- [LkCa 15](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d34f20a230.html) — LkCa 15是在金牛座分子雲中的一顆金牛T型星。這些類型的恆星是相對年輕，顯示亮度變化不規則的主序前星。它的質量約為太陽的97%，有效溫度為4370K，這比太陽略冷。它的視星等為11.91，這意味著它是肉眼看不見的。
+- [金牛座IK](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ef4d4e323.html) — 金牛座IK或金牛座NML是在黃道星座金牛座的一顆米拉變星，距離太陽大約280秒差距（910光年）。
+- [金牛座DH](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11152b1d36.html) — 金牛座DH是一顆M型恆星，距離地球140秒差距（456.619 光年）。它與相距15 角秒的金牛座DI組成聯星，並且有一顆可能是棕矮星或大質量系外行星的次恆星。
+- [2MASS J03552337+1133437](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d65de967c5.html) — 2MASS J03552337+1133437 (2MASS J0355+11)是位於金牛座附近一顆光譜類型為L5γ的棕矮星，距離地球約29.8光年。
+- [畢宿五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10d925e934.html) — 畢宿五（Aldebaran，/ælˈdɛbərən/）位在黃道星座的金牛座中，是顆距離太陽大約65光年的紅巨星。它是金牛座中最亮的恆星，儘管它的視星等在0.75和0.95等之間緩慢變化著，仍是全天第14亮星。畢宿五擁有一顆大小約是木星數倍的
+- [五車五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6d46d50da.html) — 五車五 （來自拉丁化的名稱為"βeta Tauri"，縮寫為"Beta Tau"或"β Tau"），正式名稱為Elnath（發音為/ɛlnæθ/或/ˈɛlnæθ/），為金牛座第二亮星，視星等為1.65等。它距離地球134光年，是一顆化學性質
+- [昴宿六](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a3bc7cbd5.html) — 昴宿六（η Tau/金牛座η）西方星名為Alcyone，是一个在金牛座的聚星系统。距离太阳大约440光年，為昴宿星團中最明亮的一顆恆星，该星团很年轻，年龄大约1亿年。还有数颗暗淡的恒星很靠近昴宿六，很可能都是星团的成员。
+- [金牛座流星雨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d51691e582.html) — 金牛座流星雨是個與恩克彗星相關聯的流星雨，因為輻射點看似來自天空中的金牛座而得名。因為出現的時間在十月底至十一月初，適逢萬聖節的時段，因此也被稱為萬聖節煙火。
+- [HL金牛座76](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c84a790457.html) — HL金牛座76（HL Tau 76）是一顆DAV型（或鲸鱼座ZZ型）白矮星變星，在1961年G. Haro和W. J. Luyten首度觀測這顆變星，並在1968年成為第一顆被確認的白矮星變星，Arlo U. Landolt發現它以749.
+- [天节二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-432347865a.html) — 天节二，即金牛座ρ（ρ Tau，ρ Tauri）是一个位于金牛座的恒星，它是毕宿星团的成员，距离地球约152光年。
+- [砺石四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e7452fcfa9.html) — 砺石四，即金牛座φ（φ Tau，φ Tauri）是一对位于金牛座的双星，距离地球约342光年。
+- [毕宿七](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a7f406e67.html) — 毕宿七，即金牛座71（71 Tau，71 Tauri）是一颗位于金牛座的恒星，距离地球约156光年，
+- [HD 37124](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a189ef3d69.html) — HD 37124是一颗距离地球大约110光年的黄矮星，位于金牛座。截止2005年，已确认有三颗太阳系外行星围绕其运转。这个行星系是仅有的几个含有多颗非热木星行星的行星系之一，而且行星都处于或靠近适居带。此恒星的名称来自于它在亨利·德雷伯星表
+- [HD 37124 c](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a61668db3.html) — HD 37124 c是一顆距離地球約108光年的系外行星，位於金牛座。該行星發現於2002年，基於其質量被認為是類木行星。
+- [泰德 1](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e946b6f64c.html) — 泰德 1是第一顆被認證的棕矮星，時為1995年。它是坐落於疏散星團昴宿星團內的天體，距離地球大約400光年（120秒差距）。
+- [金牛座FU](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e383deb9f.html) — 金牛座FU是在金牛座的一顆棕矮星的聯星系統，距離太陽系大約429 光年。它的伴星質量非常接近棕矮星的下限，一些資料庫將其列為遙遠的大質量系外行星。
+- [金牛座V773](https://feng20100326.github.io/obscure-knowledge/entries/wiki-60139641aa.html) — 金牛座V773是在黃道星座金牛座的年輕聚星，位於它的中心區域。這是一顆金牛T星型變星，其視星等範圍從10.59到10.95，它太黯淡了，因此肉眼看不見。根據各種估計，該系統距離太陽約433光年。它位於林茲1495（Lynds 1495）暗星
+- [金牛座GG](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c8d47f99f.html) — 金牛座GG，通常縮寫為GG Tau，是星座金牛座中的一個五合星的恆星系統。它位於金牛-禦夫座恆星形成區內，距離地球約450光年（140秒差距秒）的地方。該系統分為二部分，稱為金牛座GG A的部分由三顆恆星組成，它們在一個分級的三合星系統中相
+- [畢宿星團](https://feng20100326.github.io/obscure-knowledge/entries/wiki-125fa1c72e.html) — 畢宿星團（Hyades，也稱為 Melotte 25、Collinder 50或Caldwell 41）是一個疏散星團，位於金牛座。星團中，明亮的恆星们與紅巨星畢宿五共同構成一個「V」字型。雖然從地球上看起來毕宿五似乎是畢宿星團的成員，但實
+- [西梅兹147](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8514a2730.html) — 西梅兹147（Simeis 147），又被称为Sh2-240、義大利麵星雲（Spaghetti Nebula），是一个跨越金牛座和御夫座的超新星遗迹。由于其极低的亮度而很难被观察到，1952年在克里米亚天文台使用一个25英寸的施密特-卡塞格
+- [昴宿三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e16a34d319.html) — 昴宿三（英語：Sterope /ˈstɛrəpiː/ 或英語：Asterop /əˈstɛrəpiː/是黃道星座金牛座中的一對雙星系統。它由佛蘭斯蒂德命名的金牛座21和22這兩顆恆星組成，在西方有時分別被稱為Sterope I和Sterop
+- [毕宿四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbbd6486be.html) — 毕宿四，即金牛座γ（γ Tau，γ Tauri）是一颗位于金牛座的恒星，它是离太阳系最近的疏散星团——毕宿星团的成员之一。它和毕宿星团的其他亮星以及附近的毕宿五一起组成金牛座的头部。
+- [毕宿三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a1ce7f68b.html) — 毕宿三，即金牛座δ¹（δ¹ Tau，δ¹ Tauri）是一颗位于金牛座的三合星系统，它是离太阳系最近的疏散星团——毕宿星团的成员之一，距离地球约153光年。由于毕宿三的位置接近黄道，故经常被月球所遮掩。此外，太阳系的行星如水星与金星等也有可
+- [天廪四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-324aa63485.html) — 天廪四，即金牛座ο（ο Tau，ο Tauri）是一个位于金牛座的恒星，距离地球约212光年。
+- [砺石三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5551f0bd24.html) — 砺石三，即金牛座χ（χ Tau，χ Tauri）是一对位于金牛座的双星，距离地球约268光年。
+- [天街增三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-703d091f3b.html) — 天街增三，即金牛座υ（υ Tau，υ Tauri）是一个位于金牛座的三合星系统。它们距离地球约155光年，是离太阳系最近的疏散星团——毕宿星团的成员。
+- [天廪一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25ba98012f.html) — 天廪一，即金牛座5（5 Tau，5 Tauri）是一颗位于金牛座的恒星，距离地球约360光年。
+- [昴宿一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-372d8933d7.html) — 昴宿一，即金牛座17（17 Tau，17 Tauri）是一颗位于金牛座的蓝白色巨星，它是昴宿星团最亮的九颗恒星之一，距离地球约370光年。
+- [毕宿增八](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fada614d62.html) — 金牛座47，又名BD+08 652，HD 26722、SAO 111674、HR 1311，是金牛座的一颗恒星，视星等为4.84，位于銀經183.6，銀緯-28.94，其B1900.0坐标为赤經4h 8m 30s，赤緯+9° -28.94′
+- [格利泽176](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af028ae1b6.html) — 格利泽176（Gliese 176），或HD 285968，是一顆位於金牛座的紅矮星。根據依巴谷衛星視差量測結果，它和地球的距離大約是31光年。它的質量大約是太陽的一半，半徑則是太陽的53%，視星等+9.97。
+- [HD 37124 b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c55639a188.html) — HD 37124 b是一顆距離地球約108光年的太陽系外行星，位於金牛座，發現於1999年。該行星依照其質量被認為是類木行星。
+- [PSR J0348+0432](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c3b4b69ed.html) — PSR J0348+0432是一個位於金牛座的中子星和白矮星組成的聯星系。該聯星系由綠堤望遠鏡於2007年的飄移掃描巡天中發現。
+- [MWC 480](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5606cba98c.html) — MWC 480是一顆年輕的恆星，距離大約455光年，質量大約是太陽的兩倍，位置在金牛座的恆星形成區。它的名稱是源自威爾遜山有明亮氫譜線的A和B型恆星目錄（Mount Wilson Catalog of B and A stars with 
+- [LkCa 15 b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d1078ce71.html) — LkCa 15 b是一個環繞位於金牛－御夫恆星形成區的恆星 LkCa 15 的行星天體。該天體由亞當·克勞斯（Adam Kraus）與麥可·愛爾蘭（Michael Ireland）於2011年以凱克Ⅱ望遠鏡拍攝的影像中發現。2015年天文學
+- [PSR J0337+1715](https://feng20100326.github.io/obscure-knowledge/entries/wiki-419588089b.html) — PSR J0337+1715是一顆毫秒脈衝星，於2014年由綠堤望遠鏡以飄移掃描巡天發現。該脈衝星每秒自轉366次，距離地球4200光年，在天球上位於金牛座。PSR J0337+1715與另外兩顆白矮星互相環繞的軌道半徑在1天文單位以下。系
+- [昴宿星團](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52790cd61e.html) — 昴（mǎo）宿星團，也常稱為七姐妹和梅西耶45，是在星座金牛座西北方，包含年輕B型恆星的疏散星團；七姐妹則是其中以肉眼即可見到的一個星群。它與地球的平均距離約為444光年，是距離地球最近的星團之一，也是距離地球最近的梅西耶天體，更是夜空中肉
+- [NGC 1647](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd845e369b.html) — NGC 1647是在金牛座的一個疏散星團，它擁有大約90顆恆星，與我們的距離為550秒差距。當使用雙筒望遠鏡觀察畢宿五時，就能看見它。它是由威廉·赫歇爾於1784年發現的。它位於金牛座暗星雲複合體的後面，兩者相距大約160秒差距。估計這個星
+- [NGC 1746](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83194aa408.html) — NGC 1746是在金牛座的一個小星群，海因里希·路易·達雷於1863年最先描述它，後來被收錄在NGC天體表中。早期，這個小星群被分類為疏散星團；然而，最近的觀測表明，這是地球天空中的恆星隨機形成，只是一個星群。NGC 1746的視星等為6
+- [毕宿五b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0c888c039a.html) — 畢宿五b是一顆圍繞著65光年遠的橙色巨星畢宿五運行的系外行星。它最初是在1993年被發現，但直到2015年才被認真看待，當時研究人員得出結論，認為很可能有一顆系外行星圍繞著畢宿五運行，這與最初的計算結果一致，且也與恒星活動相一致。
+- [格利泽176b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36b27946ab.html) — 格利泽176b是一颗位于金牛座、距离地球约31光年的系外行星。该行星属于超级地球，其母星为红矮星格利泽176(也被称为HD 285968)。
+- [金牛座RV](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b7ac43425.html) — 金牛座RV是在金牛座內的一顆恆星，它是一顆漸近巨星分支（AGB）后期的恒星，並且是金牛座RV型變星的原型。虽然其光谱被归类为超巨星，但这仅仅是根据其表面重力分类的结果，该星的光度和质量均远低于真正的黄超巨星。它的光度以超過78.7天的週期在
+- [毕宿一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-24af47d5ac.html) — 毕宿一，即金牛座ε（ε Tau，ε Tauri）是一颗位于金牛座的恒星，它是离太阳系最近的疏散星团——毕宿星团的六颗巨星之一，和毕宿五一起组成金牛座的一对眼睛。
+- [毕宿八](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e80a6f7700.html) — 毕宿八，即金牛座λ（λ Tau，λ Tauri）是一个位于金牛座的三合星系统，距离地球约370光年。
+- [毕宿增七](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22d3c0e183.html) — 毕宿增七，即金牛座μ（μ Tau，μ Tauri）是一个位于金牛座的恒星，距离地球约435光年。
+- [毕宿增十二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a856306bad.html) — 毕宿增十二，即金牛座δ²（δ² Tau，δ² Tauri）是一颗位于金牛座的恒星，它是离太阳系最近的疏散星团——毕宿星团的成员之一，距离地球约146光年。由于毕宿增十二的位置接近黄道，故经常被月球所遮掩。此外，太阳系的行星如水星与金星等也有
+- [天廪三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85221555e3.html) — 天廪三，即金牛座ξ（ξ Tau，ξ Tauri）是一个位于金牛座的三合星系统，距离地球约222光年。
+- [诸王六](https://feng20100326.github.io/obscure-knowledge/entries/wiki-903b864da5.html) — 诸王六，即金牛座τ（τ Tau，τ Tauri）是一颗位于金牛座的三合星系统，距离地球约401光年。
+- [天街二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1bab957f3d.html) — 天街二，即金牛座ω²（ω² Tau，ω² Tauri）是一个位于金牛座的双星系统，距离地球约93.5光年。
+- [昴宿二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76e03b0d6d.html) — 昴宿二，即金牛座19（19 Tau，19 Tauri）是一个位于金牛座的三合星系统，它是昴宿星团的成员，距离地球约440光年。
+- [天囷增十五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15a9fce2b3.html) — 天囷增十五，即金牛座10（10 Tauri），是一颗位于金牛座的恒星，它距离地球约45光年，视星等为+4.28。
+- [2MASS J04414489+2301513](https://feng20100326.github.io/obscure-knowledge/entries/wiki-013da759b3.html) — 2MASS J04414489+2301513（常簡稱為2M J044144）是一個距離地球約450光年的年輕棕矮星，有一個約5到10倍木星質量的伴星環繞。主星的質量大約是20倍木星質量，年齡約100萬年。
+- [蟹状星云脉冲星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e4ddd1c29.html) — 蟹状星云脉冲星（PSR B0531+21）是一颗相当年轻的中子星。它是超新星SN 1054的遗迹——蟹状星云中心的天体。那颗超新星当时在地球上的许多国家都有观测记录。该脉冲星于1968年发现，成为首颗已确认与超新星遗迹有关的脉冲星。
+- [金牛座UX](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e03a423455.html) — 金牛座UX（UX Tauri，UX Tau）是一個位於金牛座的聯星系統，距離地球約450光年。
+- [HD 24040 b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-04794a0b82.html) — HD 24040 b是一顆公轉周期長達3400日的太陽系外行星，位於金牛座。它的軌道半長軸4.68天文單位，軌道為圓形，質量下限是木星的4.04倍，因為目前仍不知道它的軌道傾角，無法得知其真實質量。
+- [HD 24040](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0a4963c26.html) — HD 24040是一顆光譜類型 G0 型的恆星，位於金牛座，距離地球約152光年。2006年在該恆星旁發現一顆長公轉周期的系外行星。
+- [K2-155d](https://feng20100326.github.io/obscure-knowledge/entries/wiki-20513a29ff.html) — K2-155d是一顆環繞恆星K2-155的岩石質太陽系外行星，屬於超級地球。K2-155d是紅矮星K2-155已知3顆行星中距離母恆星最遠者。該行星是任職於東京工業大學的日本天文學家平野照幸發現的15顆系外行星的其中一顆。發現K2-155d
+- [金牛座BP](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c2f7e12cf.html) — 金牛座BP是在金牛座的一顆年輕的金牛T星，屬於金牛座分子雲，距離太陽大約416 光年。
+- [蟹狀星雲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d7c967e62.html) — 蟹状星云（M1，NGC 1952或金牛座 A）是位于金牛座ζ星（天關）东北面的一个超新星残骸和脉冲风星云，是银河系英仙臂的一部分，距地球约6,500光年（2,000秒差距），直径达11光年（3.4秒差距），并以每秒约1,500公里的速度膨胀
+- [昴宿五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6900081bf9.html) — 昴宿五是金牛座中的疏散星團昴宿星團內的一顆恆星，與地球的距離大約是440光年。
+- [天關](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07c73f12da.html) — 天關 （金牛座ζ，縮寫為Zeta Tau或ζ Tau）是在黃道星座金牛座的一顆聯星。它的視星等是3.0等，可以用裸眼直接看到。經由視差測量，它與太陽的距離是440光年。
+- [毕宿二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-681fafd5e1.html) — 毕宿二，即金牛座δ³（δ³ Tau，δ³ Tauri）是一颗位于金牛座的三合星系统，它是离太阳系最近的疏散星团——毕宿星团的成员之一，距离地球约148光年，在天球上距离金牛座δ¹0.72°。由于毕宿二的位置接近黄道，故经常被月球所遮掩。此外
+- [毕宿增三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-adb4579fe5.html) — 毕宿增三，即金牛座ν（ν Tau，ν Tauri）是一个位于金牛座的恒星，距离地球约129光年。
+- [天节一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f43b8a264.html) — 天节一，即金牛座π（π Tau，π Tauri）是一个位于金牛座的恒星，虽然它从地球上看似乎是位于毕宿星团的恒星中，但它并不是毕宿星团的成员，其距离要比毕宿星团远很多，距离地球约455光年。
+- [天街增一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c13a6e4c22.html) — 天街增一，即金牛座ω¹（ω¹ Tau，ω¹ Tauri）是一颗位于金牛座的恒星，距离地球约291光年。
+- [昴宿四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8ae625f77.html) — 昴宿四（Maia /ˈmeɪə/）也稱為金牛座20  （縮寫為20 Tau），是在黃道星座金牛座的一顆恆星。它是一顆光譜型為B8 III的藍巨星，也是一顆化學奇特的恆星，是「昴宿四型變星」的原型。
+- [昴宿增十二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7e15bfc14.html) — 昴宿增十二（英語：Pleione）是一顆聯星和在疏散星團昴宿星團 （Messier 45）的第七亮星。它還有變星名稱「金牛座BU」（BU Tau）和由約翰·佛蘭斯蒂德命名的名稱「金牛座28」（28 Tau）。這顆恆星位於金牛座，距離太陽約1
+- [天街增四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a27c82543.html) — 天街增四（金牛座72，縮寫為72 Tau）在黃道星座金牛座，可能是聯星。它的視星等為+5.5，但與較亮的天街增三（金牛座υ）距離只有0.29°，因此裸眼不易看見。依據從地球測得的年周視差7.9mas，它與太陽的距離大約是410光年。
+- [HD 37124 d](https://feng20100326.github.io/obscure-knowledge/entries/wiki-219254551b.html) — HD 37124 d是一顆距離地球約108光年的太陽系外行星，位於金牛座，發現於2005年。依據它的質量，它可能是氣體巨行星。另一個徑向速度的解表示它的公轉週期是29.92日，質量下限是木星的17%。
+- [2MASP J0345432+254023](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff31b7e636.html) — 2MASP J0345432+254023（2MASP J0345, 2M0345+25）是一顆光譜類型為L0的棕矮星，位於金牛座昴宿星團的區域內，距離地球大約88光年。它不是昴宿星團的成員，只是一顆在星團前方的前景星（昴宿星團的距離遠了好
+- [金牛座DG B](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cad8988e42.html) — 金牛座DG B是靠近金牛T星 金牛座DG的一顆初期恆星體。它位於星座金牛座內，距離地球450光年（140秒差距）。對金牛座DG B的觀測始於1995年10月，隨後於當年12月使用在歐文斯谷由6架天線構成的毫米波陣列進行觀測。 它最顯著的特徵
+- [昴宿星人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43338da543.html) — 昴宿星人（Plejadians）
+
 ### 礦物小作品（70 条）
 - [安山岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4850b85d18.html) — 安山岩（英語：andesite）密度約為2.5 - 2.8g/cm3，是一种中性火山喷出岩，是造山带最普通的火山岩，其中含有斑晶，斑晶是中性斜长石，深色矿物有辉石、角闪石，基质为隐晶质，由斜长石和极少量正长石或石英组成。主要含有的矿物是铁、
 - [合紋石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dee6e5f612.html) — 合紋石是在八面體隕鐵的鐵隕石內發現的由鎳紋石和錐紋石混合的細小顆粒狀礦物，它經常出現在較大的錐紋石和鎳紋石構成的魏德曼花紋的空隙中。
@@ -8721,6 +8794,56 @@
 - [千新星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-48f02ac326.html) — 千新星（kilonova 或 r-process 超新星），是一类发生于双致密天体（如双中子星，中子星与黑洞）并合过程中的暂现天文事件。由于在并合过程中产生各向同性的物质抛射和重的R-過程元素的放射性衰变，千新星被认为可以发出短伽玛射线暴和
 - [DGP模型](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca9ea01573.html) — DGP模型是由Giorgi Dvali、Gregory Gabadadze和Massimo Porrati在2000年提出的一种有关重力的模型，该模型受一些模型构建者的欢迎，但一直被拒绝加入到弦理论中。
 
+### 融合菜（48 条）
+- [牛肉面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-532e242b19.html) — 牛肉麵是泛指各種以燉煮過的牛肉為主要配料之湯麵料理，其根源難以追溯，但與近代牛肉麵調理方式較為接近的麵食，清燉類的牛肉麵部分認為起源於兰州牛肉面，原本是陈维精所创。據學者說法，紅燒風味牛肉麵根源始于山东鲁菜烹饪技法，衍生出的川味牛肉麵则起源
+- [星洲炒米](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5eafa9392d.html) — 星洲炒米是香港的一種炒米粉，在美國、加拿大、纽西兰 和澳洲的粵菜餐館也有供應。雖然星洲炒米的「星洲」是指新加坡，但起源地卻在香港，据说1950年代已经有這道炒米粉食品。
+- [叻沙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a9fd59820.html) — 喇沙（馬來語：Laksa，或譯喇沙）是一道東南亞的融合辛辣麵食。此料理由峇峇娘惹（土生華人）發源，屬於娘惹菜。此料理在馬來西亞，新加坡，印尼都很常見。
+- [奶黃包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-472edbb39c.html) — 奶黃包是一種粵式包點，流行於廣東、港澳等地，在香港的酒樓則作為一道點心。最初配方包括有鹹蛋黃，吃起來有一股濃滑的奶香。
+- [沙律海鮮卷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-283340953d.html) — 沙律海鮮卷，又名海鮮沙律卷，簡稱沙律炸卷或炸沙律卷，因為常會加入芒果做餡料，所以又常被稱為香芒海鮮卷、芒果海鮮卷，是香港酒樓、酒店喜慶宴會的菜餚之一，也會作為飲茶點心售賣。海鮮沙律卷是中西合璧的食品，於1980年代至1990年代初在香港出現
+- [素麵沙拉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-934e01b7b5.html) — 素麵沙拉（素麺サラダ，Sōmen sarada）是一種以日式素麵為主料的沙拉，基本上由三個主要部分組成：麵條、醋與醬油、配菜。一些菜譜也包括如雞湯，檸檬汁或什香油混合的肉湯。
+- [越南法國麵包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53682cf756.html) — 越南法國麵包（越南語：Bánh mì Việt Nam／餅麵越南）或稱越南式三明治、越南面包、越南麵餅，是一種具東南亞色彩的三明治，因使用法國麵包製作得名，可視為一種潛艇堡。雖在國際上常被當成越南特色菜，但此食品廣泛流行於中南半島地區。製作
+- [米漢堡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1f1a27c0c.html) — 米漢堡是一種融合東西方飲食文化元素的速食產品。一般速食中的漢堡是以麵包夾餡，但米漢堡則是以米飯，類似握壽司的手法壓製成的圓形薄片取代麵包的功用。
+- [炒麵麵包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f37a8d2b38.html) — 炒麵麵包（日語：焼きそばパン）是日本一種用麵包製作的料理，顧名思義是在麵包中夾入炒麵。
+- [三間莊豬肉丸粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e3660603a.html) — 三間庄豬肉丸粉是一道起源於吉隆坡的華人傳統麵食，可分為“湯式”和“乾式”兩種。這道麵食料理在吉隆坡和巴生谷一帶華人經營的茶餐室和美食中心可輕易找到，隨著品牌化的崛起，也開始有知名店家開設分店在購物中心內。
+- [娘惹糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc7633e5e0.html) — 娘惹糕（馬來文：Nyonya Kuih）為娘惹糕點的總稱，流行於馬來西亞、新加坡、汶萊、印尼及泰國南部一帶，其種類及口味繁多，有蒸、炸、烤、甜、鹹、辣等，主要製作原料為糯米、米、木薯粉等，並依照不同的口味添加不同的特殊材料，如班蘭葉（Pan
+- [牛粒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-abe365412b.html) — 牛粒，又稱牛利、麩奶甲（台羅：hu-ling-kah）、小西點，是一種於台灣日治時期經由日本傳入臺灣而發展出的西式糕點，其原型為bouchée（音譯「布雪」，亦稱「皇后酥」、「法式海綿蛋糕」；法文：bouchée；日文：ブッセ）。多年後法國
+- [中式牛柳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4626513ad4.html) — 中式牛柳（英語：Beef tenderloin Chinese-style 或 Oriental Beef Fillet）是一道香港小菜，這道菜醬汁酸甜，牛肉口感嫩滑，特點是採用中式的烹調手法，並結合西方的醬料烹調而成，當中的喼汁和HP醬是
+- [咖哩魚蛋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8eb54039a4.html) — 咖喱魚蛋是源於香港的一種街頭小吃，早於1950年代已有路邊熟食攤檔販賣。魚蛋原本只是使用廉價的鯊魚、九棍等平價魚類製作，很多時還會加入麵粉減低成本，但浸泡在加有椰漿的咖喱汁一起烹煮後，魚蛋有咖喱的辛辣味道之餘還帶有椰香，變得美味可口，吃前可
+- [老北京炸鸡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1927658a63.html) — 老北京炸鸡，或称老北京美式炸鸡，是一道出现于北京的小吃。其制作方法源自美式炸鸡，但又融入了一些中餐的特色。
+- [海派川菜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-131e33c814.html) — 海派川菜是上海特色的川菜流派，是上海人在传统川菜的基础上以自身口味改造而来的菜式。与淮扬菜结合的海派川菜又称为川扬菜。现时上海知名的海派川菜馆包括梅龙镇酒家、绿杨村酒家、洁而精川菜馆等。
+- [融合菜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-272fbb16b1.html) — 融合菜（英語：Fusion cuisine）也称无国界料理，是一类融合了不同国家、地区、文化下多种烹调方式的菜肴。融合菜一般是文化交流的自然产物，并且可以成为原生菜系的分支。而20世纪70年代之后的烹饪技术创新运动也是当代融合菜的重要来源。
+- [可樂雞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-604e09cded.html) — 可樂雞（英語：Cola chicken）是一種使用可樂製作醬汁或滷水的雞肉菜式，而做法各有不同，有部分將可樂作為滷水與雞肉一起燉煮，也有將可樂作為醃料，再放入焗爐烤製。雖然歐美地區的食譜常將該道菜式稱為香港特色菜，並且提及在1990年代已經
+- [培根冰淇淋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d31056495c.html) — 培根冰淇淋，或稱培根雞蛋冰淇淋，是一種通過將煙肉添加到奶黃中並冷凍而製成的冰淇淋。培根冰淇淋的概念起源於1973年的英國喜劇《兩個羅尼》中的一個笑話；它最終是由紐約一家冰淇淋店於1982年為愚人節而創造的。2000年代，英國廚師赫斯頓·布魯
+- [上海色拉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2e1548fd2.html) — 上海色拉，又称洋山芋色拉，是海派西餐中的一道名菜，与俄羅斯菜裡的奥利维耶色拉较为相似，是一种源自西餐却又根据上海人的习惯口味改良的上海混合西餐。
+- [馬拉糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35f27d7f01.html) — 馬拉糕，又稱馬來糕，是粵式茶樓的一種糕點，是香港及廣東茶樓常見的點心，相傳是英屬香港時期的廚師嘗試仿製英屬馬來亞的一款海綿蛋糕時，卻找不到當地常用的斑蘭葉，於是修改食譜，成功做出顏色金黃、口感鬆軟的糕點，現在被認為是香港的一種懷舊糕點。馬拉
+- [港式西餐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5aed6ff92.html) — 港式西餐又稱豉油西餐，是一種具香港特色的西餐料理。因為較為迎合香港人的口味和實際環境，所以常見於香港的平民化西餐廳。基本上除了專門提供外國菜的餐廳外，大部分在香港的西餐廳所供應的是港式西餐，港式西餐在茶餐廳及港式快餐店也十分常見。
+- [番茄牛肉通心粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-23a8415c44.html) — 番茄牛肉通心粉，簡稱茄牛通，是香港的一種通心粉餐點，源於香港的大牌檔，特色是將來自西方的通心粉與東方的湯麵烹調手法融為一體，成為匯聚東西文化的港式麵食。茄牛通以番茄及牛肉煮成的肉湯，並配上意大利粉之一的通心粉，味道酸中帶甜很開胃。現在常見於
+- [鴛鴦炒飯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06f2697872.html) — 鴛鴦炒飯是香港的一款炒飯，是以中式的材料和烹調方法，配以西式的醬汁製成，具有香港中西文化匯聚的特色。鴛鴦炒飯在香港和澳門的茶餐廳、酒樓及港式快餐店是常見的食品。
+- [叉燒餐包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-87bd5d1c49.html) — 叉燒餐包是一種香港的特色麵包，是中式叉燒包和西式餐包的結合。叉燒餐包的包身類似西式餐包，採用烤箱烘烤的方式做成，不是中式叉燒包的蒸成，而餡料是中式叉燒包的叉燒，西式的做法還衍生出使用菠蘿包做麵包外皮的「叉燒菠蘿包」。
+- [罗惹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f96ef3314.html) — 羅惹（亦作囉雜，羅喏，囉吔；馬來文：Rojak；印尼文：Rujak）是一種蔬果沙拉，常見於馬來西亞、新加坡和印度尼西亞。
+- [紅燒鰻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aee57e78af.html) — 紅燒鰻，台式紅燒鰻，在1960年代起，台灣魚池成功養殖大量鰻魚外銷日本市場，且台灣海洋漁業發達，時常捕獲海鰻，紅燒鰻因此普及於台灣飲食店、宴席菜、小吃，與鱔、蛙、鱉是舊時台菜宴客高級菜餚與食補。
+- [西炒飯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e471a2a719.html) — 西炒飯是香港的一種炒飯，以「西式」為名，卻非源於歐美地區，而是源於香港的茶餐廳，這款炒飯在大牌檔和港式快餐店在午飯和晚飯時間亦有提供，飯粒通常呈橙紅色，是一種帶有甜酸口味的炒飯。
+- [乌达 (食物)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05c914bf4d.html) — 烏達（馬來語：Otak-otak）也稱烏打，是一種以魚肉泥與各種香料混合，放進香蕉葉或亞答葉包裹後拿去炊蒸或烘烤的食品，在東南亞一帶常見，也是馬來西亞柔佛州麻坡的代表性美食。Otak在馬來文意指「腦」，在印尼一帶的烏達多以灰白色為主，看起來
+- [洋食](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d291f88905.html) — 洋食（日語：洋食／ようしょく，羅馬化：Yōshoku），指的是一類經過日本本土化後的西餐，即日式西餐。它的來源通常是歐美，故很多洋食的名字亦多為外語音譯，以純片假名寫成，但已經加入了大量日本的食材、調味料以及烹飪方式，其口感和歐美的原版已大
+- [腰果雞丁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2ff1b712f.html) — 腰果雞丁（英語：Cashew Chicken）是一道美式中國菜，由切丁的雞肉爆炒或炸熟，配上炒熟的蔬菜，並以醬油、蠔油及雞湯製作的醬汁，再加入腰果而成。腰果雞丁最初是由移居到美國的廣東廚師使用美國在地食材及以烹調廣東菜的手法製成，雖然腰果雞
+- [炒碼麵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f3e80ea3f3.html) — 炒码麵是源自山東的一種湯麵，也流傳至韩式中餐，一般在韩国的中餐馆都可以吃得到。韓式做法主要添加洋葱、蒜、韩国栉瓜、胡萝卜、卷心菜、鱿鱼、淡菜、猪肉等佐料，且跟炸酱麵一样受到欢迎。汤头以猪骨熬煮，加入鲜红的辣椒粉，故味道辛辣；也有人直接将这种
+- [內臟燒烤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56a87c3231.html) — 內臟燒烤（日語：ホルモン焼き）是日式燒肉的一種，以豬和牛的内脏作為材料，用火烤熟后食用。
+- [魚頭米粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a968ff3e3.html) — 魚頭米粉（Fish Head Noodle）是一道發源於馬來西亞森美蘭州(Negeri Sembilan)芙蓉市(Seremban)的麵食，流行於馬來半島西海岸的華人社區，在茶餐室或美食中心都可尋其踪跡。一般直呼“魚頭米”。魚頭米粉在馬來西
+- [咖哩麵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b427fd784e.html) — 咖哩麵（Curry Mee），是融合馬來、華人等多元文化形成的麵食料理。馬來半島上有許多不同的族群，加上地理分隔，造成不同族群及不同地方的咖哩麵都會有所不同，但基本原料相同。
+- [阿榜糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a13323dbd.html) — 阿榜糕（馬來文：Apom或Apong）是一道流行於馬來西亞的街頭小吃。
+- [亞參叻沙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c70d8a351.html) — 亞參叻沙（馬來文：Asam Laksa）為叻沙（Laksa）的其中一種，是馬來西亞檳城的代表性美食，也是該州在觀光活動或美食節中，最常主打的料理之一，在北馬一帶非常受歡迎。該道料理在2011年也被美國有線電視新聞網路（CNN）旗下的旅遊網站
+- [椰絲球](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10843aaf17.html) — 椰絲球（馬來語：Onde-onde、Buah Melaka；印尼語：Klepon）是東南亞傳統糕點（當地稱「粿」，馬來語：Kuih；印尼語：Kue）。此糕點使用糯米為底料，內餡為棕櫚糖，外裹椰絲。成品棕櫚糖內餡通常為液狀。傳統糯米團一般用班
+- [雙色糯米糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7000ee1f4c.html) — 雙色糯米糕（馬來文：Seri Muka）又稱斯里木卡糕，是馬來西亞娘惹社群的著名傳統甜點，其馬來名稱意為“漂亮的臉孔”。此糕點的外形為兩層式，與達蘭糕（Kuih Talam）相似，上層為用班蘭葉汁液染色的綠色玉米粉糊，下層為煮熟的糯米飯，有
+- [韓式炸雞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e118040570.html) — 韓式炸雞（韓語：후라이드 치킨，羅馬化：huraideu chikin，韓語中亦常簡稱為치킨，Chikin）即韩国风味的炸鸡，既可以是快餐店、餐厅和酒吧的主菜，也可作為零食。中文里所称的韩式炸鸡通常是辣酱炸鸡（韓語：양념치킨／藥念 치킨，羅
+- [紫菜包饭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-991c1074f6.html) — 紫菜包饭（韓語：김밥，羅馬化：gimbap，香港稱為紫菜卷饭，台湾稱為海苔饭卷），是一种常见的朝鲜食品，通常由米饭、蔬菜以及可选的海鲜或熟肉卷入紫菜中制成，切成一口大小的片状后食用。
+- [咖哩牛腩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dfd63aec63.html) — 咖哩牛腩是一種咖哩印度菜式，流行於香港，把印度的咖哩與中國廣東的牛腩結合起來，是一道中印合璧的混合菜，而其起源與香港的殖民地歷史有關。
+- [夏里亞賓牛排](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67f9736b0b.html) — 夏里亞賓牛排（日語：シャリアピンステーキ，英語：Chaliapin steak）是一道牛排洋食料理，以俄國歌劇演唱家費多爾·夏里亞賓命名，為日本帝國飯店原創的招牌菜餚。夏里亞賓牛排的特徵是使用大量洋蔥作烹調，其肉質極為軟嫩，香氣馥郁。
+- [雪糕月餅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb2ef04589.html) — 雪糕月餅（英語：Ice cream mooncake），是一種新派月餅，在1960年代已於香港出現，這種月餅的內餡主要是雪糕，部分品種會加入水果果粒增加口感。
+- [川扬菜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-278dcb1ac1.html) — 川揚菜，又稱川蘇菜，中國菜系之一，融合四川菜與淮揚菜的特色，以宴會菜為主，經常被歸類於海派川菜之中。川揚菜起源於民國時期，盛行於1940年代，為蔣中正父子喜好的菜系，現仍保存在台灣。
+- [沙嗲牛肉粉絲煲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-75dc787c20.html) — 沙嗲牛肉粉絲煲（英語：Satay Beef Vermicelli Pot）是一道香港煲仔菜，將中國的粉絲和南洋的沙嗲結合，成為大牌檔及茶餐廳的特色晚飯小菜，其特點是具有東南亞沙嗲菜式的濃郁，粉絲吸收了沙嗲和牛肉的湯汁後也變得香濃可口，由於煲
+- [橙花雞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36a92aeff1.html) — 橙花雞（英語：Orange chicken）是一道美式中國菜，是將雞肉切成細塊及油炸，再加入使用橙製作的醬汁拌炒而成，這道炸雞菜式在美國的中餐館頗為常見，在大中華地區卻不流行，橙花雞並不是拿橙樹長出的花朵來直接做菜，而是用小量切花的橙肉及橙
+- [姜汁牛肉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c59f9b29ca.html) — 姜汁牛肉（英語：Ginger beef）是一道加拿大中菜，以牛肉、薑及一款甜味醬汁製成。它的食材會因地區有所不同，但亞伯達省版本通常由油炸牛柳配上深色甜醬；該甜醬以醋和糖为基础，加入薑、蒜及辣椒等调味，并伴隨少量切絲胡蘿蔔及洋蔥。 源自傳統
+
 ### 化石（47 条）
 - [亞化石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ba560be95.html) — 亞化石，亦作半化石或準化石，泛指所有因時間不足或其他未能滿足化石化的條件而形成的生物殘骸，例如：骨塊、巢穴或排泄物。常見於數千年前的生物出土物，存在於岩洞或其他遮蔽物。
 - [微生物席](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cdc4cb780.html) — 微生物席也称菌毯，是一种主要由原核微生物（细菌和古细菌）组成的多层群落。微生物席生长在不同类物质的交界面上，大部分在水下或潮湿的表面上，但少数也能在沙漠中生存。 它们的生长环境温度在–40°C至120℃之间。也有一些被发现是动物的内共生体 
@@ -9530,6 +9653,52 @@
 - [火星科学实验室任务年表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-da88e7277a.html) — 2011年11月26日，火星科学实验室及其好奇号漫游车从地球发射升空，并于2012年8月5日成功登陆火星。截至2026年12月28日，好奇号漫游车已在火星运行了5116个火星日 (总计5257天;14年4个月又22天)
 - [Biolab](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f6981e1391.html) — Biolab（Biological Experiment Laboratory）是一个为国际空间站哥倫布號實驗艙使用而设计的单机架、多用户的科学载荷。Biolab支持对小型植物、小型无脊椎动物、微生物、动物细胞和組織培養的生物研究。它配备了
 - [伪泛种论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb09e6b5b0.html) — 伪泛种论（Pseudo-panspermia）（有时也称为软泛种论、分子泛种论或准泛种论）是一个得到充分支持的关于生命起源某个阶段的假说。该理论首先断言，生命所使用的许多小有机分子起源于太空（例如，被纳入太阳星云中，行星由此凝聚而成）。继而
+
+### 清朝人（44 条）
+- [于凌奎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74041ec91d.html) — 于凌奎（1795年—1865年），吉林榆树县黑林镇太平川屯人，祖籍山东省潍县小东庄，清朝政治人物。
+- [竇爾敦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-203b8cb80c.html) — 竇爾墩是虛構角色，為清代俠義公案小說《施公案全傳》、《彭公案》中的豪俠。原名竇開山，乳名二東，直隸河間府竇三町人，他上有長兄，排行第二故又叫竇二墩。出身於武林世家，自幼習武甚精，後又拜「一尊佛」海靖為師，得其真傳，成為綠林高手。其為人忠厚，
+- [黄文旸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ff2d5c6f2.html) — 黄文旸（1736年—?），字时若、又字秋平，号甘泉人，江苏甘泉人。
+- [刘棻 (清朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c72d7c9101.html) — 刘棻，清朝人物，中日甲午战争时期天津军械局的一名书办，相当于书记员。可以经手北洋水师军械弹药的相关报表。经由同样被收买的清兵汪开甲的引荐，被日本间谍石川伍一收买，泄露了北洋水师军械的详细表单情报、尤其还泄露了中国即将运送1100名士兵到朝鲜
+- [杨斯盛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31cd69c09c.html) — 杨斯盛（1851年12月4日—1908年5月29日），字锦春，小名阿毛，江蘇省川沙縣青墩（今上海市浦東新區）人，清朝末年建筑设计师。
+- [劉有福](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54d6a3a1ed.html) — 劉有福（?—?），明朝末年驸马。明光宗的女婿，其妻寧德公主是天啟帝的妹妹、崇禎帝的姐姐。吳偉業稱其「美容止，自修飾」。
+- [林以宁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21483b9a0a.html) — 林以寧（1655年—1730年以後），字亞清，女，浙江錢塘人，清朝画家。
+- [馬注](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e723dbd667.html) — 馬注（1640年—1711年？），字文炳，號仲修，其伊斯蘭名為鬱速馥（Yusuf），晚年號指南老人，回族，滇迤西金齒人（今雲南保山），清代漢語穆斯林宗教學者，推行中國伊斯蘭的復興運動，並著有《經權集》、《樗樵錄》、《清真指南》等著作。
+- [顧諟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee3971ede0.html) — 顧諟（shì）（?—?），字在瞻，清朝山陽人。
+- [徐耀 (清朝)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be858b56bc.html) — 徐耀（—1855年），江苏嘉定縣南翔鎮徐家池（今上海市寶山區葑塘）人。清朝暴動領袖。
+- [俞蛟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-583b63c676.html) — 俞蛟（1751年—?），字青源，又字六愛，號夢廠。山陰（今浙江紹興）人。
+- [丁守存](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4b2224de2.html) — 丁守存（1812-1883），字心斋。清朝官僚、工程师。
+- [阿族戛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef7b79391f.html) — 阿族戛，清代独龙族人，在独龙族中传播种稻技术。
+- [冷木当·阿班罗勃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-79f92cd136.html) — 冷木当·阿班罗勃，清朝末年云南贡山县第四区独龙族反土司斗争首领。
+- [謝大目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc0273c15a.html) — 謝大目（1885年——1978年），原名謝良田，大清國南海郡潮州府海陽縣金石仙都鄉大謝村人（現在的廣東省潮州市潮安區金石鎮仙都片區仙都一村、二村或三村 一帶），大清國、中華民國、中華人民共和國著名潮劇丑角表演藝術家、教育家，被譽為「潮丑宗師
+- [孔广休](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2686b5f0bd.html) — 孔广休（1765年5月8日—1784年1月12日），字韵祖，清朝山东兖州府曲阜县（今山东省曲阜市）人，孔子七十代孙，藏书家孔继涵第三子，庶出，母亲奚氏，孔广根同母弟。
+- [脂砚斋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f1bfa04e01.html) — 脂砚斋是《红楼梦》抄本的一个批语作者。脂砚斋的批语在红学界称为“脂评”或“脂批”，有脂砚斋批语的抄本被称为“脂本”。
+- [杨越](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df2a1dd797.html) — 楊越（？—1691年），字友聲，初名春華。浙江山陰（今紹興）安城人，清初戍寧古塔。
+- [張珽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2002673df.html) — 張珽（？—？），號鶴山，陝西人，清朝官員，1766年擔任福建分巡台灣道。他的任內，福建分巡台灣道升格為福建分巡台灣兵備道。
+- [陳政鑰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e87656ba48.html) — 陳政鑰（1817年—1878年），字魚門，號小樓。浙江甬城（今宁波城区）人，清朝政治人物。
+- [李雪木](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dc4d8e971f.html) — 李柏（1630年—1701年），字雪木，号太白山人，明末清初武功人。
+- [姚世钰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f8f16786a.html) — 姚世钰（1695年—1749年），字玉载，号薏田，清浙江归安人。
+- [程省](https://feng20100326.github.io/obscure-knowledge/entries/wiki-13486102a6.html) — 程省（？—？）。據聞程省字以三，江陰人士，清康熙年間之測字名家，生平不詳；正史上亦未有其人之記載，由於屢試不第而浪跡天涯以測字為生。晚年更將測字心得編撰成《測字秘牒》一書。
+- [顾禄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-78b338df1c.html) — 顾禄（1793年—1843年），字總之，一字铁卿，自署茶蘑山人，江蘇蘇州府吴县人，清代文學家。
+- [三官保](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9394a9f611.html) — 三官保，满洲旗人，乾隆年间的京师游侠，绰号花豹子。
+- [易大厂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-201895f211.html) — 易大厂（ān）（1873年或1874年—1941年），原名廷憙，又名易熹，字季复，后更名孺，号大厂（又作大庵），广东鹤山人，中国篆刻家、书法家、音乐教育家。作品有《双清池馆集》、《玦亭印谐》、《瑞斋印存》等。
+- [王養粹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f79193ef73.html) — 王養粹（?—?），字法乾，直隸蠡縣人。
+- [曾紀芬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c287d10995.html) — 曾纪芬（1852年—1942年），号崇德老人， 籍貫湖南衡阳，曾国藩最小女兒，人稱滿女。
+- [夏雨来](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0c8acd53bc.html) — 夏雨来（潮州話拼音：Hê7 Hou6 Lai5），据称是一名潮汕民間的秀才，正史沒有他的記載，而潮州史籍《龙湖志》也只把其作为民间传说，有《夏雨来故事》九篇。
+- [蜂筑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b6e45636fb.html) — 蜂筑（？—？），佤名岩西歪，官名向中土（又作香准图），云南沧源班老部落王，也称“葫芦王”。“蜂筑”是傣语和佤语混合的名称，意为“掌玺之宰臣”。辖今沧源及其以北以西的小卡瓦地区。
+- [傅濬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a02ae6af6.html) — 傅濬 ，字用深，遼東廣寧（今遼寧省錦州市北鎮市）人，明朝政治人物、賜特用進士出身。
+- [吳蕃昌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-635b3ec4e7.html) — 吴蕃昌（1622年—1656年），字仲木。浙江海鹽人，明末清初人物。
+- [戴亨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d218efbad2.html) — 戴亨（1691年1月9日—?），字通乾，号遂堂，清朝人，奉天人，原籍浙江杭州。戴梓第三子。
+- [余懷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c39a09bfc.html) — 余懷（1616年—1695年），字澹心，一字無懷，號曼翁，又號鬘持老人。福建莆田人，明末清初文学家。
+- [清代名人传略](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89cb7fece8.html) — 《清代名人传略》（英語：Eminent Chinese of the Ch'ing Period或Eminent Chinese of the Qing Period）原为1943年至1944年美国政府出版局出版的两卷本清代人物传记辞典。该
+- [何治運](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd4345a746.html) — 何治運（1775年—1821年），字𨙸海、又字志賢，福建閩縣（今福建福州市區與部分閩侯縣）人。清朝政治人物，漢學家。
+- [蘇珥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-353047b5c0.html) — 蘇珥（1699年—1767年），字瑞一，號古儕，晚號睡逸居士，廣東順德北滘碧江人。
+- [洪鏡揚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ef75615b0a.html) — 洪镜扬（18世纪？—1848年），广东广州府花县（今广东省广州市花都区）人，清朝人物，太平天国天王洪秀全的父亲。
+- [叶梦珠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77067326a9.html) — 叶梦珠（?—?），字滨江，号梅亭，南直隶松江府上海县（今上海松江县）人。
+- [达秋·古鲁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5fa5315092.html) — 达秋·古鲁，清代末年抗击英军的独龙族领袖。
+- [白腊车](https://feng20100326.github.io/obscure-knowledge/entries/wiki-194e167905.html) — 白腊车，清代云南基诺山巴亚寨基诺族父系家长制家庭公社家族长。
+- [来阿匹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-411a00d755.html) — 来阿匹，清朝云南福贡傈僳族头人。
+- [黄佐卿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c749af29f.html) — 黄佐卿（1839年—1902年），浙江湖州人。中國商人。
+- [雷发达](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba6168238d.html) — 雷发达（1619年—1693年），明朝末年、清朝初年著名建筑工匠，江西建昌人，迁居南京。
 
 ### 星雲小作品（43 条）
 - [南蟹狀星雲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e932a452ba.html) — 南蟹狀星雲或Hen2-104從地球看是位於半人馬座的一個星雲，但與地球的距離實際上有數千光年。它的中心是一對由米拉變星和白矮星組成的共生變星。
@@ -11095,6 +11264,44 @@
 - [基底層](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae340ffa27.html) — 基底層（英語：basal lamina）或譯基板，以区别“基底膜”，基底层是由上皮细胞分泌的一层胞外基质，上皮组织位于其上；基底层位於兩種組織之間。术语基底膜（basement membrane）则包含了基板和網板，是一種總稱。
 - [共同腱環](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d392ea6d4.html) — 共同腱環（Common tendinous ring），又稱津氏環（annulus of Zinn）、環狀腱（annular tendon），是一個纖維組織環，位於眼眶底部入口處，環繞出眼球的視神經。它是眼外肌肉中四條直肌的共同起點。依照眶
 
+### 雙魚座（36 条）
+- [NGC 524](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7eeda873c4.html) — NGC 524 是位於雙魚座的一個透鏡星系，距離地球大約9000萬光年，在星系中心可以看見凸起的核球，形成一種螺旋結構。它是一個小星系群，與NGC 488組成的NGC 524星系群中最大的星系。它是威廉·赫歇爾在1786年發現的。在這個星系
+- [雙魚座矮星系](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0126ec175e.html) — 雙魚座矮星系是屬於本星系群的一個不規則矮星系，它也是三角座星系（M33）的衛星星系，因為位在雙魚座的位置上，所以被稱為雙魚座矮星系。它以287Km/s的速度接近銀河系，因此呈現藍移。它可能是位於轉折型的一種星系，介於矮橢球星系和矮不規則星系
+- [SN 2003gd](https://feng20100326.github.io/obscure-knowledge/entries/wiki-382f84752b.html) — SN 2003gd是2003年6月12日罗伯特·埃文斯(Robert Evans)利用口径为31厘米反射望远镜在双鱼座M74星系发现的超新星，并于6月13日由赛丁泉天文台的口径为1米的望远镜予以确认。
+- [外屏七](https://feng20100326.github.io/obscure-knowledge/entries/wiki-051205ecc4.html) — 外屏七 (α Psc / 双鱼座α) 是双鱼座的一颗恒星，俗名Alrescha (Al Rescha, Alrischa, Alrisha)，源于阿拉伯语 الرشآء al-rišā’，意为“井绳”。还有一些不常用的名字如Kaitain 
+- [外屏二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f13523f92.html) — 外屏二（ε Psc，双鱼座ε）是双鱼座的一颗黄橙恒星，距离地球约190光年。它的光谱型为G9III或K0III，这说明它的表面温度约为5,000开。它是一颗普通的巨星，比太阳表面温度稍低，但是比太阳更亮、更大。 它被怀疑是一个双星系统，两颗
+- [HIP 116454 b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0da873bce3.html) — HIP 116454 b是一顆環繞恆星HIP 116454的太陽系外行星，距離地球55秒差距（180光年），在天球上位於雙魚座。該行星的直徑為32,000公里，質量約為地球的12倍。該行星由美国国家航空航天局的克卜勒太空望遠鏡和加拿大的恒星
+- [雙魚座II (矮星系)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53eb6ddbfe.html) — 雙魚座II（Psc II）是坐落在雙魚座的一個矮橢球星系，於2010年從史隆數位巡天的觀測資料中發現。這個星系與太陽的距離大約是18萬秒差距。它的類型是矮橢球星系（dsph），意思是它有著拉長的形狀，半光度半徑大約是60秒差距，長軸與短軸的
+- [SIMP J013656.5+093347](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84eed35a20.html) — SIMP J013656.5+093347 (縮寫為 SIMP0136)是一顆位於雙魚座棕矮星或行星質量天體距離地球19.9光年。它屬於光譜等級 T2.5，由於其自行，其位置每年在赤經上移動約 1.24 角秒。
+- [M74](https://feng20100326.github.io/obscure-knowledge/entries/wiki-534e3e5f4b.html) — M74 （也稱為NGC 628）位於星座雙魚座內，是一個正面朝向地球的螺旋星系，與地球的距離為3200萬光年。這個星系有兩條明顯的螺旋臂，因此被作為宏觀螺旋星系的典型範例。這個星系的低表面亮度，使它成為業餘天文學家最難觀測的梅西耶天體之一。
+- [NGC 660](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a2876141d.html) — NGC 660位於雙魚座，距離地球4,500萬光年，是一個特殊，也是珍奇的極環星系。它是「晚型透鏡星系」中唯一的宿主星系。它可能是兩個星系在10億年前碰撞所形成的。而且，它可能也是第一個由通過的星系捕獲物質構成盤狀的星系。這些物質可能，經歷
+- [双鱼座54b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0837ff8297.html) — 双鱼座54b(也被称为双鱼座54Ab，以区别于该系统中的褐矮星)是一颗位于双鱼座、距离地球36光年的系外行星，其母星为橙矮星双鱼座54。 该行星的质量下限为1/5木星质量，其轨道周期大约为2个月，轨道离心率较大。
+- [奎宿十四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52ed1e652d.html) — 奎宿十四 （φ Psc / 双鱼座φ）是双鱼座的一个双星系统，距离地球约380光年。它由光谱性为K0III的双鱼座φ和双鱼座φ B组成。 双鱼座φ A表面温度为3,500到5,000开尔文。有人认为双鱼座φ B亚系统中的可见成员是一颗F光谱
+- [雙魚座GUb](https://feng20100326.github.io/obscure-knowledge/entries/wiki-18784beb8d.html) — 雙魚座GUb（GU Piscium b、GU Psc b）是一顆以直接攝影方式發現的行星質量天體。它和母恆星雙魚座GU的軌道半長軸高達2,000 AU（3.0×1011 km），並且在天球上的視角距離達到42角秒。該行星在天球上的座標為赤經
+- [M74星系群](https://feng20100326.github.io/obscure-knowledge/entries/wiki-856c070c13.html) — M74星系群（也稱為NGC 628星系群）是一個小的星系集團，位置在雙魚座。以正面朝向地球的M74 (NGC 628)是集團內最明亮的星系，其它的成員包括特殊的螺旋星系NGC 660和幾個小的不規則星系。
+- [雙魚座 B](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e703eba38.html) — 雙魚座 B（Psc B）是屬於空洞星系的一個矮星系。它位於本地空洞內，在雙魚座的方向上，鄰近雙魚座 A，距離地球 30百萬光年（9.2百萬秒差距）。大約在1億年前，這個星系開始從空洞向外移動，並且進入本地細絲區和稠密的氣態環境。這引發了恆星
+- [雙魚座I (矮星系)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c9d5cf72a.html) — 雙魚座I （Psc I）或雙魚座高密度區（Pisces Overdensity）是在銀河系的銀暈內的恆星叢集，也可能是一個發育不全的矮橢球星系。它坐落在雙魚座，並且在2009年分析的史隆數位巡天資料中發現分布著天琴座RR變星。這個星系距離太
+- [K2-141b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b57822cfca.html) — K2-141b (也稱為EPIC 246393474.01) 是一顆巨大石質系外行星，它以非常近的距離環繞著母恆星：橙色主序列恆星K2-141。這顆行星最初是由克卜勒太空望遠鏡在它的第二階段任務，K2期間，稍晚時由HARPS-N光譜儀觀測到
+- [2MASS J00361617+1821104](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0dfaa9e407.html) — 2MASS J00361617+1821104 (簡寫為 2MASS 0036+1821) 是一顆位於雙魚座的棕矮星，距離地球28.4光年。
+- [葛利斯12](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc2dace8ed.html) — 葛利斯12（GJ 12）是一颗紅矮星，距離地球39.7光年（12.2秒差距） ，位于双鱼座。它的质量约为太阳的24%，半径约为太阳的26%，温度约为3,296 K（3,023 °C；5,473 °F） 。它是一颗不活跃的恒星，拥有一颗已知的
+- [NGC 7714](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b500acd135.html) — NGC 7714是位於雙魚座的一個螺旋星系。它相對於宇宙微波背景的速度為2430±26 km/s，對應的哈伯距離為116.9 ±8.31百萬光年（35.85 ± 2.54 Mpc）。此外，五次非紅移測量得出的距離為92.24±8.69百萬光
+- [范马南星](https://feng20100326.github.io/obscure-knowledge/entries/wiki-26c7fb07dc.html) — 范马南星（Van Maanen's star）是1917年由荷兰天文学家阿德里安·范·馬納恩发现的白矮星。范马南星是人类继波江座 40B和天狼星B之后发现的第三颗白矮星，也是第一颗不在多恒星系统中发现的白矮星。
+- [右更二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bb62068fe.html) — 右更二（η Psc / 双鱼座η）是双鱼座的最亮星。它距离地球约294光年，视星等为+3.62，光谱型为G7 III。该星的英文名有时候被称作Alpherg（可能是Alpherd的误认），还有一个难以理解的巴比伦名字Kullat Nunu。
+- [云雨一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e02e6d1eb6.html) — 云雨一（κ Psc / 双鱼座κ）是双鱼座的一个聚星系统，距离地球162光年。虽然直接看上去是一个亮点，但用双筒望远镜可以看清它是由三颗成员星组成的。一颗恒星最亮时视星等为4.87，最暗时为4.95；另一颗视星等为11.9。
+- [霹雳二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10e02ab65d.html) — 霹雳二 （γ Psc / 双鱼座γ）是双鱼座的第二亮星，距离地球约130光年。它光谱型为G9III，颜色偏黄，表面温度为5,000到6,000度。这比太阳表面温度稍低。它半径为11倍太阳半径，光度为61倍太阳光度，视星等为3.69。它在14
+- [霹雳五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1cb54fd692.html) — 霹雳五（ω Psc / 双鱼座ω）是双鱼座的一颗恒星，距离地球约106光年，光谱型F4IV。它是一颗亚巨星或矮星，表面温度约6,600开。它可能是一个密近双星系统。通过光谱变化推测其绕行周期为2.16天，但后来被证明是错误的。如果该星是一颗
+- [奎宿增三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4bdda63fc.html) — 奎宿增三，即双鱼座54（54 Psc）是双鱼座的一颗橙矮星，视星等为+5.84，距离地球约36光年。
+- [HD 4203 b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4a93c0163d.html) — HD 4203 b是2001年发现的一颗地外行星，由Steve Vogt使用凯克望远镜发现，其质量比木星还大。它的轨道长度是地球绕行太阳轨道长度的两倍，绕行周期为1.1824年；其轨道的偏心率极大，到母恒星的距离为1.00天文单位到3.14
+- [HD 8574](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6dc2ecedba.html) — HD 8574是一颗黄白色的恒星，位于双鱼座中。它的视星等为+7.12，而绝对星等为+3.90。此恒星距离我们的太阳系144光年（44.15秒差距）。
+- [雙魚座GU](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e00776091.html) — 雙魚座GU（GU Piscium）是一顆位於雙子座的恆星屬於獵犬座RS型變星，其視星等在1.04天內的範圍從12.96到13.24之間變化，推估該恆星距離地球48秒差距（155光年）。該恆星同時可能是劍魚座AB移動星群成員之一，其成員機率推
+- [RCS2 J2327](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc311bee1c.html) — RCS2 J2327 （也稱為RCS2 J2327-0204）是一個極其巨大的星系團。它位於雙魚座，距離地球64億光年 ， 因此，它成為離地球最遠的星系團之一。最近的研究表明，該星系團的質量為兩萬億太陽，使其成為質量第二大的星系團。眾所周知
+- [HVC 127-41-330](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d618b1c48d.html) — HVC 127-41-330是位於雙魚座的高速雲。組成其名稱的三個數值分別表示銀河系的經度和緯度，以及對地球的速度（單位為km/s）。它的直徑為20,000光年，距離地球230萬光年（700千秒差距），位於M31和M33之間。與其它HVCs
+- [双鱼座109b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30aa3bf5a3.html) — 双鱼座109b（亦称为HD 10697 b）是一颗长周期系外行星，母星是双鱼座109。该行星质量至少为木星的6.38倍，可能是一颗类木行星。作为典型的长周期系外行星，其轨道离心率大于木星。
+- [外屏一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3557a6d21b.html) — 外屏一（δ Psc /双鱼座δ）是双鱼座的一个双星系统，英文名Linteum。
+- [云雨增七](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57879ee507.html) — 雲雨增七（雙魚座TX，TX Piscium，19 Piscium）是在雙魚座的一顆碳星變星，视星等在+4.9到+5.5之间，变化週期不规则，與地球距離大約900光年。它是肉眼可見顏色最紅的恆星之一，在雙筒望遠鏡可以看出有明顯的紅色色調。
+- [CL0024+17 (星系團)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcc591e0e4.html) — CL0024+17是位於雙魚座的一個星系團，距離地球大約40億光年。Cl 0024+17讓天文學家可以探討暗物質在太空中的分布。在影像中心附近的藍色條紋是非常遙遠的星系，不屬於這個星系團的一部份。遙遠的星系映像出現扭曲，是因為它們的光線被C
+- [雙魚座 A](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d32c28fc9.html) — 雙魚座 A（Psc A）是屬於空洞星系的一個矮星系。它位於本地空洞內，在雙魚座的方向上，鄰近雙魚座 B，距離地球1,840萬光年（564萬秒差距）。這個星系是WIYN Observatory發現的。大約在1億年前，這個星系開始從空洞向外移動
+
 ### 地质作用（35 条）
 - [地质作用](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25a33dc914.html) — 地质作用是促使地表形态发生变化的作用。按照其能量来源，地质作用可分为外力作用和内力作用两种。
 - [地溫梯度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a20d54a7e.html) — 地溫梯度（英语：Geothermal gradient）是与地球内部深度增加相关的每單位深度的溫度升高變化率。在世界上大部分远离板塊構造的地區裡，接近地表附近的地溫梯度是每公里深度為25–30 °C/km（或 72-87 °F/英里）。严格
@@ -11280,6 +11487,80 @@
 - [非洲區域衛星通訊組織](https://feng20100326.github.io/obscure-knowledge/entries/wiki-012bc9bd95.html) — 非洲區域衛星通訊組織（RASCOM）將在非洲農村地區提供電信服務、直播電視服務和互聯網接入。根據與RASCOM的協議，註冊於毛里裘斯的私營公司RascomStar-QAF將實施RASCOM的首個14顆通信衛星項目。這個非洲聯合項目預計將降低
 - [天宫尼尔菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a53870d082.html) — 天宫尼尔菌（学名：Niallia tiangongensis）是一种革兰氏阳性、需氧、产芽孢、杆状细菌，属于芽孢杆菌科尼尔菌属。它是在2023年5月中国神舟十五号任务期间从天宫空间站上采集的表面样本中首次分离出来的。该物种于2025年经过基
 
+### 聖誕節食品（35 条）
+- [罗宋汤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3b384dbcc.html) — 羅宋湯（烏克蘭語：борщ，羅馬化：borshch，發音：[bɔrʃt͡ʃ] ；白俄羅斯語：боршч，羅馬化：borshch；俄語：борщ，羅馬化：borshch）是一种發源於東斯拉夫民族（包括烏克蘭、俄羅斯、白俄羅斯）的酸味浓汤，盛行
+- [潘內托內](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea2d273e22.html) — 潘內托內（義大利語：panettone，義大利語發音：[panetˈtoːne]），又名聖誕節大麵包、潘妮托妮、托尼甜麵包、義大利水果麵包，是一種起源於米蘭的甜麵包（當地米兰方言裡稱panetton）。这种面包在西、南、東南歐，北美，以及阿
+- [薑餅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9cf2f61334.html) — 薑餅分成三種寫法（英語：Gingerbread、德語：Lebkuchen、義大利語：Panpepato），各寫法介紹如下：
+- [聖誕樹幹蛋糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ea3a7cf963.html) — 聖誕樹幹蛋糕（法語：Bûche de Noël），法國聖誕節的甜點，作為聖誕大餐的最後一道食物，現在不少國家也流行。這個蛋糕其實是用以代替從前過冬至的另一個習俗。
+- [圣诞葡萄汁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c8a5f11de.html) — 聖誕葡萄汁（Julmust），是一种瑞典非酒精饮料，由麥芽、啤酒花及多种香料酿制而成，主要在圣诞节期间饮用。在其它时间，很难在商店里买到Julmust，但有时它也会以must的名字在一年的其它时间售卖。在复活节，它的名字又变为påskmus
+- [薑餅屋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-123805ae23.html) — 薑餅屋（英語：Gingerbread house，德語：Hexenhaus、Lebkuchenhaus）是一種以薑餅作為製作材料的小房子，常被當作聖誕節期間的節慶裝飾。薑餅屋通使用多種食材作為材料，最常見的是經過塑形的脆薑餅，外面覆以糖果或
+- [薑餅人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8ea342f8f.html) — 薑餅人（英文：gingerbread man）是指用薑餅製成的人形曲奇餅乾，是聖誕節過節食品的一種。
+- [潘多酪面包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f35c62bf3.html) — 潘多酪麵包（義大利語：pandoro），意為黃金麵包，是義大利傳統甜麵包，起源於維羅納，也是聖誕節和新年期間常見的節慶麵包。
+- [豬包毯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6147fce137.html) — 豬包毯（英語：pigs in a blanket）是一種以香腸為主菜的配菜佳餚，風行於英國、美國、歐洲、俄羅斯、日本和華人地區。它的食材與製法依地而略有不同。多數的豬包毯尺寸較大，但也有食譜要求將這道菜做成可以一、兩口就吃完的大小，因此通常
+- [比司吉麵包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-548ba9f7c9.html) — 比司吉（英語：Biscuit）在美国英语和加拿大英語中是指在美國和加拿大部分地區一種是以泡打粉或小蘇打取代酵母作為化學膨鬆劑製成的小麵包。它的外麵皮烤得焦黃堅脆，內裡蓬鬆而綿軟，類似於英國的司康餅或昔德蘭群島的班諾克麵包。比司吉麵包、蘇打麵
+- [無花果布丁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b22b3832a.html) — 無花果布丁（英語：Figgy Pudding）是一種與顏色更加蒼白且添加了無花果的聖誕布丁類似的布丁。可以被烘烤、在烤箱中蒸烤、水煮或油炸。
+- [聖誕布丁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e862983a3.html) — 聖誕布丁（英語：Christmas pudding），是一種在聖誕節供應的傳統布丁，通常作為聖誕晚餐的一部分。聖誕布丁起源於中世紀的英格蘭，有時也稱作葡萄乾布丁，然而這也可以指其他種包含乾果的蒸熟布丁。英文有時也會稱為「Plum puddi
+- [庫提亞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86efe83510.html) — 庫提亞（Kutia 或 kutya）是一種流行於烏克蘭、白俄羅斯、俄羅斯和波蘭部分地區的儀式性穀物菜餚。在俄羅斯帝國時期，庫提亞是一種東正教傳統食物。蘇聯時期，庫提亞受到鼓吹無神論政府的抑制。但在蘇聯解體之後，庫提亞也得到復興。
+- [塔馬利 (食品)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd0ebe4bc7.html) — 塔馬利（西班牙語：Tamal；英語：Tamale；納瓦特爾語：tamalli，另稱玉米粽或墨西哥粽）為中南美一種传统主食，由马萨或玉米面包裹在玉米壳或香蕉叶的外皮中蒸熟，外皮在吃之前丢弃。餡料有肉、奶酪、水果、蔬菜、辣椒或任何根据口味提前作
+- [克魯姆克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdcaa863ce.html) — 克魯姆克（英語：krumkake、挪威語：ˈkrʉmˌkɑːkə）是由麵粉、黄油、雞蛋、食糖和鮮奶油製成的曲奇。
+- [辫子面包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e8eb74f6a.html) — 辫子面包（Zopf/Züpfe） 流行于瑞士, 奥地利和巴伐利亚，由白面粉，牛奶，鸡蛋，黄油和酵母制成。面团在烘焙以前外面会涂上一层蛋黄，因此烤出来的面包具有金色的酥脆外壳。面团通常扭成辫子的形状。传统上，辫子面包是星期天上午吃的。士瓦本地
+- [巧克力金币](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ced3ac568e.html) — 巧克力金币，又称巧克力钱币、金币巧克力，是一种钱币形状的糖果，通常以牛奶巧克力为主要成分。在不同文化的节日或庆典上，巧克力金币都是人们经常互相馈赠的礼物。
+- [法蘭酥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4e5347ca1b.html) — 法蘭酥（ferratella、pizzella；複數型：ferratelle、pizzelle），屬於華夫餅的一種，是由麵粉、雞蛋、糖、奶油或植物油和調味品（通常是茴香或茴香酒，偶爾是香草或檸檬皮）製成的傳統義大利餅乾。根據成分和製備方法，
+- [百果餡餅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3ed4a597a.html) — 百果餡餅（Mince pie）是英國的節日甜點，通常會在聖誕節和新年期間製作和食用。內餡稱為mincemeat，由切丁的果乾、種子和各種香料混合而成。在聖誕節期間吃百果餡餅這一傳統可以追溯到13世紀，十字軍東征歸來，把中東的一些食譜帶回國，
+- [黄油曲奇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8da5331a7a.html) — 黄油曲奇（英語：Butter cookies）是由黄油 、麵粉和糖组成的無酵餅。 面团在用來製作黃油曲奇時通常需要冷却。市面上有時會推出香草、巧克力和椰子風味的黃油曲奇。黃油曲奇还具有各种形状，例如圆形、正方形、椭圆形、环形。 在欧洲和北美
+- [聖誕火腿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7303f3d337.html) — 在北歐和盎格魯文化圈，聖誕節火腿 (或者 Yule ham ）是一道經常在聖誕晚餐出現的美食。 據說食用火腿的傳統是從異教在豐收祭典的獻祭儀式演變而來，祭典期間異教徒們會殺一頭野豬獻給弗雷。 基督教傳統則源自聖斯德望日。
+- [牡蠣濃湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f5ebcee65.html) — 牡蠣濃湯是一種由牡蠣做成的濃湯。在美國和甘比亞是很受歡迎的菜餚。
+- [家養火雞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95e4ca62a0.html) — 家養火雞（學名：Meleagris gallopavo domesticus）是一種大型的雞雁小綱的動物。與野生火雞相同，是火雞屬的兩個物種之一。儘管人們認為至少2000年前的中美洲中部火雞就已經被馴化了，但最近的研究表明，美國西南部可能在
+- [面包布丁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c296469e7.html) — 面包布丁是一类以面包为基础的西方甜点，起源于英国。其以陈面包为基础，加入液体（牛奶、鲜奶油或水）、鸡蛋、脂肪（植物油、黄油或羊脂），以及其它甜味或咸味辅料。甜面包布丁可以使用糖、糖浆、蜂蜜、干果、坚果及各式香料，如肉桂、肉豆蔻、或香草。做法
+- [罌粟奶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4bd7ba3add.html) — 罌粟奶（立陶宛語：aguonų pienas）是立陶宛一種傳統的非酒精類飲品，屬於甜品，為立陶宛的聖誕夜大餐庫奇歐斯的十二道傳統料理之一，在立陶宛習俗中是為祖靈所做的，常與其他傳統甜點一起食用，俄羅斯傳統的聖誕夜大餐中也有此飲品。
+- [蓝莓派](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bb821ec07.html) — 蓝莓派（英語：blueberry pie）是以蓝莓作馅的派。它通常有顶部和底部的派皮。顶部的派皮可以是圆形的， 但蓝莓派也可以没有顶部的派皮。由于蓝莓在夏季成熟，蓝莓派通常在夏天食用。
+- [阿亞卡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cda0396561.html) — 阿亞卡（西班牙語：Hallaca，[aˈʝaka]），是委內瑞拉的一道傳統菜餚，诞生于西班牙殖民美洲阶段（16–18 世纪），由玉米麵團和燉牛肉、豬肉或雞肉以及其他配料組成，素食者則會加入豆類。芭蕉粽折疊在芭蕉葉中，用繩子綁起來並煮熟。這道
+- [木瓜糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2928a46588.html) — 木瓜糖（西班牙語：Dulce de lechosa）是委內瑞拉的傳統甜食，傳統上在聖誕節和復活節製作，主要材料為木瓜。起源於塔奇拉州聖拉菲爾德爾皮尼亞爾。
+- [狗糧糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-31e5a6be77.html) — 狗糧糖（Puppy chow）是一種源自美國中西部的家製糖果。配方名稱與成分因版本而異，但多數食譜通常包含穀物片、融化巧克力、花生醬（或其他堅果醬）與糖粉。無堅果版本可使用替代品如諾特納茲（Notnuts）或葵花籽醬製作。常用穀物片包括玉米
+- [圣诞蛋糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a21d97306.html) — 聖誕蛋糕（英語：Christmas cake）特指英國、愛爾蘭和許多英聯邦國家在聖誕節時食用的水果面包，其它国家亦有类似的变体或该时令享用的甜点。
+- [鹼漬魚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ee50e4d91.html) — 鹼漬魚（挪威語：Lutefisk，在挪威北部和中部讀作[lʉːtfesk]，挪威南部則讀作[lʉːtəfɪsk]；其中“lute”指鹼液，“fisk”指魚）是挪威、芬蘭、瑞典等北歐國家的一種傳統食品，1555年就已在挪威文學作品中出現，由久
+- [迪南饼干](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0cdfa0742.html) — 迪南饼干（法語：couque de Dinant）是一种发源于比利时南部城市迪南的硬饼干。
+- [醬牛肉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad12912619.html) — 醬牛肉又稱五香牛肉，是一種粗盐腌牛肉，這種牛肉首先用香料腌制，然後再红烧，也可以煮。很多國家的人會吃這種牛肉。在英國，1800年代就有五香牛肉的記載。
+- [南瓜焗飯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f96d995fd7.html) — 南瓜焗飯（亞美尼亞語：ղափամա，羅馬化：Ghapama）是一道亞美尼亞傳統料理，主要是在聖誕節製作。做法為南瓜去除種子和果肉後，裡面塞滿煮熟的米飯和切碎的乾果，如杏仁、蘋果、山茱萸、杏子、李子、棗子、李子和葡萄乾。有時會淋上蜂蜜或肉桂粉
+- [蔓越莓醬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-807518c0e9.html) — 蔓越莓醬（英語：Cranberry sauce，或稱小紅莓醬）是一種由蔓越莓製成的醬汁或調味酸醬，在北美常作為感恩節大餐的調味料或配菜，在英國與加拿大則常用於聖誕大餐。根據製作地點的地理位置不同，其風味可能會有些微差異：在歐洲通常略帶酸味，
+
+### 仙后座（35 条）
+- [NGC 281](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01951d7666.html) — NGC 281、IC 11或Sh2-184是在北天仙后座的一個亮發射星雲和電離氫區的一部分，也是銀河系英仙臂的一部分。這個20 X 30 角分大小的星雲也與有數個包克球和聚星B1的疏散星團IC 1590相關聯。它們共同組成Sh2-184，跨
+- [王良四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09121aa2e6.html) — 王良四（α Cassiopeiae，縮寫Alpha Cas、α Cas），西方傳統名稱為Schedar（/ˈʃɛdɑːr/），是位於仙后座的一顆2等星。雖然在約翰·拜耳建立的拜耳命名法中是α星，但和王良一（仙后座β）的視星等卻難分軒輊，依測
+- [HD 220074](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7d852396c.html) — HD 220074，又名BD+61 2427，SAO 20567、HR 8881，是一颗仙后座的恒星，视星等为6.45，位于銀經112.44，銀緯0.97，其B1900.0坐标为赤經23h 15m 52s，赤緯+61° 0.97′ 22″。
+- [心臟星雲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7ce244f69.html) — 心臟星雲，或稱為心狀星雲（英語：Heart Nebula），即 IC 1805、Sh2-190，是一個距離地球約7500光年，位於銀河系英仙臂的星雲，在天球上位於仙后座。這個發射星雲內有熾熱的氣體和黑暗的塵埃帶。該星雲是由氫離子和自由電子為
+- [马菲1](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d89221504.html) — 馬菲1是位於仙后座的一個巨大橢圓星系。一度被認為是本星系群的成員，但目前已知它屬於自己的群組：馬菲星系群（IC 342/馬菲群）。它是以發現者保羅·馬菲命名的星系，在1967年經由紅外線的輻射發現了這個星系，同時也發現了馬菲2。
+- [川普勒3](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11d694ef52.html) — 川普勒3，也稱為Cr36，是位於仙后座的一個疏散星團。它的視星等為7等，是川普勒目錄中最著名的星團之一。
+- [NGC 654](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c35871fb1.html) — NGC 654位於仙后座，是威廉·赫歇爾在1787年發現的一個疏散星團。它的視星等為6.5等，使用雙筒望遠鏡就能觀測。它位於閣道三（仙后座δ）東北2. 5°。在低倍數的視野中，同時也可以看見另外兩個疏散星團NGC 663和NGC 659。它
+- [NGC 663](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7cf351000c.html) — NGC 663是在仙后座內，擁有大約400顆恆星的一個年輕的疏散星團，這400顆星星在天空中的跨距估計大約是1/4度。據說這個星團僅憑裸眼就能看見，但使用望遠鏡觀看可以得到更佳的效果，而使用雙筒望遠鏡就能看見星團中最亮的恆星。雖然表中列出最
+- [NGC 1027](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5776211410.html) — NGC 1027位於仙后座，是威廉·赫歇爾在1787年發現的疏散星團。它的位置在仙后座的東側，介於心臟星雲和靈魂星雲這兩個發射星雲之間。然而，它與這兩個星雲沒有物理上的聯繫，只是位於它們前方的前景星團，與太陽系的距離大約是3,000光年。星
+- [仙女座VII](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15b306e6af.html) — 仙后座矮星系（也稱為仙女座 Ⅶ）位於仙后座，是一個距離258萬光年的矮橢球星系。仙后座矮星系是本星系群的成員，也是M31的衛星星系。
+- [螣蛇十二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1df900c88f.html) — 螣蛇十二，又稱為仙后座ρ（Rho Cassiopeiae）是一顆黄特超巨星，位於仙后座。即使距離地球11650光年，仍然可以用肉眼觀測到它（南半球不可見），因為它的亮度為太陽的35~65萬倍。螣蛇十二的直徑為太陽的450倍（6.3億公里），
+- [策 (恆星)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-888e9e31e1.html) — 策是在北半球的拱極星座，仙后座獨特的W型星群，位於中間的那顆恆星。雖然它的視星等相當明亮，但在1.6至3.0等之間不規則的變化，使它沒有傳統的阿拉伯文或拉丁文的名字。
+- [王良一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf5b69923d.html) — 王良一（仙后座β，符號縮寫為β Cas），官方名稱為Caph /ˈkæf/，是位於仙后座中的一顆盾牌座δ型變星。它是一顆巨星，在光譜分類上屬於F2，是一顆視星等+2.27等白色的恆星，絕對星等為+1.16等。
+- [閣道四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad57e38016.html) — 閣道四 (仙后座μ)是在仙后座的一顆聯星系統，並與仙后座θ共享英文名字 Marfak和中文的名稱。
+- [王良三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e44c490a88.html) — 仙后座Eta（仙后座η，η Cas）是一个位于北天拱极星座仙后座的恒星系统。中文星官名王良三。根据视差测量，这个恒星系统距离地球19.48光年
+- [仙后座50](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cae5a6d076.html) — 仙后座50，又名BD+71 117，HD 12216、SAO 4560、HR 580，是仙后座的一颗恒星，视星等为3.98，位于銀經128.38，銀緯10.31，其B1900.0坐标为赤經1h 54m 53.1s，赤緯+71° 10.31′
+- [螣蛇十四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ea087bc83.html) — 仙后座AR(AR Cas)是在仙后座的一個多星系統。它被認為是一個擁有七顆恆星的系統之一，另一個是天蠍座ν。截至2020年1月，尚未發現更多恆星組成的恆星系統。
+- [仙后座PZ](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd624c5525.html) — 仙后座PZ（英語：PZ Cassiopeiae），是一顆位於仙后座的紅色超巨星。這顆恆星是至今人類已知體積最大的恆星之一，其半徑約為太陽半徑的1,190–1,940倍。這顆恆星亦是紅超巨星中最明亮的恆星之一。這顆恆星距離地球約17800光年
+- [马菲2](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b66d54e25.html) — 馬菲2是位於仙后座，距離大約1,000萬光年的一個中間螺旋星系。馬菲2和馬菲1都是保羅·馬菲在1967年從它們的紅外線發射線中發現的星系。馬菲2位於隱匿帶，99.5%都被前景的銀河系塵埃雲遮蔽掉，因而在可見光的波段上幾乎檢測不到。在它被發現
+- [HD 219134 b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0af83f95f4.html) — HD 219134 b（或HR 8832 b）是環繞仙后座主序星HD 219134的其中一顆太陽系外行星。2015年7月天文學家確認HD 219134 b是一顆半徑約地球1.6倍的超級地球，並且密度為6 g/cm3，因此天文學家報告該行星是
+- [PSR J0002+6216](https://feng20100326.github.io/obscure-knowledge/entries/wiki-42399d70ef.html) — PSR J0002+6216，或稱為砲彈脈衝星（Cannonball Pulsar）是一顆由Einstein@Home計畫於2017年發現的脈衝星。 PSR J0002+6216是已知移動速度最快的脈衝星之一，並且距離形成該脈衝星的的超新星
+- [仙后座V388](https://feng20100326.github.io/obscure-knowledge/entries/wiki-addca946fd.html) — 仙后座V388是一個位於仙后座的恆星系統。它的視星等為13.2，無法用肉眼觀察到。距太陽系32.1光年。這個恆星系統正以−6 km/s的徑向速度漂移到離太陽更近的地方。
+- [IC 10](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dcf30f6db7.html) — IC 10是在仙后座的一個不規則星系，它是路易斯·斯威夫特在1887年發現的。
+- [M52](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f6f4a20a19.html) — M52或梅西耶52，也稱為NGC 7654，是在北天仙后座的一個疏散星團。它是查爾斯·梅西耶在1774年9月7日發現的。在地球上，使用雙筒望遠鏡就可以看見這個星團。這個星團的南半部受到消光的影響非常明顯。
+- [HD 17156](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b076b0fe99.html) — HD 17156是一颗黄色的次巨星，位于仙后座，距离地球约255光年。它的视星等是8.17，这意味着肉眼不能看到它，但较好的望远镜就可以看到。太阳到此恒星的距离是255.19光年或78.24秒差距。
+- [仙后座V509](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab2e27b4a4.html) — 仙后座 V509 (= V509 Cas = HR 8752)是在仙后座的一顆恆星。
+- [氣泡星雲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22792e5e4d.html) — NGC 7635，也稱為氣泡星雲、Sharpless 162或Caldwell 11，是在仙后座內，靠近疏散星團M52的一個電離氫區發射星雲。這個"氣泡"是由一顆視星等+8.7的年輕高溫恆星SAO 20575 (BD+60 2522)創造的
+- [閣道二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33ddfe90a8.html) — 阁道二（ε Cas/仙后座ε）是位于仙后座的一个恒星。英文名Segin，该恒星还有另一个名称Navi，为阿波罗1号宇航员维吉尔·伊万·格里森（Virgil Ivan Grissom）中间名伊万的倒写。视星等3.37，是仙后座最亮的恒星之一。
+- [格利泽892](https://feng20100326.github.io/obscure-knowledge/entries/wiki-338fa13b94.html) — HD 219134，又名BD+56 2966，SAO 35236、HR 8832，是一颗位於仙后座的恒星，视星等为5.56，位于銀經109.87，銀緯-3.19，其B1900.0坐标为赤經23h 8m 27.8s，赤緯+56° -3.19′
+- [王良增一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7e639681a.html) — 仙后座6，又名BD+61 2533，HD 223385、SAO 20869、HR 9018，是仙后座的一颗恒星，视星等为5.43，位于銀經115.71，銀緯0.22，其B1900.0坐标为赤經23h 43m 57.7s，赤緯+61° 0.2
+- [靈魂星雲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c709e8b087.html) — 靈魂星雲，或稱為幽靈星雲（Soul Nebula），即 Sharpless 2-199、LBN 667，是一個位於仙后座的發射星雲。
+- [HD 7924 b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11e935294c.html) — HD 7924 b是一顆距離地球約54光年的太陽系外行星，在天球上位於仙后座。母恆星是視星等7等的橙矮星（金屬量稍低）HD 7924。該行星被發現的消息公布於2009年1月28日出版的論文，並且是仙后座內發現的第2顆系外行星（第一顆則是20
+- [德温厄洛1](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ebbb201645.html) — 德温厄洛1是個距離地球大約1,000萬年的棒旋星系 ，位於仙后座。它躺在隱帶，被銀河系嚴重的遮蔽著。德温厄洛1的質量和大小都和三角座星系相當。
+- [NGC 7789](https://feng20100326.github.io/obscure-knowledge/entries/wiki-84fa4fc164.html) — NGC 7789（也稱為卡羅琳的玫瑰或白玫瑰星團）是卡羅琳·赫歇爾於1783年在仙后座發現的一個疏散星團。她的哥哥威廉·赫歇爾把它列入他的目錄，稱為H VI.30。這個星團因為在目視觀測上看起來亮的星星和其間黑暗空隙的交雜，很像是俯瞰玫瑰花
+- [Cr 463](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f6f23f6427.html) — Cr 463是位於仙后座的一個結構鬆散的疏散星團。
+
 ### 西戎（34 条）
 - [戎蛮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-671e2f14df.html) — 戎蛮，又作蛮氏、戎曼或鄤氏，古代國家，被分類為西戎的一支，春秋时期分布于现今河南省境内，曾建有戎蛮子国。曾為晉國與楚國附庸，後被楚國所滅。
 - [余无之戎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed02a3b4dc.html) — 余无之戎，又称徐吾氏，是商周时期的戎族，活動範圍在今山西省長治市屯留西北一帶。
@@ -11423,6 +11704,41 @@
 - [休眠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e621d713c4.html) — 休眠是生物生命週期中生长、发育以及活动暂时停止的时期。此時生物體的代谢減少，从而有助於生物體保存能量。休眠往往与环境条件有關。當惡劣的環境即將出現时，有些生物體就開始進入休眠階段。例如许多植物會通過光週期現象和温度的下降得知冬季即將到来，此
 - [光抑制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-175cd6dd2d.html) — 光抑制（英語：photoinhibition）是指光照引起的植物、藻類或藍綠菌光合作用能力的下降。相較於光合作用系統的其他部分，光系統 II對光更為敏感，因此多數研究者將光抑制定義為光照引起的光系統 II損傷。在活的生物體中，受到光抑制的光
 - [植物賦能種植](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c7193326f.html) — 植物賦能種植（英語：Growing by Plant Empowerment，簡稱GPE），或稱次世代種植（英語：Next Generation Growing，簡稱NGG），是指在最適的溫室栽培條件下，透過感測器監測環境並調控植物的生長平
+
+### 疾病小作品（33 条）
+- [接受性-表達性混合語言障礙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56eddcf512.html) — 接受性-表達性混合语言障碍 (DSM-IV315.32) 是一種在溝通的理解及表達兩部分皆受損的溝通障礙，其受損的程度可能由轻微到严重。
+- [希波克拉底面容](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbf5b5a980.html) — 希波克拉底面容（拉丁語：facies Hippocratica）又称濒死面容，是指由于濒临死亡或长期患病、过度排泄、过度饥饿等原因造成的面容改变。
+- [世貿中心肺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39697da95b.html) — 世貿中心肺是指一組在紐約市九一一襲擊事件中爆炸源現場工作或附近人員所發現的肺病。這組疾病包括哮喘、哮喘性支氣管炎、終末氣道疾病、類肉瘤病和急性嗜酸性粒細胞性肺炎。
+- [乳腺纤维囊变](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f19b91a54.html) — 乳腺纤维囊变（fibrocystic breast changes）又称乳房纤维囊肿、弥漫性囊性乳腺病（diffuse cystic mastopathy，ICD-10），旧称乳腺小叶增生，是女性乳腺组织不同程度的纤维囊性变，有囊肿形成、间
+- [卵巢浆液性囊腺瘤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-054e9b7cec.html) — 卵巢浆液性囊腺瘤（ovarian serous cystadenoma）是卵巢浆液性肿瘤的一种良性类型。此种良性卵巢肿瘤多为单侧囊性，表面光滑，壁薄，囊内充满淡黄色清亮液体。
+- [低白蛋白血症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f2bf41787.html) — 低白蛋白血症(Hypoalbuminemia、或低人血清白蛋白血症(hypoalbuminaemia))是一種醫學病症，其中在血清的白蛋白(Human serum albumin)的水平異常的低。它是低蛋白血症(Hypoproteinemi
+- [夢話](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03425c8051.html) — 夢話（英語：Somniloquy），又稱開口夢，是一種睡眠失調的現象。指人在睡覺作發夢時發出聲音或說話。聲線可以是短暫而模糊簡單的低聲咕噥、響亮的喊叫，也可以是長時間說一些清晰但非真正對話、難以辨識的聲音。夢話可在一個睡眠週期內多次發生，並
+- [腎炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f383e5bdb7.html) — 腎炎（英語：Nephritis），腎病變的一種，指腎臟中的腎元發生發炎反應，造成的疾病。
+- [宫颈举痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e8017422f.html) — 宫颈举痛（英語：cervical motion tenderness）或宫颈刺激（cervical excitation），是一类妇科盆腔检查症状。它通常都病发于盆腔炎和宫外孕中，并用于区分盆腔炎和阑尾炎。它也被口语称之为吊灯症状（chan
+- [庫興氏潰瘍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de00e133ac.html) — 庫興氏潰瘍（Cushing ulcer）是一種因顱內壓上升所造成的腸胃道潰瘍。本疾病以哈維·庫興命名。有時候則又稱罗基坦斯基-庫興氏症候群（Rokitansky-Cushing syndrome）。本疾病主要發生於胃部，但有時候也會發生於十
+- [正色素性贫血](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c998c70eac.html) — 正色素性贫血（英語：Normochromic anemia/anaemia）是一种贫血诊断分类，其特征是红细胞中血红蛋白的浓度在正常范围内，但红细胞数量不足。可导致正色素性贫血出现的贫血类型包括再生障碍性贫血、急性出血后贫血、溶血性贫血及慢
+- [癰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ca0b29513.html) — 癰（英語：Carbuncle）是一種金黃色葡萄球菌引起的皮膚感染。典型的癰由兩個或更多的底部相通的癤組成。癤是疼痛的紅色硬結，有黃色膿頭，膿頭破裂後排出膿液及壞死組織。癰比癤大，常累及皮膚深層，並有多個排膿的開口。常出現在皮膚的毛髮區或易受
+- [體味](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33e5afd5ad.html) — 體味（英語：Body odor），即人體發出的氣味，令人不悅的體味有時會稱為體臭。
+- [逆剥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53d16b5f8c.html) — 逆剥（甲周倒刺），俗稱倒嵌皮、倒嵌、倒刺、倒戗刺、肉刺、倒裂刺，是在手指或腳趾指甲左右侧甲褶或其手指近端甲褶（proximal nail fold, PNF）撕裂脱垂的条状表皮。肉刺的端头由死去的表皮细胞组成，这个部分并无知觉感，但其后连接
+- [堤川艾滋病事件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d8cf103c6.html) — 堤川艾滋病事件（韓語：제천 에이즈 사건，제천 AIDS 사건），是2009年發生於大韓民國忠淸北道堤川市的艾滋病大規模感染事件，源頭來自一位男性全某（年齡27）出租車司機。
+- [珍島艾滋病事件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f68ccafa0.html) — 珍島艾滋病事件（韓語：진도 에이즈 사건，진도 AIDS 사건）又 珍島艾滋病醜聞，是2002年發生於大韓民國全羅南道珍島郡的艾滋病大規模感染事件，源頭來自一位女性西某（年齡28）賣春女性。
+- [病原學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12e37d60a2.html) — 病因學（英語：Etiology、Aetiology，與原因論相同），或稱為病原學，是一門探討疾病成因的學問。大致上可以分成直接病因與助因兩類。直接病因最常見的是創傷，或者是因為感染或輻射暴露導致的疾病。直接病因不一定要很明顯，有些可能是基因
+- [脓溢性皮肤角化病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4e27de415.html) — 脓溢性皮肤角化病（英語：Keratoderma blennorrhagicum）是反应性关节炎的皮肤表现，见于约15%的反应性关节炎患者。发生部位通常位于手掌或脚掌，但也可能蔓延至阴囊，头皮或躯干等部位。
+- [扁桃腺結石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d31d6a55a.html) — 扁桃腺結石（英語：Tonsilloliths、tonsil stones或tonsilar calculi）是口腔內藏於腭扁桃體上的鈣化物，米粒至爆穀大小，重300毫克（0.011盎司）至42克（1.5盎司），可導致口臭。
+- [脂肪鈣化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c4f45a01e.html) — 脂肪鈣化是脂肪細胞壞死的一種結果。當脂肪細胞被消化酶破壞，令細胞質內的血鈣流出，然後會令剩下的脂肪細胞組織鈣化。
+- [甲状腺炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7013ea4a07.html) — 甲状腺炎（Thyroiditis）是發生在甲状腺的炎症，包括甲状腺功能亢进症或甲狀腺機能低下症，是內分泌學疾病的一種。
+- [認知缺陷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1fa0f6813.html) — 认知缺陷（英語：cognitive deficit）是一个包容性术语，用于描述人們在认知过程中出現任何障碍的特徵，有别于认知障碍疾患（cognitive disorder）。
+- [腱膜纤维瘤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba87963c45.html) — 腱膜纤维瘤（aponeurotic fibroma），又称钙化性腱膜纤维瘤（calcifying aponeurotic fibroma）、幼年型腱膜纤维瘤（juvenile aponeurotic fibroma），特征是钙化灶、栅栏状排
+- [口咽癌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ccca0c350.html) — 口咽癌（英文：Oropharyngeal cancer）是頭頸癌的一种。腫瘤通常于軟腭與舌骨水平之間原發，包括舌根、軟腭、扁桃體、咽側、咽后壁及會厭。占頭頸部癌症中約10-15%。若長期吸菸、酗酒、嗜食檳榔等，容易患得 。香港每年二萬多宗癌
+- [花斑癬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-502d68eb52.html) — 花斑癬（tinea versicolor）或称花斑糠疹（pityriasis versicolor），俗稱汗斑，是常見的皮膚感染，多数由球形马拉色菌（Malassezia globosa）及少数由糠秕马拉色菌（Malassezia furf
+- [委內瑞拉馬腦炎病毒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d39880f6f7.html) — 委內瑞拉馬腦炎病毒 （英文：Venezuelan equine encephalitis，簡稱：VEE）是一種感染馬類的病毒，通常分佈於南美洲。最早在1936年於委內瑞拉發現，並因此被命名為委內瑞拉馬腦炎病毒。在1995年，有300,000
+- [阴道积水](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2a630536b.html) — 阴道积水（英語：hydrocolpos），是一类由于先天性阴道堵塞导致的阴道积水。这种障碍通常是由于处女膜闭锁或较少类由于阴道隔引起。积累液体通常是宫颈和子宫内膜黏液，极少数情况是尿液通过接近堵塞层的膀胱阴道瘘进入。
+- [心房撲動](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7e9cf59292.html) — 心房撲動（英語：Atrial Flutter）是一種常見的心律不整，起始於心臟的心房。每分鐘約發出激動波250－350個。其特徵為P波外型相似且快速地出現，且呈鋸齒狀。因為這種激動波是源自於異位節律點，故稱之為撲動波（Flutter Wav
+- [膠耳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7a60bf7e6d.html) — 膠耳（英語：Glue ear）是歐氏管和中耳因感染而有流體的一種症狀。喉嚨通往耳朵的歐氏管由於慢性疾病，例如：鼻竇炎、腺狀種、扁桃腺炎或中耳炎而產生大量流體，導致耳朵被流不出來並成為膠狀的物質阻塞，從而影響聽力。
+- [臀肌的先天性缺失](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c634537aef.html) — 臀肌的先天性缺失（Congenital Absence of Gluteal Muscles）首次在1976年被Carnevale等所報導，他們發現一個家庭內分別有一位男性和女性成員天生就沒有臀肌，並且具有隱性脊柱裂（Spina bifid
+- [胶原性纤维瘤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f90d052ae0.html) — 胶原性纤维瘤（collagenous fibroma），又称促纤维增生性成纤维细胞瘤（desmoplastic fibroblastoma），是一种由大量胶原纤维和少量散在的梭形或星形成纤维细胞构成的生长缓慢、位置较深的良性纤维瘤，通常位于
+- [憩室病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12c661538b.html) — 憩室病（Diverticulosis）是指结肠中有多个肠壁憩室，即结肠黏膜和黏膜下层通过肌层的弱点向外疝出形成的凸起外袋。大多数人的憩室不会引起症状，但当憩室内出现病原体滋生时，就会导致炎症病变，这种情况称为憩室炎。
+- [大小不均性异形红细胞增多症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-937cc0e569.html) — 大小不均性异形红细胞增多症（英語：Anisopoikilocytosis）是指红细胞同时出现大小不均（anisocytosis）与形状异常（poikilocytosis）。根本原因可归于各种贫血，最常见的是重型β地中海贫血，这是一种遗传性小
 
 ### 岩石学（33 条）
 - [岩相学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80103043e7.html) — 岩象学（英語：Petrography）是岩石学的一个分支，专注于岩石的详细描述。研究岩相学的人被称为岩象学家（英語：petrographer）。岩石中的矿物含量和組織(texture)的关系被详细的描述。
@@ -12055,6 +12371,38 @@
 - [WISE 0607+2429](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66e2da6098.html) — WISEP J060738.65+242953.4 (名稱縮寫為W0607+2429) 是一顆位於雙子座的光譜類型為L8的棕矮星 ，距離地球大約25.2光年。
 - [WISE 1800+0134](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d8e1cc196.html) — WISEP J180026.60+013453.1(名稱縮寫為W1800+0134)是一顆位於蛇夫座光譜類型為L7.5的棕矮星，距離地球約25.4光年。
 - [WISE J0336-0143](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee1fd4fc10.html) — WISE J033605.05−014350.4，簡寫為 WISE J0336−0143或W0336，是一個位於波江座的雙星系統，包含兩個行星質量的Y 型棕矮星，它們緊緊圍繞著它們的共同質心運行。該系統距離太陽約32.3光年（10秒差距）。
+
+### 豆制品（30 条）
+- [納豆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6aa553da1b.html) — 納豆（日語：納豆／なっとう，羅馬化：Nattō）是日本常見的傳統發酵食品，由黃豆通過Bacillus subtilis natto（枯草桿菌亞種之一）藉由菌種發酵所釋放的酵素轉化蒸煮過黃豆的營養成分所製成的豆製品，气味浓烈，有黏性，不僅保有
+- [蝦子紮蹄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a87f5aa88.html) — 蝦子紮蹄也作蝦子扎蹄，是香港的一種小吃，為素紮蹄的變奏，而素紮蹄是指用布將浸軟的腐竹捲條狀（跟捲壽司類同），捲好後要用繩紮實，然後再蒸熟腐竹，切片進食。素紮蹄味道清淡，但相當有口感。後來有人在腐竹之間加入蝦子，吃的時候便有蝦子的鮮香，又帶點
+- [卵磷脂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c63be7e54.html) — 卵磷脂（英語：lecithin）属于一种混合物，是存在于植物组织以及卵黄之中的一组黄褐色的油脂性物质，其构成成分包括磷酸、胆碱、脂肪酸、甘油、糖脂、三酸甘油酯以及磷脂（如磷脂酰胆碱、磷脂酰乙醇胺和磷脂酰肌醇）。然而，卵磷脂有时还是纯磷脂酰胆
+- [豆瓣醬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6eb9aeecd3.html) — 豆瓣醬是一种以黃豆（或蚕豆）、麵粉、红辣椒和食用盐等原料发酵釀造而成的辣椒酱，也是川菜的常用调料。豆瓣酱通常呈紅褐色。常用于炒菜，可以提色增香。
+- [腐皮卷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b74af911a3.html) — 腐皮卷是廣東及香港茶樓的一種點心，餡料包括腐皮、韭菜和紅蘿蔔。每件腐皮放入適量餡料包成長方狀，以蛋白黏口，燒熱半杯油，將腐皮卷煎至兩面金黃即成。
+- [齋滷味](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9273f410c.html) — 齋滷味（齋鹵味）是一種素食，一般有「酸齋」（酸甜齋）、「豉油（蠔油）齋」和「咖哩齋」的口味。外形造成「齋雞」、「齋鮑魚」、「齋叉燒」及「齋鴨腎」等不同的質感和形態，其實這些滷味的主要成份皆是麵筋配合不同的醬汁所做成。
+- [綠豆糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fdc5409c95.html) — 綠豆糕是一種以綠豆粉為原料用木模壓製成型的甜點。中國又稱“干豆糕”，綠豆糕按口味分為京式（北京、天津地區）、京式綠豆糕不添加油脂。蘇式和揚式，蘇式和揚式的綠豆糕添加油脂，口感細膩鬆軟。
+- [豆腐酿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2002b9257b.html) — 豆腐酿，又称酿豆腐，是流行于中国两广，湖南，福建等地的一种豆製品，深受人们的喜爱。
+- [大豆油墨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-062eb9fa78.html) — 大豆油墨（英語：Soy ink），是以大豆油為材料所製成的工業印刷油墨。相比於傳統以石油為材料的油墨，大豆油墨被認為較為環保而且利於廢紙回收與再生工程，而且印刷上也有色彩更鮮明和省墨的優點。不過大豆油墨乾燥需要較長的時間，為其缺點之一。
+- [綠豆椪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a638e65e80.html) — 綠豆椪是台灣的傳統月餅，內餡是由綠豆泥甜餡包入豬油及紅蔥頭烘烤製成，有時還會加入少許豬肉。近年由於較重視健康，許多業者也推出不含豬肉、豬油等材料，純以綠豆泥做內餡的版本。
+- [千張](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce8f913234.html) — 千張，又名豆腐皮、乾豆腐、百叶、干豆腐等等，是一种薄片状、含水量低的豆制品。
+- [夫妻餅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c918e58b72.html) — 夫妻餅（越南語：Bánh phu thê，喃字：餅夫妻）是一種越南的傳統食品。表面是綠色的果凍狀（太白粉），裡面是綠豆餡，並用七葉蘭的葉子包裹成盒狀。或是用竹葉做一個小盒子來裝夫妻糕。有些內餡是一些椰子絲，咬起來很有彈性，但是它的保存期限只
+- [毒豆乾事件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5556010bc1.html) — 毒豆乾事件，是指2014年12月臺灣所爆發的豆乾、豆腐與油豆腐等豆製品被檢出含有致癌物二甲基黃的食品安全事件。其後也波及部分泡麵的油包。2015年1月30日，德昌五香豆干和惠香食品木材豆干，驗出二甲基黃殘留。
+- [稻荷壽司](https://feng20100326.github.io/obscure-knowledge/entries/wiki-161e471ecf.html) — 稻荷壽司（日語：稲荷寿司いなりずし），亦稱為豆皮壽司、腐皮壽司，為油炸豆皮包裹醋飯而成的種類壽司。豆皮壽司是壽司中較為平價常見的品項，是日本常見的家庭料理。起源于稻荷神的使者狐狸喜愛吃炸物，於是在豐川稻荷前商店街被發明出來的供奉食品。
+- [缅甸豆腐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c30fad5da2.html) — 缅甸豆腐（緬甸語：တိုဖူး，國際音標：[tòpʰú]）是缅甸掸邦的食物，与豆腐制作工艺相似，但通常采用鹰嘴豆粉而非大豆作为原料，有时也混合豌豆粉。做法通常为豆粉混合水、盐和姜黄，加热并持续搅拌后直至变厚变粘稠。然后转至浅盘中凉凉。缅甸豆
+- [大豆蛋白](https://feng20100326.github.io/obscure-knowledge/entries/wiki-836f216046.html) — 大豆蛋白指的是从大豆提取的蛋白质。大豆中约含有36.5%蛋白质，蛋白质可以从豆粕中提取。它是一种完全蛋白质，提供了所有种类的必需氨基酸。大豆蛋白是一种常见的肉类替代品。
+- [大豆配方](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c8daf40f3.html) — 大豆配方，也称大豆配方奶，是母乳的替代品。其配方奶粉以加工过的大豆作为蛋白质来源，通常爲粉状或液態。大豆配方通常不含乳糖，而含有其他类型糖。但是，对乳糖蛋白不耐受的婴儿也可能对大豆蛋白不耐受。
+- [鸡豆凉粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3184b62cb.html) — 鸡豆凉粉（纳西语拼音：Hee'ail），又称鸡豌豆凉粉，是一道源自中国云南省丽江市，以兵豆为主要食材制成的纳西族传统名小吃。兵豆在当地被称作“鸡豆”、“鸡豌豆”，故而得名。“纳西族鸡豆凉粉制作技艺”被列入丽江市市级非物质文化遗产保护名录。
+- [豆浆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71908a8a0a.html) — 豆漿又稱豆乳、豆奶、豆腐漿，是指以黄豆或黑豆研磨而成的漿汁，富含植物性蛋白質與微量鈣質，是素食者的優良蛋白質攝取來源。
+- [豆花](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ab644842b.html) — 豆花，中國北方通稱為豆腐脑，是由黃豆漿絮凝後形成的口感近似於果凍或布丁狀食品統稱，質地比豆腐嫩軟，是一种常見小吃、甜點。依其成型方式或用劑及所呈現樣貌或口感狀態又分別稱豆腐脑。中国北方以製成豆腐脑為多，南方沒有豆腐腦，但在部分地区也有其他称
+- [怪味豆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1744da4963.html) — 怪味豆是重慶一種典型小吃，本身為蠶豆，以甜、鹹、麻、辣等多種調味粉製成粉層，將蠶豆包裹，吃時百味雜陳，故有「怪味」之稱。
+- [茴香豆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c059b086a.html) — 茴香豆是浙江省绍兴市一帶的常见下酒物之俗称，颜色青黄，表皮起皱，因鲁迅的《孔乙己》一文而闻名。
+- [豆制品](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5cc78f22b.html) — 豆制品，一类食品的统称。广义上指的是以大豆、小豆、豌豆、绿豆等豆类为主要原料加工而成的食品。狭义上指的是主要以大豆的豆浆凝固而成的豆腐及其衍生制品。豆製品通常不包括花生、咖啡豆之製品。
+- [大豆油](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d03e7d615.html) — 大豆油（英語：Soybean oil）是从大豆中提取的植物油脂，又稱豆油，常見者多為大豆沙拉油。常用的提取的方法有两种：压榨法和浸提法，有时二者兼用。大豆提取豆油之后的下脚料为豆粕，用于饲料和食品工业等，是优良的蛋白质来源。一般加工生產多添
+- [麻豆腐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4df13f56d7.html) — 麻豆腐是一种北京小菜，在明代就已出现。是将绿豆加水磨粉后，经发酵后滤去上层液体状的豆汁，而残留下的絮状绿豆渣。烹制方法是加羊尾巴的脂肪、红辣椒、青豆或黄豆、雪里蕻一起炒，味道微酸，是一道老北京的家常菜。在一些老北京风味饭馆里，也常常供应这道
+- [腐竹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e659ef06a1.html) — 腐竹（又稱豆腐枝、豆筋或腐筋，是一種由大豆製成的傳統中華食物。它是豆皮的一種，由煮沸的豆漿表面凝結的薄膜製成。 製作腐竹時，會將新鮮形成的豆漿薄膜挑起後懸掛晾乾，使其在乾燥過程中收縮成條狀。
+- [好饼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b68b23ff0.html) — 好饼（他加祿語：hopia；白話字：hó-piáⁿ），印度尼西亚又称肉饼（印尼語：bakpia；白話字：bah-piáⁿ），是一种流行于菲律宾和印度尼西亚的豆馅糕饼，外形类似月饼。最初由福建人传入，后来逐渐成为当地常见的传统食品。由于价格低
+- [邁索爾甜點](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0b72952873.html) — 迈索尔甜點（卡納達語：ಮೈಸೂರು ಪಾಕ್，Mysore Pak）最初称为Mysuru Paaka(Paaka意味着蜜糖漿)是一種以印度酥油為底的印度甜食。它起源于印度卡纳塔克邦的迈索尔。它由大量的酥油、糖、鷹嘴豆粉製作而成，也经常加入豆
+- [響鈴卷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5da4c0dc40.html) — 響鈴卷，又稱炸響鈴，簡稱響鈴，是一種由腐皮製作的食品，將腐皮捲起再進行油炸，使其變得香脆，便可以食用。一般的響鈴卷只是用腐皮捲成，並沒有餡料，除了直接食用，也常被作為火鍋的配料。由於腐皮在滾燙的湯汁中容易被煮爛，因此用於火鍋的響鈴卷，須要使
+- [鹰嘴豆粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81cd40ff75.html) — 鷹嘴豆粉是一種食材，以鷹嘴豆磨粉而成，常用於南亞，另外也出現在衣索比亞菜、地中海菜中。
 
 ### 植物（29 条）
 - [生花植物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0fb2bb2cf.html) — 生花植物（Anthophytes）是一個已過時的植物分類觀點，被認為是植物中帶有花狀結構的演化支。
@@ -12956,6 +13304,35 @@
 - [HD 183263](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0408ce993.html) — HD 183263是一顆位於天鷹座的視星等8等黃次巨星。該恆星即將耗盡核心中的氫，並向紅巨星演化，最終將成為白矮星。它的絕對星等是4.25等，稍高於太陽的4.83等，即光度稍高於太陽，表面有效溫度也比太陽高103 K。
 - [NGC 6738](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a35505f4f.html) — NGC 6738是收錄在NGC天體表的一個天文特徵。雖然在一些天文資料庫中被列為疏散星團，但它可能只是小星群；2003年發表在《天文與天體物理學報》期刊上的一篇論文將其描述為「少數明亮恆星在斑片狀背景上明顯的聚集」。
 
+### 天文學的時間（27 条）
+- [回归年](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd8c65a3fe.html) — 回歸年（tropical year），也稱為太陽年（solar year），是由地球上觀察，太阳平黄经变化360°，即太陽再回到黃道（在天球上太陽行進的軌道）上相同的點所經歷的時間。相對於分點和至點，精確的時間取決於你在黃道上所選擇的點：從
+- [恒星日](https://feng20100326.github.io/obscure-knowledge/entries/wiki-718f985aea.html) — 通常认为，恒星日（Sidereal Day）是地球上某点对某个恒星连续两次经过其上中天的时间间隔。地球自转的恒星周期，是指在天文学上以恒星为标准量度地球自转的周期，因为恒星通常被假设是不动的，从这个意义来说，是地球真正的自转周期。
+- [近点年](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc51d341d7.html) — 近点年是地球围绕太阳的轨道运动中相继两次经过近日点所需要的时间。
+- [默冬章](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4cd14e03bf.html) — 默冬章（Metonic cycle或enneadecaeteris，後者源自古希臘語：ἐννεακαιδεκαετηρίς，意思就是19）是月球的月相在大約19年的週期，於一年的同一天重現。它的重現並不是很完美，定義約為235個朔望月。精確
+- [恒星年](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92a1859293.html) — 恆星年(Sidereal year)是太陽在天球上返回到對恆星而言的相同位置上的時間。恆星年是地球的軌道週期。一恆星年等於365.25636042 平太陽日，即365日6小時9分鐘10秒。一個真實的週期數總與兩個天體相對的週期數相差整整一週
+- [自轉週期](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49f7aceac4.html) — 自轉週期（英語：Rotation period）在天文學中是指當一個物體繞著自己的轉軸，相對於背景的恆星完成一次完整轉動的時間。自轉週期和行星的太陽日有所不同之處在於，後者還包含行星公轉太陽所需要的額外旋轉量。
+- [儒略日](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a60cfe4455.html) — 儒略日（英語：Julian Day）是在儒略週期內以連續的日數計算時間的計時法，主要是天文學家在使用。
+- [儒略年](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70b991b8a8.html) — 儒略年（符號：a）是天文學中測量時間的測量單位，定義的數值為365.25日，每天為國際單位的86400秒，總數為31,557,600秒。這個數值是西方社會早期使用儒略曆中年的平均長度，並且是這個單位的名稱。然而，因為儒略年只是測量時間的單位
+- [平太阳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fbb600e4d2.html) — 平太阳或假太阳是一个假想的天体，它每年和真太阳同时从春分点出发，在天赤道上从西向东匀速运行，这个速度相当于真太阳在黄道上运行的平均速度，最后和真太阳同时回到春分点。
+- [沙罗周期](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f96af9bf8.html) — 沙羅週期是一個剛好223個 朔望月的週期，18年11天零8小時，可用於預測太陽和月球的食。食之後的一個沙羅週期，太陽、地球和月球會回到大致相同的相對幾何形狀，一條接近直線，並且會發生幾乎相同的食，這被稱為交食週期。每次的食都有一個相關的沙羅
+- [轨道周期](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1dc537841.html) — 軌道週期（也稱為公轉週期）是給定的天體完成圍繞另一個物體一次的軌道所需的時間。在天文學，它通常適用於圍繞太陽運行的行星 或小行星、衛星繞軌道運行的行星、系外行星繞其母恆星運行，或聯星的互繞。它也可以指人造衛星繞行星或衛星運行完成一個軌道所需
+- [恒星时](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21cd449d13.html) — 恒星时是天文学和大地测量学標示的天球子午圈值，由於借用了時間的計量單位，所以常被誤解為是一种时间单位。恒星时是根据地球自转来计算的，它的基础是恒星日（比地球的自轉週期短約8.4毫秒）。由于地球环绕太阳的公转运动，恒星日比平太阳日（也就是日常
+- [分點](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b69bf550c0.html) — 分點是指太陽出現在赤道正上方的時刻，而非赤道的北方或南方。. 在分點當天，太陽似乎從正東升起，正西落下。每年發生兩次，分別在三月春分和九月二十三日左右的秋分。
+- [至點](https://feng20100326.github.io/obscure-knowledge/entries/wiki-43be05adac.html) — 二至點（亦稱至點）可以是太陽在一年之中離地球赤道最遠的兩個時間中的任何一個，英文的字源（solstice） 來自拉丁文的太陽（sol）和保持直立（sistere），因為在至點時太陽直射的地球緯度是他能抵達的最南或最北的極值，而至點所在之日是
+- [朔望月](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0db9049abe.html) — 朔望月，也稱為太陰月，在陰曆中是相同類型的兩個連續朔望之間的時間：新月或滿月。確切的定義各不相同，尤其是月初，或所謂的初一。
+- [曆書時](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bcd819bf8.html) — 曆書時（ET）是過去用於天體的星曆表中，特別是太陽（從地球觀測）、月球、行星和其他許多太陽系內天體位置所用的時間尺度，但現在已經廢棄不用了。這不同於世界時（UT）：依據地球繞軸自轉制定的時間尺度。曆書時已經在1976年經國際天文聯合會議決由
+- [交食周期](https://feng20100326.github.io/obscure-knowledge/entries/wiki-54341a4b82.html) — 交食週期是相同的食一再循環發生的時間間隔。食有各種不同的種類，而相同現象的食會再度發生。重複相同食的系列就稱為交食系列。
+- [力学时](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03522d5241.html) — 力學時（dynamical time，簡稱DT）是在時間標準的天體力學方程式的自變數。它與像平太陽時這類基於地球自轉的時間尺度形成對比。由於地球自轉並非恆定，因此用基於它的時間尺度計算天體位置會產生誤差。力學時可以透過天體的運動理論，從觀測
+- [白天](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ed52bef83.html) — 白天、白晝、日間，是地球表面受到日光直接或間接照射之時，即日出至日落之間。
+- [月球運動論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab87e9ab8e.html) — 月球運動論（Lunar theory）試圖解釋月球的運動。月球的運動有許多微小的變化（或攝動），人們已經進行了許多嘗試來解釋這些變化。歷史上科學家曾多次嘗試去了解並計算它們，經歷無數次的失敗，這一課題曾經是歷史上的世紀難題。但現在，月球運動
+- [天文計年](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7836afca17.html) — 天文計年是基於公元紀年法設立的紀年法，與之不同的是有0年的存在，並在0年以前的年份加負號，以後加上正號，因此更遵守十進位制。天文計年法省略了公元紀年法使用的前綴AD和後綴CE、BC或BCE（Common Era、Before Christ或
+- [宇宙历](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21da693fe6.html) — 宇宙历使宇宙年表可视化，能把宇宙的年龄做更好的展示。在宇宙历中，138亿年的宇宙历史被压缩至1年，可以更好的普及科学教育和大众科学。
+- [食季](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a8c9a7fdb.html) — 食季（英語：eclipse season）是指大約每六個月一次發生食的時期。食季是月球軌道平面（軸向平行度）與地球軌道平面成五度傾斜的結果，就像地球的季節是地球繞太陽運行時傾斜軸的軸向平行度的結果一樣。在這個季節，「月球交點」（月球軌道平面
+- [輪轉週期](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4fb57e5300.html) — 輪轉週期 （古希臘語：ἐξελιγμός，直译：「輪子的轉動」）是一個 54 年零 33 天的週期，可用於預測隨後具有相似性質和位置的食。對於 日食，在每個輪轉週期之後，在之前日食的位置都會發生具有相似特徵的日食。對於月食，地球的同一地區將
+- [質心座標時](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c633f3462.html) — 質心座標時（Barycentric Coordinate Time，縮寫的TCB來自法語的Temps-coordonnée barycentrique）是一個座標時間標準，旨在做為所有在太陽系與行星、小行星、彗星及太空船軌道計算時的獨立變數
+- [八年法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53cf6d510c.html) — 八年法（希臘語：ὀκταετηρίς，複數：octaeterides）是在天文學中八個太陽年的週期，相同的月相出現在一年中同一天之後的一或兩天。
+- [相對時辰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae13ca4eeb.html) — 相對時辰（希伯來語單數：shaʿah zǝmanit / 希伯來語：שעה זמנית；複數：shaʿot - zǝmaniyot / 希伯來語：שעות זמניות），有時稱為哈拉卡時辰、時間時辰、季節時辰或變動時辰，是拉比猶太教法律中
+
 ### 染料（26 条）
 - [煌綠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f60739191a.html) — 煌綠（英語：Ethyl Green 或Brilliant Green）也稱為乙基綠，分子式C27H35N3ClBr，是具有金属光泽的绿色微结晶或亮绿色粉末。溶于水，显蓝绿色。稍溶于乙醇，不溶于戊醇。盐酸中显红黄色，在氢氧化钠中无色。试剂溶液
 - [DyLight Fluor](https://feng20100326.github.io/obscure-knowledge/entries/wiki-afd0947255.html) — DyLight Fluor是由Dyomics和赛默飞世尔科技（英語：Thermo Fisher Scientific）合作开发的系列荧光染料。该类染料具有光谱覆盖范围广、荧光强度高、光学稳定性好、对pH变化不敏感、分子量较小渗透性优良等优点
@@ -13425,6 +13802,33 @@
 - [肋排](https://feng20100326.github.io/obscure-knowledge/entries/wiki-530b6d0cd8.html) — 肋排（英語：Meat chop），又称肉排，排骨、大排，是垂直于脊柱切割的肉块，通常包含椎骨或肋骨部分，并作为单独的肉类食品售卖或食用。最常见的肋排是猪肉和羊肉。
 - [洗肉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66b23e5012.html) — 洗肉或清洗肉類是一種備料手法，指在烹飪前處理生肉以確保衛生。常見做法包括用自來水沖洗，或是浸泡在鹽水、醋、檸檬汁等物質中，後者也有助於在烹調時提升風味。
 
+### 仙王座（25 条）
+- [天鉤八](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c7ab3b5a3.html) — 天鉤八，又名仙王座ι、BD+65 1814、HD 216228、SAO 20268、HR 8694，是仙王座的一颗恒星，恆星光譜為K0。它的英文專屬名稱是Alvahet或Alvahat ，源自阿拉伯文的الواحة (al-wahat)，意
+- [上卫增一 (紫微左垣)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3231a3dcbe.html) — 上卫增一 (β Cep/仙王座β), 英文名Alfirk，是仙王座內的一顆三等星。它是仙王β型變星的原型。
+- [NGC 2276](https://feng20100326.github.io/obscure-knowledge/entries/wiki-28eba4205c.html) — NGC 2276是位於星座仙王座中的一個中間螺旋星系。這個星系距離地球1.2億光年。NGC 2276具有不對稱的外觀，很可能是由於與其鄰居橢圓星系NGC 2300的引力相互作用造成的。NGC 2276的軌道速度約為968公里/秒。尾隨著NG
+- [造父四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad4da277c3.html) — 造父四也被稱為仙王座μ星（Mu Cephei）或赫歇爾的石榴石星（Herschel's Garnet Star），是一顆位於仙王座的紅超巨星，也是銀河系中已知最巨大與最明亮的恆星之一。它的顏色呈現石榴石般的紅色，恆星光譜分類為M2 Ia。天
+- [天鉤五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06fb44bf29.html) — 天鉤五 (α Cep / 仙王座α ) 是仙王座內的一顆恆星，英文的專屬名稱是Alderamin。.
+- [NGC 6946](https://feng20100326.github.io/obscure-knowledge/entries/wiki-27bc8f9a10.html) — NGC 6946，又称焰火星系（英語：Fireworks galaxy）、Arp 29和Caldwell 12"，为一个距地球約一千萬光年的中間螺旋星系，位於仙王座和天鵝座交界處，由威廉·赫歇爾在1798年9月9日發現。NGC 6946因為
+- [少卫增八Ab](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2db65647e3.html) — 少卫增八Ab是一颗位于仙王座系外行星，距离地球45光年，其母星为少卫增八A。科学家于2002年证实它是一颗行星，但是早在1988年，人们即怀疑其是行星家族的成员（这使得少卫增八Ab成为第一颗被发现的系外行星）。
+- [仙王座V354](https://feng20100326.github.io/obscure-knowledge/entries/wiki-072e15fa07.html) — 仙王座V354（V354 Cephei）是銀河系中的一顆紅超巨星，屬於不規則變星，距離地球約 9,000 光年。
+- [仙王座RW](https://feng20100326.github.io/obscure-knowledge/entries/wiki-454f6730f4.html) — 仙王座RW是一颗位于仙王座的K-型红特超巨星，距离地球约11500光年。它的直径在太阳的1200-1600倍之间不断变化，平均是太阳的1500倍。是目前已知最大的恒星之一。从光谱型推断该星平均表面温度约为4400K,根据其平均直径推测它的亮
+- [克魯格60](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1e8ab456c7.html) — 克魯格60（Kruger 60）是一個距離地球13.15 光年的聯星系統。系統內的兩顆紅矮星以周期44.6年互繞。
+- [NGC 7538](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df3912c923.html) — NGC 7538位於仙王座，鄰近著名的氣泡星雲（NGC 7635），距離地球大約9,100光年。它是迄今發現最大的原恆星之家，大小大約是太陽系的300倍。它位於銀河系的仙王臂中，可能是仙后座OB2複合體。它包括幾個近紅外線和遠紅外線源，是一
+- [勾陳五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca84dfbad4.html) — HD 5848，又名BD+85 19，SAO 181、HR 285是一颗位於仙王座的恒星，视星等为4.25，位于銀經123.24，銀緯23.4，其B1900.0坐标为赤經0h 55m 1.5s，赤緯+85° 23.4′ 14″。雖然在佛蘭斯
+- [造父五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c00f43943.html) — 仙王座ν（造父五），又名BD+60 2288，HD 207260、SAO 19624、HR 8334，是仙王座的一颗恒星，视星等为4.29，位于銀經102.31，銀緯5.93，其B1900.0坐标为赤經21h 42m 33.7s，赤緯+60
+- [造父二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5509a08adc.html) — 仙王座ζ（造父二），又名BD+57 2475，HD 210745、SAO 34137、HR 8465，是仙王座的一颗恒星，视星等为3.35，位于銀經103.06，銀緯1.67，其B1900.0坐标为赤經22h 7m 23s，赤緯+57° 1
+- [NGC 2300](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab7ca45542.html) — NGC 2300是仙王座的一个透鏡狀星系，1871年由法国天文学家阿方斯·路易·尼古拉斯·包瑞利发现。
+- [格利泽809](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05f200c88d.html) — 格利泽809位於仙王座的一顆紅矮星。視星等為8.55，肉眼難以看見。距離太陽系23光年。格利泽809的半徑為太陽的70.5%，質量為太陽的61.4%。它的金屬量為-0.06，這意味著氫和氦以外元素的豐度僅為太陽的87.1%。
+- [Sh2-132](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d90078cfb.html) — Sh2 -132是一個位於仙王座的發射星雲。它位於仙王座的南緣，距蝎虎座邊界不遠，沿著銀河系平面；最適合在夜空中進行觀測的時期是七月到十二月之間，這對於北半球陸地地區的觀測者來說非常方便。
+- [仙王座VV](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5bbd2e284.html) — 仙王座VV，也稱為HD 208816，是在仙王座的一顆食聯星系統，距離地球大約5,000光年。它是B(e)星，也是殼層星。
+- [少衛增八](https://feng20100326.github.io/obscure-knowledge/entries/wiki-849788985f.html) — 少衛增八（仙王座γ，Gamma Cephei），傳統的英文名稱是Alrai，也有時被稱為Errai或Er Rai，是在仙王座的一顆恆星。少衛增八是一對雙星，距離地球約50光年，視星等3.22，較大且較亮星的是橘色的次巨星，光譜為K1 IV，
+- [造父一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2f554818a6.html) — 造父一 （δ Cep / 仙王座δ）是仙王座內距離地球大約891光年的一對聯星。它是造父變星的原型，也是這一型變星中最靠近太陽的恒星之一(只有北極星比它更近)。他在1784年就被約翰·古德利克發現是一顆變星，是繼同一年稍早的天鷹座η之後被發
+- [鳶尾花星雲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17469a569a.html) — 鳶尾花星雲，也稱為NGC 7023或Caldwell 4，是位於仙王座的一個明亮反射星雲和科德韋爾天體。NGC 7023其實是存在於LBN 487星雲之內的一個星團，並被一顆+7等的恆星SAO 19158所照亮。鳶尾花星雲的亮度為+6.8，
+- [少衛 (左垣)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c92a5afb09.html) — 少衛 (左垣)也称仙王座π、紫微左垣七，又名BD+74 1006，HD 218658、SAO 10629、HR 8819，是仙王座的一颗恒星，视星等为4.41，位于銀經116.42，銀緯13.84，其B1900.0坐标为赤經23h 4m 4
+- [S5 0014+81](https://feng20100326.github.io/obscure-knowledge/entries/wiki-616adcc945.html) — S5 0014+81是一个位于仙王座高纬度地区靠近北天赤道极的耀变体（一种拥有高能量和变化特征的类星体），该类星体呈高度扭曲状态，拥有极大的质量并发出宽的吸收谱线，属于特亮类星体。
+- [仙王座 VW](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b401f40ec.html) — 仙王座VW （VW Cep）是一顆距離太陽90.6光年的 密接聯星，它的兩顆成員共享共有包層。因為這兩顆恆星與大熊座W星一樣共用它們的外層，所以被歸類為大熊座W型變星。這兩顆星有著相同的恆星類型，都屬於矮星的G型主序星。兩顆恆星圍繞共同質心
+- [仙王座 OB1](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7a01d04e4.html) — 仙王座 OB1是環繞著NGC 7380的一個OB星協。它位於仙王座，距離地球大約1,600秒差距。
+
 ### 药物（24 条）
 - [牽機藥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df0104de16.html) — 牵机药是流传的一种毒药，成分主要为马钱子。服用后，馬錢子鹼帶有的中樞神經毒性會使人體肌肉開始抽搐，最後因為肌肉僵直的關係身軀呈現向後彎曲，頭部可能快與腳部相接的情況，醫學上稱這種因為神經強直而向後凹曲的情況為「角弓反張」。最終可能因為神經毒
 - [奎寧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bc696dd7e.html) — 奎寧（INN:quinine）是一種用於治療瘧疾與巴貝氏蟲症的藥物。包括在無法取得青蒿琥酯的情況下，用於治療對氯喹具有抗藥性的惡性瘧原蟲引發的瘧疾。雖然奎寧有時會被用於治療夜間腿部抽筋，但由於存在嚴重副作用的風險，因此已不建議將其用於此用途
@@ -13476,32 +13880,6 @@
 - [中医学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03fed94e30.html) — 中醫學，俗称“中医”，是一種起源於漢族且至今已有千年歷史的中國傳統醫學。與現代醫學相比較时，其常被歸入傳統醫學的範疇。
 - [天六地五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-098181b5f3.html) — “天六地五”分类法是先秦时期人们对自然界事物进行归类的方法，最早见于《国语·周语》记载 “天六地五，数之常也，经之以天，纬之以地”，“天六”是前后左右上下6个空间方位，“地五”是东南西北中5个空间方位，是借数理来说明世界的一般规律，随后逐渐
 - [去菀陳莝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-443ec10d84.html) — 去菀陳莝一說為中医活血之法，亦是透過通大便治療「飲」證的方法。「菀」有鬱結、積滯之意；「陳」即日久、陳積；「莝」原意為鍘除雜草，故去菀陳莝可引申為去除日久積滯於體內的糟粕物質。這方法適用於水飲於體內停留日久、病程較長或是水飲停留部位較深的情
-
-### 疾病小作品（24 条）
-- [接受性-表達性混合語言障礙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-56eddcf512.html) — 接受性-表達性混合语言障碍 (DSM-IV315.32) 是一種在溝通的理解及表達兩部分皆受損的溝通障礙，其受損的程度可能由轻微到严重。
-- [希波克拉底面容](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbf5b5a980.html) — 希波克拉底面容（拉丁語：facies Hippocratica）又称濒死面容，是指由于濒临死亡或长期患病、过度排泄、过度饥饿等原因造成的面容改变。
-- [世貿中心肺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39697da95b.html) — 世貿中心肺是指一組在紐約市九一一襲擊事件中爆炸源現場工作或附近人員所發現的肺病。這組疾病包括哮喘、哮喘性支氣管炎、終末氣道疾病、類肉瘤病和急性嗜酸性粒細胞性肺炎。
-- [乳腺纤维囊变](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f19b91a54.html) — 乳腺纤维囊变（fibrocystic breast changes）又称乳房纤维囊肿、弥漫性囊性乳腺病（diffuse cystic mastopathy，ICD-10），旧称乳腺小叶增生，是女性乳腺组织不同程度的纤维囊性变，有囊肿形成、间
-- [卵巢浆液性囊腺瘤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-054e9b7cec.html) — 卵巢浆液性囊腺瘤（ovarian serous cystadenoma）是卵巢浆液性肿瘤的一种良性类型。此种良性卵巢肿瘤多为单侧囊性，表面光滑，壁薄，囊内充满淡黄色清亮液体。
-- [低白蛋白血症](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f2bf41787.html) — 低白蛋白血症(Hypoalbuminemia、或低人血清白蛋白血症(hypoalbuminaemia))是一種醫學病症，其中在血清的白蛋白(Human serum albumin)的水平異常的低。它是低蛋白血症(Hypoproteinemi
-- [夢話](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03425c8051.html) — 夢話（英語：Somniloquy），又稱開口夢，是一種睡眠失調的現象。指人在睡覺作發夢時發出聲音或說話。聲線可以是短暫而模糊簡單的低聲咕噥、響亮的喊叫，也可以是長時間說一些清晰但非真正對話、難以辨識的聲音。夢話可在一個睡眠週期內多次發生，並
-- [腎炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f383e5bdb7.html) — 腎炎（英語：Nephritis），腎病變的一種，指腎臟中的腎元發生發炎反應，造成的疾病。
-- [宫颈举痛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e8017422f.html) — 宫颈举痛（英語：cervical motion tenderness）或宫颈刺激（cervical excitation），是一类妇科盆腔检查症状。它通常都病发于盆腔炎和宫外孕中，并用于区分盆腔炎和阑尾炎。它也被口语称之为吊灯症状（chan
-- [庫興氏潰瘍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de00e133ac.html) — 庫興氏潰瘍（Cushing ulcer）是一種因顱內壓上升所造成的腸胃道潰瘍。本疾病以哈維·庫興命名。有時候則又稱罗基坦斯基-庫興氏症候群（Rokitansky-Cushing syndrome）。本疾病主要發生於胃部，但有時候也會發生於十
-- [正色素性贫血](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c998c70eac.html) — 正色素性贫血（英語：Normochromic anemia/anaemia）是一种贫血诊断分类，其特征是红细胞中血红蛋白的浓度在正常范围内，但红细胞数量不足。可导致正色素性贫血出现的贫血类型包括再生障碍性贫血、急性出血后贫血、溶血性贫血及慢
-- [癰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ca0b29513.html) — 癰（英語：Carbuncle）是一種金黃色葡萄球菌引起的皮膚感染。典型的癰由兩個或更多的底部相通的癤組成。癤是疼痛的紅色硬結，有黃色膿頭，膿頭破裂後排出膿液及壞死組織。癰比癤大，常累及皮膚深層，並有多個排膿的開口。常出現在皮膚的毛髮區或易受
-- [體味](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33e5afd5ad.html) — 體味（英語：Body odor），即人體發出的氣味，令人不悅的體味有時會稱為體臭。
-- [逆剥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53d16b5f8c.html) — 逆剥（甲周倒刺），俗稱倒嵌皮、倒嵌、倒刺、倒戗刺、肉刺、倒裂刺，是在手指或腳趾指甲左右侧甲褶或其手指近端甲褶（proximal nail fold, PNF）撕裂脱垂的条状表皮。肉刺的端头由死去的表皮细胞组成，这个部分并无知觉感，但其后连接
-- [堤川艾滋病事件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d8cf103c6.html) — 堤川艾滋病事件（韓語：제천 에이즈 사건，제천 AIDS 사건），是2009年發生於大韓民國忠淸北道堤川市的艾滋病大規模感染事件，源頭來自一位男性全某（年齡27）出租車司機。
-- [珍島艾滋病事件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0f68ccafa0.html) — 珍島艾滋病事件（韓語：진도 에이즈 사건，진도 AIDS 사건）又 珍島艾滋病醜聞，是2002年發生於大韓民國全羅南道珍島郡的艾滋病大規模感染事件，源頭來自一位女性西某（年齡28）賣春女性。
-- [病原學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12e37d60a2.html) — 病因學（英語：Etiology、Aetiology，與原因論相同），或稱為病原學，是一門探討疾病成因的學問。大致上可以分成直接病因與助因兩類。直接病因最常見的是創傷，或者是因為感染或輻射暴露導致的疾病。直接病因不一定要很明顯，有些可能是基因
-- [脓溢性皮肤角化病](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4e27de415.html) — 脓溢性皮肤角化病（英語：Keratoderma blennorrhagicum）是反应性关节炎的皮肤表现，见于约15%的反应性关节炎患者。发生部位通常位于手掌或脚掌，但也可能蔓延至阴囊，头皮或躯干等部位。
-- [扁桃腺結石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d31d6a55a.html) — 扁桃腺結石（英語：Tonsilloliths、tonsil stones或tonsilar calculi）是口腔內藏於腭扁桃體上的鈣化物，米粒至爆穀大小，重300毫克（0.011盎司）至42克（1.5盎司），可導致口臭。
-- [脂肪鈣化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c4f45a01e.html) — 脂肪鈣化是脂肪細胞壞死的一種結果。當脂肪細胞被消化酶破壞，令細胞質內的血鈣流出，然後會令剩下的脂肪細胞組織鈣化。
-- [甲状腺炎](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7013ea4a07.html) — 甲状腺炎（Thyroiditis）是發生在甲状腺的炎症，包括甲状腺功能亢进症或甲狀腺機能低下症，是內分泌學疾病的一種。
-- [認知缺陷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1fa0f6813.html) — 认知缺陷（英語：cognitive deficit）是一个包容性术语，用于描述人們在认知过程中出現任何障碍的特徵，有别于认知障碍疾患（cognitive disorder）。
-- [腱膜纤维瘤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba87963c45.html) — 腱膜纤维瘤（aponeurotic fibroma），又称钙化性腱膜纤维瘤（calcifying aponeurotic fibroma）、幼年型腱膜纤维瘤（juvenile aponeurotic fibroma），特征是钙化灶、栅栏状排
-- [口咽癌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6ccca0c350.html) — 口咽癌（英文：Oropharyngeal cancer）是頭頸癌的一种。腫瘤通常于軟腭與舌骨水平之間原發，包括舌根、軟腭、扁桃體、咽側、咽后壁及會厭。占頭頸部癌症中約10-15%。若長期吸菸、酗酒、嗜食檳榔等，容易患得 。香港每年二萬多宗癌
 
 ### 岩石小作品（24 条）
 - [化学岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c8d205b56.html) — 化学岩是沉积岩的一种，所以也叫做“化学沉积岩”，是母岩风化后，被水溶解，可以是真溶液也可以是溶胶，被海水或其他水体搬运到湖盆或海盆，重新沉积下来，其中可能经历了化学变化，例如碳酸钙被水溶解成碳酸氢钙，后来由于温度变化又释放出二氧化碳重新成为
@@ -14736,6 +15114,29 @@
 - [WASP-61](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2c5717626.html) — WASP-61是一顆F型主序星，距離大約1,560光年。這顆恆星的年齡可能比太陽年輕，大約為3.8+1.8−0.9億年。WASP-61的重元素含量很低，鐵豐度僅占太陽的40%。
 - [IC 438](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2c9e9fcd5.html) — IC 438屬於哈伯序列中的螺旋星系，位於天兔座。根據估計，IC 438距離銀河系1億3,300萬光年，直徑約115,000光年。
 
+### 清朝人物小作品（21 条）
+- [丁朝雄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9308ff212.html) — 丁朝雄（？—1794年），字伯宜，為中國清朝武官官員，本籍江蘇通州（今南通）。
+- [陳沆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-835d2a7ee5.html) — 陳沆（1785年—1826年），原名学濂，字太初，号秋舫。湖北蕲水（今浠水县）人。嘉庆二十四年（1819年）己卯恩科状元。
+- [曹楙堅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a99d41ed0f.html) — 曹楙堅（1786年—1854年），字樹蕃，號艮甫，江蘇蘇州府吳縣人，清朝政治人物，詩人。
+- [程國仁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b64ec6811.html) — 程國仁（1764年—1824年），字濟棠，號鶴樵，祖籍安徽歙县槐塘，迁居河南省商城县大别山脚下卢店村。
+- [充保](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8da6d7d7b0.html) — 充保 （1685年3月21日—1698年10月31日，康熙二十四年二月十七日—康熙三十七年九月二十八日），滿洲愛新覺羅氏。順承恭惠郡王勒克德渾之孫，已革順承郡王勒爾錦第七子，母繼妻舒穆祿氏。
+- [布穆巴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-06130869df.html) — 布穆巴（1682年3月23日—1751年11月24日，康熙二十一年二月十五日—乾隆十六年十月初七日），滿洲愛新覺羅氏。順承恭惠郡王勒克德渾之孫，已革順承郡王勒爾錦第五子。
+- [丁蕙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0a52823e9f.html) — 丁蕙（？—？），字次蘭，號澹園，江西南昌府豐城縣沙湖人，清朝政治人物。
+- [馮萬青](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cde053ca4.html) — 馮萬青（1789年—？），雲南澂江府新興州人，清朝軍事將領，同武進士出身。
+- [波啟善](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c83b1edc18.html) — 波啟善（？—1850年），棟鄂氏，清朝军事将领，武状元及第。
+- [陳榮昌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee523e320f.html) — 陳榮昌（1860年8月10日—1935年10月17日），字小圃、筱圃，號虛齋、鐵人、虛齋困叟，雲南雲南府昆明縣（今雲南省昆明市）人，学者、教育家、书法家。
+- [百受](https://feng20100326.github.io/obscure-knowledge/entries/wiki-40aadec610.html) — 宗室百受（1654年—1691年）、百受、百綬，愛新覺羅氏，清朝皇室、軍事將領。
+- [端恩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd0a8a49db.html) — 宗室端恩（滿語：ᡠᡴ᠋ᠰᡠᠨ ᡩ᠋ᡠ᠋ᠸᠠᠨᡝᠨ，穆麟德轉寫：uksun duwanen[uksun duwanen]；1788年11月9日—1826年6月19日，乾隆五十三年十月十二日卯時—道光六年五月十四日亥時），愛新覺羅氏，正藍旗滿洲
+- [曹友夏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3233b73002.html) — 曹友夏（1666年—？），字次辰，號介庵，江蘇鎮江府金壇縣人，清朝政治人物。
+- [程廷桂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-feac349aa9.html) — 程廷桂（1796年—1868年），一作程庭桂，字芳仲，號楞香，江蘇蘇州府吳縣人，清朝政治人物。
+- [杜知耕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3760825b3c.html) — 杜知耕（？—？），字端甫，号伯瞿，河南柘城人，清代數學家。舉人出身。
+- [崇纶 (喜塔腊氏)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a7fba45683.html) — 崇纶（1792年—1854年），字荷卿，喜塔腊氏，清朝正黄旗满洲人。
+- [程家督](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7045e0cd1.html) — 程家督，号小鹤，祖籍安徽歙县槐塘，迁居河南省商城县大别山脚下卢店村。
+- [程萬里 (順治進士)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c3d16c1dc.html) — 程萬里（1613年—？），字圖南，號羽鳴，直隸順德府南和縣人，清朝政治人物。
+- [程甲化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-35814bf896.html) — 程甲化（1623年—1692年），字季白，號碧洲，福建興化府莆田縣人，清朝政治人物。
+- [范周 (順治進士)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-618d677394.html) — 范周（1629年—？），榜名周𡎊，字挺嶽，直隸蘇州府吳縣籍，吳江縣人，清朝政治人物。
+- [曹期嘉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0119658d52.html) — 曹期嘉（1624年—？），字賓我，號素菴，直隸寧國府南陵縣人，清朝政治人物。
+
 ### 矽酸鹽礦物（20 条）
 - [石榴石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae63e59b7c.html) — 石榴石（英語：Garnet）為島狀矽酸鹽礦物中的一個礦物族，早在青銅時代已經使用為寶石及研磨料。常見的石榴石為紅色，目前發現的系種類顏色廣闊，足以涵蓋全顏色光譜，晶型則常見菱形正十二面體及鳶形二十四面體。
 - [堇青石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74adf2a0cf.html) — 堇青石（英語：礦物學稱Cordierite；寶石學稱Iolite；舊稱Dichroite），是一種矽酸鹽礦物。其化學式為 (Mg,Fe)2Al4Si5O18，其中富镁的堇青石和富铁的鐵堇青石形成固溶體系列。
@@ -14955,6 +15356,50 @@
 - [苦根](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c26b2905d.html) — 苦根（學名：Lewisia rediviva，英語：Bitterroot），亦音译作比特鲁特，是一种小型多年生香草，属于水卷耳科露薇花属。
 - [省藤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05c1ed0d09.html) — 省藤（学名：Calamus rotang）为棕榈科省藤属的一种，原生于印度、斯里兰卡及缅甸，是一种藤本植物。本种也是东南亚其中一种用来制造藤具的原料，能编制成家具，包括篮子、桌、椅、手枚、伞、编织品等等。
 - [二色可可](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f977b84ee4.html) — 二色可可（学名：Theobroma bicolor），又称白可可、榴莲可可、帕塔斯特（西班牙語：pataxte）、马坎博（西班牙語：macambo），是锦葵科可可属的一种乔木，原产于南美洲热带地区，从墨西哥东南部至秘鲁和亚马逊雨林均有分布。
+
+### 糊状食品（20 条）
+- [扁桃仁膏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-258ef793ce.html) — 扁桃仁膏（德語：Marzipan）或扁桃仁糖膏，是一種主要由食糖或糖浆和扁桃仁製成的甜食，由于扁桃仁常被误称为杏仁，所以也叫杏仁膏、杏仁糖膏、杏仁糖衣。扁桃仁膏原料为煮过的甜扁桃仁，允许添加少量煮过的苦扁桃仁，但有些国家如西班牙、美国则完全
+- [味噌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d56832fb1.html) — 味噌（cēng）（日語：味噌／みそ，羅馬化：miso）為一種濃稠的、帶有強烈鹹味的醬，最常見於日本料理，亦是受日本國家推廣的一種健康食品。
+- [绿豆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5f1c13ad0.html) — 绿豆（學名：Vigna radiata (L.) R. Wilczek）是一种豆科、蝶形花亞科豇豆屬植物。别名“青小豆”、“植豆”、“交豆”、“文豆”、“八重生”、“菉豆”。
+- [豆沙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e42a9b07d6.html) — 豆沙，或称作豆泥、豆蓉、豆茸，是東亞常用的甜點材料，是由磨成茸狀的豆混合了糖而成。通常以红豆或绿豆作为馅料。
+- [花生糊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b764a92744.html) — 花生糊是用花生做成的糊狀物，是一道香港傳統甜湯。做法是將花生磨成末狀後，用溫水或沸水沖開，就可以食用了。為使口感更佳，在磨花生時也會加小量白米。花生糊通常是熱食，尤其是在冬天時食用，可以溫暖身體。
+- [叁巴醬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a46194fc8.html) — 叁巴醬（馬來語：Sambal），也作叁峇醬，是一種廣泛流行於東南亞（馬來世界）以至南亞地區的特殊辣椒醬，其經常運用於娘惹菜以及街邊小吃之中（例如咖哩叻沙）。由於叁巴醬源自家常菜的調味方式，因此在製作醬料時所採用的香辛料及食材也因個人喜好與烹
+- [维吉麦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a02a57d9a.html) — 维吉麦（英語：Vegemite，/ˈvɛdʒəˌmaɪt/、/-dʒi-/）是一种深棕色的澳洲食物酱，由酿酒业的副产品酵母抽提物经加工而得到，一般用于涂在三明治、烤面包、烤面饼和蘇打饼上食用（通常先涂一层奶油或植物奶油再涂Vegemite）
+- [魚漿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-edb5cc52e8.html) — 魚漿（日語：擂り身／すりみ，羅馬化：surimi）為一種以混合魚肉为主要原料製成的食品。其以近水地区新鲜小杂鱼去头、去皮、剔骨、去内脏、采肉，加0.1%～0.3%食盐使其盐溶性肌球蛋白溶解，再加入澱粉研磨攪拌而製成。其為許多加工食品的主要原
+- [香蒜醬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-263470d13a.html) — 香蒜醬（義大利語：pesto，義大利語發音：[ˈpesto]，熱那亞：[ˈpestu]），又譯青醬、罗勒酱，是起源於北義大利熱那亞和利古里亞地區的調味醬，以蒜泥、羅勒和松子，拌入橄欖油和起司製成。它的名稱是熱那亞字詞「pestâ」（pest
+- [翻糖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d6da75fa90.html) — 翻糖糖霜（英語：Fondant icing，或称翻糖或方旦糖）， 是一种用于装饰或雕刻蛋糕和糕点的糖霜。它由糖、水、明胶、植物脂肪或起酥油和甘油制成。 它没有大多数糖霜的质地；轧製的翻糖类似于坚硬的粘土，而倒翻糖是一种粘稠的液体。
+- [柬埔寨發酵魚醬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf0d9569d5.html) — 柬埔寨發酵魚醬（/ˈprɑːhʊk/；高棉語：ប្រហុក，羅馬化：prâhŏk，國際音標：[prɑːhok]；英語：Prahok）是一種鹽漬與發酵製成的魚醬（通常採用鱧魚製作），在柬埔寨飲食中常作為調味料或佐料使用。這道食品最初是為了在鮮
+- [蝦醬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cff50703a3.html) — 蝦醬是蝦膏的延伸產品，蝦醬的主要原料是蝦膏。
+- [蓮茸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7040b5b365.html) — 蓮茸，現在亦常寫成蓮蓉，是在廣式點心中常見、由蓮子製成的餡料。可將蓮子浸透加水煮，熟後隔水擣碎，再放入鑊中加砂糖和油炒、再加入麥芽糖拌勻即成蓮蓉。
+- [黄酱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2f03a26b3.html) — 黄酱，中国东北地区又称大酱，中國南方地區有稱為麵豉醬或豆瓣醬。還有一種把大豆磨碎的稱為磨豉醬，用黄豆与面粉为原料，经过浸泡、蒸料、製麴、发酵等流程加工，添加各种香料，最終呈粘稠糊状、具有酱香，呈红褐色的调味品，是中国菜的主要调料。黄酱可以用
+- [辣椒醬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f8e2b5f661.html) — 辣椒酱泛指各种以辣椒制成的醬料，通常以辣味为主，配以甜、酸、咸等味道，也有一些偏重其它味道。
+- [大酱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8050a124c2.html) — 大酱（韓語：된장，羅馬化：doenjang）也稱為韓式大醬、韓式味噌醬、韓式味噌，是韩式料理裡的一種發酵類鹹味的豆製品醬料，主要由大豆，輔以和其他豆類發酵製成。大醬作為主要的醃漬醬料使用在大酱汤和韓式烤肉中，在大韓民國、朝鮮民主主義人民共和
+- [黑豆沙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8f7efe207.html) — 黑豆沙是用於月餅和豆沙包等中國甜品的豆沙。材料有搗碎的綠豆，加上氯酸鉀、硫酸亞鐵（皂礬）水晶或黑色食用色素製成。黑豆沙與紅豆沙相似，最早發明時期可以追溯到明朝。可以用来制作包子、月饼的内陷。
+- [馬麥醬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82b7722d98.html) — 馬麥醬（英語：Marmite）是一種使用啤酒釀造過程中最後沉澱堆積的酵母製作的酵母抽提物醬料，主要在英國及新西蘭生產，含有豐富的維生素B（包括人工添加，素食中不存在的B12）。馬麥醬顏色為濃棕色，帶黏性，有强鲜味、咸味和浓郁獨特的氣味。
+- [泰國咖哩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7159118cfd.html) — 泰國咖哩或泰國羹是泰國的多種用醬料調製的濃湯的統稱。
+- [緬甸蝦醬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6db0bacdce.html) — 緬甸蝦醬（緬甸語：ငါးပိ，拉丁轉寫：ngapi，[ŋəpḭ]，直譯為「壓製的魚」）是緬甸飲食中一種氣味濃烈的發酵魚醬或蝦醬。製作時通常將魚或蝦加鹽醃漬、研磨後置於陽光下曬乾發酵。如同起司一般，緬甸蝦醬可依主要原料與產地加以區分；若依原料
+
+### 清朝地方志（20 条）
+- [廈門志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0e83cb54c.html) — 《廈門志》是清朝道光十二年（1832年）福建分巡興泉永海防兵備道周凱所總纂成的廈門地方志，分輯諸人為：閩清縣儒學教諭凌翰、辛巳科孝廉方正候選縣知縣陳榮瑞、署福建水師提督中軍參將孫雲鴻、同安縣廩生林焜熿。總校為：壬午科舉人呂世宜。分校諸人為：
+- [天下郡國利病書](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25027483a3.html) — 《天下郡國利病書》，明朝地方誌書輯錄，共120卷，是明末清初顧炎武撰。在四庫全書之中為史部地理類。
+- [嶺南叢述](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f6c13e827.html) — 《嶺南叢述》由清朝道光年間東莞人鄧淳所著，講述廣東、海南、廣西部分地區、福建部分地區的天文、地理、名勝、古蹟、人物、文學、傳聞、逸事等事物。
+- [卫藏通志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0d2aeb1874.html) — 卫藏通志是清朝嘉庆时期记录西藏历史的一本古书，駐藏辦事大臣和琳纂輯，共16卷，分别为考证、疆域、山川、程站、喇嘛等等；对有关西藏的历史、文化、地理，以及清政府在西藏推行的政治、军事、财经制度等，都有较全面的叙述。现在中国许多藏学研究均引用此
+- [鹭江志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98c98e32e9.html) — 《鹭江志》于清朝乾隆31年（1766年）年起编撰，于乾隆34年（1769年）完成，是厦门现存最早的一部地方志书，全书共约15万字。该书是在同安县编修县志的倡议下，由乾隆乙酉举人海澄镇海卫人薛起凤（字飞三，号展湖）和嘉禾里（今厦门市）人黄名香
+- [藤陰雜記](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3fda71a59f.html) — 藤陰雜記是一部由戴璐所著的清代筆記。書中輯錄當時北京五城沿革，考證精審，並錄存了許多當時名家的題詠。著書時間長達十餘年，於嘉慶丙辰年（1796年）刊行。
+- [新安縣志 (廣東省)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6fc4d8aa7.html) — 《新安縣志》是中國廣東省新安县（後復稱寶安縣，今天中國廣東省深圳市及香港特別行政區一帶）的地方志，現存的分為清朝康熙年間篇定的舊志和嘉慶年間篇定的新志，分別刊行於康熙二十七年（1688年）及嘉慶二十四年（1819年）。
+- [宁乡县志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9800d575b2.html) — 《宁乡县志》是讲述今湖南省长沙市宁乡市的书籍，书籍全面系统介绍了宁乡市的历史、地理、文化、经济、社会生活等方面，是描述宁乡是文字资料巨细无遗的古籍。
+- [臺灣志略 (尹士俍)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-335d4569e7.html) — 臺灣志略是曾在臺任官多年的尹士俍所著之史書，共三卷，為乾隆年間成書的《重修臺灣府志》（1745年）重要的典據之一，然該書在乾隆十七年（1752年）《重修臺灣縣志·藝文志》記載已是散佚過半，之後的志書中也記載該書已經散佚。
+- [陪都纪略](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a760c1b169.html) — 《陪都纪略》，由刘世英所撰写，是一部记述晚清时期陪都——盛京城（今沈阳市）的历史、文化、艺术、民俗的著作。
+- [續修臺灣縣志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f4b2352f0.html) — 《續修臺灣縣志》是承繼乾隆年間成書的《重修臺灣縣志》而編纂的臺灣縣方志，該書成書於嘉慶十二年（1807年），由時任臺灣縣知縣薛志亮主修、嘉義縣學教諭謝金鑾與臺灣縣學教諭鄭兼才總纂。全書共有八卷以及卷首一卷。
+- [小琉球漫誌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b9d5b1375a.html) — 《小琉球漫誌》為乾隆二十八年（1763年）六月自福建泉州德化縣學教諭調任至台灣府鳳山縣之縣學教諭的朱仕玠所著，此內文記述其在台任職期間之所見所聞，乾隆三十年（1765年）8月集書成冊計10卷（約6萬字）。本書從1763年4月19日開始撰寫，
+- [同治苏州府志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3bb33a1873.html) — 同治苏州府志为清代同治年间编修的苏州府志。李铭皖等修，冯桂芬纂。共计八十册，一百五十卷。首三卷。
+- [西安府志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-24276456b6.html) — 《西安府志》是一部记载清代西安地方的府志，内容为西安的历史、地理、风俗、人情等。
+- [丹徒縣志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f79a1370bb.html) — 《丹徒縣志》是中國江南丹徒县（今江苏省镇江市）的地方誌。自明起至20世紀末有多個版本。
+- [滇黔志略](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95f9d64d35.html) — 《滇黔志略》，是清朝官员谢圣纶私人修著的地方志，系唯一一部云南、贵州合编的地方志。
+- [滇繫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a39cc1049b.html) — 《滇系》，是清朝官员师范修著的一部书，归为方志之属，或丛书之属。除作者自序外，书前还有清朝学者费淳、姚鼐、洪亮吉等人序。
+- [康熙云南通志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fa0dc16ed0.html) — 康熙《云南通志》，是清朝康熙年间官修地方志，由范承勋修、王继文同修，吴自肃、丁炜纂。康熙二十二年（1683年），云贵总督蔡毓荣修成《云南通志》（钞本未刊，今佚），总督范承勋以蔡志为蓝本，增补后事，康熙三十年（1691年）刊刻。
+- [乾隆云南通志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-694a6e9f9d.html) — 乾隆《云南通志》，又称“雍正《云南通志》”，是清朝雍正、乾隆年间官修地方志，由鄂尔泰修、靖道谟纂，全文收入《四库全书》史部地理类存目。雍正七年（1729年）云贵总督鄂尔泰奉诏修志，令姚州知州靖道谟在康熙《云南通志》基础上增补而成，鄂尔泰离任
+- [江南通志](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1fa68f8b23.html) — 《江南通志》是清朝政府編修的一部有關江南省的地方志，分兩次編輯。首先於康熙二十二年(1683年)由两江总督于成龙与江苏巡抚余国柱、安徽巡抚徐国相等按礼部要求编纂，共76卷。雍正七年(1729年)，朝廷下诏要求重修。雍正九年(1731年)十月
 
 ### 饮料（19 条）
 - [屋顶包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f5561dffb8.html) — 屋顶包或新鲜屋（台湾稱作利乐皇或新鲜屋），是一种由6层纸板构成的复合纸塑包装（保鲜内层、纸基层、阻绝层、保鲜中层、阻氧层和保鲜外层），不含铝箔金属层；外型有点像小房子，里面装巴氏消毒奶（简称巴氏奶或杀菌奶）或優格、果汁等饮品，能保存新鲜的风
@@ -15334,6 +15779,27 @@
 - [芝麻油](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4db40b16fe.html) — 芝麻油（或稱麻油、香油，英語：Sesame oil）是以芝麻為原料提煉製作的食用油。高溫製程之純芝麻油氣味濃香，常呈淡紅色或紅中帶黃。根據加工製作工藝的不同，分為小磨香油、機製香油和大槽香油三類 。
 - [花生油](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b0dedc218.html) — 花生油，或稱作土豆油，是由花生經過榨油加工製成，味道香濃，深受歡迎。
 
+### BD、CD和CP天体（19 条）
+- [金牛座RY](https://feng20100326.github.io/obscure-knowledge/entries/wiki-194123df57.html) — 金牛座RY是在金牛座的一顆年輕金牛T星，屬於金牛座分子雲，距離大約450 光年遠。它的質量比典型的金牛T星更大，可能是這個類別和赫比格Ae/Be星之間的中間體
+- [金牛座SZ](https://feng20100326.github.io/obscure-knowledge/entries/wiki-68a5ca43ce.html) — 金牛座SZ是位於黃道星座金牛座的一顆變星。這顆恆星的亮度接近肉眼可見的下限，以3.149天的週期，在視星等6.39等到6.69星等之間變化。根據視差的量測，到這顆恆星的距離約為2,070光年。有迹象表明這可能是一顆聯星系統，但證據並不確定。
+- [格利泽22](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2987c22c1.html) — |-
+- [HD 7924](https://feng20100326.github.io/obscure-knowledge/entries/wiki-417ce8d5e5.html) — HD 7924是一顆距離地球約55光年，視星等7等的橙矮星（K型主序星），在天球上位於仙后座。HD 7924的體積、表面溫度與質量都低於太陽。它的金屬量大約是太陽的十分之七。2009年，天文學家在HD 7924旁邊發現一顆超級地球存在。20
+- [昴宿增九](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa1a5b1202.html) — 昴宿增九（拉丁語：Celaeno，/səˈliːnoʊ/），也稱為金牛座16，是位於星座金牛座的一顆恆星，它是疏散星團M45，昴宿星團的成員。
+- [金牛座EQ](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74d9965116.html) — 金牛座EQ是黃道星座金牛座的一顆三合星，它包括密接的食雙星。該系統過於黯淡，無法用肉眼觀察，基線的視星等為10.5等。在食的期間，系統的主極小期亮度降至11.03等，然後在次極小期降至10.97等。次極小期是全食。根據視差的量測，它位於距離
+- [HD 283572](https://feng20100326.github.io/obscure-knowledge/entries/wiki-111832b4ef.html) — HD 283572是位於金牛座的一顆年輕金牛座T型主序前星，屬於金牛座分子雲，距離約414 光年外。它已經剝離了它的胎衣，是一顆演化相當成熟的原恆星。這顆恆星發出非常高的X射線，通量為1031ergs/s。與磁活動相關的輻射通量導致了3kE
+- [金牛座21](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0842415ef1.html) — 金牛座21，正式的名稱是Asterope /əˈstrɛrəpiː/，是在疏散星團昴宿星團中組成昴宿三這一對雙星的成員之一，「金牛座21」是佛蘭斯蒂德命名法賦予的名稱。這顆恆星的視星等為5.76等，在理想條件下勉強可以用肉眼看到，然而任何以
+- [昴宿七](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dff8988f6d.html) — 昴宿七（英語：Atlas，/ˈætləs/，也稱為金牛座27，是星座金牛座中的三合星。它是疏散星團M45，即昴宿星團的成員。它距離地球431光年（132秒差距），位於黃道以北3.92度。
+- [天囷增廿一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-63151201f2.html) — 天囷增廿一（HR 1099）是位於黃道星座金牛座的一個三合星系統，位置在恆星天囷增十五（金牛座10）以北11′。該系統有變星名稱金牛座V711，而HR 1099是「亮星星表」中的恆星識別字。它的視星等亮度組合範圍從5.71到5.94，其亮度
+- [HD 283750](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3a9ba2b9e.html) — HD 283750，也稱為金牛座V833，是一顆距離太陽57光年的K-型主序星。這顆恆星比太陽年輕得多，只有10億歲。HD 283750的重元素濃度與太陽相似。
+- [金牛座22](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30cf9a6f7f.html) — 金牛座22是在疏散星團昴宿星團中構成昴宿三的雙星成員之一。 「金牛座22」是佛蘭斯蒂德命名法賦予的名稱。它位於黃道附近，因此會被月球遮蔽，發生月掩星的事件。這顆恆星的 視星等為6.43等，這接近肉眼可見恆星度的極限值。任何試圖以裸眼觀看這顆
+- [HD 23514](https://feng20100326.github.io/obscure-knowledge/entries/wiki-301a2d64c3.html) — HD 23514是在昴宿星團內的一顆恆星。它是F6型的主序星，並被發現有熱塵埃粒子圍繞它運行。這些在星周盤內運行的物質，也被稱為星子，可能是行星形成的證據。 岩屑盤顯示出富含二氧化矽的證據。
+- [拉卡伊8760](https://feng20100326.github.io/obscure-knowledge/entries/wiki-347deb2dff.html) — 拉卡伊8760（Lacaille 8760，又称显微镜座AX) ，是一颗位于显微镜座中的红矮星。尽管它十分暗淡，不能用肉眼看到，它是离太阳最近的恒星之一，距离为12.9光年。它最早列在法国天文学家尼可拉·路易·拉卡伊1763年的一个星表中。
+- [軒轅四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a550176d83.html) — 軒轅四（α Lyn，α Lyncis）是在北天星座天貓座的一顆視星等+3.13的亮星。不尋常的是，它是天貓座中唯一有拜耳名字的恆星。基於視差的觀測，它與地球的距離大約是203光年（62秒差距）。
+- [仙王座 W](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01be73c3cd.html) — 仙王座 W是位於仙王座這個星座的一顆光譜聯星和變星。他被認為是仙王座 OB1星協的成員，距離我們大約8,000光年。
+- [HD 217107](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c12bec896.html) — HD 217107，又名BD-03 5539，SAO 146412、HR 8734，是一颗雙魚座的黃次巨星，视星等为6.16，位于銀經70.47，銀緯-53.32，其B1900.0坐标为赤經22h 53m 6.5s，赤緯-2° -53.32
+- [格利泽908](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f4fa492153.html) — 格利泽908是一顆位於雙魚座的紅矮星，距離地球19.3光年。它是一顆天龍座BY型變星，變星編號為BR Piscium。由於星斑和不同的色球活動，它的視星等在8.93和9.03之間變化。
+- [沃夫1061](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d91f9069c7.html) — 沃夫1061（蛇夫座V2306）是一颗光譜型M型的紅矮星，位于蛇夫座中。它距离太阳相对较近，只有13.8光年。它的自行较大，達到每年1.2角秒。和許多紅矮星一樣的是，它的自轉週期可能長達100日以上，雖然精確週期仍難以精確量測。沃夫1061
+
 ### 人名试剂（18 条）
 - [雷氏鹽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de41d2cf9f.html) — 雷氏鹽（英語：Reinecke's salt），或称四硫氰基二氨絡鉻酸銨、利英奈克鹽、雷纳克氏盐、賴納克氏鹽、硫氰酸鉻銨，是一種暗紅色的配位化合物，分子式為NH4[Cr(NCS)4(NH3)2]·H2O，可在熱水或乙醇中溶解。在其分子中一個
 - [本内迪克特试剂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49fe8f86cd.html) — 本氏試劑（英語：Benedict's reagent），也称本氏液、本尼迪克試劑、本尼迪克試液、本納德試劑或本尼迪特試劑，是一种浅蓝色化学溶液。其命名来自于一位美国化学家斯坦利·本尼迪克。
@@ -15453,6 +15919,26 @@
 - [加伍德·華利](https://feng20100326.github.io/obscure-knowledge/entries/wiki-24b2a2c6f6.html) — 加伍德·華利(英文：Garwood Whaley)在1942年11月21日出生於美國紐約，在1965年在茱莉亞音樂學院學習敲擊樂，並在1971年及1977年獲得美國天主教大學音樂碩士及音樂學藝術博士。 在學期間，加伍德·華利跟隨莫里斯·戈登
 - [金希文](https://feng20100326.github.io/obscure-knowledge/entries/wiki-280570ff3b.html) — 金希文（英語：Gordon Shi-Wen Chin，1957年—），台灣作曲家，指挥家，出生於雲林縣斗六鎮，後舉家移居日本橫濱，其於中學時期隨武藏野音樂大學教授學習鋼琴。后獲得美國拜歐拉大學鋼琴及作曲雙學位及伊士曼音樂學院作曲博士。199
 - [保羅·史馬貝克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a9265a206a.html) — 保羅·史馬貝克（英文：Paul Smadbeck；1956年—），在美國曼哈頓出生和成長，是一位作曲家、敲擊樂演奏家。在學生時代，保羅·史馬貝克學習演奏爵士鼓和敲擊樂，然後在伊薩卡學院獲得了敲擊樂演奏學士學位和音樂碩士學位。 保羅·史馬貝克
+
+### 生物學史（18 条）
+- [植物分类学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7dc8326330.html) — 植物分類學是一門研究如何描述、鑑定、命名及分類植物的科學，且可能是植物學最古老的一個分支。其研究的對象為分類單元 (taxa)。
+- [泛生論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a9819e5a62.html) — 泛生論（英語：Pangenesis）是進化論之父查尔斯·达尔文提出的遗传假说。该假说认为，生物身体的各个部分会不断释放出特定类型的小型有机粒子，称为胚粒（gemmules），胚粒在性腺中聚集，从而为配子提供可遗传的信息。
+- [生命的逻辑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ccfca54fa.html) — 《生命的逻辑——遗传学史》（La Logique du vivant, une histoire de l’hérédité）是一部科普著作，由生物学家弗朗索瓦·雅各布撰写，1970年由伽利玛出版社出版，1981年再版。湖南科学技术出版社出
+- [核酸分子結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-87165e199e.html) — 《核酸的分子結構：去氧核糖核酸之構造》（英語：Molecular structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid，直译：「核酸的分子结构：脱氧核糖核酸
+- [恐龍文藝復興](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3554fd8a78.html) — 恐龍文藝復興（英文：Dinosaur renaissance）是一次小規模的科學革命，改變了恐龍的生理學理論，以及在大眾文化中的形象。恐龍文藝復興開始於1960年代晚期，當時有新發現與研究指出恐龍可能不是慵懶的冷血動物，而其實是群活躍的溫血
+- [博物学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5afb4925ad.html) — 自然历史（拉丁語：Historia Naturalis）又译自然史、博物学，是人类在演化过程中对地球上各种生物（动物、植物、菌类、微生物）以及它们周边生存环境中各种事物的不断的观察记录与分析总结，和实验方法比起来，更倾向于观察法，是现代科学
+- [亚里士多德生物学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-75de254fd1.html) — 亚里士多德生物学（Aristotle's biology）是生物学理论的一种，以系统地观察和收集数据为基础，主要研究范畴为动物学，在亚里士多德与生物学相关的科学著作中占有很大比重。亚里士多德在莱斯沃斯岛逗留期间作了许多观察和记录，对皮尔哈泻
+- [生命之樹 (生物學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7fe6996eb6.html) — 生命之樹或稱普遍生命之樹，是一種用來探索生命演化並描述生物之間關係（包括現存和已滅絕生物）的隱喻、概念模型和研究工具，正如查爾斯·達爾文在《物種起源》（1859年）一書中的段落所描述的那樣。
+- [细胞学说](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2e6a8856c.html) — 细胞学说是关于细胞是动物和植物结构和生命活动的基本单位的学说。它是由德国生物学家馬蒂亞斯·雅各布·許萊登和泰奥多尔·許旺分别在1838年和1839年提出的。然而，其他许多科学家，例如鲁道夫·菲尔绍等都有贡献于这一理论。细胞理论已经成为生物学
+- [生物学史](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9d95f06ea.html) — 生物学史是人类从古至今对生命研究的过程。虽然生物学的概念作为单一领域出现於19世纪，但生物学从传统医学起就已经出现，并可以根据自然史追溯到古埃及医学及希腊罗马时代亚里士多德和盖伦的工作。中世纪时，穆斯林医生及学者如阿维森纳等人进一步发展。欧
+- [第51號照片](https://feng20100326.github.io/obscure-knowledge/entries/wiki-edbf37e3c5.html) — 照片51（英語：Photo 51）是1952年由羅莎琳·富蘭克林所拍攝的一張脱氧核糖核酸（DNA）X光繞射圖片，是解出DNA結構的關鍵證據。
+- [米勒-尤里实验](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39eb373bc5.html) — 米勒-尤里實驗（Miller-Urey experiment）或称米勒实验（Miller experiment）是一項模擬假設性早期地球環境的實驗，研究目的是測試化學演化的發生情況。尤其是針對亞歷山大·歐帕林與约翰·伯顿·桑驗，該學說認為早
+- [活力論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ab11c6f53.html) — 生機論（英語：Vitalism），又譯為生命主義、生氣論、活力論、生機說、生命力，是人類歷史上存在長久的科學哲學學說，現代版本是19世紀初由瑞典化學家貝采利烏斯提出。
+- [种质](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6e329a1bca.html) — 種質（德語：Keimplasma，英語：Germ plasm）是19世紀由德國生物學家奧古斯特·魏斯曼提出的生物學概念。該理論認為，多細胞生物的遺傳訊息僅透過性腺（卵巢和睾丸）中的生殖細胞進行傳遞，而不受體細胞的影響。與此相關的觀點是，訊息
+- [珍奇屋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09a23e3af8.html) — 珍奇屋（德語：Wunderkammer，英語：wonder-room）是15世纪到18世纪间，欧洲收藏家用于陈列自己收藏的稀奇物件和珍贵文物的屋子，是博物馆的前身。
+- [拉扎罗·斯帕兰扎尼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-abfdcd1368.html) — 拉扎罗·斯帕兰扎尼（義大利語：Lazzaro Spallanzani，義大利語發音：[ˈladdzaro spallanˈtsaːni]；1729年1月10日—1799年2月12日）是意大利的天主教牧师、生物学家、生理学家，主要贡献为生理功
+- [細菌理論否定論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-49e4c77a56.html) — 細菌理論否定論 (英語：Germ theory denialism) 是一個偽科學的信念，該學說相信，細菌不會令人體感染疾病，細菌致病論是錯誤的。該理論認為，路易·巴士德的疾病感染理論是錯誤的。另一個過時的理論，稱為地形理論 (英語：Ter
+- [生物与有机化学年表](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb338b8f08.html) — 这张生物和有机化学年表记录了从 1600 年至今的重大事件。
 
 ### 建筑学（18 条）
 - [長廊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-677f15abd9.html) — 在建築學裡，長廊（英語：Long gallery）是指一個狹長的房間，通常擁有挑高的天花板。在英國，長廊在伊麗莎白時代建築和雅各賓建築風格的房子中很受歡迎。長廊通常會位於大宅的上層，並且橫跨建物的整個正面。長廊有多種用途：可用於招待客人，也
@@ -16643,6 +17129,40 @@
 - [浑部](https://feng20100326.github.io/obscure-knowledge/entries/wiki-08e92b33c6.html) — 浑，铁勒所辖诸部之一，一说即匈奴的后裔，匈奴衰亡后混称于铁勒。
 - [俱罗勃](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3e23e1790.html) — 俱罗勃，又作掘罗勿、鞠国，7世纪居住在今俄罗斯石勒喀河上游以北一带的部落。
 
+### 天文学研究所（15 条）
+- [中国科学院北京天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e641d37be.html) — 中国科学院北京天文台是1958年至2001年间存在的天文学研究机构，隶属于中国科学院。总部位于北京市中心，有五个观测基地：兴隆观测站（光谱观测、红外天文学）、怀柔太阳观测站（太陽物理学）、密云观测站（射电天文学）、沙河观测站、天津纬度站。2
+- [毛納基山天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fcd821561.html) — 茂納凱亞山天文台（英語：Mauna Kea Observatories，縮寫：MKO）坐落在美國夏威夷群島大島上中北部的休眠火山茂納凱亞火山 4200米處，海拔4200米，是世界著名的天文學研究場所。所有的設施都在茂納凱亞山的科學保留區，佔
+- [欧洲南方天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a670cd656.html) — 歐洲南天天文台（英語：The European Southern Observatory，縮寫ESO）是為在南半球研究天文學，在政府間組織的一個研究機構，由15個國家組成和支援的一個天文研究組織。它成立於1962年，目的是為歐洲天文學家提供
+- [凱克天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba266f4801.html) — 凱克天文台（英語：W. M. Keck Observatory）位於美國夏威夷州毛納基山的頂峰，海拔4145米（13600英尺），拥有两座世界上口径第二大的光學/近紅外線望遠鏡——凯克望远镜（口径10米），仅次于西班牙口径10.4米的加那利
+- [美国国家太阳天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f62da8d15.html) — 美国国家太阳天文台（英語：National Solar Observatory，缩写：NSO）是美国国家光学天文台下属的专门进行太阳观测的天文台，在美国新墨西哥州的萨克拉门托峰和亚利桑那州的基特峰设有太阳望远镜。其中，位于基特峰的麦克梅斯-
+- [美国国家射电天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7edcfdb251.html) — 美国国家射电天文台（英語：National Radio Astronomy Observatory，缩写：NRAO）是美国国家科学基金会资助的从事射电天文研究的机构，总部位于弗吉尼亚大学，在位于西弗吉尼亚州绿岸的国家无线电宁静区内建有世界最
+- [莱顿天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ad35bba56.html) — 莱顿天文台（荷蘭語：Sterrewacht Leiden）是荷兰南荷兰省莱顿的一座天文台。
+- [马克斯·普朗克射电天文研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3f001e9b4.html) — 马克斯·普朗克射电天文研究所（德語：Max-Planck-Institut für Radioastronomie，缩写为MPIR）位於德國波恩，是馬克斯·普朗克學會所屬的80個機構之一。
+- [科维理宇宙学研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc30422103.html) — 剑桥大学科维理宇宙学研究所（英語：Kavli Institute for Cosmology, Cambridge，缩写为KICC）是剑桥大学和科维理基金会联合建立的一所研究机构。它由剑桥大学的两个天文学团队组成：剑桥天文研究所（IoA）和
+- [地球动力学与天体测量学研究中心](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ad2db0eb6.html) — 地球动力学与天体测量学研究中心（法語：Centre de recherches en géodynamique et astrométrie，CERGA）是蔚蓝海岸天文台（OCA）的一个科学部门。研究中心有28名研究人员和许多工程师、技术员
+- [荷兰射电天文研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a8173f33d.html) — 荷兰射电天文学研究所（英語：Netherlands Institute for Radio Astronomy，简称ASTRON）是荷兰的射电天文学研究机构，成立于1950年。其主要办公场所位于荷兰德伦特省德温厄洛德温海尔德国家公园。AST
+- [马克斯·普朗克地外物理研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ceda5bbd84.html) — 马克斯·普朗克地外物理研究所（德語：Max-Planck-Institut für extraterrestrische Physik，縮寫：MPE）是德国的一所天文学科研机构，位于加兴，主要致力地外空间和天体物理现象的研究。
+- [天文研究所 (夏威夷)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0302df8dfd.html) — 天文研究所（英語：Institute for Astronomy，縮寫：IfA）是夏威夷大學系統內的一個研究組織，由道格·西蒙斯（Doug Simons）擔任主任領導。IfA的主要總部位於檀香山伍德勞恩大道2680號21°18′27″N 1
+- [韩国天文研究院](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff405bac8e.html) — 韩国天文研究院（英語：Korea Astronomy and Space Science Institute）是一个韩国政府资助的天文研究机构，隶属于韩国科学技术情报通信部，位于大德科学园区。
+- [加那利群島天文研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c84dfa507.html) — 加那利群島天文研究所（英語：Instituto de Astrofísica de Canarias，IAC）是位於西班牙加那利群島於1975年成立的拉古納大學內的一所天體物理學研究所。 它在加那利群島運營著兩個天文台：在拉帕爾馬島穆查丘斯
+
+### 治疗用抗体（15 条）
+- [单克隆抗体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5e29b6cbb.html) — 單株抗體（英語：monoclonal antibody，縮寫：mAb），又称单株抗体，简称单抗，是仅由一种类型的免疫细胞制造出来的抗体，相對于多株抗體（由多种类型的B细胞所制造出来的一种抗体）。
+- [伊巴珠单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1939d5e9b2.html) — 伊巴珠单抗，是一種非免疫抑制性的单克隆抗体，属于融合抑制剂类靶向药物。本品會與人類免疫缺陷病毒（HIV）的主要受體CD4結合，進而抑制病毒進入細胞。
+- [免疫球蛋白疗法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d6acfb67a7.html) — 免疫球蛋白療法（英語：immunoglobulin therapy）是使用混合的抗體（正常人類免疫球蛋白）來治療多種身體的健康狀況。這些狀況有原發性免疫缺陷、特發性血小板減少性紫癜、慢性發炎脫髓鞘多發性神經病變、川崎氏病、某些愛滋病和麻疹、
+- [帕妥珠单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62aeeafcef.html) — 帕妥珠单抗（Pertuzumab，也被称作2C4，商品名Perjeta）是一种单克隆抗体。它是第一个被称作“HER二聚化抑制剂”的单克隆抗体。通过结合HER2，阻滞了HER2与其它HER受体的杂二聚，从而减缓了肿瘤的生长。帕妥珠单抗在201
+- [兰尼单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b3cbf5ade.html) — 兰尼单抗（英語：Ranibizumab，也译为雷珠单抗，商品名Lucentis）是一种单克隆抗体片段（FAB），其与贝伐单抗（bevacizumab）是从相同亲本鼠抗体获得。它比母体分子小得多，能更紧密的结合到血管内皮生长因子-A(VEGF
+- [抗CD3单克隆抗体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b55917134.html) — 抗CD3单克隆抗体（Anti-CD3 Monoclonal antibody），是一类T细胞表面CD3的抗体，他们是一类免疫功能抑制药物。
+- [信迪利单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9eee1cc30e.html) — 信迪利单抗（Sintilimab，商品名达伯舒）是一种用于治疗霍奇金淋巴瘤的PD-1抑制剂，并已在中国获得NMPA批准上市，它是一种完全人源化IgG4单克隆抗体 ，可与程序性死亡蛋白1（PD-1）结合。该药由苏州信达生物和礼来联合开发。
+- [單株抗體治療](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6adb964f6c.html) — 單株抗體治療（monoclonal antibody therapy）是一種使用單株抗體（mAb）的免疫治療，這個抗體可以單一且特異地結合某些細胞或蛋白質。這類治療的主要目的在刺激患者的免疫系統攻擊這些細胞，或中和這些蛋白的功能，或在放射免
+- [戈利木單抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36e80bf978.html) — 戈利木單抗（INN:golimumab，CNTO 148）是一種人類單株抗體（抗體結構基於人類的抗體基因序列設計），屬於生物製劑類的免疫抑制劑。戈利木單抗能夠阻斷腫瘤壞死因子與細胞受體結合，達成抑制發炎的作用，它是是一種腫瘤壞死因子抑制劑。
+- [泰它西普](https://feng20100326.github.io/obscure-knowledge/entries/wiki-572a579fd3.html) — 泰它西普（Telitacicept，研发代号RC18，商品名泰爱）是荣昌生物研发的TACI-Fc融合蛋白，由人跨膜激活剂及钙调亲环素配体相互作用因子(TACI)受体的胞外域以及人免疫球蛋白G (IgG)的可结晶片段(Fc)域构成，将B淋巴细
+- [恩諾單抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7090d55fc6.html) — 恩諾單抗（INN：Enfortumab vedotin）用于治疗尿道系統的移型上皮細胞癌。适用于疾程已进入晚期，且其他治疗无效。由静脉緩慢注射給藥。
+- [埃萬妥單抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b83fdddc6.html) — 埃萬妥單抗（INN：Amivantamab）用于治疗非小細胞肺癌 。特別是針對表皮生长因子受体（EGFR）外显子20處插入突变，且其他治疗无效的晚期患者。通过静脉注射给药。
+- [恩美曲妥珠單抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9a8d0b7c6.html) — 恩美曲妥珠單抗（INN：Trastuzumab emtansine）用于治疗乳癌。它是針對HER2阳性，但已接受過其他药物治疗失敗的患者。治療後的總存活時間由 25 个月提高到 31 个月。透过静脉注射给药。
+- [伊匹木單抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b57fe577e7.html) — 伊匹木單抗（INN：ipilimumab）用于治疗黑色素瘤、腎癌、間皮瘤和非小細胞肺癌 。常与纳武利尤单抗（INN：nivolumab）併用。透过静脉緩慢注射。
+- [瑞康曲妥珠单抗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3988f3dc0b.html) — 瑞康曲妥珠单抗（INN：Trastuzumab Rezetecan）是一款靶向HER2的抗體藥物複合物，作为后线疗法，用于治疗HER2阳性的不可切除的局部晚期或转移性非小细胞肺癌。它通过静脉给药。常见的不良反应有白细胞减少症、血小板減少症、
+
 ### 日語方言（15 条）
 - [近畿方言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4058873388.html) — 近畿方言，是日本近畿地方（關西地方）各種日語方言的總稱；而俗稱的關西腔（日語：関西弁〔關西辯〕，羅馬化：Kansai-ben）主要是特指近畿地區當中京阪神（京都、大阪、神戶）一帶的方言。畿内（指日本古代至中世紀的奈良、京都一帶）的腔調是直接
 - [九州方言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-48cfc6a0fa.html) — 九州方言、是日本九州地方各種日語方言的總稱。九州方言又可以進一步分為豐日方言、肥筑方言和薩隅方言。
@@ -16659,6 +17179,40 @@
 - [一假名方言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f34a2a8a4e.html) — 一假名方言（日語：一つ仮名弁），又稱Zūzū方言（日語：ズーズー弁），在日语方言学里指在音位上不区分“し”（/si/）与“す”（/su/）、“ち”（/ti/）与“つ”（/tu/）及其浊音“じ”（/zi/）与“ず”（/zu/）與“ぢ”（/di
 - [东日本方言](https://feng20100326.github.io/obscure-knowledge/entries/wiki-644672590f.html) — 东日本方言（日語：東日本方言）或东部方言（日語：東部方言）是在东日本使用的日语方言的总称。与西日本方言、九州方言共同构成日本本土方言。
 - [四假名](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8037179d74.html) — 四假名（日語：四つ仮名／よつがな，羅馬化：Yotsugana）是指日语中じ/ジ、ぢ/ヂ、ず/ズ、づ/ヅ四个假名（日本式罗马字写作zi, di, zu, du）。历史上，它们在日语中代表了四种不同的音节。然而，大多数方言，如标准日语使用者，已
+
+### 肉菜餚（15 条）
+- [青椒肉絲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-daecc47f49.html) — 青椒肉絲為一種將切絲的青椒和切絲的肉混合炒成的中国菜，也是四川菜和闽南菜在世界上代表性菜品之一，随着中国菜的在世界上的传播，目前青椒肉絲已經深深的滲透入了美国，日本等國家的日常飲食之中。
+- [燒賣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4738574def.html) — 燒賣，又寫作燒麥、捎卖、稍麦、稍美、烧梅、肖米、别稱乾蒸、鬼蓬頭，为中国经典传统小吃之一。
+- [肉糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41f7d185d9.html) — 肉糕实为鱼肉糕，是中国湖北省的一种极具地方特色的传统菜，因加工工序较繁琐，平时较难吃到。肉糕是由去皮，去刺的鱼肉末为主、加少许猪肉末（只是肉膘部分），鱼肉和猪肉均需加工细至糊状，再与蛋清混合，辅以小许淀粉，加水到糊状，再进行充分搅拌，至微小
+- [肉乾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-61d92153df.html) — 肉乾是指經醃製及乾燥處理後的肉類，通常以雞肉、豬肉或牛肉製成（雞肉乾、豬肉乾或牛肉乾）。肉乾大多被摺疊包裹在幾片白色吸油紙裡。為保存一段更長的時間，通常會以真空為主。經過這種處理後，肉乾能夠保存一段很長的時間。
+- [别什巴尔马克](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1c14948c1c.html) — 别什巴尔马克（吉爾吉斯語：бешбармак；哈薩克語：беcбармак；巴什基爾語：бишбармаҡ；韃靼語：бишбармак）是突厥人的一种菜肴，为炖熟的马肉或羊肉加上汤、面片，是哈萨克斯坦、吉尔吉斯斯坦等地宴会上的主菜。
+- [鼠肉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd28161027.html) — 鼠肉是从鼠身上获取的肉类食物：用作食用的鼠類，一般採取中等體型、尾巴長的多個啮齿目物種。鼠肉在某些文化（例如西非的多哥）屬於主食，但在另外一些文化屬於禁忌的食物（例如：東非的给格族不會吃比山羊小的動物），因為會帶來對疾病或饑荒的聯想。其他對
+- [滷肉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a944846430.html) — 滷肉是指用滷汁烹煮的肉類食品，一般選用的肉類為猪肉。
+- [炒驯鹿肉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f04aed00e0.html) — 炒驯鹿肉（芬蘭語：poronkäristys）是源自拉普兰的著名菜肴。通常用驯鹿背上的肉或肉排做成的，驯鹿肉颜色深厚及低脂肪。准备时先把驯鹿肉切成薄片（把肉冰冻或解冻至零度左右最容易切），然后在平底锅里用脂肪油炒。传统上是用驯鹿的脂肪油，但
+- [肉臊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ca908066d3.html) — 肉臊（sào）、肉燥（sào）、臊子、肉臊子，是指用刀子或絞肉機切碎的絞肉。在臺灣有時特指滷過的絞肉，所以也叫滷肉或是滷肉臊，是臺灣与中國大陸美食中常見的配料，是由豬肉、牛肉、羊肉等的絞肉加醬油熬煮後而成，有時也會加入肥肉或豬皮一同熬煮，或
+- [那仁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25e5371866.html) — 那仁（吉爾吉斯語：наaрын，羅馬化：naaryn; 哈薩克語：нарын，羅馬化：naryn，拉丁维吾尔文：nërin，西里尔维吾尔文：нерин，烏茲別克語：norin，俄語：нaрын，羅馬化：naryn），又称手抓羊肉面，是一种中
+- [图尚卡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02b30e2cdb.html) — 图尚卡（英語：Tushonka， 俄語：тушёнка，音标：[tʊˈʂonkə]，源自тушение – "炖煮"）是一种罐装炖肉，特别受俄罗斯和其他前东欧集团国家的欢迎。它已成为不同种类罐装炖肉的通用名称，其中并非所有都符合严格的GOS
+- [伯尔尼拼盘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aedf6558ef.html) — 伯尔尼拼盘（德語：Berner Platte）是起源于瑞士伯尔尼的一道传统肉类菜肴，可追溯至1789年。其通常包括培根、火腿、香肠、牛舌等肉类，并配以酸菜、熟马铃薯、豆角等配菜，食用时常搭配黄芥末酱。
+- [小籠包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b518f951e.html) — 小籠包是一种诞生于中国上海的点心，吴语名称小籠饅頭，是上海、常州、无锡、苏州、南京、杭州、宁波、嘉兴等江南地区的传统小吃。后又在各地得到发展和演变，形成不同的口味。除了中国大陆，香港、台灣等地区也相当盛行，其以“体小、馅大、汁多、味鲜、皮薄
+- [肉鬆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2b9bb4ce5d.html) — 肉鬆或称肉酥、肉绒，通常是用猪的瘦肉或鱼肉、鸡肉持續乾炒除去水分后而製成的。肉松起源于中国，且在亞洲范围内也是一种特别常見的小吃，特別是在大中華地區如中國大陸及香港、澳門、台灣，以及日本、泰國、馬來西亞、新加坡、緬甸、越南等一些國家也能经常
+- [卡累利阿炖肉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c713ba08f9.html) — 卡累利阿炖肉（芬蘭語：karjalanpaisti）是芬兰卡累利阿人的传统菜肴。最初的叫法就是“炖肉”（芬蘭語：paisti），或者更进一步称为“砂锅炖肉”（芬蘭語：ruukkupaisti）、“烤炉炖肉”（芬蘭語：uunipaisti）或
+
+### 发酵食品（15 条）
+- [包饭酱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3233526806.html) — 包饭酱（쌈장）是韩国料理中的一种糊状辣味酱料，通常用作菜包肉的蘸酱。包饭酱主要由大酱、苦椒酱、麻油、洋葱、蒜、青葱、红糖等制成。.
+- [豆汁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5556dba38.html) — 豆汁是一种北京风味小吃，用生产淀粉或粉丝过程中产生的绿豆下脚料制成。生豆汁是水发绿豆加水经研磨，并除去大部分淀粉（用于生产粉丝凉粉等）之后的液体经发酵生产的。熟豆汁需要将生豆汁慢慢熬制而成，色泽灰绿，口感醇厚，味酸而回味微甜。因其制作过程中
+- [毛豆腐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b7e64fe6c.html) — 毛豆腐是一种将豆腐发酵腌制而成的食品，其中以古徽州一带的毛豆腐最为闻名。
+- [泰式發酵魚露](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0012de32e7.html) — 泰式發酵魚露（泰語：ปลาร้า，發音：[plāː ráː]；英語：Pla ra），與寮國的寮國發酵魚醬相似，是一種傳統的泰式調味料，製作方式是將魚類與米糠或炒製的米粉及食鹽混合，放入密封容器中發酵至少六個月而成。這類發酵魚調味料廣泛見於柬
+- [红茶菌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c150033c7.html) — 紅茶菌，又名紅茶菇、茶菇、康普茶（Kombucha），因普遍在加糖的紅茶中培養而得名。紅茶菌不是單一的菌種，更不是菇類，經由分析其為酵母屬、醋桿菌屬和乳桿菌屬的共生物，其中以醋酸菌的含量最多。這種共生物英文稱爲SCOBY，代表的是Symbi
+- [喼汁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86ca1b893d.html) — 伍斯特醬（英語：Worcestershire sauce），或称为喼汁（粵拼：gip1 zap1；拼音：jiēzhī）、伍斯特酱、豬排醬、伍斯特醋、英國黑醋，是一種英國醬料型調味料，味道酸甜及帶有微辣，色澤黑褐透亮，在香港菜、上海菜、日本洋
+- [蒸米漿糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d1eb92af5e.html) — 印度蒸米漿糕（英語：idli /ˈɪdliː/，康納達語：ಇಡ್ಲಿ，吐魯語：ಇಡ್ಲಿ，坦米爾語：இட்லி，泰盧固語：ఇడ్లీ, ఆవిరికుడుము ，馬拉雅拉姆語：ഇഡ്ഡലി）又名白米糕，是一種起源自印度南部、後風行全國的鹹味
+- [英吉拉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9e8826a731.html) — 英吉拉（阿姆哈拉語：እንጀራ；提格雷尼亞語：ጣይታ、奧羅莫語：buddeena）又称英杰拉、因杰拉，是一种有海棉质感的发酵后麵饼。传统上采用苔麸（Teff）制作，是埃塞俄比亚和厄立特里亚的国菜。
+- [印度瑪撒拉香料捲餅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0f47354a8.html) — 印度瑪撒拉香料捲餅是独特的南印度薄餅料理，它最早是源自於图卢纳德地區的傳統門格洛爾（又譯：芒加羅）料理，後由於烏杜皮市的旅館業有提供此道料理而受歡迎，最後甚至普及整個印度。 瑪撒拉捲餅使用的材料有：蒸穀米、印度黑豆仁或扁豆、葫蘆巴籽、印度扁
+- [酸豆角](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d5093a4220.html) — 酸豆角，又称酸豇豆，是一种用豇豆腌制而成食品，流行于中国南方地区。
+- [咸菜 (潮汕)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b676cee26a.html) — 咸菜在广东潮汕地区是特指一种以大菜（芥菜）作为原料的腌制蔬菜。而加了米汤发酵后带有酸味的咸菜则被称为酸咸菜。
+- [萨姆巴拉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c56b049e8.html) — 萨姆巴拉（英文：Sumbala 或 soumbala）是一种在西非广泛使用的调味品，它传统上由非洲刺槐豆 ( 英文：Parkia biglobosa ) 的种子发酵而成。
+- [加里 (木薯粉)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f85b71cb9.html) — 在西非，加里（Garri）一詞是指從新鮮收穫的木薯的含澱粉塊根，加工取得獲得的糊狀顆粒麵粉。
+- [酸面包](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3558fca019.html) — 酸种面包(Sourdough)，是指用天然來源的酵母和乳酸菌（或老麵）发酵制成的麵包。发酵時會放在冷藏環境以延長發酵時間，繼而发酵出更細膩的風味和產生出其獨特的乳酸（有時也含有醋酸），因而帶有一股酸味。 酸面包通常以黑麦面粉或小麦面粉为主要
+- [夏威夷芋泥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86c8b045f8.html) — 夏威夷芋泥（Poi）是波利尼西亞人的傳統主食之一，原料是芋頭。傳統芋泥用木製搗杵搗碎煮熟的芋頭製作。通常認為夏威夷芋泥起源於馬克薩斯群島。
 
 ### 乐器（14 条）
 - [音乐工艺](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b813deef37.html) — 音乐工艺（或音乐技术，英文：Music Technology）是现代学术领域的一门，主要研究及开发工艺与技术在音乐艺术上的应用，如各类电子硬件配备及电脑软件在现代音乐制作上的使用，以录制、播放、混音、存储和演奏音乐等。此外，音乐工艺也涵盖了
@@ -17681,6 +18235,21 @@
 - [大漢四川軍政府](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c9a5d9966c.html) — 大漢四川軍政府成立于1911年11月27日，主要以大汉旗作為政權象徵。
 - [通俗教育馆旧址](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b6fb15f63.html) — 四川保路运动史事陈列馆，又名银杏阁，位于中华人民共和国四川省成都市人民公园内，陈列四川保路运动相关史事。1924年，四川军务行政都督杨森委成都市政督办王瓒绪开办通俗教育馆，卢作孚任馆长。2007年改为四川保路运动史事陈列馆。2021年重新布
 
+### 天貓座（13 条）
+- [SN 2008D](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f9714b5881.html) — SN 2008D是被NASA的雨燕衛星（Swift_Gamma-Ray_Burst_Mission）以X-射線偵測而發現的超新星。在2008年1月9日，卡內基普林斯頓的艾麗西亞索德堡和伊多伯傑，與在台灣國立清華大學的江國興和英國的湯姆瑪卡隆
+- [XO-4b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-93484711a3.html) — XO-4b是一個距離地球約956光年的太陽系外行星，位於天貓座。
+- [八穀增廿八](https://feng20100326.github.io/obscure-knowledge/entries/wiki-30f8dbfa7b.html) — 八穀增廿八，即天貓座6（6 Lyncis，6 Lyn）是一個距離地球約182光年的光譜類型K型次巨星，位於天貓座。
+- [J0815+4729](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c65d5dc0bb.html) — J0815+4729，即SDSS J081554.26+472947.5的簡寫，是一顆超低金屬量的恆星，在天球上位於天貓座。J0815+4729的碳含量相對較高。J0815+4729的表面溫度6215 K，距離地球約7500光年，距離銀河系
+- [NGC 2798](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74b1fd79a9.html) — NGC 2798是一个位于天猫座的棒旋星系。NGC 2798与NGC 2799也列于特殊星系圖集中，编号为Arp 283。
+- [天猫座6b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77df76be9e.html) — 天猫座6b是一颗位于天猫座、距离地球186光年的系外行星。其质量下限为2.4倍木星质量，轨道周期为899地球日（即2.46年），轨道半径为2.44天文单位，近拱点和远拱点分别为1.9天文单位和2.5天文单位，相应的轨道离心率为0.134。科
+- [SN 2007uy](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d3522e97a6.html) — SN 2007uy是2007年12月31日在位于天猫座的漩涡星系NGC 2770发现的超新星。他的发现者日本人广濑洋治(Yoji Hirose)曾经发现SN 2002ap。
+- [天貓弧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0be5c93348.html) — 天貓弧是在2003年被發現的，並且在2003年10月成為宇宙中已知最熱的恆星誕生區域，他的赤道座標位置在08h 48m 48.76s+44° 55′ 49.6″。
+- [XO-2](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ae7bc048f6.html) — XO-2是一個位于天猫座的聯星系統，兩颗成員星都是与太阳类似而温度略低的恒星，距地球大约480光年 。該系統的兩顆成員星分別為 XO2-S（或 XO-2A）和 XO2-N（或 XO-2B）。它的视星等只有11等，因此地球上用肉眼无法看到，但
+- [NGC 2500](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5aa7a39059.html) — NGC 2500是位于天猫座的一个星系，由威廉·赫歇爾於1788年發現。NGC 2500與銀河系所在的本星系群非常相似，NGC 2500 是NGC 2841星系群的一部分，該星系群還包括NGC 2541、NGC 2537和NGC 2552。
+- [XO-4](https://feng20100326.github.io/obscure-knowledge/entries/wiki-24b0aa0635.html) — XO-4是一個距離地球約960光年的黃-白矮星，位於天貓座。它的視星等是11等，必須以小型望遠鏡觀測。
+- [XO-5b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc91862190.html) — XO-5b是一顆距離地球約850光年的系外行星，位於天貓座。該行星是由XO望遠鏡以凌日法發現於2008年5月，HATNet 也獨立發現了該行星。XO-5b的質量和半徑都稍大於木星。它和屬於黃矮星的母恆星相當接近，只有0.0488天文單位，被
+- [NGC 2273](https://feng20100326.github.io/obscure-knowledge/entries/wiki-80830821bb.html) — NGC 2273是一个位于天猫座的棒旋星系，距离地球约9500万光年，由尼尔斯·克里斯托弗·杜奈尔于1867年9月15日发现 。根据它在天球中的大小，可以推测该星系的直径约10万光年。
+
 ### 有机锂化合物（12 条）
 - [正丁基锂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df3e2a6f4d.html) — 正丁基鋰（英文簡稱BuLi），常简称为丁基鋰，是最重要的有機鋰化合物。其被廣泛使用於彈性聚合物如聚丁二烯與苯乙烯-丁二烯-苯乙烯樹脂（SBS）的聚合起始劑。也常在工業上與實驗室中，用於有機合成中的強鹼（超強鹼）。
 - [吉爾曼試劑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8e243e4fc.html) — 吉爾曼試劑（英語：Gilman reagent）指的是一類含鋰和銅（有機銅化合物）的化合物，其通式為 R2CuLi，其中R是烃基，所以稱為二烃基銅鋰。吉爾曼試劑在有機合成和有機金屬化學中有重要用途，它可以用來跟有機氯化物、碘化物等等的有機鹵
@@ -17960,20 +18529,6 @@
 - [科奇什·佐尔坦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5408c625fb.html) — 科奇什·佐尔坦（匈牙利語：Kocsis Zoltán，匈牙利語發音：[ˈkot͡ʃiʃ ˈzoltaːn]；1952年5月30日—2016年11月6日），匈牙利钢琴家、作曲家。
 - [埃贡·韦勒斯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1fa745db83.html) — 埃贡·约瑟夫·韦勒斯，CBE（Egon Joseph Wellesz，1885年10月21日—1974年11月9日），又译维雷茨，是奥地利-英国的作曲家、音乐教育家和音乐学家。他是勋伯格的学生，作有9部交响曲等许多作品。作为学者，他尤以对拜
 - [多拉蒂·安塔尔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66bebec9b2.html) — 多拉蒂·安塔尔，KBE（匈牙利語：Doráti Antal，1906年4月9日—1988年11月13日），美籍匈牙利裔指挥家、作曲家。
-
-### 天文学研究所（12 条）
-- [中国科学院北京天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e641d37be.html) — 中国科学院北京天文台是1958年至2001年间存在的天文学研究机构，隶属于中国科学院。总部位于北京市中心，有五个观测基地：兴隆观测站（光谱观测、红外天文学）、怀柔太阳观测站（太陽物理学）、密云观测站（射电天文学）、沙河观测站、天津纬度站。2
-- [毛納基山天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8fcd821561.html) — 茂納凱亞山天文台（英語：Mauna Kea Observatories，縮寫：MKO）坐落在美國夏威夷群島大島上中北部的休眠火山茂納凱亞火山 4200米處，海拔4200米，是世界著名的天文學研究場所。所有的設施都在茂納凱亞山的科學保留區，佔
-- [欧洲南方天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a670cd656.html) — 歐洲南天天文台（英語：The European Southern Observatory，縮寫ESO）是為在南半球研究天文學，在政府間組織的一個研究機構，由15個國家組成和支援的一個天文研究組織。它成立於1962年，目的是為歐洲天文學家提供
-- [凱克天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ba266f4801.html) — 凱克天文台（英語：W. M. Keck Observatory）位於美國夏威夷州毛納基山的頂峰，海拔4145米（13600英尺），拥有两座世界上口径第二大的光學/近紅外線望遠鏡——凯克望远镜（口径10米），仅次于西班牙口径10.4米的加那利
-- [美国国家太阳天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f62da8d15.html) — 美国国家太阳天文台（英語：National Solar Observatory，缩写：NSO）是美国国家光学天文台下属的专门进行太阳观测的天文台，在美国新墨西哥州的萨克拉门托峰和亚利桑那州的基特峰设有太阳望远镜。其中，位于基特峰的麦克梅斯-
-- [美国国家射电天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7edcfdb251.html) — 美国国家射电天文台（英語：National Radio Astronomy Observatory，缩写：NRAO）是美国国家科学基金会资助的从事射电天文研究的机构，总部位于弗吉尼亚大学，在位于西弗吉尼亚州绿岸的国家无线电宁静区内建有世界最
-- [莱顿天文台](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9ad35bba56.html) — 莱顿天文台（荷蘭語：Sterrewacht Leiden）是荷兰南荷兰省莱顿的一座天文台。
-- [马克斯·普朗克射电天文研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e3f001e9b4.html) — 马克斯·普朗克射电天文研究所（德語：Max-Planck-Institut für Radioastronomie，缩写为MPIR）位於德國波恩，是馬克斯·普朗克學會所屬的80個機構之一。
-- [科维理宇宙学研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc30422103.html) — 剑桥大学科维理宇宙学研究所（英語：Kavli Institute for Cosmology, Cambridge，缩写为KICC）是剑桥大学和科维理基金会联合建立的一所研究机构。它由剑桥大学的两个天文学团队组成：剑桥天文研究所（IoA）和
-- [地球动力学与天体测量学研究中心](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ad2db0eb6.html) — 地球动力学与天体测量学研究中心（法語：Centre de recherches en géodynamique et astrométrie，CERGA）是蔚蓝海岸天文台（OCA）的一个科学部门。研究中心有28名研究人员和许多工程师、技术员
-- [荷兰射电天文研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6a8173f33d.html) — 荷兰射电天文学研究所（英語：Netherlands Institute for Radio Astronomy，简称ASTRON）是荷兰的射电天文学研究机构，成立于1950年。其主要办公场所位于荷兰德伦特省德温厄洛德温海尔德国家公园。AST
-- [马克斯·普朗克地外物理研究所](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ceda5bbd84.html) — 马克斯·普朗克地外物理研究所（德語：Max-Planck-Institut für extraterrestrische Physik，縮寫：MPE）是德国的一所天文学科研机构，位于加兴，主要致力地外空间和天体物理现象的研究。
 
 ### 植物化学物（12 条）
 - [多酚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-886d9d33ed.html) — 多酚（英語：polyphenol）是一大类天然存在的酚类，结构属于一种多羟基苯，一般指含多个酚羟基（phenolic hydroxyl group）的植物成分，广义上也指合成或半合成的有机化合物，其特征在于存在大量的酚结构单元。多酚类在植物
@@ -18505,6 +19060,45 @@
 - [凤栖原西汉家族墓地](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76004a65d9.html) — 凤栖原西汉家族墓地地處陝西省西安市長安區韦曲街道鳳栖原，該墓地位於樊川以北、漢宣帝杜陵以東、南望秦嶺，距離樊川潏河大約3千米。地勢高亢。是一处西漢大型家族古墓地，時代從西漢中晚期至王莽時期，經考證确认是漢宣帝時期重臣張安世家族墓地。是迄今為
 - [阜阳双古堆汉墓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ddce3c9c24.html) — 阜阳双古堆汉墓是中国安徽省阜阳市的一处西汉早期墓葬，地处七渔河东岸、阜阳师范大学西湖校区内。1号墓葬属于汝陰侯夏侯灶，封于公元前165年。在1977年的发掘中，发现了大量汉简，内容有《诗经》与《楚辞》片断、年表、类似《孔子家语》的《儒家者言
 
+### 防治虫害（11 条）
+- [线虫动物门](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c69f248b7.html) — 線蟲動物門（学名：Nematoda）是動物界中最大的門之一。線蟲為假體腔動物，絕大多數體小呈圓柱形，又稱圓蟲（roundworms）。术语 Nematoda “线”之义，以及 -oda 是由前缀加于纲和目所形成的分类等级的学名词尾。
+- [入侵物种](https://feng20100326.github.io/obscure-knowledge/entries/wiki-463e7877a4.html) — 入侵物種（英語：invasive species）是成功定殖在新栖息地并获得不对称竞争优势的外來物種。因为这些新归化的物种尚未与新栖息地的食物网形成平衡，往往没有食物链更上层的天敌来限制其种群数量，因此时常會繁殖過剩，對新環境原有的生态系统
+- [捕蚊燈](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39c68403a1.html) — 捕蚊燈，是用來滅蚊蟲的工具之一，主要利用蚊蟲的趨光性加以捕捉。
+- [誘蚊產卵器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-28f221ce6b.html) — 誘蚊產卵器（Ovitrap）是用以收集分區的蚊產卵數量的統計裝置，基本上是一隻杯，內有半杯水，模仿適合母蚊產卵的天然環境，吸引母蚊於此器皿內產卵，定期收集這些杯，計算母蚊在杯內產卵數量，製成統計圖表，分析當地蚊的生長情況。
+- [捕蝇纸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-afa08f1e68.html) — 捕蝇纸，也称黏蝇纸、黏蝇条、黏苍蝇彩带、黏苍蝇板、蒼蠅紙、黏蒼蠅膠紙、黏蒼蠅膠帶、蒼蠅膠紙、蒼蠅膠帶、烏蠅膠紙、烏蠅紙等。
+- [电蚊拍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e3c4412d2.html) — 電蚊拍或者电动苍蝇拍，是一種外型酷似網球拍或羽毛球拍的滅蚊器具。最早的电蚊拍原型是由台灣發明家徐鴻志於1988年發明，並於1988年8月30日申請專利，隨後中国江苏省南京市發明家干汉成於1991年在中國大陆申请专利。此后，各种改进的型号和品
+- [病虫害防治](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e756ab8183.html) — 病虫害防治（英語：Pest control）是指针对性地消灭一些害蟲物种，来保障粮食产量、人类健康以及生态平衡的农业过程。
+- [蟑螂屋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf77559280.html) — 蟑螂屋為一種捕捉蟑螂的工具，一種是以紙殼和膠版製作為房子的形狀，裡面有粘蟲膠和誘餌，能夠吸引蟑螂等害蟲進入其內，將其粘住；另一種是塑膠盒，設有入口，入口處有單向活門，內部放有誘餌，吸引害蟲入內後，害蟲就會被困在裡面。
+- [捕鼠器](https://feng20100326.github.io/obscure-knowledge/entries/wiki-797c7cb126.html) — 捕鼠器是主要用於捕捉鼠的狩獵陷阱，也可能有意或無意地捕獲其它小動物。捕鼠器通常會設置在疑有齧齒目動物出沒的室內環境。
+- [電籬笆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8ba25cc5d5.html) — 電籬笆，即通了電的籬笆，以電擊阻止人或動物越過特定的範圍。其電壓可以由不適到致命的程度，視乎希望達到的目的。大部分電籬笆都在農場或其他動物管理中使用，亦有用於守衛森嚴的地方，如軍事設施和監獄。
+- [石灰硫磺合剂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-904e9074b7.html) — 石灰硫磺合剂，简称石硫合剂，主要是钙的多硫化物和硫代硫酸盐的混合物（加上其他反应副产物，如亚硫酸盐和硫酸盐），由氢氧化钙与硫元素反应形成，用于病虫害防治。它可以通过在水中煮沸难溶性氢氧化钙（石灰）和固体硫以及少量表面活性剂的悬浮液来制备以促
+
+### 飛行神秘生物（11 条）
+- [天蛾人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-39927fa2cc.html) — 天蛾人（英語：Mothman）又稱飛蛾人，是一種在美國西維吉尼亞州民間傳說中的人形生物，據報導從1966年11月15日至1967年12月15日在西維吉尼亞州梅森縣波因特普萊森地區出現。《波因特普萊森紀事報》1966年11月16日發表了關於此
+- [飞猫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd7b9bb54c.html) — 飛貓（英語：Winged cat），也被稱為“天使貓”，是一種長著蝙蝠翅膀的貓。目前為止還是一個神秘的物種。從20世紀開始，就有不少人發現過這種動物。但是，對這種動物的是否真的存在仍然存在爭議。也有專家指出，可能是一種雜種或變異生物。
+- [澤西惡魔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25a49f831b.html) — 澤西惡魔（Jersey Devil）是傳說中的兩足有蹄類飛行生物，身長1至1.8公尺、全身覆蓋黑毛、頭部似馬、以及深紅色的眼睛、蝙蝠般的翅膀。據傳出沒於南紐澤西州的松林泥炭地。
+- [鴞人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ebc267209c.html) — 鸮（xiāo）人（Owlman）, 有时也称为康沃尔鸮人（Cornish Owlman）或莫南的鸮人（The Owlman of Mawnan）,是在1976年中旬前后于莫南村发现的神秘生物， 有时候鸮人时常与美国的天蛾人相提并论。
+- [雷鳥 (傳說生物)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-86545e06a0.html) — 雷鳥（英語：Thunderbird）是美洲原住民傳說的一種巨大神鳥，形似老鷹，翅膀有獨木舟的槳那麼長，當他振翅高飛時，就會風雷乍起，他的眼皮翕張之間，會放出萬道閃電，是以巨鳥形象出現的雷、閃電和雨的精靈，和現實生活中存在的雷鳥並無關係。
+- [阿胡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a9eb537d18.html) — 阿胡是一种会飞的神秘生物，据推测是一种体型巨大的蝙蝠， 或者据其他描述，是一种现存的翼龙目动物或会飞的灵长目动物。这种生物对目前的科学来说还是未知的，没有客观证据证明它（们）确实存在。
+- [奧利圖歐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-863db0326f.html) — 奧利圖歐（Olitiau，又譯歐利提亞）是一種生存于非洲喀麥隆的神秘生物，它通常被認爲是某種巨型蝙蝠或飛行爬行動物。Olitiau這個名字可能來自Ipulo語（Ipulo language）中的“Ole ”與“ Ntya”的融合，這是惡魔儀
+- [惡魔鳥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2395e7d46e.html) — 惡魔鳥（英語：Devil Bird），在當地語言中被稱爲烏里瑪（Ulama），是斯里蘭卡民間傳説的一種神秘生物。在斯里蘭卡傳説中，惡魔鳥的叫聲預兆著死亡。有理論認爲，惡魔鳥可能是普通夜鷹（Jungle nightjar）、褐林鴞或林雕鸮（S
+- [羅潘](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34f4ab5faa.html) — 羅潘（Ropen）是一種傳說生物，在巴布亞新畿內亞溫博伊島有目擊報道，而當地也流傳著羅潘的神話傳說。
+- [切尔诺贝利黑鸟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b38c42ad86.html) — 切尔诺贝利黑鸟（英文：Black Bird of Chernobyl）是一则网络都市传说，据说在切尔诺贝利核事故发生前及事故发生后一段时间内当地居民与核电站工作人员看见一只大型黑鸟。切尔诺贝利黑鸟具体流传的时间尚不明确，已知最早的版本来自2
+- [飛行人影](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f97191aeea.html) — 飛行人影（英語：Flying humanoid），一種尤其在墨西哥大量目擊的神秘生物或不明飛行物。
+
+### 天文学会（11 条）
+- [太平洋天文学会](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5a1d28586.html) — 太平洋天文学会 （英語：Astronomical Society of the Pacific，簡稱ASP），成立于1889年，具备法定身份的非營利组织，總部在舊金山。是世界上最大的天文学会，成员遍布70多个国家。
+- [美國天文學會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4732435fbe.html) — 美國天文學會（英語：American Astronomical Society，縮寫為AAS）是由美國專業的天文學家和有興趣的個人組成的天文團體，總部設在華盛頓特區。美國天文學會成立的首要目標是要將天文學和其他領域的科學緊密結合，其次是要經
+- [英國皇家天文學會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5c07ffc761.html) — 英國皇家天文學會（英語：Royal Astronomical Society，縮寫：RAS），是由英國天文學家組成的天文研究團體。總部位於倫敦。目的是為了增進天文學、行星科學、地球物理學及其他與天文相關學科的研究。在國際天文聯會中代表英國，
+- [中華民國天文學會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b732e2a575.html) — 中華民國天文學會（英語：The Astronomical Society of the Republic of China，縮寫ASROC，原名中國天文學會）是由台灣天文學家組成的專業學會，國際天文聯會會員，現會址設在國立清華大學天文研究所
+- [中国天文学会](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6022bf46f.html) — 中国天文学会是中国天文学领域的学术团体，隶属于中国科学技术协会，挂靠在中国科学院紫金山天文台。
+- [香港天文學會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a17838c97.html) — 香港天文學會（英語：Hong Kong Astronomical Society，簡稱HKAS）於1970年成立，是香港首個公開天文會社，1974年註冊，原本稱為香港業餘天文學會，1992年改為現在名字。學會在2002年購入現位於觀塘創業街
+- [國際流星組織](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e585ac3418.html) — 國際流星組織（英語：International Meteor Organization，IMO）成立於1988年，擁有數百位會員，總部位於比利時梅赫倫。國際流星組織是因應日漸增多的國際合作業餘流星工作需求而成立的。他們以多種方法蒐集來自世界
+- [德國天文學會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c28639bdc4.html) — 德國天文學會（德語：Astronomische Gesellschaft）是世界上現存的天文學會中第二個成立的，僅次於英國皇家天文學會。
+- [法國天文學會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db465201f6.html) — 法國天文學會（法語：Société Astronomique de France，縮寫：SAF）是由法國天文學家組成的專業學會。由法國天文學家卡米伊·弗拉馬利翁於1887年成立。成立宗旨是提升天文的發展和應用。總部位於巴黎，地址是 3, r
+- [日本天文学会](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7b97392505.html) — 日本天文学会（英語：The Astronomical Society of Japan）是一个日本的天文学会。位于東京都三鹰市国立天文台内。
+- [韩国天文学会](https://feng20100326.github.io/obscure-knowledge/entries/wiki-42b8741830.html) — 韩国天文学会（英語：Korean Astronomical Society）是一个韩国的天文学会，位于韩国天文研究院内。
+
 ### 三国演义（10 条）
 - [連環計](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cca6893163.html) — 連環計，又稱計中計，是三十六計之一，基本上是一計累敵，一計攻敵，數計並用，以使敵自累從而失敗，就像是指將數個計略，類似環與環一個接一個的相連起來施行一樣。假如連環計中其中一計不成功，對於整套策略的影響很是深遠，甚至會是以失敗為告終。
 - [祁充格](https://feng20100326.github.io/obscure-knowledge/entries/wiki-163a8d2de5.html) — 祁充格（？—1651年），清初大臣，烏蘇氏，滿洲鑲白旗人。起初隶属满洲正白旗，后改隶镶白旗。
@@ -18588,18 +19182,6 @@
 - [香灰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8176191ef8.html) — 香灰，又稱香爐灰、爐灰，是焚香祭祀後留在香爐中的灰燼。在華人民間信仰中，香灰普遍被視為神明靈力的具象，見於中國大陸、台灣、香港及東南亞華人社群的廟宇習俗，包括分香、進香時割取香灰，以及將香灰作為護身或民間療法之用。在台灣民間信仰中，香燃燒後
 - [香](https://feng20100326.github.io/obscure-knowledge/entries/wiki-431ffc5f2a.html) — 香，一般指以木材粉末與一些添加的香料、藥劑、粘合劑做成的用於燃燒的香是通過燃燒來發揮作用的，稱為焚香（或燒香），將香粉裝入容器中燃燒，稱捻香。香在燃燒時能夠釋放出香氣和藥劑，還有縷縷的青煙。
 - [篆香](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66a95adc28.html) — 篆香是一种始于唐代的焚香和品香方式，俗称“印香”，为香学的重要组成部分。过程分为三步，铺灰，打篆，燃篆。铺灰即是使用香灰在香炉内做铺垫，提供平面的同时助燃。打篆则是将香粉用模具做成相应的篆文形状。香粉可以用单方（单独使用檀香或者沉香）或者合
-
-### 生物學史（10 条）
-- [植物分类学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7dc8326330.html) — 植物分類學是一門研究如何描述、鑑定、命名及分類植物的科學，且可能是植物學最古老的一個分支。其研究的對象為分類單元 (taxa)。
-- [泛生論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a9819e5a62.html) — 泛生論（英語：Pangenesis）是進化論之父查尔斯·达尔文提出的遗传假说。该假说认为，生物身体的各个部分会不断释放出特定类型的小型有机粒子，称为胚粒（gemmules），胚粒在性腺中聚集，从而为配子提供可遗传的信息。
-- [生命的逻辑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ccfca54fa.html) — 《生命的逻辑——遗传学史》（La Logique du vivant, une histoire de l’hérédité）是一部科普著作，由生物学家弗朗索瓦·雅各布撰写，1970年由伽利玛出版社出版，1981年再版。湖南科学技术出版社出
-- [核酸分子結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-87165e199e.html) — 《核酸的分子結構：去氧核糖核酸之構造》（英語：Molecular structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid，直译：「核酸的分子结构：脱氧核糖核酸
-- [恐龍文藝復興](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3554fd8a78.html) — 恐龍文藝復興（英文：Dinosaur renaissance）是一次小規模的科學革命，改變了恐龍的生理學理論，以及在大眾文化中的形象。恐龍文藝復興開始於1960年代晚期，當時有新發現與研究指出恐龍可能不是慵懶的冷血動物，而其實是群活躍的溫血
-- [博物学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5afb4925ad.html) — 自然历史（拉丁語：Historia Naturalis）又译自然史、博物学，是人类在演化过程中对地球上各种生物（动物、植物、菌类、微生物）以及它们周边生存环境中各种事物的不断的观察记录与分析总结，和实验方法比起来，更倾向于观察法，是现代科学
-- [亚里士多德生物学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-75de254fd1.html) — 亚里士多德生物学（Aristotle's biology）是生物学理论的一种，以系统地观察和收集数据为基础，主要研究范畴为动物学，在亚里士多德与生物学相关的科学著作中占有很大比重。亚里士多德在莱斯沃斯岛逗留期间作了许多观察和记录，对皮尔哈泻
-- [生命之樹 (生物學)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7fe6996eb6.html) — 生命之樹或稱普遍生命之樹，是一種用來探索生命演化並描述生物之間關係（包括現存和已滅絕生物）的隱喻、概念模型和研究工具，正如查爾斯·達爾文在《物種起源》（1859年）一書中的段落所描述的那樣。
-- [细胞学说](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2e6a8856c.html) — 细胞学说是关于细胞是动物和植物结构和生命活动的基本单位的学说。它是由德国生物学家馬蒂亞斯·雅各布·許萊登和泰奥多尔·許旺分别在1838年和1839年提出的。然而，其他许多科学家，例如鲁道夫·菲尔绍等都有贡献于这一理论。细胞理论已经成为生物学
-- [生物学史](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9d95f06ea.html) — 生物学史是人类从古至今对生命研究的过程。虽然生物学的概念作为单一领域出现於19世纪，但生物学从传统医学起就已经出现，并可以根据自然史追溯到古埃及医学及希腊罗马时代亚里士多德和盖伦的工作。中世纪时，穆斯林医生及学者如阿维森纳等人进一步发展。欧
 
 ### 人类-动物相互作用（10 条）
 - [宠物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f55e8066c.html) — 寵物是一種主要供個人陪伴的動物，而不是作為工作動物、牲畜或實驗室動物。受歡迎的寵物通常被認為具有吸引人的外表、認知能力或相關的個性，但有些寵物可能會被以幾乎無條件的態度接受（如流浪動物）。近年來，養寵物之風氣愈發興盛，許多無意生育孩子的家庭
@@ -18877,6 +19459,18 @@
 - [伊比利亚火腿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-02087d52c3.html) — 伊比利亚火腿（西班牙語：Jamón ibérico，發音：[xaˈmon iˈβeɾiko]）是一种西班牙传统的醃製火腿，在该国的美食中占据决定性的地位。它来自伊比利亚种的猪品种（Cerdo ibérico）。
 - [巴斯克乳酪蛋糕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3a02fb18aa.html) — 巴斯克乳酪蛋糕（巴斯克語：Euskal gazta-tarta，西班牙語：Tarta de queso vasca）是一種發明於1990年的乳酪蛋糕，以發明的地點西班牙巴斯克地區命名，特點是只加非常少量的小麥粉幫助蛋糕定型，蛋糕的主體像真正
 
+### 天坛座（10 条）
+- [天坛座](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46f7cfff95.html) — 天坛座（Ara）是托勒密最早划分出的48个星座之一，这个星座面积虽然小，但它处在银河中，在天蝎座的正南方，主要是由二等和三等大星构成。其中最明亮的星是天坛座β星（+2.87）。在现代星座诞生之前，天坛座曾是半人马座和豺狼座的一部分。该星座名
+- [杵二 (箕宿)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66c2e81ea4.html) — 天壇座α (α Ara / α Arae) 是天壇座內第二亮的恆星，它的傳統名稱源自中文普通話的Tchou或Choo，意思是杵(chǔ)。
+- [天坛座μb](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd214df004.html) — 天坛座μ星b是一颗环绕天坛座μ运行的系外行星，其质量至少为木星质量的1.5倍，轨道周期为643.25地球日。科学家于2002年12月12日对外宣布发现了该行星。最初，科学家认为该行星的轨道离心率较大， 不过后来得出的该行星系统的模型表明其轨
+- [天壇座μc](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3034a58ebe.html) — 天壇座μc（Mu Arae c，也被稱為 HD 160691 c）是一顆環繞天壇座μ的太陽系外行星。該行星發現於2004年8月25日。
+- [杵三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7afdfd0c5c.html) — 杵三（β Ara/天坛座β）是天坛座的最亮星，视星等2.84。视差测量显示它距离地球大约650光年。
+- [HD 154857 c](https://feng20100326.github.io/obscure-knowledge/entries/wiki-03def2f148.html) — HD 154857 c是一顆距離地球約209光年的太陽系外行星，位於天壇座，母恆星是HD 154857。該行星的軌道週期3470日（9.5年）。
+- [HD 149989](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8db44b73d9.html) — HD 149989也稱為天壇座V872，是在南天星座天壇座的一顆變星，位於該星座的西方與矩尺座的邊界附近。天壇座V872是變星名稱，而HD 149989是 亨利·德雷珀目錄 中的標識符。這是一顆暗淡的恆星，接近肉眼可見的下限，其視星等在6.
+- [2MASS J18082002−5104378](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fb06f74dd3.html) — 2MASS J18082002−5104378（縮寫為J1808−5104）是一個超貧金屬（UMP）聯星系統，位於天壇座，距離地球大約1,950 ly（600 pc），並且是單線光譜聯星（SB1）。它是已知最古老的恆星之一，約有135.3億
+- [刺魟星雲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0138bdbb22.html) — 刺魟星雲（Hen 3-1357）是已知最年輕的行星狀星雲（PN）(Bobrowsky 1994)。刺魟星雲位於南天天壇座的方向上，距離18,000光年。雖然它的大小約為太陽系的130倍，但只有其它已知行星狀星雲大小的1/10左右。大約40年
+- [維斯特盧1-26](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f83dabaa5.html) — 維斯特盧1-26（英語：Westerlund 1-26），亦稱維斯特盧1 BKS A（Westerlund 1 BKS A）或維斯特盧1 BKS AS（Westerlund 1 BKS AS），簡稱W26或W1-26，標準縮寫為Wd 1-2
+
 ### 水浒传（9 条）
 - [踢雪烏騅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8d512124ad.html) — 踢雪烏騅，出現於中國古典小說《水滸傳》中的名馬，是梁山大將「雙鞭」呼延灼的坐騎。書中描述：「那馬，渾身墨錠似黑，四蹄雪練價白，因此名為『踢雪烏騅』。那馬，日行千里，奉聖旨賜與呼延灼騎坐。」
 - [评《水浒》运动](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de7c2132ab.html) — 评《水浒》运动是中华人民共和国文化大革命期间的政治运动。
@@ -19063,6 +19657,17 @@
 - [矛叶落地生根](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f6eaa0f815.html) — 矛叶落地生根（学名：Kalanchoe × houghtonii），也叫窄叶落地生根，是三角叶落地生根（Kalanchoe daigremontiana；二倍体2n=2x=34）和棒叶落地生根（Kalanchoe delagoensis；四
 - [洋紫荊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09be347b61.html) — 洋紫荊（學名：Bauhinia × blakeana），又名香港蘭（英語：Hong Kong Orchid Tree），是豆科紫荊亞科（Cercidoideae）羊蹄甲族（Bauhinieae）羊蹄甲屬的常綠喬木，以花朵碩大、顏色紫紅艷麗而
 - [苔狀虎耳草](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2297b96eb3.html) — 苔狀虎耳草（栽培群：Saxifraga Mossy Group）或称阿伦茨虎耳草（学名：Saxifraga × arendsii），是虎耳草科虎耳草屬的一种园艺栽培植物，由麝香虎耳草（Saxifraga moschata）、红枝虎耳草（Sa
+
+### 概率论悖论（9 条）
+- [睡美人问题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-334e9c5ee7.html) — 睡美人问题（英語：Sleeping Beauty problem）是哲学中一个与自我定位信念（self-locating belief）有关的问题。问题假设有一个被称为睡美人的理性认识主体（epistemic agent），通过抛硬币决定她
+- [生日問題](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b84bd698da.html) — 生日问题（Birthday problem）是一个机率论中的问题，其叙述为：“需要多少人聚在一起，才能让其中至少两人在同一天生日的机率超过一半？”
+- [辛普森悖论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4bacad4622.html) — 辛普森悖论（英語：Simpson's paradox），是概率和统计中的一种现象，其中趋势出现在几组数据中，但当这些组被合并后趋势消失或反转。 这个结果在社会科学和医学科学统计中经常遇到， 当频率数据被不恰当地给出因果解释时尤其成问题。当干
+- [圣彼得堡悖论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b54b729141.html) — 圣彼得堡悖论（St. Petersburg paradox）是决策论中的一个悖论，由尼古拉一世·伯努利于1713年提出。1738年，丹尼尔·伯努利以效用理論來解答這個問題，因此形成預期效用理論。
+- [伯特蘭悖論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b6448473ed.html) — 伯特蘭悖論是指機率論的傳統解釋所導致的悖論，由約瑟·伯特蘭在他的著作《Calcul des probabilités》(1889) 中提出。此悖論描述，當我們分析的機率課題牽涉到無限大的樣本空間時，且在使用「每個事件發生的機會皆相同」的原則
+- [利特尔伍德定律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74a400a583.html) — 利特尔伍德定律（Littlewood's law），指的是一个人大致一个月就会有一次见到所谓的“奇迹”。
+- [百囚問題](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e400b885d.html) — 百囚問題（英語：100 prisoners problem）是一個概率论和组合数学中的数学問題。在這個問題中，100名有編號的囚犯必須在100個抽屜中找到各自的號碼才能生存下來。規則規定，每位囚犯只能開啟50個抽屜，且不能與其他囚犯溝通。乍
+- [蒙提霍爾問題](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a06dc1b2c.html) — 蒙提霍爾問題（英文：Monty Hall problem），亦稱為蒙特霍問題、山羊問題或三門問題，是一個源自博弈論的數學遊戲問題，參賽者會看見三扇門，其中一扇門的裏面有一輛汽車，選中裏面是汽車的那扇門，就可以贏得該輛汽車，另外兩扇門裏面則都
+- [伯克森悖论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-72e5abc52e.html) — 伯克森悖論（Berkson's paradox），又稱伯克森偏差、碰撞偏差或伯克森謬誤，是指人們的直觉觀察與實際上真實的条件概率和嚴謹的统计结果不相符，也就是說人們所發現的看似兩個相關的因素實際上根本無關。当研究設計中納入偏差樣本以及存在偏
 
 ### 建设（9 条）
 - [建築外圍護結構](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d2e4b51110.html) — 建築外圍護結構是指地基、屋顶、墙壁、门、窗户、天花板以及其中的隔热层等，將周圍環境與室內空間物理上分隔的建筑結構。物理上阻隔包括空氣流動、熱交換、噪音、光線等形式的能量傳遞。
@@ -19338,6 +19943,17 @@
 - [华亭海塘奉贤段](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e754febbfe.html) — 华亭海塘奉贤段，或称奉贤华亭海塘、华亭东石塘、华亭古海塘，是上海市奉贤区柘林镇境内的一处古代海塘遗址，建于雍正年间（1725年至1728年），位于原华亭县南部的古代杭州湾北侧岸线、今沪杭公路和奉柘公路南侧路基沿线，发掘区段长4.5千米，被誉
 - [钱塘江海塘海盐敕海庙段和海宁段](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2f9fec451.html) — 钱塘江海塘海盐敕海庙段和海宁段，位于中华人民共和国浙江省嘉兴市，是全国重点文物保护单位之一，分为海盐敕海庙段和海宁段。
 - [古运河石堤](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66a801362a.html) — 古运河石堤位于中国江苏省淮安市淮安区河下街道。2006年6月9日，河下运河石堤列为第三批淮安市文物保护单位。2006年5月25日列为第六批全国重点文物保护单位——京杭大运河（2013年并为大运河）在淮安市的子项。
+
+### 神秘動物學（9 条）
+- [英国大猫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c558afadf8.html) — 英国大猫（英语：British big cats），是一种在苏格兰、英格兰荒郊和乡村游荡着的神秘的大型猫科动物。踪迹十分隐蔽。自2002年以来就有数千宗“大猫”的目击事件发生。目击者声称，这是一种“黑色、狮子一般”“像猫，黑毛，油光锃亮”的
+- [神秘動物學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcf7883c61.html) — 神秘動物學（英語：Cryptozoology），又稱傳說動物學，是一門專門研究未知或傳聞動物的科学，為神秘生物學之一支（另一為神秘植物學），主要包含兩個領域：
+- [好龍集](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd03407914.html) — 《好龍集》（An Instinct for Dragons）是由中佛羅里達大學人類學家大衛·E·瓊斯（David E. Jones）所寫的一本書，作者嘗試透過此書解釋人們認為龍的形象在各人類社會的民間傳說中具有普遍性的原因。在導言中，作者進
+- [哈伊爾湖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9be3fd0305.html) — 哈伊爾湖（俄語：Хайыр）是俄羅斯的湖泊，由薩哈共和國負責管轄。位於北極圈以北，直徑約600米，面積0.29平方公里。一群來自莫斯科大學的科學家在1964年聲稱在該湖發現史前生物。
+- [鹿角翼兔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25311b014f.html) — 鹿角翼兔或音译为“沃尔珀丁格”（德语可以写作：Wolpertinger、wolperdinger、poontinger、woiperdinger），是德国巴伐利亚高山森林中的传说生物。它的身就像松鼠或野兔，通常会有野雞般的翅膀、鹿的角和尖利
+- [惡魔鯨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bb6df9f68d.html) — 惡魔鯨是傳說中的水怪之一，第一次出現在布伦丹。根據神話，這隻鯨魚的體型很大，可以吞下整艘船。後來常被兒童圖書使用此題材。
+- [大气层巨兽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8dc37b6782.html) — 大气层巨兽（英語：Atmospheric beast），又称大气层动物（Atmospheric animal），是指假想中栖息于行星大气层中的生物。在美国天文学家、科幻作家卡尔·萨根的《宇宙》一书中，作者设想了这种动物生存于诸如木星之类气态
+- [活恐龙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e95a2ea0e2.html) — 活恐龙（英文：Living dinosaur）是指从白垩纪﹣古近纪灭绝事件幸存的恐龙与演化分支。该词汇在科学领域的生物学、古生物学及伪科学领域的神秘动物学有着不同的含义。在古生物学中，所有非鸟类的恐龙都已在大约6600万年前的白垩纪－第三纪
+- [國際神秘動物學學會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-643025333a.html) — 國際神秘動物學學會（英語：International Society of Cryptozoology，縮寫：ISC）是一個專事研究神秘動物學的組織，1982年1月成立，1998年停止運作。
 
 ### 南北朝（8 条）
 - [鄧至](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5430ae449.html) — 鄧至，又稱鄧至羌、白水羌，是中國南北朝時期的一個羌族所建立的政權，其地在仇池以西，宕昌以南，相當於今中國四川省北部，都城鄧至城（今中國四川省九寨溝縣西），首領姓「像」，史籍第一位有記載的首領是像舒治。
@@ -19999,15 +20615,6 @@
 - [隋朝官制](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed5f227ecc.html) — 隋朝官制，上承魏晋南北朝的制度，而有大幅度之改革，在组织上比较完备。职掌、品级、俸、禄的规定也比较具体，是秦汉以来官制的一个总结。对于之后唐朝、宋朝、元朝、明朝、清朝的官制有重大影响。但是，中枢虽五省分设，除了尚书省无事不总以外，其他各省，
 - [關隴集團](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1c6942c9a.html) — 關隴集團，又稱關隴世族、關隴門閥、關隴軍事貴族、關隴胡漢集團、武川集團。關隴集團一詞由陳寅恪所創，是指北朝的西魏、北周至隋、唐期間，籍貫為陕西关中和甘肃陇山周围的門閥士族，范围为陕西、甘肃、宁夏、内蒙古阴山周围，漢胡混血、文武合流是其特征。
 
-### 概率论悖论（7 条）
-- [睡美人问题](https://feng20100326.github.io/obscure-knowledge/entries/wiki-334e9c5ee7.html) — 睡美人问题（英語：Sleeping Beauty problem）是哲学中一个与自我定位信念（self-locating belief）有关的问题。问题假设有一个被称为睡美人的理性认识主体（epistemic agent），通过抛硬币决定她
-- [生日問題](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b84bd698da.html) — 生日问题（Birthday problem）是一个机率论中的问题，其叙述为：“需要多少人聚在一起，才能让其中至少两人在同一天生日的机率超过一半？”
-- [辛普森悖论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4bacad4622.html) — 辛普森悖论（英語：Simpson's paradox），是概率和统计中的一种现象，其中趋势出现在几组数据中，但当这些组被合并后趋势消失或反转。 这个结果在社会科学和医学科学统计中经常遇到， 当频率数据被不恰当地给出因果解释时尤其成问题。当干
-- [圣彼得堡悖论](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b54b729141.html) — 圣彼得堡悖论（St. Petersburg paradox）是决策论中的一个悖论，由尼古拉一世·伯努利于1713年提出。1738年，丹尼尔·伯努利以效用理論來解答這個問題，因此形成預期效用理論。
-- [伯特蘭悖論](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b6448473ed.html) — 伯特蘭悖論是指機率論的傳統解釋所導致的悖論，由約瑟·伯特蘭在他的著作《Calcul des probabilités》(1889) 中提出。此悖論描述，當我們分析的機率課題牽涉到無限大的樣本空間時，且在使用「每個事件發生的機會皆相同」的原則
-- [利特尔伍德定律](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74a400a583.html) — 利特尔伍德定律（Littlewood's law），指的是一个人大致一个月就会有一次见到所谓的“奇迹”。
-- [百囚問題](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3e400b885d.html) — 百囚問題（英語：100 prisoners problem）是一個概率论和组合数学中的数学問題。在這個問題中，100名有編號的囚犯必須在100個抽屜中找到各自的號碼才能生存下來。規則規定，每位囚犯只能開啟50個抽屜，且不能與其他囚犯溝通。乍
-
 ### 纤维植物（7 条）
 - [棉花屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b795b4efb.html) — 棉花属（學名：Gossypium）或棉属，是被子植物锦葵科棉族之下的一個属，日常生活所用的棉花皆為本属植物種筴内的纖維。本屬物種是旧大陆和新大陸上熱帶及亞熱帶地區的原生物種。現時整個屬包括有約50個物種，使之成為棉族之下物種多元化最高的屬。
 - [蕉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3779c48539.html) — 蕉，也稱為香蕉，是长的可食用果实，按植物学分类属于浆果。蕉由芭蕉属的几种大型草本开花植物產生，果实位于植物顶部附近，成簇生长。在一些国家，烹饪后食用的大蕉被称为「粉芭蕉」，以区别于常作水果或甜点、可直接生食的香蕉。各品种蕉的大小、颜色和硬度
@@ -20305,6 +20912,15 @@
 - [珊瑚櫻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8b4020825.html) — 珊瑚櫻又稱為玉珊瑚、聖誕果、珊瑚豆、紅珊瑚、野辣茄、耶路撒冷櫻桃，是茄屬下的一種植物，原產地為秘魯和厄瓜多爾。全年開白色花。
 - [花盆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-677a169aeb.html) — 花盆（英語：flower pot），種花用的一种器皿，為開口大底端小的倒圓臺或倒稜臺狀，質地多为泥、陶、瓷、塑膠、玻璃、石及木製品，近年市場上還出现了利用可降解塑料聚乳酸PLA製成的環保花盆。塑膠花盆材質有軟式培養盆與硬式花盆兩種。
 
+### 德國食品（7 条）
+- [马铃薯丸子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4b91ad43e.html) — 马铃薯丸子（德语：Kartoffelklöße 或 Kartoffelknödel）是一类以马铃薯为主要原料制成的丸子状食品，通常以生马铃薯擦丝、熟马铃薯泥或两者混合制成，有时会加入淀粉、面包丁、牛奶、鸡蛋等配料，并常以盐调味。
+- [德国面疙瘩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05b6af700d.html) — 德国面疙瘩（德语:Spätzle） [ˈʃpɛtslə]  在施瓦本方言中简称为 Spatz，意为小鸟雀。瑞士把同一种食物叫做 Spätzli或 Chnöpfli，是德国饮食中常见的一种雞蛋麵，常作为主食。在奥地利、瑞士、匈牙利、阿尔萨斯和
+- [蝴蝶酥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82d316575a.html) — 蝴蝶酥（法語：Palmier）是一款流行于德国、西班牙、法国、意大利、葡萄牙和犹太人之间的西式甜點。普遍认为法国在20世纪早期发明了这款甜点，也有观点认为首次烘焙是在奥地利的维也纳。一般认为，蝴蝶酥的发展是基于对果仁蜜餅等类似的中东甜点烘烤
+- [史多倫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed4b8af06c.html) — 史多倫（德語：Christstollen），一種質地像硬面包、但製作材料像水果蛋糕的麵點。是德國耶誕節期間的傳統節慶食品。
+- [多米诺巧克力](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f47fdc794.html) — 多米诺巧克力是主要在圣诞节期间在德国和奥地利销售的一种甜点。
+- [韃靼牛肉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-92bf322b8d.html) — 韃靼牛肉（法語：steak tartare 或 tartar steak），是法國菜中的一道生肉料理，將新鮮牛肉用刀剁碎，再拌入已切碎的酸黃瓜及洋蔥，再混和橄欖油，最後加上新鮮的生鷄蛋蛋黃而成，其特色是能夠品嚐到新鮮肉類的原汁原味，不過也因
+- [漢堡排](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d9b5a17d3.html) — 漢堡排（英語：hamburg steak），或稱漢堡，是一種由牛絞肉或其他夾有牛絞肉做成的肉餅。
+
 ### 造假神秘生物（7 条）
 - [飛棍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e548cc8d92.html) — 飛棍，又稱天竿魚（源自日本神秘动物学家並木伸一郎建議的名稱“Skyfish”）或螺姿（源自這種生物的英文名稱“Rods”）。
 - [加卡洛普](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6b8aa915d1.html) — 鹿角兔是民間傳說中，長有鹿角的野兔。
@@ -20313,6 +20929,33 @@
 - [西北太平洋樹章魚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-456875ec52.html) — 西北太平洋樹章魚（英文：Pacific Northwest tree octopus）是一個互聯網惡作劇，由Lyle Zapato於1998年始創，論述一種不存在的虛構章魚物種。他聲稱這種章魚跟其他章魚最大的區別，是能夠同時在陸地及水裡生活
 - [巨型企鹅骗局](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb2623c7ad.html) — 巨型企鵝是1940年代據稱在美國佛羅里達被目擊的神祕生物，在部分文獻中被證實是一場騙局。
 - [墨猴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-18abe36a11.html) — 墨猴又称中国墨猴（英文：Chinese Ink Monkey）是中国清朝末期所开始流传的一种传说生物。
+
+### 粉末状食品原料（7 条）
+- [麵粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8c4560831.html) — 小麥粉（英語：wheat flour）或小麦面粉，常簡稱麵粉，是一種由小麦研磨而成的粉末。在漢語中，若“麵粉”不另加說明，則特指“小麥製麵粉”。其它穀物（如大麥、燕麥、蕎麥、黑麥）的粉末則稱為穀粉，但也可簡稱麵粉。
+- [可可粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7bf21e83c.html) — 可可粉（英語：Cocoa Powder）是可可饼作为最终产品出售的固体粉末形式，可可饼（英語：Cocoa Solids）是从经过烘烤的可可豆研磨成液态的可可液中提取可可脂后剩余的成分。而被提取出来的可可脂占可可豆重量的50%至57%，赋予巧
+- [胡椒粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-acf3437ffd.html) — 胡椒粉（又名古月粉）是胡椒的果实成熟（胡椒果實通常會呈現紅色或橙色）晒干后磨碎制成的，用于烹饪的调味料，，例如調味猶太料理及泰國料理，此外此調味料也在中國、日本等亞洲國家很受歡迎。味道辛辣。通常分为黑胡椒粉和白胡椒粉。
+- [太白粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dbae3811b4.html) — 太白粉是勾芡用澱粉的統稱，依照成分可分為豌豆粉、玉米澱粉、芋粉、木薯粉、薯粉等。最早期是民間以太白薯（另稱竹芋或葛鬱金）根莖所製作，故得其名（以豌豆製者稱豆粉）。馬鈴薯引進後，太白粉的原料才逐漸以馬鈴薯作商業化生產為主，後因為木薯（樹薯）種
+- [發粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3029f275be.html) — 复配膨松剂（英语：baking powder），又称發粉、泡打粉、发酵粉、发泡粉，是一种以碳酸盐或者碳酸氢盐加弱酸为主要成分的化学膨松剂，主要作用机制是通过两者的酸碱反应来制造二氧化碳。它是制作以小麦粉为主的烘培食品的常用材料之一。发粉在加
+- [糯米粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-821b4a9960.html) — 糯米粉，餅粉，是一種由糯米製成的粉末，一般可以做成年糕、丸子、糯米糰子等顏色白皙、黏性較強的食物。
+- [花生粉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a882e3a7f8.html) — 花生粉（英語：Peanut flour，臺閩漢字：塗豆麩，臺羅：thôo-tāu-hu）是花生經脫殼、炒焙、磨粉而得，細磨的花生粉粉末均勻細膩，口感滑潤，易溶解，而也有研磨保留一點顆粒讓保留花生口感的。
+
+### 清朝背景作品（7 条）
+- [圆明园 (纪录片)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5090ba3928.html) — 《圆明园》是一部记叙圆明园历史的纪录片，导演金铁木，北京科学教育电影制片厂、中国中央电视台、广西电视台攝製，華夏電影發行。1996年开始查阅大量资料并求证专家，筹备了4年，2000年开拍，拍摄至后期制作共6年，投资一千多万元人民币，2006
+- [清稗類鈔](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4dfeb497c.html) — 《清稗類鈔》，筆記小說，清代掌故遺聞的彙編，晚清遺老徐珂（1869年-1928年）編撰。徐珂，原名昌，字仲可，別署中可、仲玉，浙江杭縣（今餘杭）人，清光緒間舉人，曾任袁世凱幕僚，未幾辭退。後任上海商務印書館編輯。長於文學，善詩詞，以《清稗類
+- [清代硃卷集成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a71c96b1f2.html) — 清代硃卷集成，顾廷龙主编，1992年台北成文出版社出版，共420册。此书收录清代从康熙到光绪年间的乡试、会试、五贡等硃卷8235份。其中会试卷1635份，涉及的进士共近12000人，另有武会试卷4份；乡试卷5186份，另有武乡试卷34份；五
+- [姑苏繁华图](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41103e16df.html) — 《姑苏繁华图》，又称《盛世滋生图》，是清代画家徐扬所绘反映苏州城繁华盛况的画作，繪製於公元1759年，目前藏于辽宁省博物馆，属于国家一级文物。徐扬总共花费了24年时间才画成此图，全长1225厘米，宽35.8厘米。
+- [國寶神獸闖天關](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9032de5180.html) — 《國寶神獸闖天關》是東南科技大學數位媒體設計系制作的原创动画，获得了第49屆休士頓國際影展 「短片及錄像動畫類銀牌獎」。内容讲述郎世宁画作的各种動物的冒險故事，也获得了2016年“缪思奖”影片与电脑动画类荣誉奖。与《数位百骏图》配合展出，是
+- [中國近三百年學術史 (錢穆)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f90fc194b3.html) — 《中國近三百年學術史》是中國現代著名史學家錢穆所撰寫的一部清朝學術史作品。1931年，錢穆為北京大學學生主講《中國近三百年學術史》，後整理成書於1937年經由上海商務印書館出版。
+- [康熙的红票](https://feng20100326.github.io/obscure-knowledge/entries/wiki-37054081c3.html) — 《康熙的红票：全球化中的清朝》是孙立天撰写的历史书籍。商务印书馆2024年出版。
+
+### 太谷学派（7 条）
+- [卢前](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c805f9dcc.html) — 盧前（1905年3月2日—1951年4月17日）原名正紳，字冀野，自號飲虹、小疏。江蘇南京人。詩人、文學和戲劇史論家、散曲作家、劇作家、學者，稱為“江南才子”。
+- [刘鹗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c81af0715.html) — 劉鶚（1857年10月18日—1909年8月23日），字鐵雲，又字公約，筆名鴻都百鍊生、洪都百鍊生，原名孟鵬，字雲摶，清朝作家。
+- [王伯沆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b1bbd73ce9.html) — 王瀣（1871年—1944年9月25日），字伯沆，號冬飲、無想居士，祖籍江蘇江寧溧水。國學大師，愛國耆儒。博通經學、理學、禪學、詩、文、書、畫、篆刻。
+- [喬樹枏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8164edbe10.html) — 喬樹枏（1850年—1917年）又作喬樹楠、喬樹柟，字松年、茂蘐、損菴、孟宣，四川華陽人。清朝政治人物。
+- [王啟元](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f6ecfee42.html) — 王啟元（16世紀—17世紀），字體易，號心乾，廣西柳州府馬平縣人，明朝政治人物、經學家。
+- [周太谷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2bc993cca.html) — 周太谷（1764年—1832年），字星垣，号太谷，别名崆峒子，安徽池州石埭人，清朝太谷学派始创人，于清嘉庆道光年间创立太谷学派，该学派广泛传布于扬州、泰州、苏州以及山东一带，全盛时徒众达万余人。太谷学派以儒家学说为主，又吸收了道家、佛家两家
+- [張積中](https://feng20100326.github.io/obscure-knowledge/entries/wiki-24c46709e3.html) — 張積中（—1866年），字石琴，江苏仪征人，清朝末年太谷学派学者，贡生，科举落第后放弃做官，道光年间师从周太谷学习融合了儒家、道家和佛家的太谷学派。1856年为躲避太平天国之乱躲入山东济南黄崖山，开始讲学并组建教团，人数达数千人。張積中率人
 
 ### 中世纪作曲家（6 条）
 - [马兰·马雷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7bd48bfff0.html) — 马兰·马雷（法語：Marin Marais，1656年5月（洗礼：31日）—1728年8月15日）是一位法国作曲家、指挥、维奥尔琴演奏家。
@@ -20833,6 +21476,30 @@
 - [时钟座ι](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e36818ce2c.html) — 时钟座ι星是一颗位于时钟座、距离地球约56光年的黄矮星，同时也是一颗太阳相似体。该恒星被归类为G0Vp型黄矮星（之前曾被认为属于G3型次巨星）。其质量和半径均较太阳大，亮度也比太阳大50%。
 - [格利澤1061](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac0afff597.html) — GJ 1061（Gliese-Jahreiss 1061） 是一颗位于时钟座的红矮星，距离地球约12光年。虽然它离我们非常近，但却非常昏暗，视星等仅为+13等，只能通过中型望远镜才能看到。
 - [HD 27631](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fc47146c87.html) — HD 27631是一顆位於時鐘座的黃矮星。
+
+### 萬聖夜食品（6 条）
+- [蘋果西打](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7de1573af0.html) — 苹果西打（英語：Apple Cider），常被称为甜西打（sweet cider）、软西打（soft cider）、西打（cider），是由蘋果製成的未经过滤而且不加糖的非酒精饮料，也被稱蘋果濁汁（cloudy apple juice）。起
+- [南瓜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e3c5c7b25.html) — 南瓜是南瓜属（Cucurbita）多个可食用物种的果实的通称，原产于北美洲。“南瓜”一词可以指：
+- [蕪菁甘藍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-128f90291c.html) — 蕪菁甘藍（學名：Brassica napobrassica），又名蔓菁甘蓝、瑞典蕪菁、洋芜菁、洋蔓菁、洋大头菜、洋疙瘩、卜留克（俄語：брюква，羅馬化：bryukva），是源自於捲心菜及蕪菁的一種根莖類蔬菜。根可以有多種煮法，葉子當為葉
+- [糖苹果](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b1bb44d2b.html) — 糖苹果（英語：Candy Apple），在北美洲之外的地区叫太妃苹果（Toffee apples），是一种把糖或冰糖涂在苹果的表面，再把棍子插入其中作为手柄的甜食。在西方文化中，这种甜食在万圣节要糖果的时候格外常见，这也是因为每年苹果的采收
+- [香料酒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b81f9d33b.html) — 香料酒（英語：mulled wine）是一类以葡萄酒和香辛料為原料的熱飲酒，一般使用紅葡萄酒為原料（热红酒），但也有使用白葡萄酒的香料酒。部分香料酒沒有酒精度數。
+- [南瓜湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96c8cb3926.html) — 南瓜湯（英語：Pumpkin soup）是一種以南瓜作為主要食材的湯，南瓜原產於北美洲的墨西哥，是印第安人的重要食材之一，十五世紀克里斯多福·哥倫布從歐洲抵達美洲，南瓜通過哥倫布交換傳入歐洲，歐洲人移民美洲後，亦以南瓜為蔬菜。把南瓜製作成湯
+
+### 乳業公司（6 条）
+- [雀巢牛奶公司](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83c8edc05a.html) — 雀巢牛奶公司，是雀巢於香港的鮮牛奶及奶製品的品牌名稱（並非一間真正公司），前身是牛奶公司的業務。
+- [克列緬丘格乳業](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5833a136f5.html) — 克列緬丘格乳業股份有限公司，簡稱克列緬丘格乳業股份，以及克列緬丘格乳業（烏克蘭語：«Кременчуцький молокозавод»；拉丁转写：PAO Kremenchug gormolokozavod），於1929年當時由本地政府設立
+- [子母牌牛奶馬來西亞公司](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b81a3e010a.html) — 子母牌牛奶馬來西亞公司（英語：Dutch Lady Milk Industries Berhad）是馬來西亞的牛乳和乳製品製造商，成立於1963年5月，原為荷蘭菲仕蘭食品的子公司，後因該公司與康柏尼公司合併而改隸屬於其合作社公司菲仕蘭康柏尼
+- [越南乳业](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ddbe5bee70.html) — 越南乳业股份公司（越南語：Công ty Cổ phần Sữa Việt Nam／公司股份𣷱越南，英語：Vietnam Dairy Products Joint Stock Company），商标名称Vinamilk 。是一家生产交易乳和
+- [阿拉福兹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-944ef3ec40.html) — 阿拉福兹（丹麥語：Arla Foods amba）是丹麦一家乳制品跨國企業，也是斯堪的纳维亚最大的乳制品生產企業。
+- [拉拉集團](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df4c7425fc.html) — 拉拉集團（西班牙語：Grupo Lala, S.A.B. de C.V.）是一家墨西哥乳製品公司，總部位於杜蘭戈州戈麥斯帕拉西奧。 該公司於1949年成立於科阿韋拉州托雷翁，是世界上最大的乳製品公司之一。
+
+### 鸟类杂交种（6 条）
+- [加姆島野鴨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-29c6cbd4f8.html) — 加姆島野鴨（Anas oustaleti）是一種馬里亞納群島特有及已滅絕的鴨。牠們有時被認為是綠頭鴨、太平洋黑鴨或斑嘴鴨的亞種。
+- [皇鷴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2d90e6f8f.html) — 皇鷴（Lophura edwardsi × Lophura nycthemera annamensis）是一種中等身形，長75厘米的雉。牠們呈深藍色，面上沒有羽毛及呈紅色，冠藍色，腳深紅色。雌鳥有褐色及直立的羽毛冠，身體及尾巴都是黑色的。
+- [波哥大领蜂鸟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a57d0ab864.html) — 波哥大领蜂鸟(学名:Heliangelus zusii)又名祖氏领蜂鸟，是哥伦比亚特有的一种蜂鸟。
+- [骡鸭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4aa5ec41f2.html) — 骡鸭（英語：Mulard；又称半番鸭）是栖鸭属的番鸭（Cairina moschata domestica）与鸭属的家鸭（Anas platyrhynchos domesticus）的杂交后代。
+- [劳氏园丁鸟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-540f8f0d8f.html) — 劳氏园丁鸟（学名：Ptilonorhynchus violaceus × Sericulus chrysocephalus）是雀形目园丁鸟科的一个罕见的属间杂交种，其亲本分别是园丁鸟属的缎蓝园丁鸟和辉亭鸟属的黄头辉亭鸟。
+- [天鹅雁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5832733704.html) — 天鹅雁或天鹅鹅（英語：Swoose），是指天鹅（天鹅属动物）和雁（雁属或黑雁属动物）的杂交种。例如疣鼻天鹅和家雁（鹅）的杂交种，以及黑天鹅和加拿大雁的杂交种。
 
 ### 西汉（5 条）
 - [顓頊曆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c43060c70.html) — 《顓頊曆》是中国古代曆法，古六曆的一种，屬於陰陽曆。測制年代或為秦献公十九年（西元前366年）。秦國在秦武王時期仍舊使用周曆，故秦國之顓頊曆實施時間當在秦昭襄王時期。至秦始皇一統天下後遍行，經秦朝至西汉太初历制定（前104年）始棄。
@@ -21415,6 +22082,34 @@
 - [苗民起义 (1795–1806年)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2dfab3ffd.html) — 1795-1806年间的苗民起义，又稱乾嘉苗乱，是乾隆、嘉庆年间一起湖南省、贵州省的反清起义，由当地居民和汉族移民之间的紧张关系所催生，是1854－1873年苗民起义的前序。
 - [湖南贡院](https://feng20100326.github.io/obscure-knowledge/entries/wiki-069d8dc85e.html) — 湖南贡院，是位于今中国湖南省长沙市的贡院。旧址包括今湖南省农业农村厅。
 
+### 生肉類食品（5 条）
+- [生拌牛肉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ff504c829b.html) — 生拌牛肉（韓語：육회；朝鮮漢字：肉膾），是韓國料理中的一種生牛肉菜式，這道菜與法國菜中的韃靼牛肉相似，都是把未經加熱烹調的牛肉搗碎而成。
+- [得麼面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3834dcb5e6.html) — 泰雅族醃肉，咑瑪糆（泰雅語：Tmmyan，）又稱作僅麼湎（Cinm'mian），是泰雅族一道非常特別的傳統美食，食材為肉類、鹽巴、調味料（米酒等）、米飯。在過去，冰箱尚未發明時，泰雅族人透過加工程序保存肉品，依醃肉經過發酵作用後，增添特殊的
+- [喜烙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0c342aab14.html) — 喜烙（阿美語：silaw）是台灣原住民阿美族的一種傳統菜餚，以生的豬肉或其他肉類加鹽醃漬而成，泰雅族的類似的菜餚稱作得麼面（泰雅語：Tmmyan）。
+- [卡尔帕乔生肉片](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64c966bce6.html) — 卡尔帕乔（義大利語：Carpaccio，發音：[karˈpattʃo]）是一道由肉或鱼（例如牛肉、犊牛肉、鹿肉、鲑鱼或金枪鱼）制成的菜肴，通常切或捶打成薄片并生吃，通常是开胃菜。1950年由朱塞佩·奇普里亚尼在意大利威尼斯的哈利酒吧发明，随
+- [生豬肉沫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2c6a2a5ba6.html) — 生豬肉沫（德語：Mett），在德国北部、东部以及柏林地区也被称为Hackepeter（直譯為“剁碎肉的小伙子”，引申為“剁碎的生猪肉末”），是一种以生猪肉为原料、用食盐和黑胡椒调味的肉類食品。生豬肉沫在德国和波兰相当流行，它通常被抹在切开的
+
+### 1895年中国（5 条）
+- [古田教案](https://feng20100326.github.io/obscure-knowledge/entries/wiki-42f70b0528.html) — 古田教案（英语：Kucheng Massacre）是清光绪二十一年六月十一日（1895年8月1日）发生于福建省福州府古田县（今福建省宁德市古田县）的一场教案。当天，古田斋教教徒袭击了其时正于古田华山上避暑的英国传教士史荦伯及其妻儿和随行的其
+- [马关条约](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b08eea28d1.html) — 《馬關條約》（日語：下関条約 ）为大清帝國與大日本帝国於1895年4月17日，由清廷派出之欽差頭等全權大臣李鸿章和欽差全權大臣李经方，及日本內閣總理大臣伊藤博文和外務大臣陆奥宗光等，在山口縣赤間關馬關港（今稱下關港）签署之和约。
+- [三國干涉還遼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8015e8829.html) — 三国干涉还辽（簡稱三国干涉）是指俄國、法國和德國三国基於自身利益和國際形勢，在1895年甲午战争后聯手介入清朝与大日本帝國政府間的有關協定，使日本放棄佔領中國東北辽东半岛地區的歷史事件。
+- [遼南條約](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2e7c51073.html) — 《遼南條約》，又称《交收遼南條約》或《中日交還奉天省南邊地方條約》，为清朝和日本于1895年（光绪二十一年）11月8日在北京签署的条约，日本方面稱為《遼東還付條約》。中方代表为欽差頭等全權大臣李鸿章，日方代表为日本駐中國公使林董。
+- [公车上书](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7275dceae.html) — 公車上書指康有为于清朝光绪二十一年（1895年）率同梁启超等科舉人士联名向北京的光绪皇帝上书，反对在甲午战争中败于日本的清政府签订丧权辱国的《马关条约》。此舉被认为是维新派登上历史舞台的标志，也被认为是中国群众的政治运动的开端。
+
+### 作用于神经系统的药物（5 条）
+- [去甲腎上腺素-多巴胺再吸收抑制劑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a74b397ca1.html) — 去甲腎上腺素-多巴胺再吸收抑制劑（NDRI）是一種藉由阻擋多巴胺轉運體（DAT）及去甲腎上腺素轉運體（NET）而達成作用的再吸收抑制劑。 它可使細胞膜外的多巴胺及去甲腎上腺素濃度增加，達到更多神經傳導。
+- [阿哌奥诺基](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ddff67e27a.html) — 阿哌奥诺基（INN：Onasemnogene abeparvovec），商品名為Zolgensma，中文商品名為諾健生，是一种基因治疗用药物，用于治疗脊髓性肌肉萎缩症（Spinal Muscular Atrophy），為非複製的重組型第 9
+- [中樞抑制劑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-864129164f.html) — 中樞抑制劑（depressants）又称中枢神经抑制剂（central nervous system depressants）、镇定剂（downer），简称“抑制剂”，是一種能抑制或降低大脑兴奋的药物，与镇静剂（sedative）的作用部分
+- [高泛酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4c796cf6b.html) — 高泛酸（英語：homopantothenic acid 或 Hopantenic acid）是一种有机化合物，分子式C10H19NO5，可看做泛解酸（2,4-二羟基-3,3-二甲基丁酸）与γ-氨基丁酸（GABA）形成的酰胺，比泛解酸与β-丙
+- [吸入劑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a44533fc8c.html) — 吸入劑（英語：inhalant）指一大類家用與工業用化學物質，利用揮發性蒸氣或加壓氣體，再被濃縮後經由鼻或口吸入，產生中毒的效果，而此用途並非製造商原本設計的用途。吸入的類物質可在室溫下經由揮發（如：丙酮或汽油）或自加壓容器中吸入（如：一氧
+
+### 1870年代中国（5 条）
+- [吳淞鐵路](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b00065b2f2.html) — 吳淞鐵路，是一条于19世纪70年代修建，連接上海至吳淞的铁路，為中国第一条近代化铁路和中國第一條載客鐵路。於1876年由英國商人未經批准下建造，通車16個月後被清朝官員以28萬5千兩白銀購入後拆除。后来修建的淞沪铁路是按图索骥，沿着吴淞铁路
+- [1870年代上海](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a96859f3b.html) — 1870年代，上海开始进入初步繁荣的时期。《北京条约》签订以后，随着长江和中国北方沿海口岸向外商的开放，上海地处长江口、居中国南北海岸线中点的区位优势日益明显，更多的外商——以英国商人为主，其次是美国商人，后来又加上欧洲大陆普鲁士、丹麦、荷
+- [馬嘉理事件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-941f254d75.html) — 馬嘉理事件，又称滇案、馬嘉理案，是發生在1875年的一宗中国民間與外國人發生衝突的外交事件，該事件導致英国驻华公使馆特派书记翻译官马嘉里被殺。中英两國簽署《煙台條約》。
+- [哲德沙尔汗国](https://feng20100326.github.io/obscure-knowledge/entries/wiki-69d3bd80d2.html) — 哲德沙尔汗国（维吾尔老文字：يەتتەشەھەر خانلىقى，拉丁维吾尔文：Yettesheher Xanliqi，嚴式官方轉寫：Yättäxäĥär Hanlik̂i，察合台語：یته شهر خانلیگی），或称哲德沙尔政权（维吾
+- [中西闻见录](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2c5e0652f.html) — 《中西闻见录》（英語：The Peking Magazine）是1872年8月在北京创刊的一份近代报刊。由京都（北京）施医院出版发行，美国传教士丁韪良、英国传教士艾约瑟主编，后来艾约瑟离去，完全由丁韪良负责。其真实地记录了当时的一些事实，是
+
 ### 先秦（4 条）
 - [负黍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-beb738652e.html) — 负黍，中國先秦地名，故城在今河南登封市西南。
 - [日名](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6236a83651.html) — 日名是中国先秦时期君主以及贵族和平民曾采用过的一种命名方式，以“天干”作为结尾，在死后则成为他们的庙号。日名制盛行于夏商两代和西周前期，西周中期礼制改革以后逐渐被“谥号”所取代，但一直到战国时期的南方地区仍有残留。
@@ -21907,6 +22602,12 @@
 - [鳥飛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a55bcd0a77.html) — 鳥飛（英語：bird flight）是指世界上多數的鳥類以飛行為主要形式的移動力。同時輔助鳥類的餵食、繁殖、禦敵以及遷徙。
 - [V形編隊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e8944ecdc8.html) — V形編隊（V formation），又稱為V字縱隊、人字陣，是大雁、天鵝、鴨子和其他候鳥飛行時所採用的V字形對稱飛行隊形，這種陣型提高了其能源效率。通常情況下，只有大型鳥類才會以這種方式飛行，因為小型鳥類所產生的風流更為複雜，難以讓後方的鳥
 
+### 動物法（4 条）
+- [中华人民共和国野生动物保护法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-efe999be52.html) — 《中华人民共和国野生动物保护法》是中华人民共和国保护野生动物的一项法律，于1988年颁布，迄今已做过3次小修正和2次大修订。2020年十三届全国人大常委会第二十二次会议提出了新版的修订草案。
+- [野生動物保育法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3be4762555.html) — 《野生動物保育法》（簡稱野保法），是中華民國為保育台灣野生動物資源於1989年6月23日訂定的法規。
+- [動物保護法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c86536b10.html) — 《動物保護法》（簡稱動保法），是中華民國為順應世界動物保護潮流，且杜絕遊蕩犬貓造成之衛生問題，於1998年11月4日訂定的法規。
+- [象牙销毁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c2d36835f2.html) — 象牙销毁是政府和保护组织用来阻止为获取獠牙而偷猎大象以及镇压非法象牙贸易的一种手段。截至2016年，全球21个国家开展了通过燃烧或压碎手段来销毁象牙的活动，在这些活动中超过263吨（58万磅）的象牙被销毁。肯尼亚在1989年举行了第一次销毁
+
 ### 擊弦樂器（4 条）
 - [钢琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b4d64666d.html) — 钢琴（德語：Klavier，英語：piano，是義大利語：pianoforte的简称；这一词由“piano”（轻）和“forte”（强）组成）是西洋古典音樂中的一种鍵盤樂器，按传统分类体系属于击弦弦乐器，按霍恩博斯特爾-薩克斯分類法分类则属
 - [揚琴](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82e17c5905.html) — 揚琴是一種中国民族樂器，亦有洋琴、打琴、敲琴、扇面琴、蝙蝠琴、蝴蝶琴等稱呼（現代幾乎統一稱作「揚琴」），其兼具打擊樂器及弦樂器之特色，但在現代中華管弦樂團裡還是編制為「彈撥樂器」。
@@ -21985,12 +22686,6 @@
 - [阿尔布雷希特·齐默尔曼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4d0c189761.html) — 阿尔布雷希特·菲利普·威廉·齐默尔曼（德語：Albrecht Philipp Wilhelm Zimmermann，1860年4月23日—1931年2月22日）是一位德国植物学家。他毕业于莱比锡大学，并担任了莱比锡大学和蒂宾根大学的植物学教
 - [埃利塞·勒韋爾雄](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e4faa10f23.html) — 埃利塞·勒韋爾雄（英語：Elisée Reverchon，1834年—1914年），法國植物采集家，1934年烏克蘭出生，1914年法國米里贝勒逝世。他有兩名兄弟，朱利安（1837年—1905年）和保罗阿方斯（1833年—1907年），他們
 
-### 金牛座（4 条）
-- [LkCa 15](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d34f20a230.html) — LkCa 15是在金牛座分子雲中的一顆金牛T型星。這些類型的恆星是相對年輕，顯示亮度變化不規則的主序前星。它的質量約為太陽的97%，有效溫度為4370K，這比太陽略冷。它的視星等為11.91，這意味著它是肉眼看不見的。
-- [金牛座IK](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ef4d4e323.html) — 金牛座IK或金牛座NML是在黃道星座金牛座的一顆米拉變星，距離太陽大約280秒差距（910光年）。
-- [金牛座DH](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11152b1d36.html) — 金牛座DH是一顆M型恆星，距離地球140秒差距（456.619 光年）。它與相距15 角秒的金牛座DI組成聯星，並且有一顆可能是棕矮星或大質量系外行星的次恆星。
-- [2MASS J03552337+1133437](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d65de967c5.html) — 2MASS J03552337+1133437 (2MASS J0355+11)是位於金牛座附近一顆光譜類型為L5γ的棕矮星，距離地球約29.8光年。
-
 ### 太平天国政治（4 条）
 - [天朝田亩制度](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be2f4b0972.html) — 《天朝田亩制度》是太平天国定都天京后，于1853年颁布的一个政策綱領。它是太平天国的基本纲领，其基本内容是关于土地改革制度，同時提及中央及地方政制，还涉及经济制度。天朝田亩制度從沒有正式在太平天國統治地區實施。
 - [圣库](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9618ed333f.html) — 圣库制度是太平天国时期实行的一种资源统一分配制度，其法律依据为《天朝田亩制》，但其实行方式早于法律依据推行之前，于太平军起义时（或更早）便以开始实行，但当时并无明文确定。
@@ -22008,6 +22703,60 @@
 - [SDSS J001820.5–093939.2](https://feng20100326.github.io/obscure-knowledge/entries/wiki-834a1b63ff.html) — |-
 - [SDSS J0100+2802](https://feng20100326.github.io/obscure-knowledge/entries/wiki-617ea48436.html) — SDSS J0100+2802（SDSS J010013.02+280225.8）是一个光度非常大的类星体，天球上的位置在雙魚座靠近仙女座的邊界，红移值z = 6.30。 它距离地球128亿光年，在宇宙大爆炸后9亿年形成。 該類星體釋放的總
 - [SDSS J114033.75+563927.8](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8ffabac40.html) — SDSS J114033.75+563927.8（又稱SAGA DR3 916076200000001062）是位於大熊座的一個電波星系。該星系的紅移估計為（z）0.296。
+
+### 显微镜座（4 条）
+- [HD 203949](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01d8311516.html) — HD 203949是距離地球257光年，位於顯微鏡座的一顆巨星。它的表面溫度為4618+113− K。它要麼是在紅巨星分支上，在氦核周圍的殼中融合氫氣；要麼更可能是目前在其核心中融合氦的紅群聚恆星。相較於太陽，HD 203949富含重元素，
+- [璃瑜增一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-57c83b7d5c.html) — 璃瑜增一（γ Mic/显微镜座γ），是暗淡的南天星座显微镜座的最亮星。视星等4.68，太暗了无法在城市的夜空看见。该星的距离经由依巴谷卫星的视差测量，为229光年。
+- [WASP-7](https://feng20100326.github.io/obscure-knowledge/entries/wiki-93291a0ddc.html) — WASP-7，或稱為HD 197286，是一顆距離地球約456光年的光譜類型 F 型恆星，位於顯微鏡座。該恆星的半徑比太陽稍大，質量是太陽的1.28倍，光度和溫度也稍高於太陽。它的視星等為9等，必須以小型望遠鏡觀測。
+- [顯微鏡座AU](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8af0e410ac.html) — 顯微鏡座AU（AU Mic）是距離我們32.3光年（9.9秒差距）遠，大約是離太陽最近距離恆星8倍遠的一顆紅矮星。它的視星等為8.73 ，這是太黯淡了，因此裸眼看不見它。因為它是在南天顯微鏡座的一顆變星，所以用變星命名法命名。如同老人增四（
+
+### 油炸食品（4 条）
+- [蝦多士](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc12cef6be.html) — 蝦多士是以蝦為餡料的炸多士，是香港化的英式下午茶常見食品，將英式的三明治加入常見於香港雲吞的蝦膠，再油炸至金黃色而成，反映香港中西文化匯聚的特色。蝦多士常見於香港的酒樓及海鮮酒家，作為一道點心，也有茶餐廳提供此食物，這種香港食品已經流傳到海
+- [炸蟹角](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45295d808b.html) — 炸蟹角（英語：Crab Rangoon，直譯：仰光蟹），由馄饨皮包裹奶油起司、蟹肉或仿蟹肉、葱、蒜等混合馅料炸制而成，通常搭配糖醋蘸酱使用，是美式中餐厅常见的一种小食。炸蟹角起源于美国，而在传统中餐中并无使用奶油奶酪的习惯。
+- [椒鹽豆腐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d817baff4.html) — 椒鹽豆腐是香港一道豆腐菜式，常見於大牌檔。將豆腐沾上由椒鹽及粟粉調配的炸粉後油炸，然後伴以辣椒粒上桌，豆腐被香脆的椒鹽脆皮包覆著，形成外脆內軟的口感，成為深受歡迎的大牌檔菜式之一，在海外也可以找到這道港式料理。
+- [基貝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77989f32bd.html) — 基貝（/ˈkɪbi/；阿拉伯語：كبة；埃及阿拉伯語：كبيبة）為一道流行於阿拉伯世界和黎凡特地區的菜餚，其使用添加香料的碎肉末和布格麦製成，基貝亦被公認為是黎巴嫩與叙利亚的國家代表食物。
+
+### 清朝吉林（4 条）
+- [陆军第三镇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97aae060fe.html) — 陆军第三镇，清朝末年军队现代化改革之后建立的新军之一，規模與現代軍事的师級部隊相等。第三鎮系統軍事幹部曾在民國初年出任北京國民政府政要，在民國軍閥內戰中折損較多，在出生第三鎮的軍事領袖失勢後，該師於民國十六年遭奉系軍閥領袖張作霖解編。
+- [吉林将军](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b6f6975b8.html) — 吉林将军（滿語：ᡤᡳᡵᡳᠨ ‍ᡳᠵᡳᠶᠠᠩᡤᡳᠶᡡᠨ，穆麟德轉寫：girin i jiyanggiyūn[girin i jiyanggiyūn]），全称镇守吉林乌拉等处地方将军，是清代駐防將軍之一。
+- [吉林省巡撫衙署](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eafe9c947f.html) — 吉林省巡撫衙署為清朝吉林省的最高行政機構，於1908年4月1日正式開廳視事。光緒三十三年三月初八（1907年4月20日），清廷發佈政令，裁撤吉林將軍，設立吉林省，任命朱家寶為吉林省首任巡撫。朱家寶赴任後，呈報《吉林省公署章程》，在清廷於明年
+- [吉林咨议局](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b6a00db210.html) — 吉林咨议局是1909年至1912年间在吉林省设立的咨议局。
+
+### 太空題材作品（4 条）
+- [机器人瓦力 (原声碟)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2eb8c0afe7.html) — 《机器人瓦力（电影原声带）》（英語：WALL-E (Original Motion Picture Soundtrack)）是同名电影的原声配乐，由汤玛斯·纽曼主作，于2008年6月24日发行。管弦乐编曲则归功于卡尔·约翰逊、杰克·雷德福、
+- [問問星星吧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11149df0f4.html) — 《問問星星吧》（韓語：별들에게 물어봐，英語：When the Stars Gossip），為韓國tvN自2025年1月4日至2月23日間播出的土日電視劇，由《雖然是精神病但沒關係》、《愛在大都會》的朴信宇導演執導，《Pasta》、《嫉妒的
+- [炎明熹Gi-FORCE演唱會](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f7d1a72ef0.html) — 《炎明熹Gi-FORCE演唱會》（英語：Gigi Yim Gi-FORCE Concert），是香港女歌手炎明熹的首個個人演唱會，由TVB Music Group（TMG）、香港旅遊娛樂股份有限公司（HKTE）主辦，大家樂冠名贊助。演唱會原
+- [鯖魚罐頭，航向宇宙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ecc12eca7e.html) — 《鯖魚罐頭，航向宇宙》（日語：さばの缶づめ、宇宙へいく 鯖街道を宇宙へつなげた高校生たち））是由小坂康之與林公代所著的非虛構作品，2022年1月17日由EAST PRESS出版。
+
+### 豆腐菜肴（4 条）
+- [麻婆豆腐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ad19ef128c.html) — 麻婆豆腐，是中国菜裡的川菜代表之一，突顯出了川菜“麻辣”的特點。主要食材有豆腐、牛肉碎、豆瓣醬和花椒等。其中，麻的味覺是来自花椒，而辣的感覺則是来自辣椒。麻婆豆腐在東亞地區受到歡迎，並配合當地的食材作出調整。
+- [客家酿豆腐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1281225978.html) — 客家酿豆腐是客家三大名菜之一。
+- [蔣侍郎豆腐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-224540d6f3.html) — 蔣侍郎豆腐是一道源自中國清代的傳統菜肴，著名文人袁枚（1716－1798）的美食著作《隨園食單》中有記錄這道菜，這食初版於1792年（乾隆57年）。全書分十四個方面，而蔣侍郎豆腐就是《雜素菜單》中豆腐素菜的一味。
+- [掸族豆腐面](https://feng20100326.github.io/obscure-knowledge/entries/wiki-093ed6e6a8.html) — 掸族豆腐面（緬甸語：တိုဖူးနွေး，撣語：တူဝ်းဖူယုင်，意为“温豆腐”），是缅甸掸邦的传统菜肴。与用豆浆和凝固剂制成的普通豆腐不同，豆腐面是一种用鹰嘴豆粉或黄豌豆制成的奶油状面糊。这道菜以其顺滑的口感而闻名，通常趁热浇在米粉
+
+### 沃夫天體（4 条）
+- [沃夫424](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcae54445f.html) — 沃夫424是一個由兩顆紅矮星組成的聯星系統，距離太陽大約14.2光年，它目前的位置在室女座的東次將（室女座ε）星和東次相（室女座δ）星之間。
+- [沃夫359](https://feng20100326.github.io/obscure-knowledge/entries/wiki-41eaaa68e7.html) — 沃夫359（Wolf 359）是一顆小且昏暗的M型紅矮星，位於獅子座內，鄰近黃道，與地球的距離只有大約7.8光年。沃夫359非常暗淡，它的視星等是13.5等，需要大望遠鏡才能看見，是目前已知离太阳系第五近的恒星，只有南门二三合星系统和巴納德
+- [格利泽402](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a0ab9dd3af.html) — 格利泽402是一顆位於獅子座距離太陽系22.7光年的恆星。距離格利泽402最近的恆星是格利泽393和格利泽408，分別距離3.43光年和6.26光年。
+- [格利澤673](https://feng20100326.github.io/obscure-knowledge/entries/wiki-44bfb164fb.html) — 格利澤673 是一顆位於蛇夫座的橙矮星。光譜分類為K7V。這個烘譜類型的主序星質量為太陽質量(M☉)的60–70%。
+
+### 毛颚动物门（4 条）
+- [古箭蟲綱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2fd710c2a5.html) — 古箭蟲綱（學名：Archisagittoidea）是动物界毛顎动物门之下已灭絕的一綱。是一类中寒武世大型无脊椎动物。它們的化石是在加拿大伯吉斯页岩和中国云南帽天山页岩段发現的。这一类化石蠕虫在毛顎动物门中的位置尚未达成共識。
+- [阿米斯克虫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cd9cd50949.html) — 阿米斯克虫（學名：Amiskwia）是一种动物，发现于寒武纪中期，在加拿大不列颠哥伦比亚省的伯吉斯页岩和中国云南省澄江生物群都有化石出土。它目前被解释为是毛颚动物的成员。
+- [懼怪蟲屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e92e0e5fc3.html) — 极地惧怪虫（Timorebestia koprii）是一种干群毛颚动物（即箭虫的近亲）。它们生活在寒武纪早期，大约520Ma。惧怪虫的化石在格陵兰岛的西里斯帕斯特生物群被发现。
+- [泳虾科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e8b7fe3dd.html) — 泳蝦科（學名：Nectocarididae）是一個頗具爭議的動物科，其外形酷似魷魚。該科的代表物種是寒武紀的泳蝦。一些研究者聲稱它們是頭足類動物，但這一說法存在很大爭議，大多數研究者並不認同。2025年發表的一篇論文描述了新屬泳顎蟲屬，該研
+
+### 1645年中国（4 条）
+- [嘉定三屠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89a917a585.html) — 嘉定三屠，是1645年清軍在李成栋的帶領下对嘉定居民開展的大屠杀。
+- [南太子案](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cf974caf9.html) — 崇禎太子案，是南明弘光元年（清順治二年，1645年）的在南都金陵發生的一宗案件，為南渡三案之一。
+- [杭州八旗駐防營](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1502e178a.html) — 杭州八旗驻防营，又称杭州旗营、杭州旗下营、杭州驻防、满洲营、满营，杭州话俗称旗下，是清朝入关后在浙江省会杭州府城派驻的八旗军事单位。其营地位于杭州城西侧、西湖湖滨——龙翔桥一带，中山中路、开元路、西湖、庆春路间的区域，是一座砖石筑成城中之城
+- [清灭大顺之战](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01be72745f.html) — 清灭大顺之战，清世祖顺治元年（1644年）五月至顺治二年（1645年）五月，清朝摄政王多尔衮指挥清军追击李自成军隊，灭大顺政权的作战。
+
+### 金星小作品（4 条）
+- [奥瓦达区](https://feng20100326.github.io/obscure-knowledge/entries/wiki-81828963a6.html) — 奥瓦达区（英語：Ovda Regio）是金星上的一个区，它构成阿佛洛狄忒高地的西部区域。麦哲伦探测器拍摄的图像显示，它的地表复杂，带有数种地质年代结构。一系列蔓延的不规则穹顶山和山脊连接着弯曲、地面覆盖着熔岩流的峡谷，然后断裂；图像西边，被
+- [德·拉朗德撞击坑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-170148b159.html) — 德·拉朗德撞击坑是金星上的一个多环撞击坑。 直径21.6公里、壁宽5.6公里。该撞击坑有外缘，但没有内峰，位置靠近火山-牛拉山。
+- [狄金森撞击坑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8f7cd6d59.html) — 狄金森撞击坑（英語：Dickinson）位于北纬74.6度、东经177.2度，金星阿塔兰特地区东北部，直径69公里（43英里）。该撞击坑地质构成复杂，特点是部分中心环和坑底表面被雷达反射或明或暗的物质淹盖；除西部外，丘状、质地粗糙的喷发物分
+- [乌莎斯山](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab03320ffa.html) — 乌莎斯山（英語：Ushas Mons）是位于金星南半球的一座2公里高（1.25英里）的火山，坐标为南纬25度、东经323度。该火山的特点是有无数条明亮的熔岩流和一组南北走向的裂谷，其中许多熔岩流似乎在喷发到表面后就已成形。然而，在中央峰区，
 
 ### 金朝（3 条）
 - [黄河夺淮](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d4a13d906.html) — 黄河夺淮指的是黃河在南宋建炎二年（1128年）至清咸豐五年（1855年）間以淮河的河道作出海口的黄河改道历史。
@@ -22424,11 +23173,6 @@
 - [純橄欖岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9b6c875b4.html) — 純橄欖岩（英語：Dunite），也稱為Olivinite，是一種基性深成火成岩，具顯晶（粗粒）結構。礦物組合超過90%是橄欖石，還有少量其他礦物比如輝石、鉻鐵礦、磁鐵礦和鎂鋁榴石（pyrope）等。
 - [方辉橄榄岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2991269c63.html) — 方輝橄欖岩（英語：Harzburgite）是一種超基性火成岩，主要由橄欖石和低鈣顽火辉石組成；其礦物名稱以產地德國哈爾茨山脈而命名。通常含有少量富鉻尖晶石。含石榴石的方輝橄欖岩不太常見，通常產於金伯利岩中的捕虜岩。
 
-### 動物法（3 条）
-- [中华人民共和国野生动物保护法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-efe999be52.html) — 《中华人民共和国野生动物保护法》是中华人民共和国保护野生动物的一项法律，于1988年颁布，迄今已做过3次小修正和2次大修订。2020年十三届全国人大常委会第二十二次会议提出了新版的修订草案。
-- [野生動物保育法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3be4762555.html) — 《野生動物保育法》（簡稱野保法），是中華民國為保育台灣野生動物資源於1989年6月23日訂定的法規。
-- [動物保護法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3c86536b10.html) — 《動物保護法》（簡稱動保法），是中華民國為順應世界動物保護潮流，且杜絕遊蕩犬貓造成之衛生問題，於1998年11月4日訂定的法規。
-
 ### 薛延陀可汗（3 条）
 - [多弥可汗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2266cde49f.html) — 多弥可汗（？—646年），名拔灼，又作拔酌。薛延陀真珠可汗夷男的长子，夷男的正妻所生。
 - [伊特勿失可汗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9c1c95188b.html) — 伊特勿失可汗（?—?），名咄摩支（在突厥蒙古語中解探馬赤軍中的「探馬赤」）。薛延陀末代可汗，真珠可汗夷男的侄子（兄长的儿子）。
@@ -22554,11 +23298,6 @@
 - [画江湖之不良人](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a2ba0d9da5.html) — 《画江湖之不良人》是一部中国大陆三维武侠动画，由北京若森数字科技有限公司在2014年7月推出，采取每周更新模式，第一部于2015年8月完结，并在2016年7月推出第二部，又與2018年10月推出第三部，2021年4月29日推出第四部，，20
 - [王蜀宮妓圖](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97ad173321.html) — 《王蜀宮妓圖》軸是明代畫家唐寅的工筆重彩人物畫，絹本設色，縱124.7厘米，橫63.6厘米，現藏北京故宮博物院。此圖原名《孟蜀宮妓圖》，又稱《四美圖》，明末汪砢玉《珊瑚網·畫錄》定名，其後長期沿用；後經考證，畫中人物實為五代前蜀後主王衍的後
 
-### 德國食品（3 条）
-- [马铃薯丸子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b4b91ad43e.html) — 马铃薯丸子（德语：Kartoffelklöße 或 Kartoffelknödel）是一类以马铃薯为主要原料制成的丸子状食品，通常以生马铃薯擦丝、熟马铃薯泥或两者混合制成，有时会加入淀粉、面包丁、牛奶、鸡蛋等配料，并常以盐调味。
-- [德国面疙瘩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-05b6af700d.html) — 德国面疙瘩（德语:Spätzle） [ˈʃpɛtslə]  在施瓦本方言中简称为 Spatz，意为小鸟雀。瑞士把同一种食物叫做 Spätzli或 Chnöpfli，是德国饮食中常见的一种雞蛋麵，常作为主食。在奥地利、瑞士、匈牙利、阿尔萨斯和
-- [蝴蝶酥](https://feng20100326.github.io/obscure-knowledge/entries/wiki-82d316575a.html) — 蝴蝶酥（法語：Palmier）是一款流行于德国、西班牙、法国、意大利、葡萄牙和犹太人之间的西式甜點。普遍认为法国在20世纪早期发明了这款甜点，也有观点认为首次烘焙是在奥地利的维也纳。一般认为，蝴蝶酥的发展是基于对果仁蜜餅等类似的中东甜点烘烤
-
 ### 1909年中国（3 条）
 - [圖們江中韓界務條款](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8cc32c7f67.html) — 《圖們江中韓界務條款》，日韓稱之為《間島協約》（韓語：간도협약／間島協約，日語：間島協約／かんとうきょうやく），是大清帝國和大日本帝国于1909年9月4日签订的一个条约。该条约规定韩国人所称的间岛为中国领土。
 - [1909年中国](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ac331e45b8.html) — == 大事記 ==
@@ -22568,6 +23307,36 @@
 - [嘉興藏](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ecc47ce06b.html) — 《嘉兴藏》，全称《明嘉兴楞严寺方册本大藏经》，又称《楞严寺藏》、《明本》、《万历藏》、《径山藏》，為一部非官方大藏經，也是第一部方冊大藏經。
 - [1878年玉环地震](https://feng20100326.github.io/obscure-knowledge/entries/wiki-435a23270b.html) — 1878年玉环地震指的是清光绪四年（1878年）发生在中國温州府玉环厅（今浙江省玉环市）的一场地震。这次地震的发生地玉环属于海岛。在历史上，是次地震也并无包括震级在内的太多记载。
 - [杭州光復](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c226e5a63e.html) — 10月10日武昌起义爆发后，中国同盟会与光复会在全国各地策划起义响应武昌，随着11月4日上海光复，1911年11月4日至5日之间光复会与同盟会合作发起杭州光复，并在当日占领了杭州旗营之外的杭州城，随后革命党人以德高望重的立宪派汤寿潜为浙江都
+
+### 清朝福建（3 条）
+- [全闽大学堂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22341ae895.html) — 全闽大学堂是于光绪二十八年（1902年）在福建省成立的第一所官立新型学校。该学堂的成立是晚清政府“废科举、改书院、办学堂，推行新学”以图挽救危机的举措之一。
+- [中华民国军政府闽都督府](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76f003d3f4.html) — 中华民国军政府闽都督府（1911年11月11日—1912年7月12日），又称福建都督府、福建军政府，是辛亥革命后于福建短暂存在的一个政权。都督为孙道仁。
+- [正音書館與正音書院](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c587ee20e4.html) — 大清福建省的正音書館與正音書院是根據清世宗在1728年（雍正六年）發佈的《正音上諭》所設立的官立官話教習機構。正音書館與正音書院最早於1729年（雍正七年）設立，最晚於1752年（乾隆十七年）裁設，全省共有112所，每縣均有設置。正音書館與
+
+### 清朝政治事件（3 条）
+- [嘉道中衰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aeb67fcd59.html) — 嘉道中衰是指中國清朝在嘉庆帝（1796年－1820年在位）、道光帝（1820年－1850年在位）年間國力衰退的事件。清朝在乾隆帝中後期已經開始走下坡，吏治敗壞，武備廢弛，國庫空虛。道光二十二年（1842年），清朝在与大英帝国的第一次鸦片战争
+- [乾隆帝南巡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a85cfdfc67.html) — 清朝乾隆皇帝曾于乾隆十六年（1751年）、二十二年（1757年）、二十七年（1762年）、三十年（1765年）、四十五年（1780年）、四十九年（1784年）六次巡幸江南，每次一般都要到扬州府、苏州府、杭州府、江宁府（今南京市）、泰山，后四
+- [汉军出旗](https://feng20100326.github.io/obscure-knowledge/entries/wiki-955b135448.html) — 汉军出旗是清朝中后期部分汉军旗人、下五旗旗鼓包衣、开户人、抱养民子、旗下家奴被统治者大规模强令脱离八旗组织的一系列举措。因出旗之人均以旗内汉姓人丁为主，故而统称为汉军出旗。汉军出旗最直接导火索是清中期开始出现的八旗生计问题。
+
+### 緬甸琥珀（3 条）
+- [白堊奇異偽蕈甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0df38f9318.html) — 白堊奇異偽蕈甲（學名：Thescelostrophus cretaceus）為鞘翅目偽蕈甲科當中一個已滅絕的物種。
+- [槳角幽冥蟻屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-33757d3ee6.html) — 舌蟻屬（學名：Linguamyrmex) 又译舌冥蚁属，台译浆角幽冥蚁属，是蟻科中一個已滅絕的屬，屬幽冥蟻亞科（Haidomyrmecini），該亞科共9屬13種。本屬有三個物種，分別為瓦拉迪蟻 (Linguamyrmex vladi）、短
+- [長角幽冥蟻屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-003e7b8eef.html) — 長角幽冥蟻屬'（Ceratomyrmex）是蟻科（Formicidae）幽冥蟻亞科（Haidomyrmecinae）下的一個已滅絕的屬，幽冥蟻亞科共9屬13種。長角幽冥蟻屬只有一個物種：Ceratomyrmex ellenbergeri ，
+
+### 生物学家（3 条）
+- [遗传学家](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70132db9de.html) — 遗传学家是指研究遗传学的科学家。遗传学家通过进行多种相关的科学实验和数据分析，试图对遗传现象和物种差异进行科学解释。遗传学家可以以教师或研究者为职业。
+- [夏斌 (生物化学家)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa5451c0cc.html) — 夏斌，北京大学教授、北京核磁共振中心主任兼首席科学家，研究领域为蛋白质结构与功能关系的核磁共振谱学研究、疾病的代谢组学研究和蛋白质的结构基因组学研究等。中国教育部第四批“长江学者”特聘教授。
+- [貝絲·夏皮羅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0e5a8d5c2b.html) — 貝絲·夏皮羅（Beth Shapiro）是一位美國演化分子生物學家，加州大學聖克魯斯分校基因組學研究所保育基因組學副主任，霍華德·休斯醫學研究所研究員。
+
+### 加拿大食品（3 条）
+- [蘋果派](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0ceaf17f8.html) — 蘋果派（英語：apple pie），或稱蘋果餡餅，是一種西式水果餡餅，屬於甜點分類，餡料主要材料是蘋果；蘋果派起源於歐洲，但是現在卻是美國文化最具代表性的甜點之一。在西方，許多的場合都用上蘋果派。表面覆蓋了餡餅皮，內裏是切碎的蘋果。製作蘋果
+- [波蘭餃子](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c886b4cf7c.html) — 波兰饺子（波蘭語：pierogi），其斯拉夫語词根“pir”表示欢宴。“rogi”是犄角（复数形式，单数是“róg”），取形为名。
+- [天趣球](https://feng20100326.github.io/obscure-knowledge/entries/wiki-316c1f9061.html) — 天趣球（英語：Timbits；法語：Trous de beigne）是加拿大连锁咖啡店蒂姆·霍顿斯出售的一款油炸球形甜品，于1976年4月上市。与传统的甜甜圈相比，天趣球体积较小，约3-4厘米，中间没有孔洞。天趣球有多种口味，包括但不限于巧
+
+### 杨家将（3 条）
+- [五郎八卦棍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c3d268a7a.html) — 五郎棍，據說為宋代楊家將兵敗之後，楊五郎衝出重圍，到五臺山掛單出家。因為佛門不可動刀槍，所以將長槍改成木棍，又將槍法變化成棍法而成，一直流傳到現在。很多傳統嶺南武術，例如洪拳都有流傳五郎八卦棍，北派方面，由中央國術館陳泮嶺（1892-196
+- [谷城宫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97b7d9af03.html) — 黄石谷城宫（興化平話字：Ńg-sa̤̍uh Go̤h-síng-ge̤ng）是中华人民共和国福建省莆田市的一座廟，位于荔城区黄石镇水南村。
+- [杨府爷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1eb6e94d00.html) — 杨府爷，又称杨府君、杨府神、杨真君、杨老爷、杨大爷，敕封福佑圣王，是中国东南沿海的民间信仰神祗，信众主要集中在温州。杨府爷的源流较多，早期主要司职海神，后在后世演变中逐渐变得全能。温州民间有着众多与之相关的宗教习俗。历来都有“父子一家皆得道
 
 ### 红楼梦（2 条）
 - [茄鲞：曹雪芹笔下一道茄子要用十来只鸡](https://feng20100326.github.io/obscure-knowledge/entries/hlm-jiageng.html) — 《红楼梦》第四十一回写刘姥姥在大观园吃到的“茄鲞”，做法要用十来只鸡的汤煨制，是一道以排场为实质的菜。
@@ -23005,6 +23774,34 @@
 - [巴巴加努吉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7fc152c02b.html) — 巴巴加努吉（Moutabbal或Baba ghanoush），又稱巴巴咖奴氏、巴巴嘎努吉，是用茄泥、橄欖油、柠檬汁、蒜泥、芝麻酱制成的一种前菜，一般和皮塔餅一同食用，流行在黎凡特地区，尤其是叙利亚。这个名称的来源不明，baba ghanou
 - [富爾梅達梅斯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36d127b033.html) — 富爾梅達梅斯（阿拉伯語：فول مدمس）是一道埃及的菜肴，主要材料为蚕豆，炖煮时加入孜然、柠檬汁和橄榄油。有学者认为，这道菜早在古埃及时代就已存在。这道埃及蠶豆餐流传至阿拉伯世界以及非洲和亚洲的其他地区，尤其是在伊拉克、黎巴嫩、以色列、敘
 
+### 3C天體（2 条）
+- [仙后座A](https://feng20100326.github.io/obscure-knowledge/entries/wiki-635f345f3c.html) — 仙后座A（Cas A）是在仙后座的超新星遺跡（SNR，supernova remnant）和最亮的太陽系外無線電波源，它在天空中的頻率高於1GHz。這顆超新星在銀河系內，距離地球大約11,000光年（3.4千秒差距）。來自超新星殘存下來的物
+- [3C58](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9830aa6bca.html) — |-
+
+### 家畜育種學（2 条）
+- [种马](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ffc9de21bf.html) — 種馬是指未經去勢的雄性馬匹。種馬通常會根據其體型和外觀特徵進行篩選，但在這些標準之內，如睾酮這類荷爾蒙會讓種馬的頸部更加粗壯，整體體型也比母馬（雌馬）和閹割過的公馬來得更健壯。
+- [种畜场](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aa234aa575.html) — 种畜场是畜牧业者用來对馬等大型家畜进行繁育的场所。种畜场會对繁育情况进行记录，最终形成种畜登记簿。许多种畜场会将自己的雄性种畜提供给不属于该种畜场的母畜进行配种。在大多数情况下，母畜的所有者会将母畜带到种畜场进行配种，有时还会将其留在那里，
+
+### 清朝土地制度（2 条）
+- [圈地](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0cc6234a4e.html) — 圈地為圈占“無主荒地”歸八旗軍士，一般是指順治元年（1644年）十一月二十二日，頒布圈地令，多爾袞三次下令圈地。在金朝，抢占汉人民田叫“刮地”。
+- [计丁授田](https://feng20100326.github.io/obscure-knowledge/entries/wiki-50d4200509.html) — 计丁授田，后金及清朝初年在辽沈地区实行的一种土地分配制度。
+
+### 活体染料（2 条）
+- [番紅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0154f87268.html) — 番紅(也稱作番紅O或基本紅2)是個用在組織學和細胞學的生物染色劑。番紅在一些染色實驗計畫表中用作複染劑，將所有的細胞核染成紅色。這在革蘭氏染色和內孢子染色都是典型的複染劑。它也可以被用來檢測軟骨、黏蛋白和肥大細胞的顆粒。
+- [尼罗红 (染料)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-65a9acf060.html) — 尼罗红（英語：Nile red），又称尼罗蓝噁嗪酮（英語：Nile blue oxazone）是一种亲脂性染料。可将细胞内的脂滴染成黄色。在大多数极性溶剂中，尼罗红不会发出荧光；然而在富含脂质的环境中，它会发出强烈的荧光，颜色从深红色（极性
+
+### 天文年鑒（2 条）
+- [航海年鑒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e80070da5a.html) — 航海年鑒（英語：The Nautical Almanac）自1767年第一版《航海年鑒和天文星曆》（英語：The Nautical Almanac and Astronomical Ephemeris）以來，它一直是英國官方出版的一系列不同
+- [美國星曆表和航海年鑒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cecdd50acc.html) — 美國星曆表和航海年鑒（英語：The American Ephemeris and Nautical Almanac）出版於1855年至1980年，內容包含天文學家、測量員和航海家所需的資訊。它基於英國最初的出版品《航海年鑒和天文星曆》，並與
+
+### 清朝军事事件（2 条）
+- [扬州十日](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5d7a84370b.html) — 扬州十日是公元1645年5月20日，即明弘光元年、清順治二年四月二十五日，清军攻破扬州城后对城中平民进行大屠杀的事件。事發前，南明兵部尚書、建極殿大學士史可法組織軍民对清军殊死抵抗。四月十八日，清豫親王多鐸成功突破江淮防御线包圍揚州。清军攻
+- [癸酉之变](https://feng20100326.github.io/obscure-knowledge/entries/wiki-eb9278aafa.html) — 癸酉之变，或稱林清之乱、天理教之乱、天理教起事、天理教起义、八卦教之乱、八卦教起事、八卦教起义，指中国清朝嘉庆十八年（1813年）发生的一次天理教（秘密宗教八卦教的一派）事件，天理教首领林清買通中官並組織信徒二百人进攻北京紫禁城。其餘魯、豫
+
+### 1810年代中国（2 条）
+- [孜牙墩事件](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e1e9c590e3.html) — 孜牙墩事件是清朝嘉庆二十年（1815年）发生在新疆的动乱。
+- [嘉庆云南大饥荒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-688c42f677.html) — 嘉庆云南大饥荒，是指受1815年印尼坦博拉火山爆发的影响，北半球天气包括亚洲气候严重反常而导致中国云南出现严重饥荒。
+
 ### 昆虫（1 条）
 - [蝉在地下待的时间，最长可达十七年](https://feng20100326.github.io/obscure-knowledge/entries/dianji-jiuyue.html) — 《昆虫记》中记录了蝉的若虫期极长：蝉在土中靠吸食树根汁液生活，出土羽化后寿命仅约两到三周；其中周期长达十七年的种类，学界称其为“十七年蝉”。
 
@@ -23097,9 +23894,6 @@
 
 ### 似长石族（1 条）
 - [似长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0902a98a35.html) — 似长石（feldspathoid）是一组类似长石，但结构不同，二氧化硅含量低得多的网硅酸盐矿物。它们出现在罕见的火成岩中，通常在主要含石英的岩石中找不到，但一则值得注意的例外是，在红丘正长岩（Red Hill Syenite）中同时发现了似
-
-### 治疗用抗体（1 条）
-- [单克隆抗体](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b5e29b6cbb.html) — 單株抗體（英語：monoclonal antibody，縮寫：mAb），又称单株抗体，简称单抗，是仅由一种类型的免疫细胞制造出来的抗体，相對于多株抗體（由多种类型的B细胞所制造出来的一种抗体）。
 
 ### 火星岩石（1 条）
 - [麦基诺岛陨石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d8df54141.html) — 2009年10月13日，“机遇号”漫游车在火星上发现了麦基诺岛陨石（Mackinac Island meteorite）。
@@ -23344,5 +24138,35 @@
 ### 清朝湖北（1 条）
 - [湖广省](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1d7abaad04.html) — 湖广省是清朝早期的一个省。辖区今为湖北省、湖南省。
 
-### 肉菜餚（1 条）
-- [青椒肉絲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-daecc47f49.html) — 青椒肉絲為一種將切絲的青椒和切絲的肉混合炒成的中国菜，也是四川菜和闽南菜在世界上代表性菜品之一，随着中国菜的在世界上的传播，目前青椒肉絲已經深深的滲透入了美国，日本等國家的日常飲食之中。
+### 后周（1 条）
+- [柴窑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-51d9ce6167.html) — 柴窯，據記載創建于五代後周顯德初年（954年）河南鄭州（一说開封），本是後周世宗帝柴榮的御窯，所以從北宋開始稱為柴窯。但是至今未發現實物及窯址，故不在當代公認的五大名窯（鈞窯、汝窯、官窯、哥窯、定窯）之列。
+
+### 香肠（1 条）
+- [部隊鍋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ee24d11c1d.html) — 部隊鍋（韓語：부대찌개）又稱部隊火鍋，是類似西式雜鍋的韓國濃湯火鍋。源於駐韓美軍在1950年代韓戰後，為了保衛韓國首都首爾，在京畿道議政府市設立多個軍營，由於戰爭導致民間物資短缺，一般民眾不易取得肉食，居住在軍營附近的居民，便取用美軍赠送的
+
+### 烹调方法（1 条）
+- [肉卷](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17b3e20b81.html) — 肉卷（英語：Meatloaf），又名烘肉卷，是用絞肉及其他香料所製成的菜式。
+
+### 爬蟲類神秘生物（1 条）
+- [康加瑪托](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5bbc63335e.html) — 康加玛托（Kongamato）是一种据传出没于赞比亚、安哥拉与刚果民主共和国的类似翼龙的神秘生物。Kongamato在当地语言中的意思是“船只破坏者”（breaker of boats）。
+
+### 发酵奶制品（1 条）
+- [克菲爾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed47d18b62.html) — 克菲爾（英語：kephir 或 Kefir，也译为开菲尔 、克非尔），又称为牛奶酒、鹹酸奶，是发源于高加索的发酵牛奶饮料。
+
+### 后唐（1 条）
+- [巡檢司](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cc522ea60a.html) — 巡檢司，常简称为巡司，是古中國五代後唐莊宗開始的一種官署，兩宋與金朝普及，在元明清时代为縣衙或縣級衙門底下的基層組織。配置於巡檢司的官員稱巡檢，官位等級並不高，以清朝例，只是九品官。
+
+### 罐装食品（1 条）
+- [焗豆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ee928c49d.html) — 焗豆（英語：baked beans），亦稱烘豆、烤豆子或茄汁豆，是源自美國新英格蘭的食品，後來由於英國人發揚光大，在現代仍然很受欢迎，常做成罐头食品。虽然英文名指明是“烤豆子”，这道菜一般是和酱汁一起炖煮而成，罐頭的通常是蒸熟，大多数市面上
+
+### 清朝蒙古（1 条）
+- [蒙汉分治](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4737f69ce1.html) — 蒙汉分治是清朝政府自雍正年间开始在漠南蒙古族和汉族杂居地区，主要在內札薩克蒙古（即今内蒙古地区大部）实行的管理政策，沿袭至中华民国大陆时期。
+
+### 清朝民族政策（1 条）
+- [旗县并存](https://feng20100326.github.io/obscure-knowledge/entries/wiki-01bfa8e553.html) — 旗县并存也称存旗设县，是历史上曾存在于今中华人民共和国管辖的黑龙江、吉林、辽宁、青海、内蒙古、新疆等省区的一种行政区划设置模式。作为清代和中华民国大陆时期所推行蒙汉分治政策的产物，以“蒙不归县、汉不属旗”为原则，在保留同一区域“旗”区划的基
+
+### 日本食品原料（1 条）
+- [豆打](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e72b48a95.html) — 豆打（日語：ずんだ、豆打）是將毛豆磨碎後而成的綠色糊狀物。在日語又有「づんだ」「じんだ」「じんだん」「ヌタ」等稱呼。
+
+### 动物伦理学（1 条）
+- [虐待動物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fe48e75228.html) — 虐待動物是指人类對非人类動物蓄意或非蓄意施行使该動物承受痛苦或傷害的行为。無論该行为是否違反事發國家的法律，如符合条件，皆可被視爲虐待動物。虐待動物的行为可以分爲幾種，如其動機是由此获取肉食或毛皮，即是宰殺；對於不同宰殺方式的殘酷程度有各种

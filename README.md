@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **20801** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **21501** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -64,7 +64,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 1272 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 64 个分类。
+完整分类索引（全部 1334 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 64 个分类。
 
 ### 中药（176 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -2926,6 +2926,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [关鹤岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b2fbfb8144.html) — 关鹤岩（1921年10月8日—2005年12月19日），男，锡伯族，遼寧开原人，中国音乐家，儿歌《丢手绢》的作者。
 - [刘文金](https://feng20100326.github.io/obscure-knowledge/entries/wiki-305011aea1.html) — 刘文金（1937年5月—2013年6月27日），生于河北唐山，籍贯河南安阳，中国大陸民乐作曲家。刘文金曾任中央民族樂團團長、中央歌舞劇院院長（1995年－2001年），並被民乐界誉
 
+### 金牛座（71 条）
+- [LkCa 15](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d34f20a230.html) — LkCa 15是在金牛座分子雲中的一顆金牛T型星。這些類型的恆星是相對年輕，顯示亮度變化不規則的主序前星。它的質量約為太陽的97%，有效溫度為4370K，這比太陽略冷。它的視星等為
+- [金牛座IK](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1ef4d4e323.html) — 金牛座IK或金牛座NML是在黃道星座金牛座的一顆米拉變星，距離太陽大約280秒差距（910光年）。
+- [金牛座DH](https://feng20100326.github.io/obscure-knowledge/entries/wiki-11152b1d36.html) — 金牛座DH是一顆M型恆星，距離地球140秒差距（456.619 光年）。它與相距15 角秒的金牛座DI組成聯星，並且有一顆可能是棕矮星或大質量系外行星的次恆星。
+- [2MASS J03552337+1133437](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d65de967c5.html) — 2MASS J03552337+1133437 (2MASS J0355+11)是位於金牛座附近一顆光譜類型為L5γ的棕矮星，距離地球約29.8光年。
+- [畢宿五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-10d925e934.html) — 畢宿五（Aldebaran，/ælˈdɛbərən/）位在黃道星座的金牛座中，是顆距離太陽大約65光年的紅巨星。它是金牛座中最亮的恆星，儘管它的視星等在0.75和0.95等之間緩慢
+- [五車五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6d46d50da.html) — 五車五 （來自拉丁化的名稱為"βeta Tauri"，縮寫為"Beta Tau"或"β Tau"），正式名稱為Elnath（發音為/ɛlnæθ/或/ˈɛlnæθ/），為金牛座第二亮
+- [昴宿六](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a3bc7cbd5.html) — 昴宿六（η Tau/金牛座η）西方星名為Alcyone，是一个在金牛座的聚星系统。距离太阳大约440光年，為昴宿星團中最明亮的一顆恆星，该星团很年轻，年龄大约1亿年。还有数颗暗淡的
+- [金牛座流星雨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d51691e582.html) — 金牛座流星雨是個與恩克彗星相關聯的流星雨，因為輻射點看似來自天空中的金牛座而得名。因為出現的時間在十月底至十一月初，適逢萬聖節的時段，因此也被稱為萬聖節煙火。
+- [HL金牛座76](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c84a790457.html) — HL金牛座76（HL Tau 76）是一顆DAV型（或鲸鱼座ZZ型）白矮星變星，在1961年G. Haro和W. J. Luyten首度觀測這顆變星，並在1968年成為第一顆被確認
+- [天节二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-432347865a.html) — 天节二，即金牛座ρ（ρ Tau，ρ Tauri）是一个位于金牛座的恒星，它是毕宿星团的成员，距离地球约152光年。
+- [砺石四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e7452fcfa9.html) — 砺石四，即金牛座φ（φ Tau，φ Tauri）是一对位于金牛座的双星，距离地球约342光年。
+- [毕宿七](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a7f406e67.html) — 毕宿七，即金牛座71（71 Tau，71 Tauri）是一颗位于金牛座的恒星，距离地球约156光年，
+- [HD 37124](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a189ef3d69.html) — HD 37124是一颗距离地球大约110光年的黄矮星，位于金牛座。截止2005年，已确认有三颗太阳系外行星围绕其运转。这个行星系是仅有的几个含有多颗非热木星行星的行星系之一，而且行
+- [HD 37124 c](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2a61668db3.html) — HD 37124 c是一顆距離地球約108光年的系外行星，位於金牛座。該行星發現於2002年，基於其質量被認為是類木行星。
+- [泰德 1](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e946b6f64c.html) — 泰德 1是第一顆被認證的棕矮星，時為1995年。它是坐落於疏散星團昴宿星團內的天體，距離地球大約400光年（120秒差距）。
+- [金牛座FU](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e383deb9f.html) — 金牛座FU是在金牛座的一顆棕矮星的聯星系統，距離太陽系大約429 光年。它的伴星質量非常接近棕矮星的下限，一些資料庫將其列為遙遠的大質量系外行星。
+- [金牛座V773](https://feng20100326.github.io/obscure-knowledge/entries/wiki-60139641aa.html) — 金牛座V773是在黃道星座金牛座的年輕聚星，位於它的中心區域。這是一顆金牛T星型變星，其視星等範圍從10.59到10.95，它太黯淡了，因此肉眼看不見。根據各種估計，該系統距離太陽
+- [金牛座GG](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4c8d47f99f.html) — 金牛座GG，通常縮寫為GG Tau，是星座金牛座中的一個五合星的恆星系統。它位於金牛-禦夫座恆星形成區內，距離地球約450光年（140秒差距秒）的地方。該系統分為二部分，稱為金牛座
+- [畢宿星團](https://feng20100326.github.io/obscure-knowledge/entries/wiki-125fa1c72e.html) — 畢宿星團（Hyades，也稱為 Melotte 25、Collinder 50或Caldwell 41）是一個疏散星團，位於金牛座。星團中，明亮的恆星们與紅巨星畢宿五共同構成一個「
+- [西梅兹147](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a8514a2730.html) — 西梅兹147（Simeis 147），又被称为Sh2-240、義大利麵星雲（Spaghetti Nebula），是一个跨越金牛座和御夫座的超新星遗迹。由于其极低的亮度而很难被观察到
+- [昴宿三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e16a34d319.html) — 昴宿三（英語：Sterope /ˈstɛrəpiː/ 或英語：Asterop /əˈstɛrəpiː/是黃道星座金牛座中的一對雙星系統。它由佛蘭斯蒂德命名的金牛座21和22這兩顆恆
+- [毕宿四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bbbd6486be.html) — 毕宿四，即金牛座γ（γ Tau，γ Tauri）是一颗位于金牛座的恒星，它是离太阳系最近的疏散星团——毕宿星团的成员之一。它和毕宿星团的其他亮星以及附近的毕宿五一起组成金牛座的头部
+- [毕宿三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a1ce7f68b.html) — 毕宿三，即金牛座δ¹（δ¹ Tau，δ¹ Tauri）是一颗位于金牛座的三合星系统，它是离太阳系最近的疏散星团——毕宿星团的成员之一，距离地球约153光年。由于毕宿三的位置接近黄道
+- [天廪四](https://feng20100326.github.io/obscure-knowledge/entries/wiki-324aa63485.html) — 天廪四，即金牛座ο（ο Tau，ο Tauri）是一个位于金牛座的恒星，距离地球约212光年。
+- [砺石三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5551f0bd24.html) — 砺石三，即金牛座χ（χ Tau，χ Tauri）是一对位于金牛座的双星，距离地球约268光年。
+- [天街增三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-703d091f3b.html) — 天街增三，即金牛座υ（υ Tau，υ Tauri）是一个位于金牛座的三合星系统。它们距离地球约155光年，是离太阳系最近的疏散星团——毕宿星团的成员。
+- [天廪一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-25ba98012f.html) — 天廪一，即金牛座5（5 Tau，5 Tauri）是一颗位于金牛座的恒星，距离地球约360光年。
+- [昴宿一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-372d8933d7.html) — 昴宿一，即金牛座17（17 Tau，17 Tauri）是一颗位于金牛座的蓝白色巨星，它是昴宿星团最亮的九颗恒星之一，距离地球约370光年。
+- [毕宿增八](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fada614d62.html) — 金牛座47，又名BD+08 652，HD 26722、SAO 111674、HR 1311，是金牛座的一颗恒星，视星等为4.84，位于銀經183.6，銀緯-28.94，其B1900
+- [格利泽176](https://feng20100326.github.io/obscure-knowledge/entries/wiki-af028ae1b6.html) — 格利泽176（Gliese 176），或HD 285968，是一顆位於金牛座的紅矮星。根據依巴谷衛星視差量測結果，它和地球的距離大約是31光年。它的質量大約是太陽的一半，半徑則是太
+- [HD 37124 b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c55639a188.html) — HD 37124 b是一顆距離地球約108光年的太陽系外行星，位於金牛座，發現於1999年。該行星依照其質量被認為是類木行星。
+- [PSR J0348+0432](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c3b4b69ed.html) — PSR J0348+0432是一個位於金牛座的中子星和白矮星組成的聯星系。該聯星系由綠堤望遠鏡於2007年的飄移掃描巡天中發現。
+- [MWC 480](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5606cba98c.html) — MWC 480是一顆年輕的恆星，距離大約455光年，質量大約是太陽的兩倍，位置在金牛座的恆星形成區。它的名稱是源自威爾遜山有明亮氫譜線的A和B型恆星目錄（Mount Wilson 
+- [LkCa 15 b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d1078ce71.html) — LkCa 15 b是一個環繞位於金牛－御夫恆星形成區的恆星 LkCa 15 的行星天體。該天體由亞當·克勞斯（Adam Kraus）與麥可·愛爾蘭（Michael Ireland）
+- [PSR J0337+1715](https://feng20100326.github.io/obscure-knowledge/entries/wiki-419588089b.html) — PSR J0337+1715是一顆毫秒脈衝星，於2014年由綠堤望遠鏡以飄移掃描巡天發現。該脈衝星每秒自轉366次，距離地球4200光年，在天球上位於金牛座。PSR J0337+1
+- [昴宿星團](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52790cd61e.html) — 昴（mǎo）宿星團，也常稱為七姐妹和梅西耶45，是在星座金牛座西北方，包含年輕B型恆星的疏散星團；七姐妹則是其中以肉眼即可見到的一個星群。它與地球的平均距離約為444光年，是距離地
+- [NGC 1647](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd845e369b.html) — NGC 1647是在金牛座的一個疏散星團，它擁有大約90顆恆星，與我們的距離為550秒差距。當使用雙筒望遠鏡觀察畢宿五時，就能看見它。它是由威廉·赫歇爾於1784年發現的。它位於金
+- [NGC 1746](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83194aa408.html) — NGC 1746是在金牛座的一個小星群，海因里希·路易·達雷於1863年最先描述它，後來被收錄在NGC天體表中。早期，這個小星群被分類為疏散星團；然而，最近的觀測表明，這是地球天空
+- [毕宿五b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0c888c039a.html) — 畢宿五b是一顆圍繞著65光年遠的橙色巨星畢宿五運行的系外行星。它最初是在1993年被發現，但直到2015年才被認真看待，當時研究人員得出結論，認為很可能有一顆系外行星圍繞著畢宿五運
+- [格利泽176b](https://feng20100326.github.io/obscure-knowledge/entries/wiki-36b27946ab.html) — 格利泽176b是一颗位于金牛座、距离地球约31光年的系外行星。该行星属于超级地球，其母星为红矮星格利泽176(也被称为HD 285968)。
+- [金牛座RV](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1b7ac43425.html) — 金牛座RV是在金牛座內的一顆恆星，它是一顆漸近巨星分支（AGB）后期的恒星，並且是金牛座RV型變星的原型。虽然其光谱被归类为超巨星，但这仅仅是根据其表面重力分类的结果，该星的光度和
+- [毕宿一](https://feng20100326.github.io/obscure-knowledge/entries/wiki-24af47d5ac.html) — 毕宿一，即金牛座ε（ε Tau，ε Tauri）是一颗位于金牛座的恒星，它是离太阳系最近的疏散星团——毕宿星团的六颗巨星之一，和毕宿五一起组成金牛座的一对眼睛。
+- [毕宿八](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e80a6f7700.html) — 毕宿八，即金牛座λ（λ Tau，λ Tauri）是一个位于金牛座的三合星系统，距离地球约370光年。
+- [毕宿增七](https://feng20100326.github.io/obscure-knowledge/entries/wiki-22d3c0e183.html) — 毕宿增七，即金牛座μ（μ Tau，μ Tauri）是一个位于金牛座的恒星，距离地球约435光年。
+- [毕宿增十二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a856306bad.html) — 毕宿增十二，即金牛座δ²（δ² Tau，δ² Tauri）是一颗位于金牛座的恒星，它是离太阳系最近的疏散星团——毕宿星团的成员之一，距离地球约146光年。由于毕宿增十二的位置接近黄
+- [天廪三](https://feng20100326.github.io/obscure-knowledge/entries/wiki-85221555e3.html) — 天廪三，即金牛座ξ（ξ Tau，ξ Tauri）是一个位于金牛座的三合星系统，距离地球约222光年。
+- [诸王六](https://feng20100326.github.io/obscure-knowledge/entries/wiki-903b864da5.html) — 诸王六，即金牛座τ（τ Tau，τ Tauri）是一颗位于金牛座的三合星系统，距离地球约401光年。
+- [天街二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1bab957f3d.html) — 天街二，即金牛座ω²（ω² Tau，ω² Tauri）是一个位于金牛座的双星系统，距离地球约93.5光年。
+- [昴宿二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-76e03b0d6d.html) — 昴宿二，即金牛座19（19 Tau，19 Tauri）是一个位于金牛座的三合星系统，它是昴宿星团的成员，距离地球约440光年。
+- [天囷增十五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-15a9fce2b3.html) — 天囷增十五，即金牛座10（10 Tauri），是一颗位于金牛座的恒星，它距离地球约45光年，视星等为+4.28。
+
 ### 礦物小作品（70 条）
 - [安山岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4850b85d18.html) — 安山岩（英語：andesite）密度約為2.5 - 2.8g/cm3，是一种中性火山喷出岩，是造山带最普通的火山岩，其中含有斑晶，斑晶是中性斜长石，深色矿物有辉石、角闪石，基质为隐
 - [合紋石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dee6e5f612.html) — 合紋石是在八面體隕鐵的鐵隕石內發現的由鎳紋石和錐紋石混合的細小顆粒狀礦物，它經常出現在較大的錐紋石和鎳紋石構成的魏德曼花紋的空隙中。
@@ -3300,62 +3352,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [高氯酸銫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f786bc17c1.html) — 高氯酸銫是一種無機化合物，屬於高氯酸鹽，為一種鹽類，其化學式為CsClO4。高氯酸銫能作氧化劑。高氯酸銫是白色吸濕性結晶，微溶于冷水而易溶于热水，容易溶於乙醇。
 - [高氯酸锰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4649b7c19.html) — 高氯酸锰(II)，或称高氯酸亚锰，是一种无机化合物，化学式为Mn(ClO4)2。
 - [高氯酸汞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bce1feb86.html) — 高氯酸汞是一种无机化合物，化学式为Hg(ClO4)2，极易溶于水，水溶液为强酸。可溶于二氯甲烷和四氢呋喃，微溶于醇类溶剂。
-- [高氯酸铁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-08d9504ef6.html) — 高氯酸铁（英語：Iron(III) perchlorate），又称高氯酸铁(III)，是一种无机化合物，化学式为Fe(ClO4)3，为强氧化剂。它通常以水合物的形式存在，常见的有六
-- [高氯酸镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b35502e899.html) — 高氯酸镍是一种无机化合物，化学式为Ni(ClO4)2，是一种强氧化剂。
-- [二過氯酸𨥙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bf2a74275d.html) — 二高氯酸肼是一种无机化合物，化学式为N2H6(ClO4)2，易爆。
-- [高氯酸四氨合金](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f8fd0cac9.html) — 高氯酸四氨合金是一种无机化合物，化学式为[Au(NH3)4](ClO4)3。无色晶体，遇光变暗分解。
-- [高氯酸铑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-72e3c826dc.html) — 高氯酸铑是一种无机化合物，化学式为Rh(ClO4)3。
-- [高氯酸铀酰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e34c3cb5c2.html) — 高氯酸铀酰是一种无机化合物，化学式为UO2(ClO4)2，易溶于水。七水合物中[UO2(H2O)5]2+中有五分子的配位水。
-- [高氯酸肼镍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4b02a56320.html) — 高氯酸肼镍（NHP）是一种含能材料，化学式为Ni(N2H4)5(ClO4)2。十分敏感，即使是<1mg的量（如1颗小的单晶）也足以对周围造成伤害。
-- [高氯酸铝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2b23a6b20.html) — 高氯酸铝是一种化学物质，是铝的高氯酸盐。其分子式为Al(ClO4)3，易溶于水。
-- [高氯酸锶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-52c12ae89a.html) — 高氯酸锶是一种化学物质，是锶的高氯酸盐。其分子式为Sr(ClO4)2。
-- [高氯酸铟(I)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6c1a756963.html) — 高氯酸铟(I)是一种无机化合物，化学式为InClO4。
-- [高氯酸铟(III)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d21d4a3dd.html) — 高氯酸铟(III)是一种无机化合物，化学式为In(ClO4)3。
-- [高氯酸亚汞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46943e2dd3.html) — 高氯酸亚汞是一种无机化合物，化学式为Hg2(ClO4)2，易溶于水。
-- [高氯酸镉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ec915b7fce.html) — 高氯酸镉是一种无机化合物，化学式为Cd(ClO4)2。
-- [高氯酸锌](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b3b7d82fa7.html) — 高氯酸锌（英語：Zinc perchlorate）是锌的高氯酸盐，其分子式为Zn(ClO4)2。
-- [高氯酸镨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-087cc21fbb.html) — 高氯酸镨（英語：praseodymium perchlorate）是镨的高氯酸盐，分子式为Pr(ClO4)3。
-- [高氯酸铋](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ed89c11804.html) — 高氯酸铋是一种无机化合物，化学式为Bi(ClO4)3。
-- [四丁基高氯酸铵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdd497bfb7.html) — 四丁基高氯酸铵是一种高氯酸盐，化学式为nBu4NClO4。
-- [二高氯酸氧钒](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b25cc35f6e.html) — 二高氯酸氧钒也称高氯酸钒(IV)酰，是一种无机化合物，化学式为VO(ClO4)2。它可由V(OH)4和3.5 N高氯酸反应得到。它的五水合物可溶于水，在水中解离为[VO(H2O)5
-- [三高氯酸钒酰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b35ff64ad.html) — 三高氯酸钒酰，又称三高氯酸氧钒，化学式VO(ClO4)3，是一种金黄色的液体或晶体。它是共价化合物，有很强的挥发性。
-- [高氯酸脲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8e64ad25f9.html) — 高氯酸脲是一种含能材料，为片状晶体，有较好的化学稳定性和强吸湿性，可用作氧化剂。它可由尿素和72%的高氯酸水溶液反应制得，其质子化发生在氧上，而不是氮上。它在170~190 °C分
-- [高氯酸亚铊](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f89f23c847.html) — 高氯酸亚铊是一种无机化合物，化学式为TlClO4，它在266 °C发生相变。它在460 °C分解，生成氯化亚铊和三氧化二铊，并放出热量。它和三氧化二铬加热反应，生成重铬酸亚铊：
-- [高氯酸镓](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1a97d4bdc7.html) — 高氯酸镓是一种无机化合物，化学式为Ga(ClO4)3。它可由氧化镓和高氯酸反应制得，从溶液中可以析出水合物。三氯化镓和高氯酸银在甲醇中反应，可以得到无水高氯酸镓。它可用作α-羟基酮
-- [高氯酸四氨合铜(II)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-155858f3c3.html) — 高氯酸四氨合铜(II)是一种无机化合物，化学式为[Cu(NH3)4](ClO4)2。它可由高氯酸铜和氨水在35 °C反应，并在0 °C结晶得到。高氯酸六氨合铜(II)在100 °C
-- [高氯酸镝](https://feng20100326.github.io/obscure-knowledge/entries/wiki-79264d0618.html) — 高氯酸镝是一种无机化合物，化学式为Dy(ClO4)3，它的六水合物可由氧化镝和50%高氯酸反应得到，溶剂通过冷冻干燥除去。它和[C16mim]SCN、KSCN在乙醇中反应，可以得到
-- [高氯酸亚硝酰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7f8834313b.html) — 高氯酸亚硝酰是一种无机化合物，化学式为NOClO4。它可由一氧化氮和二氧化氮的混合气体在140 °C和高氯酸反应制得。
-- [高氯酸(5,10,15,20-四苯基卟啉)氧钼(V)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8aaa9321f.html) — 高氯酸(5,10,15,20-四苯基卟啉)氧钼(V)是一种配位化合物，化学式为[MoO(TPP)]ClO4，其中TPP表示四苯基卟啉。电化学等实验表明，它可以被还原为MoO(TPP
-- [高氯酸铵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f842739e54.html) — 高氯酸銨（ammonium perchlorate，AP）是一種无色或白色結晶，分子式為 NH4ClO4，属强氧化剂，有刺激性气味，有吸湿性、潮解性。它通常可用來制造无烟炸藥、烟火
-- [高氯酸盐](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5f14825308.html) — 過氯酸盐是過氯酸形成的盐类，含有四面体型的過氯酸根离子—ClOA4-，其中氯的氧化态为+7。過氯酸盐存在于自然界中，主要用作火箭燃料和烟火中的氧化剂和安全气囊中的爆炸物。多数過氯酸
-- [高氯酸钠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-939f674b6a.html) — 高氯酸钠是高氯酸的钠盐，化学式为NaClO4。它是无色晶体，具潮解性，可溶于水和乙醇，480°C时分解，生成热为-382.75kJ/mol。通常以菱方晶系的一水合物形式使用。高氯酸
-- [高氯酸氯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-09cf273dfd.html) — 高氯酸氯是分子式为Cl2O4的无机化合物。这种氯氧化物是不对称的，一个氯原子氧化态为+1而另一个为+7，准确的化学式应为ClOClO3。它可以用436nm的紫外线在室温下照射二氧化
-- [高氯酸鋰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83de4e6deb.html) — 高氯酸鋰是一種無機化合物，屬於高氯酸鹽，其化學式為LiClOA4。高氯酸鋰是白色或無色結晶鹽，溶解度高，易溶解在許多溶劑中。
-- [高氯酸銣](https://feng20100326.github.io/obscure-knowledge/entries/wiki-94ba987a97.html) — 高氯酸銣是一種無機化合物，屬於高氯酸鹽，其化學式為RbClO4。高氯酸銣是一種氧化劑。
-- [高氯酸六羰基铼](https://feng20100326.github.io/obscure-knowledge/entries/wiki-318c74d994.html) — 高氯酸六羰基铼(I)是铼的一种金属有机化合物，化学式为[Re(CO)6]ClO4。
-- [過氯酸𨥙](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8f15369e77.html) — 過氯酸肼，又稱過氯酸𰽟，是无机化合物，化学式为N2H5ClO4，易爆且极易潮解。无水過氯酸𨥙在室温下、20%湿度的环境中转化为半水合物。
-- [高氯酸钛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3b310d0f21.html) — 高氯酸钛是一种无机化合物，化学式为Ti(ClO4)4，化学性质活泼。
-- [高氯酸钇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d29fe1843.html) — 高氯酸钇（英語：Yttrium perchlorate）是钇的高氯酸盐，分子式为Y(ClO4)3。
-- [高氯酸锆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db29c78e2a.html) — 高氯酸锆（英語：Zirconium perchlorate）是一种无机化合物，化学式为Zr(ClO4)4，它是挥发性晶体，由四氯化锆和无水高氯酸在液氮温度下反应得到。它在真空中于7
-- [高氯酸铪](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9bfdd966e.html) — 高氯酸铪（英語：Hafnium perchlorate）是一种无机化合物，化学式为Hf(ClO4)4。它可由七氧化二氯和四氯化铪反应得到。高氯酸铪在130~160℃分解为HfO(C
-- [高氯酸铅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2490b787a.html) — 高氯酸铅（英語：Lead perchlorate）是铅的高氯酸盐，分子式为Pb(ClO4)2。
-- [高氯酸钕](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9812f689b4.html) — 高氯酸钕（英語：neodymium perchlorate）是钕的高氯酸盐，分子式为Nd(ClO4)3。
-- [高氯酸氧锆](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2d998c5f62.html) — 高氯酸氧锆是一种无机化合物，化学式为ZrO(ClO4)2，易溶于水，溶于水放热，在水中解离出ZrO2+和ClO4−离子。
-
-### 害蟲（63 条）
-- [有害生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1c148bd73.html) — 有害生物（英語：pest）泛指所有會對人類或人類日常生活關注的物種有害的動物、植物、微生物和病原。這些人類關注的物種可能是禽畜業、農業或林業相關的物種。家居中會對人類造成滋擾的物種
-- [二斑叶螨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-976cc6376d.html) — 二斑叶螨（学名：Tetranychus urticae），也称棉叶螨、火蜘蛛、二點葉蟎等，俗称火龙，为葉蟎科葉蟎屬下的一个种，是一种世界性分布的节肢动物、是棉花和玉米的主要害虫。
-- [体虱](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f922d890d7.html) — 体虱（英文：Body louse），学名Pediculus humanus humanus或Pediculus humanus corporis，专性体外吸血寄生虫，俗称衣虱，是一
-- [番茄潜叶蛾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3f4b6b5f26.html) — 番茄潜叶蛾 (学名：Tuta absoluta) 是鳞翅目麦蛾科的一种昆虫，又称南美番茄潜叶蛾、番茄潜麦蛾、番茄麦蛾。原产自南美洲。
-- [红带滑胸针蓟马](https://feng20100326.github.io/obscure-knowledge/entries/wiki-89d1ddbcb0.html) — 红带滑胸针蓟马（学名：Selenothrips rubrocinctus）又称红带网纹蓟马，是蓟马科的一种昆虫。最初在西印度群岛被描述，但可能起源于南美洲北部。目前已广泛分布于全球
-- [白蟻](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f814afbb0d.html) — 白蟻，亦稱螱（wèi）（非螞蟻），其有翅型俗稱大水蟻，為蜚蠊目等翅下目（学名：Isoptera）昆蟲的總稱，屬於真社會性昆蟲。白蟻雖然名為「白蟻」，但牠們並非「白色的螞蟻」，而是蜚
-- [寻常球鼠妇](https://feng20100326.github.io/obscure-knowledge/entries/wiki-857c7ffca9.html) — 寻常球鼠妇（學名：Armadillidium vulgare）又称寻常卷甲虫、普通卷甲虫，是一种等足目球木虱科球木虱属节肢动物，呈长卵形，受到惊扰时身体可卷成球状，与犰狳相似，喜欢
-- [瓢蟲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c8adc9902.html) — 瓢蟲為鞘翅目瓢蟲科（学名：Coccinellidae）圓形突起的甲蟲的通稱，是體色鮮豔的小型昆蟲，常具紅、黑或黃色斑點。別稱為胖小、紅娘、花大姐、天道虫、金龜、珠仔龜，甚至因為某些
-- [東方果實蠅](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a5bfa02e5d.html) — 東方果實蠅（學名：Bactrocera dorsalis），又名橘小實蠅，俗稱蜂仔（臺羅：phang-á），原產於印度及馬來半島等地，為太平洋地區果樹的重大害蟲。为害250多种水果
-- [刺蛾科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f69feadc8d.html) — 刺蛾科（学名：Limacodidae）是昆虫纲鳞翅目双孔亚目斑蛾总科下的一科昆虫。已记录的种数达301属1,672种。
-- [狂蝇科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3017cf6643.html) — 狂蠅科（學名：Oestridae），亦作膚蠅科，俗稱膚蠅、鼻蠅，是家蠅下目有瓣類之下的一個科。
-- [黄蜂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-793afe6c96.html) — 黄蜂是膜翅目细腰亚目的一大类昆虫的统称，凡不属于花蜂类或蚂蚁的，都可称为黄蜂；这类昆虫不包括宽腰的叶蜂。叶蜂外形与黄蜂相似，但属另一亚目。黄蜂并非一个完整的系统发育支系，因为蜜蜂和
-- [陰蝨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-21d451f083.html) — 陰蝨（學名：Pthirus pubis）是一種寄生於人體毛髮的寄生虫，長約1至3毫米，無翼。因常見於阴部，故稱陰蝨。另外，由於陰蝨身體扁平，远看如同皮屑，细看则如同小螃蟹，故在英語
 
 ---
 
