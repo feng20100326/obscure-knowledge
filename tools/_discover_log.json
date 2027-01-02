@@ -617,6 +617,22 @@
    "结果": "已提交 PR #2545 https://github.com/mcpHQ/awesome-mcp-servers/pull/2545（state=open，mergeable 待评估）；并在 issue #2344 留下 PR 链接",
    "阻塞点": "上游 PR 在周日/周三/周五审阅合并（今天 01-01 是周五）",
    "下一步": "盯 PR #2545 是否被合入；合并后 README / catalog / llms.txt 会自动生成我们的条目"
+  },
+  {
+   "时间": "2027-01-02 14:20",
+   "目标站点": "ai-boost/awesome-harness-engineering（5492 stars，AI agent harness 工程方向，README 403KB）",
+   "动作": "从 scan_lists3 的 49 个可攻候选里按「stars 高 + 读者就是 Agent 构建者 + 格式简单」选中；先读 CONTRIBUTING.md 与 AGENTS.md（该仓专门写了给 AI 的贡献规则），确认格式为 `- [Title](URL) — 1–2 句说明为什么值得收录`、按「解决的问题」分节、GitHub 条目需带 ⭐ 徽章；归入 **Memory & State**（可审计召回）；条目**插在该段 46 条的中间（第 24 条之后）**避免冲突；fork → 分支 → 文本级插入（diff 仅 +1/-0）→ push → 开 PR（head 用 username:branch）。",
+   "结果": "已提交 PR #1059 https://github.com/ai-boost/awesome-harness-engineering/pull/1059（state=open, mergeable=true）",
+   "阻塞点": "无（该仓有 verify_urls.py 校验链接，我们的 URL 可达）",
+   "下一步": "盯 PR #1059 是否被合入；该仓合并后我们的条目会进入其 40 万字符 README，读者正是 AI Agent 开发者"
+  },
+  {
+   "时间": "2027-01-02 14:10",
+   "目标站点": "官方 MCP Registry（io.github.feng20100326/obscure-knowledge）",
+   "动作": "内容库今日又涨 700 条（21501 → 22201，分类 1334 → 1381），发新版 MCP 包让 Registry 描述数字保持真实",
+   "结果": "v2.2.0 已发布并收录（isLatest=true），描述已更新为「22201 条 / 1381 个领域分类」；容器镜像 ghcr.io/feng20100326/obscure-knowledge-mcp:v2.2.0 已构建、可匿名拉取；插件清单（.cursor-plugin / .claude-plugin / 根 mcp.json）全部同步到 v2.2.0",
+   "阻塞点": "无",
+   "下一步": "继续涨 500 条以上再发 v2.3.0"
   }
  ],
  "工具脚本": {
@@ -657,7 +673,8 @@
   "mcpHQ/awesome-mcp-servers issue #2344 已提交（走其 add-server issue 表单）",
   "thedaviddias/llms-txt-hub PR #3996 ✅已合并（第三笔目录落地；维护者确认裸标签已清、压缩索引可解析、分册指引正确、international 分类正确）",
   "composio-community/awesome-claude-plugins PR #1140 已提交（Claude Code 插件市场）",
-  "Sagargupta16/awesome-mcp-servers PR #2496 已合并（1231 stars，auto-merge 自动合）"
+  "Sagargupta16/awesome-mcp-servers PR #2496 已合并（1231 stars，auto-merge 自动合）",
+  "ai-boost/awesome-harness-engineering PR #1059 已提交（5492 stars，AI agent harness 工程方向，读者即 Agent 构建者）"
  ],
  "不可行": "appcypher/awesome-mcp-servers（pulls 端点整体 404，仓库禁用 PR）；npm 发布路线（legacy API 已关闭 + 网页注册被 Datadome 按 IP 判定为机器人 + npmmirror 禁公开注册）；mcp.so 提交（需付费 $69-$99）；Glama GitHub OAuth（缺 GitHub 密码，且非收录前提）；mail.tm 注册（域名池已空 totalItems=0）；varunon9 / mattshumer/awesome-llm / Tsumugi / wong2（仓库 404 或 PR 端点 404）；cursor/mcp-servers 仓库已废弃（README 指向 cursor.directory），不再向其提 PR；往 best-of-mcp-servers 提 PR 必须先 star 仓库（其 CONTRIBUTING 明确要求 AI agent 先 star），且 projects.yaml 必须通过其 .prettierrc.yaml（printWidth 80 + proseWrap always）与 yamllint 80 列限制"
 }
