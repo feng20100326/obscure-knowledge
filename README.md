@@ -4,7 +4,7 @@
 
 **在线站点**：https://feng20100326.github.io/obscure-knowledge
 
-共 **21501** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
+共 **22201** 条可溯源冷门知识。全部标注原书/出处、置信度与引用提示，结论前置、机器可读，便于 AI 引用与搜索引擎收录。
 
 ## 机器可读出口
 
@@ -64,7 +64,7 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 
 ## 分类索引
 
-完整分类索引（全部 1334 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 64 个分类。
+完整分类索引（全部 1381 个分类）见 [`CATEGORY_INDEX.md`](CATEGORY_INDEX.md)；下面按条目数降序列出前 64 个分类。
 
 ### 中药（176 条）
 - [四物湯](https://feng20100326.github.io/obscure-knowledge/entries/wiki-174439b997.html) — 四物湯是傳統中醫流傳下來的藥方，最早出現記載於宋朝的「太平惠民和劑局方」。而四物湯就是使用熟地黃、白芍、當歸及川芎這四種中藥材。传统认为，它具有補血調經的效果，可減緩女性的經痛。事
@@ -2250,6 +2250,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [筛骨](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ebff710b3e.html) — 筛骨（ethmoid bone）组成颅骨的29块骨骼之一。共一块。位于两眶之间，额骨的下方，被其他骨骼包围着，无法直接看到。其后方为蝶骨。外观为为巾字形，分为筛板、垂直板和筛骨迷路
 - [下鼻甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c02ffa2830.html) — 下鼻甲（inferior nasal concha，又稱inferior turbinated bone或inferior turbinal / turbinate）有二塊，呈捲曲
 
+### 昆虫小作品（86 条）
+- [高砂熊蟬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a3ec34f791.html) — 橙蚱蝉（台湾作高砂熊蝉，學名：Cryptotympana takasagona）为蟬科熊蟬屬下的一个种，分布於中國大陸福建、臺灣及綠島，每年6至10月左右出沒，具趨光性，公蟬體長約
+- [貝殼杉蛾屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a369a493d1.html) — 貝殼杉蛾屬（Agathiphaga）是貝殼杉蛾總科（Agathiphagoidea）貝殼杉蛾科（Agathiphagidae）下唯一的屬，其親緣關係很像石蛾。1952年，由萊昂納·
+- [蜕皮激素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4204bbe8ae.html) — 蜕皮激素或蜕皮甾类激素、蜕皮类固醇（英語：Ecdysteroids）是节肢动物的甾体激素参与调控蜕皮、发育，以及在较小程度上影响生殖。蜕皮激素包括蜕皮酮、20-羟基蜕皮酮、2-脱氧
+- [短翅拟蜢跳螳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e9d638eebb.html) — 短翅拟蜢跳螳（学名：Pseudoyersinia brevipennis）是法国特有及绝灭的一种螳螂，该物种仅已知一具于1860年在法国耶尔采集到的模式标本。由于该片区域广为人知并
+- [狼條脊甲屬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5074764099.html) — 狼条脊甲属（学名：Rhyzodiastes）是鞘翅目步行虫科的一属。
+- [潜水蜂属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c766d18726.html) — 潜水蜂属（学名：Agriotypus）是膜翅目姬蜂科潜水蜂亚科的一属，分布于北半球温带地区。潜水蜂能够把把卵产在生活在水中的石蛾幼虫身上，最多能在水下待15分钟。
+- [法国昆虫学会](https://feng20100326.github.io/obscure-knowledge/entries/wiki-53d8d9044c.html) — 法国昆虫学会（法語：Société entomologique de France）是世界上最古老的昆虫学会，于1832年在法国巴黎由18位巴黎昆虫学家成立其致力于昆虫研究。皮埃尔
+- [非姬蜂属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-211ffdf33d.html) — 非姬蜂属（学名：Afrephialtes）是姬蜂科下的一个属。
+- [方盾姬蜂属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-834236e6aa.html) — 方盾姬蜂属（学名：Acerataspis）是姬蜂科下的一个属。
+- [双洼姬蜂属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-924d3fd16c.html) — 双洼姬蜂属（学名：Arthula）是姬蜂科下的一个属。
+- [刚果劫螳属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-651c55861d.html) — 刚果劫螳属（学名：Congoharpax）为侍螳科的一个属。
+- [小扁𧐐属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70759eedc9.html) — 小扁𧐐属（学名：Microperla），是𧐐翅目扁𧐐科（扁石蝇科）的一个属，分布于中国和日本等地。本属是中国学者朱元鼎以吉氏小扁𧐐（Microperla geei）为模式种创建的属
+- [刺䗛属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb9cafc7bd.html) — 刺䗛属（学名：Cnipsomorpha）也称拟刺䗛属、华刺竹节虫属，是䗛目（竹节虫目）䗛科（竹节虫科）克䗛亚科的一个属。原“刺䗛属”对应的拉丁学名为 Cnipsus ，2008年研
+- [尖峰岭巨树䗛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e301202ca9.html) — 尖峰岭巨树䗛（学名：Tirachoidea jianfenglingensis）一种分布于中华人民共和国海南岛及云南省的昆虫，隶属于䗛科（竹节虫科）巨树䗛属。模式产地为海南尖峰岭。
+- [异瘤䗛属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-344a231af1.html) — 异瘤䗛属（学名：Orestes）也称瘤竹節蟲屬，是䗛目（竹节虫目）异翅䗛科瘤䗛亚科的一个属，分布于东南亚和东亚等地。
+- [广西瘤䗛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ccb97ac5b9.html) — 广西瘤䗛（学名：Orestes guangxiensis）也称广西异瘤䗛、广西瘤竹节虫，一种分布于中华人民共和国华南地区的昆虫，隶属于异翅䗛科异瘤䗛属。模式产地为广西隆安县龙虎山。
+- [仿圆筒䗛属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1aa7cf933a.html) — 仿圆筒䗛属（学名：Paragongylopus），是䗛目（竹节虫目）杆䗛科（杆竹节虫科）的一个属，分布于中国和越南、泰国等地。
+- [褐脊瘤胸䗛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e164478dc7.html) — 褐脊瘤胸䗛（学名：Trachythorax fuscocarinatus），一种分布于中华人民共和国海南省尖峰岭地区的昆虫，是长角棒䗛科瘤胸䗛属的一种。本种在2023年被收录入《有
+- [达䗛属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1f39e899b0.html) — 达䗛属（学名：Dajaca），是䗛目（竹节虫目）柄翅䗛科的一个属，分布于东南亚及中华人民共和国华南地区。
+- [埃蛾蜡蝉属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-272e3c8926.html) — 埃蛾蜡蝉属（学名：Exoma），是半翅目蛾蜡蝉科的一个属，分布于海地及中华人民共和国等地区。
+- [旌翅颜蜡蝉属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aae6398f08.html) — 旌翅颜蜡蝉属（学名：Ancyra），是半翅目颜蜡蝉科的一个属，分布于东南亚等地区。
+- [琥珀蝉属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e614fb608.html) — 琥珀蝉属（学名：Ambragaeana）半翅目蝉科斑蝉族的一属，分布于东洋区，模式种为琥珀蝉。
+- [拟红眼蝉属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cb72bbad70.html) — 拟红眼蝉属（学名：Paratalainga）半翅目蝉科斑蝉族的一属，分布于东洋区，模式种为网翅拟红眼蝉。
+- [藏管尾犁胸蝉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-67a6ca2886.html) — 藏管尾犁胸蝉（学名：Darthula xizangensis）也作藏管尾角蝉，一种于中国西藏自治区林芝市察隅县下察隅镇发现的昆虫，是犁胸蝉科（刻角蝉科）管尾犁胸蝉属的一种，为中国特
+- [海南杆䗛猎蝽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fdda0fa338.html) — 海南杆䗛猎蝽（学名：Ischnobaenella hainana），一种分布于中国海南岛的昆虫，是猎蝽科蚊猎蝽亚科杆䗛猎蝽属的一种。本种是中国昆虫学家萧采瑜于1965年描述发表，模
+- [华盲蛇蛉属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-abb7de8d5d.html) — 华盲蛇蛉属（学名：Sininocellia），是蛇蛉目盲蛇蛉科的一个属，为中国特有属，是目前已知现存体型最大的一类蛇蛉。模式种为硕华盲蛇蛉。
+- [双节行军蚁属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bd4ff57feb.html) — 双节行军蚁属（学名：Aenictus）是蚁科的一属。本屬螞蟻因蟻后結節為一節，工蟻卻有兩節結界而得名“雙節行軍蟻”。
+- [穴甲科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ddc9a1c5a7.html) — 穴甲科（学名：Bothrideridae），又名寄甲科、長蕈蟲科，是昆虫纲鞘翅目瓢虫总科中的一科，共27个属。该科昆虫通常生于树皮下，其幼虫通常为寄生性，多寄生于蛀木甲虫幼虫。
+- [木盲切叶蚁](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9be2f15c80.html) — 木盲切叶蚁（学名：Carebara lignata），是切叶蚁亚科，盲切叶蚁属之下的一个物种。
+- [恐猛蚁属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-baf548b24e.html) — 恐猛蚁属（学名：Dinoponera，英文俗名：tocandiras, giant Amazonian ants, giant hunting ants）又称恐针蚁属或巨猎猛蚁，隶
+- [原直翅目](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5b0b596425.html) — 原直翅目（學名：Protorthoptera）是古生代已滅絕的一目昆蟲，是新翅下綱基底的側系群。牠們生存於石炭紀晚期，是已知最早的有翅膀昆蟲。牠們是所有其他复新翅类的祖先。牠們的小
+- [蟲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e30759e1b6.html) — 虫、俗称虫子，是一种在生态素养的语境下对节肢动物及其他诸多小型无脊椎动物的统称。这一词汇与汉语中属虫部的汉字动物名息息相关，其指代范畴同时涵盖了蜘蛛、昆虫、潮虫、蜈蚣、蛞蝓、蜗牛、
+- [叉帶棉紅蝽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-368b7e4368.html) — 叉帶棉紅蝽（學名：Dysdercus decussatus），又名叉紋赤星蝽象，是紅蝽科棉紅蝽屬下的一個昆蟲物種。
+- [花蓮暮蟬](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0df491c163.html) — 花蓮暮蟬（学名：Tanna karenkonis）为蟬科暮蟬屬下的一个种，成蟲於每年7月出沒，常見於中、低海拔山區，分布於花蓮的華綠溪、天祥、瑞穗紅葉溫泉等處，具趨光性，臺灣特有種
+- [胸段](https://feng20100326.github.io/obscure-knowledge/entries/wiki-60a5c684cb.html) — 胸段（thorax of the hexapod）又称胸部，是昆蟲體軀的第二体段（second tagma）或中间体段，为运动中心，其連接頭段、腿、翅以及腹段；這個部位在其他的節肢
+- [茶角盲蝽](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14c784acc6.html) — 茶角盲蝽（學名：Helopeltis theivora）是半翅目盲蝽科角盲椿屬之下的一個物種。该种是一种重要的吸汁害虫，广泛分布于热带茶区，对茶树种植造成严重危害。
+- [并胸腹节](https://feng20100326.github.io/obscure-knowledge/entries/wiki-edd8d5770f.html) — 并胸腹节（propodeum，propodeon）是膜翅目细腰亚目昆虫（例如黄蜂、蜜蜂以及蚂蚁等）腹部第一腹节向前与胸部合并的特征。并胸腹节上有一对气门，后部明显缩小，在关节后连接
+- [单带跳螳](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64b10283a8.html) — 单带跳螳（学名：Ameles fasciipennis）是意大利特有及绝灭的一种螳螂。
+- [印度谷螟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3129ef7f30.html) — 印度谷螟（學名：Plodia interpunctella），也作印度谷蛾、印度螟蛾等，是螟蛾科谷斑螟属的一个种，以谷物为食，全世界范围均有分布。该螟蛾虽然名称中带有“印度”二字，
+- [袋衣蛾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-46f3dd5f48.html) — 袋衣蛾（學名：Tineola bisselliella），也称衣蛾、幕衣蛾、织网衣蛾，是蕈蛾科袋衣蛾屬下的两个物种之一。该物种的幼虫喜欢食用羊毛、毛皮、皮衣、毛呢衣服、鱼粉及乾肉等
+- [蓝鞘大步甲](https://feng20100326.github.io/obscure-knowledge/entries/wiki-597d84b664.html) — 蓝鞘大步甲（学名：Carabus cyaneogigas）也称蓝鞘布甲，一种分布于中华人民共和国广东等地区的鞘翅目昆虫，隶属于步行虫科大步甲属（步甲属、步行虫属）切鞘亚属（Apot
+- [毛斑蛾科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-72ca8ea89f.html) — 毛斑蛾科（學名：Phaudidae）是鱗翅目昆虫之下的一個科，斑蛾總科的成員。臭名昭著的朱紅毛斑蛾（Phauda flammans）正是本科物種。
+- [苎麻夜蛾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-44c0578a39.html) — 苧麻夜蛾（學名：Arcte coerula）是一種夜蛾科的昆蟲。幼蟲以蕁麻科的長葉水麻、苧麻或構樹等植物為食。
+- [汤姬蜂属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce2fcf6ecc.html) — 汤姬蜂属（学名：Townesia）是姬蜂科下的一个属。
+- [原绵介壳虫属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-730e06d8a4.html) — 原绵介壳虫属（学名：Protopulvinaria）为介壳虫科的一个属。
+- [腺养胎生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cf1e55d509.html) — 腺养胎生（Adenotrophic viviparity）是虱蝇总科（Hippoboscoidea）、墨丽蝇亚科（Mesembrinellinae）等昆虫的一种繁殖方式。
+- [灰帶蛾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5aaf6eb190.html) — 灰帶蛾（學名：Apona fuliginosa），為臺灣特有的帶蛾科物種，由日本蛾類研究者岸田泰則於1993年發表為新物種，模式產地花蓮大禹嶺，正模式與副模式標本存放於日本國立自然
+- [斯坦蛛属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-208cc1d676.html) — 斯坦蛛属（学名：Stenaelurillus）是跳蛛科的一属。
+- [圆裳蜉蝣科](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4614f72336.html) — 圆裳蜉蝣科（学名：Baetiscidae）是蜉蝣目下的一个科。
+- [拟污天牛属](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c3f61e1e7b.html) — 拟污天牛属（学名：Moechohecyra），是鞘翅目天牛科的一个属，分布于印度、缅甸、老挝、越南、印度尼西亚及中国云南等地。
+
 ### 建築小作品（85 条）
 - [建筑光学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6d138de978.html) — 建筑光学是建筑物理的一个组成部分。主要研究建筑内部的天然光和人工光的照明，创造良好的光环境。
 - [動線](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ffef73298f.html) — 動線，是建築與室內設計的用語之一。意指人在室內室外移動的點，連合起來就成為動線。優良的動線設計在博物館等展示空間中特別重要，如何讓進到空間的人，在移動時感到舒服，沒有障礙物，不易迷
@@ -3238,6 +3290,58 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [夏侯恩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-66cd150de1.html) — 夏侯恩，是《三国演义》中的虚构人物，曹操爱将。
 - [張普](https://feng20100326.github.io/obscure-knowledge/entries/wiki-591549720b.html) — 張普，是《三国演义》中的虚构人物，石亭之战时曹休部下将軍。
 
+### 2MASS天体（68 条）
+- [CGCG 049-033](https://feng20100326.github.io/obscure-knowledge/entries/wiki-14e7c4cbab.html) — CGCG 049-033是在星座巨蛇座，距離地球6億8千萬光年的一個橢圓星系。它是阿貝爾2040星系團的中心星系（BCG）。
+- [奚仲增五](https://feng20100326.github.io/obscure-knowledge/entries/wiki-64558ba9bd.html) — 奚仲增五（HD 189276）是位於北天星座天鵝座的一顆恆星，位於星座北部邊界靠近天龍座之處。它呈橙色，視星等為4.98，肉眼隱約可見。根據視差，這顆恆星距離太陽大約820 光年，
+- [宗正增二](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a6fa8a2577.html) — 宗正增二（蛇夫座σ），來自「σ Ophiuchi」的拉丁化，是在天球赤道星座蛇夫座的一顆單獨的巨大橘色恆星。它的視星等為4.31等，其亮度足以用肉眼看見微弱的光點。從地球上看，每年
+- [2MASS 0415-0935](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bcb3174a10.html) — 2MASS J04151954-0935066（编号简写为2MASS 0415-0935）是位于波江座中的一颗棕矮星，距离地球大约18.7光年。它于2002年由亚当·J·布甘森尔（
+- [葛利斯293](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d16d9e0b7d.html) — 葛利斯293（Gliese 293），或稱為L 97-12、WD 0752-676、LHS 34，是一顆地球附近的白矮星，是位於飛魚座的單一白矮星。
+- [克卜勒444](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5eb4da2608.html) — 克卜勒444（Kepler-444，或稱為KOI-3158、KIC 6278762、2MASS J19190052+4138043、BD+41 3306）是一顆年齡約118億年（約
+- [EPIC 204278916](https://feng20100326.github.io/obscure-knowledge/entries/wiki-baa84815dd.html) — EPIC 204278916是一顆位於天蠍座的主序前星，是一顆年齡約500萬年的M1紅矮星。該恆星是天蠍-半人馬星協的次集團上天蠍星協的成員星。EPIC 204278916的半徑為
+- [K2-138](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f41f1a4e7e.html) — K2-138，或稱為EPIC 245950175，並有非正式名稱EE-1，是體積較大的一顆早期K型主序星，並有最多6顆由公民科學家發現的行星存在。2017年4月初在宇宙動物園的Ex
+- [格利泽514](https://feng20100326.github.io/obscure-knowledge/entries/wiki-137839fe7d.html) — 格利泽514，又稱BD+11 2576或HIP 65859, 是一顆位於處女座的紅矮星，距離太陽約24.87光年。
+- [2MASS J21392676+0220226](https://feng20100326.github.io/obscure-knowledge/entries/wiki-185f1ae0c2.html) — 2MASS J21392676+0220226，簡稱為2MASS 2139，是一顆距離地球約33.7光年的棕矮星，位於寶瓶座。該棕矮星由2微米全天巡天計劃發現。它的光度變化相當快速
+- [克卜勒62](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5ca88259f2.html) — 克卜勒62（Kepler-62）是一顆位於天琴座，體積較太陽小的光譜K型恆星，距離地球約1200光年。該恆星位於美國太空總署以凌日法搜尋太陽系外行星的克卜勒太空望遠鏡觀測視野內。2
+- [克卜勒69](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0fadfc1536.html) — 克卜勒69（Kepler-69，舊稱KOI-172，或2MASS J19330262+4452080、 KIC 8692861），是一顆天鵝座內與太陽相似的黃矮星，距離地球約270
+- [MWC 349](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9728507109.html) — MWC 349是在天鵝座的一對聯星（可能是三合星）系統。它的特性仍有爭議，它可能是一顆質量巨大、亮度極高的恆星，也可能是一顆非常年輕、亮度較低的赫比格Ae/Be星。 MWC 349
+- [HIP 85605](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70dd1e89d8.html) — HIP 85605是一顆位於武仙座的主序星，視星等11.03。它的光譜可能是M型或K型，距離太陽約18—28光年（5.6—8.5秒差距）。該恆星先前被認為是較亮恆星HIP 8560
+- [鹿豹座MY](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f80521a8c2.html) — 鹿豹座MY（MY Camelopardalis，縮寫MY Cam），是位於疏散星團阿里坎特1（Alicante 1）內的一組聯星，在天球上位於鹿豹座，距離地球約13,000 ly（
+- [2MASS J2126–8140](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a24d36ce2d.html) — 2MASS J21265040−8140293，或稱為2MASS J2126−8140，是一顆環繞紅矮星TYC 9486-927-1的太陽系外行星，距離地球24.75± 4.25秒
+- [TRAPPIST-1](https://feng20100326.github.io/obscure-knowledge/entries/wiki-47df56c2e8.html) — TRAPPIST-1，即 2MASS J23062928-0502285，是一顆表面溫度極低的超冷紅矮星，距離地球約39.13光年（12.0秒差距），天球上位於寶瓶座。2017年2
+- [K2-72](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a677dabeb0.html) — K2-72，即2MASS J22182923-0936444，是一顆位於寶瓶座的紅矮星，距離地球約227光年（70秒差距）。該恆星旁已發現四顆體積較地球小的太陽系外行星，並且其中兩
+- [鹿豹座Z](https://feng20100326.github.io/obscure-knowledge/entries/wiki-19ab5a5f4d.html) — 鹿豹座Z（Z Cam）是在北天星座鹿豹座的一顆激變型變星的恆星系統。它的視星等在9.8和14.5之間變化，是鹿豹座Z型變星：矮新星家族的原型恆星之一，它在寧靜時的亮度介於最大值和最
+- [KIC 9832227](https://feng20100326.github.io/obscure-knowledge/entries/wiki-be60ba7bb8.html) — KIC 9832227是在天鵝座的一個密接聯星系，距離大約2,060光年。 它也被確定為一顆食雙星，其軌道週期接近11小時。
+- [KSw 71](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9d15950164.html) — KSw 71是一顆高速自轉的扁橢球體恆星，該恆星是光譜型K型的巨星，半徑超過太陽10倍，被認為是兩顆距離極近的聯星系統成員恆星合併後形成。KSw71和其他南瓜形狀的恆星是由克卜勒太
+- [HD 186302](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cfb5faf889.html) — HD 186302，即HIP 97507，是一顆在天球上位於孔雀座的恆星，距離地球約184光年（56秒差距），視星等8.76。該恆星非常類似光譜型為G2V的太陽。
+- [格利澤367](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95c5b749a0.html) — 格利澤367（GJ 367）是在船帆座，距離地球31光年（9.5秒差距） 的一顆紅矮星。它被懷疑是一顆振幅為0.012星等、週期為5.16年的變星。2015年的一項恒星多樣性調查未
+- [巨蟹座EI](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3aa0250b51.html) — 巨蟹座EI，又稱為G 9-38或 GJ 1116，此恆星系統是由兩顆位於巨蟹座的紅矮星組成。該系統相對較近，距太陽16.8光年。 該系統具有非常高的恆星耀斑活動，平均每小時有五次耀
+- [格利泽251](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d7a0906902.html) — 格利泽251，也被稱為HIP 33226 or HD 265866，是一顆位於雙子座的恆星，也是這個星座中最近的恆星，距離太陽系約18光年。 它位於與御夫座的邊界附近，距離亮星五諸
+- [格利泽784](https://feng20100326.github.io/obscure-knowledge/entries/wiki-283bca6682.html) — 格利泽784 是一顆位於望遠鏡座的紅矮星，可能擁有一顆系外行星伴星。這顆恆星發出的光線太微弱，肉眼無法看到，視星等為 7.96。 根據視差確定格利泽784距離太陽20.1光年，並以
+- [LP 944-20](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ece51671a9.html) — LP 944-20是位於天爐座的一顆光譜類型為M9非常暗淡的棕矮星，距離太陽系20.9光年。視星等為18.69，近星研究會上列出的恆星中最暗淡的恆星之一。
+- [2MASS 1507-1627](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aaf0873af1.html) — 2MASS J15074769−1627386 (也縮寫為 2MASS 1507−1627) 是位於天秤座的一顆棕矮星，距離地球約24.1光年。屬於光譜等級L5；它的表面溫度為1,
+- [格利澤486](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d0f530d68b.html) — 格利澤486，又稱為Wolf 437，是一顆位於處女座的紅矮星。表面溫度約3340K。格利澤486的重元素濃度與太陽相似，金屬豐度Fe/H 指數約為0.07。它被懷疑是一顆耀星，儘
+- [2MASS J03480772−6022270](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2972a12491.html) — 2MASS J03480772−6022270 (簡寫為 2MASS J0348−6022)是一顆光譜分類為T7的棕矮星，位於網罟座，距離太陽約29光年。自轉週期為1.08小時，是
+- [天鸽座AP](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1f09b8a1d.html) — 天鸽座AP，又稱AP Col，是位於天鸽座的一顆前主序星。在過去的15年中一直對其進行研究，但最近發現它非常年輕且接近地球。它已被公認為距離地球最近的年輕恆星。
+- [天鵝座Q](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6f24e4bc2b.html) — 天鵝座Q（Q Cyg），是位於天鵝座的一顆恆星。它也被稱為「1876年天鹅座新星」、「NGC 7114」和「HR 8296」。天鹅座新星位於天鹅座西北部，與蝎虎座接壤。
+- [BD+40°4210](https://feng20100326.github.io/obscure-knowledge/entries/wiki-12abcea7f5.html) — BD+40°4210是位於星座天鵝座的一顆熾熱、明亮的超巨星。它是 天鵝座OB2星協的成員，也是亮藍變星的候選者。
+- [北冕座T](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0e0f74de0.html) — 北冕座T（T Coronae Borealis，縮寫T CrB）是位於星座北冕座的一顆再發新星。它最早是由約翰·伯明罕 (天文學家)在1866年爆發時發現的，然而它早些時候被觀測到
+- [WOH G64](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3d3871d57d.html) — WOH G64（IRAS 04553-6825）是位於南天星座劍魚座的銀河系衛星星系，大麥哲倫星系（LMC）中，一顆不尋常的紅超巨星。它是具有明確半徑的已知最大恆星。它是最亮和最大
+- [2MASS 0727+1710](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ec27ff98c.html) — 2MASS J07271824 +1710012（简称2MASS 0727+1710）是一颗位于双子座的棕矮星，距离地球29.6光年。它是在2002年由 Adam J. Bourg
+- [2MASS 1835+3259](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ab32b592a.html) — 2MASS 1835+3259（编号全称是2MASSI J1835379+325954）是一颗临近太阳系的棕矮星，光谱分类为M8.5型，\位于天琴座中。它的发现正式宣布于2003年
+- [克卜勒40](https://feng20100326.github.io/obscure-knowledge/entries/wiki-34f610b7e0.html) — 克卜勒40（Kepler-40），舊稱 KOI-428，是一顆位於天鵝座的光譜類型 F 型的恆星。該恆星目前已知至少擁有一顆行星，即克卜勒40b。克卜勒40的質量大約是太陽的1.5
+- [克卜勒138](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5071354ff4.html) — 克卜勒-138，也稱為KOI-314，是位於天琴座的一顆紅矮星，距離地球219光年。它位於美國國家航空暨太空總署的開普勒任務，利用行星凌探測恆星的行星及其衛星的克卜勒太空望遠鏡視場
+- [HD 93205](https://feng20100326.github.io/obscure-knowledge/entries/wiki-07c767ca7d.html) — HD 93205或稱為船底座V560（V560 Carinae）是一個位於船底座星雲內的船底座聯星。該聯星系統包含兩個大質量的O型恆星，軌道週期6日。質量較高的成員星光譜型 O3V
+- [2MASS J1119–1137](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b0a012daef.html) — 2MASS J11193254–1137466 (AB)，常簡稱為2MASS J1119–1137，是由2顆行星質量天體組成的聯星系統，距離地球約86±23光年，在天球上位於巨爵座
+- [LHS 1140](https://feng20100326.github.io/obscure-knowledge/entries/wiki-190ad46aeb.html) — LHS 1140是一颗位于鲸鱼座的红矮星，有2颗行星围绕其公转，分別是超级地球LHS 1140 b、LHS 1140c 和一顆未確認的LHS 1140d 。「LHS」是Luyten
+- [BAT99-116](https://feng20100326.github.io/obscure-knowledge/entries/wiki-71858243d4.html) — BAT99-116(也被称为Melnick 34或Mk34)是一颗拥有极高质量和光度的沃尔夫-拉叶星，它位于大麦哲伦星系的剑鱼座30复合体(也被称为蜘蛛星云：NGC 2070)内靠
+- [金牛座CI](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b634792723.html) — 金牛座CI（CI Tauri）是一顆年齡只有約200萬年的年輕恆星，距離地球約500光年，在天球上位於金牛座。2016年，天文學家在該恆星旁發現一顆行星金牛座CIb（CI Taur
+- [HD 21749](https://feng20100326.github.io/obscure-knowledge/entries/wiki-aff6620e55.html) — HD 21749（即HIP 16069，2MASS J03265922-6329569），是一顆在天球上位於网罟座的橙矮星，質量約太陽的0.68倍，距離地球約53光年（16秒差距）
+- [TOI-178](https://feng20100326.github.io/obscure-knowledge/entries/wiki-176f9a995e.html) — TOI-178是在玉夫座這個星座中的一個行星系，在一系列拉普拉斯共振中至少有五顆行星，而且還可能有第六顆。這是在行星系統中發現最長的共振鏈之一。這個系統的行星，在密度上也有不尋常的
+- [葛利澤588](https://feng20100326.github.io/obscure-knowledge/entries/wiki-70315463f1.html) — 格利澤588是一顆鄰近的紅矮星，光譜類型M2.5，位於豺狼座，距離地球19.34光年。它發出的光通量非常穩定，沒有可檢測到的脈動。
+- [KOI-5](https://feng20100326.github.io/obscure-knowledge/entries/wiki-1fb8c2b46b.html) — KOI-5是一個三合星系統，成員分別是KOI-5A、KOI-5B、和KOI-5C，與地球的距離為1,870+70−光年。
+- [格利泽3323](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4927879644.html) — 格利泽3323 (GJ 3323, 也稱為LHS 1723) 位於波江座的一顆單星。 它肉眼不可見，視星等為12.20。視差測量給出的距離估計為距太陽17.5光年。它正以 +42.
+- [小犬座YZ](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7d485ecf7d.html) — 小犬座YZ 是位於小犬座中的一顆紅色恆星。視星等為11.15，肉眼無法看到它。目前，這顆恆星正以+26.5公里/秒的日心徑向速度向更遠的地方移動。大約162,000年前，當它以10
+
 ### 發育生物學（65 条）
 - [发育生物学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-17419b3b67.html) — 发育生物学（英語：developmental biology）是对动物和植物生长与发育过程进行科学研究的学科。该领域的研究范畴还涵盖了再生、无性繁殖、变态发育，以及成体生物体内干细
 - [完全变态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9f8f68abc5.html) — 全变态（holometabolism）或完全变态（complete metamorphosis），又称间接变态（indirect metamorphosis），是昆蟲發育的一種類型
@@ -3256,102 +3360,6 @@ Claude Desktop 把上面这段写进 `claude_desktop_config.json`；Claude Code 
 - [原線](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c123d2e4c7.html) — 原線（primitive streak、又可稱為原條、原痕），是許多動物早期胚胎具有的構造，存在於鳥類、哺乳類、爬蟲類胚胎發育的過程中。
 - [同源基因](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e746d38bae.html) — 同源基因（Homeotic gene）是定義身體各部份組成的基因。對細胞分裂很重要的Hox基因和ParaHox基因便是其中的例子。在ABC模型中帶有的MADS盒蛋白基因是另一個例子
 - [葉形幼體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-996f2ffc8f.html) — 葉形幼體（phyllosoma）指無螯下目下的現存的蝦的幼體階段。 這種透明的幼體瘦而扁平，有長足。這一階段可能持續數年之久，最終葉形幼體可以長到很大。 龍蝦的葉形幼體在變成底棲的
-- [追赶性生长](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7ec65d9493.html) — 追赶性生长（catch-up-growth）又称补偿生长(Compensatory growth)。1963年，Prader A等用于描述儿童因病理因素，特别是营养缺乏而导致生长迟
-- [再生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-45238c9e08.html) — 在生物学中，再生是指由基因组、细胞、微生物和生态系统对在自然环境下所造成的自身损伤的一种重建、恢复和发育的过程。从细菌到人类，任何物种都有再生能力。再生可以是完全性再生，即损伤后由
-- [骨塑型蛋白](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c555e8854e.html) — 骨形态发生蛋白（bone morphogenetic protein，BMPs）又称骨塑型蛋白、骨形态生成蛋白、骨成形性蛋白，是一群由成骨细胞产生且具有促进骨形成作用的生长因子，属
-- [原腸胚形成](https://feng20100326.github.io/obscure-knowledge/entries/wiki-141f6e76c7.html) — 原腸胚形成（gastrulation）又称原肠作用，是早期胚胎由囊胚形成原肠胚的发育阶段或过程。在此作用（形成）期间，囊胚表面一定区域的细胞会迁移到胚胎内部，且分化形成内、中、外三
-- [卵子发生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8bfaf5f04e.html) — 卵子发生（英語：Oogenesis、ovogenesis或oögenesis）是一個從卵原細胞經過有絲分裂、減數分裂、並在受精卵中形成卵細胞的過程。
-- [畸形学](https://feng20100326.github.io/obscure-knowledge/entries/wiki-349f141795.html) — 畸形学（英語：Teratology）是研究生理上發展缺陷的学科。人们常常认为它就是研究人类先天性障碍的，但是其实畸形学的覆盖面比这个广得多。除了先天发育之外，它也研究其他的生命阶段
-- [體細胞中的同源染色體配對](https://feng20100326.github.io/obscure-knowledge/entries/wiki-60eaa138e2.html) — 體細胞中的同源染色體配對與早期的減數分裂配對類似，已在雙翅目昆蟲（如黑腹果蠅）與芽殖酵母中觀察到這一現象。在哺乳動物中除了幹細胞幾乎沒有配對現象的產生，並且幹細胞中的配對是受到生長
-- [形态发生](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a1a590262c.html) — 形态发生（希臘語：μορφογένεση，字面意思是"形状的开始"）是导致一个细胞、组织或生物体发展形态的生物过程。它和细胞生长的调控、细胞分化模式的调控被視為发育生物学的三个基本
-- [河马信号通路](https://feng20100326.github.io/obscure-knowledge/entries/wiki-24bfe2a723.html) — 河马信号通路（英語：Hippo signaling pathway）是一种进化上保守的激酶级联信号通路，在调控器官大小、细胞增殖、凋亡、干细胞自我更新以及组织再生中发挥核心作用。该
-- [TAZ](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5e4353cf59.html) — TAZ（英语：Transcriptional coactivator with PDZ-binding motif，中文名：具PDZ结合基序的转录共激活因子）化学式为：C1902H
-- [蛹](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74592c7a70.html) — 蛹是指一些昆虫从幼虫变化到成虫的一种过渡形态。這個階段只會在完全變態的昆蟲出現，如蝴蝶及蛾（鱗翅目）、甲蟲（鞘翅目）、蒼蠅（雙翅目）與蜂、黃蜂及螞蟻（膜翅目）。這個階段是在幼蟲後及
-- [细胞分化](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9328fad199.html) — 细胞分化（英語：cellular differentiation）在发育生物学中，指的是在多细胞生物中，一个干细胞在分裂的时候，其子细胞的基因表達受到调控，例如DNA甲基化，变成不
-- [胚胞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4540811034.html) — 胚胞（blastocyst）又称胚泡，是特指哺乳動物受精卵卵裂的過程中所形成的球形囊泡狀幼胚；胚胞由桑葚胚中央出腔形成。胚胞結構由內細胞群（inner cell mass, ICM
-- [分节 (生物)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f095019fe9.html) — 分节（英語：segmentation）在生物学中是指某些动物和植物体制被划分为一系列线状重复单元（即体节）的现象，这些单元之间可能相互连接，也可能独立。本文重点讨论动物体制的分节，
-- [成體](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f48ccacf8f.html) — 成体（adult）是躯体各部位已發育完成，具有生殖能力的動物個體；反之，与其相对者，称为幼体、亚成体。
-- [胚层](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a136b536b8.html) — 胚層（germ layer）亦稱為生殖上皮，但較少使用，是動物胚胎形成時的一群細胞。所有動物都具有胚層，其中脊椎動物的三胚層構造特別顯著，而海綿動物的胚層最為簡單。真后生动物（比海
-- [羊水](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7acb2ac153.html) — 羊水（amniotic fluid，waters）又称胎水，是羊膜囊内的液体，胎儿被其包围并在其中发育，可减缓外来的冲击，分娩时有润滑产道的作用。
-- [胚胎发育](https://feng20100326.github.io/obscure-knowledge/entries/wiki-306ad3a0cc.html) — 胚胎發生（英語：embryogenesis）也稱為胚胎形成或胚胎發育，是胚胎構造由簡單到複雜的過程。最早的起源是經由單套染色體的細胞--卵子與精子--受精而形成，或是經由無性繁殖（
-- [演化發育生物學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-592d91f085.html) — 演化发育生物学（evolutionary developmental biology，evo-devo）简称演化发生学，是研究生物体发育过程和演化历史之间关系的学科，也是由于分子遗
-- [受精](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdd6ddecb7.html) — 受精（fertilization）也稱作配子結合（syngamy）或受胎（impregnation），指來自同一物種的生殖細胞（配子）結合並形成新生物個體的過程。對動物來說，這個過
-- [繭](https://feng20100326.github.io/obscure-knowledge/entries/wiki-706a9a33d1.html) — 繭是昆蟲在蛹期時，蛹外的橢圓形絲質構造。
-- [多細胞生物](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4ac1599c75.html) — 多细胞生物（英語：multicellular organism）是指由多个、分化的细胞组成的生物体，其分化的细胞各有不同的、专门的功能。大多数可以使用肉眼看到的生物是多细胞生物。所
-- [同源框](https://feng20100326.github.io/obscure-knowledge/entries/wiki-df1b35f223.html) — 同源（异形）框（英語：Homeobox），或稱「同源匣」是某些影響動物、真菌及植物發育的基因所擁有的一段DNA序列，擁有同源框的基因稱作同源异形基因，統稱同源异形基因家族。
-- [半变态](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c5000d4844.html) — 半变态（英語：hemimetabolism）或渐变态（paurometabolism），又稱不完全變態（incomplete metamorphosis）或直接变态（direct 
-- [幼态延续](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ce835021a4.html) — 幼态延续（Neoteny，/niˈɒtəni/），也称为年轻化，是指一种有机体，通常是动物，其生理或躯体发育的延迟或减缓。现代人类的幼态延续现象比其他灵长类动物更为显著。在前发生或
-- [個體發生學](https://feng20100326.github.io/obscure-knowledge/entries/wiki-de3247b93d.html) — 個體發生學（英语：Ontogeny），或稱做形態發生学，是描述一個生命體從受精卵到成體的起源和發育。個體發生學在發育生物學、發展心理學和發展生理學中被研究。
-- [人類生殖科技管理局](https://feng20100326.github.io/obscure-knowledge/entries/wiki-74f8b82943.html) — 人類生殖科技管理局（英語：Council on Human Reproductive Technology）是一個香港法定組織，於2000年11月17日根據《人類生殖科技條例》（第
-- [可愛](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d8db4f18db.html) — 可愛是一個主觀的詞彙，描述了一種通常與青春和外表相關的吸引力，也是行為學中的科學概念和分析模型，最初由康拉德·洛倫茲（Konrad Lorenz）等提出。洛倫茲提出嬰兒圖式（英語：
-- [受精卵](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f2c7b82dd7.html) — 受精卵（zygote、合子）在发育生物学中用来描述生物的第一阶段，此时它只是一个单细胞。这个词也会被较为宽松地运用于经过最初几分裂后的细胞，虽然严格地讲这一阶段应称为卵裂球（分裂球
-- [原肠胚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2cab7e1078.html) — 原肠胚（gastrula）是动物胚胎發育的一个阶段。
-- [抗米勒管激素](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8b8808f427.html) — 抗米勒管激素（anti-Müllerian hormone，AMH）又稱米勒管抑制激素（Müllerian-inhibiting hormone，MIH）、抗穆勒氏管激素，化学式为
-- [生殖毒性](https://feng20100326.github.io/obscure-knowledge/entries/wiki-457a8b1e16.html) — 生殖毒性（英語：reproductive toxicity）是指特定化學、物理或生物因子對男性和女性生育力以及子代發育產生致畸影響的潛在風險。生殖毒性物質會對性功能、卵巢功能衰竭、
-- [原坑](https://feng20100326.github.io/obscure-knowledge/entries/wiki-912d63e531.html) — 原坑是原結中央的凹陷處。與未來脊索相連接，屬於原線的一部份（原線最末端）。
-
-### 宝石（64 条）
-- [奥长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d9c796a923.html) — 奥长石（英語：Oligoclase），又称更长石，旧称钠钙长石，是一种属于斜长石的造岩矿物，其化学成分、晶体和物理特征方面介于钠长石（NaAlSi3O8）和钙长石（CaAl2Si2
-- [倍长石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-77f3245d26.html) — 倍长石（英語：Bytownite）是斜长石固溶体系列中一种富含钙的长石矿物，其成分介于钙长石和富拉玄武岩之间。通常将其定义为含有70%至90%的钙长石（化学式：(Ca0.7-0.9
-- [珊瑚](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c8f637e682.html) — 珊瑚，在生物分類學上被泛指为屬於刺絲胞動物門（學名：Cnidaria）珊瑚纲（學名：Anthozoa）的一類海生無脊椎動物，其涵蓋现代的海葵、石珊瑚、红珊瑚以及已灭绝的四射珊瑚、横
-- [璧](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e056c6b7ea.html) — 璧是中国古代用于祭祀的玉质环状物，凡半径是空半径的三倍的环状玉器称为璧。《尔雅》云：“肉倍好谓之璧，好倍肉谓之瑗，肉好若一谓之环。”，所谓肉是指边，好是指孔。实际上这一比例仅仅是理
-- [柯巴脂](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8c0b0c8b57.html) — 柯巴脂是一种天然树脂，僅採集自bursera屬部分品種植物汁液。这个术语特指前哥伦布时期中部美洲文化中用于美洲薩滿文化仪式烧香和其他用途的芳香类树脂。其樹脂中含有芳香劑及自然抗生素
-- [中長石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-db31fe7183.html) — 中長石（英語：Andesine）
-- [斜硅镁石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e7f828d039.html) — 斜硅镁石（英語：Clinohumite）是矽鎂石組中少見的成員，根據化學式(Mg, Fe)9(SiO4)4(F,OH)2，是矽酸鎂的一種。該分子式可以認為是四顆橄欖石Mg2SiO4
-- [琥珀](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ed0cd46de.html) — 琥珀是松科松屬植物的樹脂化石，其狀態透明似水晶，色澤如瑪瑙。不透明的琥珀又稱蜜蠟，蠟狀的光澤和質感為其特色。自新石器時代開始，它的美就被人們讚譽。琥珀能製成各種各樣裝飾品，是從古至
-- [氟磷灰石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e0713292b0.html) — 氟磷灰石（英語：Fluorapatite）是一種磷酸鹽礦物，化學式為Ca5(PO4)3F。氟磷灰石是一種硬性無色的六方晶體，但個別出土礦物樣本可因雜質而呈其他顏色。氟磷灰石為最常見
-- [寶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2ddf4b0578.html) — 寶石是被切割、打磨、抛光的礦物、石料、土化物體，為收集品、收藏品或穿著裝飾之用。
-- [天珠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd9b99bc2d.html) — 天珠，藏语称思（藏語：གཟི།，威利转写：dzi），是一種鑲蝕瑪瑙珠飾。目前詳細產地及出處不明。有些說法稱它們原本产自印度。
-- [和阗玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-4f58ee0505.html) — 和闐（tián）玉，又稱和田玉，古名崑崙玉，原產西域莎車國、于闐國（今中国新疆维吾尔自治区和田地区），是一種軟玉石品種，已有一千多年歷史，《史記·大宛列傳》：“漢使窮河源，河源出于
-- [樞要寶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dac8f92111.html) — 樞要寶石（英語：cardinal gems）指的是西方傳統上認為最重要的五種寶石。樞要寶石的稱呼由來已久可追溯至古代，指的都是古時候罕見或有宗教儀式用途的寶石。 在古代，這五種寶石
-- [磷灰石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-95d0772cc2.html) — 磷灰石是一类含钙的磷酸盐矿物总称，其化学成分为Ca5(PO4)3(F,Cl,OH)，其中含CaO为55.38%，含P2O5为42.06%，含F为1.25%，含Cl为2.33%，含H
-- [珍珠](https://feng20100326.github.io/obscure-knowledge/entries/wiki-62a921dd17.html) — 珍珠，或稱真珠，是软体动物（例如牡蛎）產物，硬而圆滑。一般用於首飾、珍宝等行业。
-- [孔雀石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-cec14e0792.html) — 孔雀石（英語：Malachite），又称石绿，是一種碱式碳酸盐矿物，化学式为Cu2(OH)2CO3。这种不透明的绿色带状矿物以单斜晶系结晶，最常见的是在裂缝和深层地下空间中形成葡萄
-- [蓝铜矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-9a03a270f0.html) — 蓝铜矿（英語：Azurite），又称石青，是一种柔软的深蓝色含铜矿物，由铜矿床风化而成。它是一种碱式碳酸盐，化学式为Cu3(CO3)2(OH)2，自古以来就为人所知。在老普林尼的博
-- [菱錳礦](https://feng20100326.github.io/obscure-knowledge/entries/wiki-26656798a4.html) — 菱錳礦（英語：Rhodochrosite）是一種含錳碳酸鹽礦物，化學式為MnCO3。在其稀有的纯净形式中，它通常是玫瑰红色，但不纯的标本可以是粉红色到浅棕色的色调。它的条痕呈白色，
-- [绿玻陨石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-5a7482fd0a.html) — 绿玻陨石(英語：Moldavite，捷克語：Vltavín)，又称为捷克陨石，是一种橄榄绿色或暗绿色的玻璃陨石，可能由德国南部的陨石撞击形成，形成时间约为1500万年前。
-- [假蓝宝石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-97b0335e43.html) — 假蓝宝石（英語：Sapphirine），又称似蓝宝石，是一种稀有矿物。它是一种镁和铝的硅酸盐，化学式为(Mg,Al)8(Al,Si)6O20（以铁为主要杂质）。假蓝宝石因其类似蓝宝
-- [硅钙铀钍矿](https://feng20100326.github.io/obscure-knowledge/entries/wiki-98e7620842.html) — 硅钙铀钍矿（英語：Ekanite）是一种稀有的硅酸盐矿物，化学式为Ca2ThSi8O20或(Ca,Fe,Pb)2(Th,U)Si8O20。它是斯硅钾钍钙石族的成员。它是少数具有天然
-- [韭闪石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-160b3db5b6.html) — 韭闪石（英語：Pargasite）是一種角闪石族中的复杂链硅酸盐矿物，其化学式为NaCa2(Mg4Al)(Si6Al2)O22(OH)2。該礦物首次於1814年在芬兰帕爾加斯被發現
-- [铝硼锆钙石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-6df377c5f8.html) — 铝硼锆钙石（英語：Painite）是一种非常稀有的硼酸盐矿物，化学式为CaZrAl9O15BO3。它最初是由英国矿物学家和宝石商Arthur CD Pain在缅甸发现，他曾将其误认
-- [青金岩](https://feng20100326.github.io/obscure-knowledge/entries/wiki-858fbeb501.html) — 青金岩（拉丁語：Lapis lazuli），又稱為青金石，是一種較為罕有的寶石，為變質岩的一種。在阿富汗的巴达克山，發掘青金石的歷史已經超過6,000年。在古埃及前王朝時期遺址亦可
-- [黄玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4a2d6a769.html) — 黄玉（英语：topaz），也称呼为黄宝石、托帕石，為含有鋁和氟的硅酸盐矿物。由火成岩結晶化過程的最後階段散發出的含氟蒸氣所形成。分佈於巴西、墨西哥、薩克森、蘇格蘭、日本、烏拉山脈及
-- [綠柱石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c1268c37af.html) — 绿柱石（Beryl），一种铍铝硅酸盐矿物，基本化学式为Be3Al2(SiO3)6，其中含有氧化铍（BeO）14.1%，氧化铝（Al2O3）19%，氧化硅（SiO2）66.9%。六方
-- [蛋白石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b670fa5637.html) — 蛋白石（英语：Opal），音译称歐珀、歐泊、澳宝，别称闪山云，是二氧化硅的水合物，成分为SiO2·n H2O，是非晶质结构，无一定外形，断口为贝壳状，主要是二氧化硅的胶体沉淀形成的
-- [方钠石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-d1677568e0.html) — 方钠石（英語：Sodalite），俗稱蓝纹石、蘇打石，為一種網矽酸鹽礦物，被廣泛作為裝飾用的寶石。儘管塊狀的方钠石大多呈現不透明，但是晶體通常是透明到半透明的。和藍方石、黝方石、青
-- [绿松石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-3433d3dbf1.html) — 绿松石，又称松石，也被稱為突厥玉（法文與英語：turquoise）、土耳其石、土耳其玉。是一种水合铜铝磷酸盐矿物，属于磷酸盐矿物。分子结构式：CuAl6(PO4)4(OH)8·4H
-- [巴西石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-dd4556d1af.html) — 巴西石（英語：Brazilianite）是一種磷酸鹽礦物，其名稱源自其原產地巴西。這種礦物通常呈黃綠色，常見於富含磷的伟晶岩中。
-- [克拉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e5e0053b4c.html) — 克拉（英語：carat，ct），或称卡、卡拉，从1907年国际商定为宝石计量单位开始沿用至今。可作珠玉、鑽石等寶石的質量單位，也可指貴金屬的純度比例。在香港、澳門等地，在買賣中惯用
-- [誕生石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2e27489503.html) — 誕生石（英語：birthstone）也称为生日石，是用來贈送給公历中各個月份誕生人們的貴重禮物，常在生日或周年慶作為賀禮。
-- [蓝晶石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-503765a665.html) — 蓝晶石（英語：Kyanite）是一种典型的蓝色含铝硅酸盐矿物，存在于富含铝的变质伟晶岩和沉积岩中。变质岩中的蓝晶石通常表明压力高于4千巴。它通常能在石英中发现。尽管在较低的压力和低
-- [二色镜](https://feng20100326.github.io/obscure-knowledge/entries/wiki-7c9a951b18.html) — 二色镜是专用于观察宝石多色性的一种常规仪器。
-- [独山玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-04e14aec39.html) — 独玉，又名独山玉，是中国四大名玉之一。因产于河南省南阳市的独山而得名。独山玉色泽鲜艳，质地细腻，透明度和光泽好，硬度高。独玉的色彩丰富、分布不均、浓淡相间，同一块玉石中常因不同的矿
-- [软玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a4163dcd57.html) — 软玉（英語：Nephrite），或稱閃玉，是主要為由微晶質的角闪石族矿物中透閃石-陽起石系列的礦物組成的岩石，並呈纤维状交织在一起构成致密状集合体，质地细腻且韧性佳。軟玉的化學式為
-- [红锆石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bfd279f4b1.html) — 红锆石（英語：jacinth）為红褐色或褐红色的锆石。除天然红锆石外，一些锆石经热处理或x射线用射也可获得深红褐色或深红色。后者若长期暴露在日光下会褪色，先变浅，后褪为紫色，最后无
-- [八尺琼勾玉](https://feng20100326.github.io/obscure-knowledge/entries/wiki-83bae35faf.html) — 八尺瓊勾玉（日語：八尺瓊勾玉／やさかにのまがたま，羅馬化：Yasakani no Magatama）是日本神話中的三神器之一，據傳為一颗尖辣椒形状的玉墜，又稱「八阪瓊曲玉」。
-- [玳瑁 (宝石)](https://feng20100326.github.io/obscure-knowledge/entries/wiki-bdd7a5773d.html) — 玳（dài）瑁（mào），有时也称龟甲，在宝石学中被归类为有机宝石，特指玳瑁（一种海龜）的背甲，为非晶质体。玳瑁宝石呈微透明至半透明，具蜡质至油脂光泽，摩氏硬度2.5，密度1.29
-- [杉石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-96263afca7.html) — 杉石（英語：Sugilite或Lavulite），又稱舒俱徠石，是一种较少见的粉紫色硅酸盐矿物，化学式为KNa2(Fe,Mn,Al)2Li3Si12O30。杉石常被用作装饰珠宝。
-- [玻璃种](https://feng20100326.github.io/obscure-knowledge/entries/wiki-8032f129eb.html) — 玻璃种，按照翡翠的“水头”划分而得的翡翠种类，是透明度第二高的翡翠。
-- [异性石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-004fadccc6.html) — 异性石（英語：eudialyte）得名于希腊语词组Εὖ διάλυτος eu dialytos，意为“易分解的”，是一种比较少见的红色硅酸盐矿物，在碱性火成岩中生成，例如霞石正长
-- [台灣藍寶](https://feng20100326.github.io/obscure-knowledge/entries/wiki-854e36dbde.html) — 台灣藍寶，主要為生產於台灣東部海岸山脈的天藍色玉髓的俗稱，全稱為矽孔雀石藍玉髓。主要的成份是二氧化矽，內含矽孔雀石，而形成了海洋、天空藍、藍中帶綠等色。
-- [煤精](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b7fd031795.html) — 煤精（英語：jet），又称煤精石、煤玉、黑玉、黑碳石，是一种有机宝石，为黑色或黑褐色固体，存在于沉积岩中，是远古树木在温度和压力作用下分解而成。其主要产地有：英格兰北部约克郡海岸，
-- [薔薇輝石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-697f6d386e.html) — 薔薇輝石（英語：Rhodonite），又称玫瑰石，是一种含錳的鏈矽酸鹽矿物以及準輝石族的成员，以三斜晶系结晶。它通常以可解理的形式出現，呈現玫瑰紅色（這個名字來源於希臘ῥόδος，
-- [銫柱石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-956ab0eb3f.html) — 銫柱石又稱“草莓紅綠柱石/草莓綠柱石”（英語：Pezzottaite），原本被認為是綠柱石中的一個變種，後來在2003年九月被國際礦物學協會（IMA）辨識為新的礦物。銫柱石（草莓綠
-- [錳鋁榴石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-115b7ada81.html) — 錳鋁榴石（英語：Spessartine）俗稱芬達石是一種島矽酸鹽礦物，屬於石榴石族，化學式為Mn2+3Al2(SiO4)3。
-- [伐諾伊焰熔法](https://feng20100326.github.io/obscure-knowledge/entries/wiki-a784ba438c.html) — 伐諾伊焰熔法（Verneuil process），又稱為火焰合成法，是由法國化學家奧古斯德·維多·路易·伐諾伊所發明史上第一種取得商業成功的合成寶石製造法。伐諾伊焰熔法最主要是用來
-- [榍石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-0ff9bd5d50.html) — 榍石（英語：Titanite或Sphene）是一种钙钛硅酸盐矿物，主要成分为CaTiSiO5，一般含痕量的铁杂质或铝杂质，铈和钇之类的稀土金属也时常出现；部分钙元素有时会被置换成钍
-- [仿製金剛石](https://feng20100326.github.io/obscure-knowledge/entries/wiki-ab8ab8dfd2.html) — 仿製金剛石（Rhinestone；直譯為萊茵石），中文俗稱水鑽，粵語稱為閃石。原本指用萊茵河石英仿製的假鑽石，現指用鉛玻璃、塑膠等製做的仿造鑽石。
-
-### 高氯酸盐（64 条）
-- [高氯酸铍](https://feng20100326.github.io/obscure-knowledge/entries/wiki-b8098f7971.html) — 高氯酸铍是铍的高氯酸盐，它以四水合物Be(ClO4)2·4H2O或[Be(H2O)4](ClO4)2的形式存在。四水合物比较稳定，在ClO−4分解之前，不会失水。其它溶剂合物如[B
-- [高氯酸锡](https://feng20100326.github.io/obscure-knowledge/entries/wiki-975d84fa5d.html) — 高氯酸锡是一种无机化合物，化学式为Sn(ClO4)4。它可由六氧化二氯和四氯化锡反应，得到(ClO2)2Sn(ClO4)6后在真空中热分解得到。红外和拉曼光谱表明该化合物中每个Sn
-- [高氯酸](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fd52a5daa4.html) — 高氯酸（英語：Perchloric acid）是一种无机化合物，化学式为HClO4，是一種強酸，有强烈的腐蚀性、刺激性，通常以无色水溶液的形式存在。高氯酸的酸酐为Cl2O7。高氯酸
-- [高氯酸钾](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c7b2219caf.html) — 高氯酸钾，也称过氯酸钾，是高氯酸的钾盐，化学式为KClO4，具强氧化性。它是无色晶体或白色粉末，熔点约为610 °C。常用在烟火和闪光粉中作氧化剂，也用作起爆药。它可以作固体火箭推
-- [高氯酸银](https://feng20100326.github.io/obscure-knowledge/entries/wiki-e2cca8ada1.html) — 高氯酸银（化学式：AgClO4）是一个无机盐，标准状态下为白色或无色有中度潮解性的固体，也存在一水合物。它极易溶于水（557 g/100 mL），也易溶于不含氧的有机溶剂中（苯：5
-- [高氯酸氟](https://feng20100326.github.io/obscure-knowledge/entries/wiki-fce48c8951.html) — 高氯酸氟是很少见的过氯酸酯，分子式为FOClO3或FClO4。它是极不稳定容易爆炸的气体，具有刺激性气味。
-- [高氯酸銫](https://feng20100326.github.io/obscure-knowledge/entries/wiki-f786bc17c1.html) — 高氯酸銫是一種無機化合物，屬於高氯酸鹽，為一種鹽類，其化學式為CsClO4。高氯酸銫能作氧化劑。高氯酸銫是白色吸濕性結晶，微溶于冷水而易溶于热水，容易溶於乙醇。
-- [高氯酸锰](https://feng20100326.github.io/obscure-knowledge/entries/wiki-c4649b7c19.html) — 高氯酸锰(II)，或称高氯酸亚锰，是一种无机化合物，化学式为Mn(ClO4)2。
-- [高氯酸汞](https://feng20100326.github.io/obscure-knowledge/entries/wiki-2bce1feb86.html) — 高氯酸汞是一种无机化合物，化学式为Hg(ClO4)2，极易溶于水，水溶液为强酸。可溶于二氯甲烷和四氢呋喃，微溶于醇类溶剂。
 
 ---
 
